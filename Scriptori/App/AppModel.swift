@@ -9,6 +9,10 @@ struct TodayContext {
     let session: ChapterSession
 }
 
+/// How often the reading position and an unfinished check-in are sent to the cloud while the
+/// reader keeps changing them (see `AppModel.progressPush`).
+private let pushInterval = Duration.seconds(30)
+
 @Observable
 @MainActor
 final class AppModel {
@@ -25,18 +29,35 @@ final class AppModel {
     @ObservationIgnored private let completion = ChapterCompletionService()
     @ObservationIgnored private var content: BibleContentProviding?
     @ObservationIgnored private var draftWrite: Task<Void, Never>?
-    /// The latest reading position not yet sent to the cloud, and the timer that sends it.
-    @ObservationIgnored private var unsentProgress: (progress: ChapterProgress, userID: String)?
-    @ObservationIgnored private var progressPush: Task<Void, Never>?
-    @ObservationIgnored private var unsentDraft: (draft: ReflectionEntry, userID: String)?
-    @ObservationIgnored private var draftPush: Task<Void, Never>?
+    /// The reading position and the unfinished check-in change with every card and keystroke
+    /// but are sent to the cloud at most once per `pushInterval`, and at once on leaving the
+    /// app. The copy on this device is saved on every change regardless.
+    private struct UnsentProgress: Sendable {
+        let progress: ChapterProgress
+        let userID: String
+    }
+    private struct UnsentDraft: Sendable {
+        let draft: ReflectionEntry
+        let userID: String
+    }
+    @ObservationIgnored private var progressPush: PushThrottle<UnsentProgress>!
+    @ObservationIgnored private var draftPush: PushThrottle<UnsentDraft>!
     /// Listens for reading done on the account's other devices while this one is open.
     @ObservationIgnored private var cloudReadingUpdates: (userID: String, task: Task<Void, Never>)?
     /// The same for journal entries added or edited on the account's other devices.
     @ObservationIgnored private var cloudJournalUpdates: Task<Void, Never>?
-    /// `updatedAt` of the last cloud position acted on when returning to the app, so one
-    /// that can't be used here isn't reconsidered on every return.
+    /// `updatedAt` of the last cloud position acted on, so one that can't be used here isn't
+    /// reconsidered every time the account's document changes.
     @ObservationIgnored private var handledCloudProgressAt: Date?
+
+    init() {
+        progressPush = PushThrottle(interval: pushInterval) { [weak self] unsent in
+            try? await self?.sync.push(progress: unsent.progress, userID: unsent.userID)
+        }
+        draftPush = PushThrottle(interval: pushInterval) { [weak self] unsent in
+            try? await self?.sync.push(draft: unsent.draft, userID: unsent.userID)
+        }
+    }
 
     private(set) var isLaunching = true
     private(set) var profile: UserProfile?
@@ -57,11 +78,22 @@ final class AppModel {
     var errorMessage: String?
 
     enum Tab: Hashable {
-        case today, journal, chapters, profile
+        case today, journal, chapters, bookmarks, profile
     }
 
     /// Chapters checked in on, derived from the journal.
     var history: ReadingHistory { ReadingHistory(entries: reflections) }
+
+    /// Verses saved with the bookmark: the journal's, plus the live marks on today's chapter.
+    var bookmarks: Bookmarks { Bookmarks(entries: reflections, current: today?.session.progress) }
+
+    /// The week so far, for the recap shown on the week's last day.
+    var weeklyRecap: WeeklyRecap {
+        WeeklyRecap(entries: reflections, recentDays: profile?.streak.recentDays ?? [], today: DayKey(AppClock.now))
+    }
+
+    /// The first time the app is opened on the week's last day, the recap is shown over it.
+    var isWeeklyRecapDue = false
 
     var selectedTab: Tab = .today
 
@@ -176,6 +208,13 @@ final class AppModel {
         return SubscriptionOwnership.isLocked(subscriptions.entitlement, releasedPurchasers: releasedPurchasers)
     }
 
+    /// When the plan that blocks new accounts runs out, if its owner has cancelled it, or `nil`
+    /// while it is still renewing. Read right after `subscriptionBlocksNewAccounts()`: a cancelled
+    /// plan gets the paywall with its banner, a renewing one the "Premium is on another account" screen.
+    var blockingPlanEndsAt: Date? {
+        subscriptions.status.willAutoRenew ? nil : subscriptions.status.expiresAt
+    }
+
     /// What the signed-in account is entitled to: the store's status, unless the
     /// subscription belongs to another account.
     private var ownedSubscription: SubscriptionState {
@@ -243,15 +282,17 @@ final class AppModel {
         if let today, today.session.progress.day != DayKey(AppClock.now) {
             await loadToday()
         }
-        await pullReading()
-        await pullJournal()
+        checkWeeklyRecap()
+        // Nothing is fetched here: the listeners (see `followCloudReading`) are still attached
+        // and catch up on their own when the app resumes, sending only what changed meanwhile.
         await notifications.refresh(for: profile, engine: streakEngine)
     }
 
-    /// Leaving the app is when another device is most likely to be picked up next.
+    /// Leaving the app is when another device is most likely to be picked up next, so what
+    /// is waiting for its turn to be sent goes now.
     func handleEnteredBackground() async {
-        await sendUnsentProgress()
-        await sendUnsentDraft()
+        await progressPush.flush()
+        await draftPush.flush()
     }
 
     func completeOnboarding(answers: OnboardingAnswers, remindersEnabled: Bool, reminderTime: Date, versesPerCard: Int) async {
@@ -273,6 +314,20 @@ final class AppModel {
         await notifications.refresh(for: profile, engine: streakEngine)
     }
 
+    /// Opens the next chapter of the current book today, for a reader who finished one and wants
+    /// another. Today's check-in stays counted, so the streak doesn't grow a second time.
+    func continueToNextChapter() async {
+        guard var profile, let today, today.assignment.isCompletedToday,
+              !today.assignment.isBookFinished, today.assignment.nextChapterID != nil else { return }
+        // With no chapter recorded for today, the next one is served instead of holding this one.
+        profile.plan.lastCompletedChapterID = nil
+        profile.updatedAt = .now
+        self.profile = profile
+        audio.stopListening()
+        await persistProfile()
+        await loadToday()
+    }
+
     /// Switches to a book and opens it on the Today tab, ready to read now: from where the
     /// reader left off, or chapter 1.
     func chooseBook(_ bookID: String) async {
@@ -289,6 +344,9 @@ final class AppModel {
         self.profile = profile
         await persistProfile()
         await loadToday()
+        // Returning to a chapter that was set aside changes nothing in it, and other devices
+        // only look at the profile when the reading position moves: tell them where this is.
+        today?.session.markOpened()
         selectedTab = .today
 
         if let finishedToday, let today {
@@ -316,7 +374,7 @@ final class AppModel {
         let userID = profile.id
         let saved = entry
         writeDraft { try? await store.save(saved, for: .reflectionDraft, namespace: userID) }
-        queueDraftPush(entry, userID: userID)
+        draftPush.queue(UnsentDraft(draft: entry, userID: userID))
     }
 
     // MARK: Check-in sheet left open
@@ -343,12 +401,13 @@ final class AppModel {
         return draft
     }
 
+    /// Forgets the unfinished check-in on this device. Removing it from the account is left to
+    /// the caller, who has other changes to send with it.
     private func clearReflectionDraft(userID: String) async {
         reflectionDraft = nil
-        dropUnsentDraft()
+        draftPush.drop()
         let store = store
         await writeDraft { await store.remove(.reflectionDraft, namespace: userID) }.value
-        try? await sync.push(draft: nil, userID: userID)
     }
 
     /// Draft writes run one after another, in the order they were made; a save per keystroke
@@ -384,8 +443,8 @@ final class AppModel {
     func signOut() {
         audio.reset()
         stopFollowingCloudReading()
-        dropUnsentProgress()
-        dropUnsentDraft()
+        progressPush.drop()
+        draftPush.drop()
         auth.signOut()
         profile = nil
         today = nil
@@ -394,6 +453,7 @@ final class AppModel {
         banner = nil
         selectedTab = .today
         reflections = []
+        isWeeklyRecapDue = false
     }
 
     /// Deletes the reader's synced data and their sign-in account. Throws
@@ -406,8 +466,8 @@ final class AppModel {
         let heldSubscription = subscriptions.entitlement?.purchaserToken == token
         // A position or draft sent after the delete would bring the account's document back.
         stopFollowingCloudReading()
-        dropUnsentProgress()
-        dropUnsentDraft()
+        progressPush.drop()
+        draftPush.drop()
         // Remote data must go while still signed in; Firestore rules only allow the owner.
         try? await sync.deleteAll(userID: profile.id)
         try await auth.deleteAccount()
@@ -423,9 +483,18 @@ final class AppModel {
 
     // MARK: Profile & today
 
-    private func loadProfile(for session: AuthSession) async {
+    /// `fetched` is the account's document when the caller has just received it (a change from
+    /// another device), so it isn't read again.
+    private func loadProfile(for session: AuthSession, fetched: CloudAccount? = nil) async {
         let local = await store.load(UserProfile.self, for: .profile, namespace: session.userID)
-        let remote = try? await sync.fetchProfile(userID: session.userID)
+        // One read of the account's document gives the profile and the reading position both.
+        let account: CloudAccount?
+        if let fetched {
+            account = fetched
+        } else {
+            account = try? await sync.fetchAccount(userID: session.userID)
+        }
+        let remote = account?.profile
         // Answers saved before sign-in: the `-demo` launch arguments, or onboarding finished on a
         // build where it came first.
         let pendingAnswers = Self.consumePending(OnboardingAnswers.self, key: PendingKey.answers)
@@ -454,8 +523,13 @@ final class AppModel {
         profile = resolved
 
         let localEntries = await store.load([ReflectionEntry].self, for: .reflections, namespace: session.userID) ?? []
-        let remoteEntries = (try? await sync.fetchReflections(userID: session.userID)) ?? []
+        // Only what changed since this device last looked, unless it never has.
+        let remoteEntries = (try? await sync.fetchReflections(userID: session.userID, since: ReflectionEntry.syncCursor(of: localEntries))) ?? []
         reflections = ReflectionEntry.merge(localEntries, remoteEntries)
+        // Kept, so the next launch starts from here: what was fetched is not fetched again.
+        if reflections != localEntries {
+            try? await store.save(reflections, for: .reflections, namespace: session.userID)
+        }
         if let books = content?.books {
             var plan = resolved.plan
             plan.reconcile(with: history, books: books)
@@ -466,12 +540,39 @@ final class AppModel {
             }
         }
 
-        await persistProfile()
+        // The account's copy is already this one most launches: sending it back is a wasted write.
+        await persistProfile(pushing: profile != remote)
         audio.setSound(resolved.preferences.ambientSound)
-        await loadToday(cloud: await fetchCloudReading(userID: session.userID))
+        await loadToday(cloud: account.map { Cloud.fetched($0.reading) } ?? .unavailable)
         followCloudReading(userID: session.userID)
+        checkWeeklyRecap()
         await notifications.refresh(for: resolved, engine: streakEngine)
         await retryPendingSync()
+    }
+
+    // MARK: Weekly recap
+
+    private static func weeklyRecapKey(_ userID: String) -> String { "scriptori.weeklyRecapShown.\(userID)" }
+
+    /// Due on the week's last day until it's been seen once that day. Not for someone who has
+    /// never read a chapter (there's nothing to recap), and not while a check-in is being
+    /// reopened after a quit: that sheet goes first, and the recap waits for the next return.
+    private func checkWeeklyRecap() {
+        guard let profile, !isWeeklyRecapDue, !reflections.isEmpty || !profile.streak.recentDays.isEmpty else { return }
+        let today = DayKey(AppClock.now)
+        guard WeeklyRecap.isRecapDay(today),
+              UserDefaults.standard.string(forKey: Self.weeklyRecapKey(profile.id)) != today.description,
+              checkInToResume() == nil else { return }
+        // Over the Today tab, before the day's reading starts.
+        selectedTab = .today
+        isWeeklyRecapDue = true
+    }
+
+    /// The recap was seen today, so it isn't shown again until next week.
+    func weeklyRecapSeen() {
+        // The flag stays on until the sheet is dismissed: it is the sheet's own binding.
+        guard let profile else { return }
+        UserDefaults.standard.set(DayKey(AppClock.now).description, forKey: Self.weeklyRecapKey(profile.id))
     }
 
     // MARK: Reading position and unfinished check-in across devices
@@ -481,14 +582,6 @@ final class AppModel {
     private enum Cloud {
         case unavailable
         case fetched(CloudReading)
-    }
-
-    private func fetchCloudReading(userID: String) async -> Cloud {
-        do {
-            return .fetched(try await sync.fetchReading(userID: userID))
-        } catch {
-            return .unavailable
-        }
     }
 
     /// Picks between this device's saved position and the account's for `chapterID`: whichever
@@ -535,65 +628,21 @@ final class AppModel {
         Task { await persistProfile() }
     }
 
-    /// Sends the position a couple of seconds after the reader stops swiping, not per card.
-    private func queueProgressPush(_ progress: ChapterProgress, userID: String) {
-        unsentProgress = (progress, userID)
-        progressPush?.cancel()
-        progressPush = Task { [weak self] in
-            try? await Task.sleep(for: .seconds(2))
-            guard !Task.isCancelled else { return }
-            await self?.sendUnsentProgress()
-        }
-    }
-
-    private func sendUnsentProgress() async {
-        guard let unsent = unsentProgress else { return }
-        unsentProgress = nil
-        try? await sync.push(progress: unsent.progress, userID: unsent.userID)
-    }
-
-    private func dropUnsentProgress() {
-        progressPush?.cancel()
-        progressPush = nil
-        unsentProgress = nil
-    }
-
-    /// Sends the check-in a couple of seconds after the reader stops typing, not per keystroke.
-    private func queueDraftPush(_ draft: ReflectionEntry, userID: String) {
-        unsentDraft = (draft, userID)
-        draftPush?.cancel()
-        draftPush = Task { [weak self] in
-            try? await Task.sleep(for: .seconds(2))
-            guard !Task.isCancelled else { return }
-            await self?.sendUnsentDraft()
-        }
-    }
-
-    private func sendUnsentDraft() async {
-        guard let unsent = unsentDraft else { return }
-        unsentDraft = nil
-        try? await sync.push(draft: unsent.draft, userID: unsent.userID)
-    }
-
-    private func dropUnsentDraft() {
-        draftPush?.cancel()
-        draftPush = nil
-        unsentDraft = nil
-    }
-
     /// Keeps this device in step with the account's other devices while the app is open,
     /// so reading on one shows up on the other without relaunching.
     private func followCloudReading(userID: String) {
         guard cloudReadingUpdates?.userID != userID else { return }
         stopFollowingCloudReading()
-        let updates = sync.readingUpdates(userID: userID)
+        let updates = sync.accountUpdates(userID: userID)
         let task = Task { [weak self] in
-            for await reading in updates {
-                await self?.applyCloudReading(reading, userID: userID)
+            for await account in updates {
+                await self?.applyCloudReading(account, userID: userID)
             }
         }
         cloudReadingUpdates = (userID, task)
-        let journal = sync.reflectionUpdates(userID: userID)
+        // Only entries that change from here on, so what is already on this device isn't read
+        // again. The listeners also pick up after the app has been in the background.
+        let journal = sync.reflectionUpdates(userID: userID, since: ReflectionEntry.syncCursor(of: reflections))
         cloudJournalUpdates = Task { [weak self] in
             for await entries in journal {
                 await self?.applyCloudJournal(entries, userID: userID)
@@ -608,14 +657,9 @@ final class AppModel {
         cloudJournalUpdates = nil
     }
 
-    /// On returning to the app: picks up journal entries added or edited on another device.
-    private func pullJournal() async {
-        guard let profile, let entries = try? await sync.fetchReflections(userID: profile.id) else { return }
-        await applyCloudJournal(entries, userID: profile.id)
-    }
-
-    /// Takes the account's copy of each journal entry when it was edited more recently than
-    /// the one here. Entries only on this device (not sent yet) are kept.
+    /// Takes the account's copy of each journal entry it is given when it was edited more
+    /// recently than the one here. Entries only on this device (not sent yet) are kept, as
+    /// are those it isn't given: it holds only what changed.
     private func applyCloudJournal(_ entries: [ReflectionEntry], userID: String) async {
         guard let profile, profile.id == userID else { return }
         let merged = ReflectionEntry.merge(reflections, entries)
@@ -624,22 +668,37 @@ final class AppModel {
         try? await store.save(merged, for: .reflections, namespace: userID)
     }
 
-    /// On returning to the app: picks up reading and check-in answers from another device.
-    private func pullReading() async {
-        guard let profile, case .fetched(let reading) = await fetchCloudReading(userID: profile.id) else { return }
-        await applyCloudReading(reading, userID: profile.id)
+    /// A position or check-in still waiting its turn to be sent is not sent once the account
+    /// holds a newer one: it would overwrite it. The copy on this device is kept regardless.
+    private func dropUnsentOlder(than reading: CloudReading) {
+        progressPush.dropPending { unsent in reading.progress?.isNewer(than: unsent.progress) ?? false }
+        draftPush.dropPending { unsent in reading.draft?.isNewer(than: unsent.draft) ?? false }
     }
 
     /// Takes what another device saved to the account when it is newer than what's here.
-    private func applyCloudReading(_ reading: CloudReading, userID: String) async {
-        guard let profile, profile.id == userID, let session = auth.session, let current = today else { return }
+    private func applyCloudReading(_ account: CloudAccount, userID: String) async {
+        guard let profile, profile.id == userID, let session = auth.session else { return }
+        let reading = account.reading
+        dropUnsentOlder(than: reading)
+
+        guard let current = today else {
+            // No chapter open here: this device is waiting on the book picker. Reading that
+            // started elsewhere since means a book was picked there, so follow it.
+            guard let remote = reading.progress, remote.updatedAt != handledCloudProgressAt, !remote.isCompleted else { return }
+            let local = await store.load(ChapterProgress.self, for: .chapterProgress, namespace: userID)
+            guard local.map({ remote.isNewer(than: $0) }) ?? true else { return }
+            handledCloudProgressAt = remote.updatedAt
+            await loadProfile(for: session, fetched: account)
+            return
+        }
 
         if let remote = reading.progress, remote.updatedAt != handledCloudProgressAt,
            remote.isNewer(than: current.session.progress) {
             handledCloudProgressAt = remote.updatedAt
             guard remote.chapterID == current.chapter.id, !remote.isCompleted else {
-                // The other device finished this chapter or moved to another: that is in the profile.
-                await loadProfile(for: session)
+                // The other device finished this chapter or moved to another: that is in the
+                // profile, which came with the position.
+                await loadProfile(for: session, fetched: account)
                 return
             }
             current.session.adopt(remote)
@@ -688,17 +747,21 @@ final class AppModel {
         return paused
     }
 
-    private func forgetPausedChapter(_ chapterID: String, userID: String) async {
+    /// Drops `chapterID` from what was set aside on this device. Returns what is left of each
+    /// set that changed, for the caller to send (`nil`: unchanged, nothing to send).
+    private func forgetPausedChapter(_ chapterID: String, userID: String) async -> (paused: [String: ChapterProgress]?, drafts: [String: ReflectionEntry]?) {
+        var changed: (paused: [String: ChapterProgress]?, drafts: [String: ReflectionEntry]?) = (nil, nil)
         var paused = await store.load([String: ChapterProgress].self, for: .pausedChapters, namespace: userID) ?? [:]
         if paused.removeValue(forKey: chapterID) != nil {
             try? await store.save(paused, for: .pausedChapters, namespace: userID)
-            try? await sync.push(paused: paused, userID: userID)
+            changed.paused = paused
         }
         var drafts = await store.load([String: ReflectionEntry].self, for: .pausedDrafts, namespace: userID) ?? [:]
         if drafts.removeValue(forKey: chapterID) != nil {
             try? await store.save(drafts, for: .pausedDrafts, namespace: userID)
-            try? await sync.push(pausedDrafts: drafts, userID: userID)
+            changed.drafts = drafts
         }
+        return changed
     }
 
     /// The same for an unfinished check-in: there is one "current draft", which a check-in
@@ -786,7 +849,7 @@ final class AppModel {
             let userID = profile.id
             session.onProgressChange = { [weak self] progress in
                 Task { try? await store.save(progress, for: .chapterProgress, namespace: userID) }
-                self?.queueProgressPush(progress, userID: userID)
+                self?.progressPush.queue(UnsentProgress(progress: progress, userID: userID))
                 self?.noteBookStarted(by: progress)
             }
             today = TodayContext(assignment: assignment, chapter: chapter, session: session)
@@ -837,10 +900,24 @@ final class AppModel {
 
         if result.streak.milestone != nil { Haptics.milestone() } else { Haptics.chapterComplete() }
 
-        await persistProfile()
+        await persistProfile(pushing: false)
         await clearReflectionDraft(userID: result.profile.id)
-        await forgetPausedChapter(today.chapter.id, userID: result.profile.id)
+        let setAside = await forgetPausedChapter(today.chapter.id, userID: result.profile.id)
         try? await store.save(reflections, for: .reflections, namespace: result.profile.id)
+        // The profile, the finished position, the check-in's draft and the set-aside chapters
+        // are all fields of the one document: sent as a single write, not one for each. The
+        // position queued by `markCompleted` is in it, so it needn't go on its own as well.
+        progressPush.drop()
+        try? await sync.push(
+            AccountChanges(
+                profile: self.profile ?? result.profile,
+                progress: today.session.progress,
+                removesDraft: true,
+                paused: setAside.paused,
+                pausedDrafts: setAside.drafts
+            ),
+            userID: result.profile.id
+        )
         await notifications.refresh(for: result.profile, engine: streakEngine)
         Task { await pushReflection(result.entry, userID: result.profile.id) }
         return result
@@ -889,10 +966,12 @@ final class AppModel {
         Task { await mirrorSubscription() }
     }
 
-    private func persistProfile() async {
+    /// Saves the profile on this device, and sends it to the account unless the caller is
+    /// sending it some other way or knows the account already has it.
+    private func persistProfile(pushing: Bool = true) async {
         guard let profile else { return }
         try? await store.save(profile, for: .profile, namespace: profile.id)
-        try? await sync.push(profile: profile)
+        if pushing { try? await sync.push(profile: profile) }
     }
 
     private func pushReflection(_ entry: ReflectionEntry, userID: String) async {

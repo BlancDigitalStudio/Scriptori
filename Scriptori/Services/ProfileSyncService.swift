@@ -12,7 +12,9 @@ import FirebaseFirestore
 ///   users/{uid}                      -> UserProfile, plus what the reader is in the middle of:
 ///                                       `chapterProgress` (ChapterProgress) and
 ///                                       `reflectionDraft` (ReflectionEntry, an unfinished check-in)
-///   users/{uid}/reflections/{id}     -> ReflectionEntry
+///   users/{uid}/reflections/{id}     -> ReflectionEntry, plus `modifiedAt`: the server's time
+///                                       of its last write, which is how a device asks for only
+///                                       the entries that changed since it last looked
 /// What the account holds about the chapter the reader is in the middle of.
 struct CloudReading: Sendable {
     var progress: ChapterProgress?
@@ -23,19 +25,41 @@ struct CloudReading: Sendable {
     var pausedDrafts: [String: ReflectionEntry] = [:]
 }
 
+/// Everything held on the account's own document, from a single read of it.
+struct CloudAccount: Sendable {
+    /// `nil` when the document doesn't exist or isn't a readable profile.
+    var profile: UserProfile?
+    var reading: CloudReading
+}
+
+/// Several changes to the account's own document, sent as one write (a billed write each
+/// otherwise). Anything left `nil`/`false` is not touched.
+struct AccountChanges: Sendable {
+    var profile: UserProfile?
+    var progress: ChapterProgress?
+    /// The check-in was finished: its draft goes.
+    var removesDraft = false
+    var paused: [String: ChapterProgress]?
+    var pausedDrafts: [String: ReflectionEntry]?
+}
+
 protocol ProfileSyncing: Sendable {
-    func fetchProfile(userID: String) async throws -> UserProfile?
+    /// The account's document, read once for both the profile and the reading position.
+    func fetchAccount(userID: String) async throws -> CloudAccount
     func push(profile: UserProfile) async throws
+    func push(_ changes: AccountChanges, userID: String) async throws
     /// Records what the store says this account is entitled to, without touching the rest of
     /// the profile: a device that is behind on reading must not overwrite it with every renewal.
     func push(subscription: SubscriptionState, userID: String) async throws
     func push(reflection: ReflectionEntry, userID: String) async throws
-    func fetchReflections(userID: String) async throws -> [ReflectionEntry]
-    /// The account's journal, each time another device adds to or edits it. Ends when cancelled.
-    func reflectionUpdates(userID: String) -> AsyncStream<[ReflectionEntry]>
-    func fetchReading(userID: String) async throws -> CloudReading
+    /// The journal entries written since `cursor` (see `ReflectionEntry.syncCursor(of:)`), or
+    /// all of them when it is `nil`.
+    func fetchReflections(userID: String, since cursor: Date?) async throws -> [ReflectionEntry]
+    /// The journal entries written since `cursor`, each time another device adds to or edits
+    /// one. Each yield holds only entries that changed. Ends when cancelled.
+    func reflectionUpdates(userID: String, since cursor: Date?) -> AsyncStream<[ReflectionEntry]>
     /// What the account holds, each time another device changes it. Ends when cancelled.
-    func readingUpdates(userID: String) -> AsyncStream<CloudReading>
+    func accountUpdates(userID: String) -> AsyncStream<CloudAccount>
     func push(progress: ChapterProgress, userID: String) async throws
     func push(paused: [String: ChapterProgress], userID: String) async throws
     func push(pausedDrafts: [String: ReflectionEntry], userID: String) async throws
@@ -45,14 +69,14 @@ protocol ProfileSyncing: Sendable {
 }
 
 struct LocalOnlySync: ProfileSyncing {
-    func fetchProfile(userID: String) async throws -> UserProfile? { nil }
+    func fetchAccount(userID: String) async throws -> CloudAccount { CloudAccount(profile: nil, reading: CloudReading()) }
     func push(profile: UserProfile) async throws {}
+    func push(_ changes: AccountChanges, userID: String) async throws {}
     func push(subscription: SubscriptionState, userID: String) async throws {}
     func push(reflection: ReflectionEntry, userID: String) async throws {}
-    func fetchReflections(userID: String) async throws -> [ReflectionEntry] { [] }
-    func reflectionUpdates(userID: String) -> AsyncStream<[ReflectionEntry]> { AsyncStream { $0.finish() } }
-    func fetchReading(userID: String) async throws -> CloudReading { CloudReading() }
-    func readingUpdates(userID: String) -> AsyncStream<CloudReading> { AsyncStream { $0.finish() } }
+    func fetchReflections(userID: String, since cursor: Date?) async throws -> [ReflectionEntry] { [] }
+    func reflectionUpdates(userID: String, since cursor: Date?) -> AsyncStream<[ReflectionEntry]> { AsyncStream { $0.finish() } }
+    func accountUpdates(userID: String) -> AsyncStream<CloudAccount> { AsyncStream { $0.finish() } }
     func push(progress: ChapterProgress, userID: String) async throws {}
     func push(paused: [String: ChapterProgress], userID: String) async throws {}
     func push(pausedDrafts: [String: ReflectionEntry], userID: String) async throws {}
@@ -64,9 +88,15 @@ struct LocalOnlySync: ProfileSyncing {
 struct FirestoreSync: ProfileSyncing {
     private var db: Firestore { Firestore.firestore() }
 
-    func fetchProfile(userID: String) async throws -> UserProfile? {
-        let snapshot = try await db.collection("users").document(userID).getDocument()
-        return snapshot.exists ? try snapshot.data(as: UserProfile.self) : nil
+    func fetchAccount(userID: String) async throws -> CloudAccount {
+        Self.account(from: try await db.collection("users").document(userID).getDocument())
+    }
+
+    private static func account(from snapshot: DocumentSnapshot) -> CloudAccount {
+        // A profile that can't be read is treated as absent, as is one reading field that can't.
+        var profile: UserProfile?
+        if snapshot.exists { profile = try? snapshot.data(as: UserProfile.self) }
+        return CloudAccount(profile: profile, reading: reading(from: snapshot.data() ?? [:]))
     }
 
     func push(profile: UserProfile) async throws {
@@ -74,39 +104,91 @@ struct FirestoreSync: ProfileSyncing {
         replace(fields, in: db.collection("users").document(profile.id))
     }
 
+    func push(_ changes: AccountChanges, userID: String) async throws {
+        let encoder = Firestore.Encoder()
+        var fields: [String: Any] = [:]
+        if let profile = changes.profile { fields.merge(try encoder.encode(profile)) { _, new in new } }
+        if let progress = changes.progress { fields.merge(try encoder.encode(ProgressField(chapterProgress: progress))) { _, new in new } }
+        if let paused = changes.paused { fields.merge(try encoder.encode(PausedField(pausedChapters: paused))) { _, new in new } }
+        if let drafts = changes.pausedDrafts { fields.merge(try encoder.encode(PausedDraftsField(pausedDrafts: drafts))) { _, new in new } }
+        if changes.removesDraft { fields[Self.draftField] = FieldValue.delete() }
+        guard !fields.isEmpty else { return }
+        replace(fields, in: db.collection("users").document(userID))
+    }
+
     func push(subscription: SubscriptionState, userID: String) async throws {
         let field = try Firestore.Encoder().encode(SubscriptionField(subscription: subscription))
         replace(field, in: db.collection("users").document(userID))
     }
 
-    /// Writes each of `fields` whole and leaves the document's other fields alone. A plain
-    /// merge is not enough: it merges inside nested values too, so anything that is absent
-    /// from the new value (a chapter's finished time, a cleared plan entry) would survive
-    /// from the old one. Not `async`, so this is Firestore's queue-and-return write; from an
-    /// `async` function the same call would wait for the server and hang while offline.
+    /// Writes each of `fields` whole and leaves the document's other fields alone. A field
+    /// whose value is `FieldValue.delete()` is removed. A plain merge is not enough: it merges
+    /// inside nested values too, so anything that is absent from the new value (a chapter's
+    /// finished time, a cleared plan entry) would survive from the old one. Not `async`, so
+    /// this is Firestore's queue-and-return write; from an `async` function the same call
+    /// would wait for the server and hang while offline.
     private func replace(_ fields: [String: Any], in document: DocumentReference) {
         document.setData(fields, mergeFields: Array(fields.keys))
     }
 
+    private func reflections(of userID: String) -> CollectionReference {
+        db.collection("users").document(userID).collection("reflections")
+    }
+
+    private static let modifiedField = "modifiedAt"
+
+    /// Stamped with the server's clock, not this device's: an entry written offline reaches the
+    /// account hours later, and a device that already looked since then must still find it.
     func push(reflection: ReflectionEntry, userID: String) async throws {
         var synced = reflection
         synced.syncState = .synced
-        try db.collection("users").document(userID).collection("reflections")
-            .document(reflection.id.uuidString).setData(from: synced)
+        var fields = try Firestore.Encoder().encode(synced)
+        fields[Self.modifiedField] = FieldValue.serverTimestamp()
+        write(fields, as: reflections(of: userID).document(reflection.id.uuidString))
     }
 
-    func fetchReflections(userID: String) async throws -> [ReflectionEntry] {
-        let snapshot = try await db.collection("users").document(userID).collection("reflections")
-            .order(by: "createdAt", descending: true).limit(to: 500).getDocuments()
+    /// The whole document, in the same queue-and-return way as `replace`.
+    private func write(_ fields: [String: Any], as document: DocumentReference) {
+        document.setData(fields)
+    }
+
+    /// Entries that changed after `cursor`, oldest change first. Entries are never deleted
+    /// one at a time, so nothing is missed by not listing the ones that didn't change. With no
+    /// cursor it is the whole journal, newest entries first, and any entry from before
+    /// `modifiedAt` existed gets stamped so the next look can use a cursor.
+    private func journalQuery(_ userID: String, since cursor: Date?) -> Query {
+        if let cursor {
+            return reflections(of: userID)
+                .whereField(Self.modifiedField, isGreaterThan: Timestamp(date: cursor))
+                .order(by: Self.modifiedField)
+        }
+        return reflections(of: userID).order(by: "createdAt", descending: true).limit(to: 500)
+    }
+
+    func fetchReflections(userID: String, since cursor: Date?) async throws -> [ReflectionEntry] {
+        let snapshot = try await journalQuery(userID, since: cursor).getDocuments()
+        if cursor == nil { stampUnstamped(snapshot) }
         return try snapshot.documents.map { try $0.data(as: ReflectionEntry.self) }
     }
 
-    /// Listens to the journal. As with `readingUpdates`, this device's own writes are skipped
+    /// The last full fetch each device makes: entries written before `modifiedAt` existed have
+    /// none, so a cursor query can never return them. Not `async`: a queue-and-return write
+    /// (see `replace`). Skipped for what came from the cache, which can't tell an entry that
+    /// lacks the field from one whose write hasn't reached the server.
+    private func stampUnstamped(_ snapshot: QuerySnapshot) {
+        guard !snapshot.metadata.isFromCache else { return }
+        for document in snapshot.documents where !document.metadata.hasPendingWrites {
+            guard (document.data()[Self.modifiedField] as? Timestamp) == nil else { continue }
+            // `updateData`, not a merge: an entry deleted since must not come back as a stub.
+            document.reference.updateData([Self.modifiedField: FieldValue.serverTimestamp()])
+        }
+    }
+
+    /// Listens to the journal. As with `accountUpdates`, this device's own writes are skipped
     /// until the server has them. An entry that can't be read is left out, not fatal.
-    func reflectionUpdates(userID: String) -> AsyncStream<[ReflectionEntry]> {
+    func reflectionUpdates(userID: String, since cursor: Date?) -> AsyncStream<[ReflectionEntry]> {
         AsyncStream(bufferingPolicy: .bufferingNewest(1)) { continuation in
-            let registration = db.collection("users").document(userID).collection("reflections")
-                .order(by: "createdAt", descending: true).limit(to: 500)
+            let registration = journalQuery(userID, since: cursor)
                 .addSnapshotListener { snapshot, _ in
                     guard let snapshot, !snapshot.metadata.hasPendingWrites else { return }
                     continuation.yield(snapshot.documents.compactMap { try? $0.data(as: ReflectionEntry.self) })
@@ -120,10 +202,6 @@ struct FirestoreSync: ProfileSyncing {
     /// covered by the same security rule and removed with the account. Profile pushes only
     /// write the profile's own fields, so they leave these alone. One that can't be read is
     /// treated as absent.
-    func fetchReading(userID: String) async throws -> CloudReading {
-        Self.reading(from: try await db.collection("users").document(userID).getDocument().data() ?? [:])
-    }
-
     private static func reading(from data: [String: Any]) -> CloudReading {
         let decoder = Firestore.Decoder()
         return CloudReading(
@@ -137,11 +215,11 @@ struct FirestoreSync: ProfileSyncing {
     /// Listens to the profile document. This device's own writes are skipped while they are
     /// still on their way to the server; once confirmed they arrive like any other change
     /// and are ignored by the caller for not being newer than what it already has.
-    func readingUpdates(userID: String) -> AsyncStream<CloudReading> {
+    func accountUpdates(userID: String) -> AsyncStream<CloudAccount> {
         AsyncStream(bufferingPolicy: .bufferingNewest(1)) { continuation in
             let registration = db.collection("users").document(userID).addSnapshotListener { snapshot, _ in
                 guard let snapshot, snapshot.exists, !snapshot.metadata.hasPendingWrites else { return }
-                continuation.yield(Self.reading(from: snapshot.data() ?? [:]))
+                continuation.yield(Self.account(from: snapshot))
             }
             let listener = Listener(registration: registration)
             continuation.onTermination = { _ in listener.registration.remove() }
