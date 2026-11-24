@@ -24,16 +24,30 @@ enum AppClock {
 
     private static let dayOffsetKey = "scriptori.debugDayOffset"
 
-    /// Whole days added to the real date: from `-day-offset N`, or the last one given when
-    /// the argument is absent.
+    /// Whole days added to the real date: from `-day-offset N`. Without the argument, a run
+    /// from Xcode (debugger attached) is the real date, and clears any remembered offset; a
+    /// launch from the home screen keeps the last one given.
     static let dayOffset: Int = {
+        let defaults = UserDefaults.standard
         let arguments = ProcessInfo.processInfo.arguments
         guard let index = arguments.firstIndex(of: dayOffsetArgument), arguments.indices.contains(index + 1) else {
-            return UserDefaults.standard.integer(forKey: dayOffsetKey)
+            if isDebuggerAttached {
+                defaults.removeObject(forKey: dayOffsetKey)
+                return 0
+            }
+            return defaults.integer(forKey: dayOffsetKey)
         }
         let offset = Int(arguments[index + 1]) ?? 0
-        UserDefaults.standard.set(offset, forKey: dayOffsetKey)
+        defaults.set(offset, forKey: dayOffsetKey)
         return offset
     }()
+
+    private static var isDebuggerAttached: Bool {
+        var info = kinfo_proc()
+        var size = MemoryLayout<kinfo_proc>.stride
+        var mib: [Int32] = [CTL_KERN, KERN_PROC, KERN_PROC_PID, getpid()]
+        guard sysctl(&mib, UInt32(mib.count), &info, &size, nil, 0) == 0 else { return false }
+        return info.kp_proc.p_flag & P_TRACED != 0
+    }
     #endif
 }
