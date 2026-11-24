@@ -21,8 +21,13 @@ private final class ManualSleep: @unchecked Sendable {
         }
     }
 
-    /// The interval runs out for everything waiting on it.
-    func elapse() {
+    /// The interval runs out for everything waiting on it. A sleep that has started but not yet
+    /// registered is waited for first, so the timer is never missed.
+    func elapse() async {
+        for _ in 0..<1000 {
+            if lock.withLock({ !waiters.isEmpty }) { break }
+            await Task.yield()
+        }
         let all = lock.withLock { () -> [CheckedContinuation<Void, Error>] in
             defer { waiters = [:] }
             return Array(waiters.values)
@@ -78,7 +83,7 @@ struct PushThrottleTests {
         await settle()
         #expect(sent.values.isEmpty)
 
-        clock.elapse()
+        await clock.elapse()
         await settle()
         #expect(sent.values == [5])
         #expect(!throttle.hasPending)
@@ -89,14 +94,14 @@ struct PushThrottleTests {
         let throttle = makeThrottle(clock, sent)
         throttle.queue(1)
         await settle()
-        clock.elapse()
+        await clock.elapse()
         await settle()
 
         throttle.queue(2)
         throttle.queue(3)
         await settle()
         #expect(sent.values == [1])
-        clock.elapse()
+        await clock.elapse()
         await settle()
         #expect(sent.values == [1, 3])
     }
@@ -110,7 +115,7 @@ struct PushThrottleTests {
 
         await throttle.flush()
         #expect(sent.values == [2])
-        clock.elapse()
+        await clock.elapse()
         await settle()
         #expect(sent.values == [2])
     }
@@ -132,7 +137,7 @@ struct PushThrottleTests {
         throttle.queue(2)
         await settle()
         #expect(sent.values == [1])
-        clock.elapse()
+        await clock.elapse()
         await settle()
         #expect(sent.values == [1, 2])
     }
@@ -145,7 +150,7 @@ struct PushThrottleTests {
         throttle.drop()
         #expect(!throttle.hasPending)
 
-        clock.elapse()
+        await clock.elapse()
         await settle()
         await throttle.flush()
         #expect(sent.values.isEmpty)
@@ -162,7 +167,7 @@ struct PushThrottleTests {
         throttle.dropPending { $0 < 10 }
         #expect(!throttle.hasPending)
 
-        clock.elapse()
+        await clock.elapse()
         await settle()
         #expect(sent.values.isEmpty)
 
