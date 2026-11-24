@@ -8,13 +8,17 @@ struct ProfileView: View {
     @State private var reauthProvider: AuthProvider?
     @State private var deleteError: String?
     @State private var streakInfo: StreakInfoSheet.Kind?
+    @State private var showWeeklyRecap = false
 
     var body: some View {
         NavigationStack {
             if let profile = model.profile {
                 List {
                     Section { stats(profile) }
-                    Section("This week") { WeekStrip(days: profile.streak.recentDays) }
+                    Section("This week") {
+                        WeekStrip(days: model.weeklyRecap.daysRead)
+                        Button("See your week") { showWeeklyRecap = true }
+                    }
                     bookSection(profile.plan)
                     reminderSection(profile.preferences)
                     signOutRow
@@ -39,8 +43,9 @@ struct ProfileView: View {
                 } message: {
                     Text(deleteError ?? "")
                 }
+                .sheet(isPresented: $showWeeklyRecap) { WeeklyRecapView() }
                 .sheet(item: $streakInfo) { kind in
-                    StreakInfoSheet(kind: kind, current: model.displayedStreak, longest: profile.streak.longest, days: profile.streak.recentDays)
+                    StreakInfoSheet(kind: kind, current: model.displayedStreak, longest: profile.streak.longest, days: model.weeklyRecap.daysRead)
                 }
             }
         }
@@ -52,7 +57,8 @@ struct ProfileView: View {
             Divider()
             stat("\(profile.streak.longest)", "Longest", "trophy.fill", .yellow) { streakInfo = .longest }
             Divider()
-            stat("\(model.history.chapters.count)", "Chapters", "book.fill", .green) { model.selectedTab = .chapters }
+            // Every chapter read, a chapter read again included: the same count the completion screen gives.
+            stat("\(model.history.chapters.reduce(0) { $0 + $1.checkInCount })", "Chapters", "book.fill", .green) { model.selectedTab = .chapters }
             Divider()
             stat("\(model.reflections.count)", "Reflections", "text.bubble.fill", .purple) { model.selectedTab = .journal }
         }

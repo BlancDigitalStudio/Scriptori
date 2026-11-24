@@ -72,5 +72,9 @@ struct MainTabView: View {
         }
         // White reads on the Today feed's dark palettes; Journal and Profile use system backgrounds.
         .tint(model.selectedTab == .today ? .white : .brandTint)
+        .sheet(isPresented: $model.isWeeklyRecapDue) {
+            WeeklyRecapView()
+                .onAppear { model.weeklyRecapSeen() }
+        }
     }
 }
