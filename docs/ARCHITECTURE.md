@@ -110,6 +110,26 @@ a checkpoint card roughly every 30 verses with a recap of marked verses and an o
 reflecting, marked verses and notes are shown as tappable quotes, a Re-read sheet shows the whole
 chapter, and verses cited by a question ("Verse 8…") appear inline.
 
+**Verse notes.** Every verse card has an "Add a note…" field under it. Notes are stored in
+`ChapterProgress.verseNotes` (keyed by verse, so they survive regrouping) and copied into
+`ReflectionEntry.verseNotes`. While reflecting they appear in a **Notes** section above the
+highlights, together with checkpoint notes, and the Journal entry lists them under "Your notes".
+
+**Bookmarks.** The Bookmarks tab lists books, then the chapters with saved verses (opening one
+lists its verses, with "Read chapter" to reread it), like Chapters
+(`Bookmarks` unions journal highlights with the live marks on today's chapter). Saved verses also
+show a bookmark icon in the Chapters reader, in both single-card and all-verses modes.
+
+**Quoting into an answer.** A tapped verse or note goes on its own line at the cursor in the answer
+box (`AnswerInsertion`; the cursor comes from `TextEditor`'s selection on iOS 18+, older systems append
+at the end), and anything after the cursor moves to the next line.
+
+**Weekly recap.** The first time the app opens on a Saturday, the last day of the Sunday-to-Saturday
+week, `WeeklyRecapView` shows the week's days read, chapters, streak, saved verses, most common mood,
+top takeaways and one verse the reader saved. It ends on a reason to read today ("Read Philippians 3
+today to make it 5 of 7 days"). It is skipped while a check-in is being resumed, shown at most once a
+day (`scriptori.weeklyRecapShown.<userID>`), and can be reopened from Profile → This week.
+
 **Editing reflections.** Entries can be edited from the Journal, or from the Today tab while it's still
 the same day. Edits set `updatedAt` and re-sync; they never change the streak or plan. When local and
 remote copies differ, the most recently modified one wins.
@@ -139,10 +159,19 @@ The purchase carries that token, so every device on the Apple ID reaches the sam
 backend. If someone signs out and signs in with a different account on the same Apple ID, that account
 sees `SubscriptionLockedView` straight after sign-in (before onboarding, the paywall or the app) and
 can only sign out. Sign-up is closed the same way: tapping Create account first checks
-`AppModel.subscriptionBlocksNewAccounts()`, and while a locked subscription is active it shows that
-screen (with Log In / Back) without creating anything. Apple and Google only reveal that an account is
-new after Firebase has created it, so on either button a brand-new account is deleted again on the
-spot (`AuthError.newAccountBlocked`) and the same screen is shown. Two exceptions are open to whichever account
+`AppModel.subscriptionBlocksNewAccounts()` and creates nothing while a locked plan exists. If its
+owner is still renewing, it shows that screen (with Log In / Back). If they have cancelled, the plan
+only has paid time left, so it opens a waiting screen straight away (`PaywallView(blockedUntil:)`):
+the headline says the Apple ID already has Scriptori on another account and until when, the benefits
+stay, and the only actions are "Log in to that account" and "Remind me when it ends" (a one-off
+local notification, `scriptori.plan.available`, a timer set for 10 seconds after the plan's real end,
+because calendar triggers only fire at the start of a minute; presented even while the app is open). No prices, trial or purchase button. A second account that logs in
+while the plan is cancelled gets the same screen (the red banner paywall is gone): its first button
+has Sign Out at the top left and an X at the top right, both of which sign out to the start of
+the sign-in screen, and the reminder says the reader can subscribe rather than
+create an account, and when the plan ends the screen turns into the regular paywall by itself. Apple and Google only
+reveal that an account is new after Firebase has created it, so on either button a brand-new account
+is deleted again on the spot (`AuthError.newAccountBlocked`) and the same screen is shown. Two exceptions are open to whichever account
 is signed in: purchases with no token
 (offer codes redeemed in the App Store, Family Sharing), and purchases by an account that was deleted
 on this device (`scriptori.releasedSubscriptionPurchasers`), so a subscription that is still billing
@@ -185,8 +214,27 @@ users/{uid}                         UserProfile
   reflectionDraft { ...ReflectionEntry }                         // an unfinished check-in for that chapter; removed once it is submitted
 users/{uid}/reflections/{uuid}      ReflectionEntry
   chapterID, chapterReference, day, createdAt, updatedAt, mood, takeaways[], highlights[],
-  answers[{questionID, prompt, choice, text}]
+  answers[{questionID, prompt, choice, text}],
+  modifiedAt                                                     // server timestamp of the last write; see "Keeping Firestore reads and writes down"
 ```
+
+**Keeping Firestore reads and writes down.** Firestore bills a read per document a query returns and a write
+per write call, so the sync is built around not repeating either:
+
+- *Journal reads.* Each entry is stamped with `modifiedAt` by the server (`FieldValue.serverTimestamp()`),
+  not the device's clock, so an entry written offline hours ago still lands after every other device's
+  cursor. A device keeps the latest `modifiedAt` it holds (`ReflectionEntry.syncCursor(of:)`) and both its
+  launch fetch and its listener ask only for entries after it. Entries are never deleted one at a time, so
+  nothing is missed. Entries from before the field existed have none: a device with no cursor makes one
+  full fetch, which also stamps those entries (`FirestoreSync.stampUnstamped`). An older build that rewrites
+  an entry drops the field, hiding it from cursor queries until a device with no cursor runs a full fetch.
+- *No fetch on returning to the app.* The listeners stay attached and catch up on their own.
+- *One read of `users/{uid}`* at launch gives the profile and the reading position (`fetchAccount`); a
+  change from another device (`accountUpdates`) carries both too.
+- *Writes.* The reading position and an unfinished check-in are sent at most every 30 seconds
+  (`PushThrottle`) and at once when the app goes to the background. The local copy is saved on every
+  change. Finishing a chapter sends the profile, position, draft removal and set-aside chapters as one
+  write (`AccountChanges`), and launch only sends the profile when it differs from the account's copy.
 
 Suggested security rules: `allow read, write: if request.auth.uid == uid;` on both paths. Once
 Cloud Functions write `subscription`, add a rule that rejects client writes touching that field.
@@ -202,7 +250,8 @@ Completion validation can move to a Cloud Function later if streak tampering bec
    The paywall and sign-in screens also show debug-only skip/guest buttons.
    `-day-offset N` moves the app's calendar day N days ahead (negative goes back) to test the next
    chapter, streaks and Streak Repair without changing the Mac's clock; it's listed, unticked, under
-   *Edit Scheme → Run → Arguments*. Subscriptions and sync timestamps stay on the real clock.
+   *Edit Scheme → Run → Arguments*. A run from Xcode without it uses the real date; only a launch
+   from the home screen remembers the last offset. Subscriptions and sync timestamps stay on the real clock.
 4. Run logic tests with `cd ScriptoriKit && swift test`, or the ScriptoriKit scheme in Xcode.
 
 ### Enabling Firebase (Google + email sign-in, cloud sync)
