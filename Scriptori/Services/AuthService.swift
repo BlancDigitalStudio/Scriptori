@@ -41,7 +41,7 @@ enum AuthError: LocalizedError {
     var errorDescription: String? {
         switch self {
         case .invalidLogin: "Incorrect email or password."
-        case .emailInUse: "An account with this email already exists. Try logging in instead."
+        case .emailInUse: "This email already has an account. Log in with its password, or confirm the link we sent when you signed up."
         case .invalidEmail: "That email address doesn't look right."
         case .weakPassword: "Choose a stronger password (at least 8 characters)."
         case .tooManyAttempts: "Too many attempts. Please wait a moment and try again."
@@ -66,6 +66,13 @@ enum AuthError: LocalizedError {
 @MainActor
 final class AuthService {
     private(set) var session: AuthSession?
+    /// An email/password account whose address hasn't been confirmed yet. The app waits on the
+    /// verification screen until this clears, and loads nothing for the account before then.
+    private(set) var isAwaitingEmailVerification = false
+    /// When a confirmation email was last requested, at sign-up or by Resend. Firebase refuses
+    /// requests that come too close together, so Resend waits `resendInterval` after it.
+    private(set) var verificationEmailRequestedAt: Date?
+    static let resendInterval: TimeInterval = 60
     private var currentNonce: String?
     /// Last sign-in or re-authentication in this session.
     private var lastAuthenticatedAt: Date?
@@ -90,6 +97,9 @@ final class AuthService {
                 return nil
             }
             session = AuthSession(user: user, provider: stored.provider)
+            isAwaitingEmailVerification = stored.provider == .email && !user.isEmailVerified
+            // The cached flag can be stale (confirmed on another device), so ask Firebase once.
+            if isAwaitingEmailVerification { _ = try? await refreshEmailVerification() }
             return session
         }
         #endif
@@ -181,7 +191,16 @@ final class AuthService {
                 let result = createAccount
                     ? try await Auth.auth().createUser(withEmail: email, password: password)
                     : try await Auth.auth().signIn(withEmail: email, password: password)
-                return persist(AuthSession(user: result.user, provider: .email))
+                let session = persist(AuthSession(user: result.user, provider: .email), awaitingVerification: !result.user.isEmailVerified)
+                if createAccount, !result.user.isEmailVerified {
+                    verificationEmailRequestedAt = .now
+                    // The account already exists, so a failed send isn't a failed sign-up: the
+                    // verification screen offers Resend, and reports that error if it happens again.
+                    try? await result.user.sendEmailVerification()
+                }
+                return session
+            } catch let error as NSError where createAccount && error.domain == AuthErrorDomain && error.code == AuthErrorCode.emailAlreadyInUse.rawValue {
+                return try await resumeExistingSignUp(email: email, password: password)
             } catch {
                 throw Self.friendlyEmailError(error, creatingAccount: createAccount)
             }
@@ -189,6 +208,64 @@ final class AuthService {
         #endif
         #if DEBUG
         return persist(AuthSession(userID: "dev-\(email.lowercased())", provider: .email, email: email))
+        #else
+        throw AuthError.backendNotConfigured
+        #endif
+    }
+
+    /// `createUser` refused because the address already has an account. If the password matches
+    /// an account that isn't confirmed yet, it's the reader's own sign-up: they go to the verify
+    /// screen, and the link they were already sent still works. Anything else gets the
+    /// "already has an account" message.
+    private func resumeExistingSignUp(email: String, password: String) async throws -> AuthSession {
+        #if canImport(FirebaseAuth)
+        if let result = try? await Auth.auth().signIn(withEmail: email, password: password) {
+            if !result.user.isEmailVerified {
+                return persist(AuthSession(user: result.user, provider: .email), awaitingVerification: true)
+            }
+            // Already confirmed, so this sign-up isn't needed: the reader is signed out again.
+            try? Auth.auth().signOut()
+        }
+        #endif
+        throw AuthError.emailInUse
+    }
+
+    /// Whole seconds until Resend is allowed again; `0` once it is.
+    func secondsUntilResendAllowed(at date: Date = .now) -> Int {
+        guard let requested = verificationEmailRequestedAt else { return 0 }
+        let remaining = requested.addingTimeInterval(Self.resendInterval).timeIntervalSince(date)
+        return max(0, Int(remaining.rounded(.up)))
+    }
+
+    /// Asks Firebase whether the signed-in address has been confirmed, following the link in the
+    /// email. Returns `true` once it has, and clears `isAwaitingEmailVerification`. Offline, the
+    /// call throws and the last known state stands.
+    @discardableResult
+    func refreshEmailVerification() async throws -> Bool {
+        #if canImport(FirebaseAuth)
+        guard Self.isFirebaseConfigured, let user = Auth.auth().currentUser else {
+            isAwaitingEmailVerification = false
+            return true
+        }
+        try await user.reload()
+        isAwaitingEmailVerification = !user.isEmailVerified
+        return user.isEmailVerified
+        #else
+        isAwaitingEmailVerification = false
+        return true
+        #endif
+    }
+
+    /// Sends the confirmation email again to the address the account was created with.
+    func sendEmailVerification() async throws {
+        #if canImport(FirebaseAuth)
+        guard Self.isFirebaseConfigured, let user = Auth.auth().currentUser else { throw AuthError.notSignedIn }
+        verificationEmailRequestedAt = .now
+        do {
+            try await user.sendEmailVerification()
+        } catch {
+            throw Self.friendlyEmailError(error, creatingAccount: false)
+        }
         #else
         throw AuthError.backendNotConfigured
         #endif
@@ -336,8 +413,9 @@ final class AuthService {
     }
     #endif
 
-    private func persist(_ session: AuthSession) -> AuthSession {
+    private func persist(_ session: AuthSession, awaitingVerification: Bool = false) -> AuthSession {
         self.session = session
+        isAwaitingEmailVerification = awaitingVerification
         lastAuthenticatedAt = .now
         if let data = try? JSONEncoder().encode(session) {
             UserDefaults.standard.set(data, forKey: defaultsKey)
@@ -351,6 +429,8 @@ final class AuthService {
 
     private func clear() {
         session = nil
+        isAwaitingEmailVerification = false
+        verificationEmailRequestedAt = nil
         UserDefaults.standard.removeObject(forKey: defaultsKey)
     }
 

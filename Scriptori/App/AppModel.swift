@@ -13,7 +13,7 @@ struct TodayContext {
 @MainActor
 final class AppModel {
     enum Phase: Equatable {
-        case launching, signIn, onboarding, subscriptionLocked, paywall, main
+        case launching, signIn, verifyEmail, onboarding, subscriptionLocked, paywall, main
     }
 
     let auth = AuthService()
@@ -116,7 +116,10 @@ final class AppModel {
 
     var phase: Phase {
         if isLaunching { return .launching }
-        guard auth.session != nil, let profile else { return .signIn }
+        guard auth.session != nil else { return .signIn }
+        // An email account that hasn't confirmed its address gets nothing else until it does.
+        if auth.isAwaitingEmailVerification { return .verifyEmail }
+        guard let profile else { return .signIn }
         // A subscription locked to another account can't be used here, so a brand-new account
         // goes straight to that screen instead of answering onboarding it will never finish.
         // Only while it's still renewing: a cancelled plan is on its way out, so the reader
@@ -227,11 +230,13 @@ final class AppModel {
             _ = auth.signInAsGuest()
         }        #endif
 
-        if let session = await auth.restoreSession() {
+        if let session = await auth.restoreSession(), !auth.isAwaitingEmailVerification {
             await loadProfile(for: session)
         }    }
 
     func handleBecameActive() async {
+        // Someone who confirmed the address in the mail app comes back here: continue at once.
+        if auth.isAwaitingEmailVerification { _ = try? await confirmEmailVerified() }
         audio.resumeIfNeeded()
         await subscriptions.refreshEntitlements()
         guard let profile else { return }
@@ -362,7 +367,18 @@ final class AppModel {
         // Which account owns the subscription is decided as soon as the profile loads; make
         // sure that isn't judged on a subscription that has since expired.
         await subscriptions.refreshEntitlements()
+        // An unconfirmed email account waits on the verification screen; its profile loads once
+        // the address is confirmed (see `confirmEmailVerified`).
+        guard !auth.isAwaitingEmailVerification else { return }
         await loadProfile(for: session)
+    }
+
+    /// Checks with Firebase whether the address has been confirmed. Once it has, the account
+    /// loads and the reader carries on. Returns `false` while it's still waiting.
+    func confirmEmailVerified() async throws -> Bool {
+        guard try await auth.refreshEmailVerification(), let session = auth.session else { return false }
+        await loadProfile(for: session)
+        return true
     }
 
     func signOut() {

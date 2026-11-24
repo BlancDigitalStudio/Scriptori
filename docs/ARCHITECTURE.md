@@ -62,6 +62,9 @@ Data flow for completing a day:
 ## 3. Core rules
 
 **Sign-in first.** Anyone signed out (first launch or after signing out) sees Create account / Log in.
+An email/password account must confirm its address first: Firebase emails a link (`sendEmailVerification`),
+and until `isEmailVerified` is true the app shows `VerifyEmailView` and loads nothing for the account.
+Apple and Google accounts arrive already verified by the provider.
 Onboarding follows the account, not the device: a profile with no `onboarding` answers and no
 `plan.bookID` goes through it right after sign-in, and an account that already onboarded goes straight
 to the app on any device.

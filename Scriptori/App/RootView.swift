@@ -11,6 +11,8 @@ struct RootView: View {
                 LaunchView()
             case .signIn:
                 SignInView()
+            case .verifyEmail:
+                VerifyEmailView()
             case .onboarding:
                 OnboardingView()
             case .subscriptionLocked:
