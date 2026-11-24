@@ -8,6 +8,11 @@ struct PaywallView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
     let isDismissible: Bool
+    /// Set when shown before sign-up: another account's cancelled plan on this Apple ID ends
+    /// then, so no account is created and nothing can be bought until it does.
+    var blockedUntil: Date?
+    /// Closes this screen and opens Log in, for someone who already has the other account.
+    var onLogIn: () -> Void = {}
 
     @State private var plan: Plan = .annual
     @State private var isPurchasing = false
@@ -15,6 +20,9 @@ struct PaywallView: View {
     /// The reason the plans couldn't be loaded. Kept while a retry is running, so the bottom bar
     /// doesn't flip back to a disabled purchase button between attempts.
     @State private var loadFailureMessage: String?
+    @State private var isSchedulingReminder = false
+    @State private var reminderSet = false
+    @State private var reminderNote: String?
 
     private let palette = Palette.dusk
     private let termsURL = URL(string: "https://scriptori.app/terms")!
@@ -26,13 +34,136 @@ struct PaywallView: View {
     /// No plan is available to buy because loading them failed; the only useful action is retrying.
     private var showsLoadFailure: Bool { loadFailureMessage != nil && subscriptions.products.isEmpty }
 
+    /// Before sign-up (`blockedUntil`) or after signing in to an account that doesn't own the
+    /// plan, a cancelled plan from another account still has paid time. Nothing is for sale
+    /// until it ends, so the page waits instead of offering a purchase; once it ends, this
+    /// switches to the regular paywall by itself.
+    private var waitingUntil: Date? { blockedUntil ?? model.otherAccountPlanEndsAt }
+
     var body: some View {
+        if let waitingUntil {
+            blockedAccount(until: waitingUntil)
+        } else {
+            offer
+        }
+    }
+
+    /// Nothing is for sale: the Apple ID's plan belongs to another account until `endsAt`.
+    private func blockedAccount(until endsAt: Date) -> some View {
+        let when = Self.shownEnd(of: endsAt).formatted(date: .abbreviated, time: .shortened)
+        let hasAccount = blockedUntil == nil
+        return ZStack {
+            PaletteBackground(palette: palette)
+            ScrollView {
+                VStack(spacing: 28) {
+                    VStack(spacing: 12) {
+                        Image(systemName: "lock.fill")
+                            .font(.system(size: 40))
+                            .foregroundStyle(palette.accent)
+                        Text("This Apple ID already has Scriptori, on another account")
+                            .font(Typography.display(32))
+                            .multilineTextAlignment(.center)
+                        Text("Until \(when). A subscription stays with the account that started it.\(hasAccount ? " You can subscribe with this account after that." : "")")
+                            .multilineTextAlignment(.center)
+                            .foregroundStyle(.white.opacity(0.75))
+                    }
+                    benefits(centered: true)
+                }
+                .padding(.horizontal, 24)
+                .padding(.top, 72)
+                .padding(.bottom, 24)
+            }
+            .scrollIndicators(.hidden)
+            .safeAreaInset(edge: .bottom) { blockedBar(until: endsAt, when: when, hasAccount: hasAccount) }
+
+            VStack {
+                HStack {
+                    if hasAccount {
+                        Button("Sign Out") { model.signOut() }
+                            .font(.subheadline.weight(.semibold))
+                            .padding(.horizontal, 14)
+                            .frame(height: 32)
+                            .background(.ultraThinMaterial, in: .capsule)
+                    }
+                    Spacer()
+                    Button {
+                        // A sheet just closes. The gate after sign-in has nothing under it, so
+                        // closing signs out, back to the start of the sign-in screen.
+                        if isDismissible { dismiss() } else { model.signOut() }
+                    } label: {
+                        Image(systemName: "xmark")
+                            .font(.subheadline.weight(.bold))
+                            .frame(width: 32, height: 32)
+                            .background(.ultraThinMaterial, in: .circle)
+                    }
+                    .accessibilityLabel("Close")
+                }
+                Spacer()
+            }
+            .padding(.horizontal, 24)
+            .padding(.top, 16)
+        }
+        .foregroundStyle(.white)
+        .task {
+            guard await model.notifications.planAvailableReminderIsScheduled() else { return }
+            reminderSet = true
+            reminderNote = "We'll remind you on \(when)."
+        }
+    }
+
+    private func blockedBar(until endsAt: Date, when: String, hasAccount: Bool) -> some View {
+        VStack(spacing: 10) {
+            if !hasAccount {
+                Button("Log in to that account", action: onLogIn)
+                    .buttonStyle(PrimaryButtonStyle())
+            }
+            Button {
+                Task { await remind(at: endsAt, when: when, hasAccount: hasAccount) }
+            } label: {
+                if isSchedulingReminder {
+                    ProgressView().tint(hasAccount ? .black : .white)
+                } else {
+                    Text(reminderSet ? "Reminder set" : "Remind me when it ends")
+                }
+            }
+            .buttonStyle(PrimaryButtonStyle(tint: hasAccount ? .white : .white.opacity(0.15), foreground: hasAccount ? .black : .white))
+            .disabled(isSchedulingReminder || reminderSet)
+            if let reminderNote {
+                Text(reminderNote)
+                    .font(.footnote.weight(.semibold))
+                    .multilineTextAlignment(.center)
+            }
+            HStack(spacing: 18) {
+                Link("Terms", destination: termsURL)
+                Link("Privacy", destination: privacyURL)
+            }
+            .font(.caption.weight(.medium))
+            .foregroundStyle(.white.opacity(0.8))
+        }
+        .padding(.horizontal, 24)
+        .padding(.top, 12)
+        .padding(.bottom, 8)
+        .background(.ultraThinMaterial)
+    }
+
+    private func remind(at date: Date, when: String, hasAccount: Bool) async {
+        isSchedulingReminder = true
+        defer { isSchedulingReminder = false }
+        if await model.notifications.schedulePlanAvailableReminder(endingAt: date, hasAccount: hasAccount) {
+            reminderSet = true
+            reminderNote = "We'll remind you on \(when)."
+        } else {
+            reminderNote = "Turn on notifications for Scriptori in Settings to get the reminder."
+        }
+    }
+
+    private var offer: some View {
         ZStack {
             PaletteBackground(palette: palette)
             ScrollView {
                 VStack(spacing: 28) {
                     hero
-                    benefits
+                    benefits()
                     if !showsLoadFailure {
                         planToggle
                         planDetail
@@ -126,23 +257,25 @@ struct PaywallView: View {
         }
     }
 
-    private var benefits: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            benefit("rectangle.stack", "A new chapter every day, one swipe at a time")
-            benefit("text.bubble", "Guided reflections & a private journal")
-            benefit("flame", "Streaks with a 24-hour Streak Repair")
-            benefit("cloud.rain", "Ambient rain, waves & wind, plus read-aloud")
-            benefit("square.and.arrow.up", "Beautiful shareable verse cards")
+    private func benefits(centered: Bool = false) -> some View {
+        VStack(alignment: centered ? .center : .leading, spacing: 14) {
+            benefit("rectangle.stack", "A new chapter every day, one swipe at a time", centered: centered)
+            benefit("text.bubble", "Guided reflections & a private journal", centered: centered)
+            benefit("flame", "Streaks with a 24-hour Streak Repair", centered: centered)
+            benefit("cloud.rain", "Ambient rain, waves & wind, plus read-aloud", centered: centered)
+            benefit("square.and.arrow.up", "Beautiful shareable verse cards", centered: centered)
         }
-        .frame(maxWidth: .infinity, alignment: .leading)
+        .frame(maxWidth: .infinity, alignment: centered ? .center : .leading)
     }
 
-    private func benefit(_ symbol: String, _ text: String) -> some View {
+    private func benefit(_ symbol: String, _ text: String, centered: Bool) -> some View {
         HStack(spacing: 14) {
             Image(systemName: symbol)
                 .frame(width: 28)
                 .foregroundStyle(palette.accent)
-            Text(text).font(.subheadline)
+            Text(text)
+                .font(.subheadline)
+                .multilineTextAlignment(centered ? .center : .leading)
         }
     }
 
@@ -264,23 +397,11 @@ struct PaywallView: View {
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
             }
-            if let endsAt = model.otherAccountPlanEndsAt {
-                // The Apple ID still has paid time from another Scriptori account. Buying now
-                // would only re-enable that plan for them, so this opens up when it runs out.
-                Text("A plan from another Scriptori account on your Apple ID ends \(Self.shownEnd(of: endsAt).formatted(date: .abbreviated, time: .shortened)). You can subscribe using this account after that.")
-                    .font(.footnote.weight(.semibold))
-                    .multilineTextAlignment(.center)
-                    .foregroundStyle(.black)
-                    .padding(.horizontal, 14)
-                    .padding(.vertical, 12)
-                    .frame(maxWidth: .infinity)
-                    .background(Color(red: 1, green: 0.42, blue: 0.42), in: .rect(cornerRadius: 14))
-            } else if showsLoadFailure, let message = loadFailureMessage {
+            if showsLoadFailure, let message = loadFailureMessage {
                 // No plans loaded, so there's nothing to buy: offer a full-size retry instead of
                 // a purchase button that can't be tapped.
                 loadFailureBar(message)
             } else {
-                // Not offered while the banner is up: there's nothing to buy until that plan ends.
                 Button {
                     Task { await purchase() }
                 } label: {

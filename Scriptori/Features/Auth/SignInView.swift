@@ -26,6 +26,9 @@ struct SignInView: View {
     @State private var errorText: String?
     /// The Apple ID's subscription belongs to an existing account, so sign-up is closed.
     @State private var isSignUpLocked = false
+    /// When the other account cancelled, the paywall (with its banner) is shown instead, until
+    /// the plan ends on this date.
+    @State private var blockedPlanEnd: Date?
     /// Cleared with the app's data, so only a first install (or a reinstall) sees the welcome.
     @AppStorage("scriptori.hasSeenWelcome") private var hasSeenWelcome = false
 
@@ -61,6 +64,12 @@ struct SignInView: View {
         .animation(.easeInOut(duration: 0.3), value: isSignUpLocked)
         .sheet(isPresented: $showEmail) {
             EmailSignInSheet(isCreating: mode == .create)
+        }
+        .fullScreenCover(isPresented: Binding(get: { blockedPlanEnd != nil }, set: { if !$0 { blockedPlanEnd = nil } })) {
+            PaywallView(isDismissible: true, blockedUntil: blockedPlanEnd, onLogIn: {
+                show(.logIn)
+                blockedPlanEnd = nil
+            })
         }
     }
 
@@ -194,10 +203,20 @@ struct SignInView: View {
         Task {
             defer { isWorking = false }
             if await model.subscriptionBlocksNewAccounts() {
-                isSignUpLocked = true
+                showSignUpBlocked()
             } else {
                 show(.create)
             }
+        }
+    }
+
+    /// A cancelled plan still has paid time, so the reader sees the paywall and when it opens up;
+    /// a renewing one gets the screen pointing back to the account that holds it.
+    private func showSignUpBlocked() {
+        if let endsAt = model.blockingPlanEndsAt {
+            blockedPlanEnd = endsAt
+        } else {
+            isSignUpLocked = true
         }
     }
 
@@ -212,7 +231,7 @@ struct SignInView: View {
                 return
             } catch AuthError.newAccountBlocked {
                 // "Log in" with Apple or Google would have made a new account; show why it didn't.
-                isSignUpLocked = true
+                showSignUpBlocked()
             } catch {
                 errorText = error.localizedDescription
             }
