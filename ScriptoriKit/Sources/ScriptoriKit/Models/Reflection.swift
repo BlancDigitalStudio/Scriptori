@@ -64,9 +64,17 @@ public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
     public var answers: [ReflectionAnswer]
     /// Verses the reader marked while reading.
     public var highlights: [Int]
+    /// Notes the reader wrote under verse cards, keyed by the verse each was written on.
+    public var verseNotes: [Int: String]
     public var syncState: SyncState
     /// Last edit after the entry was first saved; `nil` if never edited.
     public var updatedAt: Date?
+    /// When the account's server last recorded a write of this entry, on the server's clock
+    /// (not this device's, so a device with a wrong clock can't hide an edit from the others).
+    /// `nil` until the entry has been read back from the account. Not about the content:
+    /// `lastModified` decides which copy is newer; this only says how much of the journal a
+    /// device has already seen. See `syncCursor(of:)`.
+    public var modifiedAt: Date?
 
     public init(
         id: UUID = UUID(),
@@ -77,9 +85,12 @@ public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
         takeaways: [String] = [],
         answers: [ReflectionAnswer]? = nil,
         highlights: [Int] = [],
+        verseNotes: [Int: String] = [:],
         syncState: SyncState = .pending,
-        updatedAt: Date? = nil
+        updatedAt: Date? = nil,
+        modifiedAt: Date? = nil
     ) {
+        self.verseNotes = verseNotes
         self.id = id
         self.chapterID = chapter.id
         self.chapterReference = chapter.reference
@@ -93,6 +104,7 @@ public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
         self.highlights = highlights
         self.syncState = syncState
         self.updatedAt = updatedAt
+        self.modifiedAt = modifiedAt
     }
 
     public init(from decoder: Decoder) throws {
@@ -106,8 +118,10 @@ public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
         takeaways = try container.decodeIfPresent([String].self, forKey: .takeaways) ?? []
         answers = try container.decodeIfPresent([ReflectionAnswer].self, forKey: .answers) ?? []
         highlights = try container.decodeIfPresent([Int].self, forKey: .highlights) ?? []
+        verseNotes = try container.decodeIfPresent([Int: String].self, forKey: .verseNotes) ?? [:]
         syncState = try container.decodeIfPresent(SyncState.self, forKey: .syncState) ?? .pending
         updatedAt = try container.decodeIfPresent(Date.self, forKey: .updatedAt)
+        modifiedAt = try container.decodeIfPresent(Date.self, forKey: .modifiedAt)
     }
 
     /// An unfinished check-in picked up on a later day: the reader's picks and answers, dated
@@ -130,14 +144,30 @@ public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
     }
 
     /// Merges two copies of the same journal, keeping the most recently edited version
-    /// of each entry. Newest entries first.
+    /// of each entry. Newest entries first. A tie goes to the first copy seen, the remote
+    /// one: it is the same entry, and it is the one that carries `modifiedAt`. Whichever copy
+    /// wins, the latest `modifiedAt` of the two is kept, so what this device has seen only
+    /// moves forward.
     public static func merge(_ local: [ReflectionEntry], _ remote: [ReflectionEntry]) -> [ReflectionEntry] {
         var byID: [UUID: ReflectionEntry] = [:]
         for entry in remote + local {
-            if let existing = byID[entry.id], existing.lastModified >= entry.lastModified { continue }
-            byID[entry.id] = entry
+            guard let existing = byID[entry.id] else {
+                byID[entry.id] = entry
+                continue
+            }
+            var winner = entry.isNewer(than: existing) ? entry : existing
+            winner.modifiedAt = [existing.modifiedAt, entry.modifiedAt].compactMap { $0 }.max()
+            byID[entry.id] = winner
         }
         return byID.values.sorted { $0.createdAt > $1.createdAt }
+    }
+
+    /// How far into the account's journal this device has read: the latest `modifiedAt` among
+    /// `entries`, or `nil` when none has one (a journal from before the field existed, or a
+    /// new device), which means everything must be fetched. Journal entries are never
+    /// deleted one at a time, so "changed since this" is all there is to find.
+    public static func syncCursor(of entries: [ReflectionEntry]) -> Date? {
+        entries.compactMap(\.modifiedAt).max()
     }
 
     /// A reflection "passes" once the user has checked in their mood and engaged

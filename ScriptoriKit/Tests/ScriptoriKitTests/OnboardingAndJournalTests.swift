@@ -96,6 +96,74 @@ struct JournalTests {
         #expect(merged.map(\.id) == [newer.id, older.id])
     }
 
+    @Test func mergeCarriesTheLatestModifiedAtWhicheverCopyWins() {
+        let seen = Date(timeIntervalSince1970: 5_000)
+        let original = ReflectionEntry(chapter: chapter, day: day, createdAt: Date(timeIntervalSince1970: 1_000), mood: .weary)
+        // The account's copy of the same entry: same content, now stamped by the server.
+        var stamped = original
+        stamped.modifiedAt = seen
+        stamped.syncState = .synced
+
+        // Same entry both ways round: the stamp is kept.
+        #expect(ReflectionEntry.merge([original], [stamped]).first?.modifiedAt == seen)
+        #expect(ReflectionEntry.merge([stamped], [original]).first?.modifiedAt == seen)
+
+        // A newer local edit wins the content but must not lose what this device has seen.
+        var edited = original
+        edited.mood = .hopeful
+        edited.updatedAt = Date(timeIntervalSince1970: 9_000)
+        edited.syncState = .pending
+        let merged = ReflectionEntry.merge([edited], [stamped]).first
+        #expect(merged?.mood == .hopeful)
+        #expect(merged?.syncState == .pending)
+        #expect(merged?.modifiedAt == seen)
+
+        // An older stamp never replaces a later one.
+        var older = stamped
+        older.modifiedAt = Date(timeIntervalSince1970: 3_000)
+        #expect(ReflectionEntry.merge([stamped], [older]).first?.modifiedAt == seen)
+    }
+
+    @Test func mergeTreatsACloudRoundTripAsTheSameCopy() {
+        // The account keeps times to the microsecond, so its copy of an unedited entry can be a
+        // hair older than the one that was sent. It must not displace the local one, nor the
+        // other way round, and the pair must still be one entry.
+        var local = ReflectionEntry(chapter: chapter, day: day, createdAt: Date(timeIntervalSince1970: 1_000), mood: .weary)
+        local.updatedAt = Date(timeIntervalSince1970: 2_000.0000004)
+        var remote = local
+        remote.updatedAt = Date(timeIntervalSince1970: 2_000)
+        remote.modifiedAt = Date(timeIntervalSince1970: 3_000)
+        remote.syncState = .synced
+
+        let merged = ReflectionEntry.merge([local], [remote])
+        #expect(merged.count == 1)
+        #expect(merged.first?.syncState == .synced)
+        #expect(merged.first?.modifiedAt == remote.modifiedAt)
+    }
+
+    @Test func syncCursorIsTheLatestModifiedAtOnTheDevice() {
+        func entry(_ modifiedAt: TimeInterval?) -> ReflectionEntry {
+            ReflectionEntry(chapter: chapter, day: day, modifiedAt: modifiedAt.map(Date.init(timeIntervalSince1970:)))
+        }
+        #expect(ReflectionEntry.syncCursor(of: []) == nil)
+        // Entries from before the field existed, or not read back yet: fetch everything.
+        #expect(ReflectionEntry.syncCursor(of: [entry(nil), entry(nil)]) == nil)
+        #expect(ReflectionEntry.syncCursor(of: [entry(10), entry(nil), entry(30), entry(20)]) == Date(timeIntervalSince1970: 30))
+    }
+
+    @Test func entriesFromBeforeModifiedAtStillDecodeAndRoundTripIt() throws {
+        let entry = ReflectionEntry(chapter: chapter, day: day, mood: .grateful)
+        var json = try JSONSerialization.jsonObject(with: JSONEncoder().encode(entry)) as! [String: Any]
+        json.removeValue(forKey: "modifiedAt")
+        let legacy = try JSONDecoder().decode(ReflectionEntry.self, from: JSONSerialization.data(withJSONObject: json))
+        #expect(legacy.modifiedAt == nil)
+
+        var stamped = entry
+        stamped.modifiedAt = Date(timeIntervalSince1970: 4_000)
+        let decoded = try JSONDecoder().decode(ReflectionEntry.self, from: JSONEncoder().encode(stamped))
+        #expect(decoded.modifiedAt == stamped.modifiedAt)
+    }
+
     @Test func entriesSavedBeforeEditingStillDecode() throws {
         let entry = ReflectionEntry(chapter: chapter, day: day, mood: .grateful)
         var json = try JSONSerialization.jsonObject(with: JSONEncoder().encode(entry)) as! [String: Any]

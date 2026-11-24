@@ -604,3 +604,40 @@ struct ContentTests {
         #expect(await store.load(UserProfile.self, for: .profile, namespace: "u1") == nil)
     }
 }
+
+@MainActor
+struct NonVerseCardTests {
+    private let day = DayKey(year: 2026, month: 11, day: 21)
+    private let themes = [ChapterTheme(title: "Rootedness", summary: "Stays green.", symbol: "tree")]
+
+    @Test func reopeningLandsOnTheThemesCard() {
+        let chapter = makeChapter(themes: themes)
+        let session = ChapterSession(chapter: chapter, day: day, versesPerCard: 3)
+        session.focus(on: FeedItem.themes.id)
+        #expect(session.progress.hasStarted)
+
+        let reopened = ChapterSession(chapter: chapter, day: day, versesPerCard: 3, restoring: session.progress)
+        #expect(reopened.focusedItemID == FeedItem.themes.id)
+
+        let other = ChapterSession(chapter: chapter, day: day, versesPerCard: 3)
+        other.adopt(session.progress)
+        #expect(other.focusedItemID == FeedItem.themes.id)
+    }
+
+    @Test func goingBackToTheIntroAfterTheReflectionStaysOnTheIntro() {
+        let chapter = makeChapter(themes: themes)
+        let session = ChapterSession(chapter: chapter, day: day, versesPerCard: 3)
+        session.focus(on: FeedItem.reflection.id)
+        session.focus(on: FeedItem.intro.id)
+        let reopened = ChapterSession(chapter: chapter, day: day, versesPerCard: 3, restoring: session.progress)
+        #expect(reopened.focusedItemID == FeedItem.intro.id)
+    }
+
+    @Test func progressSavedBeforeStopsExistedStillOpens() throws {
+        let json = #"{"chapterID":"TST.1","day":"2026-11-21","anchorVerse":0,"furthestVerse":11,"reachedReflection":true}"#
+        let old = try JSONDecoder().decode(ChapterProgress.self, from: Data(json.utf8))
+        #expect(old.stop == nil)
+        let session = ChapterSession(chapter: makeChapter(themes: themes), day: day, versesPerCard: 3, restoring: old)
+        #expect(session.focusedItemID == FeedItem.reflection.id)
+    }
+}

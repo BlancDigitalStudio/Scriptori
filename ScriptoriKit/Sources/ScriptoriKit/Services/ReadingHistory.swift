@@ -151,7 +151,14 @@ extension PlanProgress {
             let next = history.nextPosition(in: bookID, chapterCount: chapterCount)
             let startedAgain = next >= chapterCount && position < chapterCount
                 && (bookChosenAt.map { chosen in history.lastCheckIn(in: bookID).map { chosen > $0 } ?? true } ?? false)
-            if !startedAgain { position = next }
+            // The chapter the plan finished last has no check-in here yet: it was finished on
+            // another device and its journal entry is still on the way. The journal is behind,
+            // so it must not pull the plan back to before that chapter.
+            let journalIsBehind = next < position && lastCompletedChapterID.map { held in
+                ChapterID.parse(held)?.bookID == bookID
+                    && !history.chapters.contains { done in done.chapterID == held && lastCompletedDay.map { done.day >= $0 } ?? true }
+            } ?? false
+            if !startedAgain, !journalIsBehind { position = next }
         }
         for started in history.startedBookIDs where started != bookID {
             guard let chapterCount = count(started) else { continue }

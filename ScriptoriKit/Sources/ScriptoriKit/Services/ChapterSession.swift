@@ -37,8 +37,17 @@ public enum FeedItem: Hashable, Identifiable, Sendable {
 public struct ChapterProgress: Codable, Hashable, Sendable {
     public let chapterID: String
     public let day: DayKey
+    /// A card that isn't a verse card. `anchorVerse` alone can't tell these apart: the intro,
+    /// the themes and the reflection all have none.
+    public enum Stop: String, Codable, Sendable {
+        case intro, themes, checkpoint, reflection
+    }
+
     /// First verse of the card the reader last focused (0 = chapter intro).
     public var anchorVerse: Int
+    /// Which non-verse card the reader is on; `nil` on a verse card, and in progress saved
+    /// before this existed (then the card is worked out from `anchorVerse`).
+    public var stop: Stop?
     public var furthestVerse: Int
     public var reachedReflection: Bool
     public var completedAt: Date?
@@ -46,6 +55,9 @@ public struct ChapterProgress: Codable, Hashable, Sendable {
     public var markedVerses: [Int]
     /// Quick notes jotted on checkpoint cards, keyed by the checkpoint's last verse.
     public var notes: [Int: String]
+    /// Notes written under verse cards, keyed by the card's first verse when it was written.
+    /// Keyed by verse rather than by card, so they stay put when cards are regrouped.
+    public var verseNotes: [Int: String]
     /// When the reader last moved, marked a verse or wrote a note. Decides which copy wins
     /// when two devices hold different progress; `nil` for progress saved before it existed.
     public var updatedAt: Date?
@@ -54,21 +66,25 @@ public struct ChapterProgress: Codable, Hashable, Sendable {
         chapterID: String,
         day: DayKey,
         anchorVerse: Int = 0,
+        stop: Stop? = nil,
         furthestVerse: Int = 0,
         reachedReflection: Bool = false,
         completedAt: Date? = nil,
         markedVerses: [Int] = [],
         notes: [Int: String] = [:],
+        verseNotes: [Int: String] = [:],
         updatedAt: Date? = nil
     ) {
         self.chapterID = chapterID
         self.day = day
         self.anchorVerse = anchorVerse
+        self.stop = stop
         self.furthestVerse = furthestVerse
         self.reachedReflection = reachedReflection
         self.completedAt = completedAt
         self.markedVerses = markedVerses
         self.notes = notes
+        self.verseNotes = verseNotes
         self.updatedAt = updatedAt
     }
 
@@ -78,11 +94,13 @@ public struct ChapterProgress: Codable, Hashable, Sendable {
             chapterID: try container.decode(String.self, forKey: .chapterID),
             day: try container.decode(DayKey.self, forKey: .day),
             anchorVerse: try container.decode(Int.self, forKey: .anchorVerse),
+            stop: try? container.decodeIfPresent(Stop.self, forKey: .stop),
             furthestVerse: try container.decode(Int.self, forKey: .furthestVerse),
             reachedReflection: try container.decode(Bool.self, forKey: .reachedReflection),
             completedAt: try container.decodeIfPresent(Date.self, forKey: .completedAt),
             markedVerses: try container.decodeIfPresent([Int].self, forKey: .markedVerses) ?? [],
             notes: try container.decodeIfPresent([Int: String].self, forKey: .notes) ?? [:],
+            verseNotes: try container.decodeIfPresent([Int: String].self, forKey: .verseNotes) ?? [:],
             updatedAt: try container.decodeIfPresent(Date.self, forKey: .updatedAt)
         )
     }
@@ -91,7 +109,8 @@ public struct ChapterProgress: Codable, Hashable, Sendable {
 
     /// Whether the reader has done anything in the chapter that is worth coming back to.
     public var hasStarted: Bool {
-        anchorVerse > 0 || furthestVerse > 0 || reachedReflection || !markedVerses.isEmpty || !orderedNotes.isEmpty
+        anchorVerse > 0 || stop == .themes || furthestVerse > 0 || reachedReflection || !markedVerses.isEmpty
+            || !orderedNotes.isEmpty || !orderedVerseNotes.isEmpty
     }
 
     /// The same position, marks and notes, dated `day`, so finishing counts for that day.
@@ -100,11 +119,13 @@ public struct ChapterProgress: Codable, Hashable, Sendable {
             chapterID: chapterID,
             day: day,
             anchorVerse: anchorVerse,
+            stop: stop,
             furthestVerse: furthestVerse,
             reachedReflection: reachedReflection,
             completedAt: completedAt,
             markedVerses: markedVerses,
             notes: notes,
+            verseNotes: verseNotes,
             updatedAt: updatedAt
         )
     }
@@ -137,6 +158,14 @@ public struct ChapterProgress: Codable, Hashable, Sendable {
     /// Non-empty checkpoint notes in reading order.
     public var orderedNotes: [(throughVerse: Int, text: String)] {
         notes
+            .filter { !$0.value.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
+            .sorted { $0.key < $1.key }
+            .map { ($0.key, $0.value) }
+    }
+
+    /// Non-empty verse-card notes in reading order, each with the verse it was written on.
+    public var orderedVerseNotes: [(verse: Int, text: String)] {
+        verseNotes
             .filter { !$0.value.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
             .sorted { $0.key < $1.key }
             .map { ($0.key, $0.value) }
@@ -177,9 +206,7 @@ public final class ChapterSession {
         let pages = VersePaginator.pages(for: chapter.verses, versesPerCard: versesPerCard)
         self.pages = pages
         self.items = Self.makeItems(pages, chapter: chapter)
-        self.focusedItemID = progress.reachedReflection && progress.anchorVerse == 0
-            ? FeedItem.reflection.id
-            : Self.itemID(forAnchor: progress.anchorVerse, in: pages)
+        self.focusedItemID = Self.itemID(for: progress, in: items, pages: pages)
     }
 
     public var focusedItem: FeedItem? {
@@ -207,15 +234,22 @@ public final class ChapterSession {
         focusedItemID = itemID
 
         switch item {
-        case .intro, .themes:
+        case .intro:
             progress.anchorVerse = 0
+            progress.stop = .intro
+        case .themes:
+            progress.anchorVerse = 0
+            progress.stop = .themes
         case .verses(let page):
             progress.anchorVerse = page.firstVerse
+            progress.stop = nil
             progress.furthestVerse = max(progress.furthestVerse, page.lastVerse)
         case .checkpoint(let checkpoint):
             progress.anchorVerse = checkpoint.throughVerse
+            progress.stop = .checkpoint
         case .reflection:
             progress.anchorVerse = 0
+            progress.stop = .reflection
             progress.reachedReflection = true
             progress.furthestVerse = max(progress.furthestVerse, chapter.verses.last?.number ?? 0)
         }
@@ -250,9 +284,13 @@ public final class ChapterSession {
     public func adopt(_ remote: ChapterProgress) {
         guard remote.chapterID == chapter.id else { return }
         progress = remote.day == progress.day ? remote : remote.carried(to: progress.day)
-        focusedItemID = progress.reachedReflection && progress.anchorVerse == 0
-            ? FeedItem.reflection.id
-            : Self.itemID(forAnchor: progress.anchorVerse, in: pages)
+        focusedItemID = Self.itemID(for: progress, in: items, pages: pages)
+    }
+
+    /// The reader has just turned to this chapter (picked its book). That counts as their
+    /// latest move even before a swipe, so their other devices follow them here.
+    public func markOpened() {
+        progressChanged()
     }
 
     public func markCompleted(at date: Date = .now) {
@@ -292,6 +330,32 @@ public final class ChapterSession {
         progressChanged()
     }
 
+    /// The verse a card's note is kept under: one already written on a verse of this card (it
+    /// may have been written when cards were grouped differently), else the card's first verse.
+    private func verseNoteKey(for page: VersePage) -> Int {
+        progress.verseNotes.keys.filter { page.firstVerse...page.lastVerse ~= $0 }.min() ?? page.firstVerse
+    }
+
+    /// The note under a verse card, or "" if there's none.
+    public func verseNote(for page: VersePage) -> String {
+        progress.verseNotes[verseNoteKey(for: page)] ?? ""
+    }
+
+    /// Other notes on this card's verses, written when the cards were grouped differently.
+    public func otherVerseNotes(on page: VersePage) -> [(verse: Int, text: String)] {
+        let key = verseNoteKey(for: page)
+        return progress.orderedVerseNotes.filter { $0.verse != key && page.firstVerse...page.lastVerse ~= $0.verse }
+    }
+
+    /// Saves the note under a verse card; blank text removes it.
+    public func setVerseNote(_ text: String, for page: VersePage) {
+        let key = verseNoteKey(for: page)
+        let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard (progress.verseNotes[key] ?? "") != (trimmed.isEmpty ? "" : text) else { return }
+        progress.verseNotes[key] = trimmed.isEmpty ? nil : text
+        progressChanged()
+    }
+
     private func progressChanged() {
         progress.updatedAt = .now
         onProgressChange?(progress)
@@ -316,6 +380,21 @@ public final class ChapterSession {
         }
         items.append(.reflection)
         return items
+    }
+
+    /// The card saved progress puts the reader on. A stop that this chapter doesn't have (no
+    /// themes, or a checkpoint that a different card size moved) falls back to the anchor.
+    private static func itemID(for progress: ChapterProgress, in items: [FeedItem], pages: [VersePage]) -> String {
+        let wanted: String?
+        switch progress.stop {
+        case .intro: wanted = FeedItem.intro.id
+        case .themes: wanted = FeedItem.themes.id
+        case .reflection: wanted = FeedItem.reflection.id
+        case .checkpoint: wanted = "checkpoint-\(progress.anchorVerse)"
+        case nil: wanted = progress.reachedReflection && progress.anchorVerse == 0 ? FeedItem.reflection.id : nil
+        }
+        if let wanted, items.contains(where: { $0.id == wanted }) { return wanted }
+        return itemID(forAnchor: progress.anchorVerse, in: pages)
     }
 
     private static func itemID(forAnchor anchor: Int, in pages: [VersePage]) -> String {

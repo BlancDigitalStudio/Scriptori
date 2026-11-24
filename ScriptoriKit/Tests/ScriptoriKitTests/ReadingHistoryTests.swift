@@ -164,6 +164,22 @@ struct ReadingHistoryTests {
         #expect(plan.bookChosenAt != nil)
     }
 
+    @Test func aChapterFinishedElsewhereIsKeptBeforeItsJournalEntryArrives() {
+        let day = DayKey(year: 2026, month: 11, day: 4)
+        let earlier = (1...3).map { entry("PHP.\($0)", day: "2026-11-0\($0)", hour: 9) }
+        // The other device finished the book; this one has the plan but not yet the entry.
+        var plan = PlanProgress(bookID: "PHP", position: 4, lastCompletedDay: day, lastCompletedChapterID: "PHP.4")
+        plan.reconcile(with: ReadingHistory(entries: earlier), books: books)
+        #expect(plan.position == 4)
+        // Once it arrives, nothing changes.
+        plan.reconcile(with: ReadingHistory(entries: earlier + [entry("PHP.4", day: "2026-11-04", hour: 9)]), books: books)
+        #expect(plan.position == 4)
+        // A plan that is simply ahead of a journal holding its last chapter is still corrected.
+        var ahead = PlanProgress(bookID: "PHP", position: 4, lastCompletedDay: DayKey(year: 2026, month: 11, day: 3), lastCompletedChapterID: "PHP.3")
+        ahead.reconcile(with: ReadingHistory(entries: earlier), books: books)
+        #expect(ahead.position == 3)
+    }
+
     @Test func aBookBegunButNotCheckedInOnIsRemembered() throws {
         var plan = PlanProgress(bookID: "PHP", position: 0)
         let first = plan.markStarted("PHP")
