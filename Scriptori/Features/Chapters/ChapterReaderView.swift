@@ -16,6 +16,8 @@ struct ChapterReaderView: View {
     @State private var focusedID: String?
 
     private var typeface: Typeface { model.profile?.preferences.typeface ?? .serif }
+    /// Verses of this chapter saved with the bookmark, marked the same way as on the Today cards.
+    private var savedVerses: Set<Int> { model.bookmarks.verses(in: chapterID) }
 
     var body: some View {
         let palette = chapter.map { Palette.named($0.palette) } ?? .dawn
@@ -108,7 +110,7 @@ struct ChapterReaderView: View {
             onFocus: { focusedID = $0 }
         ) { item in
             if case .verses(let page) = item {
-                RereadCard(chapter: chapter, page: page, typeface: typeface, palette: palette)
+                RereadCard(chapter: chapter, page: page, typeface: typeface, palette: palette, isSaved: page.verses.contains { savedVerses.contains($0.number) })
             }
         }
         .sensoryFeedback(.impact(flexibility: .soft, intensity: 0.6), trigger: focusedID)
@@ -128,6 +130,7 @@ struct ChapterReaderView: View {
                 }
                 .padding(.bottom, 8)
 
+                let saved = savedVerses
                 ForEach(chapter.verses) { verse in
                     HStack(alignment: .firstTextBaseline, spacing: 10) {
                         Text("\(verse.number)")
@@ -138,6 +141,12 @@ struct ChapterReaderView: View {
                             .font(Typography.verse(20, typeface))
                             .lineSpacing(6)
                             .frame(maxWidth: .infinity, alignment: .leading)
+                        if saved.contains(verse.number) {
+                            Image(systemName: "bookmark.fill")
+                                .font(.footnote)
+                                .foregroundStyle(palette.accent)
+                                .accessibilityLabel("Saved")
+                        }
                     }
                 }
             }
@@ -155,6 +164,7 @@ private struct RereadCard: View {
     let page: VersePage
     let typeface: Typeface
     let palette: Palette
+    var isSaved = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 20) {
@@ -165,11 +175,18 @@ private struct RereadCard: View {
                 palette: palette
             )
             .frame(maxWidth: .infinity, alignment: .leading)
-            Text(chapter.reference(for: page.verses))
-                .font(.footnote.weight(.semibold))
-                .textCase(.uppercase)
-                .tracking(1.5)
-                .foregroundStyle(palette.secondaryForeground)
+            HStack(spacing: 8) {
+                Text(chapter.reference(for: page.verses))
+                if isSaved {
+                    Image(systemName: "bookmark.fill")
+                        .foregroundStyle(palette.accent)
+                        .accessibilityLabel("Saved")
+                }
+            }
+            .font(.footnote.weight(.semibold))
+            .textCase(.uppercase)
+            .tracking(1.5)
+            .foregroundStyle(palette.secondaryForeground)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
         .padding(.horizontal, 28)

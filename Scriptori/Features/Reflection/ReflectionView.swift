@@ -25,6 +25,8 @@ struct ReflectionView: View {
     @State private var result: CompletionResult?
     @State private var showReread = false
     @FocusState private var isEditing: Bool
+    /// A quote or note waiting to be placed at the cursor in an answer's text box.
+    @State private var pendingInsert: PendingInsert?
 
     /// Starts a check-in, picking up an unfinished `draft` for this chapter if there is one.
     /// `resuming` reopens it on the question the reader had reached, instead of the first step.
@@ -41,6 +43,7 @@ struct ReflectionView: View {
             if resuming { startStep = Self.resumeStep(for: entry, in: chapter) }
         }
         entry.highlights = session.progress.markedVerses
+        entry.verseNotes = session.progress.verseNotes
         _entry = State(initialValue: entry)
         _step = State(initialValue: startStep)
     }
@@ -74,6 +77,9 @@ struct ReflectionView: View {
         _entry = State(initialValue: existing)
     }
 
+    /// A new check-in that isn't being submitted or celebrated on this device.
+    private var isLeftBehind: Bool { mode == .new && result == nil && !isSubmitting }
+
     private var questionCount: Int { entry.answers.count }
     private var totalSteps: Int { questionCount + 1 }
     private var isLastStep: Bool { step == totalSteps - 1 }
@@ -97,6 +103,27 @@ struct ReflectionView: View {
         // (quit, or re-run from Xcode) or with the screen behind it (the paywall taking over).
         .onChange(of: entry) {
             if mode == .new, result == nil { model.saveReflectionDraft(entry) }
+        }
+        // The same check-in being filled in on another device: show what was entered there.
+        // Without this the sheet would keep its own older copy and save it over the newer one
+        // when it closes. This device's own saves come back here unchanged and are ignored.
+        .onChange(of: model.reflectionDraft) { _, draft in
+            guard mode == .new, result == nil, !isSubmitting, var incoming = draft, incoming.chapterID == entry.chapterID else { return }
+            incoming.highlights = entry.highlights
+            incoming.verseNotes = entry.verseNotes
+            var current = entry
+            current.updatedAt = incoming.updatedAt
+            if incoming != current { entry = incoming }
+        }
+        // A check-in belongs to the chapter it was opened on. When Today moves on underneath it
+        // (another device switched books or finished this chapter), it closes, instead of
+        // staying open over a chapter it isn't for. Finishing it here is not that: the
+        // celebration is showing by then.
+        .onChange(of: model.today?.chapter.id) { _, chapterID in
+            if isLeftBehind, chapterID != entry.chapterID { dismiss() }
+        }
+        .onChange(of: model.today?.session.progress.isCompleted) { _, isCompleted in
+            if isLeftBehind, isCompleted == true { dismiss() }
         }
         .onAppear {
             // So that quitting with this sheet open reopens it, on the same question, next launch.
@@ -257,8 +284,7 @@ struct ReflectionView: View {
             }
 
             // A text editor rather than a text field, so Return starts a new line.
-            TextEditor(text: $entry.answers[index].text)
-                .focused($isEditing)
+            AnswerEditor(text: $entry.answers[index].text, index: index, pending: $pendingInsert, focus: $isEditing)
                 .scrollContentBackground(.hidden)
                 .frame(minHeight: 96, maxHeight: 220)
                 .overlay(alignment: .topLeading) {
@@ -274,17 +300,51 @@ struct ReflectionView: View {
                 .background(palette.foreground.opacity(0.1), in: .rect(cornerRadius: 18))
                 .tint(palette.accent)
 
+            notesSection
             memoryAids
         }
         .frame(maxWidth: .infinity, alignment: .leading)
     }
 
-    /// What the reader marked and noted while reading, so long chapters are easy to recall.
+    /// Notes written under verse cards, in reading order.
+    private var verseNotes: [(verse: Int, text: String)] {
+        entry.verseNotes
+            .filter { !$0.value.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
+            .sorted { $0.key < $1.key }
+            .map { ($0.key, $0.value) }
+    }
+
+    /// Everything the reader jotted while reading: notes under verse cards and on pause cards.
+    @ViewBuilder
+    private var notesSection: some View {
+        if !verseNotes.isEmpty || !notes.isEmpty {
+            VStack(alignment: .leading, spacing: 10) {
+                Text("Notes").font(.subheadline.weight(.semibold))
+                Text("Tap one to add it to your answer.")
+                    .font(.caption)
+                    .foregroundStyle(palette.secondaryForeground)
+                ScrollView(.horizontal) {
+                    HStack(alignment: .top, spacing: 10) {
+                        ForEach(verseNotes, id: \.verse) { note in
+                            aidCard(label: "Note · v. \(note.verse)", text: note.text, symbol: "text.bubble.fill", lines: 3) { insert(note.text) }
+                        }
+                        ForEach(notes, id: \.throughVerse) { note in
+                            aidCard(label: "Note · to v. \(note.throughVerse)", text: note.text, symbol: "pencil", lines: 3) { insert(note.text) }
+                        }
+                    }
+                }
+                .scrollIndicators(.hidden)
+            }
+            .padding(.top, 4)
+        }
+    }
+
+    /// The verses the reader marked while reading, so long chapters are easy to recall.
     @ViewBuilder
     private var memoryAids: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack {
-                Text(highlightedVerses.isEmpty && notes.isEmpty ? "Need a reminder?" : "Your highlights")
+                Text(highlightedVerses.isEmpty ? "Need a reminder?" : "Your highlights")
                     .font(.subheadline.weight(.semibold))
                 Spacer()
                 Button {
@@ -294,7 +354,7 @@ struct ReflectionView: View {
                         .font(.subheadline.weight(.medium))
                 }
             }
-            if !highlightedVerses.isEmpty || !notes.isEmpty {
+            if !highlightedVerses.isEmpty {
                 Text("Tap one to quote it in your answer.")
                     .font(.caption)
                     .foregroundStyle(palette.secondaryForeground)
@@ -302,9 +362,6 @@ struct ReflectionView: View {
                     HStack(alignment: .top, spacing: 10) {
                         ForEach(highlightedVerses) { verse in
                             aidCard(label: "v. \(verse.number)", text: verse.text, symbol: "bookmark.fill") { insertQuote(verse) }
-                        }
-                        ForEach(notes, id: \.throughVerse) { note in
-                            aidCard(label: "Note · to v. \(note.throughVerse)", text: note.text, symbol: "pencil") { insert(note.text) }
                         }
                     }
                 }
@@ -314,7 +371,7 @@ struct ReflectionView: View {
         .padding(.top, 4)
     }
 
-    private func aidCard(label: String, text: String, symbol: String, action: @escaping () -> Void) -> some View {
+    private func aidCard(label: String, text: String, symbol: String, lines: Int = 4, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             VStack(alignment: .leading, spacing: 6) {
                 Label(label, systemImage: symbol)
@@ -322,7 +379,8 @@ struct ReflectionView: View {
                     .foregroundStyle(palette.accent)
                 Text(text)
                     .font(.system(.footnote, design: .serif))
-                    .lineLimit(4)
+                    .lineLimit(lines)
+                    .truncationMode(.tail)
                     .multilineTextAlignment(.leading)
             }
             .padding(12)
@@ -380,17 +438,15 @@ struct ReflectionView: View {
     // MARK: Quoting
 
     private func insertQuote(_ verse: BibleVerse) {
-        let words = verse.text.split(separator: " ")
-        let snippet = words.prefix(14).joined(separator: " ") + (words.count > 14 ? "…" : "")
-        insert("\u{201C}\(snippet)\u{201D} (v. \(verse.number))")
+        insert("\u{201C}\(verse.text)\u{201D} (v. \(verse.number))")
     }
 
     private func insert(_ text: String) {
         let index = max(step - 1, 0)
         guard entry.answers.indices.contains(index) else { return }
         if step == 0 { withAnimation(.snappy) { step = 1 } }
-        let current = entry.answers[index].text
-        entry.answers[index].text = current.isEmpty ? text + " " : current + (current.hasSuffix(" ") || current.hasSuffix("\n") ? "" : "\n") + text + " "
+        // The text box places it on its own line at the cursor (see `AnswerEditor`).
+        pendingInsert = PendingInsert(index: index, text: text)
     }
 
     // MARK: Submit
@@ -474,5 +530,64 @@ private struct RereadSheet: View {
             .navigationBarTitleDisplayMode(.inline)
         }
         .presentationDetents([.medium, .large])
+    }
+}
+
+/// A quote or note on its way into the answer at `index`.
+private struct PendingInsert: Equatable {
+    let id = UUID()
+    let index: Int
+    let text: String
+}
+
+/// The answer's text box. Quotes and notes tapped above it go on their own line where the
+/// cursor is (iOS 18 and later report it); on older systems they go at the end.
+private struct AnswerEditor: View {
+    @Binding var text: String
+    let index: Int
+    @Binding var pending: PendingInsert?
+    var focus: FocusState<Bool>.Binding
+
+    var body: some View {
+        if #available(iOS 18, *) {
+            CursorAwareEditor(text: $text, index: index, pending: $pending, focus: focus)
+        } else {
+            TextEditor(text: $text)
+                .focused(focus)
+                .onChange(of: pending, initial: true) { _, request in
+                    guard let request, request.index == index else { return }
+                    text = AnswerInsertion.insert(request.text, into: text, at: nil).text
+                    pending = nil
+                }
+        }
+    }
+}
+
+@available(iOS 18, *)
+private struct CursorAwareEditor: View {
+    @Binding var text: String
+    let index: Int
+    @Binding var pending: PendingInsert?
+    var focus: FocusState<Bool>.Binding
+    @State private var selection: TextSelection?
+
+    var body: some View {
+        TextEditor(text: $text, selection: $selection)
+            .focused(focus)
+            .onChange(of: pending, initial: true) { _, request in
+                guard let request, request.index == index else { return }
+                place(request.text)
+                pending = nil
+            }
+    }
+
+    private func place(_ snippet: String) {
+        var offset: Int?
+        if let selection, case .selection(let range) = selection.indices, range.upperBound <= text.endIndex {
+            offset = text.distance(from: text.startIndex, to: range.upperBound)
+        }
+        let result = AnswerInsertion.insert(snippet, into: text, at: offset)
+        text = result.text
+        selection = TextSelection(insertionPoint: text.index(text.startIndex, offsetBy: result.cursor))
     }
 }

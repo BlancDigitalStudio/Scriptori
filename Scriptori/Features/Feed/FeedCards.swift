@@ -197,7 +197,8 @@ struct ReflectionPromptCard: View {
     var isBookFinished = false
     let onMoodSelected: (Mood) -> Void
     var onEdit: (ReflectionEntry) -> Void = { _ in }
-    var onChooseBook: () -> Void = {}
+    /// Reads the next chapter today. Offered small: one chapter a day is the point.
+    var onContinue: () -> Void = {}
 
     var body: some View {
         VStack(spacing: 24) {
@@ -296,15 +297,20 @@ struct ReflectionPromptCard: View {
                 entryPreview(todaysEntry)
             }
             if isBookFinished {
-                Text("That was the last chapter of \(chapter.book). Pick what you'd like to read next.")
+                // Not a button: the next book is chosen tomorrow, when this book is no longer on screen.
+                Text("Choose your next book tomorrow.")
                     .font(.body)
                     .foregroundStyle(palette.secondaryForeground)
-                Button("Choose your next book", systemImage: "books.vertical", action: onChooseBook)
-                    .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.isLight ? .white : .black))
             } else if let upNext {
                 Text("Up next tomorrow: \(upNext)")
                     .font(.body)
                     .foregroundStyle(palette.secondaryForeground)
+                Button("Read it now", action: onContinue)
+                    .font(.footnote)
+                    .buttonStyle(.bordered)
+                    .buttonBorderShape(.capsule)
+                    .controlSize(.small)
+                    .tint(palette.foreground)
             } else {
                 Text("A new chapter blooms tomorrow. Your reflection is saved in your Journal.")
                     .font(.body)

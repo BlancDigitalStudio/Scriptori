@@ -142,7 +142,10 @@ struct ScriptoriFeedView: View {
                 onShare: { sharePage = page },
                 onListen: { model.audio.toggleSpeaking(page.verses, reference: reference) },
                 onSelectAmbient: { sound in model.updatePreferences { $0.ambientSound = sound } },
-                onToggleTypeface: { model.updatePreferences { $0.typeface = $0.typeface == .serif ? .sans : .serif } }
+                onToggleTypeface: { model.updatePreferences { $0.typeface = $0.typeface == .serif ? .sans : .serif } },
+                note: today.session.verseNote(for: page),
+                otherNotes: today.session.otherVerseNotes(on: page),
+                onNoteChange: { today.session.setVerseNote($0, for: page) }
             )
         case .reflection:
             ReflectionPromptCard(
@@ -159,7 +162,7 @@ struct ScriptoriFeedView: View {
                     reflectionMood = $0
                 },
                 onEdit: { editingEntry = $0 },
-                onChooseBook: { showBookPicker = true }
+                onContinue: { Task { await model.continueToNextChapter() } }
             )
         }
     }

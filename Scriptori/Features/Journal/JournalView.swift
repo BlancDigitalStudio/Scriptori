@@ -243,14 +243,30 @@ struct JournalDetailView: View {
                         }
                     }
                 }
+                let notes = entry.verseNotes
+                    .filter { !$0.value.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
+                    .sorted { $0.key < $1.key }
+                if !notes.isEmpty {
+                    Section("Your notes") {
+                        ForEach(notes, id: \.key) { note in
+                            let verse = chapter?.verses.first { $0.number == note.key }
+                            NavigationLink {
+                                JournalNotePage(note: note.value, verse: verse, reference: verse.flatMap { v in chapter?.reference(for: [v]) })
+                            } label: {
+                                Text(note.value).lineLimit(2)
+                            }
+                        }
+                    }
+                }
                 if let chapter, !entry.highlights.isEmpty {
                     Section("Verses you marked") {
                         ForEach(chapter.verses.filter { entry.highlights.contains($0.number) }) { verse in
-                            HStack(alignment: .firstTextBaseline, spacing: 10) {
-                                Text("\(verse.number)")
-                                    .font(.caption.weight(.semibold))
-                                    .foregroundStyle(.secondary)
-                                Text(verse.text).font(.system(.body, design: .serif))
+                            NavigationLink {
+                                JournalVersePage(verse: verse, reference: chapter.reference(for: [verse]))
+                            } label: {
+                                numberedRow(verse.number) {
+                                    Text(verse.text).font(.system(.body, design: .serif)).lineLimit(2)
+                                }
                             }
                         }
                     }
@@ -270,5 +286,72 @@ struct JournalDetailView: View {
         } else {
             ContentUnavailableView("Entry not found", systemImage: "book.closed")
         }
+    }
+
+    /// A verse number beside a short preview; the full text opens on its own page.
+    private func numberedRow(_ number: Int, @ViewBuilder content: () -> some View) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 10) {
+            Text("\(number)")
+                .font(.caption.weight(.semibold))
+                .foregroundStyle(.secondary)
+                .monospacedDigit()
+            content()
+        }
+    }
+}
+
+/// A marked verse from a journal entry, in full.
+private struct JournalVersePage: View {
+    let verse: BibleVerse
+    let reference: String
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 14) {
+                Text(verse.text).font(.system(.title3, design: .serif))
+                Text(reference.uppercased())
+                    .font(.footnote.weight(.semibold))
+                    .tracking(1.5)
+                    .foregroundStyle(.secondary)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(24)
+        }
+        .navigationTitle("Verse \(verse.number)")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+/// A note from a journal entry, in full, with the verse it was written on below it.
+private struct JournalNotePage: View {
+    let note: String
+    let verse: BibleVerse?
+    let reference: String?
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 24) {
+                Text(note).font(.title3)
+                if let verse {
+                    VStack(alignment: .leading, spacing: 10) {
+                        Text("Written on").font(.subheadline.weight(.semibold)).foregroundStyle(.secondary)
+                        Text(verse.text).font(.system(.body, design: .serif))
+                        if let reference {
+                            Text(reference.uppercased())
+                                .font(.footnote.weight(.semibold))
+                                .tracking(1.5)
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+                    .padding(16)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .background(.tint.opacity(0.08), in: .rect(cornerRadius: 16))
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(24)
+        }
+        .navigationTitle("Note")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }

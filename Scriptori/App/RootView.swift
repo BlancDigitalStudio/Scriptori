@@ -63,6 +63,9 @@ struct MainTabView: View {
             ChaptersView()
                 .tabItem { Label("Chapters", systemImage: "book.pages") }
                 .tag(AppModel.Tab.chapters)
+            BookmarksView()
+                .tabItem { Label("Bookmarks", systemImage: "bookmark") }
+                .tag(AppModel.Tab.bookmarks)
             ProfileView()
                 .tabItem { Label("Profile", systemImage: "person.crop.circle") }
                 .tag(AppModel.Tab.profile)
