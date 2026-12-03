@@ -218,7 +218,7 @@ final class SubscriptionService {
                 tier: best.tier,
                 isInTrial: Self.isIntroductoryOffer(best.transaction),
                 expiresAt: best.accessEnds,
-                willAutoRenew: await willAutoRenew(productID: best.transaction.productID)
+                willAutoRenew: await willAutoRenew(productID: best.transaction.productID, subscriptionID: String(best.transaction.originalID))
             )
         }
         if let group = products.first?.subscription {
@@ -256,12 +256,24 @@ final class SubscriptionService {
         return renewal.gracePeriodExpirationDate
     }
 
-    private func willAutoRenew(productID: String) async -> Bool {
-        guard let statuses = try? await products.first(where: { $0.id == productID })?.subscription?.status else { return false }
-        return statuses.contains { status in
+    private static let lastKnownRenewalKey = "scriptori.lastKnownAutoRenew"
+
+    /// Whether the subscription renews. When the store can't say (its status check failed),
+    /// the last answer it gave for this subscription stands, on this launch or an earlier one:
+    /// a failed check is not a cancellation. Never asked successfully: taken as not renewing.
+    private func willAutoRenew(productID: String, subscriptionID: String) async -> Bool {
+        let defaults = UserDefaults.standard
+        guard let statuses = try? await products.first(where: { $0.id == productID })?.subscription?.status else {
+            let lastKnown = defaults.dictionary(forKey: Self.lastKnownRenewalKey) as? [String: Bool]
+            return lastKnown?[subscriptionID] ?? false
+        }
+        let renews = statuses.contains { status in
             if case .verified(let info) = status.renewalInfo { return info.willAutoRenew }
             return false
         }
+        // Only the current subscription is kept; an old one is never asked about again.
+        defaults.set([subscriptionID: renews], forKey: Self.lastKnownRenewalKey)
+        return renews
     }
 
     private static func isIntroductoryOffer(_ transaction: Transaction) -> Bool {

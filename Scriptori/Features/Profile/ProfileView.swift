@@ -140,7 +140,9 @@ struct ProfileView: View {
                 .buttonStyle(.bordered)
                 // Attached to the button, not the whole list, so the dialog opens beside it.
                 .confirmationDialog("Delete your account and all reflections?", isPresented: $confirmDelete, titleVisibility: .visible) {
-                    if let subscription = model.profile?.subscription, subscription.hasAccess, subscription.willAutoRenew {
+                    // Shown with any active plan, renewing or not: whether it renews is only as
+                    // good as the store's last answer, and a cancelled plan can be resumed there.
+                    if model.profile?.subscription.hasAccess == true {
                         Button("Manage subscription") {
                             Task { await model.openManageSubscriptions(onFailure: { manageSubscriptionFailed = true }) }
                         }
