@@ -4,10 +4,17 @@
     "book": "Matthew",
     "chapter": 1,
     "themes": [
-      "Messianic Lineage",
-      "Divine Presence",
-      "Obedience"
+      {
+        "Messianic Lineage": "This is the family record of Jesus the Messiah, who was the son of David and the son of Abraham."
+      },
+      {
+        "Divine Presence": "A virgin will conceive and give birth to a son, and he will be called Immanuel, which means God with us."
+      },
+      {
+        "Obedience": "When Joseph woke up, he did what the angel of the Lord had commanded him and took Mary home as his wife."
+      }
     ],
+    "intro": "Matthew traces Jesus' family line back to Abraham and David and tells how he was born to Mary through God's Spirit.",
     "mainIdeas": [
       "The genealogy places Jesus in Abraham's and David's line and remembers the exile.",
       "Mary conceives through the Holy Spirit, and an angel speaks to Joseph.",
@@ -34,10 +41,17 @@
     "book": "Matthew",
     "chapter": 2,
     "themes": [
-      "Worship",
-      "Abused Power",
-      "Refuge"
+      {
+        "Worship": "Finding the child with Mary, the Magi bowed down to worship him and offered gifts of gold, frankincense and myrrh."
+      },
+      {
+        "Abused Power": "Furious at being tricked, Herod ordered every boy two years old and under around Bethlehem to be killed."
+      },
+      {
+        "Refuge": "An angel told Joseph in a dream to take the child and his mother and escape to Egypt, because Herod would search for the child to kill him."
+      }
     ],
+    "intro": "Foreign Magi honor the newborn king while a jealous Herod tries to kill him, so God guides Joseph to protect the child.",
     "mainIdeas": [
       "Magi come seeking the child and honor him, while Herod feels threatened.",
       "Joseph takes the family to Egypt before Herod orders the killing of young boys near Bethlehem.",
@@ -64,10 +78,17 @@
     "book": "Matthew",
     "chapter": 3,
     "themes": [
-      "Repentance",
-      "Baptism",
-      "Divine Affirmation"
+      {
+        "Repentance": "John preached that people must repent, because the kingdom of heaven has come near."
+      },
+      {
+        "Baptism": "Jesus came from Galilee to the Jordan River so that John could baptize him."
+      },
+      {
+        "Divine Affirmation": "A voice from heaven said that this is God's Son, whom he loves and with whom he is well pleased."
+      }
     ],
+    "intro": "John the Baptist calls people to turn from sin and prepares the way for Jesus, whom God publicly declares as his beloved Son.",
     "mainIdeas": [
       "John calls people to repent and bear fruit consistent with repentance.",
       "He points to a stronger one who will baptize with the Holy Spirit and fire.",
@@ -93,10 +114,17 @@
     "book": "Matthew",
     "chapter": 4,
     "themes": [
-      "Temptation",
-      "Calling",
-      "Kingdom"
+      {
+        "Temptation": "The Spirit led Jesus out into the wilderness, where the devil would put him to the test."
+      },
+      {
+        "Calling": "Jesus told the two fishermen to come and follow him, and he would send them out to fish for people."
+      },
+      {
+        "Kingdom": "From then on Jesus preached that people should turn from their sins because God's kingdom had come near."
+      }
     ],
+    "intro": "Jesus resists the devil's temptations with Scripture, then begins preaching, calling disciples, and healing crowds throughout Galilee.",
     "mainIdeas": [
       "Jesus answers wilderness temptations with Scripture.",
       "He begins announcing the kingdom in Galilee and calls fishermen to follow him.",
@@ -123,10 +151,17 @@
     "book": "Matthew",
     "chapter": 5,
     "themes": [
-      "Kingdom Ethics",
-      "Reconciliation",
-      "Enemy Love"
+      {
+        "Kingdom Ethics": "Jesus says the poor in spirit are blessed, because the kingdom of heaven belongs to them."
+      },
+      {
+        "Reconciliation": "Leave your gift at the altar, go and be reconciled to the other person first, and then come back and offer your gift."
+      },
+      {
+        "Enemy Love": "Jesus tells his followers to love their enemies and to pray for the very people who persecute them."
+      }
     ],
+    "intro": "In the Sermon on the Mount, Jesus describes the surprising values of God's kingdom and calls his followers to a deeper righteousness from the heart.",
     "mainIdeas": [
       "Jesus blesses people often overlooked and describes disciples as salt and light.",
       "He teaches about fulfilling the Law and addresses anger, desire, marriage, and vows.",
@@ -153,10 +188,17 @@
     "book": "Matthew",
     "chapter": 6,
     "themes": [
-      "Sincere Devotion",
-      "Trust",
-      "Priorities"
+      {
+        "Sincere Devotion": "Jesus warns against doing good deeds just to be noticed, since those who perform for an audience miss God's reward."
+      },
+      {
+        "Trust": "If God dresses the wild grass that is here today and burned tomorrow, he will surely clothe you even more, you of little faith."
+      },
+      {
+        "Priorities": "Make God's kingdom and his ways your first concern, and he will provide everything else you need."
+      }
     ],
+    "intro": "Jesus teaches that giving, prayer, and fasting should be done for God rather than for show, and that trusting God frees us from worry.",
     "mainIdeas": [
       "Jesus teaches giving, prayer, and fasting without performing for public approval.",
       "He gives a model prayer and ties forgiveness to how disciples treat others.",
@@ -183,10 +225,17 @@
     "book": "Matthew",
     "chapter": 7,
     "themes": [
-      "Discernment",
-      "Prayer",
-      "Obedience"
+      {
+        "Discernment": "Watch out for false prophets, who come dressed like sheep but inside are ferocious wolves."
+      },
+      {
+        "Prayer": "If even sinful parents give good gifts to their children, how much more will the Father in heaven give good gifts to those who ask him."
+      },
+      {
+        "Obedience": "Anyone who hears Jesus' words and puts them into practice is like a wise builder who sets his house on solid rock."
+      }
     ],
+    "intro": "Jesus closes the Sermon on the Mount by urging honest judgment, persistent prayer, and a life built on actually doing what he teaches.",
     "mainIdeas": [
       "Jesus warns against hypocritical judgment and teaches persistence in asking.",
       "He gives the rule of treating others as one wishes to be treated and warns about false prophets.",
@@ -213,10 +262,17 @@
     "book": "Matthew",
     "chapter": 8,
     "themes": [
-      "Compassion",
-      "Faith",
-      "Authority"
+      {
+        "Compassion": "Jesus reached out and touched the man with leprosy, said he was willing and told him to be clean, and at once he was cleansed."
+      },
+      {
+        "Faith": "Jesus was amazed and told his followers he had not found anyone in Israel with such great faith."
+      },
+      {
+        "Authority": "The men were amazed and asked what kind of man this was, since even the winds and the waves obey him."
+      }
     ],
+    "intro": "Jesus shows his power and compassion by healing the sick, calming a storm, and freeing people from demons, while teaching the cost of following him.",
     "mainIdeas": [
       "Jesus heals a man with a skin disease, a centurion's servant, and Peter's mother-in-law.",
       "He describes the cost of following him and calms a storm.",
@@ -243,10 +299,17 @@
     "book": "Matthew",
     "chapter": 9,
     "themes": [
-      "Forgiveness",
-      "Mercy",
-      "Compassion"
+      {
+        "Forgiveness": "Seeing their faith, Jesus told the paralyzed man to take heart, because his sins were forgiven."
+      },
+      {
+        "Mercy": "Jesus told them to go and learn what it means that God desires mercy, not sacrifice, for he came to call sinners, not the righteous."
+      },
+      {
+        "Compassion": "Seeing the crowds worn out and helpless like sheep with no shepherd, Jesus was filled with compassion for them."
+      }
     ],
+    "intro": "Jesus forgives and heals, welcomes outcasts like Matthew, and is moved with compassion for crowds who need a shepherd.",
     "mainIdeas": [
       "Jesus forgives and heals a paralyzed man and calls Matthew from his tax booth.",
       "He eats with disapproved people and answers a question about fasting.",
@@ -273,10 +336,17 @@
     "book": "Matthew",
     "chapter": 10,
     "themes": [
-      "Mission",
-      "Courage",
-      "Dependence"
+      {
+        "Mission": "Jesus tells them to heal the sick, raise the dead, cleanse lepers and drive out demons, giving freely as they have freely received."
+      },
+      {
+        "Courage": "Jesus tells his followers not to be afraid, because they are worth more than many sparrows."
+      },
+      {
+        "Dependence": "When they are arrested, they should not worry about what to say or how to say it, because they will be given the words then."
+      }
     ],
+    "intro": "Jesus sends his twelve disciples out with his authority, warning them of hardship and urging them to follow him without fear.",
     "mainIdeas": [
       "Jesus sends the Twelve to Israel with authority and instructions for relying on hospitality.",
       "He warns of rejection and persecution and promises the Father's Spirit will help them speak.",
@@ -303,10 +373,17 @@
     "book": "Matthew",
     "chapter": 11,
     "themes": [
-      "Doubt",
-      "Divine Wisdom",
-      "Rest"
+      {
+        "Doubt": "John's disciples asked Jesus whether he was the one who was to come, or whether they should expect someone else."
+      },
+      {
+        "Divine Wisdom": "Jesus praises the Father, Lord of heaven and earth, for hiding these things from the wise and learned and revealing them to little children."
+      },
+      {
+        "Rest": "Jesus invites everyone who is tired and weighed down to come to him, promising to give them rest."
+      }
     ],
+    "intro": "Jesus reassures a doubting John the Baptist, warns towns that ignored his miracles, and invites all who are weary to find rest in him.",
     "mainIdeas": [
       "John sends from prison to ask whether Jesus is the expected one.",
       "Jesus points to his works, honors John, and warns towns that have failed to respond.",
@@ -333,10 +410,17 @@
     "book": "Matthew",
     "chapter": 12,
     "themes": [
-      "Mercy",
-      "Discernment",
-      "Belonging"
+      {
+        "Mercy": "Jesus tells the Pharisees that if they understood God wants mercy more than sacrifice, they would not condemn innocent people."
+      },
+      {
+        "Discernment": "Make a tree good and its fruit will be good, or make it bad and its fruit will be bad, because a tree is recognized by its fruit."
+      },
+      {
+        "Belonging": "Jesus says anyone who does the will of his Father in heaven is his brother, sister and mother."
+      }
     ],
+    "intro": "As religious leaders grow hostile over the Sabbath and his miracles, Jesus reveals his authority and defines his true family as those who do God's will.",
     "mainIdeas": [
       "Jesus defends his disciples' Sabbath conduct and heals a man with a withered hand.",
       "He answers accusations about his authority over demons and warns about harmful speech.",
@@ -363,10 +447,17 @@
     "book": "Matthew",
     "chapter": 13,
     "themes": [
-      "Kingdom Growth",
-      "Discernment",
-      "Hidden Value"
+      {
+        "Kingdom Growth": "The kingdom of heaven is like yeast that a woman mixed into a large batch of flour until it worked all through the dough."
+      },
+      {
+        "Discernment": null
+      },
+      {
+        "Hidden Value": "The kingdom is like treasure buried in a field, and the man who finds it joyfully sells everything to buy that field."
+      }
     ],
+    "intro": "Through a series of parables, Jesus explains how God's kingdom grows quietly, faces mixed responses, and is worth more than anything else.",
     "mainIdeas": [
       "The sower illustrates different responses to the kingdom message.",
       "Weeds, mustard seed, and yeast portray the kingdom's growth amid ambiguity.",
@@ -393,10 +484,17 @@
     "book": "Matthew",
     "chapter": 14,
     "themes": [
-      "Grief",
-      "Provision",
-      "Courage"
+      {
+        "Grief": null
+      },
+      {
+        "Provision": "They all ate until they were satisfied, and the disciples picked up twelve basketfuls of leftover pieces."
+      },
+      {
+        "Courage": "Jesus immediately told the disciples to take courage and not be afraid, because it was really him."
+      }
     ],
+    "intro": "After John the Baptist is executed, Jesus feeds thousands with a little food and walks on water, revealing that he is the Son of God.",
     "mainIdeas": [
       "Herod executes John after a public oath at his banquet.",
       "Jesus heals the crowd and feeds thousands with a small supply.",
@@ -423,10 +521,17 @@
     "book": "Matthew",
     "chapter": 15,
     "themes": [
-      "Heart Integrity",
-      "Persistent Faith",
-      "Compassion"
+      {
+        "Heart Integrity": "What comes out of a person's mouth comes from the heart, and that is what makes them unclean."
+      },
+      {
+        "Persistent Faith": null
+      },
+      {
+        "Compassion": "Jesus said he had compassion for the crowd, who had been with him three days with nothing to eat, and he would not send them away hungry."
+      }
     ],
+    "intro": "Jesus teaches that true impurity comes from the heart, rewards a foreign woman's persistent faith, and feeds four thousand people.",
     "mainIdeas": [
       "Jesus challenges a tradition used to avoid honoring parents and traces defilement to the heart.",
       "A Canaanite woman persists in appealing for her daughter and receives help.",
@@ -452,10 +557,17 @@
     "book": "Matthew",
     "chapter": 16,
     "themes": [
-      "Recognition",
-      "Discernment",
-      "Costly Discipleship"
+      {
+        "Recognition": "Simon Peter answered that Jesus is the Messiah, the Son of the living God."
+      },
+      {
+        "Discernment": "Jesus says they know how to read the appearance of the sky but cannot interpret the signs of the times."
+      },
+      {
+        "Costly Discipleship": "Jesus tells his disciples that whoever wants to follow him must deny themselves, take up their cross and follow him."
+      }
     ],
+    "intro": "Peter recognizes Jesus as the Messiah, and Jesus begins to explain that he must suffer and that his followers must take up their cross.",
     "mainIdeas": [
       "Jesus refuses a demand for a sign and warns against the teaching of religious leaders.",
       "Peter identifies Jesus as Messiah, and Jesus speaks of the church.",
@@ -482,10 +594,17 @@
     "book": "Matthew",
     "chapter": 17,
     "themes": [
-      "Divine Glory",
-      "Listening",
-      "Faith"
+      {
+        "Divine Glory": "Jesus was transfigured before them, his face shining like the sun and his clothes becoming as white as light."
+      },
+      {
+        "Listening": "A voice from a bright cloud declared that Jesus is God's beloved Son and told the disciples to listen to him."
+      },
+      {
+        "Faith": "Jesus says that faith even as small as a mustard seed can move mountains, and nothing will be impossible."
+      }
     ],
+    "intro": "Jesus' glory is revealed on the mountain, and he then heals a boy, teaches about faith, and again predicts his death.",
     "mainIdeas": [
       "Jesus is transfigured before three disciples, and a voice tells them to listen to him.",
       "Jesus explains the connection between Elijah and John.",
@@ -511,10 +630,17 @@
     "book": "Matthew",
     "chapter": 18,
     "themes": [
-      "Humility",
-      "Restoration",
-      "Forgiveness"
+      {
+        "Humility": "Whoever takes the humble place of a little child is the greatest in the kingdom of heaven."
+      },
+      {
+        "Restoration": "If a brother or sister sins, point out their fault just between the two of you, and if they listen, you have won them over."
+      },
+      {
+        "Forgiveness": "The master took pity on his servant, canceled the whole debt and let him go."
+      }
     ],
+    "intro": "Jesus teaches his disciples that greatness means childlike humility, that God seeks the lost, and that forgiveness should have no limit.",
     "mainIdeas": [
       "Jesus places a child among the disciples and calls for humility and protection of little ones.",
       "He describes seeking a wandering sheep and addressing wrongdoing within the community.",
@@ -541,10 +667,17 @@
     "book": "Matthew",
     "chapter": 19,
     "themes": [
-      "Marriage",
-      "Belonging",
-      "Wealth"
+      {
+        "Marriage": "Jesus says a married couple are no longer two but one, so no one should break apart what God has joined."
+      },
+      {
+        "Belonging": "Jesus said to let the little children come to him and not to stop them, because the kingdom of heaven belongs to such as these."
+      },
+      {
+        "Wealth": "Jesus says it is easier for a camel to pass through a needle's eye than for a rich person to enter God's kingdom."
+      }
     ],
+    "intro": "On the way to Jerusalem, Jesus upholds lifelong marriage, welcomes children, and warns that wealth can keep people from following him.",
     "mainIdeas": [
       "Jesus addresses marriage, divorce, and differing capacities for remaining unmarried.",
       "He welcomes children whom the disciples try to turn away.",
@@ -571,10 +704,17 @@
     "book": "Matthew",
     "chapter": 20,
     "themes": [
-      "Generosity",
-      "Servant Leadership",
-      "Mercy"
+      {
+        "Generosity": "The landowner asks whether he may do what he wants with his own money, or whether they are envious because he is generous."
+      },
+      {
+        "Servant Leadership": "Jesus tells his disciples it must not be that way among them; whoever wants to become great must be their servant."
+      },
+      {
+        "Mercy": "Jesus had compassion on them and touched their eyes, and at once they received their sight and followed him."
+      }
     ],
+    "intro": "Jesus shows that God's kingdom runs on generous grace and humble service, pointing to his own coming death and healing two blind men.",
     "mainIdeas": [
       "A landowner's equal payments to workers hired at different times provoke complaint.",
       "Jesus predicts his death and contrasts leadership among disciples with domination.",
@@ -601,10 +741,17 @@
     "book": "Matthew",
     "chapter": 21,
     "themes": [
-      "Humble Kingship",
-      "True Worship",
-      "Responsiveness"
+      {
+        "Humble Kingship": "Daughter Zion is told that her king is coming to her, gentle and riding on a donkey, on a donkey's colt."
+      },
+      {
+        "True Worship": "Jesus told them Scripture says God's house will be called a house of prayer, but they were making it a den of robbers."
+      },
+      {
+        "Responsiveness": "The first son told his father he would not go, but later he changed his mind and went."
+      }
     ],
+    "intro": "Jesus enters Jerusalem as a humble king, clears the temple, and uses parables to expose leaders who refuse to respond to God.",
     "mainIdeas": [
       "Jesus enters Jerusalem on a donkey and acts against commerce in the temple.",
       "A fig tree withers, and religious leaders question his authority.",
@@ -631,10 +778,17 @@
     "book": "Matthew",
     "chapter": 22,
     "themes": [
-      "Invitation",
-      "Discernment",
-      "Wholehearted Love"
+      {
+        "Invitation": "The king told his servants to go to the street corners and invite anyone they found to the wedding banquet."
+      },
+      {
+        "Discernment": "Jesus saw through their evil intent and called them hypocrites for trying to trap him."
+      },
+      {
+        "Wholehearted Love": "Jesus says the greatest command is to love God with all your heart, all your soul and all your mind."
+      }
     ],
+    "intro": "Jesus tells of a king's rejected wedding invitation and silences his opponents' trick questions by naming love for God and neighbor as the greatest commands.",
     "mainIdeas": [
       "A wedding banquet parable portrays refused invitations, new guests, and judgment.",
       "Jesus answers challenges about taxes and resurrection.",
@@ -661,10 +815,17 @@
     "book": "Matthew",
     "chapter": 23,
     "themes": [
-      "Hypocrisy",
-      "Justice",
-      "Lament"
+      {
+        "Hypocrisy": "Jesus tells them that on the outside they appear righteous to people, but inside they are full of hypocrisy and wickedness."
+      },
+      {
+        "Justice": "The teachers of the law and Pharisees give a tenth of their spices but neglect the weightier matters of the law: justice, mercy and faithfulness."
+      },
+      {
+        "Lament": "Jesus cries out to Jerusalem, which kills the prophets, that he often longed to gather her children like a hen gathers her chicks, but they were not willing."
+      }
     ],
+    "intro": "Jesus condemns religious leaders who look holy but neglect justice and mercy, and he grieves over Jerusalem's refusal to come to him.",
     "mainIdeas": [
       "Jesus warns against leaders who teach without practicing and seek status.",
       "He pronounces woes over distorted priorities, including neglect of justice and mercy.",
@@ -691,10 +852,17 @@
     "book": "Matthew",
     "chapter": 24,
     "themes": [
-      "Endurance",
-      "Discernment",
-      "Watchfulness"
+      {
+        "Endurance": "Jesus says that the one who stands firm to the end will be saved."
+      },
+      {
+        "Discernment": "Jesus tells his disciples to watch out so that no one deceives them."
+      },
+      {
+        "Watchfulness": "Keep watch, because you do not know on what day your Lord will come."
+      }
     ],
+    "intro": "Jesus foretells the temple's destruction and his own return, urging his followers to stand firm, avoid deception, and stay ready.",
     "mainIdeas": [
       "Jesus predicts the temple's destruction and warns about deception, persecution, and turmoil.",
       "He describes severe distress and the coming of the Son of Man.",
@@ -721,10 +889,17 @@
     "book": "Matthew",
     "chapter": 25,
     "themes": [
-      "Readiness",
-      "Stewardship",
-      "Compassion"
+      {
+        "Readiness": "While the foolish ones went to buy oil, the bridegroom arrived, and those who were ready went in with him to the banquet before the door was shut."
+      },
+      {
+        "Stewardship": "The master calls the servant good and faithful, because he was faithful with a few things, and puts him in charge of many things."
+      },
+      {
+        "Compassion": "The King says that when he was hungry, thirsty and a stranger, they fed him, gave him a drink and invited him in."
+      }
     ],
+    "intro": "Through three stories, Jesus teaches that his followers must be ready for his return, use what God gives them well, and care for people in need.",
     "mainIdeas": [
       "The bridesmaids parable calls for readiness during delay.",
       "The entrusted money parable examines what servants do with what they receive.",
@@ -751,10 +926,17 @@
     "book": "Matthew",
     "chapter": 26,
     "themes": [
-      "Betrayal",
-      "Prayer",
-      "Faithfulness"
+      {
+        "Betrayal": "From then on Judas watched for an opportunity to hand Jesus over."
+      },
+      {
+        "Prayer": "Falling face down, Jesus prayed that if possible his Father would take this cup from him, yet not as he willed but as the Father willed."
+      },
+      {
+        "Faithfulness": null
+      }
     ],
+    "intro": "On the night before his death, Jesus shares a final meal, prays in anguish, and is betrayed by Judas and denied by Peter.",
     "mainIdeas": [
       "A woman anoints Jesus, Judas arranges betrayal, and Jesus shares the Passover meal.",
       "Jesus prays in Gethsemane and is arrested after the disciples fail to stay awake.",
@@ -781,10 +963,17 @@
     "book": "Matthew",
     "chapter": 27,
     "themes": [
-      "Injustice",
-      "Sacrifice",
-      "Grief"
+      {
+        "Injustice": "Pilate asked what crime Jesus had committed, but the crowd only shouted louder for him to be crucified."
+      },
+      {
+        "Sacrifice": null
+      },
+      {
+        "Grief": null
+      }
     ],
+    "intro": "Jesus is condemned though innocent, mocked, and crucified, and his death is marked by signs before he is laid in a sealed tomb.",
     "mainIdeas": [
       "Judas dies after returning the money, and Pilate hands Jesus over despite questions about his guilt.",
       "Jesus is mocked and crucified, and darkness and other signs accompany his death.",
@@ -811,10 +1000,17 @@
     "book": "Matthew",
     "chapter": 28,
     "themes": [
-      "Resurrection",
-      "Joy",
-      "Mission"
+      {
+        "Resurrection": "Jesus is not here, for he has risen just as he said; the women are invited to come and see where he lay."
+      },
+      {
+        "Joy": "The women hurry away from the tomb, afraid yet filled with joy, and run to tell his disciples."
+      },
+      {
+        "Mission": "Jesus sends his followers to all peoples to make new disciples, baptizing them in the name of the Father, Son, and Holy Spirit."
+      }
     ],
+    "intro": "Jesus rises from the dead, meets his followers, and sends them to make disciples of every nation.",
     "mainIdeas": [
       "An angel announces the resurrection, and the women encounter Jesus as they go to tell the disciples.",
       "The guards are paid to circulate another account of the empty tomb.",
@@ -840,10 +1036,17 @@
     "book": "Mark",
     "chapter": 1,
     "themes": [
-      "Kingdom",
-      "Calling",
-      "Authority"
+      {
+        "Kingdom": "Jesus announces that the moment has arrived and God's reign is close, so people should turn back to God and trust the good news."
+      },
+      {
+        "Calling": "Jesus tells them to come and follow him, promising to send them out to fish for people."
+      },
+      {
+        "Authority": "The crowd is stunned that Jesus teaches with real authority and even commands evil spirits, who obey him."
+      }
     ],
+    "intro": "Jesus is baptized, announces God's kingdom, calls his first followers, and shows his power through teaching and healing.",
     "mainIdeas": [
       "John prepares the way, Jesus is baptized, and the Spirit drives him into the wilderness.",
       "Jesus announces God's kingdom and calls fishermen to follow.",
@@ -870,10 +1073,17 @@
     "book": "Mark",
     "chapter": 2,
     "themes": [
-      "Forgiveness",
-      "Mercy",
-      "Sabbath"
+      {
+        "Forgiveness": "Seeing their faith, Jesus tells the paralyzed man that his sins are forgiven."
+      },
+      {
+        "Mercy": "Jesus says the sick, not the healthy, need a doctor, and he has come to call sinners rather than the righteous."
+      },
+      {
+        "Sabbath": "Jesus says the Sabbath was made for people, not people for the Sabbath."
+      }
     ],
+    "intro": "Jesus forgives and heals, welcomes outsiders to his table, and shows that he is Lord even over the Sabbath.",
     "mainIdeas": [
       "Jesus forgives and heals a paralyzed man brought by friends.",
       "He calls Levi and responds to objections about eating with sinners and about fasting.",
@@ -899,10 +1109,17 @@
     "book": "Mark",
     "chapter": 3,
     "themes": [
-      "Compassion",
-      "Opposition",
-      "Belonging"
+      {
+        "Compassion": null
+      },
+      {
+        "Opposition": "The Pharisees go out and begin plotting with the Herodians how they might kill Jesus."
+      },
+      {
+        "Belonging": "Jesus says that anyone who does what God wants is his brother, sister, and mother."
+      }
     ],
+    "intro": "As opposition grows, Jesus heals, chooses twelve apostles, and names those who do God's will as his true family.",
     "mainIdeas": [
       "Jesus heals on the Sabbath and grieves the hardness of his critics.",
       "He appoints twelve apostles after crowds gather around him.",
@@ -928,10 +1145,17 @@
     "book": "Mark",
     "chapter": 4,
     "themes": [
-      "Hearing",
-      "Kingdom Growth",
-      "Trust"
+      {
+        "Hearing": "People like seed sown on good soil hear the word, accept it, and produce a crop thirty, sixty, or a hundred times what was sown."
+      },
+      {
+        "Kingdom Growth": null
+      },
+      {
+        "Trust": "Jesus asks his disciples why they are so afraid and whether they still have no faith."
+      }
     ],
+    "intro": "Jesus teaches through seed parables how God's kingdom grows, then calms a storm, leaving his disciples in awe.",
     "mainIdeas": [
       "Jesus uses the sower to explain different responses to the word.",
       "Images of a lamp, growing seed, and mustard seed point to disclosure and growth.",
@@ -958,10 +1182,17 @@
     "book": "Mark",
     "chapter": 5,
     "themes": [
-      "Restoration",
-      "Faith",
-      "Compassion"
+      {
+        "Restoration": "The people see the man who had been possessed by the legion of demons sitting there, dressed and in his right mind, and they are afraid."
+      },
+      {
+        "Faith": "Jesus tells the woman her faith has healed her and sends her away in peace, freed from her suffering."
+      },
+      {
+        "Compassion": "Jesus tells the man to go home and tell his own people how much the Lord has done for him and how he has had mercy on him."
+      }
     ],
+    "intro": "Jesus frees a tormented man, heals a suffering woman, and raises a girl, showing power over evil, sickness, and death.",
     "mainIdeas": [
       "Jesus frees a man living among tombs and sends him to tell what happened.",
       "A woman who has bled for years touches Jesus and is healed.",
@@ -988,10 +1219,17 @@
     "book": "Mark",
     "chapter": 6,
     "themes": [
-      "Rejection",
-      "Provision",
-      "Misunderstanding"
+      {
+        "Rejection": "Jesus observes that a prophet gets respect everywhere except in his own hometown, among his relatives and family."
+      },
+      {
+        "Provision": "All the people eat their fill and are completely satisfied."
+      },
+      {
+        "Misunderstanding": "The disciples had not grasped what the loaves meant, because their hearts were hardened."
+      }
     ],
+    "intro": "Rejected at home, Jesus sends out the Twelve, feeds five thousand, and walks on water, yet his disciples still don't understand.",
     "mainIdeas": [
       "Jesus is rejected in his hometown and sends the Twelve out in pairs.",
       "Herod remembers the execution of John after hearing about Jesus.",
@@ -1018,10 +1256,17 @@
     "book": "Mark",
     "chapter": 7,
     "themes": [
-      "Heart Integrity",
-      "Persistent Faith",
-      "Healing"
+      {
+        "Heart Integrity": "Jesus says evil thoughts, along with sexual immorality, theft, and murder, come from within, out of a person's heart."
+      },
+      {
+        "Persistent Faith": null
+      },
+      {
+        "Healing": "The man's ears are opened, his tongue is loosened, and he begins to speak plainly."
+      }
     ],
+    "intro": "Jesus teaches that real impurity comes from the heart, then heals a foreign woman's daughter and a deaf man.",
     "mainIdeas": [
       "Jesus confronts traditions used to avoid caring for parents and locates defilement in the heart.",
       "A Syrophoenician woman appeals for her daughter, who is delivered.",
@@ -1047,10 +1292,17 @@
     "book": "Mark",
     "chapter": 8,
     "themes": [
-      "Discernment",
-      "Messianic Identity",
-      "Costly Discipleship"
+      {
+        "Discernment": null
+      },
+      {
+        "Messianic Identity": "Jesus asks the disciples who they say he is, and Peter answers that he is the Messiah."
+      },
+      {
+        "Costly Discipleship": "Jesus says anyone who wants to follow him must set aside their own wishes, take up their cross, and come after him."
+      }
     ],
+    "intro": "After feeding four thousand, Jesus is recognized as Messiah and teaches that following him means losing your life to find it.",
     "mainIdeas": [
       "Jesus feeds four thousand, refuses a sign demand, and warns disciples about corrupting influence.",
       "A blind man receives sight in stages, and Peter identifies Jesus as Messiah.",
@@ -1077,10 +1329,17 @@
     "book": "Mark",
     "chapter": 9,
     "themes": [
-      "Divine Glory",
-      "Dependent Faith",
-      "Humility"
+      {
+        "Divine Glory": "Jesus' clothes become dazzling white, whiter than anyone in the world could ever bleach them."
+      },
+      {
+        "Dependent Faith": "The boy's father cries out that he does believe and asks for help to overcome his unbelief."
+      },
+      {
+        "Humility": "Jesus tells his disciples that whoever wants to be first must put themselves last and serve everyone."
+      }
     ],
+    "intro": "Jesus is revealed in glory on the mountain, heals a boy, and teaches that true greatness means serving others.",
     "mainIdeas": [
       "Jesus is transfigured and the disciples are told to listen to him.",
       "Jesus delivers a boy whose father openly asks for help with unbelief.",
@@ -1107,10 +1366,17 @@
     "book": "Mark",
     "chapter": 10,
     "themes": [
-      "Belonging",
-      "Wealth",
-      "Service"
+      {
+        "Belonging": "Jesus tells his disciples to let the children come to him, because God's kingdom belongs to people like them."
+      },
+      {
+        "Wealth": "Jesus says it is easier for a camel to squeeze through a needle's eye than for a rich person to enter God's kingdom."
+      },
+      {
+        "Service": "Jesus says the Son of Man did not come to be served but to serve, and to give his life as a ransom for many."
+      }
     ],
+    "intro": "On the road to Jerusalem, Jesus welcomes children, challenges a rich man, and teaches that true greatness comes through serving.",
     "mainIdeas": [
       "Jesus teaches about marriage and welcomes children.",
       "A wealthy man struggles with Jesus' call to give away his possessions and follow.",
@@ -1137,10 +1403,17 @@
     "book": "Mark",
     "chapter": 11,
     "themes": [
-      "Humble Kingship",
-      "True Worship",
-      "Forgiveness"
+      {
+        "Humble Kingship": null
+      },
+      {
+        "True Worship": "Jesus says God's house was meant to be a place of prayer for every nation, but they have turned it into a hideout for thieves."
+      },
+      {
+        "Forgiveness": "When you pray, Jesus says, forgive anyone you hold something against, so your Father in heaven will forgive you too."
+      }
     ],
+    "intro": "Jesus enters Jerusalem as a humble king, clears the temple, and teaches about faith, prayer, and forgiving others.",
     "mainIdeas": [
       "Jesus enters Jerusalem on a colt and later drives out temple traders.",
       "The withered fig tree becomes an occasion to teach about faith, prayer, and forgiveness.",
@@ -1167,10 +1440,17 @@
     "book": "Mark",
     "chapter": 12,
     "themes": [
-      "Accountability",
-      "Wholehearted Love",
-      "Generosity"
+      {
+        "Accountability": "Jesus says the owner of the vineyard will come, kill those tenants, and give the vineyard to others."
+      },
+      {
+        "Wholehearted Love": "God's people are to love the Lord their God with all their heart, soul, mind, and strength."
+      },
+      {
+        "Generosity": "Jesus notes that the others gave out of their wealth, but she gave out of her poverty, putting in all she had to live on."
+      }
     ],
+    "intro": "Jesus answers critics in the temple, names love for God and neighbor as the greatest commands, and praises a widow's gift.",
     "mainIdeas": [
       "The tenants parable warns leaders who reject the owner's son.",
       "Jesus answers questions about tax, resurrection, and the greatest commandments.",
@@ -1197,10 +1477,17 @@
     "book": "Mark",
     "chapter": 13,
     "themes": [
-      "Watchfulness",
-      "Endurance",
-      "Discernment"
+      {
+        "Watchfulness": "Jesus tells them to keep watch, because they do not know when the owner of the house will return, whether evening, midnight, or dawn."
+      },
+      {
+        "Endurance": "Jesus warns that his followers will be hated because of him, but those who hold firm to the end will be saved."
+      },
+      {
+        "Discernment": "Jesus warns his disciples to watch out so that no one deceives them."
+      }
     ],
+    "intro": "Jesus foretells the temple's destruction and hard times ahead, urging his followers to stay faithful and alert for his return.",
     "mainIdeas": [
       "Jesus predicts the temple's destruction and warns of false claims, turmoil, and persecution.",
       "He describes severe distress and the coming of the Son of Man.",
@@ -1226,10 +1513,17 @@
     "book": "Mark",
     "chapter": 14,
     "themes": [
-      "Betrayal",
-      "Prayer",
-      "Failed Loyalty"
+      {
+        "Betrayal": "Judas Iscariot, one of the Twelve, goes to the chief priests to betray Jesus to them."
+      },
+      {
+        "Prayer": "Jesus prays to his Father, for whom everything is possible, to take this cup from him, yet asks for the Father's will, not his own."
+      },
+      {
+        "Failed Loyalty": "When the rooster crows, Peter remembers Jesus' warning that he would deny him three times, and he breaks down weeping."
+      }
     ],
+    "intro": "On his last night, Jesus shares a final meal, prays in anguish, and is betrayed, arrested, condemned, and denied.",
     "mainIdeas": [
       "A woman anoints Jesus, Judas arranges betrayal, and Jesus shares the Passover meal.",
       "Jesus prays in Gethsemane while his disciples sleep, then is arrested.",
@@ -1256,10 +1550,17 @@
     "book": "Mark",
     "chapter": 15,
     "themes": [
-      "Injustice",
-      "Crucifixion",
-      "Witness"
+      {
+        "Injustice": "Pilate asks what crime Jesus has committed, but the crowd only shouts louder for him to be crucified."
+      },
+      {
+        "Crucifixion": "They crucify Jesus and divide up his clothes, casting lots to see what each one will get."
+      },
+      {
+        "Witness": "The centurion standing in front of Jesus sees how he died and declares that surely this man was the Son of God."
+      }
     ],
+    "intro": "Pilate hands Jesus over to be mocked and crucified, and his death leads a Roman officer to call him God's Son.",
     "mainIdeas": [
       "Pilate releases Barabbas and hands Jesus over for crucifixion.",
       "Jesus is mocked, cries out, and dies as the temple curtain tears and a centurion identifies him as God's Son.",
@@ -1286,10 +1587,17 @@
     "book": "Mark",
     "chapter": 16,
     "themes": [
-      "Resurrection",
-      "Fear",
-      "Witness"
+      {
+        "Resurrection": "The women are told not to be alarmed, because Jesus the Nazarene, who was crucified, has risen and is not here."
+      },
+      {
+        "Fear": "Shaking and confused, the women run from the tomb and tell no one, because they are terrified."
+      },
+      {
+        "Witness": "The disciples go out and preach everywhere, and the Lord works with them, confirming his word by the signs that accompany it."
+      }
     ],
+    "intro": "Women find Jesus' tomb empty and hear he has risen, news that leaves them trembling and calls for a response.",
     "mainIdeas": [
       "Women bring spices and find the stone moved from the tomb.",
       "A young man announces that Jesus has risen and tells them to inform the disciples and Peter.",
@@ -1315,10 +1623,17 @@
     "book": "Luke",
     "chapter": 1,
     "themes": [
-      "Divine Promise",
-      "Unexpected Calling",
-      "Joy"
+      {
+        "Divine Promise": "Elizabeth declares blessed the one who has believed that the Lord would fulfill his promises to her."
+      },
+      {
+        "Unexpected Calling": null
+      },
+      {
+        "Joy": "Mary says her spirit rejoices in God her Savior."
+      }
     ],
+    "intro": "God announces the births of John and Jesus, and Mary and Zechariah praise him for keeping his promises.",
     "mainIdeas": [
       "An angel announces John's birth to Zechariah and Jesus' birth to Mary.",
       "Elizabeth welcomes Mary, who praises God for remembering the lowly.",
@@ -1345,10 +1660,17 @@
     "book": "Luke",
     "chapter": 2,
     "themes": [
-      "Good News",
-      "Divine Presence",
-      "Growth"
+      {
+        "Good News": "The angel tells them not to be afraid, for he brings good news that will cause great joy for all the people."
+      },
+      {
+        "Divine Presence": "An angel of the Lord appears to the shepherds, and the glory of the Lord shines all around them, leaving them terrified."
+      },
+      {
+        "Growth": "Jesus grows in wisdom and in stature, and in favor with both God and people."
+      }
     ],
+    "intro": "Jesus is born in Bethlehem, recognized by shepherds, Simeon, and Anna, and grows in wisdom and favor with God.",
     "mainIdeas": [
       "Jesus is born in Bethlehem, and shepherds hear and share the angelic announcement.",
       "Simeon and Anna recognize the child at the temple and speak about him.",
@@ -1375,10 +1697,17 @@
     "book": "Luke",
     "chapter": 3,
     "themes": [
-      "Repentance",
-      "Generosity",
-      "Beloved Son"
+      {
+        "Repentance": "John travels throughout the country around the Jordan, preaching a baptism of repentance for the forgiveness of sins."
+      },
+      {
+        "Generosity": "John tells people that anyone with two shirts should give one to someone who has none, and should share food the same way."
+      },
+      {
+        "Beloved Son": "As the Spirit comes down on Jesus, a voice from heaven says he is God's dearly loved Son, who brings God great joy."
+      }
     ],
+    "intro": "John the Baptist calls people to turn to God and live differently, and Jesus is baptized and affirmed as God's Son.",
     "mainIdeas": [
       "John calls for repentance expressed through sharing and fair treatment.",
       "He points to one who will baptize with the Holy Spirit and fire, and Herod imprisons him.",
@@ -1404,10 +1733,17 @@
     "book": "Luke",
     "chapter": 4,
     "themes": [
-      "Temptation",
-      "Good News",
-      "Rejection"
+      {
+        "Temptation": "For forty days Jesus is tempted by the devil, eating nothing during that time, and afterward he is hungry."
+      },
+      {
+        "Good News": "Jesus says he must proclaim the good news of God's kingdom to other towns as well, because that is why he was sent."
+      },
+      {
+        "Rejection": "The people drive Jesus out of town and take him to the brow of the hill, intending to throw him off the cliff."
+      }
     ],
+    "intro": "Jesus resists the devil's temptations, announces his mission of good news, is rejected in Nazareth, and heals many.",
     "mainIdeas": [
       "Jesus resists temptation in the wilderness.",
       "In Nazareth he reads a promise of good news and liberation, but the crowd turns against him.",
@@ -1434,10 +1770,17 @@
     "book": "Luke",
     "chapter": 5,
     "themes": [
-      "Calling",
-      "Forgiveness",
-      "Compassion"
+      {
+        "Calling": "Jesus sees a tax collector named Levi sitting at his booth and tells him to follow him."
+      },
+      {
+        "Forgiveness": "Seeing their faith, Jesus calls the man friend and tells him his sins are forgiven."
+      },
+      {
+        "Compassion": "Jesus reaches out and touches the man, says he is willing and tells him to be clean, and the leprosy leaves him at once."
+      }
     ],
+    "intro": "Jesus calls fishermen and a tax collector to follow him, heals the sick, forgives sins, and welcomes outsiders.",
     "mainIdeas": [
       "A remarkable catch leads Simon and others to leave their work and follow Jesus.",
       "Jesus cleanses a man with a skin disease and forgives and heals a paralyzed man.",
@@ -1463,10 +1806,17 @@
     "book": "Luke",
     "chapter": 6,
     "themes": [
-      "Enemy Love",
-      "Mercy",
-      "Obedience"
+      {
+        "Enemy Love": "Jesus tells his listeners to love their enemies and do good to those who hate them."
+      },
+      {
+        "Mercy": "Jesus tells them to be merciful, just as their Father is merciful."
+      },
+      {
+        "Obedience": "Jesus asks why people call him Lord, Lord, yet do not do what he says."
+      }
     ],
+    "intro": "Jesus chooses twelve apostles and teaches his followers to love enemies, show mercy, and put his words into practice.",
     "mainIdeas": [
       "Jesus disputes Sabbath restrictions, heals, and chooses twelve apostles.",
       "Blessings and woes challenge assumptions about wealth, hunger, sorrow, and acclaim.",
@@ -1493,10 +1843,17 @@
     "book": "Luke",
     "chapter": 7,
     "themes": [
-      "Faith",
-      "Compassion",
-      "Forgiveness"
+      {
+        "Faith": "Amazed, Jesus turns to the crowd and says he has not found such great faith even in Israel."
+      },
+      {
+        "Compassion": "When the Lord sees her, his heart goes out to her and he tells her not to cry."
+      },
+      {
+        "Forgiveness": "Jesus says the woman's many sins have been forgiven, as her great love shows, while those forgiven little love little."
+      }
     ],
+    "intro": "Jesus heals a soldier's servant, raises a widow's son, reassures John, and forgives a sinful woman who loves him greatly.",
     "mainIdeas": [
       "Jesus honors a centurion's faith and raises a widow's son at Nain.",
       "John's messengers hear Jesus point to his works, and Jesus speaks about John's role.",
@@ -1523,10 +1880,17 @@
     "book": "Luke",
     "chapter": 8,
     "themes": [
-      "Hearing",
-      "Deliverance",
-      "Faith"
+      {
+        "Hearing": "The seed on good soil stands for those with a noble and good heart, who hear the word, keep it, and by persevering produce a crop."
+      },
+      {
+        "Deliverance": "Townspeople find the man freed from demons sitting at Jesus' feet, dressed and in his right mind."
+      },
+      {
+        "Faith": "Jesus tells Jairus not to be afraid but just to believe, and she will be healed."
+      }
     ],
+    "intro": "Jesus teaches about truly hearing God's word, then calms a storm, frees a tormented man, and heals the sick.",
     "mainIdeas": [
       "Women support Jesus' traveling ministry, and he teaches about hearing the word.",
       "Jesus calms a storm and frees a man living among tombs.",
@@ -1553,10 +1917,17 @@
     "book": "Luke",
     "chapter": 9,
     "themes": [
-      "Mission",
-      "Divine Glory",
-      "Costly Discipleship"
+      {
+        "Mission": "Jesus sends them out to proclaim the kingdom of God and to heal the sick."
+      },
+      {
+        "Divine Glory": "As Jesus prays, the appearance of his face changes and his clothes become as bright as a flash of lightning."
+      },
+      {
+        "Costly Discipleship": "Jesus says anyone who wants to follow him must set aside their own wishes, take up their cross every day, and come after him."
+      }
     ],
+    "intro": "Jesus sends out the Twelve, is recognized as Messiah, is revealed in glory, and teaches the cost of following him.",
     "mainIdeas": [
       "Jesus sends the Twelve and feeds a crowd with a small supply.",
       "Peter identifies him as Messiah, and Jesus predicts suffering before the transfiguration.",
@@ -1583,10 +1954,17 @@
     "book": "Luke",
     "chapter": 10,
     "themes": [
-      "Mission",
-      "Neighbor Love",
-      "Attentive Presence"
+      {
+        "Mission": "The Lord appoints seventy-two others and sends them two by two ahead of him to every town and place he is about to go."
+      },
+      {
+        "Neighbor Love": "The expert in the law answers that one must love God with all heart, soul, strength, and mind, and love one's neighbor as oneself."
+      },
+      {
+        "Attentive Presence": "Martha's sister Mary sits at the Lord's feet, listening to what he says."
+      }
     ],
+    "intro": "Jesus sends out seventy-two messengers, tells the story of the good Samaritan, and praises Mary for listening at his feet.",
     "mainIdeas": [
       "Jesus sends a larger group ahead and rejoices in what God reveals.",
       "A legal expert's question prompts the story of a Samaritan who cares for an injured stranger.",
@@ -1613,10 +1991,17 @@
     "book": "Luke",
     "chapter": 11,
     "themes": [
-      "Prayer",
-      "Discernment",
-      "Integrity"
+      {
+        "Prayer": "When Jesus finished praying, one of his disciples asked him to teach them to pray, just as John taught his disciples."
+      },
+      {
+        "Discernment": "Jesus tells his hearers to make sure that the light within them is not actually darkness."
+      },
+      {
+        "Integrity": "Jesus tells the Pharisees they clean the outside of the cup and dish, but inside they are full of greed and wickedness."
+      }
     ],
+    "intro": "Jesus teaches his followers to pray boldly, answers his critics, and exposes religious leaders who only look clean.",
     "mainIdeas": [
       "Jesus teaches his disciples to pray and encourages persistent asking.",
       "He answers accusations about casting out demons and gives the sign of Jonah.",
@@ -1643,10 +2028,17 @@
     "book": "Luke",
     "chapter": 12,
     "themes": [
-      "Trust",
-      "Generosity",
-      "Readiness"
+      {
+        "Trust": "Even the hairs of your head are all counted, so do not be afraid, because you are worth more than many sparrows."
+      },
+      {
+        "Generosity": "Sell what you own and give to the poor, storing up treasure in heaven that no thief or moth can ruin."
+      },
+      {
+        "Readiness": "You also must be ready, because the Son of Man will come at an hour when you do not expect him."
+      }
     ],
+    "intro": "Jesus warns against hypocrisy and greed, urges trust instead of worry, and calls followers to stay ready.",
     "mainIdeas": [
       "Jesus warns against hypocrisy and greed, illustrated by a rich man's larger barns.",
       "He addresses worry and calls disciples to seek God's kingdom and give generously.",
@@ -1673,10 +2065,17 @@
     "book": "Luke",
     "chapter": 13,
     "themes": [
-      "Repentance",
-      "Compassion",
-      "Kingdom Growth"
+      {
+        "Repentance": "Jesus answers no, but warns that unless they repent, they too will all perish."
+      },
+      {
+        "Compassion": "When Jesus saw the crippled woman, he called her forward and told her she was set free from her infirmity."
+      },
+      {
+        "Kingdom Growth": "The kingdom is like a mustard seed a man planted in his garden, which grew into a tree where birds perched in its branches."
+      }
     ],
+    "intro": "Jesus urges people to turn from sin while there is time, heals on the Sabbath, and mourns over Jerusalem.",
     "mainIdeas": [
       "Jesus rejects the assumption that disaster proves greater guilt and calls his hearers to repent.",
       "He tells of a fig tree given more time and heals a woman on the Sabbath.",
@@ -1703,10 +2102,17 @@
     "book": "Luke",
     "chapter": 14,
     "themes": [
-      "Humility",
-      "Hospitality",
-      "Cost"
+      {
+        "Humility": "Everyone who lifts themselves up will be brought low, and everyone who humbles themselves will be lifted up."
+      },
+      {
+        "Hospitality": "When you host a banquet, invite the poor, the crippled, the lame and the blind."
+      },
+      {
+        "Cost": "Jesus says that anyone who does not give up everything they have cannot be his disciple."
+      }
     ],
+    "intro": "At a Pharisee's dinner Jesus teaches humility and generosity toward outsiders, then warns that following him costs everything.",
     "mainIdeas": [
       "Jesus heals on the Sabbath and speaks about choosing a lower place at a meal.",
       "He urges hospitality toward people who cannot repay and tells of a banquet whose invitations are refused.",
@@ -1733,10 +2139,17 @@
     "book": "Luke",
     "chapter": 15,
     "themes": [
-      "Seeking",
-      "Repentance",
-      "Shared Joy"
+      {
+        "Seeking": "A man with a hundred sheep who loses one leaves the ninety-nine in the open country and goes after the lost one until he finds it."
+      },
+      {
+        "Repentance": "The younger son decides to go home and admit to his father that he has sinned against God and against him."
+      },
+      {
+        "Shared Joy": "The shepherd goes home, calls his friends and neighbors together, and asks them to rejoice with him because he has found his lost sheep."
+      }
     ],
+    "intro": "Jesus answers critics with three stories of lost things found, showing God's joy when one person comes home.",
     "mainIdeas": [
       "Criticism of Jesus' welcome prompts stories of a lost sheep and coin.",
       "A father welcomes back a son who squandered his inheritance.",
@@ -1762,10 +2175,17 @@
     "book": "Luke",
     "chapter": 16,
     "themes": [
-      "Stewardship",
-      "Divided Loyalty",
-      "Neglected Need"
+      {
+        "Stewardship": "Someone who is faithful with small things can be trusted with big things, and dishonesty in little matters shows up in larger ones."
+      },
+      {
+        "Divided Loyalty": "No one can work for two bosses at once, so you cannot be devoted to both God and money."
+      },
+      {
+        "Neglected Need": "The beggar longed to eat what fell from the rich man's table, and even the dogs came and licked his sores."
+      }
     ],
+    "intro": "Jesus teaches that handling money reveals the heart, and wealth cannot replace loyalty to God or care for the poor.",
     "mainIdeas": [
       "The shrewd manager story prompts teaching about trustworthy use of wealth.",
       "Jesus says a person cannot serve God and money and confronts self-justification.",
@@ -1792,10 +2212,17 @@
     "book": "Luke",
     "chapter": 17,
     "themes": [
-      "Forgiveness",
-      "Gratitude",
-      "Watchfulness"
+      {
+        "Forgiveness": "Even if someone wrongs you seven times in one day and comes back each time saying sorry, you must forgive them."
+      },
+      {
+        "Gratitude": "The healed man threw himself at Jesus' feet and thanked him, and he was a Samaritan."
+      },
+      {
+        "Watchfulness": null
+      }
     ],
+    "intro": "Jesus teaches about forgiveness, faith, and humble service, heals ten men, and warns that his return will come suddenly.",
     "mainIdeas": [
       "Jesus teaches about stumbling, repeated forgiveness, faith, and serving without demanding praise.",
       "Ten men with a skin disease are cleansed, and only a Samaritan returns to give thanks.",
@@ -1822,10 +2249,17 @@
     "book": "Luke",
     "chapter": 18,
     "themes": [
-      "Persistent Prayer",
-      "Humility",
-      "Dependence"
+      {
+        "Persistent Prayer": "Jesus told a story to show his followers that they should keep on praying and never lose heart."
+      },
+      {
+        "Humility": "The tax collector stood at a distance, would not even look up to heaven, and beat his breast, asking God to have mercy on him, a sinner."
+      },
+      {
+        "Dependence": "Jesus replied that what is impossible for people is possible with God."
+      }
     ],
+    "intro": "Jesus teaches persistent, humble prayer, welcomes children, challenges a rich ruler, and heals a blind beggar.",
     "mainIdeas": [
       "The persistent widow and the praying tax collector illustrate different aspects of prayer.",
       "Jesus welcomes children and challenges a rich ruler about possessions.",
@@ -1852,10 +2286,17 @@
     "book": "Luke",
     "chapter": 19,
     "themes": [
-      "Restitution",
-      "Accountability",
-      "Humble Kingship"
+      {
+        "Restitution": "Zacchaeus told the Lord he was giving half his possessions to the poor, and if he had cheated anyone, he would pay back four times the amount."
+      },
+      {
+        "Accountability": "When the new king returned, he called in his servants to find out what each had earned with the money he left them."
+      },
+      {
+        "Humble Kingship": null
+      }
     ],
+    "intro": "Jesus saves Zacchaeus, teaches that servants must answer for what they are given, and enters Jerusalem humbly.",
     "mainIdeas": [
       "Jesus welcomes Zacchaeus, whose response includes restitution and generosity.",
       "A parable of entrusted money addresses expectations about the kingdom and accountability.",
@@ -1882,10 +2323,17 @@
     "book": "Luke",
     "chapter": 20,
     "themes": [
-      "Rejection",
-      "Discernment",
-      "Hope"
+      {
+        "Rejection": "Jesus looked straight at them and asked what the Scripture means when it says the stone the builders rejected has become the cornerstone."
+      },
+      {
+        "Discernment": "Jesus saw right through the deceitfulness of the spies and answered them."
+      },
+      {
+        "Hope": null
+      }
     ],
+    "intro": "Religious leaders try to trap Jesus, but he exposes their rejection of God and points to the hope of resurrection.",
     "mainIdeas": [
       "Leaders question Jesus' authority, and the tenants parable describes rejection of the owner's son.",
       "Jesus answers a trap about taxes and a challenge about resurrection.",
@@ -1912,10 +2360,17 @@
     "book": "Luke",
     "chapter": 21,
     "themes": [
-      "Generosity",
-      "Endurance",
-      "Watchfulness"
+      {
+        "Generosity": "The others gave their gifts out of their wealth, but she gave out of her poverty, putting in all she had to live on."
+      },
+      {
+        "Endurance": "Jesus tells his followers to stand firm, and by doing so they will win life."
+      },
+      {
+        "Watchfulness": "Always keep watch and pray that you may escape all that is about to happen and be able to stand before the Son of Man."
+      }
     ],
+    "intro": "Jesus praises a poor widow's gift, foretells the temple's fall and hard times, and urges his followers to stay alert.",
     "mainIdeas": [
       "Jesus notices a widow's gift and predicts the temple's destruction.",
       "He warns of persecution, upheaval, and Jerusalem's distress.",
@@ -1942,10 +2397,17 @@
     "book": "Luke",
     "chapter": 22,
     "themes": [
-      "Service",
-      "Prayer",
-      "Betrayal"
+      {
+        "Service": "Jesus asks whether the one at the table is greater than the one who serves, yet says he is among them as one who serves."
+      },
+      {
+        "Prayer": "Jesus prays, asking the Father to take this cup from him if he is willing, yet not his own will but the Father's be done."
+      },
+      {
+        "Betrayal": "Jesus asked Judas whether he was betraying the Son of Man with a kiss."
+      }
     ],
+    "intro": "On the night before his death, Jesus shares the Last Supper, prays in anguish, and is betrayed, arrested, and denied by Peter.",
     "mainIdeas": [
       "Judas arranges betrayal, and Jesus shares a Passover meal with his disciples.",
       "Jesus answers their dispute about greatness with teaching on service and warns Peter of his denial.",
@@ -1972,10 +2434,17 @@
     "book": "Luke",
     "chapter": 23,
     "themes": [
-      "Mercy",
-      "Injustice",
-      "Crucifixion"
+      {
+        "Mercy": "Jesus asked the Father to forgive them, because they did not know what they were doing."
+      },
+      {
+        "Injustice": "The criminal said they were being punished justly for what they had done, but this man had done nothing wrong."
+      },
+      {
+        "Crucifixion": "At the place called the Skull, Jesus was crucified between two criminals, one on each side of him."
+      }
     ],
+    "intro": "Though Pilate finds him innocent, Jesus is crucified, forgives his killers, promises paradise to a criminal, and is laid in a tomb.",
     "mainIdeas": [
       "Pilate and Herod question Jesus, and Pilate hands him over amid demands for crucifixion.",
       "Jesus addresses mourning women and promises companionship in paradise to a condemned man.",
@@ -2002,10 +2471,17 @@
     "book": "Luke",
     "chapter": 24,
     "themes": [
-      "Resurrection",
-      "Understanding",
-      "Witness"
+      {
+        "Resurrection": "The men told the women that Jesus was not here but had risen, and reminded them of what he had told them in Galilee."
+      },
+      {
+        "Understanding": "Jesus opened their minds so that they could understand the Scriptures."
+      },
+      {
+        "Witness": "Jesus tells his followers that they are witnesses of these things."
+      }
     ],
+    "intro": "Jesus rises from the dead, opens his followers' minds to the Scriptures, and sends them out as his witnesses.",
     "mainIdeas": [
       "Women find the tomb empty and report the message that Jesus has risen.",
       "Jesus explains Scripture to travelers to Emmaus, who recognize him at the meal.",
@@ -2032,10 +2508,17 @@
     "book": "John",
     "chapter": 1,
     "themes": [
-      "Incarnation",
-      "Witness",
-      "Calling"
+      {
+        "Incarnation": "The Word became flesh and lived among us, and we saw his glory as the one and only Son from the Father, full of grace and truth."
+      },
+      {
+        "Witness": "John declares that he has seen and now testifies that this man is God's Chosen One."
+      },
+      {
+        "Calling": "As Jesus set out for Galilee, he found Philip and told him to follow him."
+      }
     ],
+    "intro": "John introduces Jesus as the eternal Word who became human, is announced by John the Baptist, and gathers his first followers.",
     "mainIdeas": [
       "The Word is with God, shares in creation, and becomes flesh.",
       "John testifies about Jesus and identifies him as the Lamb of God.",
@@ -2062,10 +2545,17 @@
     "book": "John",
     "chapter": 2,
     "themes": [
-      "Abundance",
-      "Sacred Space",
-      "Signs"
+      {
+        "Abundance": null
+      },
+      {
+        "Sacred Space": "Jesus told the dove sellers to get these things out and stop turning his Father's house into a market."
+      },
+      {
+        "Signs": "What Jesus did at Cana in Galilee was the first of the signs that revealed his glory, and his disciples believed in him."
+      }
     ],
+    "intro": "Jesus turns water into wine as his first sign and clears the temple, pointing ahead to his own death and resurrection.",
     "mainIdeas": [
       "Jesus turns water into wine at a wedding in Cana, revealing his glory to disciples.",
       "At Passover he clears traders from the temple.",
@@ -2091,10 +2581,17 @@
     "book": "John",
     "chapter": 3,
     "themes": [
-      "New Birth",
-      "Divine Love",
-      "Faith"
+      {
+        "New Birth": "Jesus told Nicodemus that no one can see the kingdom of God unless they are born again."
+      },
+      {
+        "Divine Love": "God loved the world so much that he gave his only Son, so everyone who trusts in him can have life that never ends."
+      },
+      {
+        "Faith": "Believing in the Son brings eternal life, but whoever rejects the Son will not see life, because God's wrath remains on them."
+      }
     ],
+    "intro": "Jesus tells Nicodemus that people need new life from God's Spirit, revealing that God's love offers eternal life through his Son.",
     "mainIdeas": [
       "Jesus tells Nicodemus about birth from above and the work of the Spirit.",
       "The chapter connects God's love and the lifting up of the Son with eternal life.",
@@ -2121,10 +2618,17 @@
     "book": "John",
     "chapter": 4,
     "themes": [
-      "Living Water",
-      "True Worship",
-      "Witness"
+      {
+        "Living Water": "The water Jesus gives satisfies forever, becoming a spring inside a person that flows into eternal life."
+      },
+      {
+        "True Worship": "God is spirit, so those who worship him must worship in the Spirit and in truth."
+      },
+      {
+        "Witness": "Many Samaritans in the town believed in Jesus because the woman told them he knew everything she had ever done."
+      }
     ],
+    "intro": "Jesus offers a Samaritan woman living water, her town comes to believe, and he heals an official's son from afar.",
     "mainIdeas": [
       "Jesus speaks with a Samaritan woman about living water and worship in Spirit and truth.",
       "She tells her town about him, and many come to believe.",
@@ -2151,10 +2655,17 @@
     "book": "John",
     "chapter": 5,
     "themes": [
-      "Healing",
-      "Divine Authority",
-      "Testimony"
+      {
+        "Healing": "At once the man was cured, and he picked up his mat and walked."
+      },
+      {
+        "Divine Authority": "Just as the Father raises the dead and gives them life, the Son also gives life to whomever he chooses."
+      },
+      {
+        "Testimony": "Jesus tells the leaders that the very Scriptures they study so carefully are pointing to him."
+      }
     ],
+    "intro": "Jesus heals a disabled man on the Sabbath and claims the Father has given him power over life and judgment.",
     "mainIdeas": [
       "Jesus heals a man at Bethesda on the Sabbath.",
       "He speaks of the Son's work in giving life and exercising judgment.",
@@ -2181,10 +2692,17 @@
     "book": "John",
     "chapter": 6,
     "themes": [
-      "Provision",
-      "Spiritual Nourishment",
-      "Perseverance"
+      {
+        "Provision": "Jesus took the loaves, gave thanks, and gave the seated people as much as they wanted, and he did the same with the fish."
+      },
+      {
+        "Spiritual Nourishment": "Jesus says he is the bread of life, and whoever comes to him will never go hungry or thirsty again."
+      },
+      {
+        "Perseverance": "Simon Peter asked the Lord who else they could go to, since he has the words of eternal life."
+      }
     ],
+    "intro": "Jesus feeds a huge crowd and calls himself the bread of life, but his hard teaching causes many followers to walk away.",
     "mainIdeas": [
       "Jesus feeds a crowd and walks across the water to his disciples.",
       "He redirects people seeking bread toward himself as the bread of life.",
@@ -2211,10 +2729,17 @@
     "book": "John",
     "chapter": 7,
     "themes": [
-      "Discernment",
-      "Living Water",
-      "Division"
+      {
+        "Discernment": "Jesus tells the crowd to stop judging by how things look on the surface and to judge fairly instead."
+      },
+      {
+        "Living Water": "Whoever believes in Jesus, as Scripture says, will have rivers of living water flowing from within them."
+      },
+      {
+        "Division": "So the people in the crowd were divided because of Jesus."
+      }
     ],
+    "intro": "At the Festival of Tabernacles, Jesus teaches boldly and offers living water, leaving the crowds divided over him.",
     "mainIdeas": [
       "Jesus goes to the festival after initially remaining behind and teaches publicly.",
       "People dispute his authority and identity, and he urges judgment beyond appearances.",
@@ -2241,10 +2766,17 @@
     "book": "John",
     "chapter": 8,
     "themes": [
-      "Light",
-      "Truth",
-      "Freedom"
+      {
+        "Light": "Jesus says he is the light of the world, and whoever follows him will never wander in darkness but will have light that gives life."
+      },
+      {
+        "Truth": "Then they will come to know the truth, and that truth will set them free."
+      },
+      {
+        "Freedom": "Jesus says that if the Son sets you free, you will be free indeed."
+      }
     ],
+    "intro": "Jesus shows mercy to an accused woman, calls himself the light of the world, and promises freedom through truth, angering his opponents.",
     "mainIdeas": [
       "In the opening account, absent from the earliest manuscripts, Jesus challenges the accusers and speaks with the woman brought before him.",
       "Jesus calls himself the light of the world and speaks about the Father's testimony.",
@@ -2271,10 +2803,17 @@
     "book": "John",
     "chapter": 9,
     "themes": [
-      "Sight",
-      "Witness",
-      "Spiritual Blindness"
+      {
+        "Sight": "The blind man washed in the Pool of Siloam as Jesus told him and came home able to see."
+      },
+      {
+        "Witness": "The healed man said he did not know whether Jesus was a sinner, but one thing he knew: he was blind and now he could see."
+      },
+      {
+        "Spiritual Blindness": "Jesus says that if they were blind they would not be guilty of sin, but since they claim they can see, their guilt remains."
+      }
     ],
+    "intro": "Jesus heals a man born blind who boldly speaks up for him, while the religious leaders who claim to see remain blind.",
     "mainIdeas": [
       "Jesus heals a man blind from birth after rejecting an assumption that the condition proves personal or parental sin.",
       "The man repeatedly tells what happened and is cast out after questioning.",
@@ -2301,10 +2840,17 @@
     "book": "John",
     "chapter": 10,
     "themes": [
-      "Divine Care",
-      "Belonging",
-      "Trust"
+      {
+        "Divine Care": "Jesus is the good shepherd, and the good shepherd lays down his life for the sheep."
+      },
+      {
+        "Belonging": "Jesus is the good shepherd who knows his sheep, and his sheep know him."
+      },
+      {
+        "Trust": "The shepherd goes on ahead of his sheep, and they follow him because they know his voice."
+      }
     ],
+    "intro": "Jesus calls himself the good shepherd who gives his life for his sheep and keeps them safe, stirring belief and opposition.",
     "mainIdeas": [
       "Jesus describes himself as the gate and the good shepherd who knows his sheep and lays down his life.",
       "He speaks of other sheep joining one flock and of the security of those who hear him.",
@@ -2331,10 +2877,17 @@
     "book": "John",
     "chapter": 11,
     "themes": [
-      "Grief",
-      "Resurrection",
-      "Faith"
+      {
+        "Grief": "When Jesus saw Mary and the Jews with her weeping, he was deeply moved in spirit and troubled."
+      },
+      {
+        "Resurrection": "Jesus tells Martha that he is the resurrection and the life, and whoever believes in him will live even after dying."
+      },
+      {
+        "Faith": "Martha declared her belief that Jesus is the Messiah, the Son of God promised to come into the world."
+      }
     ],
+    "intro": "Jesus grieves with Mary and Martha and raises Lazarus from the dead, prompting the leaders to plot his death.",
     "mainIdeas": [
       "Jesus comes after Lazarus has died, speaks with Martha, and weeps with those who mourn.",
       "He calls Lazarus from the tomb, and witnesses respond in different ways.",
@@ -2361,10 +2914,17 @@
     "book": "John",
     "chapter": 12,
     "themes": [
-      "Devotion",
-      "Glory",
-      "Sacrifice"
+      {
+        "Devotion": "Mary poured a pint of costly perfume on Jesus' feet and wiped them with her hair, filling the house with its scent."
+      },
+      {
+        "Glory": "Jesus prays for the Father to bring honor to his name, and a voice from heaven answers that he has done so and will again."
+      },
+      {
+        "Sacrifice": "Unless a kernel of wheat falls to the ground and dies, it stays a single seed, but if it dies, it produces many seeds."
+      }
     ],
+    "intro": "Mary anoints Jesus, crowds welcome him into Jerusalem, and Jesus explains that his coming death will bring life to many.",
     "mainIdeas": [
       "Mary anoints Jesus' feet, and Jesus connects the action with his burial.",
       "Jesus enters Jerusalem, and the arrival of Greek visitors precedes his teaching about a grain dying to bear fruit.",
@@ -2391,10 +2951,17 @@
     "book": "John",
     "chapter": 13,
     "themes": [
-      "Servant Love",
-      "Betrayal",
-      "Discipleship"
+      {
+        "Servant Love": "Since Jesus, their Lord and Teacher, has washed their feet, they also should wash one another's feet."
+      },
+      {
+        "Betrayal": "Troubled in spirit, Jesus declared to his disciples that one of them was going to betray him."
+      },
+      {
+        "Discipleship": "Everyone will recognize Jesus' true followers by the love they show to one another."
+      }
     ],
+    "intro": "At his final meal Jesus washes his disciples' feet, foretells betrayal and denial, and commands them to love one another.",
     "mainIdeas": [
       "Jesus washes the disciples' feet and calls them to follow his example.",
       "He identifies the betrayer, and Judas leaves.",
@@ -2421,10 +2988,17 @@
     "book": "John",
     "chapter": 14,
     "themes": [
-      "Divine Presence",
-      "Peace",
-      "Trust"
+      {
+        "Divine Presence": "Jesus promises that he and the Father will come and make their home with anyone who loves him and follows his teaching."
+      },
+      {
+        "Peace": "Jesus leaves his own peace with his followers, giving it differently than the world gives, and tells them not to be troubled or afraid."
+      },
+      {
+        "Trust": "Jesus tells his disciples not to let their hearts be troubled, saying that since they believe in God, they should believe in him too."
+      }
     ],
+    "intro": "On his last night with them, Jesus comforts his anxious disciples and promises them the Spirit and his peace.",
     "mainIdeas": [
       "Jesus comforts his disciples and speaks of going to the Father and preparing a place.",
       "He describes himself as the way to the Father and promises the Spirit as helper.",
@@ -2451,10 +3025,17 @@
     "book": "John",
     "chapter": 15,
     "themes": [
-      "Abiding",
-      "Fruitfulness",
-      "Love"
+      {
+        "Abiding": "Jesus tells his followers to remain in him as he remains in them, because no branch bears fruit apart from the vine, and neither can they."
+      },
+      {
+        "Fruitfulness": "Jesus says he is the vine and they are the branches; whoever remains in him bears much fruit, but apart from him they can do nothing."
+      },
+      {
+        "Love": "The greatest love anyone can show is to give up their own life for the sake of their friends."
+      }
     ],
+    "intro": "Jesus pictures himself as a vine and his followers as branches, calling them to stay connected and love one another.",
     "mainIdeas": [
       "Jesus compares himself to a vine and his disciples to branches that bear fruit by remaining in him.",
       "He commands mutual love and calls his disciples friends.",
@@ -2481,10 +3062,17 @@
     "book": "John",
     "chapter": 16,
     "themes": [
-      "Divine Spirit",
-      "Grief",
-      "Overcoming"
+      {
+        "Divine Spirit": "When the Spirit of truth comes, he will lead Jesus' followers into all truth and tell them what is still to come."
+      },
+      {
+        "Grief": "Jesus tells his disciples they will weep and mourn while the world celebrates, but their sorrow will be turned into joy."
+      },
+      {
+        "Overcoming": "Jesus warns that life in this world will bring trouble, but urges his followers to take courage because he has already defeated the world."
+      }
     ],
+    "intro": "Jesus prepares his disciples for persecution and his departure, promising the Spirit's guidance and a lasting joy that will follow their sorrow.",
     "mainIdeas": [
       "Jesus warns disciples of coming opposition and explains why his departure matters.",
       "He describes the Spirit's work in conviction and guidance.",
@@ -2511,10 +3099,17 @@
     "book": "John",
     "chapter": 17,
     "themes": [
-      "Intercession",
-      "Unity",
-      "Divine Love"
+      {
+        "Intercession": "Jesus asks the Father not to remove his followers from the world but to guard them from the evil one."
+      },
+      {
+        "Unity": "Jesus prays that all believers will be one, just as the Father is in him and he is in the Father, so the world will believe the Father sent him."
+      },
+      {
+        "Divine Love": "Jesus promises to keep making the Father known so that the Father's love for him will live in his followers."
+      }
     ],
+    "intro": "Before his arrest, Jesus prays for his own glory, for his disciples' protection, and for the unity of everyone who will believe.",
     "mainIdeas": [
       "Jesus prays that the Father will glorify him as his work reaches its culmination.",
       "He asks for protection and sanctification for the disciples he sends into the world.",
@@ -2541,10 +3136,17 @@
     "book": "John",
     "chapter": 18,
     "themes": [
-      "Arrest",
-      "Truth",
-      "Denial"
+      {
+        "Arrest": "The soldiers and their commander, along with the Jewish officials, arrested Jesus and tied him up."
+      },
+      {
+        "Truth": "Jesus tells Pilate he was born and came into the world to testify to the truth, and everyone on the side of truth listens to him."
+      },
+      {
+        "Denial": "Peter denied it once more, and at that very moment a rooster began to crow."
+      }
     ],
+    "intro": "Jesus calmly submits to arrest and questioning by the high priest and Pilate, while Peter, under pressure, three times denies knowing him.",
     "mainIdeas": [
       "Jesus willingly faces arrest and challenges Peter's use of the sword.",
       "Religious authorities question Jesus while Peter denies being his disciple.",
@@ -2571,10 +3173,17 @@
     "book": "John",
     "chapter": 19,
     "themes": [
-      "Crucifixion",
-      "Fulfillment",
-      "Burial"
+      {
+        "Crucifixion": "There the soldiers crucified Jesus along with two other men, one on each side and Jesus in the middle."
+      },
+      {
+        "Fulfillment": "The soldiers agreed not to tear Jesus' garment but to cast lots for it, fulfilling the scripture about dividing his clothes and casting lots for his garment."
+      },
+      {
+        "Burial": "The two men wrapped Jesus' body with spices in strips of linen, following Jewish burial customs."
+      }
     ],
+    "intro": "Pilate hands Jesus over to be crucified, Jesus dies having finished his work, and Joseph and Nicodemus lovingly bury him.",
     "mainIdeas": [
       "Pilate has Jesus flogged and eventually hands him over for crucifixion.",
       "Jesus entrusts his mother to the beloved disciple and dies after declaring his work finished.",
@@ -2601,10 +3210,17 @@
     "book": "John",
     "chapter": 20,
     "themes": [
-      "Resurrection",
-      "Belief",
-      "Mission"
+      {
+        "Resurrection": "The disciples still did not understand from Scripture that Jesus had to rise from the dead."
+      },
+      {
+        "Belief": "Jesus says that one who has seen him has believed, but those who believe without having seen are blessed."
+      },
+      {
+        "Mission": "Jesus greets his disciples with peace and tells them he is sending them out, just as the Father sent him."
+      }
     ],
+    "intro": "Jesus rises from the dead and appears to Mary Magdalene, his disciples, and doubting Thomas, inviting belief.",
     "mainIdeas": [
       "Mary Magdalene finds the tomb open and later recognizes Jesus when he calls her by name.",
       "Jesus appears to the disciples, gives peace, and sends them as he was sent.",
@@ -2631,10 +3247,17 @@
     "book": "John",
     "chapter": 21,
     "themes": [
-      "Restoration",
-      "Calling",
-      "Faithful Love"
+      {
+        "Restoration": null
+      },
+      {
+        "Calling": "Jesus tells Peter that if he wants the other disciple to remain alive until he returns, that is no concern of Peter's; Peter must follow him."
+      },
+      {
+        "Faithful Love": null
+      }
     ],
+    "intro": "The risen Jesus meets his disciples by the lake, provides a huge catch, and lovingly restores Peter.",
     "mainIdeas": [
       "The risen Jesus meets disciples fishing and shares breakfast after a remarkable catch.",
       "Jesus asks Peter three times about his love and entrusts him with care for his sheep.",
@@ -2660,10 +3283,17 @@
     "book": "Acts",
     "chapter": 1,
     "themes": [
-      "Witness",
-      "Waiting",
-      "Shared Prayer"
+      {
+        "Witness": "Jesus promises that the Holy Spirit will give his followers power to tell about him from Jerusalem to the farthest parts of the world."
+      },
+      {
+        "Waiting": "Jesus tells his followers to stay in Jerusalem and wait for the gift his Father promised to send."
+      },
+      {
+        "Shared Prayer": "They all joined together constantly in prayer, along with the women, Mary the mother of Jesus, and his brothers."
+      }
     ],
+    "intro": "Before returning to heaven, Jesus promises his followers the Spirit's power to be his witnesses, and they wait in prayer.",
     "mainIdeas": [
       "The risen Jesus speaks about God's kingdom and promises the Holy Spirit for witness.",
       "He is taken up, and his followers return to Jerusalem and pray together.",
@@ -2689,10 +3319,17 @@
     "book": "Acts",
     "chapter": 2,
     "themes": [
-      "Holy Spirit",
-      "Repentance",
-      "Shared Life"
+      {
+        "Holy Spirit": "All the believers were filled with the Holy Spirit and began speaking in other languages as the Spirit gave them the ability."
+      },
+      {
+        "Repentance": "Peter urges everyone to turn from their sins and be baptized in Jesus' name, promising forgiveness and the gift of the Holy Spirit."
+      },
+      {
+        "Shared Life": "The believers stayed close together and treated everything they owned as belonging to all of them."
+      }
     ],
+    "intro": "The Holy Spirit comes at Pentecost, Peter boldly preaches about Jesus, and thousands join a new community marked by sharing and praise.",
     "mainIdeas": [
       "The Spirit comes at Pentecost and people hear God's deeds in their own languages.",
       "Peter proclaims Jesus' resurrection and calls listeners to repent and be baptized.",
@@ -2719,10 +3356,17 @@
     "book": "Acts",
     "chapter": 3,
     "themes": [
-      "Healing",
-      "Witness",
-      "Restoration"
+      {
+        "Healing": "Peter says that faith in Jesus' name has made this man strong and completely healed him, as everyone can see."
+      },
+      {
+        "Witness": "Peter tells the crowd they killed the source of life, but God raised Jesus from the dead, and the apostles saw it themselves."
+      },
+      {
+        "Restoration": "Heaven must receive the Messiah until the time comes for God to restore everything, as he promised long ago through his holy prophets."
+      }
     ],
+    "intro": "Peter heals a man lame from birth in Jesus' name and urges the amazed crowd to turn back to God.",
     "mainIdeas": [
       "Peter and John meet a man unable to walk who asks for money at the temple.",
       "Peter invokes Jesus' name, and the man walks and praises God.",
@@ -2748,10 +3392,17 @@
     "book": "Acts",
     "chapter": 4,
     "themes": [
-      "Courage",
-      "Prayer",
-      "Generosity"
+      {
+        "Courage": "The council was amazed at the courage of Peter and John, ordinary men without formal training, and realized they had been with Jesus."
+      },
+      {
+        "Prayer": "The believers ask the Lord to consider the threats against them and enable his servants to speak his word with great boldness."
+      },
+      {
+        "Generosity": "There were no needy people among the believers, because from time to time those who owned land or houses sold them and brought the money."
+      }
     ],
+    "intro": "Arrested for preaching, Peter and John refuse to be silenced, the church prays for boldness, and believers generously share everything they have.",
     "mainIdeas": [
       "Peter and John are questioned about the healing and proclaim Jesus' resurrection.",
       "They refuse to stop speaking and join the believers in praying for boldness.",
@@ -2778,10 +3429,17 @@
     "book": "Acts",
     "chapter": 5,
     "themes": [
-      "Integrity",
-      "Witness",
-      "Perseverance"
+      {
+        "Integrity": "Peter reminds Ananias that the land and its sale money were his own, and asks why he did this, since he lied not just to people but to God."
+      },
+      {
+        "Witness": "The apostles say they are witnesses of these things, and so is the Holy Spirit, whom God has given to those who obey him."
+      },
+      {
+        "Perseverance": "Every day, in the temple and in homes, the apostles kept teaching and announcing the good news that Jesus is the Messiah."
+      }
     ],
+    "intro": "God judges Ananias and Sapphira for their dishonesty, while the apostles keep healing and preaching despite arrest, beatings, and threats.",
     "mainIdeas": [
       "Ananias and Sapphira misrepresent their gift and die after being confronted.",
       "The apostles heal and teach, and after arrest they return to the temple when released by an angel.",
@@ -2808,10 +3466,17 @@
     "book": "Acts",
     "chapter": 6,
     "themes": [
-      "Equity",
-      "Delegation",
-      "False Accusation"
+      {
+        "Equity": "As the church grew, Greek-speaking believers complained that their widows were being left out of the daily food distribution."
+      },
+      {
+        "Delegation": "The apostles ask the believers to choose seven men known for wisdom and the Spirit and put them in charge of this task."
+      },
+      {
+        "False Accusation": "False witnesses claimed that Stephen never stopped speaking against the temple and the law of Moses."
+      }
     ],
+    "intro": "The church appoints seven trusted men to care fairly for overlooked widows, and Stephen is arrested on false charges.",
     "mainIdeas": [
       "Greek-speaking believers complain that their widows are overlooked in daily distribution.",
       "The community chooses seven to address the need, and the apostles pray and lay hands on them.",
@@ -2837,10 +3502,17 @@
     "book": "Acts",
     "chapter": 7,
     "themes": [
-      "Remembrance",
-      "Rejected Messengers",
-      "Forgiveness"
+      {
+        "Remembrance": null
+      },
+      {
+        "Rejected Messengers": "Stephen asks whether there was any prophet their ancestors did not persecute, since they even killed those who foretold the Righteous One."
+      },
+      {
+        "Forgiveness": "Stephen fell on his knees and cried out, asking the Lord not to hold this sin against them."
+      }
     ],
+    "intro": "Stephen retells Israel's history to expose a pattern of rejecting God's messengers, and he is stoned while praying for his killers.",
     "mainIdeas": [
       "Stephen recounts God's dealings with Abraham, Joseph, Moses, and Israel.",
       "He challenges the idea that God is confined to a building and accuses his hearers of resisting the Spirit.",
@@ -2867,10 +3539,17 @@
     "book": "Acts",
     "chapter": 8,
     "themes": [
-      "Scattering",
-      "Inclusion",
-      "Humility"
+      {
+        "Scattering": "The people who had been scattered preached the word everywhere they went."
+      },
+      {
+        "Inclusion": null
+      },
+      {
+        "Humility": null
+      }
     ],
+    "intro": "Persecution scatters the believers, and through Philip the message about Jesus spreads to Samaria and to an Ethiopian official.",
     "mainIdeas": [
       "Persecution scatters believers, and Philip proclaims Christ in Samaria.",
       "Simon is rebuked for trying to buy authority connected with the Spirit.",
@@ -2897,10 +3576,17 @@
     "book": "Acts",
     "chapter": 9,
     "themes": [
-      "Conversion",
-      "Trust",
-      "Restoration"
+      {
+        "Conversion": "Something like scales fell from Saul's eyes so that he could see again, and he got up and was baptized."
+      },
+      {
+        "Trust": null
+      },
+      {
+        "Restoration": "Peter knelt and prayed, then told the dead Tabitha to get up, and she opened her eyes and sat up."
+      }
     ],
+    "intro": "The risen Jesus stops Saul the persecutor and turns him into a bold preacher, while Peter heals Aeneas and raises Tabitha.",
     "mainIdeas": [
       "Jesus confronts Saul on the road to Damascus, and Ananias reluctantly goes to him.",
       "Saul regains sight, is baptized, and preaches, while Barnabas later helps him gain a hearing in Jerusalem.",
@@ -2927,10 +3613,17 @@
     "book": "Acts",
     "chapter": 10,
     "themes": [
-      "Inclusion",
-      "Discernment",
-      "Holy Spirit"
+      {
+        "Inclusion": "God accepts people from every nation who fear him and do what is right."
+      },
+      {
+        "Discernment": null
+      },
+      {
+        "Holy Spirit": "While Peter was still speaking, the Holy Spirit came upon everyone who was listening to the message."
+      }
     ],
+    "intro": "God sends Peter to the Roman officer Cornelius, showing that the good news and the Spirit are for Gentiles too.",
     "mainIdeas": [
       "Cornelius receives direction to send for Peter, and Peter sees a vision challenging categories of purity.",
       "Peter enters Cornelius's home and proclaims Jesus without favoritism.",
@@ -2957,10 +3650,17 @@
     "book": "Acts",
     "chapter": 11,
     "themes": [
-      "Accountability",
-      "Inclusion",
-      "Shared Support"
+      {
+        "Accountability": null
+      },
+      {
+        "Inclusion": "After hearing Peter, the believers praised God that he had given even Gentiles the chance to turn to him and find life."
+      },
+      {
+        "Shared Support": "The disciples decided that each would give as much as they could to help the brothers and sisters living in Judea."
+      }
     ],
+    "intro": "Peter convinces doubting believers that God has welcomed Gentiles, and the mixed church at Antioch grows and sends famine relief to Judea.",
     "mainIdeas": [
       "Peter explains to Jerusalem believers how the Spirit came upon Gentiles.",
       "Barnabas encourages the believers at Antioch and brings Saul to teach with him.",
@@ -2987,10 +3687,17 @@
     "book": "Acts",
     "chapter": 12,
     "themes": [
-      "Persecution",
-      "Prayer",
-      "Deliverance"
+      {
+        "Persecution": "King Herod arrested some members of the church, intending to persecute them."
+      },
+      {
+        "Prayer": "While Peter was held in prison, the church kept praying earnestly to God for him."
+      },
+      {
+        "Deliverance": "Peter says he now knows without doubt that the Lord sent his angel to rescue him from Herod and from all that the Jewish people hoped would happen."
+      }
     ],
+    "intro": "After Herod kills James and jails Peter, the church prays, an angel sets Peter free, and the proud Herod dies.",
     "mainIdeas": [
       "Herod kills James and imprisons Peter while the church prays.",
       "An angel leads Peter out, and believers initially struggle to believe Rhoda's report.",
@@ -3016,10 +3723,17 @@
     "book": "Acts",
     "chapter": 13,
     "themes": [
-      "Commissioning",
-      "Witness",
-      "Grace"
+      {
+        "Commissioning": "After fasting and praying, the church leaders laid their hands on Barnabas and Saul and sent them out."
+      },
+      {
+        "Witness": "Paul and Barnabas say the Lord commanded them to be a light to the Gentiles, bringing salvation to the whole world."
+      },
+      {
+        "Grace": "Many Jews and devout converts followed Paul and Barnabas, who talked with them and urged them to keep living in the grace of God."
+      }
     ],
+    "intro": "The Antioch church sends Barnabas and Saul on their first mission, where Paul offers forgiveness through Jesus to both Jews and Gentiles.",
     "mainIdeas": [
       "The Antioch church sets apart Barnabas and Saul, and they travel to Cyprus.",
       "Paul confronts Elymas, and the proconsul responds to the teaching.",
@@ -3046,10 +3760,17 @@
     "book": "Acts",
     "chapter": 14,
     "themes": [
-      "Perseverance",
-      "Humility",
-      "Community Care"
+      {
+        "Perseverance": "Paul and Barnabas urged the disciples to remain true to the faith, saying that we must go through many hardships to enter God's kingdom."
+      },
+      {
+        "Humility": "Paul and Barnabas ask the crowd why they are doing this, insisting they are only human like them and urging them to turn from worthless things to the living God."
+      },
+      {
+        "Community Care": "Paul and Barnabas strengthened the disciples and encouraged them to stay true to the faith, telling them that hardships come before entering God's kingdom."
+      }
     ],
+    "intro": "Paul and Barnabas keep preaching through rejection, mistaken worship, and a stoning, then return to strengthen the new churches.",
     "mainIdeas": [
       "Paul and Barnabas preach amid division and flee threats at Iconium.",
       "At Lystra a healing prompts mistaken worship, and Paul later survives being stoned.",
@@ -3076,10 +3797,17 @@
     "book": "Acts",
     "chapter": 15,
     "themes": [
-      "Grace",
-      "Discernment",
-      "Disagreement"
+      {
+        "Grace": "Peter declares that Jews and Gentiles alike are saved in the same way, through the grace of the Lord Jesus."
+      },
+      {
+        "Discernment": null
+      },
+      {
+        "Disagreement": "Paul and Barnabas disagreed so sharply that they parted ways, and Barnabas took Mark and sailed for Cyprus."
+      }
     ],
+    "intro": "Church leaders agree that Gentiles are saved by Jesus' grace without keeping Moses' law, though Paul and Barnabas later separate.",
     "mainIdeas": [
       "Church leaders debate whether Gentile believers must be circumcised and keep the law of Moses.",
       "Peter, Paul, Barnabas, and James contribute, and a letter communicates the decision.",
@@ -3106,10 +3834,17 @@
     "book": "Acts",
     "chapter": 16,
     "themes": [
-      "Guidance",
-      "Hospitality",
-      "Courage"
+      {
+        "Guidance": "After Paul saw the vision, they got ready at once to leave for Macedonia, concluding that God had called them to preach the gospel there."
+      },
+      {
+        "Hospitality": "After she and her household were baptized, Lydia urged Paul and his companions to come and stay at her home."
+      },
+      {
+        "Courage": null
+      }
     ],
+    "intro": "God leads Paul to Macedonia, where Lydia welcomes the message and a jailer's family believes after an earthquake opens the prison.",
     "mainIdeas": [
       "Paul takes Timothy along and responds to a vision calling for help in Macedonia.",
       "Lydia responds and offers hospitality in Philippi.",
@@ -3136,10 +3871,17 @@
     "book": "Acts",
     "chapter": 17,
     "themes": [
-      "Scripture",
-      "Discernment",
-      "Contextual Witness"
+      {
+        "Scripture": "Following his usual practice, Paul spent three Sabbaths in the synagogue reasoning with the people from the Scriptures."
+      },
+      {
+        "Discernment": "The Bereans eagerly welcomed Paul's message, yet checked the Scriptures every day to see whether it was true."
+      },
+      {
+        "Contextual Witness": "Paul points to an Athenian altar dedicated to an unknown god and offers to explain who that God really is."
+      }
     ],
+    "intro": "Paul preaches about Jesus in Thessalonica, Berea, and Athens, facing opposition while some carefully weigh his message and believe.",
     "mainIdeas": [
       "Paul reasons from Scripture in Thessalonica and faces opposition.",
       "Berean hearers examine the Scriptures to assess the message.",
@@ -3166,10 +3908,17 @@
     "book": "Acts",
     "chapter": 18,
     "themes": [
-      "Partnership",
-      "Encouragement",
-      "Teachability"
+      {
+        "Partnership": "Since Paul was a tentmaker like Aquila and Priscilla, he stayed with them and worked alongside them."
+      },
+      {
+        "Encouragement": "In a night vision the Lord tells Paul not to be afraid but to keep on speaking and not fall silent."
+      },
+      {
+        "Teachability": null
+      }
     ],
+    "intro": "In Corinth Paul works with Priscilla and Aquila and is urged by God to keep preaching, while Apollos learns more.",
     "mainIdeas": [
       "Paul works with Aquila and Priscilla in Corinth and receives encouragement to keep speaking.",
       "Gallio dismisses the case brought against Paul, who later leaves Corinth.",
@@ -3196,10 +3945,17 @@
     "book": "Acts",
     "chapter": 19,
     "themes": [
-      "Holy Spirit",
-      "Repentance",
-      "Economic Pressure"
+      {
+        "Holy Spirit": "When Paul laid his hands on the Ephesian disciples, the Holy Spirit came on them, and they spoke in tongues and prophesied."
+      },
+      {
+        "Repentance": "Many of those who had believed now came forward and openly confessed what they had done."
+      },
+      {
+        "Economic Pressure": "Demetrius warns his fellow craftsmen that Paul's message threatens both their trade's good name and the honor of the goddess Artemis."
+      }
     ],
+    "intro": "Paul's long ministry in Ephesus brings the Spirit, healing, and changed lives, until craftsmen fearing lost profits stir up a riot.",
     "mainIdeas": [
       "Paul encounters disciples in Ephesus who know only John's baptism, and they receive the Holy Spirit.",
       "Healings, a failed attempt to invoke Jesus' name, and the burning of magic books mark public change.",
@@ -3226,10 +3982,17 @@
     "book": "Acts",
     "chapter": 20,
     "themes": [
-      "Pastoral Care",
-      "Generosity",
-      "Farewell"
+      {
+        "Pastoral Care": "Paul tells the elders to keep watch over themselves and the whole flock the Holy Spirit entrusted to them, shepherding God's church, which he bought with his own blood."
+      },
+      {
+        "Generosity": "Paul says his hard work showed them how to help the weak, recalling Jesus' words that giving is more blessed than receiving."
+      },
+      {
+        "Farewell": "What saddened them most was Paul's statement that they would never see his face again, and then they went with him to the ship."
+      }
     ],
+    "intro": "Paul encourages churches on his way to Jerusalem, raises Eutychus, and gives a tearful farewell charge to the Ephesian elders.",
     "mainIdeas": [
       "Paul encourages believers on his travels and restores Eutychus to life after a fatal fall.",
       "Paul tells the Ephesian elders he is going to Jerusalem despite expected hardship.",
@@ -3256,10 +4019,17 @@
     "book": "Acts",
     "chapter": 21,
     "themes": [
-      "Vocation",
-      "Community Tension",
-      "Arrest"
+      {
+        "Vocation": null
+      },
+      {
+        "Community Tension": "The elders tell Paul that people have heard he teaches Jews living among Gentiles to turn away from Moses, not circumcise their children, and abandon their customs."
+      },
+      {
+        "Arrest": "The Roman commander took Paul into custody and had him bound with two chains, then asked who he was and what he had done."
+      }
     ],
+    "intro": "Despite warnings of danger, Paul goes to Jerusalem, where a false accusation at the temple sparks a riot and his arrest.",
     "mainIdeas": [
       "Believers warn Paul about danger, but he continues to Jerusalem.",
       "He joins a purification rite at the elders' suggestion to address rumors.",
@@ -3286,10 +4056,17 @@
     "book": "Acts",
     "chapter": 22,
     "themes": [
-      "Testimony",
-      "Calling",
-      "Legal Protection"
+      {
+        "Testimony": "Ananias tells Paul he will be a witness to all people of what he has seen and heard."
+      },
+      {
+        "Calling": "Ananias tells Paul that the God of their ancestors has chosen him to know his will, see the Righteous One, and hear words from his mouth."
+      },
+      {
+        "Legal Protection": "As soldiers stretched him out for a whipping, Paul asked whether it was legal to flog a Roman citizen who had not been convicted."
+      }
     ],
+    "intro": "Paul tells a hostile Jerusalem crowd how Jesus met him and sent him to the Gentiles, then uses his Roman citizenship to avoid flogging.",
     "mainIdeas": [
       "Paul recounts persecuting believers and meeting Jesus on the Damascus road.",
       "He describes Ananias's help and the Lord sending him to the Gentiles, which provokes the crowd.",
@@ -3315,10 +4092,17 @@
     "book": "Acts",
     "chapter": 23,
     "themes": [
-      "Resurrection",
-      "Courage",
-      "Protection"
+      {
+        "Resurrection": "Paul called out to the Sanhedrin that he was a Pharisee, descended from Pharisees, and on trial because of his hope in the resurrection of the dead."
+      },
+      {
+        "Courage": "That night the Lord stood by Paul and told him to take heart, for he would testify in Rome as he had in Jerusalem."
+      },
+      {
+        "Protection": "The commander wrote that the Jews had seized Paul and were about to kill him, but he came with his troops and rescued him, having learned he was a Roman citizen."
+      }
     ],
+    "intro": "Paul's trial before the Sanhedrin erupts over the resurrection, and God protects him as Roman soldiers foil a murder plot.",
     "mainIdeas": [
       "Paul speaks before the council, and his appeal to resurrection divides the assembly.",
       "The Lord encourages him and says he will testify in Rome.",
@@ -3344,10 +4128,17 @@
     "book": "Acts",
     "chapter": 24,
     "themes": [
-      "Integrity",
-      "Delayed Justice",
-      "Witness"
+      {
+        "Integrity": "Paul says he always works hard to keep a clear conscience before both God and other people."
+      },
+      {
+        "Delayed Justice": "After two years Felix was succeeded by Porcius Festus, but because Felix wanted to do the Jews a favor, he left Paul in prison."
+      },
+      {
+        "Witness": "When Paul spoke about right living, self-control, and coming judgment, Felix grew afraid and sent him away until a more convenient time."
+      }
     ],
+    "intro": "Paul answers false charges before Governor Felix, who hears him out yet keeps him in prison for two years.",
     "mainIdeas": [
       "Tertullus presents charges against Paul before Felix.",
       "Paul denies causing unrest and explains his hope in resurrection.",
@@ -3373,10 +4164,17 @@
     "book": "Acts",
     "chapter": 25,
     "themes": [
-      "Justice",
-      "Appeal",
-      "Political Pressure"
+      {
+        "Justice": "Festus told Agrippa that it is not the Roman custom to hand anyone over before they face their accusers and have a chance to defend themselves."
+      },
+      {
+        "Appeal": "Paul said he would not refuse to die if guilty, but if the charges against him were untrue, no one could hand him over to them, and he appealed to Caesar."
+      },
+      {
+        "Political Pressure": "Wanting to do the Jews a favor, Festus asked Paul whether he was willing to go up to Jerusalem and stand trial before him there."
+      }
     ],
+    "intro": "Under pressure to send Paul to Jerusalem, Paul appeals to Caesar, and Festus asks King Agrippa to help explain the case.",
     "mainIdeas": [
       "The chief priests and Jewish leaders renew charges before Festus and request Paul's transfer to Jerusalem.",
       "Paul denies wrongdoing and appeals to Caesar.",
@@ -3402,10 +4200,17 @@
     "book": "Acts",
     "chapter": 26,
     "themes": [
-      "Testimony",
-      "Repentance",
-      "Courage"
+      {
+        "Testimony": "Paul says God has helped him to this very day, so he stands and testifies to everyone, both small and great."
+      },
+      {
+        "Repentance": "Paul says he preached everywhere that people should turn back to God and prove that change by the way they live."
+      },
+      {
+        "Courage": null
+      }
     ],
+    "intro": "Before King Agrippa, Paul tells his life story and calling, urging his hearers to believe, and the officials agree he is innocent.",
     "mainIdeas": [
       "Paul tells Agrippa about his earlier persecution and his encounter with Jesus.",
       "He describes his commission and explains how his message relates to Moses and the prophets.",
@@ -3432,10 +4237,17 @@
     "book": "Acts",
     "chapter": 27,
     "themes": [
-      "Peril",
-      "Encouragement",
-      "Shared Survival"
+      {
+        "Peril": "With no sun or stars for many days and the storm still raging, everyone on board finally gave up hope of being saved."
+      },
+      {
+        "Encouragement": "Paul urged the men to keep up their courage, because he had faith in God that things would happen just as he had been told."
+      },
+      {
+        "Shared Survival": "The rest made it to shore on planks or pieces of the ship, and in this way everyone reached land safely."
+      }
     ],
+    "intro": "On the voyage to Rome a violent storm wrecks Paul's ship, but God keeps his promise and every person aboard survives.",
     "mainIdeas": [
       "The voyage to Rome encounters a severe storm after Paul's warning goes unheeded.",
       "Paul shares an assurance of survival and encourages everyone to eat.",
@@ -3462,10 +4274,17 @@
     "book": "Acts",
     "chapter": 28,
     "themes": [
-      "Hospitality",
-      "Perseverance",
-      "Unhindered Witness"
+      {
+        "Hospitality": "The islanders showed them unusual kindness, building a fire and welcoming them all because it was raining and cold."
+      },
+      {
+        "Perseverance": null
+      },
+      {
+        "Unhindered Witness": "Paul proclaimed the kingdom of God and taught about the Lord Jesus Christ with complete boldness and without any hindrance."
+      }
     ],
+    "intro": "After kind care on Malta, Paul reaches Rome, where he keeps preaching about Jesus boldly even while under guard.",
     "mainIdeas": [
       "The people of Malta welcome the survivors, and Paul ministers to the sick after surviving a snakebite.",
       "Paul reaches Rome, meets local Jewish leaders, and explains his message amid mixed responses.",
@@ -3492,10 +4311,17 @@
     "book": "Romans",
     "chapter": 1,
     "themes": [
-      "Gospel",
-      "Faith",
-      "Disordered Worship"
+      {
+        "Gospel": "Paul is not ashamed of the gospel, because it is God's power to save everyone who believes, first the Jew and then the Gentile."
+      },
+      {
+        "Faith": "The gospel reveals God's righteousness, which is by faith from first to last, just as Scripture says the righteous will live by faith."
+      },
+      {
+        "Disordered Worship": "People traded the truth about God for a lie and worshiped created things instead of the Creator who deserves praise forever."
+      }
     ],
+    "intro": "Paul greets the Roman believers, celebrates the gospel as God's power to save, and shows how humanity turned from God.",
     "mainIdeas": [
       "Paul introduces his calling and his desire to visit the Roman believers.",
       "He presents the gospel as God's saving power for Jew and Gentile and connects righteousness with faith.",
@@ -3522,10 +4348,17 @@
     "book": "Romans",
     "chapter": 2,
     "themes": [
-      "Impartial Judgment",
-      "Repentance",
-      "Inward Faithfulness"
+      {
+        "Impartial Judgment": "God will repay each person according to what they have done."
+      },
+      {
+        "Repentance": "Paul asks if they take God's patience lightly, not realizing that his kindness is meant to lead them to turn from sin."
+      },
+      {
+        "Inward Faithfulness": "A true Jew is one inwardly, with circumcision of the heart by the Spirit rather than the written code, and such a person receives praise from God."
+      }
     ],
+    "intro": "Paul warns that God judges everyone fairly by their deeds, so religious privilege cannot replace a heart truly devoted to God.",
     "mainIdeas": [
       "Paul confronts those who judge others while practicing similar wrongs.",
       "God's kindness leads toward repentance, and his judgment shows no favoritism.",
@@ -3552,10 +4385,17 @@
     "book": "Romans",
     "chapter": 3,
     "themes": [
-      "Universal Sin",
-      "Justification",
-      "Faith"
+      {
+        "Universal Sin": "Everyone has sinned and falls short of the glory of God."
+      },
+      {
+        "Justification": "All are justified freely by God's grace through the redemption that came by Christ Jesus."
+      },
+      {
+        "Faith": "Paul maintains that a person is justified by faith, apart from doing the works the law requires."
+      }
     ],
+    "intro": "Paul shows that everyone, Jew and Gentile, has sinned, and that God freely makes people right with him through faith in Jesus.",
     "mainIdeas": [
       "Paul affirms God's faithfulness and argues that all are under sin.",
       "He says the law makes sin known, while God's righteousness is revealed through faith in Jesus Christ.",
@@ -3582,10 +4422,17 @@
     "book": "Romans",
     "chapter": 4,
     "themes": [
-      "Promise",
-      "Faith",
-      "Blessing"
+      {
+        "Promise": "Abraham was fully persuaded that God had the power to do what he had promised."
+      },
+      {
+        "Faith": "Scripture says Abraham believed God, and God counted that trust as making him right with him."
+      },
+      {
+        "Blessing": "The person whose sin the Lord will never count against them is truly blessed."
+      }
     ],
+    "intro": "Paul points to Abraham to show that God counts people right with him through faith in his promise, not through works.",
     "mainIdeas": [
       "Paul cites Abraham as counted righteous through faith before circumcision.",
       "David's words illustrate the blessing of forgiven sin.",
@@ -3612,10 +4459,17 @@
     "book": "Romans",
     "chapter": 5,
     "themes": [
-      "Reconciliation",
-      "Enduring Hope",
-      "Abundant Grace"
+      {
+        "Reconciliation": "While we were God's enemies, we were reconciled to him through his Son's death, so how much more will we be saved through his life."
+      },
+      {
+        "Enduring Hope": "Hope does not put us to shame, because God has poured his love into our hearts through the Holy Spirit he has given us."
+      },
+      {
+        "Abundant Grace": "God gave the law so wrongdoing would show up, but wherever sin grew, God's grace grew even more."
+      }
     ],
+    "intro": "Those made right with God through faith have peace and hope, because Christ's death brings grace greater than Adam's sin.",
     "mainIdeas": [
       "Those justified by faith have peace with God and can hope even through suffering.",
       "God demonstrates love through Christ's death for people who were still sinners.",
@@ -3642,10 +4496,17 @@
     "book": "Romans",
     "chapter": 6,
     "themes": [
-      "Union",
-      "Obedience",
-      "New Life"
+      {
+        "Union": "If we have been joined with Christ in a death like his, we will surely also share in a resurrection like his."
+      },
+      {
+        "Obedience": "Paul thanks God that, though they used to be slaves to sin, they have come to obey from the heart the teaching that now claims their allegiance."
+      },
+      {
+        "New Life": "Through baptism we were buried with Christ into death, so that just as the Father raised him, we too may live a new life."
+      }
     ],
+    "intro": "Paul teaches that believers, joined to Christ's death and resurrection, are freed from sin's control to live a new life for God.",
     "mainIdeas": [
       "Baptism pictures being joined to Christ's death and resurrection.",
       "Paul urges believers to offer themselves to God and refuse sin's rule.",
@@ -3671,10 +4532,17 @@
     "book": "Romans",
     "chapter": 7,
     "themes": [
-      "Law",
-      "Sin",
-      "Inner Conflict"
+      {
+        "Law": "Paul concludes that the law is holy, and the commandment is holy, righteous, and good."
+      },
+      {
+        "Sin": "Sin seized the opportunity the commandment gave and produced every kind of coveting in Paul, for apart from the law sin was dead."
+      },
+      {
+        "Inner Conflict": "Paul admits he does not understand himself, because he fails to do what he wants and keeps doing what he hates."
+      }
     ],
+    "intro": "Paul explains that God's good law exposes sin but cannot defeat it, leaving a struggle that only Jesus Christ can rescue us from.",
     "mainIdeas": [
       "A marriage example illustrates release from the law through death and belonging to Christ.",
       "Paul calls the law holy while describing how sin uses the commandment to produce wrongdoing.",
@@ -3700,10 +4568,17 @@
     "book": "Romans",
     "chapter": 8,
     "themes": [
-      "Divine Spirit",
-      "Adoption",
-      "Secure Love"
+      {
+        "Divine Spirit": "When we are weak and do not know how to pray, the Spirit himself prays for us with groans too deep for words."
+      },
+      {
+        "Adoption": "The Spirit does not make us fearful slaves but brings us into God's family as his children, so we can call him Father."
+      },
+      {
+        "Secure Love": "Neither height nor depth nor anything else in all creation will be able to separate us from God's love in Christ Jesus our Lord."
+      }
     ],
+    "intro": "Paul celebrates life in the Spirit, adoption into God's family, and the certainty that nothing can separate believers from God's love.",
     "mainIdeas": [
       "Paul announces freedom from condemnation and describes life led by the Spirit and adoption as God's children.",
       "Creation and believers groan while awaiting redemption, and the Spirit helps in weakness.",
@@ -3730,10 +4605,17 @@
     "book": "Romans",
     "chapter": 9,
     "themes": [
-      "Israel",
-      "Divine Mercy",
-      "Promise"
+      {
+        "Israel": "Paul says Israel received being God's children, his glory, the covenants, the law, temple worship, and the promises."
+      },
+      {
+        "Divine Mercy": "God tells Moses that he will have mercy on whom he has mercy and compassion on whom he has compassion."
+      },
+      {
+        "Promise": "It is not the children by physical descent who are God's children, but the children of the promise who are counted as Abraham's offspring."
+      }
     ],
+    "intro": "Grieving over Israel's unbelief, Paul argues that God's word has not failed, because his promise and mercy rest on his own choice.",
     "mainIdeas": [
       "Paul grieves over his fellow Israelites and names the gifts entrusted to them.",
       "He argues that God's promise has not failed and addresses divine freedom and mercy.",
@@ -3759,10 +4641,17 @@
     "book": "Romans",
     "chapter": 10,
     "themes": [
-      "Faith",
-      "Proclamation",
-      "Response"
+      {
+        "Faith": "If you say out loud that Jesus is Lord and truly believe God raised him from the dead, you will be saved."
+      },
+      {
+        "Proclamation": "People cannot call on one they have not believed in, believe in one they have not heard of, or hear without someone preaching to them."
+      },
+      {
+        "Response": "Concerning Israel, God says he has held out his hands all day long to a disobedient and obstinate people."
+      }
     ],
+    "intro": "Paul explains that salvation comes to anyone who trusts in Jesus and confesses him as Lord, so the message must be preached to all.",
     "mainIdeas": [
       "Paul prays for Israel and contrasts pursuing righteousness through the law with righteousness by faith.",
       "He connects confession and belief in the risen Jesus with salvation and says the same Lord is available to all.",
@@ -3789,10 +4678,17 @@
     "book": "Romans",
     "chapter": 11,
     "themes": [
-      "Remnant",
-      "Humility",
-      "Divine Mercy"
+      {
+        "Remnant": "Even now, at the present time, there is a remnant chosen by grace."
+      },
+      {
+        "Humility": "Paul tells the grafted-in branch not to consider itself superior to the other branches, since it does not support the root, but the root supports it."
+      },
+      {
+        "Divine Mercy": "God has bound everyone over to disobedience so that he may have mercy on them all."
+      }
     ],
+    "intro": "Paul insists God has not rejected Israel, warns Gentile believers against pride, and ends by praising God's mercy and wisdom.",
     "mainIdeas": [
       "Paul rejects the claim that God has abandoned Israel and points to a remnant by grace.",
       "An olive tree image warns Gentile believers against boasting over branches that were cut off.",
@@ -3819,10 +4715,17 @@
     "book": "Romans",
     "chapter": 12,
     "themes": [
-      "Renewal",
-      "Shared Gifts",
-      "Sincere Love"
+      {
+        "Renewal": "Do not copy the world's ways, but let God change you by renewing your mind, so you can recognize what he wants."
+      },
+      {
+        "Shared Gifts": "We have different gifts according to the grace given to each of us, so whoever has the gift of prophesying should use it in line with their faith."
+      },
+      {
+        "Sincere Love": "Love must be genuine, so hate what is evil and hold tightly to what is good."
+      }
     ],
+    "intro": "Paul urges believers to give their whole lives to God, serve one another with their gifts, and show sincere love to everyone.",
     "mainIdeas": [
       "Paul calls believers to offer themselves to God and be transformed in mind.",
       "Different gifts serve one body and call for sober self-assessment.",
@@ -3849,10 +4752,17 @@
     "book": "Romans",
     "chapter": 13,
     "themes": [
-      "Public Responsibility",
-      "Neighbor Love",
-      "Readiness"
+      {
+        "Public Responsibility": "Pay what you owe to everyone, whether taxes, fees, respect, or honor."
+      },
+      {
+        "Neighbor Love": "Love never harms a neighbor, so loving others is how we fully keep God's law."
+      },
+      {
+        "Readiness": "The night is nearly over and the day is almost here, so let us put aside the deeds of darkness and put on the armor of light."
+      }
     ],
+    "intro": "Paul calls believers to respect governing authorities, love their neighbors, and live honorably because Christ's return is near.",
     "mainIdeas": [
       "Paul speaks about governing authorities, conscience, taxes, and honor.",
       "He describes love of neighbor as fulfilling the law's demands.",
@@ -3878,10 +4788,17 @@
     "book": "Romans",
     "chapter": 14,
     "themes": [
-      "Conscience",
-      "Mutual Welcome",
-      "Peace"
+      {
+        "Conscience": "One person treats one day as special while another treats every day the same, and each should be fully convinced in their own mind."
+      },
+      {
+        "Mutual Welcome": "Welcome those whose faith is weaker without arguing over debatable issues."
+      },
+      {
+        "Peace": "Let us do everything we can to make peace and to build each other up."
+      }
     ],
+    "intro": "Paul urges believers who disagree about food and holy days to stop judging each other and to pursue peace out of love.",
     "mainIdeas": [
       "Paul urges welcome across differences about food and the observance of days.",
       "Each person answers to God, so believers are warned against contempt and judgment.",
@@ -3908,10 +4825,17 @@
     "book": "Romans",
     "chapter": 15,
     "themes": [
-      "Unity",
-      "Scripture",
-      "Mission"
+      {
+        "Unity": "Accept one another just as Christ accepted you, so that God receives the praise."
+      },
+      {
+        "Scripture": "What was written in the past was written to teach us, so its lessons of endurance and encouragement can give us hope."
+      },
+      {
+        "Mission": "Paul's goal has always been to preach the good news where Christ was unknown, rather than build on someone else's work."
+      }
     ],
+    "intro": "Paul calls the church to welcome one another as Christ did, then shares his mission to the Gentiles and his travel plans.",
     "mainIdeas": [
       "Paul asks the strong to bear with others, and he connects Scripture with endurance and hope.",
       "He calls for mutual welcome and describes Christ's service as good news for Israel and the nations.",
@@ -3938,10 +4862,17 @@
     "book": "Romans",
     "chapter": 16,
     "themes": [
-      "Partnership",
-      "Discernment",
-      "Praise"
+      {
+        "Partnership": "Paul asks the church to greet Priscilla and Aquila, his co-workers in Christ Jesus."
+      },
+      {
+        "Discernment": "Paul urges them to watch out for those who cause divisions and put obstacles in their way contrary to the teaching they learned, and to keep away from them."
+      },
+      {
+        "Praise": "Paul ends by giving glory forever to the only wise God through Jesus Christ."
+      }
     ],
+    "intro": "Paul closes with warm greetings to many coworkers, a warning against divisive teachers, and praise to God for the gospel.",
     "mainIdeas": [
       "Paul commends Phoebe and greets many coworkers and households by name.",
       "He warns against people who create divisions through deceptive speech.",

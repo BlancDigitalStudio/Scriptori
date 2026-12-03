@@ -4,10 +4,17 @@
     "book": "Obadiah",
     "chapter": 1,
     "themes": [
-      "Pride",
-      "Betrayal",
-      "Restoration"
+      {
+        "Pride": "God tells Edom that its proud heart has deceived it as it lives high in the rocky cliffs and asks who can bring it down to the ground."
+      },
+      {
+        "Betrayal": "Edom's allies will force it to the border, its friends will deceive and overpower it, and those who eat its bread will set a hidden trap."
+      },
+      {
+        "Restoration": "On Mount Zion there will be deliverance, it will be holy, and Jacob will possess his inheritance."
+      }
     ],
+    "intro": "God condemns proud Edom for turning on Judah in its disaster and promises his people will be restored.",
     "mainIdeas": [
       "Edom trusts its mountain strongholds, but God announces its downfall.",
       "Edom is condemned for standing aloof, plundering, and intercepting fugitives during Jerusalem's disaster.",
@@ -33,10 +40,17 @@
     "book": "Jonah",
     "chapter": 1,
     "themes": [
-      "Avoidance",
-      "Accountability",
-      "Unexpected Reverence"
+      {
+        "Avoidance": "Jonah ran away from the Lord, went down to Joppa, paid the fare on a ship bound for Tarshish, and sailed off to flee from the Lord."
+      },
+      {
+        "Accountability": "Jonah told the sailors to throw him into the sea, admitting the great storm was his own fault."
+      },
+      {
+        "Unexpected Reverence": "At this the sailors greatly feared the Lord, offered a sacrifice to him, and made vows to him."
+      }
     ],
+    "intro": "Jonah runs from God's call to Nineveh, a storm exposes him, and the sailors end up honoring God.",
     "mainIdeas": [
       "God sends Jonah to Nineveh, but he boards a ship heading toward Tarshish.",
       "A storm threatens the ship, and the sailors learn that Jonah is fleeing God.",
@@ -63,10 +77,17 @@
     "book": "Jonah",
     "chapter": 2,
     "themes": [
-      "Distress",
-      "Prayer",
-      "Deliverance"
+      {
+        "Distress": "Jonah says the engulfing waters threatened him, the deep surrounded him, and seaweed was wrapped around his head."
+      },
+      {
+        "Prayer": "As his life was slipping away, Jonah remembered the Lord, and his prayer reached God in his holy temple."
+      },
+      {
+        "Deliverance": "Jonah sank down to the roots of the mountains, barred in by the earth forever, but the Lord his God brought his life up from the pit."
+      }
     ],
+    "intro": "From inside the fish, Jonah thanks God for hearing his desperate cry and saving him from drowning.",
     "mainIdeas": [
       "Jonah prays from inside the fish and recalls sinking toward death.",
       "He remembers turning to God when his life was ebbing away.",
@@ -92,10 +113,17 @@
     "book": "Jonah",
     "chapter": 3,
     "themes": [
-      "Repentance",
-      "Mercy",
-      "Second Chances"
+      {
+        "Repentance": "People and animals alike are to be covered with sackcloth, and everyone is to call urgently on God and give up their evil ways and violence."
+      },
+      {
+        "Mercy": "When God saw the people turn from their evil ways, he held back the destruction he had warned about."
+      },
+      {
+        "Second Chances": null
+      }
     ],
+    "intro": "Jonah finally warns Nineveh, the whole city turns from its evil, and God mercifully spares it.",
     "mainIdeas": [
       "God sends Jonah to Nineveh a second time, and Jonah warns the city.",
       "From the people to the king, Nineveh responds with fasting and a call to turn away from violence.",
@@ -121,10 +149,17 @@
     "book": "Jonah",
     "chapter": 4,
     "themes": [
-      "Anger",
-      "Compassion",
-      "Divine Mercy"
+      {
+        "Anger": "When God asked Jonah whether his anger over the plant was right, Jonah said it was, so angry he wished he were dead."
+      },
+      {
+        "Compassion": "God asks whether he should not have concern for the great city of Nineveh, with over a hundred and twenty thousand people who cannot tell right from left, and many animals."
+      },
+      {
+        "Divine Mercy": "Jonah prays that he fled to Tarshish because he knew God is gracious and compassionate, slow to anger, abounding in love, and relents from sending calamity."
+      }
     ],
+    "intro": "Jonah sulks over God sparing Nineveh, and God uses a plant to show him the reach of his compassion.",
     "mainIdeas": [
       "Jonah is angry that God spares Nineveh and says God's mercy was why he fled.",
       "God provides a plant for shade, then sends a worm and a scorching wind.",
@@ -151,10 +186,17 @@
     "book": "Micah",
     "chapter": 1,
     "themes": [
-      "Idolatry",
-      "Communal Grief",
-      "Judgment"
+      {
+        "Idolatry": "God says all of Samaria's idols will be smashed and the gifts given at its temples burned in the fire."
+      },
+      {
+        "Communal Grief": "The people are told to shave their heads in mourning, bald as a vulture, because the children they love will be taken into exile."
+      },
+      {
+        "Judgment": "God will turn Samaria into a pile of rubble, pouring its stones into the valley and exposing its foundations."
+      }
     ],
+    "intro": "Micah announces God's coming judgment on Samaria and Jerusalem and grieves as disaster spreads through Judah.",
     "mainIdeas": [
       "God is portrayed coming as a witness against Samaria and Jerusalem.",
       "Samaria faces ruin and the destruction of its idols.",
@@ -180,10 +222,17 @@
     "book": "Micah",
     "chapter": 2,
     "themes": [
-      "Land Theft",
-      "False Comfort",
-      "Regathering"
+      {
+        "Land Theft": "They covet fields and seize them, take houses, and cheat people out of their homes and their inheritance."
+      },
+      {
+        "False Comfort": "If a lying deceiver came promising to prophesy plenty of wine and beer, he would be just the prophet for this people."
+      },
+      {
+        "Regathering": "God promises he will surely gather all of Jacob and bring the remnant of Israel together like sheep in a pen, a thronging flock in its pasture."
+      }
     ],
+    "intro": "Micah condemns the powerful for stealing land and silencing warnings, yet God promises to gather his people again.",
     "mainIdeas": [
       "Powerful people scheme to seize fields and houses.",
       "God announces a reversal, while hearers resist warnings and welcome flattering messages.",
@@ -209,10 +258,17 @@
     "book": "Micah",
     "chapter": 3,
     "themes": [
-      "Corrupt Leadership",
-      "Prophetic Courage",
-      "Accountability"
+      {
+        "Corrupt Leadership": "Jerusalem's leaders take bribes to judge, priests teach for pay, and prophets tell fortunes for money."
+      },
+      {
+        "Prophetic Courage": "Micah says God's Spirit fills him with power and a sense of justice to confront Israel with its sin."
+      },
+      {
+        "Accountability": "Because of these leaders, Zion will be plowed like a field and Jerusalem left a heap of rubble."
+      }
     ],
+    "intro": "Micah confronts greedy rulers, priests, and prophets and warns that their corruption will bring Jerusalem to ruin.",
     "mainIdeas": [
       "Micah accuses rulers of exploiting people they should protect.",
       "Prophets offer reassuring words to those who feed them, while Micah says God's Spirit empowers him to confront wrongdoing.",
@@ -238,10 +294,17 @@
     "book": "Micah",
     "chapter": 4,
     "themes": [
-      "Peace",
-      "Restoration",
-      "Divine Instruction"
+      {
+        "Peace": "Nations will hammer their swords into farm tools and will never again go to war or train for battle."
+      },
+      {
+        "Restoration": "Daughter Zion, the watchtower of the flock, is promised that her former dominion will be restored and kingship will come to Jerusalem."
+      },
+      {
+        "Divine Instruction": "Many nations will say, let us go up to the Lord's temple so he can teach us his ways and we can walk in his paths."
+      }
     ],
+    "intro": "Micah looks ahead to a day when nations seek God, war ends, and God rescues and restores his scattered people.",
     "mainIdeas": [
       "Nations come to Zion to learn God's ways and turn weapons into farming tools.",
       "God gathers the lame and displaced and reigns over them.",
@@ -268,10 +331,17 @@
     "book": "Micah",
     "chapter": 5,
     "themes": [
-      "Shepherd Leadership",
-      "Remnant",
-      "False Security"
+      {
+        "Shepherd Leadership": "This ruler will care for his people like a shepherd, relying on God's strength, and they will live in safety."
+      },
+      {
+        "Remnant": "The remnant of Jacob will be among many peoples like dew from the Lord and showers on the grass, which depend on no one."
+      },
+      {
+        "False Security": null
+      }
     ],
+    "intro": "Micah promises a ruler from little Bethlehem who will shepherd God's people and bring true peace and security.",
     "mainIdeas": [
       "A ruler is promised from Bethlehem who will shepherd in God's strength.",
       "The remnant among the nations is pictured as both dew and a lion.",
@@ -297,10 +367,17 @@
     "book": "Micah",
     "chapter": 6,
     "themes": [
-      "Justice",
-      "Steadfast Love",
-      "Humility"
+      {
+        "Justice": "God has already shown what is good: he wants people to treat others fairly and do what is right."
+      },
+      {
+        "Steadfast Love": null
+      },
+      {
+        "Humility": "Along with justice and mercy, what God asks is that people walk through life humbly with him."
+      }
     ],
+    "intro": "God brings charges against his people and makes clear he wants justice, mercy, and humility rather than empty offerings.",
     "mainIdeas": [
       "God calls Israel to account and recalls deliverance from Egypt.",
       "The prophet asks whether increasingly costly offerings answer what God requires, then points to justice, faithful love, and humility.",
@@ -327,10 +404,17 @@
     "book": "Micah",
     "chapter": 7,
     "themes": [
-      "Lament",
-      "Patient Hope",
-      "Forgiveness"
+      {
+        "Lament": "Micah cries out about his misery, like someone gleaning a vineyard after harvest who finds no grapes or early figs to eat."
+      },
+      {
+        "Patient Hope": "Micah says he watches in hope for the Lord and waits for God his Savior, sure that his God will hear him."
+      },
+      {
+        "Forgiveness": "No one is like God, who pardons sin, does not stay angry forever, and loves to show mercy."
+      }
     ],
+    "intro": "Micah mourns a society where no one can be trusted, yet ends in hope that God will forgive and restore.",
     "mainIdeas": [
       "Micah laments corruption and the breakdown of trust even within households.",
       "The speaker waits for God and expects light after darkness.",
@@ -357,10 +441,17 @@
     "book": "Nahum",
     "chapter": 1,
     "themes": [
-      "Divine Justice",
-      "Refuge",
-      "Deliverance"
+      {
+        "Divine Justice": "The Lord is slow to get angry and great in power, and he will not let the guilty go unpunished."
+      },
+      {
+        "Refuge": "The Lord is good, a safe shelter in hard times, and he takes care of those who trust him."
+      },
+      {
+        "Deliverance": "God promises Judah that he will break the oppressor's yoke off its neck and tear away its chains."
+      }
     ],
+    "intro": "Nahum declares that God, patient yet powerful, will judge Nineveh and free Judah from its oppressor.",
     "mainIdeas": [
       "Nahum portrays God as slow to anger and powerful enough to judge.",
       "Creation trembles, while God is a refuge for those who trust him.",
@@ -386,10 +477,17 @@
     "book": "Nahum",
     "chapter": 2,
     "themes": [
-      "Imperial Collapse",
-      "Plunder",
-      "Reversal"
+      {
+        "Imperial Collapse": "The river gates are thrown open, and the palace itself collapses."
+      },
+      {
+        "Plunder": "The cry goes up to plunder the silver and the gold, for the supply is endless, the wealth of all its treasures."
+      },
+      {
+        "Reversal": "Though destroyers ruined Jacob's land, the Lord will bring back the glory of his people."
+      }
     ],
+    "intro": "Nahum vividly pictures Nineveh's fall as attackers storm, loot, and empty the once-fearsome city.",
     "mainIdeas": [
       "An attacker advances and Nineveh is told to prepare its defenses.",
       "Battle imagery gives way to panic, looting, and desolation.",
@@ -415,10 +513,17 @@
     "book": "Nahum",
     "chapter": 3,
     "themes": [
-      "Violence",
-      "False Security",
-      "Accountability"
+      {
+        "Violence": "Woe to the city of blood, full of lies and plunder, never without victims."
+      },
+      {
+        "False Security": "All of Nineveh's fortresses are like fig trees with ripe fruit that falls into the eater's mouth as soon as they are shaken."
+      },
+      {
+        "Accountability": "Everyone who hears of Nineveh's fall will clap their hands, because all have suffered its endless cruelty."
+      }
     ],
+    "intro": "Nahum condemns violent Nineveh and warns that its defenses will fail, just as mighty Thebes once fell.",
     "mainIdeas": [
       "Nineveh is condemned for bloodshed and deceit.",
       "The fall of well-defended Thebes challenges Nineveh's confidence in its own defenses.",
@@ -444,10 +549,17 @@
     "book": "Habakkuk",
     "chapter": 1,
     "themes": [
-      "Injustice",
-      "Hard Questions",
-      "Divine Action"
+      {
+        "Injustice": "Habakkuk says the law has become powerless, justice never wins, and the wicked surround the righteous."
+      },
+      {
+        "Hard Questions": "Habakkuk asks how long he must cry to God about violence while God seems not to listen or save."
+      },
+      {
+        "Divine Action": "God says to look at the nations and be utterly amazed, for he will do something in their days they would not believe even if told."
+      }
     ],
+    "intro": "Habakkuk asks God why injustice goes unchecked and is shocked when God says he will use Babylon to judge.",
     "mainIdeas": [
       "Habakkuk asks why violence and distorted justice go unchecked.",
       "God says he is raising the Babylonians, whose military power becomes their god.",
@@ -473,10 +585,17 @@
     "book": "Habakkuk",
     "chapter": 2,
     "themes": [
-      "Waiting",
-      "Faithfulness",
-      "Accountability"
+      {
+        "Waiting": "The revelation awaits its appointed time, and though it lingers, wait for it, because it will surely come without delay."
+      },
+      {
+        "Faithfulness": "The enemy is puffed up and his desires are not upright, but the righteous person will live by his faithfulness."
+      },
+      {
+        "Accountability": "Because the oppressor has plundered many nations, the survivors will one day plunder him in return."
+      }
     ],
+    "intro": "God tells Habakkuk to wait for his sure answer and announces woes on the greedy, violent, and idolatrous.",
     "mainIdeas": [
       "Habakkuk takes his place as a watchman, and God tells him to record a vision that will come in its time.",
       "The proud are contrasted with the righteous who live by faithfulness.",
@@ -503,10 +622,17 @@
     "book": "Habakkuk",
     "chapter": 3,
     "themes": [
-      "Awe",
-      "Patient Trust",
-      "Joy"
+      {
+        "Awe": "Habakkuk says he has heard of God's fame and stands amazed at his deeds, asking him to act again in their day."
+      },
+      {
+        "Patient Trust": "Though his heart pounded, his lips quivered, and his legs trembled, Habakkuk says he will wait patiently for calamity to come on the invading nation."
+      },
+      {
+        "Joy": "Habakkuk declares that he will rejoice in the Lord and be joyful in God his Savior."
+      }
     ],
+    "intro": "Habakkuk recalls God's mighty saving power and resolves to trust and rejoice in God even when everything fails.",
     "mainIdeas": [
       "Habakkuk asks God to renew his work and remember mercy in wrath.",
       "A poem recalls God's overwhelming power in creation and his intervention to save his people.",
@@ -533,10 +659,17 @@
     "book": "Zephaniah",
     "chapter": 1,
     "themes": [
-      "Divided Loyalty",
-      "Complacency",
-      "Judgment"
+      {
+        "Divided Loyalty": "Some people bow down and swear by the Lord while also swearing by Molek."
+      },
+      {
+        "Complacency": "God will search Jerusalem with lamps and punish the complacent, who think the Lord will do nothing, either good or bad."
+      },
+      {
+        "Judgment": "On the day of God's anger, neither silver nor gold will be able to save anyone."
+      }
     ],
+    "intro": "Zephaniah warns that the day of the Lord is near, bringing judgment on Judah's idolatry and complacency.",
     "mainIdeas": [
       "Zephaniah announces sweeping judgment and singles out Judah's idolatry and divided worship.",
       "God searches Jerusalem for people who presume he will never act.",
@@ -562,10 +695,17 @@
     "book": "Zephaniah",
     "chapter": 2,
     "themes": [
-      "Humility",
-      "National Pride",
-      "Accountability"
+      {
+        "Humility": "Zephaniah urges the humble who obey God to seek him, seek what is right, and seek humility, hoping to be protected."
+      },
+      {
+        "National Pride": "This is what they will get in return for their pride and for insulting and mocking the people of the Lord Almighty."
+      },
+      {
+        "Accountability": "The carefree city that said there was no one besides her has become a ruin and a lair for beasts, scoffed at by all who pass."
+      }
     ],
+    "intro": "Zephaniah urges the humble to seek God before judgment falls on Judah's proud neighbors and on Nineveh.",
     "mainIdeas": [
       "The nation is urged to gather and the humble are told to seek God, righteousness, and humility.",
       "Philistine cities, Moab, Ammon, and Cush come under judgment.",
@@ -591,10 +731,17 @@
     "book": "Zephaniah",
     "chapter": 3,
     "themes": [
-      "Restoration",
-      "Divine Joy",
-      "Inclusion"
+      {
+        "Restoration": "The Lord says he will gather his people, bring them home, give them honor and praise, and restore their fortunes before their eyes."
+      },
+      {
+        "Divine Joy": "God is with his people as a mighty rescuer who delights in them and celebrates over them with singing."
+      },
+      {
+        "Inclusion": "God will purify the speech of all peoples so they can all call on him and serve him side by side."
+      }
     ],
+    "intro": "Zephaniah condemns Jerusalem's corruption but promises God will purify, gather, and joyfully restore his people.",
     "mainIdeas": [
       "Jerusalem's leaders are condemned for violence and corruption despite God's justice.",
       "God promises purified speech among peoples and a humble remnant that seeks refuge in him.",
@@ -621,10 +768,17 @@
     "book": "Haggai",
     "chapter": 1,
     "themes": [
-      "Priorities",
-      "Obedience",
-      "Divine Presence"
+      {
+        "Priorities": "God asks whether it is right for the people to live in fine, finished homes while his house still lies in ruins."
+      },
+      {
+        "Obedience": "Zerubbabel, Joshua, and all the people listened to God's message through Haggai, did what it said, and showed God deep respect."
+      },
+      {
+        "Divine Presence": "Haggai, the Lord's messenger, gives the people the Lord's message: I am with you."
+      }
     ],
+    "intro": "Haggai rebukes the returned exiles for neglecting God's house, and they respond by obeying and starting to rebuild.",
     "mainIdeas": [
       "Haggai challenges people who attend to their own homes while God's house lies in ruins.",
       "He connects disappointing harvests with their neglect and calls them to rebuild.",
@@ -650,10 +804,17 @@
     "book": "Haggai",
     "chapter": 2,
     "themes": [
-      "Courage",
-      "Holiness",
-      "Promised Peace"
+      {
+        "Courage": "God tells Zerubbabel, Joshua, and all the people to be strong and keep working, because he is with them."
+      },
+      {
+        "Holiness": "The Lord says it is the same with this people and nation in his sight: whatever they do and offer there is defiled."
+      },
+      {
+        "Promised Peace": "God promises that the new temple's glory will surpass the old one, and that he will give peace in that place."
+      }
     ],
+    "intro": "God encourages the discouraged temple builders with his presence, promises greater glory and blessing, and names Zerubbabel his chosen one.",
     "mainIdeas": [
       "Haggai encourages those disappointed by the rebuilt temple's beginnings and relays God's promise of presence, greater glory, and peace.",
       "Questions to the priests distinguish holiness from defilement and frame a promise of renewed blessing.",
@@ -680,10 +841,17 @@
     "book": "Zechariah",
     "chapter": 1,
     "themes": [
-      "Repentance",
-      "Divine Attention",
-      "Restoration"
+      {
+        "Repentance": "God invites his people to turn back to him and promises that if they do, he will turn back to them."
+      },
+      {
+        "Divine Attention": null
+      },
+      {
+        "Restoration": "The Lord says he will return to Jerusalem with mercy, his house will be rebuilt there, and a measuring line will be stretched over the city."
+      }
     ],
+    "intro": "Zechariah calls the people to return to God, who promises to come back to Jerusalem with mercy and rebuild it.",
     "mainIdeas": [
       "Zechariah urges the people to return to God and learn from ancestors who ignored warnings.",
       "Riders report a quiet earth, and God's messenger asks how long Jerusalem will go without mercy.",
@@ -709,10 +877,17 @@
     "book": "Zechariah",
     "chapter": 2,
     "themes": [
-      "Divine Presence",
-      "Inclusion",
-      "Homecoming"
+      {
+        "Divine Presence": "God tells Zion to shout for joy, because he is coming to live among his people."
+      },
+      {
+        "Inclusion": "God says many nations will join themselves to him on that day and become his people too."
+      },
+      {
+        "Homecoming": "The Lord calls out to Zion, telling those who live in Daughter Babylon to come and escape."
+      }
     ],
+    "intro": "Zechariah sees a future Jerusalem overflowing with people, protected by God himself, and joined by many nations.",
     "mainIdeas": [
       "A man sets out to measure Jerusalem, but the city is pictured overflowing its walls.",
       "God promises to surround it with protection and dwell among its people.",
@@ -738,10 +913,17 @@
     "book": "Zechariah",
     "chapter": 3,
     "themes": [
-      "Accusation",
-      "Cleansing",
-      "Calling"
+      {
+        "Accusation": "Zechariah sees Joshua the high priest standing before the angel of the Lord, with Satan at his right side ready to accuse him."
+      },
+      {
+        "Cleansing": "The angel orders Joshua's filthy clothes removed and tells him his sin is taken away and he will wear fine garments."
+      },
+      {
+        "Calling": "God tells Joshua that if he obeys and follows God's ways, he will be put in charge of God's house and courts."
+      }
     ],
+    "intro": "In a vision, God silences Satan's accusation, cleans the high priest Joshua, and promises his coming servant, the Branch.",
     "mainIdeas": [
       "Joshua the high priest stands accused, and God rebukes the accuser.",
       "His filthy garments are removed and replaced, and he is charged to walk in God's ways.",
@@ -767,10 +949,17 @@
     "book": "Zechariah",
     "chapter": 4,
     "themes": [
-      "Divine Spirit",
-      "Perseverance",
-      "Small Beginnings"
+      {
+        "Divine Spirit": "The Lord's word to Zerubbabel is that it will not be by might or by power, but by his Spirit."
+      },
+      {
+        "Perseverance": null
+      },
+      {
+        "Small Beginnings": "No one should despise the day of small things, for the Lord's seven eyes will rejoice to see the chosen capstone in Zerubbabel's hand."
+      }
     ],
+    "intro": "Through a vision of a lampstand, God assures Zerubbabel that the temple will be finished by God's Spirit, not human strength.",
     "mainIdeas": [
       "Zechariah sees a lampstand supplied by two olive trees.",
       "Zerubbabel is told that God's Spirit will accomplish what force cannot.",
@@ -796,10 +985,17 @@
     "book": "Zechariah",
     "chapter": 5,
     "themes": [
-      "Dishonesty",
-      "Accountability",
-      "Removal"
+      {
+        "Dishonesty": "A curse goes out over the land declaring that every thief and everyone who lies under oath will be driven out."
+      },
+      {
+        "Accountability": "The Lord says the curse will enter the house of every thief and false swearer by his name and destroy it completely, timbers and stones."
+      },
+      {
+        "Removal": "The angel explains that the basket is being taken away to Babylonia, where a house will be built for it to stay."
+      }
     ],
+    "intro": "Two visions show God sending judgment on wrongdoing and carrying wickedness itself right out of the land.",
     "mainIdeas": [
       "A flying scroll carries judgment against theft and false oaths into people's homes.",
       "A woman in a measuring basket is identified as Wickedness.",
@@ -824,10 +1020,17 @@
     "book": "Zechariah",
     "chapter": 6,
     "themes": [
-      "Divine Sovereignty",
-      "Priesthood",
-      "Peace"
+      {
+        "Divine Sovereignty": "The chariots are the four spirits of heaven, sent out from the presence of the Lord who rules the whole world."
+      },
+      {
+        "Priesthood": "Zechariah is told to make a crown of silver and gold and place it on the head of Joshua the high priest."
+      },
+      {
+        "Peace": "He will build the Lord's temple, be clothed with majesty, and rule on his throne as a priest, with harmony between the two."
+      }
     ],
+    "intro": "Zechariah's final vision shows God's chariots going through the earth, and a crown for Joshua points to the Branch who will build the temple.",
     "mainIdeas": [
       "Four chariots go out from between bronze mountains under divine authority.",
       "Zechariah is told to make a crown from gifts of returned exiles and place it on Joshua.",
@@ -853,10 +1056,17 @@
     "book": "Zechariah",
     "chapter": 7,
     "themes": [
-      "Sincere Worship",
-      "Compassion",
-      "Listening"
+      {
+        "Sincere Worship": "God asks whether the people's many years of fasting and mourning were really done for him at all."
+      },
+      {
+        "Compassion": "God calls his people to judge fairly and to show mercy and kindness to one another."
+      },
+      {
+        "Listening": "Because the people would not listen when God called, God says he would not listen when they called to him."
+      }
     ],
+    "intro": "Asked about fasting, God reminds the people that he wants justice and mercy, which their ancestors refused to give.",
     "mainIdeas": [
       "A delegation asks whether to continue a fast.",
       "God questions whether the people's fasting and feasting were really directed toward him.",
@@ -882,10 +1092,17 @@
     "book": "Zechariah",
     "chapter": 8,
     "themes": [
-      "Restoration",
-      "Neighbor Justice",
-      "Shared Joy"
+      {
+        "Restoration": "God promises to bring his people back to live in Jerusalem, where they will be his people and he will be faithful and righteous to them."
+      },
+      {
+        "Neighbor Justice": "God tells his people to speak the truth to each other and make honest, fair decisions in their courts."
+      },
+      {
+        "Shared Joy": "The fasts of the fourth, fifth, seventh and tenth months will become joyful, glad festivals for Judah, so the people should love truth and peace."
+      }
     ],
+    "intro": "God promises to return to Jerusalem and bless it again, calling his people to honesty and drawing the nations to seek him.",
     "mainIdeas": [
       "God promises to return to Zion and pictures elderly people and children filling its streets.",
       "The people are called to speak truth, judge fairly, and refuse schemes against neighbors.",
@@ -912,10 +1129,17 @@
     "book": "Zechariah",
     "chapter": 9,
     "themes": [
-      "Humble Kingship",
-      "Peace",
-      "Deliverance"
+      {
+        "Humble Kingship": "Jerusalem is told to celebrate because its king is coming, righteous and victorious, yet humble and riding on a donkey."
+      },
+      {
+        "Peace": "God will take away the weapons of war, and the king will announce peace to the nations and rule to the ends of the earth."
+      },
+      {
+        "Deliverance": "On that day God will rescue his people the way a shepherd rescues his flock."
+      }
     ],
+    "intro": "God promises to defeat Israel's enemies and send a humble, righteous king who brings peace and freedom to his people.",
     "mainIdeas": [
       "The oracle announces judgment on surrounding strongholds and protection for God's house.",
       "Zion's king arrives humbly on a donkey and brings peace beyond Israel.",
@@ -941,10 +1165,17 @@
     "book": "Zechariah",
     "chapter": 10,
     "themes": [
-      "False Guidance",
-      "Divine Care",
-      "Gathering"
+      {
+        "False Guidance": "Idols and fortune-tellers offer lies and empty comfort, leaving people wandering like sheep with no shepherd."
+      },
+      {
+        "Divine Care": "Out of compassion, God promises to strengthen and restore his people as if he had never rejected them."
+      },
+      {
+        "Gathering": "God will give a signal and gather his people in, rescuing them and making them as many as before."
+      }
     ],
+    "intro": "God condemns false guides and failed leaders and promises to strengthen, restore, and bring home his scattered people.",
     "mainIdeas": [
       "God is named as the giver of rain, while idols and diviners mislead people.",
       "God confronts failed shepherds and promises to strengthen Judah and Joseph.",
@@ -970,10 +1201,17 @@
     "book": "Zechariah",
     "chapter": 11,
     "themes": [
-      "Failed Shepherds",
-      "Broken Bonds",
-      "Rejected Care"
+      {
+        "Failed Shepherds": "The Lord will raise up a shepherd who will not care for the lost, seek the young, heal the injured, or feed the healthy, but will devour the choice sheep."
+      },
+      {
+        "Broken Bonds": "Zechariah breaks his second staff, called Union, to show the family bond between Judah and Israel being broken."
+      },
+      {
+        "Rejected Care": "The prophet gets rid of three shepherds in one month, but the flock detests him and he grows weary of them."
+      }
     ],
+    "intro": "Through acted-out signs, Zechariah shows how the people rejected God's care and would suffer under worthless leaders.",
     "mainIdeas": [
       "A lament portrays the downfall of proud strongholds and shepherds.",
       "Zechariah shepherds a flock marked for slaughter, breaks Favor, is paid thirty pieces of silver, then breaks Union.",
@@ -999,10 +1237,17 @@
     "book": "Zechariah",
     "chapter": 12,
     "themes": [
-      "Divine Defense",
-      "Supplication",
-      "Mourning"
+      {
+        "Divine Defense": "God will shield Jerusalem's people so well that even the weakest among them will be as strong as David."
+      },
+      {
+        "Supplication": "God promises to pour out a spirit of grace and earnest prayer on David's family and the people of Jerusalem."
+      },
+      {
+        "Mourning": "They will look on the one they pierced and mourn for him as for an only child, grieving bitterly as for a firstborn son."
+      }
     ],
+    "intro": "God promises to defend Jerusalem against the nations and to move his people to grieve over the one they pierced.",
     "mainIdeas": [
       "Jerusalem becomes a cup that sends nations reeling and an immovable rock against their attack.",
       "God promises to strengthen Judah and protect even the weakest people in Jerusalem.",
@@ -1028,10 +1273,17 @@
     "book": "Zechariah",
     "chapter": 13,
     "themes": [
-      "Cleansing",
-      "Testing",
-      "Renewed Covenant"
+      {
+        "Cleansing": "On that day a fountain will be opened for David's family and Jerusalem's people to cleanse them from sin and impurity."
+      },
+      {
+        "Testing": "God will put the surviving third through fire, refining and testing them the way silver and gold are purified."
+      },
+      {
+        "Renewed Covenant": "When the refined people call on God, he will answer, calling them his people as they declare him their God."
+      }
     ],
+    "intro": "God promises to wash away his people's sin, remove idols and false prophets, and refine a remnant into his own people.",
     "mainIdeas": [
       "A fountain is opened to cleanse sin and impurity.",
       "Idols and deceptive prophecy are removed from the land.",
@@ -1057,10 +1309,17 @@
     "book": "Zechariah",
     "chapter": 14,
     "themes": [
-      "Divine Kingship",
-      "Universal Worship",
-      "Holiness"
+      {
+        "Divine Kingship": "The Lord will be king over the whole earth, and on that day there will be one Lord, whose name is the only name."
+      },
+      {
+        "Universal Worship": "Survivors from the nations that attacked Jerusalem will come every year to worship the King and celebrate the Festival of Tabernacles."
+      },
+      {
+        "Holiness": "Every pot in Jerusalem and Judah will be holy to the Lord Almighty, and all who come to sacrifice will cook in them."
+      }
     ],
+    "intro": "After an attack on Jerusalem, God fights for his people and becomes king over the whole earth, worshiped by the nations.",
     "mainIdeas": [
       "Jerusalem suffers attack before God intervenes, and the landscape is transformed.",
       "Living waters flow from Jerusalem as God becomes king over all the earth.",
@@ -1087,10 +1346,17 @@
     "book": "Malachi",
     "chapter": 1,
     "themes": [
-      "Divine Love",
-      "Reverence",
-      "Integrity"
+      {
+        "Divine Love": "The Lord tells Israel that he has loved them, but they ask him how he has loved them."
+      },
+      {
+        "Reverence": "A son honors his father and a slave his master, so the Lord asks where the honor and respect due to him are."
+      },
+      {
+        "Integrity": "The Lord curses the cheat who vows an acceptable male from his flock but then sacrifices a blemished animal, for he is a great king."
+      }
     ],
+    "intro": "God reminds Israel of his love and rebukes the priests for dishonoring him with cheap, blemished offerings.",
     "mainIdeas": [
       "God affirms his love for Israel by contrasting Jacob and Esau.",
       "Priests are confronted for presenting animals they would hesitate to offer to a governor.",
@@ -1116,10 +1382,17 @@
     "book": "Malachi",
     "chapter": 2,
     "themes": [
-      "Covenant Faithfulness",
-      "Truthful Teaching",
-      "Justice"
+      {
+        "Covenant Faithfulness": "God himself witnessed their marriage vows, yet the men have broken faith with the wives they married when young."
+      },
+      {
+        "Truthful Teaching": "A priest's lips should preserve knowledge, because he is the Lord Almighty's messenger and people seek instruction from his mouth."
+      },
+      {
+        "Justice": "The people wear God out by claiming he is pleased with evildoers and by asking where the God of justice is."
+      }
     ],
+    "intro": "God rebukes the priests for false teaching and the people for unfaithfulness in marriage and for doubting his justice.",
     "mainIdeas": [
       "Priests are rebuked for corrupting their teaching and showing partiality.",
       "Judah is charged with covenant betrayal, including faithlessness toward spouses.",
@@ -1145,10 +1418,17 @@
     "book": "Malachi",
     "chapter": 3,
     "themes": [
-      "Refinement",
-      "Generosity",
-      "Divine Remembrance"
+      {
+        "Refinement": "The Lord will sit as a refiner and purifier of silver, refining the Levites so they bring offerings in righteousness."
+      },
+      {
+        "Generosity": "God invites the people to bring the full tithe and test him, promising more blessing than they can store."
+      },
+      {
+        "Divine Remembrance": "When those who honored God talked together, he listened, and a scroll was written to remember them."
+      }
     ],
+    "intro": "God promises to come and purify his people, calls them to return and give faithfully, and remembers those who honor him.",
     "mainIdeas": [
       "A messenger prepares the way, and God's arrival is pictured as refining worship and confronting injustice.",
       "God calls the people to return and asks them to bring the full tithe for the storehouse.",
@@ -1175,10 +1455,17 @@
     "book": "Malachi",
     "chapter": 4,
     "themes": [
-      "Judgment",
-      "Healing",
-      "Reconciliation"
+      {
+        "Judgment": "The coming day will burn like a furnace, consuming the proud and the wicked like dry straw."
+      },
+      {
+        "Healing": "For those who revere the Lord's name, the sun of righteousness will rise with healing in its rays, and they will frolic like well-fed calves."
+      },
+      {
+        "Reconciliation": "He will turn the hearts of parents to their children and the hearts of children to their parents, or else the land will be struck."
+      }
     ],
+    "intro": "Malachi warns of a coming day that will destroy the wicked but bring healing and joy to those who honor God.",
     "mainIdeas": [
       "The coming day is pictured as fire for the arrogant and as a healing sunrise for those who honor God.",
       "The people are told to remember the instruction given through Moses.",
