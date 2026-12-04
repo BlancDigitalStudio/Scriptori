@@ -16,8 +16,8 @@ public struct WeeklyRecap: Equatable, Sendable {
     public let daysRead: [DayKey]
     /// Check-ins this week (a second chapter on one day counts too).
     public let chaptersRead: Int
-    /// The mood picked most often this week; ties go to the most recent.
-    public let topMood: Mood?
+    /// The feeling picked most often this week; ties go to the most recent.
+    public let topFeeling: String?
     /// Up to three takeaways picked most often this week.
     public let topTakeaways: [String]
     /// Verses marked in this week's check-ins, newest first.
@@ -44,10 +44,11 @@ public struct WeeklyRecap: Equatable, Sendable {
         daysRead = week.filter { day in recentDays.contains(day) || thisWeek.contains { $0.day == day } }.sorted()
         chaptersRead = thisWeek.count
 
-        var moodCounts: [Mood: Int] = [:]
-        for mood in thisWeek.compactMap(\.mood) { moodCounts[mood, default: 0] += 1 }
-        let best = moodCounts.values.max() ?? 0
-        topMood = thisWeek.compactMap(\.mood).first { moodCounts[$0] == best }
+        let feelings = thisWeek.compactMap(\.feelingLabel)
+        var feelingCounts: [String: Int] = [:]
+        for feeling in feelings { feelingCounts[feeling.lowercased(), default: 0] += 1 }
+        let best = feelingCounts.values.max() ?? 0
+        topFeeling = feelings.first { feelingCounts[$0.lowercased()] == best }
 
         var takeawayCounts: [String: Int] = [:]
         for takeaway in thisWeek.flatMap(\.takeaways) { takeawayCounts[takeaway, default: 0] += 1 }

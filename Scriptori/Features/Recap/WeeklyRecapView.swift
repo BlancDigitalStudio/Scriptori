@@ -22,7 +22,7 @@ struct WeeklyRecapView: View {
                     header(recap)
                     weekRow(recap)
                     stats(recap)
-                    if let mood = recap.topMood { moodRow(mood) }
+                    if let feeling = recap.topFeeling { feelingRow(feeling) }
                     if !recap.topTakeaways.isEmpty { themes(recap.topTakeaways) }
                     if let featured { savedVerse(featured) }
                     nextStep(recap)
@@ -106,16 +106,16 @@ struct WeeklyRecapView: View {
         .background(.white.opacity(0.1), in: .rect(cornerRadius: 18))
     }
 
-    private func moodRow(_ mood: Mood) -> some View {
+    private func feelingRow(_ feeling: String) -> some View {
         HStack(spacing: 14) {
-            Image(systemName: mood.symbol)
+            Image(systemName: Mood(label: feeling)?.symbol ?? "heart.text.square")
                 .font(.title2)
                 .foregroundStyle(palette.accent)
                 .frame(width: 44, height: 44)
                 .background(.white.opacity(0.1), in: .circle)
             VStack(alignment: .leading, spacing: 2) {
-                Text("You felt mostly \(mood.label.lowercased())").font(.headline)
-                Text(moodLine(mood)).font(.subheadline).opacity(0.75)
+                Text("You felt mostly \(feeling.lowercased())").font(.headline)
+                Text("Keep the thread going tomorrow.").font(.subheadline).opacity(0.75)
             }
         }
     }
@@ -185,14 +185,6 @@ struct WeeklyRecapView: View {
         case 7: "A perfect week"
         case 5...6: "What a week"
         default: "\(recap.daysRead.count) day\(recap.daysRead.count == 1 ? "" : "s") in the Word"
-        }
-    }
-
-    private func moodLine(_ mood: Mood) -> String {
-        switch mood {
-        case .peaceful, .grateful, .hopeful: "Keep the thread going tomorrow."
-        case .curious: "There's more to find in the next chapter."
-        case .weary, .struggling: "One short chapter can be a place to rest."
         }
     }
 

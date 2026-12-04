@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import ScriptoriKit
 
-func makeChapter(verseCount: Int = 11, themes: [ChapterTheme] = []) -> BibleChapter {
+func makeChapter(verseCount: Int = 11, themes: [ChapterTheme] = [], mainIdeas: [String] = []) -> BibleChapter {
     BibleChapter(
         id: "TST.1", book: "Test", number: 1, translation: "KJV", title: nil, palette: "dawn",
         verses: (1...verseCount).map { BibleVerse(chapterID: "TST.1", number: $0, text: "Verse \($0)") },
@@ -10,7 +10,8 @@ func makeChapter(verseCount: Int = 11, themes: [ChapterTheme] = []) -> BibleChap
             questions: [ReflectionQuestion(id: "q1", prompt: "Why?", choices: ["A", "B"]), ReflectionQuestion(id: "q2", prompt: "How?")],
             takeaways: ["Peace"],
             themes: themes
-        )
+        ),
+        mainIdeas: mainIdeas
     )
 }
 
@@ -42,6 +43,11 @@ struct VersePaginatorTests {
 }
 
 @MainActor
+private final class Counter {
+    var count = 0
+}
+
+@MainActor
 struct ChapterSessionTests {
     let day = DayKey(year: 2026, month: 11, day: 11)
 
@@ -67,13 +73,80 @@ struct ChapterSessionTests {
         #expect(session.readFraction == 0)
     }
 
-    @Test func takeawayOptionsListThemesFirstWithoutDuplicates() {
-        let guide = ReflectionGuide(
-            questions: [],
-            takeaways: ["Rest", "Courage", "Joy"],
-            themes: [ChapterTheme(title: "Joy", summary: "", symbol: "sun.max"), ChapterTheme(title: "Hope", summary: "", symbol: "sunrise")]
+    @Test func mainIdeasCardFollowsTheThemes() {
+        let themes = [ChapterTheme(title: "Joy", summary: "Rejoice.", keyVerse: 3)]
+        let chapter = makeChapter(themes: themes, mainIdeas: ["One", "Two", "Three"])
+        let session = ChapterSession(chapter: chapter, day: day, versesPerCard: 2)
+        #expect(Array(session.items.prefix(3)) == [.intro, .themes, .mainIdeas])
+        #expect(session.items.count == 3 + 6 + 1)
+
+        // Without themes the main ideas still follow the intro; without either there is neither.
+        let noThemes = ChapterSession(chapter: makeChapter(mainIdeas: ["One"]), day: day, versesPerCard: 2)
+        #expect(Array(noThemes.items.prefix(2)) == [.intro, .mainIdeas])
+        #expect(!ChapterSession(chapter: makeChapter(), day: day, versesPerCard: 2).items.contains(.mainIdeas))
+
+        session.focus(on: FeedItem.mainIdeas.id)
+        #expect(session.progress.stop == .mainIdeas)
+        #expect(session.progress.anchorVerse == 0)
+        #expect(session.progress.hasStarted)
+        let reopened = ChapterSession(chapter: chapter, day: day, versesPerCard: 2, restoring: session.progress)
+        #expect(reopened.focusedItemID == FeedItem.mainIdeas.id)
+    }
+
+    @Test func takeawayOptionsHaveNoDuplicates() {
+        let guide = ReflectionGuide(questions: [], takeaways: ["Rest", "Courage", "Rest", "Joy"])
+        #expect(guide.takeawayOptions == ["Rest", "Courage", "Joy"])
+    }
+
+    @Test func feelingsDefaultToTheMoodsUnlessTheChapterListsItsOwn() {
+        #expect(ReflectionGuide(questions: [], takeaways: []).feelings == Mood.allCases.map(\.label))
+        #expect(ReflectionGuide(questions: [], takeaways: [], feelings: ["Uneasy", "Hopeful"]).feelings == ["Uneasy", "Hopeful"])
+    }
+
+    @Test func aThemeWithoutADescriptionShowsNoVerse() {
+        let theme = ChapterTheme(title: "Discernment", summary: nil, keyVerse: 4)
+        #expect(theme.keyVerse == nil)
+        let rows = ReflectionGuide(questions: [], takeaways: [], themes: [theme]).themeRows
+        #expect(rows.map(\.showsSummary) == [false])
+        #expect(rows.map(\.verse) == [nil])
+    }
+
+    @Test func themesOnTheSameVerseOnlyWriteTheFirstDescription() {
+        let guide = ReflectionGuide(questions: [], takeaways: [], themes: [
+            ChapterTheme(title: "Avoidance", summary: "Jonah ran away.", keyVerse: 3),
+            ChapterTheme(title: "Fear", summary: "He fled from the Lord.", keyVerse: 3),
+            ChapterTheme(title: "Accountability", summary: "Throw me into the sea.", keyVerse: 12),
+        ])
+        let rows = guide.themeRows
+        #expect(rows.map(\.showsSummary) == [true, false, true])
+        #expect(rows.map(\.verse) == [3, 3, 12])
+    }
+
+    @Test func themeSymbolsMatchWholeWordsAndStayStable() {
+        #expect(ThemeSymbol.symbol(for: "Rootedness") == "leaf.fill")
+        #expect(ThemeSymbol.symbol(for: "Wise company") == ThemeSymbol.symbol(for: "Wise company"))
+        // "sin" is a keyword, "Singing" isn't a sin.
+        #expect(ThemeSymbol.symbol(for: "Sin") == "exclamationmark.triangle.fill")
+        #expect(ThemeSymbol.symbol(for: "Singing") != "exclamationmark.triangle.fill")
+        #expect(ThemeSymbol.symbol(for: "Repentance") == "arrow.uturn.backward.circle.fill")
+    }
+
+    @Test func switchingTranslationKeepsTheReaderOnTheSameVerse() {
+        let session = ChapterSession(chapter: makeChapter(verseCount: 11), day: day, versesPerCard: 2)
+        session.focus(on: "verses-7")
+        let other = BibleChapter(
+            id: "TST.1", book: "Test", number: 1, translation: "WEB", title: nil, palette: "dawn",
+            verses: (1...11).map { BibleVerse(chapterID: "TST.1", number: $0, text: "Web verse \($0)") },
+            reflection: session.chapter.reflection
         )
-        #expect(guide.takeawayOptions == ["Joy", "Hope", "Rest", "Courage"])
+        let reported = Counter()
+        session.onProgressChange = { _ in reported.count += 1 }
+        session.replaceText(with: other)
+        #expect(session.chapter.translation == "WEB")
+        #expect(session.focusedPage?.firstVerse == 7)
+        #expect(session.focusedPage?.verses.first?.text == "Web verse 7")
+        #expect(session.progress.anchorVerse == 7)
+        #expect(reported.count == 0)
     }
 
     @Test func changingGroupingPreservesPosition() {
@@ -547,42 +620,114 @@ struct ContentTests {
         #expect(try await library.chapter(id: "GEN.1").verses.first?.text.hasPrefix("In the beginning") == true)
     }
 
-    @Test func authoredGuidesAreMergedWithText() async throws {
+    @Test func studyGuidesAreMergedWithText() async throws {
         let library = try BundledContentLibrary()
-        let psalm = try await library.chapter(id: "PSA.23")
+        let psalm = try await library.chapter(id: "PSA.1")
         #expect(psalm.verses.count == 6)
-        #expect(psalm.title == "The Lord Is My Shepherd")
-        #expect(psalm.palette == "meadow")
-        #expect(psalm.reflection.themes.map(\.title) == ["Provision", "Rest", "Presence"])
+        #expect(psalm.palette == library.book(id: "PSA")?.palette)
+        #expect(psalm.intro?.hasPrefix("This psalm contrasts") == true)
+        #expect(psalm.mainIdeas.count == 3)
+        #expect(psalm.reflection.themes.map(\.title) == ["Delight", "Rootedness", "Two Paths"])
+        #expect(psalm.reflection.themes.map(\.keyVerse) == [2, 3, 6])
+        #expect(psalm.reflection.feelings == ["Grounded", "Encouraged", "Challenged", "Peaceful"])
+        #expect(psalm.reflection.takeaways.count == 4)
+        #expect(psalm.reflection.questions.map(\.prompt) == ["What regular input could you replace with time to reflect on God's instruction?"])
         #expect(try await library.chapter(id: "PHP.4").verses[12].text.hasPrefix("I can do all things"))
     }
 
-    @Test(arguments: ["PSA.1", "PSA.23", "PSA.46", "PSA.121", "PHP.1", "PHP.2", "PHP.3", "PHP.4"])
-    func everyGuideIsWellFormed(id: String) async throws {
-        let chapter = try await BundledContentLibrary().chapter(id: id)
-        let guide = chapter.reflection
-        #expect(chapter.title != nil)
-        #expect((1...ReflectionGuide.maxThemes).contains(guide.themes.count))
-        #expect((2...3).contains(guide.questions.count))
-        #expect(!guide.takeaways.isEmpty)
-        #expect(Set(guide.questions.map(\.id)).count == guide.questions.count)
-        for theme in guide.themes {
-            let verse = try #require(theme.keyVerse)
-            #expect(chapter.verses.indices.contains(verse - 1), "\(id) \(theme.title) v.\(verse)")
+    @Test(arguments: ["JOL", "OBA", "PSA", "MAT", "REV", "2KI"])
+    func everyStudyGuideIsWellFormed(bookID: String) async throws {
+        let library = try BundledContentLibrary()
+        let book = try #require(library.book(id: bookID))
+        for number in 1...book.chapterCount {
+            let id = ChapterID.make(bookID: bookID, number: number)
+            let chapter = try await library.chapter(id: id)
+            let guide = chapter.reflection
+            #expect(chapter.intro?.isEmpty == false, "\(id) intro")
+            #expect(guide.themes.count == ReflectionGuide.maxThemes, "\(id) themes")
+            #expect(!chapter.mainIdeas.isEmpty, "\(id) main ideas")
+            #expect(!guide.feelings.isEmpty, "\(id) feelings")
+            #expect(!guide.takeaways.isEmpty, "\(id) takeaways")
+            #expect(guide.questions.count == 1, "\(id) question")
+            let numbers = Set(chapter.verses.map(\.number))
+            for theme in guide.themes {
+                #expect(theme.keyVerse == nil || numbers.contains(theme.keyVerse!), "\(id) \(theme.title)")
+                #expect(theme.summary != nil || theme.keyVerse == nil, "\(id) \(theme.title)")
+            }
         }
     }
 
-    @Test func chaptersWithoutGuidesGetFallback() async throws {
+    @Test func chaptersWithoutStudyGuidesGetFallback() async throws {
         let library = try BundledContentLibrary()
         let genesis = try await library.chapter(id: "GEN.1")
         #expect(genesis.title == nil)
+        #expect(genesis.intro == nil)
+        #expect(genesis.mainIdeas.isEmpty)
         #expect(genesis.reflection.themes.isEmpty)
-        #expect(genesis.reflection.questions.count == 3)
+        #expect(genesis.reflection.questions.count == 1)
+        #expect(genesis.reflection.feelings == Mood.allCases.map(\.label))
         #expect(genesis.reflection.takeaways.starts(with: ["Creation", "Promise", "Family"]))
         #expect(genesis.palette == library.book(id: "GEN")?.palette)
 
         let other = try await library.chapter(id: "GEN.2")
         #expect(Set(genesis.reflection.questions.map(\.id)).isDisjoint(with: other.reflection.questions.map(\.id)))
+    }
+
+    @Test(arguments: BibleTranslation.allCases)
+    func everyTranslationBundlesTheWholeBible(translation: BibleTranslation) async throws {
+        let library = try BundledContentLibrary()
+        var verseCount = 0
+        for book in library.books {
+            for number in 1...book.chapterCount {
+                let chapter = try await library.chapter(bookID: book.id, number: number, translation: translation)
+                #expect(!chapter.verses.isEmpty, "\(translation.code) \(book.id) \(number)")
+                #expect(chapter.translation == translation.code)
+                verseCount += chapter.verses.count
+            }
+        }
+        // 31,102 verses, less the few a translation leaves out of its main text, plus the
+        // WEB's extra split in Romans.
+        #expect((31_070...31_110).contains(verseCount), "\(translation.code) has \(verseCount) verses")
+    }
+
+    @Test func translationsReadWordForWordFromTheirPDFs() async throws {
+        let library = try BundledContentLibrary()
+        func first(_ id: String, _ translation: BibleTranslation, verse: Int = 1) async throws -> String {
+            try await library.chapter(id: id, translation: translation).verses.first { $0.number == verse }?.text ?? ""
+        }
+        #expect(try await first("GEN.1", .kjv) == "In the beginning God created the heaven and the earth.")
+        #expect(try await first("GEN.1", .asv) == "In the beginning God created the heavens and the earth.")
+        #expect(try await first("GEN.1", .web) == "In the beginning, God created the heavens and the earth.")
+        #expect(try await first("GEN.1", .ylt) == "In the beginning of God's preparing the heavens and the earth —")
+        // The KJV text is the 1769 standard one, which hyphenates names.
+        #expect(try await first("1CH.1", .kjv, verse: 49).contains("Baal-hanan"))
+        // No footnote marks, pilcrows or epistle subscriptions come along.
+        #expect(try await first("HEB.13", .kjv, verse: 25) == "Grace be with you all. Amen.")
+        #expect(try await first("GEN.1", .kjv, verse: 6) == "And God said, Let there be a firmament in the midst of the waters, and let it divide the waters from the waters.")
+    }
+
+    @Test func aVerseLeftOutOfATranslationIsSkippedWithoutRenumbering() async throws {
+        let library = try BundledContentLibrary()
+        let asv = try await library.chapter(id: "MAT.17", translation: .asv)
+        #expect(!asv.verses.map(\.number).contains(21))
+        #expect(asv.verses.last?.number == 27)
+        #expect(asv.verses.first { $0.number == 22 }?.text.hasPrefix("And while they abode in Galilee") == true)
+        let kjv = try await library.chapter(id: "MAT.17")
+        #expect(kjv.verses.map(\.number).contains(21))
+    }
+
+    @Test func translationChoiceIsSavedWithPreferencesAndDefaultsToKJV() throws {
+        var prefs = ReadingPreferences()
+        #expect(prefs.translation == .kjv)
+        prefs.translation = .web
+        let decoded = try JSONDecoder().decode(ReadingPreferences.self, from: JSONEncoder().encode(prefs))
+        #expect(decoded.translation == .web)
+
+        // Preferences saved before translations existed, or naming one that is gone.
+        let old = try JSONDecoder().decode(ReadingPreferences.self, from: Data(#"{"versesPerCard":2}"#.utf8))
+        #expect(old.translation == .kjv)
+        let unknown = try JSONDecoder().decode(ReadingPreferences.self, from: Data(#"{"translation":"NIV"}"#.utf8))
+        #expect(unknown.translation == .kjv)
     }
 
     @Test func unknownChaptersThrow() async throws {

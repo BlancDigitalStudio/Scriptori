@@ -68,6 +68,8 @@ public struct ReadingPreferences: Codable, Hashable, Sendable {
         didSet { versesPerCard = versesPerCard.clamped(to: Self.versesPerCardRange) }
     }
     public var typeface: Typeface
+    /// Which bundled Bible the verses are shown in.
+    public var translation: BibleTranslation
     public var ambientSound: AmbientSound
     public var remindersEnabled: Bool
     public var reminderHour: Int
@@ -76,6 +78,7 @@ public struct ReadingPreferences: Codable, Hashable, Sendable {
     public init(
         versesPerCard: Int = 2,
         typeface: Typeface = .serif,
+        translation: BibleTranslation = .default,
         ambientSound: AmbientSound = .off,
         remindersEnabled: Bool = true,
         reminderHour: Int = 8,
@@ -83,6 +86,7 @@ public struct ReadingPreferences: Codable, Hashable, Sendable {
     ) {
         self.versesPerCard = versesPerCard.clamped(to: Self.versesPerCardRange)
         self.typeface = typeface
+        self.translation = translation
         self.ambientSound = ambientSound
         self.remindersEnabled = remindersEnabled
         self.reminderHour = reminderHour
@@ -96,6 +100,7 @@ public struct ReadingPreferences: Codable, Hashable, Sendable {
         self.init(
             versesPerCard: try container.decodeIfPresent(Int.self, forKey: .versesPerCard) ?? defaults.versesPerCard,
             typeface: try container.decodeIfPresent(Typeface.self, forKey: .typeface) ?? defaults.typeface,
+            translation: try container.decodeIfPresent(BibleTranslation.self, forKey: .translation) ?? defaults.translation,
             ambientSound: try container.decodeIfPresent(AmbientSound.self, forKey: .ambientSound) ?? defaults.ambientSound,
             remindersEnabled: try container.decodeIfPresent(Bool.self, forKey: .remindersEnabled) ?? defaults.remindersEnabled,
             reminderHour: try container.decodeIfPresent(Int.self, forKey: .reminderHour) ?? defaults.reminderHour,

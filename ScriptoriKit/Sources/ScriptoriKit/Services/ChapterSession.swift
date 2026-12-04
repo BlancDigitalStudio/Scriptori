@@ -17,6 +17,7 @@ public struct Checkpoint: Hashable, Sendable {
 public enum FeedItem: Hashable, Identifiable, Sendable {
     case intro
     case themes
+    case mainIdeas
     case verses(VersePage)
     case checkpoint(Checkpoint)
     case reflection
@@ -25,6 +26,7 @@ public enum FeedItem: Hashable, Identifiable, Sendable {
         switch self {
         case .intro: "intro"
         case .themes: "themes"
+        case .mainIdeas: "mainIdeas"
         case .verses(let page): "verses-\(page.id)"
         case .checkpoint(let checkpoint): "checkpoint-\(checkpoint.throughVerse)"
         case .reflection: "reflection"
@@ -38,9 +40,9 @@ public struct ChapterProgress: Codable, Hashable, Sendable {
     public let chapterID: String
     public let day: DayKey
     /// A card that isn't a verse card. `anchorVerse` alone can't tell these apart: the intro,
-    /// the themes and the reflection all have none.
+    /// the themes, the main ideas and the reflection all have none.
     public enum Stop: String, Codable, Sendable {
-        case intro, themes, checkpoint, reflection
+        case intro, themes, mainIdeas, checkpoint, reflection
     }
 
     /// First verse of the card the reader last focused (0 = chapter intro).
@@ -109,7 +111,7 @@ public struct ChapterProgress: Codable, Hashable, Sendable {
 
     /// Whether the reader has done anything in the chapter that is worth coming back to.
     public var hasStarted: Bool {
-        anchorVerse > 0 || stop == .themes || furthestVerse > 0 || reachedReflection || !markedVerses.isEmpty
+        anchorVerse > 0 || stop == .themes || stop == .mainIdeas || furthestVerse > 0 || reachedReflection || !markedVerses.isEmpty
             || !orderedNotes.isEmpty || !orderedVerseNotes.isEmpty
     }
 
@@ -181,7 +183,7 @@ public final class ChapterSession {
     /// Roughly how many verses between checkpoints.
     public static let checkpointSpacing = 30
 
-    public let chapter: BibleChapter
+    public private(set) var chapter: BibleChapter
     public private(set) var versesPerCard: Int
     public private(set) var pages: [VersePage]
     public private(set) var items: [FeedItem]
@@ -225,7 +227,7 @@ public final class ChapterSession {
         case .reflection: return 1
         case .verses(let page): return Double(page.lastVerse) / Double(total)
         case .checkpoint(let checkpoint): return Double(checkpoint.throughVerse) / Double(total)
-        case .intro, .themes, nil: return 0
+        case .intro, .themes, .mainIdeas, nil: return 0
         }
     }
 
@@ -240,6 +242,9 @@ public final class ChapterSession {
         case .themes:
             progress.anchorVerse = 0
             progress.stop = .themes
+        case .mainIdeas:
+            progress.anchorVerse = 0
+            progress.stop = .mainIdeas
         case .verses(let page):
             progress.anchorVerse = page.firstVerse
             progress.stop = nil
@@ -275,6 +280,22 @@ public final class ChapterSession {
 
         if wasInVerses, result.pages.indices.contains(result.index) {
             focusedItemID = FeedItem.verses(result.pages[result.index]).id
+        }
+    }
+
+    /// Shows the same chapter in another translation. The reader stays on the card they were
+    /// on (the same verses, the same marks and notes), and nothing is reported as a change:
+    /// the reading hasn't moved.
+    public func replaceText(with chapter: BibleChapter) {
+        guard chapter.id == self.chapter.id else { return }
+        self.chapter = chapter
+        let result = VersePaginator.repaginate(chapter.verses, anchoredAt: max(progress.anchorVerse, 1), versesPerCard: versesPerCard)
+        pages = result.pages
+        items = Self.makeItems(result.pages, chapter: chapter)
+        if case .verses = focusedItem, result.pages.indices.contains(result.index) {
+            focusedItemID = FeedItem.verses(result.pages[result.index]).id
+        } else if !items.contains(where: { $0.id == focusedItemID }) {
+            focusedItemID = Self.itemID(for: progress, in: items, pages: pages)
         }
     }
 
@@ -366,6 +387,7 @@ public final class ChapterSession {
     static func makeItems(_ pages: [VersePage], chapter: BibleChapter) -> [FeedItem] {
         var items: [FeedItem] = [.intro]
         if !chapter.reflection.themes.isEmpty { items.append(.themes) }
+        if !chapter.mainIdeas.isEmpty { items.append(.mainIdeas) }
 
         let total = chapter.verses.last?.number ?? 0
         let usesCheckpoints = total > checkpointThreshold
@@ -389,6 +411,7 @@ public final class ChapterSession {
         switch progress.stop {
         case .intro: wanted = FeedItem.intro.id
         case .themes: wanted = FeedItem.themes.id
+        case .mainIdeas: wanted = FeedItem.mainIdeas.id
         case .reflection: wanted = FeedItem.reflection.id
         case .checkpoint: wanted = "checkpoint-\(progress.anchorVerse)"
         case nil: wanted = progress.reachedReflection && progress.anchorVerse == 0 ? FeedItem.reflection.id : nil

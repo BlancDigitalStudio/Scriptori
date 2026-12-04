@@ -58,10 +58,10 @@ private struct ChapterRow: View {
                     .foregroundStyle(.secondary)
             }
             Spacer()
-            if let mood = entry?.mood {
-                Image(systemName: mood.symbol)
+            if let feeling = entry?.feelingLabel {
+                Image(systemName: entry?.feelingSymbol ?? "heart.text.square")
                     .foregroundStyle(.secondary)
-                    .accessibilityLabel(mood.label)
+                    .accessibilityLabel(feeling)
             }
         }
         .padding(.vertical, 4)

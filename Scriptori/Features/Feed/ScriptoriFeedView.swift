@@ -2,12 +2,12 @@ import ScriptoriKit
 import SwiftUI
 
 /// Full-screen vertical "bloomscroll" feed for today's chapter:
-/// intro card → themes card → verse cards (1–3 verses each, with checkpoints in long
+/// intro card → themes card → main ideas card → verse cards (1–3 verses each, with checkpoints in long
 /// chapters) → reflection card.
 struct ScriptoriFeedView: View {
     @Environment(AppModel.self) private var model
     @State private var sharePage: VersePage?
-    @State private var reflectionMood: Mood?
+    @State private var reflectionStart: CheckInStart?
     /// The check-in sheet was reopened after a quit, so it opens on the question the reader reached.
     @State private var resumingCheckIn = false
     @State private var editingEntry: ReflectionEntry?
@@ -49,6 +49,8 @@ struct ScriptoriFeedView: View {
                     streak: model.displayedStreak,
                     streakStatus: model.streakStatus,
                     foreground: palette.foreground,
+                    translation: prefs.translation,
+                    onSelectTranslation: { choice in model.updatePreferences { $0.translation = choice } },
                     onChangeBook: { showBookPicker = true }
                 )
                 if let banner = model.banner {
@@ -92,16 +94,16 @@ struct ScriptoriFeedView: View {
         .onDisappear { model.audio.stopListening() }
         // The app was quit with the check-in sheet open: land back on the reflection and reopen it.
         .task {
-            guard reflectionMood == nil, let draft = model.checkInToResume() else { return }
+            guard reflectionStart == nil, let draft = model.checkInToResume() else { return }
             session.focus(on: FeedItem.reflection.id)
             resumingCheckIn = true
-            reflectionMood = draft.mood
+            reflectionStart = draft.feelingLabel.map(CheckInStart.init)
         }
         .sheet(item: $sharePage) { page in
             ShareCardSheet(chapter: today.chapter, verses: page.verses, typeface: prefs.typeface, palette: palette)
         }
-        .sheet(item: $reflectionMood) { mood in
-            ReflectionView(chapter: today.chapter, session: session, draft: model.reflectionDraft, initialMood: mood, palette: palette, resuming: resumingCheckIn)
+        .sheet(item: $reflectionStart) { start in
+            ReflectionView(chapter: today.chapter, session: session, draft: model.reflectionDraft, initialFeeling: start.feeling, palette: palette, resuming: resumingCheckIn)
         }
         .sheet(item: $editingEntry) { entry in
             ReflectionView(editing: entry, chapter: today.chapter, palette: palette)
@@ -115,9 +117,11 @@ struct ScriptoriFeedView: View {
     private func card(for item: FeedItem, today: TodayContext, palette: Palette, prefs: ReadingPreferences) -> some View {
         switch item {
         case .intro:
-            ChapterIntroCard(chapter: today.chapter, palette: palette)
+            ChapterIntroCard(chapter: today.chapter, book: model.book(id: today.chapter.bookID), palette: palette)
         case .themes:
             ChapterThemesCard(chapter: today.chapter, palette: palette)
+        case .mainIdeas:
+            ChapterMainIdeasCard(chapter: today.chapter, palette: palette)
         case .checkpoint(let checkpoint):
             CheckpointCard(
                 chapter: today.chapter,
@@ -157,9 +161,9 @@ struct ScriptoriFeedView: View {
                 draft: model.reflectionDraft,
                 upNext: upNextLabel(today.assignment),
                 isBookFinished: today.assignment.isBookFinished,
-                onMoodSelected: {
+                onFeelingSelected: {
                     resumingCheckIn = false
-                    reflectionMood = $0
+                    reflectionStart = CheckInStart(feeling: $0)
                 },
                 onEdit: { editingEntry = $0 },
                 onContinue: { Task { await model.continueToNextChapter() } }
@@ -174,6 +178,12 @@ struct ScriptoriFeedView: View {
     }
 }
 
+/// The feeling picked on the last card, which opens the check-in sheet.
+private struct CheckInStart: Identifiable {
+    let feeling: String
+    var id: String { feeling }
+}
+
 private struct FeedHeader: View {
     let reference: String
     let progressLabel: String
@@ -181,6 +191,8 @@ private struct FeedHeader: View {
     let streak: Int
     let streakStatus: StreakStatus
     let foreground: Color
+    let translation: BibleTranslation
+    let onSelectTranslation: (BibleTranslation) -> Void
     let onChangeBook: () -> Void
 
     var body: some View {
@@ -215,6 +227,7 @@ private struct FeedHeader: View {
                     .background(.orange.opacity(0.85), in: .capsule)
                     .accessibilityLabel("Streak repair available")
                 }
+                TranslationMenu(selection: translation, foreground: foreground, onSelect: onSelectTranslation)
                 StreakBadge(count: streak, isAtRisk: streakStatus.isAtRisk)
             }
             ProgressRail(progress: progress, foreground: foreground)

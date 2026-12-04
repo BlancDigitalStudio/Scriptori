@@ -25,16 +25,18 @@ struct Chip: View {
 
     var body: some View {
         Button(action: action) {
-            HStack(spacing: 6) {
+            HStack(alignment: .firstTextBaseline, spacing: 6) {
                 if let symbol { Image(systemName: symbol) }
                 Text(title)
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
             }
             .font(.subheadline.weight(.medium))
             .padding(.horizontal, 14)
             .padding(.vertical, 9)
-            .background(isSelected ? tint : tint.opacity(0.12), in: .capsule)
+            .background(isSelected ? tint : tint.opacity(0.12), in: .rect(cornerRadius: 18))
             .foregroundStyle(isSelected ? Color.black : tint)
-            .overlay(Capsule().strokeBorder(tint.opacity(isSelected ? 0 : 0.25)))
+            .overlay(RoundedRectangle(cornerRadius: 18).strokeBorder(tint.opacity(isSelected ? 0 : 0.25)))
         }
         .buttonStyle(.plain)
         .sensoryFeedback(.selection, trigger: isSelected)
@@ -56,7 +58,7 @@ struct FlowLayout: Layout {
         for row in arrange(subviews, width: bounds.width) {
             var x = bounds.minX
             for index in row.indices {
-                let size = subviews[index].sizeThatFits(.unspecified)
+                let size = fittedSize(subviews[index], width: bounds.width)
                 subviews[index].place(at: CGPoint(x: x, y: y), proposal: ProposedViewSize(size))
                 x += size.width + spacing
             }
@@ -70,10 +72,16 @@ struct FlowLayout: Layout {
         var height: CGFloat = 0
     }
 
+    /// A chip is measured no wider than the row, so its label wraps inside it instead of
+    /// running off the screen. A short label still comes back at its own width.
+    private func fittedSize(_ subview: LayoutSubview, width: CGFloat) -> CGSize {
+        subview.sizeThatFits(ProposedViewSize(width: width, height: nil))
+    }
+
     private func arrange(_ subviews: Subviews, width: CGFloat) -> [Row] {
         var rows = [Row()]
         for index in subviews.indices {
-            let size = subviews[index].sizeThatFits(.unspecified)
+            let size = fittedSize(subviews[index], width: width)
             if !rows[rows.count - 1].indices.isEmpty, rows[rows.count - 1].width + spacing + size.width > width {
                 rows.append(Row())
             }

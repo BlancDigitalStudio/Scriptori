@@ -1,9 +1,8 @@
 import Foundation
 
 public protocol BibleContentProviding: Sendable {
-    var translation: String { get }
     var books: [BibleBook] { get }
-    func chapter(bookID: String, number: Int) async throws -> BibleChapter
+    func chapter(bookID: String, number: Int, translation: BibleTranslation) async throws -> BibleChapter
 }
 
 public extension BibleContentProviding {
@@ -11,9 +10,13 @@ public extension BibleContentProviding {
         books.first { $0.id == id }
     }
 
-    func chapter(id: String) async throws -> BibleChapter {
+    func chapter(bookID: String, number: Int) async throws -> BibleChapter {
+        try await chapter(bookID: bookID, number: number, translation: .default)
+    }
+
+    func chapter(id: String, translation: BibleTranslation = .default) async throws -> BibleChapter {
         guard let parsed = ChapterID.parse(id) else { throw ContentError.chapterNotFound(id) }
-        return try await chapter(bookID: parsed.bookID, number: parsed.number)
+        return try await chapter(bookID: parsed.bookID, number: parsed.number, translation: translation)
     }
 }
 
@@ -22,13 +25,13 @@ public enum ContentError: Error, Sendable {
     case chapterNotFound(String)
 }
 
-/// Offline content bundled with the app: the full public-domain KJV, one file per book,
-/// plus hand-authored chapter guides (themes, takeaways, questions) where they exist.
-/// Swap in a remote provider (e.g. API.Bible + a CMS for guides) behind the same protocol.
+/// Offline content bundled with the app: the full text of every `BibleTranslation`, one file
+/// per book, plus the study guide (intro, themes, main ideas and reflection options) of each
+/// chapter that has one. Swap in a remote provider (e.g. API.Bible + a CMS for guides) behind
+/// the same protocol.
 public struct BundledContentLibrary: BibleContentProviding {
-    public let translation: String
     public let books: [BibleBook]
-    private let textDirectory: URL
+    private let bibleDirectory: URL
     private let guideDirectory: URL
 
     public init(bundle: Bundle? = nil) throws {
@@ -38,30 +41,50 @@ public struct BundledContentLibrary: BibleContentProviding {
             throw ContentError.missingResource
         }
         let file = try JSONDecoder().decode(CatalogFile.self, from: Data(contentsOf: catalog))
-        self.translation = file.translation
         self.books = file.books
-        self.textDirectory = root.appending(path: "Bible/\(file.translation)", directoryHint: .isDirectory)
+        self.bibleDirectory = root.appending(path: "Bible", directoryHint: .isDirectory)
         self.guideDirectory = root.appending(path: "Guides", directoryHint: .isDirectory)
     }
 
-    public func chapter(bookID: String, number: Int) async throws -> BibleChapter {
+    public func chapter(bookID: String, number: Int, translation: BibleTranslation) async throws -> BibleChapter {
         let id = ChapterID.make(bookID: bookID, number: number)
         guard let book = book(id: bookID) else { throw ContentError.chapterNotFound(id) }
-        let url = textDirectory.appending(path: "\(bookID).json")
+        let url = bibleDirectory
+            .appending(path: translation.directory, directoryHint: .isDirectory)
+            .appending(path: "\(bookID).json")
         guard let data = try? Data(contentsOf: url) else { throw ContentError.missingResource }
         let text = try JSONDecoder().decode(BookText.self, from: data)
         guard text.chapters.indices.contains(number - 1) else { throw ContentError.chapterNotFound(id) }
 
-        let guide = guides(for: bookID)[id]
+        // A verse a translation leaves out of its main text (the ASV omits a few that the
+        // oldest manuscripts lack) is empty: skipped, so the numbering of the rest holds.
+        let verses = text.chapters[number - 1].enumerated().compactMap { index, verse in
+            verse.isEmpty ? nil : BibleVerse(chapterID: id, number: index + 1, text: verse)
+        }
+
+        guard let guide = guides(for: bookID)[id] else {
+            return BibleChapter(
+                id: id,
+                book: book.name,
+                number: number,
+                translation: translation.code,
+                title: nil,
+                palette: book.palette,
+                verses: verses,
+                reflection: .fallback(for: book, chapter: number)
+            )
+        }
         return BibleChapter(
             id: id,
             book: book.name,
             number: number,
-            translation: translation,
-            title: guide?.title,
-            palette: guide?.palette ?? book.palette,
-            verses: text.chapters[number - 1].enumerated().map { BibleVerse(chapterID: id, number: $0.offset + 1, text: $0.element) },
-            reflection: guide?.reflection ?? .fallback(for: book, chapter: number)
+            translation: translation.code,
+            title: nil,
+            palette: book.palette,
+            verses: verses,
+            reflection: guide.reflection(chapterID: id),
+            intro: guide.intro,
+            mainIdeas: guide.mainIdeas
         )
     }
 
@@ -73,7 +96,6 @@ public struct BundledContentLibrary: BibleContentProviding {
 }
 
 private struct CatalogFile: Decodable {
-    let translation: String
     let books: [BibleBook]
 }
 
@@ -81,19 +103,27 @@ private struct BookText: Decodable {
     let chapters: [[String]]
 }
 
+/// One chapter of the study guide as bundled (see `scripts/build_guides.py`).
 private struct ChapterGuide: Decodable {
-    let title: String?
-    let palette: String?
-    let reflection: ReflectionGuide
-
-    init(from decoder: Decoder) throws {
-        let container = try decoder.container(keyedBy: CodingKeys.self)
-        title = try container.decodeIfPresent(String.self, forKey: .title)
-        palette = try container.decodeIfPresent(String.self, forKey: .palette)
-        reflection = try ReflectionGuide(from: decoder)
+    struct Theme: Decodable {
+        let title: String
+        let summary: String?
+        let keyVerse: Int?
     }
 
-    private enum CodingKeys: String, CodingKey {
-        case title, palette
+    let intro: String
+    let themes: [Theme]
+    let mainIdeas: [String]
+    let feelingOptions: [String]
+    let keyTakeaways: [String]
+    let reflectionQuestion: String
+
+    func reflection(chapterID: String) -> ReflectionGuide {
+        ReflectionGuide(
+            questions: [ReflectionQuestion(id: "\(chapterID.lowercased())-q", prompt: reflectionQuestion)],
+            takeaways: keyTakeaways,
+            themes: themes.map { ChapterTheme(title: $0.title, summary: $0.summary, keyVerse: $0.keyVerse) },
+            feelings: feelingOptions
+        )
     }
 }

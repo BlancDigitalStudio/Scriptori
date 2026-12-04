@@ -1,95 +1,157 @@
 {
-  "PHP.1": {
-    "title": "To Live Is Christ",
-    "themes": [
-      { "title": "Confidence", "summary": "God finishes the good work he begins in us.", "symbol": "checkmark.seal.fill", "keyVerse": 6 },
-      { "title": "Partnership", "summary": "Paul's joy comes from friends who share the work of the gospel with him.", "symbol": "person.2.fill", "keyVerse": 5 },
-      { "title": "Purpose", "summary": "For to me to live is Christ, and to die is gain.", "symbol": "heart.fill", "keyVerse": 21 }
-    ],
-    "takeaways": ["Confidence", "Partnership", "Purpose", "Joy in hardship", "Prayer"],
-    "questions": [
-      {
-        "id": "php1-q1",
-        "prompt": "What \"good work\" do you hope God is finishing in you?",
-        "choices": ["Patience", "Courage", "Kindness", "Faith"]
-      },
-      {
-        "id": "php1-q2",
-        "prompt": "Paul turns prison into an opportunity. What hard situation could become one for you?"
-      },
-      {
-        "id": "php1-q3",
-        "prompt": "Who is a partner in your faith you could thank this week?"
-      }
-    ]
-  },
-  "PHP.2": {
-    "title": "The Mind of Christ",
-    "themes": [
-      { "title": "Humility", "summary": "Count others more significant than yourself, and look to their interests too.", "symbol": "arrow.down.heart.fill", "keyVerse": 3 },
-      { "title": "The mind of Christ", "summary": "Jesus emptied himself and became a servant; let that mind be in you.", "symbol": "figure.and.child.holdinghands", "keyVerse": 5 },
-      { "title": "Shining", "summary": "Without murmuring, shine as lights in the world.", "symbol": "sparkles", "keyVerse": 15 }
-    ],
-    "takeaways": ["Humility", "Service", "Unity", "The mind of Christ", "Shining"],
-    "questions": [
-      {
-        "id": "php2-q1",
-        "prompt": "Whose interests could you look out for this week?",
-        "choices": ["Family", "A friend", "A coworker", "A stranger"]
-      },
-      {
-        "id": "php2-q2",
-        "prompt": "Where is it hardest for you to do things \"without murmurings and disputings\"?"
-      },
-      {
-        "id": "php2-q3",
-        "prompt": "What would one small act of serving look like tomorrow?"
-      }
-    ]
-  },
-  "PHP.3": {
-    "title": "Pressing On",
-    "themes": [
-      { "title": "Knowing Christ", "summary": "Paul counts everything else as loss next to knowing Jesus.", "symbol": "heart.text.square.fill", "keyVerse": 8 },
-      { "title": "Pressing on", "summary": "Forget what is behind and reach toward what is ahead.", "symbol": "figure.run", "keyVerse": 14 },
-      { "title": "True citizenship", "summary": "Our citizenship is in heaven, and that changes how we live now.", "symbol": "house.fill", "keyVerse": 20 }
-    ],
-    "takeaways": ["Knowing Christ", "Pressing on", "Letting go", "Grace over effort", "Hope"],
-    "questions": [
-      {
-        "id": "php3-q1",
-        "prompt": "What is one thing behind you that you need to stop carrying?",
-        "choices": ["A mistake", "A regret", "An old success", "Someone's opinion"]
-      },
-      {
-        "id": "php3-q2",
-        "prompt": "What would \"pressing toward the mark\" look like for you this week?"
-      }
-    ]
-  },
-  "PHP.4": {
-    "title": "Rejoice in the Lord",
-    "palette": "ember",
-    "themes": [
-      { "title": "Joy", "summary": "Rejoice in the Lord always, and again, rejoice.", "symbol": "sun.max.fill", "keyVerse": 4 },
-      { "title": "Peace over anxiety", "summary": "Turn worry into prayer, and the peace of God will keep your heart and mind.", "symbol": "leaf.fill", "keyVerse": 6 },
-      { "title": "Contentment", "summary": "Paul has learned to be content whether he has much or little.", "symbol": "cup.and.saucer.fill", "keyVerse": 11 }
-    ],
-    "takeaways": ["Joy", "Peace over anxiety", "Contentment", "Gratitude", "Strength"],
-    "questions": [
-      {
-        "id": "php4-q1",
-        "prompt": "What is one worry you can turn into a prayer right now?"
-      },
-      {
-        "id": "php4-q2",
-        "prompt": "Verse 8 lists what to \"think on.\" Which one does your scrolling feed need most?",
-        "choices": ["True", "Pure", "Lovely", "Of good report"]
-      },
-      {
-        "id": "php4-q3",
-        "prompt": "Where are you learning contentment — or still struggling to?"
-      }
-    ]
-  }
+ "PHP.1": {
+  "intro": "Writing from prison, Paul rejoices that his chains spread the gospel and urges the Philippians to stand together fearlessly.",
+  "themes": [
+   {
+    "title": "Partnership",
+    "summary": "The Philippians have been Paul's partners in spreading the gospel from the very first day until now.",
+    "keyVerse": 5
+   },
+   {
+    "title": "Gospel Courage",
+    "summary": "Because of Paul's imprisonment, most of the believers have gained confidence in the Lord and now speak God's message more boldly and without fear.",
+    "keyVerse": 14
+   },
+   {
+    "title": "Hope",
+    "summary": "Paul eagerly hopes he will not be ashamed but will have courage, so that Christ is exalted in his body, whether by life or death.",
+    "keyVerse": 20
+   }
+  ],
+  "mainIdeas": [
+   "Paul thanks God for the Philippians' partnership and prays that their love will grow in discernment.",
+   "He describes how his imprisonment has helped spread the gospel despite mixed motives among preachers.",
+   "He weighs life and death in relation to Christ and urges the church to stand together under pressure."
+  ],
+  "feelingOptions": [
+   "Grateful",
+   "Concerned",
+   "Encouraged",
+   "Hopeful"
+  ],
+  "keyTakeaways": [
+   "The God who began a good work in his people will carry it on to completion.",
+   "Love grows best when it deepens in knowledge and insight, helping people discern what is best.",
+   "Hardship like imprisonment can advance the gospel and embolden others to speak without fear.",
+   "Living for Christ makes both life and death good, since to die is to be with him.",
+   "Standing together without fear of opponents is a way of living worthy of the gospel."
+  ],
+  "reflectionQuestion": "What good work could you keep supporting even when circumstances make it less visible?"
+ },
+ "PHP.2": {
+  "intro": "Paul calls the Philippians to humble unity, pointing to Christ's example and the faithful service of Timothy and Epaphroditus.",
+  "themes": [
+   {
+    "title": "Humility",
+    "summary": "Do nothing out of selfish ambition or pride; instead, humbly treat others as more important than yourself.",
+    "keyVerse": 3
+   },
+   {
+    "title": "Self-giving",
+    "summary": "Christ made himself nothing, taking the very nature of a servant and being made in human likeness.",
+    "keyVerse": 7
+   },
+   {
+    "title": "Faithful Service",
+    "summary": "Timothy proved his worth by serving alongside Paul in spreading the gospel, like a son working with his father.",
+    "keyVerse": 22
+   }
+  ],
+  "mainIdeas": [
+   "Paul asks believers to put others' interests before rivalry and points to Christ's humility, death, and exaltation.",
+   "He calls them to live out their salvation as God works in them and to avoid grumbling.",
+   "Timothy and Epaphroditus exemplify care and costly service."
+  ],
+  "feelingOptions": [
+   "Humbled",
+   "Loved",
+   "Challenged",
+   "Inspired"
+  ],
+  "keyTakeaways": [
+   "Humility means valuing others above yourself and looking to their interests, not just your own.",
+   "Christ did not use his equality with God for his own advantage but humbled himself to death on a cross.",
+   "God exalted Jesus so that every knee will bow and every tongue acknowledge him as Lord.",
+   "Believers work out their salvation knowing that God himself is working in them to will and to act.",
+   "Timothy and Epaphroditus show that genuine concern for others is worth honoring, even at great personal cost."
+  ],
+  "reflectionQuestion": "What ordinary decision could you make with someone else's interests genuinely in view?"
+ },
+ "PHP.3": {
+  "intro": "Paul gives up trust in his religious record to know Christ, pressing toward the goal as a citizen of heaven.",
+  "themes": [
+   {
+    "title": "True Righteousness",
+    "summary": "Paul wants to be found in Christ, not with a righteousness of his own from the law, but the righteousness from God through faith.",
+    "keyVerse": 9
+   },
+   {
+    "title": "Perseverance",
+    "summary": "Paul presses on toward the goal to win the prize for which God has called him heavenward in Christ Jesus.",
+    "keyVerse": 14
+   },
+   {
+    "title": "Heavenly Citizenship",
+    "summary": "Our true homeland is in heaven, and we eagerly wait for our Savior, the Lord Jesus Christ, to come from there.",
+    "keyVerse": 20
+   }
+  ],
+  "mainIdeas": [
+   "Paul rejects confidence in religious credentials and counts his former advantages as loss beside knowing Christ.",
+   "He desires to share Christ's sufferings and resurrection and presses toward the goal without claiming to have arrived.",
+   "He contrasts earthly preoccupations with heavenly citizenship and hope for bodily transformation."
+  ],
+  "feelingOptions": [
+   "Humbled",
+   "Challenged",
+   "Determined",
+   "Hopeful"
+  ],
+  "keyTakeaways": [
+   "Religious pedigree and achievement cannot produce the righteousness that comes from God through faith.",
+   "Knowing Christ is worth so much that every former gain can be counted as loss.",
+   "Spiritual maturity admits it has not arrived yet and keeps pressing toward the goal.",
+   "Heavenly citizenship gives hope that Christ will transform lowly bodies to be like his glorious body."
+  ],
+  "reflectionQuestion": "Which credential or achievement could you stop using as the main proof of your worth?"
+ },
+ "PHP.4": {
+  "intro": "Paul urges unity, joy, and prayer instead of worry, and thanks the Philippians while describing his contentment in Christ.",
+  "themes": [
+   {
+    "title": "Reconciliation",
+    "summary": "Paul pleads with Euodia and with Syntyche to be of the same mind in the Lord.",
+    "keyVerse": 2
+   },
+   {
+    "title": "Peace",
+    "summary": "God's peace, which goes beyond all understanding, will guard your hearts and minds in Christ Jesus.",
+    "keyVerse": 7
+   },
+   {
+    "title": "Contentment",
+    "summary": "Paul has learned how to be content in every situation, whether he has plenty to eat or goes hungry, whether he has much or little.",
+    "keyVerse": 12
+   }
+  ],
+  "mainIdeas": [
+   "Paul urges Euodia and Syntyche toward agreement and asks someone to help them.",
+   "He connects gentleness, prayer, gratitude, and thoughtful practice with God's peace.",
+   "He thanks the church for its support and describes learning contentment through both need and abundance."
+  ],
+  "feelingOptions": [
+   "Anxious",
+   "Supported",
+   "Grateful",
+   "Peaceful"
+  ],
+  "keyTakeaways": [
+   "Helping fellow workers reconcile is a caring task the whole community can share.",
+   "Prayer with thanksgiving is the answer to anxiety, and God's peace stands guard over heart and mind.",
+   "What people dwell on matters, so attention should rest on what is true, noble, pure, and lovely.",
+   "Contentment is learned through both need and plenty, with strength coming from Christ rather than oneself.",
+   "Gifts shared with those in need are a fragrant offering pleasing to God, who meets every need."
+  ],
+  "reflectionQuestion": "What need could you bring to God with thanks for one good thing that is already present?"
+ }
 }

@@ -135,7 +135,7 @@ private struct JournalChapterRow: View {
     var body: some View {
         let latest = chapter.latest
         HStack(spacing: 14) {
-            Image(systemName: latest.mood?.symbol ?? "book.fill")
+            Image(systemName: latest.feelingSymbol ?? "book.fill")
                 .font(.title2)
                 .foregroundStyle(.tint)
                 .frame(width: 36)
@@ -173,7 +173,7 @@ private struct JournalEntryRow: View {
 
     var body: some View {
         HStack(spacing: 14) {
-            Image(systemName: entry.mood?.symbol ?? "book.fill")
+            Image(systemName: entry.feelingSymbol ?? "book.fill")
                 .font(.title2)
                 .foregroundStyle(.tint)
                 .frame(width: 36)
@@ -211,13 +211,13 @@ struct JournalDetailView: View {
         if let entry {
             List {
                 Section {
-                    if let mood = entry.mood {
+                    if let feeling = entry.feelingLabel {
                         // A plain row: a `Label` inside `LabeledContent` left a large empty gap here.
                         HStack(spacing: 8) {
-                            Text("Mood")
+                            Text("Feeling")
                             Spacer()
-                            Image(systemName: mood.symbol).foregroundStyle(.tint)
-                            Text(mood.label).foregroundStyle(.secondary)
+                            Image(systemName: entry.feelingSymbol ?? "heart.text.square").foregroundStyle(.tint)
+                            Text(feeling).foregroundStyle(.secondary)
                         }
                     }
                     if !entry.takeaways.isEmpty {

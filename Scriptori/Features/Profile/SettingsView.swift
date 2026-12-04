@@ -11,6 +11,7 @@ struct SettingsView: View {
     var body: some View {
         List {
             if let profile = model.profile {
+                bibleSection(profile.preferences.translation)
                 subscriptionSection(profile.subscription)
                 accountSection(profile)
             }
@@ -23,6 +24,25 @@ struct SettingsView: View {
             Button("OK", role: .cancel) {}
         } message: {
             Text(restoreMessage ?? "")
+        }
+    }
+
+    private func bibleSection(_ translation: BibleTranslation) -> some View {
+        Section {
+            Picker("Version", selection: Binding(
+                get: { translation },
+                set: { choice in model.updatePreferences { $0.translation = choice } }
+            )) {
+                ForEach(BibleTranslation.allCases) { option in
+                    Text("\(option.code) · \(option.name)").tag(option)
+                }
+            }
+            .pickerStyle(.inline)
+            .labelsHidden()
+        } header: {
+            Text("Bible version")
+        } footer: {
+            Text(translation.blurb)
         }
     }
 

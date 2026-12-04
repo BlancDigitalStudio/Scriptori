@@ -29,6 +29,12 @@ public enum Mood: String, Codable, CaseIterable, Identifiable, Sendable {
     }
 
     public var label: String { rawValue.capitalized }
+
+    /// The mood a feeling's label stands for, e.g. "Hopeful"; `nil` for a feeling of a chapter's own.
+    public init?(label: String) {
+        guard let mood = Self.allCases.first(where: { $0.label.caseInsensitiveCompare(label) == .orderedSame }) else { return nil }
+        self = mood
+    }
 }
 
 public struct ReflectionAnswer: Codable, Hashable, Sendable {
@@ -59,7 +65,10 @@ public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
     public let chapterReference: String
     public private(set) var day: DayKey
     public private(set) var createdAt: Date
+    /// Entries from before chapters offered their own feelings; new ones use `feeling`.
     public var mood: Mood?
+    /// How the reader felt, picked from the chapter's `feelingOptions`.
+    public var feeling: String?
     public var takeaways: [String]
     public var answers: [ReflectionAnswer]
     /// Verses the reader marked while reading.
@@ -82,6 +91,7 @@ public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
         day: DayKey,
         createdAt: Date = .now,
         mood: Mood? = nil,
+        feeling: String? = nil,
         takeaways: [String] = [],
         answers: [ReflectionAnswer]? = nil,
         highlights: [Int] = [],
@@ -97,6 +107,7 @@ public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
         self.day = day
         self.createdAt = createdAt
         self.mood = mood
+        self.feeling = feeling
         self.takeaways = takeaways
         self.answers = answers ?? chapter.reflection.questions.map {
             ReflectionAnswer(questionID: $0.id, prompt: $0.prompt)
@@ -115,6 +126,7 @@ public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
         day = try container.decode(DayKey.self, forKey: .day)
         createdAt = try container.decode(Date.self, forKey: .createdAt)
         mood = try container.decodeIfPresent(Mood.self, forKey: .mood)
+        feeling = try container.decodeIfPresent(String.self, forKey: .feeling)
         takeaways = try container.decodeIfPresent([String].self, forKey: .takeaways) ?? []
         answers = try container.decodeIfPresent([ReflectionAnswer].self, forKey: .answers) ?? []
         highlights = try container.decodeIfPresent([Int].self, forKey: .highlights) ?? []
@@ -170,9 +182,18 @@ public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
         entries.compactMap(\.modifiedAt).max()
     }
 
-    /// A reflection "passes" once the user has checked in their mood and engaged
+    /// How the reader felt: the feeling they picked, or the mood of an older entry.
+    public var feelingLabel: String? { feeling ?? mood?.label }
+
+    /// An SF Symbol for the feeling: the mood's own when the feeling is one of the moods, else a general one.
+    public var feelingSymbol: String? {
+        guard let label = feelingLabel else { return nil }
+        return (mood ?? Mood(label: label))?.symbol ?? "heart.text.square"
+    }
+
+    /// A reflection "passes" once the user has checked in how they feel and engaged
     /// with at least one guided question (quick choice or written answer).
     public var isSubmittable: Bool {
-        mood != nil && answers.contains(where: \.isAnswered)
+        feelingLabel != nil && answers.contains(where: \.isAnswered)
     }
 }

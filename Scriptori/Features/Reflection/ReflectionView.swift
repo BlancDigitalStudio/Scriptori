@@ -1,7 +1,7 @@
 import ScriptoriKit
 import SwiftUI
 
-/// End-of-chapter flow: mood + key takeaway (one tap each) → guided questions → celebration.
+/// End-of-chapter flow: feeling + key takeaway (both required) → guided questions → celebration.
 /// Also used to edit a saved entry from the Journal or the Today tab.
 struct ReflectionView: View {
     @Environment(AppModel.self) private var model
@@ -30,16 +30,16 @@ struct ReflectionView: View {
 
     /// Starts a check-in, picking up an unfinished `draft` for this chapter if there is one.
     /// `resuming` reopens it on the question the reader had reached, instead of the first step.
-    init(chapter: BibleChapter, session: ChapterSession, draft: ReflectionEntry?, initialMood: Mood?, palette: Palette, resuming: Bool = false) {
+    init(chapter: BibleChapter, session: ChapterSession, draft: ReflectionEntry?, initialFeeling: String?, palette: Palette, resuming: Bool = false) {
         self.chapter = chapter
         self.palette = palette
         self.mode = .new
         self.notes = session.progress.orderedNotes
-        var entry = ReflectionEntry(chapter: chapter, day: session.progress.day, mood: initialMood)
+        var entry = ReflectionEntry(chapter: chapter, day: session.progress.day, feeling: initialFeeling)
         var startStep = 0
         if let draft, draft.chapterID == chapter.id, draft.day == session.progress.day {
             entry = draft
-            entry.mood = initialMood ?? draft.mood
+            if let initialFeeling { entry.feeling = initialFeeling }
             if resuming { startStep = Self.resumeStep(for: entry, in: chapter) }
         }
         entry.highlights = session.progress.markedVerses
@@ -49,9 +49,9 @@ struct ReflectionView: View {
     }
 
     /// Where a reader who left mid-check-in picks up: the first question still unanswered once
-    /// they had got past the mood step, otherwise the start.
+    /// they had got past the check-in step, otherwise the start.
     private static func resumeStep(for entry: ReflectionEntry, in chapter: BibleChapter) -> Int {
-        guard entry.mood != nil else { return 0 }
+        guard entry.feelingLabel != nil else { return 0 }
         let answered = entry.answers.map { isAnswered($0, in: chapter) }
         guard answered.contains(true) || !entry.takeaways.isEmpty else { return 0 }
         return (answered.firstIndex(of: false) ?? entry.answers.count - 1) + 1
@@ -204,16 +204,16 @@ struct ReflectionView: View {
             VStack(alignment: .leading, spacing: 8) {
                 Text(mode == .edit ? "Edit reflection" : "Check in")
                     .font(Typography.display(30))
-                Text(mode == .edit ? "\(entry.chapterReference) · \(entry.day.startDate().formatted(date: .abbreviated, time: .omitted))" : "Two taps, then a couple of short questions.")
+                Text(mode == .edit ? "\(entry.chapterReference) · \(entry.day.startDate().formatted(date: .abbreviated, time: .omitted))" : "Pick a feeling and a takeaway, then one short question.")
                     .foregroundStyle(palette.secondaryForeground)
             }
 
             VStack(alignment: .leading, spacing: 12) {
                 Text("How do you feel?").font(.headline)
                 FlowLayout(spacing: 8) {
-                    ForEach(Mood.allCases) { mood in
-                        Chip(title: mood.label, symbol: mood.symbol, isSelected: entry.mood == mood, tint: palette.foreground) {
-                            entry.mood = mood
+                    ForEach(feelingOptions, id: \.self) { feeling in
+                        Chip(title: feeling, isSelected: entry.feelingLabel?.caseInsensitiveCompare(feeling) == .orderedSame, tint: palette.foreground) {
+                            entry.feeling = feeling
                         }
                     }
                 }
@@ -234,6 +234,14 @@ struct ReflectionView: View {
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    /// The chapter's feelings, plus the one saved earlier if it is no longer offered.
+    private var feelingOptions: [String] {
+        let options = chapter.reflection.feelings
+        guard let saved = entry.feelingLabel,
+              !options.contains(where: { $0.caseInsensitiveCompare(saved) == .orderedSame }) else { return options }
+        return options + [saved]
     }
 
     /// The chapter's options, plus anything saved earlier that's no longer offered.
@@ -416,10 +424,10 @@ struct ReflectionView: View {
         .padding(.bottom, 16)
     }
 
-    /// Each question must be answered before moving on: a chip question needs a chip picked,
+    /// The check-in needs a feeling and a takeaway; each question must be answered before moving on: a chip question needs a chip picked,
     /// a written question needs some text (whitespace alone doesn't count).
     private var canAdvance: Bool {
-        if step == 0 { return entry.mood != nil }
+        if step == 0 { return entry.feelingLabel != nil && !entry.takeaways.isEmpty }
         let index = step - 1
         guard entry.answers.indices.contains(index) else { return false }
         return Self.isAnswered(entry.answers[index], in: chapter) && (!isLastStep || entry.isSubmittable)

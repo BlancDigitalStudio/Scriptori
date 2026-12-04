@@ -12,8 +12,8 @@ Scriptori/                   App target (folder-synchronized: new files are pick
   App/                       ScriptoriApp entry, AppModel (routing + orchestration), RootView
   DesignSystem/              Palettes, typography, shared components (Chip, FlowLayout, StreakBadge)
   Features/
-    Feed/                    ScriptoriFeedView, VerseCardView, intro/themes/checkpoint/reflection cards, 1–3 picker
-    Reflection/              ReflectionView (mood → takeaways → questions; new or edit), CompletionCelebrationView
+    Feed/                    ScriptoriFeedView, VerseCardView, intro/themes/main ideas/checkpoint/reflection cards, version menu, 1–3 picker
+    Reflection/              ReflectionView (feeling + takeaway, both required → one question; new or edit), CompletionCelebrationView
     Library/                 BookCard, BookLibraryView, BookPreviewView, book-choice screens
     Onboarding/              Intent quiz → recommended books + library → plan → reading cue → pace
     Paywall/                 PaywallView (trial, Monthly/Annual toggle, Save 20% badge)
@@ -27,8 +27,10 @@ ScriptoriKit/                Swift package with all platform-independent logic +
     Services/                StreakEngine, VersePaginator, ChapterSession, ChapterCompletionService
     Persistence/             LocalStore (offline-first JSON store)
     Content/                 BundledContentLibrary (per-book loading, guide or fallback reflection)
-    Resources/               Books.json (catalog), Bible/KJV/<BOOK>.json (text), Guides/<BOOK>.json (authored guides)
-scripts/build_bible.py       Regenerates Bible/KJV and Books.json from the public-domain KJV
+    Resources/               Books.json (catalog), Bible/{KJV,ASV,WEB,YLT}/<BOOK>.json (text), Guides/<BOOK>.json (study guides)
+scripts/build_bible_from_pdf.py  Regenerates Bible/* word for word from bible_versions/public_domain/*.pdf
+scripts/build_guides.py      Regenerates Guides/* from study_guide/*.json (finds each theme's verse number)
+scripts/build_bible.py       Regenerates Books.json (the catalog)
 Config/                      Info.plist additions, entitlements, Scriptori.storekit (local IAP testing)
 ```
 
@@ -51,9 +53,9 @@ MVVM with the Observation framework (`@Observable`, `@MainActor`):
 
 Data flow for completing a day:
 
-1. The feed's last card shows a one-tap mood check-in, which opens `ReflectionView`.
+1. The feed's last card shows a one-tap feeling check-in (the chapter's `feelingOptions`), which opens `ReflectionView`.
 2. On submit, `AppModel.submitReflection` calls `ChapterCompletionService.complete(...)`. It checks that
-   every verse card was seen and the reflection passes (mood selected and at least one question
+   every verse card was seen and the reflection passes (feeling selected and at least one question
    answered), then returns an updated `UserProfile` with the new streak, totals and plan position.
 3. `AppModel` saves the result locally, re-plans reminders, plays haptics, shows the celebration, and
    pushes to Firestore in the background. If the push fails, the entry stays `pending` and is retried on
@@ -101,9 +103,20 @@ counts the current round and `reconcile` keeps a reread's place across relaunche
 closing it clears the record, quitting doesn't. On launch Today reopens the sheet from the saved draft,
 on the first unanswered question.
 
-**Themes and guides.** Chapters with an authored guide show a themes card (at most 3 themes, each with
-an icon, a one-line summary and a key verse) after the intro, and the reflection's takeaway chips list
-those themes first. Chapters without a guide get a general fallback reflection.
+**Themes and guides.** Each chapter with a study guide (every book except Genesis, Exodus and
+Leviticus) shows three cards before the verses: an *intro* card (the guide's `intro` sentence, a chip
+per theme title, testament, number of chapters, verse count, version and a sample verse), a *themes*
+card (each theme's title and description, with the verse it is about; a theme without a description
+shows no text and no verse, and a theme about a verse an earlier theme already covers shows only
+"v. N") and a *main ideas* card (`mainIdeas`). The reflection copies the guide too: "How do you
+feel?" lists `feelingOptions`, "Key takeaway" lists `keyTakeaways` (pick up to 2), Continue stays
+disabled until both are chosen, and the single question is `reflectionQuestion`. Chapters without a
+guide get the book's blurb and themes on the intro card and a general fallback reflection.
+
+**Bible versions.** The reader picks KJV, ASV, WEB or YLT during onboarding, and can change it from
+the pill in the Today header or in Settings. The choice is `ReadingPreferences.translation`; switching
+re-renders the open chapter in place (`ChapterSession.replaceText`), keeping the card, marks and notes.
+Verses a version leaves out of its main text are skipped and keep their numbers.
 
 **Long chapters.** Readers can mark verses (bookmark button or double-tap). Chapters over 40 verses get
 a checkpoint card roughly every 30 verses with a recap of marked verses and an optional note. While
@@ -125,7 +138,7 @@ box (`AnswerInsertion`; the cursor comes from `TextEditor`'s selection on iOS 18
 at the end), and anything after the cursor moves to the next line.
 
 **Weekly recap.** The first time the app opens on a Saturday, the last day of the Sunday-to-Saturday
-week, `WeeklyRecapView` shows the week's days read, chapters, streak, saved verses, most common mood,
+week, `WeeklyRecapView` shows the week's days read, chapters, streak, saved verses, most common feeling,
 top takeaways and one verse the reader saved. It ends on a reason to read today ("Read Philippians 3
 today to make it 5 of 7 days"). It is skipped while a check-in is being resumed, shown at most once a
 day (`scriptori.weeklyRecapShown.<userID>`), and can be reopened from Profile → This week.
@@ -282,17 +295,20 @@ introductory offer to each, enable Sign in with Apple, and replace the Terms/Pri
 
 ## 6. Content
 
-The full public-domain KJV (66 books, 1,189 chapters, about 4 MB) is bundled as one JSON file per book
-in `Resources/Bible/KJV/`, generated by `scripts/build_bible.py`. `Books.json` holds the catalog
-(category, blurb, themes, onboarding intents, reading level, minutes per day).
+Four public-domain Bibles (KJV, ASV, WEB, YLT; 66 books each) are bundled as one JSON file per book in
+`Resources/Bible/<VERSION>/`, extracted word for word from `bible_versions/public_domain/*.pdf` by
+`scripts/build_bible_from_pdf.py`. `Books.json` holds the catalog (category, blurb, themes,
+onboarding intents, reading level, minutes per day).
 
-Authored chapter guides live in `Resources/Guides/<BOOK>.json`, keyed by chapter id. Each has an
-optional `title` and `palette`, up to 3 `themes` (`title`, `summary`, SF Symbol `symbol`, `keyVerse`),
-`takeaways`, and 2–3 `questions`. Guides currently exist for Psalms 1, 23, 46 and 121, and all of
-Philippians. Every other chapter uses the general fallback reflection (no themes card) until a guide
-is written; prioritize guides for the books onboarding recommends most. To scale:
+Study guides live in `Resources/Guides/<BOOK>.json`, keyed by chapter id, generated by
+`scripts/build_guides.py` from `study_guide/*.json`. Each has `intro`, `themes` (`title`, `summary`,
+`keyVerse`), `mainIdeas`, `feelingOptions`, `keyTakeaways` and `reflectionQuestion`, copied
+verbatim. The study guide doesn't record which verse a theme is about, so `keyVerse` is found by
+matching the description against the verse text (a heuristic; a few weak matches are left without
+a verse: run `build_guides.py --report`). Genesis, Exodus and Leviticus have no study guide yet.
+To scale:
 - Replace `BundledContentLibrary` with a remote `BibleContentProviding` (for example, API.Bible for
-  licensed translations such as NIV/ESV, or bundle the public-domain WEB/KJV in full).
+  licensed translations such as NIV/ESV).
 - Author reflections in a CMS (or Firestore `chapters/{id}`) so they can be updated without a release.
 - Please proofread the bundled verses against your chosen source edition before shipping.
 

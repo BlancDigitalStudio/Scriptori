@@ -120,12 +120,15 @@ final class AppModel {
 
     func chapter(id: String) async -> BibleChapter? {
         if let today, today.chapter.id == id { return today.chapter }
-        return try? await content?.chapter(id: id)
+        return try? await content?.chapter(id: id, translation: translation)
     }
+
+    /// The Bible the reader chose; the default until they do.
+    var translation: BibleTranslation { profile?.preferences.translation ?? .default }
 
     /// A verse from chapter 1 to preview a book: its first theme's key verse, else verse 1.
     func sampleVerse(for book: BibleBook) async -> (verse: BibleVerse, reference: String)? {
-        guard let chapter = try? await content?.chapter(bookID: book.id, number: 1) else { return nil }
+        guard let chapter = try? await content?.chapter(bookID: book.id, number: 1, translation: translation) else { return nil }
         let number = chapter.reflection.themes.first?.keyVerse ?? 1
         guard let verse = chapter.verses.first(where: { $0.number == number }) ?? chapter.verses.first else { return nil }
         return (verse, chapter.reference(for: [verse]))
@@ -295,11 +298,12 @@ final class AppModel {
         await draftPush.flush()
     }
 
-    func completeOnboarding(answers: OnboardingAnswers, remindersEnabled: Bool, reminderTime: Date, versesPerCard: Int) async {
+    func completeOnboarding(answers: OnboardingAnswers, remindersEnabled: Bool, reminderTime: Date, versesPerCard: Int, translation: BibleTranslation = .default) async {
         if remindersEnabled { await notifications.requestAuthorization() }
         guard var profile else { return }
         let parts = Calendar.current.dateComponents([.hour, .minute], from: reminderTime)
         profile.preferences.versesPerCard = versesPerCard
+        profile.preferences.translation = translation
         profile.preferences.remindersEnabled = remindersEnabled
         profile.preferences.reminderHour = parts.hour ?? 8
         profile.preferences.reminderMinute = parts.minute ?? 0
@@ -397,7 +401,7 @@ final class AppModel {
     func checkInToResume() -> ReflectionEntry? {
         guard let profile, let today, !today.session.progress.isCompleted,
               UserDefaults.standard.string(forKey: Self.openCheckInKey(profile.id)) == today.chapter.id,
-              let draft = reflectionDraft, draft.chapterID == today.chapter.id, draft.mood != nil else { return nil }
+              let draft = reflectionDraft, draft.chapterID == today.chapter.id, draft.feelingLabel != nil else { return nil }
         return draft
     }
 
@@ -811,7 +815,7 @@ final class AppModel {
             bookChoice = nil
         }
         do {
-            let chapter = try await content.chapter(id: assignment.chapterID)
+            let chapter = try await content.chapter(id: assignment.chapterID, translation: profile.preferences.translation)
             let local = await store.load(ChapterProgress.self, for: .chapterProgress, namespace: profile.id)
             let paused = await pausedChapters(keeping: local, cloud: cloud, currentChapterID: chapter.id, userID: profile.id)
             var saved = await settleProgress(local: local, cloud: cloud, chapterID: chapter.id, userID: profile.id)
@@ -951,12 +955,28 @@ final class AppModel {
         if prefs.ambientSound != before.ambientSound {
             audio.setSound(prefs.ambientSound)
         }
+        if prefs.translation != before.translation {
+            showToday(in: prefs.translation)
+        }
         Task {
             await persistProfile()
             if prefs.remindersEnabled != before.remindersEnabled || prefs.reminderHour != before.reminderHour || prefs.reminderMinute != before.reminderMinute {
                 if prefs.remindersEnabled { await notifications.requestAuthorization() }
                 await notifications.refresh(for: profile, engine: streakEngine)
             }
+        }
+    }
+
+    /// Shows the chapter on Today in another translation, in place: the reader stays on the
+    /// card they were on, with their marks and notes.
+    private func showToday(in translation: BibleTranslation) {
+        guard let today, let content else { return }
+        let session = today.session
+        Task {
+            guard let chapter = try? await content.chapter(id: today.chapter.id, translation: translation),
+                  let current = self.today, current.chapter.id == chapter.id, self.translation == translation else { return }
+            session.replaceText(with: chapter)
+            self.today = TodayContext(assignment: current.assignment, chapter: chapter, session: session)
         }
     }
 

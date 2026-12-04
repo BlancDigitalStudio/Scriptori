@@ -3,29 +3,85 @@ import SwiftUI
 
 struct ChapterIntroCard: View {
     let chapter: BibleChapter
+    let book: BibleBook?
     let palette: Palette
 
+    /// The sentence under the title: the study guide's, else the book's own blurb.
+    private var summary: String? {
+        if let intro = chapter.intro, !intro.isEmpty { return intro }
+        return book.flatMap { $0.blurb.isEmpty ? nil : $0.blurb }
+    }
+
+    /// The chapter's themes, as short chips (a book's own themes for a chapter with no study guide).
+    private var chips: [String] {
+        let themes = chapter.reflection.themes.map(\.title)
+        return themes.isEmpty ? Array((book?.themes ?? []).prefix(ReflectionGuide.maxThemes)) : themes
+    }
+
+    /// A verse to give a taste of the chapter: its first theme's verse, else the first verse.
+    private var sample: BibleVerse? {
+        let number = chapter.reflection.themes.first(where: { $0.keyVerse != nil })?.keyVerse
+        return chapter.verses.first { $0.number == number } ?? chapter.verses.first
+    }
+
     var body: some View {
-        VStack(spacing: 18) {
-            Spacer()
+        VStack(alignment: .leading, spacing: 18) {
+            Spacer(minLength: 0)
             Text("TODAY'S CHAPTER")
                 .font(.caption.weight(.semibold))
                 .tracking(2)
                 .foregroundStyle(palette.secondaryForeground)
-            Text(chapter.reference)
-                .font(Typography.display(46))
-            if let title = chapter.title {
-                Text(title)
-                    .font(.system(.title3, design: .serif).italic())
-                    .foregroundStyle(palette.secondaryForeground)
+            VStack(alignment: .leading, spacing: 6) {
+                Text(chapter.reference)
+                    .font(Typography.display(44))
+                    .minimumScaleFactor(0.7)
+                    .lineLimit(2)
+                if let book {
+                    Text("\(book.testament.label) · \(book.category)")
+                        .foregroundStyle(palette.secondaryForeground)
+                }
+            }
+            if let summary {
+                Text(summary)
+                    .font(.body)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            if !chips.isEmpty {
+                FlowLayout(spacing: 8) {
+                    ForEach(chips, id: \.self) { title in
+                        Text(title)
+                            .font(.subheadline.weight(.medium))
+                            .padding(.horizontal, 12)
+                            .padding(.vertical, 7)
+                            .background(palette.foreground.opacity(0.12), in: .capsule)
+                    }
+                }
             }
             HStack(spacing: 16) {
+                if let book {
+                    Label("\(book.chapterCount) chapter\(book.chapterCount == 1 ? "" : "s")", systemImage: "book.pages")
+                }
                 Label("\(chapter.verses.count) verses", systemImage: "text.alignleft")
                 Label(chapter.translation, systemImage: "book")
             }
-            .font(.footnote)
+            .font(.footnote.weight(.medium))
             .foregroundStyle(palette.secondaryForeground)
-            Spacer()
+            if let sample {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("\u{201C}\(sample.text)\u{201D}")
+                        .font(.system(.body, design: .serif).italic())
+                        .lineLimit(4)
+                    Text(chapter.reference(for: [sample]))
+                        .font(.caption.weight(.semibold))
+                        .textCase(.uppercase)
+                        .tracking(1.2)
+                        .foregroundStyle(palette.secondaryForeground)
+                }
+                .padding(16)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(palette.foreground.opacity(0.1), in: .rect(cornerRadius: 20))
+            }
+            Spacer(minLength: 0)
             VStack(spacing: 8) {
                 Image(systemName: "chevron.up")
                     .font(.system(size: 30, weight: .bold))
@@ -40,15 +96,18 @@ struct ChapterIntroCard: View {
                     .font(.subheadline.weight(.medium))
             }
             .foregroundStyle(palette.secondaryForeground)
+            .frame(maxWidth: .infinity)
             .padding(.bottom, 80)
         }
-        .multilineTextAlignment(.center)
         .foregroundStyle(palette.foreground)
-        .padding(.horizontal, 32)
+        .padding(.horizontal, 28)
+        .padding(.top, 100)
     }
 }
 
-/// Second card: the (at most three) big ideas to watch for before reading.
+/// Second card: the (at most three) big ideas to watch for before reading, each with the
+/// verse it is about. A theme without a description is just its title; a theme about a verse
+/// an earlier theme already quotes only points at the verse.
 struct ChapterThemesCard: View {
     let chapter: BibleChapter
     let palette: Palette
@@ -65,27 +124,77 @@ struct ChapterThemesCard: View {
                     .font(Typography.display(30))
             }
             VStack(alignment: .leading, spacing: 18) {
-                ForEach(chapter.reflection.themes) { theme in
+                ForEach(chapter.reflection.themeRows) { row in
                     HStack(alignment: .top, spacing: 16) {
-                        Image(systemName: theme.symbol)
+                        Image(systemName: row.theme.symbol)
                             .font(.title2)
                             .foregroundStyle(palette.accent)
                             .frame(width: 48, height: 48)
                             .background(palette.foreground.opacity(0.1), in: .circle)
                         VStack(alignment: .leading, spacing: 4) {
                             HStack(alignment: .firstTextBaseline) {
-                                Text(theme.title).font(.headline)
-                                if let verse = theme.keyVerse {
+                                Text(row.theme.title).font(.headline)
+                                if let verse = row.verse {
                                     Text("v. \(verse)")
                                         .font(.caption.weight(.semibold))
                                         .foregroundStyle(palette.secondaryForeground)
                                 }
                             }
-                            Text(theme.summary)
-                                .font(.subheadline)
-                                .foregroundStyle(palette.secondaryForeground)
-                                .fixedSize(horizontal: false, vertical: true)
+                            if row.showsSummary, let summary = row.theme.summary {
+                                Text(summary)
+                                    .font(.subheadline)
+                                    .foregroundStyle(palette.secondaryForeground)
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
                         }
+                    }
+                    .accessibilityElement(children: .combine)
+                }
+            }
+            Spacer()
+            HStack {
+                Spacer()
+                Text("Swipe up to read")
+                    .font(.footnote)
+                    .foregroundStyle(palette.secondaryForeground)
+                Spacer()
+            }
+            .padding(.bottom, 80)
+        }
+        .foregroundStyle(palette.foreground)
+        .padding(.horizontal, 28)
+        .padding(.top, 100)
+    }
+}
+
+/// Third card: what the chapter is mainly saying, in the study guide's own words.
+struct ChapterMainIdeasCard: View {
+    let chapter: BibleChapter
+    let palette: Palette
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 26) {
+            Spacer()
+            VStack(alignment: .leading, spacing: 8) {
+                Text("MAIN IDEAS")
+                    .font(.caption.weight(.semibold))
+                    .tracking(2)
+                    .foregroundStyle(palette.secondaryForeground)
+                Text("What \(chapter.reference) says")
+                    .font(Typography.display(30))
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            VStack(alignment: .leading, spacing: 18) {
+                ForEach(Array(chapter.mainIdeas.enumerated()), id: \.offset) { index, idea in
+                    HStack(alignment: .firstTextBaseline, spacing: 14) {
+                        Text("\(index + 1)")
+                            .font(.subheadline.weight(.bold))
+                            .foregroundStyle(palette.isLight ? Color.white : Color.black)
+                            .frame(width: 28, height: 28)
+                            .background(palette.accent, in: .circle)
+                        Text(idea)
+                            .font(.body)
+                            .fixedSize(horizontal: false, vertical: true)
                     }
                     .accessibilityElement(children: .combine)
                 }
@@ -183,7 +292,7 @@ struct CheckpointCard: View {
     }
 }
 
-/// Final card in the feed: a one-tap mood check-in that opens the guided reflection.
+/// Final card in the feed: a one-tap feeling check-in that opens the guided reflection.
 struct ReflectionPromptCard: View {
     let chapter: BibleChapter
     let isCompleted: Bool
@@ -195,7 +304,7 @@ struct ReflectionPromptCard: View {
     /// e.g. "Philippians 3", shown once today is complete.
     var upNext: String?
     var isBookFinished = false
-    let onMoodSelected: (Mood) -> Void
+    let onFeelingSelected: (String) -> Void
     var onEdit: (ReflectionEntry) -> Void = { _ in }
     /// Reads the next chapter today. Offered small: one chapter a day is the point.
     var onContinue: () -> Void = {}
@@ -225,39 +334,28 @@ struct ReflectionPromptCard: View {
             Text("How are you feeling after today's reading?")
                 .font(.body)
                 .foregroundStyle(palette.secondaryForeground)
-            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12), count: 3), spacing: 12) {
-                ForEach(Mood.allCases) { mood in
-                    let isSelected = draft?.mood == mood
-                    Button { onMoodSelected(mood) } label: {
-                        VStack(spacing: 8) {
-                            Image(systemName: mood.symbol)
-                                .font(.system(size: 26))
-                                .foregroundStyle(palette.accent)
-                                .frame(height: 30)
-                            Text(mood.label).font(.caption.weight(isSelected ? .bold : .medium))
+            FlowLayout(spacing: 10) {
+                ForEach(chapter.reflection.feelings, id: \.self) { feeling in
+                    let isSelected = draft?.feelingLabel?.caseInsensitiveCompare(feeling) == .orderedSame
+                    Button { onFeelingSelected(feeling) } label: {
+                        HStack(spacing: 6) {
+                            if isSelected { Image(systemName: "checkmark.circle.fill").foregroundStyle(palette.accent) }
+                            Text(feeling).font(.subheadline.weight(isSelected ? .bold : .medium))
                         }
-                        .frame(maxWidth: .infinity)
-                        .padding(.vertical, 14)
-                        .background(palette.foreground.opacity(isSelected ? 0.28 : 0.1), in: .rect(cornerRadius: 18))
+                        .padding(.horizontal, 18)
+                        .padding(.vertical, 12)
+                        .background(palette.foreground.opacity(isSelected ? 0.28 : 0.1), in: .capsule)
                         .overlay {
-                            if isSelected {
-                                RoundedRectangle(cornerRadius: 18).strokeBorder(palette.accent, lineWidth: 2)
-                            }
-                        }
-                        .overlay(alignment: .topTrailing) {
-                            if isSelected {
-                                Image(systemName: "checkmark.circle.fill")
-                                    .foregroundStyle(palette.accent)
-                                    .padding(6)
-                            }
+                            if isSelected { Capsule().strokeBorder(palette.accent, lineWidth: 2) }
                         }
                     }
                     .buttonStyle(.plain)
                     .accessibilityAddTraits(isSelected ? .isSelected : [])
                 }
             }
-            if let draft, let mood = draft.mood {
-                draftSummary(draft, mood: mood)
+            .frame(maxWidth: .infinity)
+            if let draft, let feeling = draft.feelingLabel {
+                draftSummary(draft, feeling: feeling)
             } else {
                 Text("Reflect to complete today and grow your streak")
                     .font(.footnote)
@@ -266,7 +364,7 @@ struct ReflectionPromptCard: View {
         }
     }
 
-    private func draftSummary(_ draft: ReflectionEntry, mood: Mood) -> some View {
+    private func draftSummary(_ draft: ReflectionEntry, feeling: String) -> some View {
         VStack(spacing: 12) {
             if !draft.takeaways.isEmpty {
                 Text(draft.takeaways.joined(separator: " · "))
@@ -279,7 +377,7 @@ struct ReflectionPromptCard: View {
                     .lineLimit(2)
                     .foregroundStyle(palette.secondaryForeground)
             }
-            Button("Continue your reflection", systemImage: "arrow.right") { onMoodSelected(mood) }
+            Button("Continue your reflection", systemImage: "arrow.right") { onFeelingSelected(feeling) }
                 .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.isLight ? .white : .black))
         }
     }
@@ -322,8 +420,8 @@ struct ReflectionPromptCard: View {
     private func entryPreview(_ entry: ReflectionEntry) -> some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack {
-                if let mood = entry.mood {
-                    Label(mood.label, systemImage: mood.symbol)
+                if let feeling = entry.feelingLabel {
+                    Label(feeling, systemImage: entry.feelingSymbol ?? "heart.text.square")
                         .font(.subheadline.weight(.semibold))
                 }
                 Spacer()

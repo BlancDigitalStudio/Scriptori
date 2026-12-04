@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
-"""Builds the bundled KJV text and book catalog for ScriptoriKit.
+"""Builds the book catalog (Books.json) for ScriptoriKit.
+
+The Bible text itself (KJV, ASV, WEB, YLT) now comes word for word from the PDFs in
+bible_versions/public_domain: see scripts/build_bible_from_pdf.py. This script only writes the
+text of the older, downloaded KJV when asked with --write-kjv-text, which would replace the
+PDF-based KJV, so leave it off.
 
 Usage:
-    python3 scripts/build_bible.py [--source DIR]
+    python3 scripts/build_bible.py [--source DIR] [--write-kjv-text]
 
 Without --source, the public-domain KJV is downloaded from
 https://github.com/aruljohn/Bible-kjv (one JSON file per book). Outputs:
@@ -12,7 +17,7 @@ https://github.com/aruljohn/Bible-kjv (one JSON file per book). Outputs:
     ScriptoriKit/Sources/ScriptoriKit/Resources/Books.json
         catalog with category, blurb, themes, intents and reading time per book
 
-Chapter guides (Resources/Guides/<OSIS>.json) are hand-authored and not touched here.
+Chapter guides (Resources/Guides/<OSIS>.json) come from scripts/build_guides.py.
 """
 
 import argparse
@@ -112,10 +117,10 @@ def load_source(name: str, source: pathlib.Path | None) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=pathlib.Path, help="Directory with aruljohn/Bible-kjv book files")
+    parser.add_argument("--write-kjv-text", action="store_true", help="also overwrite Bible/KJV (not the PDF text)")
     args = parser.parse_args()
 
     out_dir = RESOURCES / "Bible" / "KJV"
-    out_dir.mkdir(parents=True, exist_ok=True)
     catalog = []
     total_chapters = 0
 
@@ -132,9 +137,10 @@ def main() -> None:
         words = sum(len(text.split()) for chapter in chapters for text in chapter)
         minutes = max(1, round(words / len(chapters) / WORDS_PER_MINUTE))
 
-        (out_dir / f"{osis}.json").write_text(
-            json.dumps({"id": osis, "name": name, "chapters": chapters}, ensure_ascii=False, separators=(",", ":"))
-        )
+        if args.write_kjv_text:
+            (out_dir / f"{osis}.json").write_text(
+                json.dumps({"id": osis, "name": name, "chapters": chapters}, ensure_ascii=False, separators=(",", ":"))
+            )
         catalog.append({
             "id": osis,
             "name": name,

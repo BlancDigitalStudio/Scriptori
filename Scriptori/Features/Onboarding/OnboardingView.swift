@@ -7,7 +7,7 @@ struct OnboardingView: View {
     @Environment(AppModel.self) private var model
 
     private enum Step: Int, CaseIterable, Comparable {
-        case welcome, intent, familiarity, book, plan, rhythm, pace
+        case welcome, intent, familiarity, book, plan, rhythm, version, pace
 
         static func < (lhs: Step, rhs: Step) -> Bool { lhs.rawValue < rhs.rawValue }
     }
@@ -15,6 +15,7 @@ struct OnboardingView: View {
     @State private var step: Step = .welcome
     @State private var answers = OnboardingAnswers()
     @State private var versesPerCard = 2
+    @State private var translation = BibleTranslation.default
     @State private var remindersEnabled = true
     @State private var reminderTime = Calendar.current.date(bySettingHour: 8, minute: 0, second: 0, of: .now) ?? .now
     @State private var isFinishing = false
@@ -51,6 +52,7 @@ struct OnboardingView: View {
                     case .book: bookStep
                     case .plan: planStep
                     case .rhythm: rhythmStep
+                    case .version: versionStep
                     case .pace: paceStep
                     }
                 }
@@ -118,7 +120,7 @@ struct OnboardingView: View {
         switch step {
         case .welcome: "Get started"
         case .plan: "Looks good"
-        case .rhythm: "Continue"
+        case .rhythm, .version: "Continue"
         case .pace: "Start my plan"
         case .intent, .familiarity, .book: nil
         }
@@ -252,6 +254,20 @@ struct OnboardingView: View {
         }
     }
 
+    private var versionStep: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 22) {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Pick your Bible version").font(Typography.display(30))
+                    Text("You can switch any time from the top of the feed or in Settings.")
+                        .opacity(0.75)
+                }
+                TranslationOptionList(selection: translation, foreground: palette.foreground) { translation = $0 }
+            }
+            .padding(24)
+        }
+    }
+
     private var paceStep: some View {
         VStack(spacing: 20) {
             Spacer()
@@ -322,8 +338,9 @@ struct OnboardingView: View {
         case .rhythm:
             Task {
                 if remindersEnabled { await model.notifications.requestAuthorization() }
-                go(to: .pace)
+                go(to: .version)
             }
+        case .version: go(to: .pace)
         case .pace: finish()
         case .intent, .familiarity, .book: break
         }
@@ -341,7 +358,7 @@ struct OnboardingView: View {
         isFinishing = true
         if answers.bookID == nil { answers.bookID = recommendations.first?.id }
         Task {
-            await model.completeOnboarding(answers: answers, remindersEnabled: remindersEnabled, reminderTime: reminderTime, versesPerCard: versesPerCard)
+            await model.completeOnboarding(answers: answers, remindersEnabled: remindersEnabled, reminderTime: reminderTime, versesPerCard: versesPerCard, translation: translation)
         }
     }
 }

@@ -65,7 +65,7 @@ struct WeeklyRecapTests {
         #expect(recap.weekStart == sunday)
         #expect(recap.daysRead == [sunday, sunday.adding(days: 2, calendar: utc)])
         #expect(recap.chaptersRead == 3)
-        #expect(recap.topMood == .hopeful)
+        #expect(recap.topFeeling == "Hopeful")
         #expect(recap.topTakeaways == ["Joy", "Peace"])
         #expect(recap.savedVerses.count == 3)
         #expect(recap.savedVerses.first == .init(chapterID: "PHP.3", verse: 7))
