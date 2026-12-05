@@ -72,6 +72,11 @@ public struct ReadingHistory: Equatable, Sendable {
         completedNumbers(in: bookID).count
     }
 
+    /// Every chapter of the book has been checked in on at least once, in any round.
+    public func hasFinished(_ book: BibleBook) -> Bool {
+        book.chapterCount > 0 && chaptersRead(in: book.id) >= book.chapterCount
+    }
+
     /// The chapters of the round the reader is in, and which round that is. A new round starts
     /// when a chapter is checked in on again after every chapter of the book was done.
     private func currentRound(in bookID: String, chapterCount: Int) -> (numbers: Set<Int>, round: Int) {

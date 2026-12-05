@@ -111,8 +111,10 @@ final class AppModel {
 
     func recommendedBooks(for answers: OnboardingAnswers? = nil, excluding excludedID: String? = nil) -> [BibleBook] {
         let answers = answers ?? profile?.onboarding
+        // Books the reader has already finished aren't suggested again; they stay in the full list.
+        let history = history
         return BookRecommender.recommend(
-            from: books.filter { $0.id != excludedID },
+            from: books.filter { $0.id != excludedID && !history.hasFinished($0) },
             intent: answers?.intent,
             familiarity: answers?.familiarity
         )
