@@ -12,8 +12,8 @@ struct ScriptoriFeedView: View {
     @State private var resumingCheckIn = false
     @State private var editingEntry: ReflectionEntry?
     @State private var showBookPicker = false
-    /// Height of the note and action bar under the verses, so cards keep their verses above it.
-    @State private var dockHeight: CGFloat = 130
+    /// Height of the note and its buttons under the verses, so cards keep their verses above it.
+    @State private var dockHeight: CGFloat = 60
 
     var body: some View {
         if let today = model.today, let profile = model.profile {
@@ -170,6 +170,13 @@ struct ScriptoriFeedView: View {
             versesPerCard: session.versesPerCard,
             note: session.verseNote(for: page),
             otherNotes: session.otherVerseNotes(on: page),
+            // A chapter read again after finishing its book: what was written here last time.
+            earlierNotes: VerseNotes.earlier(
+                in: model.reflections,
+                chapterID: today.chapter.id,
+                verses: page.firstVerse...page.lastVerse,
+                excluding: session.progress.day
+            ),
             onNoteChange: { session.setVerseNote($0, for: page) },
             onToggleMark: { session.toggleMark(page) },
             onShare: { sharePage = page },

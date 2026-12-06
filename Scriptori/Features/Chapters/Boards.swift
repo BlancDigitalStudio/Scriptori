@@ -1,7 +1,7 @@
 import ScriptoriKit
 import SwiftUI
 
-/// A book in a My Study collection: one solid square with the book's name and what's in it.
+/// A book on Chapters: one solid square with the book's name and what's in it.
 struct BookBox: View {
     let name: String
     /// What it holds, one per line ("2 entries", "2 chapters").
@@ -36,37 +36,9 @@ struct BookBox: View {
     }
 }
 
-/// A chapter in a book: one solid square that just says its number, with a small caption when
-/// it needs one (the date, for a chapter journaled more than once).
-struct ChapterBox: View {
-    let number: Int
-    var caption: String?
-    let seed: String
-    /// Read out in place of the bare number.
-    let accessibilityTitle: String
-
-    @Environment(\.appTheme) private var theme
-
-    var body: some View {
-        let colors = theme.coverColors(seed: seed)
-        VStack(spacing: 2) {
-            Text("\(number)")
-                .font(.system(size: 30, weight: .semibold, design: .serif))
-                .minimumScaleFactor(0.5)
-                .lineLimit(1)
-            if let caption {
-                Text(caption).font(.caption2.weight(.medium)).opacity(0.85).lineLimit(1)
-            }
-        }
-        .padding(6)
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .aspectRatio(1, contentMode: .fit)
-        .foregroundStyle(colors.foreground)
-        .background(colors.colors[1], in: .rect(cornerRadius: 14, style: .continuous))
-        .contentShape(.rect)
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel(caption.map { "\(accessibilityTitle), \($0)" } ?? accessibilityTitle)
-    }
+/// A book ID made `Identifiable` for the board grid.
+struct BookBoardID: Identifiable, Hashable {
+    let id: String
 }
 
 /// A grid of boxes: three across for books, four for chapters.
@@ -89,21 +61,21 @@ func countLabel(_ count: Int, _ singular: String, _ plural: String? = nil) -> St
     "\(count) \(count == 1 ? singular : plural ?? singular + "s")"
 }
 
-/// The empty state shared by the three collections.
+/// What a chapter's Journal, Notes or Bookmarks shows when it has none.
 struct StudyEmptyState: View {
     let section: AppModel.StudySection
 
     var body: some View {
         switch section {
         case .bookmarks:
-            ContentUnavailableView("No saved verses yet", systemImage: "bookmark",
-                                   description: Text("Tap the bookmark on a verse card while you read, and the verse is pinned here."))
+            ContentUnavailableView("No saved verses", systemImage: "bookmark",
+                                   description: Text("Tap the bookmark beside the note on a verse card, and the verse is pinned here."))
         case .journal:
-            ContentUnavailableView("Your journal is empty", systemImage: "book.closed",
-                                   description: Text("Finish today's chapter and reflect to add your first entry."))
+            ContentUnavailableView("No reflection yet", systemImage: "book.closed",
+                                   description: Text("Finish this chapter on Today and reflect to add an entry."))
         case .notes:
-            ContentUnavailableView("No notes yet", systemImage: "note.text",
-                                   description: Text("Write a note under any verse card and it's collected here."))
+            ContentUnavailableView("No notes", systemImage: "note.text",
+                                   description: Text("Write a note under any verse card in this chapter and it's collected here."))
         }
     }
 }

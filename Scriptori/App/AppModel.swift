@@ -78,12 +78,12 @@ final class AppModel {
     var errorMessage: String?
 
     enum Tab: Hashable {
-        case today, chapters, study, progress, profile
+        case today, chapters, journey, progress, settings
     }
 
-    /// The three collections stacked under the My Study tab.
+    /// What a chapter in My Journey holds, in the order its switcher shows them.
     enum StudySection: String, CaseIterable, Identifiable {
-        case bookmarks, journal, notes
+        case journal, notes, bookmarks
 
         var id: String { rawValue }
         var title: String { rawValue.capitalized }
@@ -122,8 +122,17 @@ final class AppModel {
     var isWeeklyRecapDue = false
 
     var selectedTab: Tab = .today
-    /// Which collection My Study shows, picked from the stack that opens over its tab.
-    var studySection: StudySection = .bookmarks
+
+    /// Unfinished check-ins on chapters set aside for another book, so My Journey can count
+    /// a reflection as started before it's done.
+    private(set) var setAsideDrafts: [String: ReflectionEntry] = [:]
+
+    /// Check-ins begun (a feeling picked) but not yet finished: today's and those set aside.
+    var startedReflections: [ReflectionEntry] {
+        ([reflectionDraft].compactMap { $0 } + setAsideDrafts.values).filter { draft in
+            draft.feelingLabel != nil && !reflections.contains { $0.id == draft.id }
+        }
+    }
 
     /// The colour palette picked on Profile; kept on this device.
     var theme: AppTheme = AppTheme(rawValue: UserDefaults.standard.string(forKey: AppTheme.storageKey) ?? "") ?? .default {
@@ -159,7 +168,8 @@ final class AppModel {
     }
 
     func chapter(id: String) async -> BibleChapter? {
-        if let today, today.chapter.id == id { return today.chapter }
+        // Today's copy can still be in the old translation for a moment after switching.
+        if let today, today.chapter.id == id, today.chapter.translation == translation.code { return today.chapter }
         return try? await content?.chapter(id: id, translation: translation)
     }
 
@@ -494,6 +504,7 @@ final class AppModel {
         today = nil
         bookChoice = nil
         reflectionDraft = nil
+        setAsideDrafts = [:]
         banner = nil
         selectedTab = .today
         reflections = []
@@ -804,6 +815,7 @@ final class AppModel {
         if drafts.removeValue(forKey: chapterID) != nil {
             try? await store.save(drafts, for: .pausedDrafts, namespace: userID)
             changed.drafts = drafts
+            setAsideDrafts = drafts
         }
         return changed
     }
@@ -834,6 +846,7 @@ final class AppModel {
         if let inCloud, Set(inCloud.keys) != Set(paused.keys) || paused.contains(where: { $0.value.isNewer(than: inCloud[$0.key]!) }) {
             try? await sync.push(pausedDrafts: paused, userID: userID)
         }
+        setAsideDrafts = paused
         return paused
     }
 

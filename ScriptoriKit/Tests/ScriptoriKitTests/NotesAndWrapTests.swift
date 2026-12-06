@@ -39,6 +39,19 @@ struct VerseNotesTests {
         let notes = VerseNotes(entries: [entry("GEN.2", on: today, notes: [4: "Original", 9: "Removed"])], current: progress)
         #expect(notes.notes(in: "GEN.2").map(\.text) == ["Edited"])
     }
+
+    @Test func earlierReadingsShowTheirNotesOnTheSameVersesNewestFirst() {
+        let reread = day.adding(days: 60, calendar: utc)
+        let entries = [
+            entry("GEN.1", on: day, notes: [3: "First time", 9: "Out of range"]),
+            entry("GEN.1", on: day.adding(days: 30, calendar: utc), notes: [4: "Second time", 2: "  "]),
+            entry("GEN.1", on: reread, notes: [3: "Today's own"]),
+            entry("GEN.2", on: day, notes: [3: "Another chapter"]),
+        ]
+        let earlier = VerseNotes.earlier(in: entries, chapterID: "GEN.1", verses: 2...4, excluding: reread)
+        #expect(earlier.map(\.text) == ["Second time", "First time"])
+        #expect(earlier.map(\.verse) == [4, 3])
+    }
 }
 
 struct QuarterlyWrapTests {

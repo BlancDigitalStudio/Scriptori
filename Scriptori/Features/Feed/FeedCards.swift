@@ -40,6 +40,16 @@ struct ChapterIntroCard: View {
                     Text("\(book.testament.label) · \(book.category)")
                         .foregroundStyle(palette.secondaryForeground)
                 }
+                HStack(spacing: 16) {
+                    if let book {
+                        Label("\(book.chapterCount) chapter\(book.chapterCount == 1 ? "" : "s")", systemImage: "book.pages")
+                    }
+                    Label("\(chapter.verses.count) verses", systemImage: "text.alignleft")
+                    Label(chapter.translation, systemImage: "book")
+                }
+                .font(.footnote.weight(.medium))
+                .foregroundStyle(palette.secondaryForeground)
+                .padding(.top, 2)
             }
             if let summary {
                 Text(summary)
@@ -57,15 +67,6 @@ struct ChapterIntroCard: View {
                     }
                 }
             }
-            HStack(spacing: 16) {
-                if let book {
-                    Label("\(book.chapterCount) chapter\(book.chapterCount == 1 ? "" : "s")", systemImage: "book.pages")
-                }
-                Label("\(chapter.verses.count) verses", systemImage: "text.alignleft")
-                Label(chapter.translation, systemImage: "book")
-            }
-            .font(.footnote.weight(.medium))
-            .foregroundStyle(palette.secondaryForeground)
             if let sample {
                 VStack(alignment: .leading, spacing: 8) {
                     Text("\u{201C}\(sample.text)\u{201D}")

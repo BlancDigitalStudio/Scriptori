@@ -1,9 +1,9 @@
 import ScriptoriKit
 import SwiftUI
 
-/// A finished chapter's text, to reread. Just the verses: no reflection, check-in or streak,
-/// since those were handled when the chapter was read. The reader picks 1, 2 or 3 verses per
-/// card, swiped like the Today feed, or the whole chapter on one scrolling page.
+/// A chapter's text, to read or reread. Just the verses: no reflection, check-in or streak.
+/// The reader picks 1, 2 or 3 verses per card, swiped like the Today feed, or the whole
+/// chapter on one scrolling page, and can change the font and the Bible version.
 struct ChapterReaderView: View {
     @Environment(AppModel.self) private var model
 
@@ -44,33 +44,55 @@ struct ChapterReaderView: View {
         .toolbarColorScheme(palette.isAdaptive ? nil : (palette.isLight ? .light : .dark), for: .navigationBar)
         .toolbar {
             if chapter != nil {
-                ToolbarItem(placement: .topBarTrailing) { groupingMenu }
+                ToolbarItemGroup(placement: .topBarTrailing) {
+                    typefaceButton(palette: palette)
+                    groupingButton(palette: palette)
+                    TranslationMenu(selection: model.translation, foreground: palette.foreground) { choice in
+                        model.updatePreferences { $0.translation = choice }
+                    }
+                }
             }
         }
-        .task(id: chapterID) {
+        .task(id: "\(chapterID)|\(model.translation.code)") {
+            // Switching version keeps the reader on the same card.
+            let anchor = chapter.flatMap { currentPage(in: $0)?.firstVerse }
             chapter = await model.chapter(id: chapterID)
             didFail = chapter == nil
+            if let chapter, let anchor, versesPerCard > 0 {
+                let pages = pages(for: chapter, size: versesPerCard)
+                let index = VersePaginator.pageIndex(containing: anchor, in: pages)
+                focusedID = pages.indices.contains(index) ? FeedItem.verses(pages[index]).id : nil
+            }
         }
     }
 
-    // MARK: Grouping
+    // MARK: Controls (the same ones Today has)
 
-    private var groupingMenu: some View {
-        Menu {
-            Picker("Verses at a time", selection: groupingBinding) {
-                ForEach(ReadingPreferences.versesPerCardRange, id: \.self) { count in
-                    Text("\(count) verse\(count == 1 ? "" : "s")").tag(count)
-                }
-                Text("All verses").tag(0)
-            }
+    private func typefaceButton(palette: Palette) -> some View {
+        Button {
+            model.updatePreferences { $0.typeface = $0.typeface == .serif ? .sans : .serif }
         } label: {
-            HStack(spacing: 4) {
-                Image(systemName: "text.line.first.and.arrowtriangle.forward")
-                Text(versesPerCard == 0 ? "All" : "\(versesPerCard)")
-                    .font(.subheadline.weight(.semibold).monospacedDigit())
-            }
+            Text("Aa").font(.system(size: 17, weight: .semibold, design: typeface == .serif ? .default : .serif))
         }
-        .accessibilityLabel("Verses at a time: \(versesPerCard == 0 ? "all" : "\(versesPerCard)")")
+        .foregroundStyle(palette.foreground)
+        .accessibilityLabel("Switch to \(typeface == .serif ? "sans-serif" : "serif") font")
+    }
+
+    /// Steps through 1, 2 and 3 verses a card, then the whole chapter on one page.
+    private func groupingButton(palette: Palette) -> some View {
+        Button {
+            let range = ReadingPreferences.versesPerCardRange
+            groupingBinding.wrappedValue = versesPerCard == 0 ? range.lowerBound : versesPerCard >= range.upperBound ? 0 : versesPerCard + 1
+        } label: {
+            Text(versesPerCard == 0 ? "All" : "\(versesPerCard)")
+                .font(.system(size: 18, weight: .semibold).monospacedDigit())
+                .contentTransition(.numericText())
+                .frame(minWidth: 24)
+        }
+        .foregroundStyle(palette.foreground)
+        .sensoryFeedback(.selection, trigger: versesPerCard)
+        .accessibilityLabel(versesPerCard == 0 ? "All verses on one page" : "\(versesPerCard) verse\(versesPerCard == 1 ? "" : "s") per card")
+        .accessibilityHint("Changes how many verses each card shows")
     }
 
     /// Switching keeps the reader on the verse they were looking at when cards are involved.

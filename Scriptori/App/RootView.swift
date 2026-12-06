@@ -55,55 +55,31 @@ struct LaunchView: View {
 
 struct MainTabView: View {
     @Environment(AppModel.self) private var model
-    /// The Bookmarks / Journal / Notes stack fanned out over the My Study tab.
-    @State private var isStudyStackOpen = false
 
     var body: some View {
         @Bindable var model = model
-        TabView(selection: tabSelection) {
+        TabView(selection: $model.selectedTab) {
             ScriptoriFeedView()
                 .tabItem { Label("Today", systemImage: "leaf") }
                 .tag(AppModel.Tab.today)
             ChaptersView()
                 .tabItem { Label("Chapters", systemImage: "book.pages") }
                 .tag(AppModel.Tab.chapters)
-            MyStudyView()
-                .tabItem { Label("My Study", systemImage: "square.stack.fill") }
-                .tag(AppModel.Tab.study)
+            JourneyView()
+                .tabItem { Label("My Journey", systemImage: "map") }
+                .tag(AppModel.Tab.journey)
             FootprintView()
                 .tabItem { Label("Progress", systemImage: "chart.bar.xaxis") }
                 .tag(AppModel.Tab.progress)
             ProfileView()
-                .tabItem { Label("Profile", systemImage: "person.crop.circle") }
-                .tag(AppModel.Tab.profile)
+                .tabItem { Label("Settings", systemImage: "gearshape") }
+                .tag(AppModel.Tab.settings)
         }
         // The feed's own foreground reads on its backdrop; every other tab uses the theme's tint.
-        .tint(model.selectedTab == .today && !isStudyStackOpen ? model.theme.palette.foreground : model.theme.tint)
-        .overlay {
-            StudyStack(isOpen: $isStudyStackOpen) { section in
-                model.studySection = section
-                model.selectedTab = .study
-            }
-        }
+        .tint(model.selectedTab == .today ? model.theme.palette.foreground : model.theme.tint)
         .sheet(isPresented: $model.isWeeklyRecapDue) {
             WeeklyRecapView()
                 .onAppear { model.weeklyRecapSeen() }
         }
-    }
-
-    /// Tapping My Study opens the stack instead of switching straight to it; the tab is
-    /// selected once a collection is picked. Tapping it again while open closes the stack.
-    private var tabSelection: Binding<AppModel.Tab> {
-        Binding(
-            get: { model.selectedTab },
-            set: { tab in
-                if tab == .study {
-                    withAnimation(.easeOut(duration: 0.2)) { isStudyStackOpen.toggle() }
-                } else {
-                    isStudyStackOpen = false
-                    model.selectedTab = tab
-                }
-            }
-        )
     }
 }

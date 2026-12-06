@@ -1,7 +1,7 @@
 import ScriptoriKit
 import SwiftUI
 
-/// The Profile tab: the colour palette, reminders, the subscription and the account, with
+/// The Settings tab: the colour palette, reminders, the subscription and the account, with
 /// sign out and delete at the bottom.
 struct ProfileView: View {
     @Environment(AppModel.self) private var model
@@ -29,7 +29,7 @@ struct ProfileView: View {
                 }
             }
             .themedBackground(theme)
-            .navigationTitle("Profile")
+            .navigationTitle("Settings")
             .sheet(isPresented: $showPaywall) { PaywallView(isDismissible: true) }
             .manageSubscriptionsFailureAlert(isPresented: $manageSubscriptionFailed)
             .alert("Restore purchases", isPresented: Binding(get: { restoreMessage != nil }, set: { if !$0 { restoreMessage = nil } })) {

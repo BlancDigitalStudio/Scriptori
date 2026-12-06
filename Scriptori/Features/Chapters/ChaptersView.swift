@@ -1,7 +1,7 @@
 import ScriptoriKit
 import SwiftUI
 
-/// Every book the reader has started, as boxes like the ones in My Study: the book read most
+/// Every book the reader has started, as boxes: the book read most
 /// recently first, with how far through it they are. Opening a book shows its timeline: its
 /// chapters in order, each with its one-line intro and when it was read, ending on today's
 /// chapter while it's still waiting. Opening a chapter shows its verses to reread.

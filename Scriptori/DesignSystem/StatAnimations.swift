@@ -78,27 +78,48 @@ struct ShiningTrophy: View {
     }
 }
 
-/// Chapters: a book that opens and closes, in place.
+/// Chapters: a book whose right half stays put while its left cover swings open and shut
+/// around the spine.
 struct OpeningBook: View {
     var size: CGFloat = 24
     var tint: Color = .accentColor
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    private let period = 1.75
 
     var body: some View {
-        TimelineView(.periodic(from: .now, by: 1.4)) { context in
-            let isOpen = reduceMotion || Int(context.date.timeIntervalSinceReferenceDate / 1.4) % 2 == 0
-            // Both drawn on top of each other and cross-faded, so nothing moves or scales.
+        TimelineView(.periodic(from: .now, by: period)) { context in
+            let isOpen = reduceMotion || Int(context.date.timeIntervalSinceReferenceDate / period) % 2 == 0
+            let leaf = CGSize(width: size * 0.48, height: size * 0.7)
+            let corner = size * 0.08
             ZStack {
-                Image(systemName: "book.closed.fill").opacity(isOpen ? 0 : 1)
-                Image(systemName: "book.fill").opacity(isOpen ? 1 : 0)
+                RoundedRectangle(cornerRadius: corner, style: .continuous)
+                    .fill(tint)
+                    .overlay { lines(width: leaf.width) }
+                    .frame(width: leaf.width, height: leaf.height)
+                    .offset(x: leaf.width / 2)
+                RoundedRectangle(cornerRadius: corner, style: .continuous)
+                    .fill(tint)
+                    .overlay {
+                        lines(width: leaf.width).opacity(isOpen ? 1 : 0)
+                    }
+                    .brightness(isOpen ? 0 : -0.08)
+                    .frame(width: leaf.width, height: leaf.height)
+                    .rotation3DEffect(.degrees(isOpen ? 0 : 180), axis: (x: 0, y: 1, z: 0), anchor: .trailing, perspective: 0.4)
+                    .offset(x: -leaf.width / 2)
             }
-            .font(.system(size: size, weight: .semibold))
-            .foregroundStyle(tint)
-            .animation(.easeInOut(duration: 0.25), value: isOpen)
+            .animation(.easeInOut(duration: 0.31), value: isOpen)
             .frame(width: size * 1.3, height: size * 1.3)
         }
         .accessibilityHidden(true)
+    }
+
+    private func lines(width: CGFloat) -> some View {
+        VStack(alignment: .leading, spacing: size * 0.08) {
+            ForEach(0..<3, id: \.self) { _ in
+                Capsule().fill(Color(.systemBackground).opacity(0.7)).frame(width: width * 0.55, height: max(1, size * 0.05))
+            }
+        }
     }
 }
 

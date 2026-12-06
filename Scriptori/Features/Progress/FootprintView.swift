@@ -67,10 +67,7 @@ struct FootprintView: View {
             } action: { model.selectedTab = .chapters }
             stat(model.reflections.count, "Reflections", unit: "written") {
                 TypingBubble(size: 22, tint: theme.tint)
-            } action: {
-                model.studySection = .journal
-                model.selectedTab = .study
-            }
+            } action: { model.selectedTab = .journey }
         }
     }
 

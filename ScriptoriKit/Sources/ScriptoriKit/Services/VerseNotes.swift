@@ -66,4 +66,30 @@ public struct VerseNotes: Equatable, Sendable {
     }
 
     public var noteCount: Int { chapters.reduce(0) { $0 + $1.notes.count } }
+
+    /// A note left on an earlier reading of a chapter, shown under the same verses when the
+    /// chapter is read again.
+    public struct EarlierNote: Hashable, Identifiable, Sendable {
+        public let entryID: UUID
+        public let verse: Int
+        public let text: String
+        /// When that reading was checked in on.
+        public let writtenAt: Date
+        public var id: String { "\(entryID).\(verse)" }
+    }
+
+    /// Notes on `verses` of `chapterID` from every check-in except the one on `day` (the reading
+    /// in progress, whose notes are the live ones), newest first.
+    public static func earlier(in entries: [ReflectionEntry], chapterID: String, verses: ClosedRange<Int>, excluding day: DayKey) -> [EarlierNote] {
+        entries
+            .filter { $0.chapterID == chapterID && $0.day != day }
+            .flatMap { entry in
+                entry.verseNotes.compactMap { verse, text -> EarlierNote? in
+                    let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+                    guard verses.contains(verse), !trimmed.isEmpty else { return nil }
+                    return EarlierNote(entryID: entry.id, verse: verse, text: trimmed, writtenAt: entry.createdAt)
+                }
+            }
+            .sorted { $0.writtenAt != $1.writtenAt ? $0.writtenAt > $1.writtenAt : $0.verse < $1.verse }
+    }
 }
