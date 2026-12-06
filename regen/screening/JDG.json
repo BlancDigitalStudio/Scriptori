@@ -1,0 +1,719 @@
+{
+ "1": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Israel starts well by asking the LORD for direction, which shows that seeking God first is wise, yet a good beginning does not guarantee faithful follow-through.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "well by asking the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Israel serves the LORD through Joshua's lifetime and the elders after him, but the next generation does not know the LORD or his works and turns to Baal and Ashtaroth.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "not know the lord or"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.27,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "After Joshua's generation died, a new one rose up that had no knowledge of the LORD or of what he had done for Israel.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.58,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "After eight years under Chushan-rishathaim, Israel cries out, and the Spirit of the LORD comes on Othniel, Caleb's nephew, who delivers them and brings forty years of rest.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "and the spirit of the lord"
+     ],
+     "OriginalGuide": [
+      "the spirit of the lord comes on"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Othniel's success came as the Spirit of the LORD came upon him, a reminder that real deliverance in this book is God's work through people, not mere human strength.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the spirit of the lord came upon him"
+     ],
+     "OriginalGuide": [
+      "as the spirit of the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": [
+     "the spirit of the lord came upon him"
+    ]
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "The nations left in the land were there so the LORD could see whether Israel would obey the commands given through Moses.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the nations left in the land",
+      "whether israel would obey"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "When Israel cried to the LORD under Moab, he raised up Ehud, a left-handed Benjamite, to rescue them.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "4": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The LORD routs Sisera's army before Barak, and Sisera flees on foot to the tent of Jael, who kills him with a tent peg while he sleeps, leading to Jabin's eventual downfall.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "on foot to the tent of jael"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "5": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "The closing picture of Sisera's mother expecting plunder exposes the cruelty of oppressors who assumed captured women were simply prizes to be divided.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "picture of siseras mother",
+      "plunder exposes the cruelty"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "6": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Gideon tears down his father's Baal altar by night, survives the town's anger, gathers tribes when the Spirit comes on him, and twice tests God with a fleece.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "gideon tears down his fathers"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.4,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Before sending rescue, God first sends a prophet to name the problem. Deliverance in this book is tied to honestly facing why things went wrong.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "first sends a prophet to"
+     ],
+     "OriginalGuide": [
+      "sends a prophet to name the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Gideon's honest questions about suffering and God's silence are not rejected; the LORD answers with a commission and a promise of his presence.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "gideons honest questions about"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.53,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "7": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "God tells Gideon his army of thirty-two thousand is too large, so the fearful go home and a drinking test at the water leaves only three hundred men.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "army of thirty two thousand",
+      "only three hundred men"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.17,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Gideon's three hundred surround the camp with trumpets, jars and torches; the enemy panics and turns on itself, and Ephraim joins in capturing the princes Oreb and Zeeb.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "with trumpets jars and torches"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "The LORD warns that with so many soldiers, Israel would brag that its own strength had saved it.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "own strength had saved"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "8": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Gideon makes a gold ephod from the spoils that becomes an object of idolatry; after his death Israel turns to Baal-berith and forgets both God and Gideon's family.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "after his death israel turns"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "9": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "God stirs conflict between Abimelech and Shechem; Abimelech destroys the city and burns its tower, then dies at Thebez when a woman drops a millstone on his head.",
+    "risk": "elevated",
+    "matches": {
+     "EverydayScripture": [
+      "a woman drops a millstone on his head"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.22,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Abimelech's appeal to family ties and self-interest won him power, but power gained through violence and manipulation proved unstable and short-lived.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "appeal to family ties and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Abimelech asks Shechem's leaders whether seventy rulers or one would be better, reminding them he is their own flesh and blood.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "The narrator says God paid Abimelech back for the evil of killing his seventy brothers.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "back for the evil"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Ambition"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "10": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Israel serves the gods of many surrounding nations, so the LORD lets the Philistines and Ammonites crush them for eighteen years, especially in Gilead.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the gods of many surrounding nations"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Israel removed the foreign gods from among them and returned to serving the LORD.",
+    "risk": "elevated",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.6,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Repentance"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "11": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Jephthah, a strong fighter driven out by his half-brothers because his mother was a prostitute, is called back by Gilead's elders to lead the war against Ammon.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "his mother was a prostitute"
+     ],
+     "OriginalGuide": [
+      "because his mother was"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Jephthah's half-brothers drove him away, saying he would get no inheritance because his mother was another woman.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "no inheritance because his mother was another woman"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.78,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Jephthah promised to offer up whatever first came out of his house to meet him if the LORD gave him victory.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "out of his house to meet him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Rejection",
+   "Rash Vows"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "12": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Ephraim's men complain that Jephthah fought Ammon without calling them and threaten to burn his house down with him inside.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "threaten to burn his house down",
+      "without calling them and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "13": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Manoah prays for the messenger to return and teach them how to raise the boy; the angel comes again, repeats the instructions, and declines to give his name.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "and teach them how to raise the",
+      "manoah prays for the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Manoah asks the LORD to send the man of God back to teach them how to care for the coming child, and God listens.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "14": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Samson insists on marrying a Philistine woman from Timnah despite his parents' objections, though the narrator says the LORD was using this to confront the Philistines.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "to confront the philistines"
+     ],
+     "OriginalGuide": [
+      "samson insists on marrying a philistine woman",
+      "to confront the philistines"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.6,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Samson's parents did not realize the LORD was behind his choice, seeking an opportunity against the Philistines who ruled Israel.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "the philistines who ruled israel",
+      "not realize the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.67,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "15": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Dependence"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "16": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Waking up shaved, Samson expected to shake free as before, not knowing that the LORD had left him.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "that the lord had left him"
+     ],
+     "OriginalGuide": [
+      "not knowing that the lord had left him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.59,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "From between the pillars, Samson asks the Lord GOD to remember him and strengthen him just one more time.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "to remember him and strengthen him just"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "17": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Micah sets up a house of gods with an ephod and household idols, appoints his own son as priest, and the narrator notes that everyone did what seemed right to them.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "appoints his own son as"
+     ],
+     "OriginalGuide": [
+      "with an ephod and household",
+      "micah sets up a"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "18": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The Danites destroy Laish, rebuild it as the city of Dan, and set up Micah's carved image with their own priestly line while God's house stood at Shiloh.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "while gods house stood at shiloh"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "19": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Wicked men of Gibeah surround the house; the Levite forces his concubine out to them, they abuse her all night, and he later cuts up her body and sends the pieces throughout Israel.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "wicked men of gibeah"
+     ],
+     "OriginalGuide": [
+      "cuts up her body and sends the pieces throughout israel"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.53,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "The old man welcomes the travelers, promises to meet all their needs, and urges them not to spend the night in the open square.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "spend the night in the",
+      "to spend the night"
+     ],
+     "OriginalGuide": [
+      "to spend the night"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Worthless men of Gibeah surround the old man's house, pounding on the door and demanding the visiting man be brought out to them.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "house pounding on the door"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "20": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "21": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Rash Oaths"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

@@ -18,3 +18,21 @@
 - 2JN: "elect lady" left open (person or church); vv10-11 about false teachers, not hospitality generally.
 - 3JN: v2 is a customary wish, not a prosperity promise.
 - JUD: Michael/Moses' body (v9) and Enoch's prophecy (vv14-15) — no speculation on sources; v4 "ordained to this condemnation" touches predestination debates.
+
+## Judges
+- JDG 1: Adoni-bezek mutilation recorded, not endorsed.
+- JDG 3: Ehud's deception/assassination narrated without moral comment; not a template.
+- JDG 4: Barak's condition (v8) ambiguous; Jael's breach of hospitality not evaluated in-chapter.
+- JDG 5: violent victory song; Meroz curse and praise of Jael set in wartime context.
+- JDG 6: fleece is descriptive, not a method for discerning God's will.
+- JDG 7: water-drinking test unexplained by text; no alertness/character claim.
+- JDG 8: Succoth/Penuel punishment and ephod recorded, ephod called a snare.
+- JDG 9: "evil spirit" sent by God (v23) — presented as the text's description of judgment.
+- JDG 11: Jephthah's vow — literal sacrifice vs dedication debated; text does not approve; Law forbids human sacrifice.
+- JDG 13: identity of the angel of the LORD debated; Manoah says they saw God (v22).
+- JDG 14: "of the LORD" (v4) not approval of Samson's motives.
+- JDG 15: Samson's escalating revenge narrated, not modelled.
+- JDG 16: Samson's death/prayer mixed with revenge; narrated judgment, not a model.
+- JDG 19: rape and murder — sensitive for survivors; text condemns; v2 meaning debated.
+- JDG 20: no stated reason for initial defeats; Levite's account (v5) omits his own role.
+- JDG 21: Jabesh-gilead and Shiloh abductions narrated, not approved; v25 frames lawlessness.
