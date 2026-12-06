@@ -5,11 +5,6 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-8"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "30, 32, 34"
    }
   ],
   "keep": {
@@ -20,7 +15,8 @@
    "keyTakeaways": [
     "Judah's line is listed first among the tribes even though it includes wrongdoing and failure. God's purposes moved forward through flawed families, not polished ones.",
     "David appears as the youngest of seven brothers. The detail quietly reminds readers that God often chooses people others would overlook.",
-    "An Egyptian servant named Jarha married into Sheshan's family and carried on its line for many generations. Outsiders became part of Judah's story in ordinary, family ways."
+    "An Egyptian servant named Jarha married into Sheshan's family and carried on its line for many generations. Outsiders became part of Judah's story in ordinary, family ways.",
+    "Several men in Jerahmeel's line are noted as dying childless, and Sheshan had only daughters. The record still names them, a reminder that a life matters to God even when no heir follows."
    ],
    "themes": [
     {
@@ -73,153 +69,8 @@
    ]
   }
  },
- "4": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "10"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "10, 9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "More of Judah's clans are listed, and in the middle the record pauses on Jabez, a man named for his mother's pain, who asked God for blessing and protection and was answered.",
-    "Further Judah families are noted along with their trades, including craftsmen, linen workers and potters who worked for the king, plus Mered's marriage to Bithiah, Pharaoh's daughter.",
-    "Simeon's tribe is traced with its towns, and the chapter tells how some Simeonites took pastureland near Gedor in Hezekiah's day and others struck the surviving Amalekites at mount Seir."
-   ],
-   "keyTakeaways": [
-    "Jabez began life with a name tied to sorrow, yet he turned to the God of Israel in prayer. A painful start does not have to define how someone relates to God.",
-    "Potters, linen workers and craftsmen earn a place in the record alongside princes. Ordinary skilled work is part of the life of God's people and is worth remembering.",
-    "Simeon's smaller numbers are noted honestly next to Judah's growth. Not every family or tribe flourishes in the same way, and the record does not pretend otherwise."
-   ],
-   "themes": [
-    {
-     "title": "Meaningful Work",
-     "summary": null
-    },
-    {
-     "title": "Inheritance",
-     "summary": "Simeonites seeking pasture found wide, quiet, good land near Gedor and settled there, describing how the tribe gained room for its flocks."
-    }
-   ]
-  }
- },
- "6": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "31, 32-33",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Levi's family is traced through Kohath and Aaron, following the high priestly line from Eleazar down to Jehozadak, who went into exile under Nebuchadnezzar.",
-    "David appointed singers from Levi's three clans, led by Heman, Asaph and Ethan, to serve with music at the tabernacle, while Aaron's sons alone offered sacrifices and made atonement.",
-    "Since Levi had no tribal territory, the other tribes gave the Levites and priests towns with pasturelands throughout Israel, including several cities of refuge."
-   ],
-   "keyTakeaways": [
-    "Worship in Israel was carefully ordered, with distinct roles for singers, Levite helpers and priests. Serving God well includes faithfulness in the specific part given to us.",
-    "Music was not an afterthought. David appointed whole families to lead song before the LORD, showing that praise was treated as real service.",
-    "The priestly line runs right into the exile, noting that the LORD carried Judah away. Even the most sacred institutions were not exempt from judgment when the nation turned away.",
-    "Spreading Levite towns across every tribe kept people devoted to God's service living among the whole nation. Faith is meant to be present everywhere, not hidden in one place."
-   ],
-   "themes": [
-    {
-     "title": "Atonement",
-     "summary": "Aaron and his sons served at the altars of burnt offering and incense, doing the holy work of making atonement for Israel as Moses commanded."
-    },
-    {
-     "title": "God's Provision",
-     "summary": "The Israelites gave the Levites cities with surrounding pasturelands, supplying homes for the tribe that received no land of its own."
-    }
-   ]
-  }
- },
- "7": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "21-22"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "22, 21, 23",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The families of Issachar and Benjamin are listed with the numbers of their fighting men, counted in David's time and described as strong and brave.",
-    "Brief records follow for Naphtali and Manasseh, including Machir, father of Gilead, and a note that Zelophehad had daughters.",
-    "Ephraim grieved after his sons were killed by men of Gath, named a new son Beriah, and his line led to Joshua; Asher's leading families close the chapter."
-   ],
-   "keyTakeaways": [
-    "Naming a child Beriah, linked to the disaster his house suffered, shows how people carried their sorrow into the next generation's story. Loss shapes families, and the record honors that.",
-    "From that grieving household came Joshua, who later led Israel. A family's darkest season can still give rise to someone God uses greatly.",
-    "Sherah, Ephraim's daughter, is remembered for building towns. Women's contributions surface in these lists and are worth noticing when they appear."
-   ],
-   "themes": [
-    {
-     "title": "Readiness",
-     "summary": null
-    },
-    {
-     "title": "Legacy",
-     "summary": null
-    }
-   ]
-  }
- },
- "9": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The genealogies end by noting Judah's exile to Babylon for its unfaithfulness, then list the first people who returned to live in Jerusalem and their towns.",
-    "Priests and Levites are named with their duties, especially the gatekeepers appointed by David and Samuel who guarded the house of God in shifts.",
-    "Other Levites cared for the temple vessels, spices, shewbread and singing, and the chapter repeats Saul's family line to introduce his story."
-   ],
-   "keyTakeaways": [
-    "The exile is explained plainly as the result of transgression, yet the very next verses describe people returning home. Judgment was real, but it was not the end of the story.",
-    "Gatekeepers opened the doors every morning and guarded the treasuries. Faithful, repeated, unglamorous tasks were treated as holy service.",
-    "The LORD was with Phinehas, who once led the gatekeepers. God's presence with a leader is named as more important than his title or role.",
-    "Some handled flour, oil and spices, others baked bread, others sang day and night. A community of worship needs many different gifts working together."
-   ],
-   "themes": [
-    {
-     "title": "Faithful Service",
-     "summary": null
-    },
-    {
-     "title": "Worship",
-     "summary": "The Levite singers stayed in the temple chambers free from other duties, since they were busy with their work day and night."
-    }
-   ]
-  }
- },
  "10": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "13-14"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -230,7 +81,8 @@
   "keep": {
    "mainIdeas": [
     "Israel was routed by the Philistines on Mount Gilboa, where Saul's three sons died and the wounded Saul took his own life to avoid being abused by the enemy.",
-    "The Philistines stripped Saul's body and displayed his armor and head in their temples, but brave men of Jabesh-gilead recovered the bodies, buried them and fasted seven days."
+    "The Philistines stripped Saul's body and displayed his armor and head in their temples, but brave men of Jabesh-gilead recovered the bodies, buried them and fasted seven days.",
+    "The chronicler explains that Saul died because he broke faith with the LORD, ignored his word and consulted a medium, so the LORD gave the kingdom to David son of Jesse."
    ],
    "keyTakeaways": [
     "Saul's end is told without glamour: defeat, wounds, despair and a scattered people. Turning away from God can leave a leader with nowhere to turn in the hour of crisis.",
@@ -250,57 +102,12 @@
    ]
   }
  },
- "11": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "4-9"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "9",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "19, 17-18",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "All Israel came to David at Hebron, recalled God's word that he would shepherd the nation, made a covenant with him and anointed him king.",
-    "The chapter honors David's mighty men, telling of their daring feats, the water from Bethlehem's well that David poured out to the LORD, and listing many warriors by name."
-   ],
-   "keyTakeaways": [
-    "David's rise is credited to the LORD being with him, not just to his skill. Real success in this story flows from God's presence and promise.",
-    "David refused to drink water his men risked their lives to bring, treating it as too precious and offering it to God. Leaders should value the sacrifices others make for them.",
-    "The victory in the barley field is credited to the LORD's great deliverance even though men fought hard. Effort and dependence on God belong together.",
-    "David's roll of honor includes foreigners like Uriah the Hittite and Zelek the Ammonite. God's king was surrounded by people from varied backgrounds who chose to stand with him."
-   ],
-   "themes": [
-    {
-     "title": "Shepherd Leadership",
-     "summary": "Israel reminded David that the LORD had told him he would feed God's people like a shepherd and rule over them."
-    }
-   ]
-  }
- },
  "12": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 2,
     "refs": "23-40"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "32",
-    "summary": "sentence"
    },
    {
     "field": "themes",
@@ -323,6 +130,10 @@
    ],
    "themes": [
     {
+     "title": "Discernment",
+     "summary": "Issachar's two hundred chiefs are singled out as men who read their moment rightly and could steer Israel, with their relatives following their lead."
+    },
+    {
      "title": "Unity",
      "summary": "Fighting men came to Hebron with whole hearts to crown David over all Israel, and the rest of the nation shared that single purpose."
     }
@@ -335,28 +146,12 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-5"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "12-14"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "10, 9",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "14",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "The ark was carried on a new cart with joyful music, but when the oxen stumbled Uzza reached out to steady it, and the LORD struck him dead."
+    "The ark was carried on a new cart with joyful music, but when the oxen stumbled Uzza reached out to steady it, and the LORD struck him dead.",
+    "Now afraid, David decides not to take the ark into his own city and leaves it at the house of Obed-edom the Gittite, where it stays three months and his family is blessed."
    ],
    "keyTakeaways": [
     "Enthusiasm and good intentions were present, yet something went badly wrong. Sincere worship still needs to respect how God has said he is to be approached.",
@@ -366,45 +161,16 @@
    ],
    "themes": [
     {
-     "title": "Fear of God",
-     "summary": "Shaken that day, David wondered aloud how he could ever bring God's ark home to himself."
-    }
-   ]
-  }
- },
- "14": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "2"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "2, 17",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Hiram of Tyre sent cedar and builders for David's palace, and David recognized that the LORD had established his kingdom for the sake of Israel; his family in Jerusalem grew.",
-    "When the Philistines attacked, David asked God whether to go up, received a clear yes, won at Baal-perazim and burned the idols the enemy left behind.",
-    "When they attacked again, God gave David a different strategy, to wait for the sound in the mulberry treetops, and David's fame spread to all nations."
-   ],
-   "keyTakeaways": [
-    "David asked God before each battle instead of assuming last time's answer still applied. Fresh dependence on God matters even after a success.",
-    "The second victory came by waiting for God's signal, because God had gone out ahead. Sometimes faith means holding back until God makes the way clear.",
-    "David described victory as God breaking through like bursting water, giving God the credit. Remembering who brings deliverance keeps success from turning into pride."
-   ],
-   "themes": [
-    {
-     "title": "Seeking Guidance",
-     "summary": "Before facing the Philistines, David asked God whether to attack and whether he would give them into his hand, and God said go."
+     "title": "God's Holiness",
+     "summary": "At Chidon's threshing floor Uzza grabs the ark when the oxen stumble and dies there, a stark sign that the ark was not to be handled lightly."
     },
     {
-     "title": "Divine Leadership",
-     "summary": "God told David that a sound of marching in the mulberry treetops would show God had gone ahead to strike the Philistine army."
+     "title": "Fear of God",
+     "summary": "Shaken that day, David wondered aloud how he could ever bring God's ark home to himself."
+    },
+    {
+     "title": "Blessing",
+     "summary": "For the three months the ark stays in Obed-edom's house, the LORD brings good to his household and everything belonging to him."
     }
    ]
   }
@@ -427,12 +193,6 @@
     "index": 1,
     "refs": "28, 16, 25",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "29",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -447,45 +207,10 @@
     "The text says God helped the Levites who carried the ark. Even obedient service depends on God's help to succeed.",
     "Michal's contempt for David's joyful worship shows that wholehearted devotion can be misunderstood, even by those closest to us."
    ],
-   "themes": []
-  }
- },
- "16": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "7-36"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "34, 8, 41",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "15, 16-18",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Once the ark was set in its tent, David offered sacrifices, blessed the people in the LORD's name and gave everyone, men and women alike, bread, meat and raisins.",
-    "David arranged ongoing worship, with Asaph's group serving daily before the ark and Zadok's priests offering morning and evening sacrifices at Gibeon."
-   ],
-   "keyTakeaways": [
-    "Worship spilled over into generosity as David fed every person present. Celebrating God naturally leads to caring for others.",
-    "The song looks back to God's faithfulness when Israel's ancestors were few and wandering. Remembering how God kept his word in the past strengthens trust in the present.",
-    "The psalm insists that other gods are idols while the LORD made the heavens. Worship rests on knowing who God truly is.",
-    "All creation, from the sea to the fields and trees, is pictured celebrating the LORD's reign. Praise is not only a human activity but the whole world's proper response.",
-    "David built regular daily worship into the life of the nation rather than relying on a single big event. Lasting devotion is sustained by steady habits."
-   ],
    "themes": [
     {
-     "title": "God's Reign",
-     "summary": "The heavens and earth are invited to be glad and the nations to announce that the LORD is king."
+     "title": "Contempt",
+     "summary": "From her window Michal, Saul's daughter, watches King David leaping and celebrating as the ark enters his city, and privately looks down on him."
     }
    ]
   }
@@ -496,12 +221,6 @@
     "field": "themes",
     "index": 0,
     "refs": "11, 12-14",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "16, 17-18",
     "summary": "sentence"
    }
   ],
@@ -520,6 +239,10 @@
    ],
    "themes": [
     {
+     "title": "Humble Wonder",
+     "summary": "Sitting before the LORD, David marvels that a man of his ordinary family has been brought this far, and that God has spoken about his household's distant future."
+    },
+    {
      "title": "God's Uniqueness",
      "summary": "David confessed that no one compares to the LORD and that no God exists besides him, as Israel had always heard."
     }
@@ -528,22 +251,6 @@
  },
  "18": {
   "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "11"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "14"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "11, 8",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -559,12 +266,18 @@
    ],
    "keyTakeaways": [
     "Twice the chapter says the LORD preserved David wherever he went. His expanding kingdom is credited to God's protection rather than military genius alone.",
-    "The bronze David gathered was later used by Solomon for the temple. Faithful work done in one generation can serve God's plans in the next."
+    "David did not keep the wealth of his victories for himself but set the gold, silver and bronze apart for the LORD. Success becomes healthier when its fruits are handed back to God.",
+    "The bronze David gathered was later used by Solomon for the temple. Faithful work done in one generation can serve God's plans in the next.",
+    "Military success is only part of David's portrait; the chapter also notes that he governed his people fairly. Power is measured not just by what it wins but by how justly it rules."
    ],
    "themes": [
     {
      "title": "God's Protection",
      "summary": "After David placed garrisons in Syria and received tribute, the text notes the LORD kept him safe wherever he went."
+    },
+    {
+     "title": "Dedication",
+     "summary": "David sets apart King Tou's gifts of gold, silver and bronze for the LORD, along with the precious metal taken from Edom, Moab, Ammon, the Philistines and Amalek."
     }
    ]
   }
@@ -575,12 +288,6 @@
     "field": "keyTakeaways",
     "index": 1,
     "refs": "5"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "13, 12",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -600,6 +307,10 @@
      "summary": "David decided to show kindness to Hanun because Nahash had been kind to him, and sent men to comfort him."
     },
     {
+     "title": "Courage",
+     "summary": "Joab rallies Abishai to fight bravely for Israel's people and for the towns that belong to God, while leaving the final result in the LORD's hands."
+    },
+    {
      "title": "Suspicion",
      "summary": "Ammon's princes persuaded Hanun that David's comforters were really spies sent to search out and overthrow the land."
     }
@@ -612,12 +323,6 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "2-3"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7, 6",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -636,44 +341,12 @@
      "summary": "The giant's descendants at Gath were struck down by David and by the men who served him."
     },
     {
+     "title": "Defiance",
+     "summary": "At Gath a giant with six fingers on each hand and six toes on each foot taunts Israel and is killed by Jonathan, son of David's brother Shimea."
+    },
+    {
      "title": "Judgment",
      "summary": "Joab ravaged Ammon's land and besieged and destroyed Rabbah, and its king's gold crown was placed on David's head."
-    }
-   ]
-  }
- },
- "21": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8, 17",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "15, 13, 27",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Provoked by Satan, David ordered a census of Israel's fighting men over Joab's objection, and God was displeased and struck Israel.",
-    "David confessed his sin and chose to fall into God's hands rather than man's, so a plague killed seventy thousand until God told the destroying angel to stop at Ornan's threshing floor.",
-    "At God's command David bought Ornan's threshing floor at full price, built an altar and offered sacrifices, and God answered with fire from heaven and the angel sheathed his sword."
-   ],
-   "keyTakeaways": [
-    "Joab warned David that the census would bring guilt, but the king would not listen. Ignoring wise counsel can lead even good leaders into serious wrong.",
-    "David owned his sin plainly and asked God to take away his guilt. Honest confession without excuses is the starting point of restoration.",
-    "David chose God's hand over human hands because God's mercies are great. Even under discipline, God's character is more trustworthy than people's.",
-    "David begged God to punish him and his family instead of the people. Leaders' choices affect others, and godly leaders take responsibility for that.",
-    "David refused to offer God something that cost him nothing. Genuine worship involves real sacrifice, not just convenient gestures."
-   ],
-   "themes": [
-    {
-     "title": "Costly Worship",
-     "summary": "David insisted on paying Ornan the full price, refusing to give the LORD burnt offerings that cost him nothing."
     }
    ]
   }
@@ -716,11 +389,6 @@
  "23": {
   "replace": [
    {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "30"
-   },
-   {
     "field": "themes",
     "index": 2,
     "refs": "30, 31",
@@ -736,7 +404,8 @@
    "keyTakeaways": [
     "David prepared the next generation's worship before his death. Passing on faith well includes practical planning, not just good wishes.",
     "Moses, Israel's great leader, is listed simply as a man of God whose sons served among the Levites. Even the greatest leaders' families take ordinary places of service.",
-    "When circumstances changed, David adapted the Levites' roles instead of clinging to old tasks. Faithful service can take new forms as God's people move into new seasons."
+    "When circumstances changed, David adapted the Levites' roles instead of clinging to old tasks. Faithful service can take new forms as God's people move into new seasons.",
+    "Thanking God was scheduled into the start and end of every day for the Levites. Gratitude grows deeper when it becomes a regular rhythm rather than something saved for special occasions."
    ],
    "themes": [
     {
@@ -750,92 +419,12 @@
    ]
   }
  },
- "24": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "7-19"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "19, 3",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Since Nadab and Abihu died childless, Aaron's priestly descendants came through Eleazar and Ithamar, and David organized them with Zadok and Ahimelech.",
-    "The remaining Levite families also drew lots alongside the priests, with heads of families treated the same as their younger relatives."
-   ],
-   "keyTakeaways": [
-    "Using lots in front of witnesses kept favoritism out of assignments. Fair processes help protect trust in any community of faith.",
-    "The record was written down by a scribe before the king and leaders. Transparency and accountability belong in how God's people organize shared responsibilities.",
-    "The divisions served according to what the LORD commanded Aaron. Organizing worship was seen as carrying out God's instructions, not merely human administration.",
-    "Senior family heads cast lots on equal footing with younger ones. In God's service, rank did not entitle anyone to a better place."
-   ],
-   "themes": [
-    {
-     "title": "Fairness",
-     "summary": "The priests were divided by lot, with leaders from Eleazar's and Ithamar's families on equal terms, since both lines supplied sanctuary officials."
-    },
-    {
-     "title": "Accountability",
-     "summary": "Shemaiah the Levite scribe recorded the divisions in front of the king, the officials and the priestly leaders."
-    }
-   ]
-  }
- },
- "25": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "5-6"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 1, 6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "David and the army leaders set apart the families of Asaph, Heman and Jeduthun to lead worship with harps, lyres and cymbals, described as prophesying in song.",
-    "Heman, the king's seer, had fourteen sons and three daughters who served in music under their father, and in all 288 trained musicians served.",
-    "The musicians drew lots for twenty-four rotating groups of twelve, with young and old, teachers and students, treated alike."
-   ],
-   "keyTakeaways": [
-    "Music in the temple is connected with speaking God's word and giving thanks. Worship through song can carry real spiritual weight, not just set a mood.",
-    "The musicians were instructed and skilled. Preparation and practice are fitting ways to honor God with our gifts.",
-    "Teacher and student, small and great, drew lots on the same terms. In worship, experience and status do not create a separate class of people before God."
-   ],
-   "themes": [
-    {
-     "title": "Equality",
-     "summary": "The musicians cast lots for their duties, small and great alike, teacher and pupil together."
-    },
-    {
-     "title": "Skill",
-     "summary": "Together with relatives trained in songs for the LORD, the skilled musicians numbered two hundred eighty-eight."
-    }
-   ]
-  }
- },
  "28": {
   "replace": [
    {
     "field": "themes",
     "index": 1,
     "refs": "5, 4, 6",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "20, 10",
     "summary": "sentence"
    }
   ],
@@ -856,6 +445,10 @@
     {
      "title": "Wholehearted Devotion",
      "summary": "David told Solomon to know his father's God and serve him with a complete heart and willing mind, because the LORD searches all hearts."
+    },
+    {
+     "title": "Encouragement",
+     "summary": "David urges Solomon to press on boldly with the temple, assuring him that the LORD will stay beside him until every part of the work is finished."
     }
    ]
   }

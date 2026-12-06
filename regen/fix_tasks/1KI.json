@@ -1,39 +1,4 @@
 {
- "6": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "1"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "In Solomon's fourth year, 480 years after the exodus, construction of the LORD's house begins, using stones finished at the quarry so no iron tools are heard on site.",
-    "In the middle of the building work, the LORD tells Solomon that his presence among Israel depends on faithful obedience, not on the building itself.",
-    "The interior is lined with carved cedar and overlaid with gold, with two great golden cherubim in the most holy place, and the work takes seven years."
-   ],
-   "keyTakeaways": [
-    "God interrupts the building project to talk about obedience. Impressive religious structures mean little without hearts and lives that follow God's ways.",
-    "The promise that God would live among his people and not abandon them stands at the center of the chapter, reminding readers that his presence matters more than any building.",
-    "The careful craftsmanship, quiet construction, and costly materials show deep reverence. Giving our best effort can be a way of honoring a holy God."
-   ],
-   "themes": [
-    {
-     "title": "God's Presence",
-     "summary": "The LORD promises to live among the Israelites and not forsake his people if Solomon keeps his commands."
-    },
-    {
-     "title": "Obedience",
-     "summary": "While the house is being built, God tells Solomon that walking in his statutes is the condition for fulfilling his word to David."
-    },
-    {
-     "title": "Holiness",
-     "summary": "The inner sanctuary is prepared with one purpose, to hold the ark of the covenant, and is then sheathed in pure gold and guarded by two towering olive-wood cherubim."
-    }
-   ]
-  }
- },
  "7": {
   "replace": [
    {
@@ -172,48 +137,8 @@
    ]
   }
  },
- "18": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "38, 39",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "In the third year of drought, Elijah meets Obadiah, a God-fearing palace official who hid a hundred prophets from Jezebel, and sends him to bring Ahab.",
-    "On Mount Carmel, Elijah challenges the people to stop wavering and proposes a test of fire, and Baal's prophets cry and cut themselves all day with no answer.",
-    "Elijah rebuilds the LORD's altar, soaks it with water, and prays, God's fire consumes everything, the people confess the LORD as God, and heavy rain finally returns."
-   ],
-   "keyTakeaways": [
-    "Obadiah served in a wicked king's household yet quietly protected God's prophets at great risk. Faithfulness can be lived out even in hostile workplaces.",
-    "Ahab blamed Elijah for Israel's trouble, but Elijah pointed to abandoning God's commands as the real cause. We often blame the messenger instead of facing the problem.",
-    "Elijah's question exposes the danger of trying to keep a foot in two camps. Sooner or later a decision about who we will follow has to be made.",
-    "Elijah's prayer was short and focused on God being known, not on his own reputation. Effective prayer centers on God's name and people's hearts.",
-    "Elijah kept sending his servant to look for rain seven times. Persistent prayer can continue even when the first signs are small or slow."
-   ],
-   "themes": [
-    {
-     "title": "Commitment",
-     "summary": "Elijah confronts the crowd on Carmel for wavering between the LORD and Baal and proposes that whichever god answers by fire be acknowledged as the true God."
-    },
-    {
-     "title": "Prayer",
-     "summary": "Elijah's evening prayer asks that the people recognize the LORD and have their hearts turned back, and later he prays bent to the ground on Carmel until a small cloud rises from the sea."
-    }
-   ]
-  }
- },
  "21": {
   "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "4, 2",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -238,48 +163,10 @@
     {
      "title": "Injustice",
      "summary": "Two worthless men falsely accuse Naboth before the people of cursing God and the king, and he is taken outside the city and stoned."
-    }
-   ]
-  }
- },
- "22": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "13-28"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "13-14"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "38, 34-37",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Ahab invites Jehoshaphat of Judah to help retake Ramoth-gilead, and four hundred prophets promise victory, but Jehoshaphat asks for a true prophet of the LORD.",
-    "Ahab disguises himself in battle, but a random arrow kills him and dogs lick his blood, while Jehoshaphat reigns faithfully in Judah and Ahaziah continues Baal worship in Israel."
-   ],
-   "keyTakeaways": [
-    "Ahab disliked Micaiah because he never said anything pleasant about him. Avoiding people who tell us hard truths can lead us straight into disaster.",
-    "Jehoshaphat asked for God's word but went to battle anyway after hearing a warning. Seeking guidance means little if we do not follow it.",
-    "Ahab's disguise could not stop an arrow shot at random. Human schemes cannot outmaneuver what God has declared.",
-    "Jehoshaphat did right as his father Asa had, though the high places remained. Real faithfulness can exist alongside unfinished areas of reform."
-   ],
-   "themes": [
-    {
-     "title": "Truthfulness",
-     "summary": "Micaiah swears by the living LORD that he will speak only what God tells him."
     },
     {
-     "title": "False Prophets",
-     "summary": null
+     "title": "Greed",
+     "summary": "When Naboth will not trade or sell his family vineyard, Ahab goes home sullen, lies on his bed facing the wall, and refuses to eat."
     }
    ]
   }

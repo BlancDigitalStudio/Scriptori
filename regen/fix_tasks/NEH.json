@@ -2,20 +2,9 @@
  "3": {
   "replace": [
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "10, 23, 28-29"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "1, 2",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "5, 27",
     "summary": "sentence"
    }
   ],
@@ -28,9 +17,14 @@
    "keyTakeaways": [
     "Large tasks get done when many people each take one section; no single person rebuilt the wall, yet together they covered the whole city.",
     "People from very different backgrounds, from priests to merchants to daughters of a ruler, worked side by side, showing that God's work makes room for everyone.",
+    "Many builders repaired the stretch directly in front of their own houses; looking after what lies closest to home can be a genuine contribution to a much larger work.",
     "The chapter quietly notes the nobles of Tekoa who would not stoop to the work, while their own townspeople did double duty, so status is no excuse for avoiding service."
    ],
    "themes": [
+    {
+     "title": "Humble Service",
+     "summary": "The ordinary people of Tekoa repair one section and later take on a second near the great tower, even though their nobles refused to submit to the labor."
+    },
     {
      "title": "Diligence",
      "summary": "Baruch son of Zabbai works with zeal on his section, from the turn of the wall to the door of Eliashib's house."
@@ -105,55 +99,8 @@
    ]
   }
  },
- "7": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "4-7"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 1",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "With the wall and doors complete, Nehemiah puts his brother Hanani and the faithful Hananiah in charge of Jerusalem and orders careful gate hours and household watches.",
-    "The list of returnees by family, town, priests, Levites and temple servants is repeated, along with gifts given for the work, before the people settle in their towns by the seventh month."
-   ],
-   "keyTakeaways": [
-    "Nehemiah chose leaders for faithfulness and reverence for God, not just ability or family ties, showing what qualities matter most in trusted roles.",
-    "A finished project still needs ongoing care; walls protect a city only when people guard them day after day.",
-    "Nehemiah credited the idea of counting the people to God putting it in his heart, a reminder that ordinary administrative work can be led by God too.",
-    "Leaders and ordinary people alike gave toward the work, so the rebuilding belonged to the whole community and not just its elite."
-   ],
-   "themes": [
-    {
-     "title": "Divine Guidance",
-     "summary": "God puts it into Nehemiah's heart to gather nobles, officials and people so they can be enrolled by genealogy."
-    },
-    {
-     "title": "Community",
-     "summary": null
-    }
-   ]
-  }
- },
  "8": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-6"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "13-18"
-   },
    {
     "field": "themes",
     "index": 0,
@@ -163,7 +110,9 @@
   ],
   "keep": {
    "mainIdeas": [
-    "Levites help the people understand the reading, and when the crowd weeps, Nehemiah and Ezra tell them the day is holy and they should celebrate and share food with those who have none."
+    "On the first day of the seventh month the people gather at the Water Gate and ask Ezra to bring Moses' law; he reads from early morning until noon, and the crowd responds in worship.",
+    "Levites help the people understand the reading, and when the crowd weeps, Nehemiah and Ezra tell them the day is holy and they should celebrate and share food with those who have none.",
+    "The next day family heads study the law with Ezra, discover the command to live in booths, and the returned exiles build shelters across the city, celebrating seven days with daily readings."
    ],
    "keyTakeaways": [
     "The people themselves asked to hear God's word; renewal in this chapter starts with a shared hunger for Scripture, not a leader's pressure.",
@@ -184,95 +133,18 @@
    ]
   }
  },
- "9": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The Levites lead a long prayer that retells Israel's story, praising God as Creator, the one who chose Abraham, rescued Israel from Egypt, gave the law and provided in the wilderness.",
-    "The prayer admits Israel's repeated rebellion and God's repeated mercy, declares God just in their present hardship under foreign kings, and ends with a written, sealed covenant."
-   ],
-   "keyTakeaways": [
-    "Remembering history honestly is a spiritual practice; this prayer holds both God's faithfulness and the people's failures in view at once.",
-    "God is described as ready to forgive, gracious and slow to anger, which is why rebellion was never the final word in Israel's story.",
-    "Blessings can lead to forgetfulness; Israel enjoyed a rich land and then turned its back on God's law.",
-    "The people did not blame God for their troubles but affirmed that he had acted rightly while they had acted wickedly.",
-    "Confession led to commitment; after facing the truth, the people put their renewed loyalty to God in writing."
-   ],
-   "themes": [
-    {
-     "title": "God as Creator",
-     "summary": "The Levites declare that the LORD alone made the heavens, earth and seas with all they hold, and keeps them all alive."
-    },
-    {
-     "title": "Mercy",
-     "summary": "Though Israel stiffened their necks and chose a leader to return to Egypt, God stayed ready to pardon and did not abandon them."
-    },
-    {
-     "title": "Divine Justice",
-     "summary": "The people confess that God has been just in everything that has happened to them, since he acted faithfully while they did wrong."
-    }
-   ]
-  }
- },
- "10": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "39"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "29, 28",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Nehemiah the governor heads a list of priests, Levites and family leaders who put their seal on the written covenant.",
-    "The rest of the people, including families and those who had separated to follow God's law, bind themselves with an oath to obey all of the LORD's commands given through Moses.",
-    "They pledge specific steps: avoiding intermarriage with surrounding peoples, keeping the Sabbath and seventh year, and supporting the temple with money, wood, firstfruits and tithes."
-   ],
-   "keyTakeaways": [
-    "Commitment to God became concrete; the people did not stop at general promises but named specific practices affecting family, business and money.",
-    "Everyone who could understand took part, not just leaders, showing that covenant faithfulness is the whole community's responsibility.",
-    "Refusing to buy on the Sabbath meant giving up convenience and profit, a reminder that honoring God sometimes costs something in daily life."
-   ],
-   "themes": [
-    {
-     "title": "Sabbath",
-     "summary": null
-    },
-    {
-     "title": "Faithful Giving",
-     "summary": "The people promise to bring tithes and offerings to the temple storerooms and vow not to neglect the house of their God."
-    }
-   ]
-  }
- },
  "11": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-2"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "25-36"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "The chapter names the leaders from Judah and Benjamin, the priests, Levites, singers and gatekeepers who settle in Jerusalem, along with their numbers and responsibilities."
+    "The chapter names the leaders from Judah and Benjamin, the priests, Levites, singers and gatekeepers who settle in Jerusalem, along with their numbers and responsibilities.",
+    "Other people of Judah settle in towns and villages from Beersheba to the Hinnom Valley, Benjamin's descendants live in places from Geba to Ono, and Levite divisions are placed in both regions."
    ],
    "keyTakeaways": [
     "Moving into a vulnerable, underpopulated city was a real sacrifice, and the community honored those who chose it willingly.",
@@ -291,73 +163,6 @@
     {
      "title": "Thanksgiving",
      "summary": "Mattaniah, a descendant of Asaph, is the leader who begins the thanksgiving in prayer."
-    }
-   ]
-  }
- },
- "12": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "30",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The chapter lists priests and Levites from the days of Zerubbabel and Jeshua through later generations, including those appointed to give thanks as David had commanded.",
-    "For the wall's dedication, Levites and singers are gathered, everyone is purified, and two large thanksgiving choirs march in opposite directions along the wall before meeting at the house of God.",
-    "Great sacrifices and joy fill the day, heard far away, and people are appointed to manage storerooms so priests, Levites, singers and gatekeepers receive their daily portions."
-   ],
-   "keyTakeaways": [
-    "Records of generations of priests and Levites show that worship was passed down faithfully, with each generation taking up the work of the last.",
-    "Completing the wall was treated as an occasion for worship, not just a civic achievement; music, thanksgiving and purification marked the moment.",
-    "The joy of the dedication included women and children and was so loud it carried far, showing that celebration of God's goodness is for the whole community.",
-    "Joy was followed by practical provision for those who served in worship, linking gratitude with ongoing care for others."
-   ],
-   "themes": [
-    {
-     "title": "Worship",
-     "summary": "Nehemiah sets two great thanksgiving choirs on the wall, one heading right toward the Dung Gate."
-    },
-    {
-     "title": "Joy",
-     "summary": "With great sacrifices, men, women and children rejoice because God gave them great joy, and Jerusalem's celebration is heard from far away."
-    }
-   ]
-  }
- },
- "13": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 1",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "After the law is read about excluding Ammonites and Moabites, Nehemiah returns from the king to find the priest Eliashib has given Tobiah a temple storeroom, so he throws Tobiah's belongings out.",
-    "Nehemiah discovers the Levites have left because they were not paid, restores the tithes with trustworthy treasurers, and confronts Judah's nobles for allowing trade on the Sabbath.",
-    "He rebukes men who married women of Ashdod, Ammon and Moab, whose children cannot speak the Jews' language, recalls Solomon's downfall, and asks God to remember him for good."
-   ],
-   "keyTakeaways": [
-    "Spiritual renewal can fade quickly; within a short time the people neglected many promises they had made in their covenant.",
-    "Compromise can creep into holy places through personal connections, as a priest's alliance with Tobiah gave an opponent a room in God's house.",
-    "When God's servants are not supported, ministry suffers; the Levites returned to their fields because their portions were not given.",
-    "Solomon's example shows that even gifted and greatly blessed people can be led away from God by close relationships that pull against him.",
-    "Nehemiah repeatedly asked God to remember him and spare him in his great mercy, showing that even a zealous reformer depended on grace."
-   ],
-   "themes": [
-    {
-     "title": "Sabbath",
-     "summary": "Nehemiah challenges Judah's nobles for profaning the Sabbath, reminding them their ancestors' similar sin brought disaster on the city."
-    },
-    {
-     "title": "Remembrance",
-     "summary": "Nehemiah asks God to remember him and spare him according to the greatness of his mercy."
     }
    ]
   }

@@ -171,3 +171,77 @@
 - PSA 138: "before the gods" (v1), v2b debated.
 - PSA 139: v16 not pressed into predestination.
 - PSA 140: v3 quoted in Rom 3:13. PSA 141: vv5-7 obscure. PSA 143: v2 echoed in Rom 3:20, Gal 2:16.
+
+## Fix-round notes (2 Kings, 1 Chronicles)
+- 1CH 20 mainIdeas[1]: v3 (saws, harrows, axes) worded neutrally (execution vs forced labour).
+- 1CH 25 keyTakeaways[1]: whether Heman's daughters are among the musicians (v6) unclear; item says his "children".
+- 1CH 16 themes[0]: avoids the familiar refrain wording; "a mercy that never expires" — check.
+
+## Job 26-42, Esther 4-10
+- JOB 26: Sheol/"crooked serpent" are poetic images.
+- JOB 27: vv13-23 attribution (Job quoting friends?) debated. JOB 28: speaker debated.
+- JOB 30: Job's scorn (1-8) and charge of cruelty (v21) are lament, not verdict.
+- JOB 31: self-curse oaths are an ancient legal form.
+- JOB 32-37: Elihu's views presented as his own; wisdom of his speeches debated; v36:11 not a guarantee; 33:23-24 not cited in NT.
+- JOB 38: "sons of God" likely heavenly beings; star names uncertain. JOB 39: "unicorn" = wild ox.
+- JOB 40-41: Behemoth/Leviathan identity debated; fire imagery poetic.
+- JOB 42: restoration is grace in this story, not a promise; "abhor myself" (v6) debated.
+- EST 4: God unnamed; providence implied (v14). EST 8: counter-decree described, not endorsed.
+- EST 9: violence presented as recorded; self-defense and no plunder stressed.
+
+## Fix-round notes (Joshua–1 Kings)
+- JDG 14 theme "Providence": narrator's comment (v4); choice not called right.
+- JDG 11 theme "Rash Vows": daughter's fate not stated (debated).
+- 1SA 28: Endor appearance described as told; no side taken.
+- 2SA 14 takeaway (v14): Tekoa woman's line (scripted by Joab) used as insight into God's heart — check.
+
+## Jeremiah, Lamentations
+- JER 15:11 uncertain text. JER 18:19-23 imprecation as lament. JER 20:7 "deceived" as lament.
+- JER 22:30 not linked to genealogies. JER 23:5-6 Branch linked cautiously to Jesus as David's heir.
+- JER 25: Sheshach = Babylon (common view); seventy years not tied to end-times schemes.
+- JER 34:4-5 vs 39/52 not reconciled. JER 35 not a rule against wine/houses. JER 38:27 partial truth reported.
+- JER 40:2-3 foreign officer's speech. JER 42:10 God "repenting" anthropomorphic.
+- JER 44 queen of heaven unidentified. JER 46, 50 promises to Israel in context.
+- JER 48:47, 49:6, 39 no end-times applications. JER 51 battle axe identity debated; vengeance left to God.
+- JER 52: Jehoiachin's release as hope is an inference.
+- LAM 1-4 acrostics not mentioned. LAM 2:4-5 lament language. LAM 3:22-23 kept in context of ruin.
+- LAM 4:10 cannibalism handled carefully; v20 anointed = Judah's king. LAM 5 unresolved ending kept.
+
+## Psalms 23-50
+- PSA 28, 35, 41: pleas for repayment as prayers for justice.
+- NT uses noted: 31:5 (Luke 23:46), 32:1-2 (Rom 4), 34:20 (John 19:36), 34:12-16 (1 Pet 3), 37:11 (Matt 5:5), 40:6-8 (Heb 10), 41:9 (John 13:18), 44:22 (Rom 8:36), 45:6-7 (Heb 1:8-9).
+- PSA 37:4, 25 not promises of wealth. PSA 38 illness/sin link not generalized. PSA 47:5 ascension reading not asserted. PSA 49:15 afterlife extent debated.
+
+## Fix-round notes (Numbers, Deuteronomy)
+- NUM 5 mainIdeas[2]: bitter-water ritual — check tone.
+- NUM 31 keyTakeaways[0]: Midian campaign framed as response to Peor — sensitive.
+- DEU 30: avoided the stock phrase "choose life".
+- DEU 33 theme[0]: arms-beneath image (v27) — check closeness.
+
+## Isaiah 45-66
+- ISA 45:7 "create evil" = calamity; v23 in Rom 14:11, Phil 2:10-11.
+- ISA 48:16 speaker debated. ISA 49 servant identity debated; v6 Acts 13:47; v8 2 Cor 6:2.
+- ISA 50 Jesus link tentative. ISA 51:9 Rahab = sea monster.
+- ISA 52: Rom 10:15, 2 Cor 6:17, Rom 15:21.
+- ISA 53: Christ link as NT's reading (Acts 8, 1 Pet 2, Matt 8:17, Luke 22:37, John 12:38); Jewish reading = Israel noted; v5 not a physical-healing promise.
+- ISA 54:17 promise to Zion, not personal guarantee; v1 Gal 4:27. ISA 55: v3 Acts 13:34; v11 not a formula.
+- ISA 56:7 Mark 11:17. ISA 57:1-2 debated. ISA 58 Sabbath application debated.
+- ISA 59: Rom 3, Eph 6, 1 Thess 5:8, Rom 11:26-27. ISA 60, 65: no end-times timelines; Rev 21, 2 Pet 3:13; 65:20 debated.
+- ISA 61: Luke 4 reading; no timeline built. ISA 63 winepress severity kept; v17 lament.
+- ISA 64:4 1 Cor 2:9; "filthy rags" in context. ISA 66: Acts 7:49-50, Mark 9:48; severe ending kept.
+
+## Isaiah 11-33
+- ISA 11: v10 in Rom 15:12; animals (6-9) literal vs figurative.
+- ISA 13, 21, 24-27, 19: judgment imagery and future visions not given end-times timelines; 24:21-22 debated.
+- ISA 14:12-15 taunt against Babylon's king; Satan link not asserted.
+- ISA 16:5, 32:1 messianic readings not asserted (no NT quote). ISA 18:2 people debated. ISA 20 nakedness extent debated.
+- ISA 22:22 key of David echoed in Rev 3:7; Eliakim not equated with Christ.
+- ISA 23:15-17 prostitute imagery — careful wording.
+- ISA 25:8 in 1 Cor 15:54; Rev 7:17, 21:4. ISA 26:19 national revival vs bodily resurrection left open.
+- ISA 27 Leviathan unidentified. ISA 28:16 cornerstone (Rom 9:33, 1 Pet 2:6); 28:11 tongues use not discussed.
+- ISA 29:13 (Matt 15, Mark 7), 29:14 (1 Cor 1:19). ISA 30:33 Tophet not used for hell doctrine.
+
+## Fix-round notes (2 Chronicles, Ezra, Nehemiah)
+- 2CH 7 themes[0] (7:14): worded as God's reply to Solomon about Israel's land — confirm not a personal promise.
+- EZR 10 themes[0] "Hope": covers Shechaniah's proposal to send away foreign wives and children — needs careful look.
+- 2CH 11 themes[2]: KJV "devils" (11:15) rendered "demon idols" — confirm.

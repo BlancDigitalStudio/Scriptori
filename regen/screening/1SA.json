@@ -48,24 +48,6 @@
  "3": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Recognizing God's voice can take time and help from others. Samuel did not yet know the LORD, and it was the aging, flawed Eli who finally taught him how to respond.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "samuel did not yet know the lord"
-     ],
-     "OriginalGuide": [
-      "gods voice can take time and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": [
-     "samuel did not yet know the lord"
-    ]
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "The LORD comes and stands near Samuel, calling his name twice, and Samuel replies that he is ready and listening.",
@@ -117,14 +99,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Phinehas' wife names her son Ichabod as she dies, because to her the capture of the ark means God's glory has left Israel.",
+    "text": "Phinehas's dying wife names her newborn Ichabod, explaining that Israel's glory has gone because the ark of God has been taken.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the capture of the ark"
+      "the ark of god has been"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    }
   ],
@@ -140,19 +122,21 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "On the second morning Dagon's statue lies facedown before the ark of the LORD with its head and hands broken off on the threshold, leaving only the stump.",
-    "risk": "elevated",
+    "text": "Two mornings in a row Ashdod finds Dagon toppled before the ark of the LORD, and the second time the idol's head and hands lie broken on the threshold.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "before the ark of the lord"
+      "before the ark of the lord",
+      "the ark of the lord and"
      ],
      "OriginalGuide": [
-      "head and hands broken off on the threshold",
       "before the ark of the lord"
      ]
     },
-    "maxSeqSimToOriginal": 0.6,
-    "kjvQuote": []
+    "maxSeqSimToOriginal": 0.52,
+    "kjvQuote": [
+     "before the ark of the lord and the"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -195,15 +179,15 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "With the Philistines advancing on Mizpah, Samuel offers a young lamb as a whole burnt offering and pleads with the LORD on Israel's behalf, and God answers him.",
-    "risk": "needs_review",
+    "text": "Samuel offers a young lamb as a whole burnt offering and pleads with the LORD on Israel's behalf, and the LORD responds to him.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "the lord on israels behalf and",
+      "the lord on israels behalf and the lord",
       "as a whole burnt offering"
      ]
     },
-    "maxSeqSimToOriginal": 0.22,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    }
   ],
@@ -218,21 +202,7 @@
   ]
  },
  "8": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "God sometimes lets people have what they stubbornly insist on, but not before warning them plainly. Israel heard the full cost of a king and still pressed ahead.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "lets people have what they"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Conformity"
   ],
@@ -268,14 +238,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Samuel gathers the tribes at Mizpah, rebukes them for rejecting the God who saved them, and draws lots that land on Saul, who is found hiding among the baggage and then acclaimed as king.",
+    "text": "At Mizpah, Samuel rebukes Israel for rejecting God and then casts lots; Saul is chosen but found hiding among the baggage, and he is publicly hailed as king.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "found hiding among the baggage and"
+      "but found hiding among the baggage and"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],
@@ -323,24 +293,7 @@
   ]
  },
  "13": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Samuel calls Saul's decision to offer the burnt offering at Gilgal foolish, since it broke the LORD's command and cost Saul a lasting kingdom.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to offer the burnt offering"
-     ],
-     "OriginalGuide": [
-      "cost saul a lasting"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.23,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Impatience"
   ],
@@ -359,8 +312,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "his armor bearer climb up",
-      "jonathan and his armor bearer"
+      "jonathan and his armor bearer",
+      "his armor bearer climb up"
      ],
      "OriginalGuide": [
       "jonathan and his armor bearer"
@@ -395,11 +348,11 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Saul admits he broke the LORD's command because he was afraid of the people, yet even then he begs Samuel to honor him in front of Israel's elders.",
+    "text": "Saul admits he broke the LORD's command because he was afraid of the people and gave in to them, yet still begs Samuel to honor him before the elders.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "was afraid of the people"
+      "was afraid of the people and"
      ]
     },
     "maxSeqSimToOriginal": 0.23,
@@ -446,19 +399,24 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "David reasons that the LORD who pulled him from the paw of the lion and the bear will also rescue him from this Philistine, and he walks out in that name.",
-    "risk": "elevated",
+    "text": "David reasons that the LORD who rescued him from the lion and the bear will also rescue him from Goliath, whom he faces in the name of the LORD of hosts rather than with a sword.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "from the paw of the lion and the",
+      "in the name of the lord",
       "the lion and the bear"
      ],
+     "EverydayScripture": [
+      "in the name of the lord"
+     ],
      "OriginalGuide": [
-      "the lion and the bear"
+      "him from the lion and the bear"
      ]
     },
-    "maxSeqSimToOriginal": 0.63,
-    "kjvQuote": []
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": [
+     "in the name of the lord of hosts"
+    ]
    },
    {
     "field": "themes.summary",
@@ -549,19 +507,6 @@
     },
     "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Hearing of the massacre from Abiathar, David admits that he knew Doeg would report him and that he brought death on the priest's family, then promises Abiathar safety with him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "doeg would report him and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -623,25 +568,6 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "Standing over the sleeping Saul, David tells Abishai that no one could strike the LORD's anointed and stay guiltless, so they take only the spear and water jug.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the spear and water jug"
-     ],
-     "EverydayScripture": [
-      "spear and water jug"
-     ],
-     "OriginalGuide": [
-      "spear and water jug"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 1,
     "text": "David says the LORD himself will strike Saul, or he will die naturally, or he will fall in battle.",
     "risk": "needs_review",
@@ -690,19 +616,6 @@
     },
     "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Privately convinced that Saul will eventually kill him, David decides his best option is to slip away to Philistine land, and once Saul hears he is in Gath the hunt stops.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "saul will eventually kill him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -718,31 +631,23 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 1,
-    "text": "Saul tells his servants to find a woman who consults spirits so he can go and ask her for guidance.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.59,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
-    "text": "Samuel tells Saul the LORD has done this because Saul did not obey him or carry out his fierce anger against Amalek.",
-    "risk": "needs_review",
+    "text": "Samuel tells Saul the kingdom has gone to David because Saul failed to obey the LORD and did not carry out his judgment on Amalek.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "or carry out his fierce"
+      "obey the lord and"
      ],
      "OriginalGuide": [
-      "carry out his fierce"
+      "the lord and did not carry out his"
      ]
     },
-    "maxSeqSimToOriginal": 0.58,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
+   "Desperation",
    "Consequences"
   ],
   "sources": [
@@ -764,22 +669,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The Philistine commanders tell Achish to send David back so he will not turn against them in battle to regain his master's favor.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "regain his masters favor"
-     ],
-     "OriginalGuide": [
-      "turn against them in battle to regain his masters favor"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.77,
     "kjvQuote": []
    }
   ],
@@ -811,22 +700,6 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "Deeply distressed while his grieving men talk of stoning him, David finds strength in the LORD his God.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "strength in the lord his god"
-     ],
-     "OriginalGuide": [
-      "strength in the lord his god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 1,
     "text": "David recovers everything the Amalekites had taken, both small and great, including sons, daughters and goods, with nothing missing.",
     "risk": "needs_review",
@@ -841,14 +714,18 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "David rules that the man who stays with the supplies will receive the same share as the one who goes into battle.",
-    "risk": "elevated",
+    "text": "David rules that the men who stayed with the supplies get the same share as those who fought, because the plunder is something the LORD gave.",
+    "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "who stayed with the supplies"
+     ],
      "OriginalGuide": [
-      "the same share as the one who"
+      "get the same share as",
+      "who stayed with the supplies"
      ]
     },
-    "maxSeqSimToOriginal": 0.71,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    }
   ],
@@ -864,41 +741,44 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Saul, his three sons, his armor-bearer, and all his men die together on the same day.",
+    "text": "On a single day at Gilboa, Saul, his three sons, his armor-bearer and his men all die together.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "his armor bearer and all his men"
+      "his armor bearer and"
      ],
      "OriginalGuide": [
-      "saul his three sons his armor bearer and all his men",
-      "together on the same day"
+      "saul his three sons his armor bearer and"
      ]
     },
-    "maxSeqSimToOriginal": 0.94,
+    "maxSeqSimToOriginal": 0.61,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The valiant men of Jabesh travel all night to take the bodies of Saul and his sons down from Beth-shan's wall.",
+    "text": "The fighting men of Jabesh-gilead march through the night to take the bodies of Saul and his sons down from the wall of Beth-shan and bring them home.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "the bodies of saul and his sons"
+      "the bodies of saul and his sons",
+      "from the wall of beth shan and"
      ],
      "OriginalGuide": [
+      "to take the bodies of saul and his sons down from the",
       "night to take the bodies of saul and his sons down from",
-      "all night to take the bodies of saul and his sons down",
-      "the valiant men of jabesh"
+      "men of jabesh gilead march"
      ]
     },
-    "maxSeqSimToOriginal": 0.8,
-    "kjvQuote": []
+    "maxSeqSimToOriginal": 0.72,
+    "kjvQuote": [
+     "from the wall of beth shan and"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Defeat"
+   "Defeat",
+   "Loyalty"
   ],
   "sources": [
    "NIV PDF (book text)",

@@ -1,39 +1,4 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 6, 16",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "13, 14-15",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "After King Ahaziah of Israel is injured in a fall, he sends messengers to ask Baal-zebub, the god of the Philistine city Ekron, whether he will recover.",
-    "The angel of the LORD sends Elijah to intercept the messengers with a pointed question about why the king ignores Israel's God, and a verdict that Ahaziah will die.",
-    "Two companies of fifty soldiers who order Elijah down are destroyed by fire, but the humble third captain is spared, and Elijah delivers the sentence in person before Ahaziah dies."
-   ],
-   "keyTakeaways": [
-    "When life turns frightening, where we go for answers reveals who we actually trust. Ahaziah's crisis exposed that Israel's God was not his first thought.",
-    "God's word cannot be bullied into silence. The king tried to summon and control the prophet with soldiers, but the message stayed exactly the same.",
-    "Humility changes the outcome. The third captain did not issue orders but pleaded for mercy, and his life and his men's lives were spared.",
-    "God reassured Elijah not to be afraid before sending him into the king's presence, showing that courage for hard assignments comes from God's direction and care."
-   ],
-   "themes": [
-    {
-     "title": "Prophetic Authority",
-     "summary": "Ahaziah dies just as the LORD's word through Elijah had said, and Jehoram takes the throne because Ahaziah had no son."
-    }
-   ]
-  }
- },
  "2": {
   "replace": [
    {
@@ -45,12 +10,6 @@
     "field": "themes",
     "index": 0,
     "refs": "2, 4, 6",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "14, 13, 15",
     "summary": "sentence"
    }
   ],
@@ -68,152 +27,12 @@
    ],
    "themes": [
     {
+     "title": "Passing Leadership",
+     "summary": "When Elisha strikes the Jordan with Elijah's fallen mantle and asks for Elijah's God, the river parts, showing the same LORD now works through him."
+    },
+    {
      "title": "Restoration",
      "summary": "Elisha throws salt into Jericho's spring and announces that the LORD has healed the waters so they bring no more death or barrenness."
-    }
-   ]
-  }
- },
- "3": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "9-19"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "11, 12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jehoram son of Ahab becomes king of Israel; he removes his father's Baal pillar but still clings to the sins of Jeroboam, and Moab rebels against him.",
-    "Water fills the valley, the Moabites mistake its red glow for blood and are routed, and the war ends grimly when Moab's king sacrifices his son on the wall."
-   ],
-   "keyTakeaways": [
-    "Partial reform is not the same as wholehearted return. Jehoram removed one idol yet kept the false worship that had led Israel astray for generations.",
-    "Plans made without seeking God can lead into a dry wilderness. The kings marched first and only asked for the LORD's word when they were desperate.",
-    "One faithful person can bring blessing to others. Elisha said he helped only out of regard for Jehoshaphat, Judah's king.",
-    "What feels impossible to us can be a small thing to God. He supplied water with no wind or rain and called it a light matter.",
-    "Misreading circumstances can be disastrous. Moab saw red water, assumed its enemies were dead, and rushed in to collect plunder."
-   ],
-   "themes": [
-    {
-     "title": "Half-Hearted Reform",
-     "summary": "Jehoram does evil but not as much as his parents, removing Baal's image while still holding to Jeroboam's sins."
-    },
-    {
-     "title": "God's Provision",
-     "summary": "Elisha says the valley will fill with water for the armies and animals even though no wind or rain will be seen."
-    }
-   ]
-  }
- },
- "5": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "14, 10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Naaman, a powerful Syrian commander with leprosy, hears about Israel's prophet from a captive Israelite girl, and his king sends him to Israel's king for healing.",
-    "Insulted by Elisha's simple instruction to wash seven times in the Jordan, Naaman nearly leaves, but his servants persuade him, he is healed, and he confesses Israel's God alone.",
-    "Elisha's servant Gehazi secretly chases Naaman for silver and clothing, lies to his master, and is struck with Naaman's leprosy."
-   ],
-   "keyTakeaways": [
-    "God can use the least powerful person in the room. A captive servant girl's quiet word of hope set in motion a foreign general's healing.",
-    "Pride can be the biggest obstacle to receiving help. Naaman expected a dramatic ceremony and almost walked away from a simple act of trust.",
-    "God's grace reaches beyond national and ethnic lines. A commander from an enemy nation came to know that Israel's God is the only true God.",
-    "Refusing payment kept the gift clearly God's. Elisha would not let healing look like something purchased from a prophet.",
-    "Greed often brings lying along with it, and hidden sin is not hidden from God. Gehazi's grab for gain cost him far more than he took."
-   ],
-   "themes": [
-    {
-     "title": "Pride",
-     "summary": null
-    },
-    {
-     "title": "Greed",
-     "summary": "Elisha asks Gehazi whether this is a time to take money, clothes, vineyards, flocks and servants, then pronounces Naaman's leprosy on him."
-    }
-   ]
-  }
- },
- "6": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "17, 15-16",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "22, 21-23",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "While the prophets cut timber for a larger dwelling, a borrowed axe head sinks in the Jordan and Elisha makes the iron float so it can be recovered.",
-    "Elisha repeatedly warns Israel's king of Syrian ambushes; when Syria surrounds him at Dothan, God reveals fiery forces, blinds the soldiers, and Elisha has them fed and sent home.",
-    "Later, King Ben-hadad besieges Samaria, famine drives mothers to eat a child, and Israel's despairing king blames Elisha and swears to kill him."
-   ],
-   "keyTakeaways": [
-    "No problem is too small for God's care. A borrowed tool mattered to a worried man, and God met him in that ordinary moment.",
-    "Fear often comes from seeing only part of reality. The servant saw an army, but God opened his eyes to see that God's protection was greater.",
-    "Showing kindness to enemies can end a cycle of violence. Feeding the captured soldiers instead of killing them stopped the raids into Israel.",
-    "Sin and siege can push people into horrors that reveal how broken a society has become. The chapter does not hide the depth of Samaria's suffering.",
-    "Leaders can wear signs of sorrow and still refuse to look at the real problem. Israel's king wore sackcloth but aimed his anger at God's prophet."
-   ],
-   "themes": [
-    {
-     "title": "Despair",
-     "summary": "The king's messenger concludes that the disaster comes from the LORD and asks why they should keep waiting for him."
-    }
-   ]
-  }
- },
- "7": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 19-20",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "9, 10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "In starving Samaria, Elisha announces that by the next day food will be cheap at the city gate, and the royal officer who scoffs is told he will see it but not eat it.",
-    "Four men with leprosy, facing death either way, walk to the Syrian camp and find it abandoned, because the Lord made the Syrians hear a vast army and flee.",
-    "The lepers report the news, the cautious king confirms it, the people plunder the camp, prices drop as promised, and the doubting officer is trampled in the gate."
-   ],
-   "keyTakeaways": [
-    "God's rescue can come overnight and from directions nobody expects. Samaria's situation looked hopeless right up until the moment it changed.",
-    "Cynicism toward God's promises can shut a person out of the very good they mocked. The officer witnessed the relief but never tasted it.",
-    "God often works through the overlooked. Men pushed outside the city gate because of their disease were the first to discover and share the good news.",
-    "Good news is not meant to be hoarded. The lepers recognized it was wrong to keep the day of relief to themselves while others starved.",
-    "Fear and suspicion can delay people from receiving what God has given. The king assumed a trap until scouts proved the way was clear."
-   ],
-   "themes": [
-    {
-     "title": "Divine Deliverance",
-     "summary": "The Lord makes the Syrian army hear chariots and horses, so they abandon their tents and animals and flee for their lives."
     }
    ]
   }
@@ -285,65 +104,20 @@
    ]
   }
  },
- "12": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "15, 11",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Joash reigns forty years in Jerusalem and does what is right while the priest Jehoiada teaches him, though the local high places remain in use.",
-    "When the priests fail for years to repair the temple, Joash and Jehoiada set up a collection chest, and the funds go directly to honest workers who restore the building.",
-    "Facing a threat from Hazael of Syria, Joash pays him off with temple and palace treasures, and later Joash is murdered by his own officials."
-   ],
-   "keyTakeaways": [
-    "Good mentors make a lasting difference. Joash did right during the years he had Jehoiada's guidance, a reminder of how much godly teaching matters.",
-    "Good intentions are not enough without follow-through. Years passed with money collected but no repairs, until a clearer system was put in place.",
-    "Trustworthy people are a gift to any community. The workers handled funds so faithfully that no one needed to audit them.",
-    "Buying short-term safety can cost what is most sacred. Joash handed over dedicated treasures to make a foreign threat go away."
-   ],
-   "themes": [
-    {
-     "title": "Faithful Stewardship",
-     "summary": "Jehoiada drills a hole in a chest lid and places it beside the altar so the money for repairs is collected openly."
-    }
-   ]
-  }
- },
  "13": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "20-25"
-   },
    {
     "field": "themes",
     "index": 1,
     "refs": "19, 18",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "23, 25",
     "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
     "Jehoahaz of Israel continues Jeroboam's sins and suffers under Syria, yet when he pleads with the LORD, God sees the oppression and sends relief.",
-    "Jehoash becomes king, and the dying Elisha has him shoot an arrow and strike the ground, then rebukes him for stopping at three strikes, limiting his victories over Syria."
+    "Jehoash becomes king, and the dying Elisha has him shoot an arrow and strike the ground, then rebukes him for stopping at three strikes, limiting his victories over Syria.",
+    "After Elisha is buried, a corpse thrown into his tomb comes back to life, and the LORD, remembering his covenant with Abraham, Isaac and Jacob, lets Jehoash win back Israel's towns in three battles."
    ],
    "keyTakeaways": [
     "God listens even to flawed people who cry out to him. Jehoahaz did evil, yet the LORD heard his plea because he saw Israel's suffering.",
@@ -356,41 +130,10 @@
     {
      "title": "Answered Prayer",
      "summary": "Jehoahaz pleads with the LORD, and the LORD listens because he sees how harshly Syria is oppressing Israel."
-    }
-   ]
-  }
- },
- "14": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-7"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Proud after victory, Amaziah challenges Jehoash of Israel, ignores his warning parable, and is captured while Jerusalem's wall is broken and its treasures taken.",
-    "Jeroboam II rules Israel forty-one years in evil, yet the LORD, seeing Israel's bitter suffering, uses him to restore its borders as Jonah had prophesied."
-   ],
-   "keyTakeaways": [
-    "Justice should fall on the guilty, not on their families. Amaziah's restraint toward the assassins' children followed God's law about personal responsibility.",
-    "Success can make us reckless. A victory over Edom inflated Amaziah's confidence until he picked a fight he could not win.",
-    "Refusing good advice out of pride can harm many others. Judah's people, treasures and city wall paid for their king's stubbornness.",
-    "God's compassion can move even when leaders are unfaithful. He helped Israel because he saw they had no one else to help them."
-   ],
-   "themes": [
-    {
-     "title": "Personal Responsibility",
-     "summary": "Amaziah spares the assassins' children, following Moses' law that parents and children are not executed for each other's sins."
     },
     {
-     "title": "God's Compassion",
-     "summary": "The LORD sees that Israel's suffering is very bitter, with no helper left, and saves them through Jeroboam son of Joash."
-    },
-    {
-     "title": "Pride",
-     "summary": null
+     "title": "Covenant Mercy",
+     "summary": "The LORD holds back from destroying Israel because of his covenant with Abraham, Isaac and Jacob, and Joash regains the lost cities."
     }
    ]
   }
@@ -401,12 +144,6 @@
     "field": "themes",
     "index": 1,
     "refs": "7, 8-9",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "14, 15",
     "summary": "sentence"
    }
   ],
@@ -426,94 +163,16 @@
     {
      "title": "Compromise",
      "summary": null
-    }
-   ]
-  }
- },
- "17": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "7, 36"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "13, 14, 23",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "6, 18, 23",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "33, 29-32, 41",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Hoshea, Israel's last king, betrays Assyria by seeking help from Egypt; Assyria imprisons him, besieges Samaria three years, and deports the Israelites.",
-    "The writer explains that Israel fell because it worshiped other gods, ignored repeated warnings from the prophets, rejected the covenant, and followed Jeroboam's sins.",
-    "Assyria resettles Samaria with foreign peoples who, after lions attack, learn about the LORD yet keep worshiping their own gods alongside him."
-   ],
-   "keyTakeaways": [
-    "God is patient and warns before he judges. He sent prophet after prophet urging Israel to turn back long before the exile came.",
-    "We tend to become like what we worship. Israel chased empty idols and became empty themselves.",
-    "Sin that is done in secret still counts. Israel quietly did what was wrong before the LORD until it spread to every town.",
-    "Mixing loyalty to God with other gods is not true worship. The new settlers honored the LORD in name while still serving their own idols."
-   ],
-   "themes": []
-  }
- },
- "18": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 6-7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "4",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Hezekiah becomes king of Judah, trusts the LORD like no other king, destroys the high places and even the bronze serpent from Moses' time, and rebels against Assyria.",
-    "The text recalls Samaria's fall to Assyria for breaking the covenant, then tells how Sennacherib captures Judah's fortified towns and Hezekiah pays heavy tribute.",
-    "Assyrian officials surround Jerusalem, and the Rab-shakeh loudly mocks Hezekiah's trust in the LORD, urging the people on the wall to surrender."
-   ],
-   "keyTakeaways": [
-    "Even good things can become idols. Hezekiah destroyed the bronze serpent because people had begun burning incense to it.",
-    "Trust shows itself in steady obedience. Hezekiah held tightly to the LORD and kept his commands, and God was with him.",
-    "Faithful people can still face frightening setbacks. Hezekiah's good reign did not prevent Assyria from overrunning Judah's cities.",
-    "The enemy's strategy often targets our confidence in God. The Assyrian speech aimed to convince the people that trusting the LORD was foolish.",
-    "Sometimes the wisest response to taunting is silence. The people obeyed the king's command and answered the Rab-shakeh nothing."
-   ],
-   "themes": [
+    },
     {
-     "title": "Intimidation",
-     "summary": "The Rab-shakeh asks where the gods of Hamath, Arpad and Sepharvaim were, and whether they saved Samaria from Assyria."
+     "title": "Corrupted Worship",
+     "summary": "Ahaz pushes the LORD's bronze altar off to the north side and orders Urijah to offer the daily sacrifices on his new Damascus-style altar."
     }
    ]
   }
  },
  "19": {
   "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "22-23, 28"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -530,6 +189,7 @@
    "keyTakeaways": [
     "When threats overwhelm us, we can bring them directly to God. Hezekiah literally laid the enemy's letter open before the LORD and prayed.",
     "Prayer can aim beyond personal relief. Hezekiah asked for rescue so that every kingdom would recognize the LORD as the only true God.",
+    "Mocking God is never a small thing. Sennacherib thought he was only insulting a rival nation, but the LORD treated his boasting as an attack on himself and answered it.",
     "Proud powers that seem unstoppable are still under God's control. He says he planned long ago what Assyria thought it achieved on its own.",
     "God can bring new growth after devastation. He promised that a surviving remnant of Judah would again put down roots and bear fruit."
    ],
@@ -547,12 +207,6 @@
  },
  "21": {
   "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7, 4-5",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -575,6 +229,10 @@
    ],
    "themes": [
     {
+     "title": "Desecration",
+     "summary": "Manasseh sets up a carved Asherah image and pagan altars inside the very temple the LORD had chosen as the place for his name."
+    },
+    {
      "title": "Divine Judgment",
      "summary": "The LORD says he will wipe Jerusalem like a dish, turning it upside down, measuring it with the line used on Samaria."
     }
@@ -587,12 +245,6 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "8-13"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "8, 10-11",
-    "summary": "sentence"
    },
    {
     "field": "themes",
@@ -614,6 +266,10 @@
    ],
    "themes": [
     {
+     "title": "Recovered Scripture",
+     "summary": "The book of the law that Hilkiah uncovers in the temple is read aloud to Josiah, and its contents shake the king to the core."
+    },
+    {
      "title": "Repentance",
      "summary": "On hearing the words of the law book, King Josiah tears his clothes in grief."
     }
@@ -623,96 +279,41 @@
  "23": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "26-37"
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
     "refs": "2-3"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "21-23"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 2",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "25, 24",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "26, 27",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
     "Josiah gathers all Judah at the temple, reads the covenant book aloud, and leads the king and people to commit to follow the LORD wholeheartedly.",
-    "Josiah carries out a sweeping reform, destroying idols, shrines and altars in Judah and Bethel, fulfilling an old prophecy, and holds an unmatched Passover."
+    "Josiah carries out a sweeping reform, destroying idols, shrines and altars in Judah and Bethel, fulfilling an old prophecy, and holds an unmatched Passover.",
+    "Despite Josiah's reforms the LORD holds to his decision against Judah for Manasseh's sins; Josiah dies at Megiddo confronting Pharaoh Necho, who then controls Judah's next kings and taxes the land."
    ],
    "keyTakeaways": [
     "Real change requires removing what competes with God, not just adding good things. Josiah tore down practices that had lingered for centuries.",
     "God remembers his word across centuries. The destruction of Bethel's altar matched what a man of God from Judah had announced long before.",
+    "Celebration and obedience belong together. The renewed covenant led straight into a Passover kept according to the book, a joyful remembering unlike anything in generations.",
     "Even sincere reform by one leader may not reverse the long-term consequences of a nation's sin. Josiah's faithfulness was real, yet judgment still came."
    ],
-   "themes": []
-  }
- },
- "24": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 2, 20",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "4",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "14, 15-16",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jehoiakim submits to Nebuchadnezzar and then rebels, and the LORD sends raiding bands against Judah in judgment for Manasseh's sins and innocent bloodshed.",
-    "Jehoiachin reigns only three months before Babylon besieges Jerusalem, takes the king, the temple treasures, and thousands of leaders, soldiers and craftsmen into exile.",
-    "Nebuchadnezzar installs Zedekiah as king, but he too does evil and rebels against Babylon as the LORD's anger moves toward casting Judah out."
-   ],
-   "keyTakeaways": [
-    "History is not outside God's control. The text presents Babylon's attacks as happening at the LORD's command, in line with what the prophets had warned.",
-    "The shedding of innocent blood is something God takes with utmost seriousness. Manasseh's violence is singled out as a reason for Judah's fall.",
-    "Sin's consequences can reach a whole community, stripping away its leaders, skilled workers and treasures until only the poorest remain.",
-    "Repeating the same mistakes leads to the same ruin. Each new king did evil just as the one before him had done."
-   ],
-   "themes": []
+   "themes": [
+    {
+     "title": "Covenant Renewal",
+     "summary": "Standing beside a temple pillar, Josiah pledges to follow the LORD's commands with all his heart and soul, and the whole people join the pledge."
+    },
+    {
+     "title": "Devotion",
+     "summary": "The writer ranks Josiah as unmatched among Judah's kings for turning to the LORD with his entire heart, soul and strength in line with Moses' law."
+    },
+    {
+     "title": "Unrelenting Wrath",
+     "summary": "Even after Josiah's reforms, the LORD's anger over Manasseh's provocations stands, and he resolves to reject Jerusalem and its temple as he did Israel."
+    }
+   ]
   }
  },
  "25": {
   "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "9, 10",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -733,6 +334,10 @@
     "Even at the darkest point, the story ends with a small act of kindness to David's descendant, leaving a quiet thread of hope."
    ],
    "themes": [
+    {
+     "title": "Destruction",
+     "summary": "Nebuzar-adan sets fire to the LORD's house, the royal palace and Jerusalem's great homes, while the Babylonian army levels the city walls."
+    },
     {
      "title": "Loss",
      "summary": "Zedekiah's sons are killed in front of him, then his eyes are put out and he is taken in bronze chains to Babylon."

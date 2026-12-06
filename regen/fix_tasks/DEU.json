@@ -1,77 +1,4 @@
 {
- "2": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "After long years circling Mount Seir, Israel is told to move north but not to fight Edom, Moab or Ammon, because God had already given those relatives their own lands.",
-    "The thirty-eight years between Kadesh-barnea and the brook Zered end with the death of the entire generation of fighting men, just as God had sworn.",
-    "When Sihon king of Heshbon refuses Israel's peaceful request to pass through, God hands him and his land over to Israel in battle at Jahaz."
-   ],
-   "keyTakeaways": [
-    "God sets boundaries for other nations too. He gave Esau, Moab and Ammon their lands, showing that his rule and generosity reach beyond Israel alone.",
-    "Through forty hard years in the wilderness Israel lacked nothing. God's attention to their daily journey shows he notices the long, ordinary stretches of life, not just the dramatic moments.",
-    "God's word of judgment at Kadesh came true over decades. Delay does not mean he has forgotten what he said, whether in warning or in promise.",
-    "Israel offered peace and fair payment before any fighting, but Sihon chose war. The text presents his defeat as God's doing, not Israel's own strength."
-   ],
-   "themes": [
-    {
-     "title": "Divine Boundaries",
-     "summary": "Israel had to leave Moab alone because the Lord himself had assigned Ar to Lot's descendants, so other peoples' borders also rested on God's gift."
-    },
-    {
-     "title": "Judgment Fulfilled",
-     "summary": "Thirty-eight years passed from Kadesh-barnea to the brook Zered, until every fighting man of that generation had died as God had sworn."
-    }
-   ]
-  }
- },
- "6": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "10-19"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "7"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Moses declares that the Lord is one and calls Israel to love him with everything they are, keeping his words on their hearts and teaching them constantly at home.",
-    "When children ask what the laws mean, parents are to tell the story of slavery in Egypt and God's rescue, explaining that the commands were given for Israel's good."
-   ],
-   "keyTakeaways": [
-    "Loving God is meant to involve the whole person, heart, soul and strength, not just religious duties or feelings alone.",
-    "Comfort can be more dangerous to faith than hardship. When life is full and easy, it becomes easy to forget the one who gave it all.",
-    "Children's questions are an opening, not an annoyance. The best answer to 'why do we do this?' is the story of what God has done.",
-    "God's commands were given for his people's good and to keep them alive. Obedience is presented as life-giving rather than restrictive."
-   ],
-   "themes": [
-    {
-     "title": "Wholehearted Love",
-     "summary": "Because the Lord alone is Israel's God, the love he deserves cannot be partial; it involves the heart, the soul and all of a person's strength."
-    },
-    {
-     "title": "Forgetfulness",
-     "summary": "Moses foresees that full stomachs in houses Israel never built could make them forget the Lord who freed them from slavery in Egypt."
-    },
-    {
-     "title": "Passing On Faith",
-     "summary": null
-    }
-   ]
-  }
- },
  "12": {
   "replace": [
    {
@@ -108,59 +35,12 @@
    ]
   }
  },
- "18": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "15-22"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The Levites receive no land, since the Lord is their inheritance, and are supported by portions of the people's sacrifices and firstfruits.",
-    "Israel must not practice child sacrifice, divination, sorcery or consulting the dead, which are detestable to God and are why he drives out the nations."
-   ],
-   "keyTakeaways": [
-    "Those who give their lives to serving God and his people deserve to be supported by the community they serve.",
-    "Seeking hidden knowledge or control through occult practices was forbidden. God's people were to look to him and his word for guidance.",
-    "God answered Israel's fear at Sinai with kindness, promising a human prophet to carry his words. The New Testament sees this promise reaching its fullest point in Jesus.",
-    "People do not need to be afraid of a prophet who speaks presumptuously. Claims to speak for God should be tested, not simply accepted."
-   ],
-   "themes": [
-    {
-     "title": "God's Provision",
-     "summary": "The Levites have no inheritance among their fellow Israelites, because the Lord himself is their inheritance."
-    },
-    {
-     "title": "Spiritual Purity",
-     "summary": "No one in Israel may sacrifice a child in fire or practice divination, sorcery, spell-casting or consulting the dead."
-    },
-    {
-     "title": "True Prophecy",
-     "summary": "God promises to raise up from among the Israelites a prophet like Moses and put his own words in that prophet's mouth."
-    }
-   ]
-  }
- },
  "20": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 2,
     "refs": "19-20"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 3-4",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "19, 20",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -176,147 +56,16 @@
    ],
    "themes": [
     {
+     "title": "Courage",
+     "summary": "Facing horses, chariots and larger armies, Israel was to remember that the God who brought them out of Egypt was the one marching into battle on their side."
+    },
+    {
      "title": "Compassion",
      "summary": "A man who has planted a vineyard but not yet eaten its fruit should go home rather than die in battle and let another enjoy it."
-    }
-   ]
-  }
- },
- "21": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "6-7, 8",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "17, 15-16",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "When an unsolved murder is found in a field, the elders of the nearest town must perform a ritual with a heifer and declare their innocence, asking God to forgive the land.",
-    "Laws restrict how a man treats a captive woman he marries, protect the firstborn son of an unloved wife, and address a persistently rebellious son.",
-    "The body of an executed criminal hung on a tree must be buried the same day, because one who is hanged is under God's curse."
-   ],
-   "keyTakeaways": [
-    "A community bears some responsibility for violence in its midst, even when the killer is unknown. Innocent blood could not simply be ignored.",
-    "Within a harsh ancient practice, the law set limits: a captive woman was given time to grieve and could not be sold or treated as property afterward.",
-    "A father's personal feelings could not override his son's rights. Favoritism in a family was not allowed to rob the firstborn of his inheritance.",
-    "Parents did not hold the power of life and death on their own; even a rebellious son's case had to go before the town elders.",
-    "Paul later points to the curse on one hanged on a tree to explain how Christ took a curse on our behalf, giving this law a deeper echo."
-   ],
-   "themes": [
-    {
-     "title": "Curse",
-     "summary": "A body hanged on a tree must not stay there overnight, since one who is hanged is cursed by God and would defile the land."
-    }
-   ]
-  }
- },
- "22": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2-4",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Israelites must return lost animals and property to their neighbors, help lift fallen animals, spare a mother bird, and build a railing around a flat roof.",
-    "Several laws keep distinct categories apart, forbidding cross-dressing, mixed seed in vineyards, mixed plowing teams and mixed fabrics, and requiring tassels on clothing.",
-    "Laws on marriage and sexual sin cover false accusations against a bride, adultery, intercourse with an engaged woman, rape, and seduction of an unengaged woman."
-   ],
-   "keyTakeaways": [
-    "Loving a neighbor includes small, practical acts, like returning what they have lost. Looking the other way is not an option.",
-    "Safety is a form of love. Building a railing on a roof showed responsibility for the lives of guests and neighbors.",
-    "Even a mother bird was to be treated with restraint, suggesting that God cares how we use creation, not only whether we use it.",
-    "A husband who slandered his wife was punished and lost the right to divorce her, showing that God takes damage to a person's reputation seriously.",
-    "When a woman was assaulted in a field where no one could hear her cry, she was to be treated as fully innocent, like a murder victim."
-   ],
-   "themes": [
-    {
-     "title": "Protection of Victims",
-     "summary": "A betrothed woman attacked in the open country has done nothing deserving death, because she cried out and no one was there to rescue her."
-    }
-   ]
-  }
- },
- "25": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 2",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Judges must rule rightly, limit a beating to forty strokes so the guilty person is not degraded, and allow a working ox to eat while it threshes.",
-    "If a man dies childless, his brother should marry the widow to carry on his name, and a brother who refuses is publicly shamed before the elders.",
-    "Israel must use honest weights and measures, and must remember how Amalek attacked their weakest stragglers and one day blot out Amalek's memory."
-   ],
-   "keyTakeaways": [
-    "Even punishment had limits. The guilty were still a brother, and the law guarded against humiliating them beyond what was just.",
-    "Letting the ox eat while it works shows fairness toward those who labor. Paul later applies this to supporting those who serve in ministry.",
-    "Family loyalty included caring for a widow and preserving a dead brother's name. Refusing that duty brought public shame.",
-    "Dishonest business is detestable to God. Using one set of weights to buy and another to sell is a form of injustice he sees.",
-    "Attacking the weak and exhausted is singled out as especially wicked. God takes note of those who prey on the vulnerable."
-   ],
-   "themes": [
-    {
-     "title": "Honesty",
-     "summary": "Israel must keep accurate and fair weights and measures, not one large and one small set in the bag or the house."
     },
     {
-     "title": "Protecting the Weak",
-     "summary": "Amalek struck down the worn-out stragglers at the back of Israel's line and had no fear of God."
-    }
-   ]
-  }
- },
- "26": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "18, 17, 19",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Once settled in the land, each Israelite is to bring a basket of firstfruits to the priest and recite the story of their wandering ancestor, slavery in Egypt, and God's rescue.",
-    "After giving the third-year tithe to the Levite, foreigner, orphan and widow, the worshiper declares he has obeyed and asks God to bless Israel and the land.",
-    "Moses seals the moment: Israel has declared the Lord to be their God, and the Lord has declared Israel to be his treasured, holy people."
-   ],
-   "keyTakeaways": [
-    "Gratitude is strengthened by telling the story. Each offering came with a spoken account of where the family had come from and what God had done.",
-    "God heard his people's cry and saw their suffering before he acted. Their history taught them that he notices oppression.",
-    "Worship and care for the needy belonged together. The same ritual that thanked God also confirmed that the poor had been fed.",
-    "The covenant is a two-way commitment. Israel chose the Lord as their God, and God claimed Israel as his own people."
-   ],
-   "themes": [
-    {
-     "title": "Thanksgiving",
-     "summary": "The worshiper sets the firstfruits before God, acknowledging that the Lord himself gave the land that produced them."
-    },
-    {
-     "title": "Deliverance",
-     "summary": "When Israel cried out under hard slavery in Egypt, the Lord heard them and saw their misery, toil and oppression."
+     "title": "Restraint in War",
+     "summary": "Even during a siege, Israel could not take an axe to fruit-bearing trees, since those trees fed people; only trees without food could be used for siege works."
     }
    ]
   }
@@ -355,133 +104,12 @@
    ]
   }
  },
- "28": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "47-48"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "If Israel faithfully obeys, God promises blessing in city and field, family, herds and harvests, victory over enemies, and a place of honor among the nations.",
-    "If Israel disobeys, matching curses will follow: disease, drought, defeat, losing homes and families to others, and eventually exile to a foreign nation.",
-    "Moses describes a ruthless foreign invader, a siege so desperate that parents eat their children, and scattering among the nations where Israel would find no rest."
-   ],
-   "keyTakeaways": [
-    "These promises and warnings belong to God's covenant with Israel in the land. They show his seriousness about faithfulness, not a formula for personal wealth.",
-    "The curses largely reverse the blessings, showing that turning from God undoes the very good he intended to give.",
-    "The picture of fear by day and night, longing for morning and then for evening, captures how life without God's protection becomes restless and anxious.",
-    "The horror of these warnings reveals how much is at stake when a people abandon God. Scripture does not soften the cost of covenant unfaithfulness."
-   ],
-   "themes": [
-    {
-     "title": "Blessing",
-     "summary": "If Israel obeys, the Lord will make them the head and not the tail, always on top and never at the bottom."
-    },
-    {
-     "title": "Consequences",
-     "summary": "If Israel refuses to obey, every one of these curses will chase them down and catch up with them."
-    },
-    {
-     "title": "Joyful Service",
-     "summary": "Because Israel did not serve God gladly and joyfully when they had plenty, they would end up serving enemies in hunger and want."
-    }
-   ]
-  }
- },
- "29": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "10-15"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "In Moab, Moses reminds Israel of the wonders in Egypt and God's care in the wilderness, yet says they still have not been given hearts to truly understand.",
-    "Moses warns that anyone who secretly turns to idols while assuming he is safe will face the covenant curses, and the ruined land will become a lesson to the nations."
-   ],
-   "keyTakeaways": [
-    "Seeing miracles does not automatically produce understanding. People can witness much of God's work and still miss its meaning.",
-    "God's covenant gathered everyone, including the lowest workers and outsiders. No one was too small or too foreign to stand before him.",
-    "Telling yourself you will be fine while stubbornly going your own way is a dangerous kind of self-deception.",
-    "One person's quiet turning away can spread like a bitter, poisonous root through a whole community.",
-    "There are things only God knows, but what he has revealed is enough to live by. Our responsibility is to act on what is clear."
-   ],
-   "themes": [
-    {
-     "title": "Spiritual Blindness",
-     "summary": "Though Israel saw great signs and miracles, Moses says the Lord had not yet given them a heart to understand or eyes to see."
-    },
-    {
-     "title": "Self-Deception",
-     "summary": "Moses warns of the person who hears the covenant curses yet assures himself he will have peace while following his own stubborn heart."
-    },
-    {
-     "title": "Revelation",
-     "summary": "Hidden matters belong to the Lord, but what he has revealed belongs to Israel and their children so they can obey this law."
-    }
-   ]
-  }
- },
- "30": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "11-20"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "11-14"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "6",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "19, 15, 20",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Even after exile, if Israel returns to God with all their heart, he will have compassion, gather them from the farthest places, and bring them back to the land.",
-    "God promises to circumcise the hearts of his people and their children so they can love him fully and live."
-   ],
-   "keyTakeaways": [
-    "Even after the worst consequences, the way back to God remains open. Returning to him wholeheartedly is met with compassion.",
-    "Real change of heart is something God himself promises to do. People are not left to transform themselves alone.",
-    "Choosing God is choosing life itself. Moses presents loving and clinging to the Lord as the source of life, not merely a set of rules."
-   ],
-   "themes": [
-    {
-     "title": "Restoration",
-     "summary": "Even if Israel is driven to the farthest edge of the heavens, the Lord their God will gather them and bring them back from there."
-    }
-   ]
-  }
- },
  "31": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-8"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "6, 7-8",
-    "summary": "sentence"
    },
    {
     "field": "themes",
@@ -504,77 +132,12 @@
    ],
    "themes": [
     {
-     "title": "Succession",
-     "summary": "God charges Joshua son of Nun to be strong and courageous, since he will bring Israel into the land and God will be with him."
-    }
-   ]
-  }
- },
- "32": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 3",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "In his song, Moses praises God as the faithful, just Rock and recalls how he found Israel in the wilderness and cared for them like an eagle over its young.",
-    "Grown fat and comfortable, Israel abandons the God who made them for new gods, so the Lord resolves to hide his face and bring severe judgment on them.",
-    "God declares that he alone kills and makes alive, promises to vindicate his servants and avenge their enemies, and then tells Moses to climb Mount Nebo to view the land and die."
-   ],
-   "keyTakeaways": [
-    "God's character is steady and trustworthy. Calling him the Rock pictures someone whose ways are fair, true and without wrong.",
-    "God's tender care is described in vivid images: guarding Israel like the pupil of his eye and carrying them like an eagle spreading its wings.",
-    "Abundance can lead people to forget the one who gave it. Israel grew fat, kicked and scorned the Rock who saved them.",
-    "Vengeance belongs to God, not to us. He sees wrongs and will deal with them in his time.",
-    "God's words are not empty or trivial. Moses calls them the people's very life, worth setting their whole hearts on."
-   ],
-   "themes": [
-    {
-     "title": "Ingratitude",
-     "summary": "Israel grew fat and rebellious, deserting the God who made them and treating the Rock of their salvation with contempt."
+     "title": "Steadfast Presence",
+     "summary": "Israel's reason to face the nations without fear was not its own strength but the LORD himself going with them, a companion who would not let them down or walk away."
     },
     {
-     "title": "Divine Sovereignty",
-     "summary": "God declares there is no other god beside him; he puts to death and gives life, wounds and heals, and none can escape his hand."
-    }
-   ]
-  }
- },
- "33": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "27, 12",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "29, 26",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Before his death Moses blesses Israel, opening with a picture of God coming from Sinai in splendor and giving his people the law out of love.",
-    "Moses speaks a blessing over each tribe, praying for Judah's help, Levi's faithful teaching, Benjamin's safety, Joseph's rich land, and the strength of the others.",
-    "The blessing ends by celebrating Israel's incomparable God, the eternal refuge with everlasting arms, who saves and shields his people."
-   ],
-   "keyTakeaways": [
-    "The giving of the law is framed as an act of love. God's instruction flows from his care for his people.",
-    "Each tribe received a different blessing, suggesting God sees the particular character and needs of different groups within one people.",
-    "Levi's blessing honors putting loyalty to God's word above even family ties, and links that faithfulness to teaching others.",
-    "Security is pictured not as the absence of danger but as being held by the eternal God, whose arms are always underneath."
-   ],
-   "themes": [
-    {
-     "title": "Tribal Blessing",
-     "summary": null
+     "title": "Succession",
+     "summary": "God charges Joshua son of Nun to be strong and courageous, since he will bring Israel into the land and God will be with him."
     }
    ]
   }
@@ -585,18 +148,6 @@
     "field": "themes",
     "index": 0,
     "refs": "4, 1-3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "10, 11-12",
     "summary": "sentence"
    }
   ],
@@ -612,7 +163,16 @@
     "Faithful leaders prepare others to carry on. Joshua was ready because Moses had invested in him and laid hands on him.",
     "Moses' greatness lay in his closeness to God. The Lord knew him face to face, a relationship that set him apart from every later prophet in Israel."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "Mourning",
+     "summary": "Israel spent thirty days weeping for Moses on the plains of Moab, giving their loss its full season before that period of mourning came to a close."
+    },
+    {
+     "title": "Prophetic Legacy",
+     "summary": "The book closes by noting that Israel never again saw a prophet equal to Moses, who had unmatched closeness with the LORD and carried out the great signs in Egypt."
+    }
+   ]
   }
  }
 }

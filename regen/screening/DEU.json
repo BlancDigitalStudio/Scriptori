@@ -22,24 +22,9 @@
     },
     "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Moses reminds Israel that the Lord had watched over every step of their forty years in the vast wilderness, and their needs were always covered.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "forty years in the vast wilderness"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Provision"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -139,32 +124,6 @@
  },
  "6": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Moses warns that once Israel enjoys cities, houses, wells and vineyards they did not build, they must not forget the Lord, chase other gods, or test him as they did at Massah.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "and vineyards they did not build"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Faith is passed on less through formal lessons than through everyday conversation. Talking about God at home, on the road, at bedtime and in the morning weaves him into ordinary life.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "at home on the road at bedtime and in the morning"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -367,15 +326,14 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "Even everyday meals carried a reminder that life belongs to God. Pouring out the blood before eating taught Israel to treat life as sacred, not as something to consume casually.",
+    "text": "Even an everyday meal carried a reminder that life belongs to God. Draining the blood onto the ground turned something as common as eating meat into a small act of respect toward the Creator.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "that life belongs to god",
-      "pouring out the blood"
+      "that life belongs to god"
      ]
     },
-    "maxSeqSimToOriginal": 0.22,
+    "maxSeqSimToOriginal": 0.2,
     "kjvQuote": []
    },
    {
@@ -522,20 +480,6 @@
  "18": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "God promises to raise up a prophet like Moses whom Israel must heed, and gives a test: a prophet whose words fail to come true has not spoken from God.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "a prophet whose words fail to come true has",
-      "to raise up a prophet like moses"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "God promises to raise up from among the Israelites a prophet like Moses and put his own words in that prophet's mouth.",
@@ -582,41 +526,24 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "During a long siege, Israel must not cut down fruit trees, since they feed people, and may use only non-fruit trees for siege works.",
+    "text": "During a long siege, Israel may cut down trees that bear no food to build siege works, but must leave fruit trees standing because people depend on them.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "may cut down trees that",
+      "to build siege works"
+     ],
      "OriginalGuide": [
-      "during a long siege israel must not",
-      "down fruit trees since"
+      "during a long siege israel"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "When Israel sees horses, chariots and a larger army, they must not be afraid, because the God who led them out of Egypt is with them.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "During a siege Israel must not take an axe to the fruit trees, since they provide food and are not the enemy.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "provide food and are not the enemy"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.74,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Courage"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -627,32 +554,15 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "The elders wash their hands over the heifer and declare that their hands did not shed this blood and their eyes did not see it.",
+    "index": 1,
+    "text": "A man with two wives had to give the double share to his actual firstborn son, even when that son's mother was the wife he did not love.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "wash their hands over the heifer",
-      "hands did not shed this blood"
+      "to his actual firstborn"
      ]
     },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "A man must give the double share to his real firstborn son, even if that son's mother is the wife he does not love.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the wife he does not love"
-     ],
-     "OriginalGuide": [
-      "even if that sons mother is the wife he does not love"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.73,
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    }
   ],
@@ -664,35 +574,7 @@
   ]
  },
  "22": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "If you see a fellow Israelite's ox or sheep wandering off, you must not ignore it but bring it back to him.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "ox or sheep wandering off",
-      "bring it back to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.62,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Anyone building a new house must put a railing around the roof so no one falls and brings blood guilt on the household.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "put a railing around the roof so no one falls and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -736,22 +618,6 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "A guilty man may receive no more than forty lashes, so that he is not degraded in his brother's eyes.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "more than forty lashes"
-     ],
-     "OriginalGuide": [
-      "no more than forty lashes so that"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.7,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
     "text": "Amalek struck down the worn-out stragglers at the back of Israel's line and had no fear of God.",
     "risk": "needs_review",
@@ -789,19 +655,6 @@
     },
     "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "That day the Lord declared Israel to be his own treasured people, as he had promised, called to keep his commands.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to keep his commands"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -818,14 +671,15 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "A curse falls on anyone who secretly strikes down his neighbor, and all the people respond Amen.",
-    "risk": "needs_review",
+    "text": "Several curses target wrongs done out of sight, like attacking a neighbor in secret or hiding a carved idol, reminding Israel that God sees what others cannot.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "curse falls on anyone who"
+      "reminding israel that god sees what others cannot",
+      "several curses target wrongs done"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.71,
     "kjvQuote": []
    }
   ],
@@ -837,21 +691,7 @@
   ]
  },
  "28": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Failing to serve God with joy in times of plenty is named as a root of the coming disaster. Ingratitude in good times is not a small thing.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "in times of plenty is named as a root of"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.68,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Consequences"
   ],
@@ -863,20 +703,6 @@
  },
  "29": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Everyone, from leaders to children, foreigners and water carriers, stands before God to enter the covenant, which also includes future generations not yet present.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "generations not yet present",
-      "everyone from leaders to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 2,
@@ -899,61 +725,7 @@
   ]
  },
  "30": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Moses insists God's command is not out of reach, then sets before Israel a choice between life and death and urges them to choose life by loving and holding to God.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "to choose life by loving and holding to god",
-      "and urges them to choose life"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "God's word is not hidden in heaven or across the sea. It has been brought near, into people's mouths and hearts, so they can live it.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.52,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The Lord promises to circumcise the hearts of Israel and their descendants so they will love him with all their heart and soul and live.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "him with all their heart and soul"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Calling heaven and earth as witnesses, Moses sets life and death before Israel and urges them to choose life for themselves and their children.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "heaven and earth as witnesses"
-     ],
-     "OriginalGuide": [
-      "moses sets life and death before",
-      "and urges them to choose life"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.67,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Restoration"
   ],
@@ -968,22 +740,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "At one hundred twenty, Moses tells Israel he will not cross the Jordan, assures them God will go ahead of them, and publicly charges Joshua to be strong and courageous.",
+    "text": "At 120, Moses tells Israel he will not cross the Jordan, but the LORD will go ahead of them to defeat the nations as he did Sihon and Og, and Joshua will lead them in.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "will not cross the jordan",
-      "be strong and courageous"
-     ],
-     "EverydayScripture": [
-      "be strong and courageous"
+      "will not cross the jordan but"
      ],
      "OriginalGuide": [
-      "he will not cross the jordan",
-      "to be strong and courageous"
+      "he will not cross the jordan"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    },
    {
@@ -1005,30 +772,18 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "Moses tells Israel to be strong and brave, not afraid of the nations, because the Lord goes with them and will never leave or abandon them.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "because the lord goes with",
-      "be strong and brave"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.6,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 1,
-    "text": "Every seventh year at the Feast of Tabernacles, the law is to be read aloud to all Israel, men, women, children and foreigners.",
+    "text": "Every seventh year at the Feast of Tabernacles the law was to be read aloud to the whole gathered nation, women, children and foreigners included, so all could learn to revere the LORD.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "learn to revere the lord"
+     ],
      "OriginalGuide": [
-      "the law is to be read",
-      "men women children and foreigners"
+      "women children and foreigners"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    },
    {
@@ -1052,7 +807,6 @@
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Courage",
    "Succession"
   ],
   "sources": [
@@ -1062,24 +816,7 @@
   ]
  },
  "32": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Moses calls God the Rock whose work is perfect and whose ways are just, a faithful God with no wrong in him.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "ways are just a faithful god"
-     ],
-     "OriginalGuide": [
-      "rock whose work is perfect"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -1088,37 +825,7 @@
   ]
  },
  "33": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The eternal God is Israel's place of safety, and underneath them are his arms that never give way.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "arms that never give way"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Moses calls Israel happy and unmatched, a people saved by the Lord, who is both their shield and their sword.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a people saved by the lord"
-     ],
-     "OriginalGuide": [
-      "a people saved by the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -1131,54 +838,35 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "God tells Moses this is the land he swore to give to the descendants of Abraham, Isaac and Jacob, and lets him see it, though not enter.",
+    "text": "From Pisgah Moses was shown the land from Gilead to Dan and down to Zoar, proof that the oath to Abraham, Isaac and Jacob was about to be fulfilled, though he himself would not enter.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the land he swore to give to"
+      "oath to abraham isaac and jacob",
+      "land from gilead to dan"
+     ],
+     "OriginalGuide": [
+      "oath to abraham isaac and jacob"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The Israelites wept for Moses on the plains of Moab for thirty days until the time of mourning ended.",
-    "risk": "elevated",
+    "text": "Israel spent thirty days weeping for Moses on the plains of Moab, giving their loss its full season before that period of mourning came to a close.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "thirty days until the time of"
-     ],
      "OriginalGuide": [
-      "moses on the plains of moab for thirty days until"
+      "moses on the plains of moab"
      ]
     },
-    "maxSeqSimToOriginal": 0.74,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "No prophet arose in Israel like Moses, whom the Lord knew face to face.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "in israel like moses whom the lord knew face to face"
-     ],
-     "OriginalGuide": [
-      "the lord knew face to face"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.73,
-    "kjvQuote": [
-     "moses whom the lord knew face to face"
-    ]
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Grief"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",

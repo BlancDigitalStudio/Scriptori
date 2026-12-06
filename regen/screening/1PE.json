@@ -40,14 +40,19 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Peter tells readers who are mistreated for doing right not to panic but to stay ready to explain their hope, pointing to Christ, who died for the guilty, was raised, and now reigns over every power, with Noah's rescue and baptism as pictures of that salvation.",
+    "text": "Believers who suffer for doing good need not panic; they should honor Christ as Lord, be ready to explain their hope with gentleness, and remember that Christ suffered once for sins and now reigns at God's right hand.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "at gods right hand"
+     ],
      "OriginalGuide": [
-      "ready to explain their hope"
+      "be ready to explain their hope",
+      "who suffer for doing good",
+      "hope with gentleness and"
      ]
     },
-    "maxSeqSimToOriginal": 0.19,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    }
   ],
@@ -63,18 +68,18 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Peter prepares believers for painful hostility, saying that being insulted for Christ's name is a share in his sufferings and no cause for shame, and urges them to keep doing good while entrusting themselves to their faithful Creator.",
+    "text": "Peter tells believers not to be shocked by painful trials, to count sharing Christ's sufferings as reason for joy, to feel no shame suffering as Christians, and to entrust themselves to their faithful Creator.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "themselves to their faithful creator"
      ],
      "OriginalGuide": [
-      "themselves to their faithful creator",
-      "no cause for shame"
+      "entrust themselves to their faithful creator",
+      "to entrust themselves to"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    }
   ],

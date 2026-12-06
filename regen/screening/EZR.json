@@ -30,17 +30,17 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Priests, Levites, singers, gatekeepers and temple servants are counted, while some families who could not prove their ancestry are kept from priestly service until a priest with Urim and Thummim could decide.",
+    "text": "The list continues with priests, Levites, singers, gatekeepers, temple servants and Solomon's servants' descendants, then notes families and priests who could not prove their ancestry and were kept from priestly duties for now.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "priests levites singers gatekeepers and temple servants"
+      "priests levites singers gatekeepers temple servants"
      ],
      "OriginalGuide": [
-      "who could not prove their ancestry"
+      "priests who could not prove their ancestry"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    },
    {
@@ -75,8 +75,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "offerings despite fear of",
-      "of the surrounding peoples"
+      "of the surrounding peoples",
+      "offerings despite fear of"
      ]
     },
     "maxSeqSimToOriginal": 0.45,
@@ -101,10 +101,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Older priests and leaders who had seen the first temple weep loudly as the new foundation is laid, their cries mixing with shouts of joy.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.55,
+    "text": "Older priests, Levites and family heads who had seen the first temple wail aloud at the new foundation, and their crying merges with the celebration into one noise heard far away.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "levites and family heads who had seen the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
@@ -132,18 +136,14 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "The elders answered honestly, naming themselves as servants of the God of heaven and earth and admitting their ancestors' sin caused the exile.",
+    "text": "The elders call themselves servants of the God of heaven and earth and openly admit that their ancestors' sin led to the temple's ruin; owning past failure gave their testimony honesty and weight.",
     "risk": "elevated",
     "matches": {
      "NIV": [
       "servants of the god of heaven and earth and"
-     ],
-     "OriginalGuide": [
-      "the elders answered honestly",
-      "admitting their ancestors sin"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": [
      "servants of the god of heaven and earth and"
     ]
@@ -160,32 +160,6 @@
  },
  "6": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Helped by the prophets, the elders finish the temple in Darius's sixth year, dedicate it with joy and sin offerings for all twelve tribes, and celebrate Passover.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "sin offerings for all twelve tribes"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The temple is finished on the third of Adar in the sixth year of Darius, with the elders prospering through the prophets' words.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "adar in the sixth year of"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -219,35 +193,6 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Ezra set his heart to study the LORD's law, live it out and teach its statutes and rulings in Israel.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "set his heart to study the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Ezra arrives in Jerusalem on the first day of the fifth month because the good hand of his God was on him.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "in jerusalem on the first day of the fifth month",
-      "hand of his god was on him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": [
-     "on the first day of the fifth month"
-    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -262,23 +207,10 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "At the Ahava river Ezra announces a fast so the people can humble themselves and ask God for a safe road for families and goods.",
+    "text": "At the Ahava river Ezra calls a fast so the travelers can humble themselves and ask God for a safe road for their families and goods, and God responds to their plea.",
     "risk": "elevated",
     "matches": {},
-    "maxSeqSimToOriginal": 0.65,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Ezra is embarrassed to ask the king for soldiers after declaring that God's hand is on those who seek him for good.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to ask the king for soldiers"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.19,
+    "maxSeqSimToOriginal": 0.61,
     "kjvQuote": []
    }
   ],
@@ -292,20 +224,6 @@
  "9": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Ezra saw that God had punished them less than their sins deserved; remembering undeserved mercy should make people more careful, not more casual, about sin.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "punished them less than their sins deserved",
-      "god had punished them less than"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "The princes tell Ezra that Israel's people, priests and Levites have not kept themselves apart from the surrounding peoples' detestable practices.",
@@ -317,19 +235,9 @@
     },
     "maxSeqSimToOriginal": 0.19,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Ezra tells God he is too ashamed to lift his face, because their sins have piled up over their heads and reached the heavens.",
-    "risk": "elevated",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.61,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Confession",
    "Mercy"
   ],
   "sources": [
@@ -339,24 +247,7 @@
   ]
  },
  "10": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Shechaniah admits Israel has been unfaithful in these marriages yet insists there is still hope for Israel in this matter.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "there is still hope for israel"
-     ],
-     "OriginalGuide": [
-      "still hope for israel"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Accountability"
   ],

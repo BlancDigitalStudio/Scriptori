@@ -8,8 +8,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "in darkness is a lie",
-      "claiming fellowship with him while"
+      "claiming fellowship with him while",
+      "in darkness is a lie"
      ]
     },
     "maxSeqSimToOriginal": 0.49,
@@ -70,15 +70,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "John marvels that the Father's love makes believers his children already, even though their future form is not yet visible, and says that expecting to be like Christ when he appears moves them toward purity now.",
+    "text": "John marvels that the Father's love makes believers his children, explains that the world fails to recognize them, and says that when Christ appears they will be like him, a hope that moves them toward purity.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "like christ when he appears",
       "love makes believers his children"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
@@ -125,14 +124,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "John wants believers to examine every spirit and prophet, and the deciding question is whether they acknowledge that Jesus Christ truly came in human flesh.",
+    "text": "Because many false prophets have gone out, John warns believers not to accept every spirit but to examine whether it confesses Jesus Christ as having come in the flesh.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "whether they acknowledge that jesus christ"
+     "NIV": [
+      "because many false prophets have gone out"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    }
   ],
@@ -168,18 +167,17 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "John describes the testimony God has given about Jesus, who came by water and blood with the Spirit as witness, and explains that this testimony means eternal life is found in the Son, so believers can know they have it.",
+    "text": "John describes God's testimony about Jesus, who came by water and blood, with the Spirit as witness; that testimony is that eternal life is found in the Son, and John writes so believers can be sure they have it.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the testimony god has given about",
       "who came by water and blood"
      ],
      "OriginalGuide": [
       "eternal life is found in"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    },
    {

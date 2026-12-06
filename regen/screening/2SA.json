@@ -44,23 +44,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "At the pool of Gibeon a contest between Abner's and Joab's men turns into a battle; Abner kills Joab's brother Asahel during the pursuit, and the fighting ends only when Abner appeals to Joab.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "at the pool of gibeon"
-     ],
-     "OriginalGuide": [
-      "at the pool of gibeon",
-      "asahel during the pursuit and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "Abner shouts to Joab from the hilltop, asking whether killing must go on endlessly and warning that the end of fighting between kinsmen will be bitter.",
@@ -186,21 +169,7 @@
   ]
  },
  "8": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "King Toi of Hamath sends his son with gifts of silver, gold and bronze to honor David's victory over their common enemy, and David dedicates these and all the captured treasure to the LORD.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "silver gold and bronze to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Justice"
   ],
@@ -225,19 +194,6 @@
     },
     "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "David asks Ziba whether anyone from Saul's family survives to whom he can show God's own kind of kindness, and learns of Jonathan's lame son.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "anyone from sauls family"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -250,34 +206,7 @@
   ]
  },
  "10": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Ammon's princes convince Hanun that David's comforters are really spies, so he shaves off half of each man's beard and cuts their robes off at the hips.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "off half of each mans beard"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Caught between two armies, Joab arranges with his brother Abishai that whichever of them is losing ground will get help from the other.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "abishai that whichever of them"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Suspicion"
   ],
@@ -301,24 +230,21 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "David admits to Nathan that he has sinned against the LORD, and Nathan replies that the LORD has taken away his sin and he will not die.",
+    "text": "As soon as David admits he has sinned against the LORD, Nathan assures him the LORD has taken his sin away and he himself will not die.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the lord has taken away"
+      "sinned against the lord nathan"
      ],
      "OriginalGuide": [
-      "that he has sinned against the lord",
-      "sinned against the lord and nathan"
+      "he has sinned against the lord"
      ]
     },
-    "maxSeqSimToOriginal": 0.58,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Repentance"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -354,33 +280,6 @@
     },
     "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "The woman points out that God looks for ways to bring the banished back to himself, a striking picture of his desire to restore people.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "a striking picture of his"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Absalom lives two full years in Jerusalem without once seeing the king's face.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "seeing the kings face",
-      "years in jerusalem without"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -404,32 +303,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "David sends the ark back and leaves his future to the LORD's pleasure, refusing to use sacred things as a tool for his own security.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "david sends the ark back and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Ittai swears by the LORD that wherever the king goes, whether to death or life, he will be there too.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "that wherever the king"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],
@@ -562,22 +435,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Ahimaaz and Cushi race to bring the news; when Cushi reveals that Absalom is dead, David goes to the room over the gate and weeps, wishing he had died instead of his son.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "had died instead of"
-     ],
-     "OriginalGuide": [
-      "he had died instead of his son"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "Having no son to carry on his name, Absalom built a pillar in the king's valley and named it after himself.",
@@ -600,21 +457,7 @@
   ]
  },
  "19": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Aged Barzillai escorts David across the Jordan but declines to live at court, sending Chimham instead, while Judah and the other tribes quarrel bitterly over who has the greater claim to the king.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "judah and the other tribes quarrel"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -635,48 +478,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "A wise woman's calm words saved an entire city; peacemaking that speaks up at the right moment can prevent needless destruction.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "a wise womans calm words saved"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Sheba sounds a trumpet and declares that Israel has no share in David, telling everyone to go home to their tents.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "no share in david"
-     ],
-     "OriginalGuide": [
-      "that israel has no share in david"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.62,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The wise woman of Abel tells Joab she is peaceful and faithful and asks why he would destroy a city that is a mother in Israel.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "destroy a city that is a mother in israel"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.18,
     "kjvQuote": []
    }
   ],
@@ -721,16 +522,16 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Rizpah spreads sackcloth on a rock and keeps birds and wild animals away from the bodies from harvest until the rain falls.",
-    "risk": "elevated",
+    "text": "Rizpah spread sackcloth on a rock and kept birds and wild animals away from her sons' bodies from harvest until the rain came, and word of it reached David.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "birds and wild animals away from the bodies",
-      "rizpah spreads sackcloth on a rock and",
-      "from harvest until the rain falls"
+      "birds and wild animals away from",
+      "from harvest until the rain",
+      "sackcloth on a rock and"
      ]
     },
-    "maxSeqSimToOriginal": 0.67,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    }
   ],
@@ -771,19 +572,6 @@
     },
     "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "David says the LORD is a strong tower of rescue for his king and shows steady kindness to David and his descendants forever.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to david and his descendants forever"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -794,43 +582,7 @@
   ]
  },
  "23": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "In his last words, David says the Spirit of the LORD spoke through him, describes a just ruler who fears God as bringing light like a clear sunrise, and rests on God's everlasting covenant with his family.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the spirit of the lord spoke through"
-     ],
-     "EverydayScripture": [
-      "the spirit of the lord"
-     ],
-     "OriginalGuide": [
-      "on gods everlasting covenant with his"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The chapter recounts the remarkable deeds of David's top warriors, including three who broke through Philistine lines to bring him water from Bethlehem, which he poured out to the LORD.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "to bring him water"
-     ],
-     "OriginalGuide": [
-      "lines to bring him water from"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Just Leadership"
   ],
@@ -845,28 +597,27 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "David's conscience strikes him and he confesses; offered three punishments through the prophet Gad, he chooses to fall into the LORD's hands, and a plague kills seventy thousand until the LORD stops the angel at Jerusalem.",
+    "text": "Conscience-stricken, David confesses, chooses to fall into the LORD's hands, and a plague kills seventy thousand until the LORD stops the angel at Araunah's threshing floor.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "to fall into the lords hands"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    },
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "David asked that punishment fall on him and his family instead of the people, taking responsibility as a leader should.",
+    "text": "Seeing the destruction, David asked God to let the punishment fall on him and his family rather than on the people. A true leader takes responsibility instead of letting others pay for his wrongs.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "david asked that punishment fall on him and his family",
-      "fall on him and his family instead"
+      "punishment fall on him and his family rather than"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    },
    {

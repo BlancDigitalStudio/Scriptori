@@ -4,7 +4,7 @@ State lives in regen/: generated/ (new content + verse refs), screening/ (simila
 fix_tasks/, history/ (replaced items), review_decisions.json (triage/qualitative clearances), accuracy/
 (Phase 4 reviews), progress.json / PROGRESS.md, validation_report.json, generator_notes.md.
 Restricted reference texts (NIV PDF extract, Everyday Scripture pages, baseline JSONs) are NOT committed;
-rebuild them in a scratch dir (see "restricted dir" below) — they are used only for screening.
+kept at /root/.regen_restricted (outside the agents' shared scratchpad; rebuild if lost, see "restricted dir" below) — they are used only for screening.
 
 Pipeline per book:
 1. Generate: agent follows regen/INSTRUCTIONS.md, saves via scripts/save_gen.py (KJV only).

@@ -52,19 +52,6 @@
  "6": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Dating the temple from the exodus ties Solomon's building project to the rescue from Egypt. The house of worship is presented as the next step in a long story of God freeing his people.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "dating the temple from the exodus"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "The LORD promises to live among the Israelites and not forsake his people if Solomon keeps his commands.",
@@ -92,7 +79,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Solomon spends thirteen years on his own palace complex, including the cedar-pillared House of the Forest of Lebanon, a hall for judging cases, and a residence for Pharaoh's daughter.",
+    "text": "Solomon spends thirteen years on his own palace complex, including the cedar-pillared House of the Forest of Lebanon, a hall of judgment, and a residence for Pharaoh's daughter, all of costly cut stone.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -102,7 +89,7 @@
       "thirteen years on his own palace"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    },
    {
@@ -178,14 +165,18 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Silver becomes as ordinary in Jerusalem as stones and cedar as common as lowland sycamore trees, a picture of riches so plentiful they lose their value.",
+    "text": "Under Solomon, silver became as common in Jerusalem as ordinary stones and cedar as plentiful as the sycamore trees of the lowlands.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "in jerusalem as stones and cedar as"
+      "stones and cedar as plentiful as",
+      "as common in jerusalem as"
+     ],
+     "OriginalGuide": [
+      "and cedar as plentiful as"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    }
   ],
@@ -261,14 +252,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Judah sets up high places, images and groves on hill after hill and under shady trees, taking on the very practices of the nations the LORD had driven out.",
+    "text": "Judah set up high places, sacred pillars and Asherah poles on every high hill and beneath every leafy tree, outdoing even their ancestors in sin.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "practices of the nations the lord had driven out"
+      "and asherah poles on every high hill and"
      ]
     },
-    "maxSeqSimToOriginal": 0.16,
+    "maxSeqSimToOriginal": 0.14,
     "kjvQuote": []
    }
   ],
@@ -334,7 +325,7 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "God kept Elijah alive through ravens and then through a poor foreign widow, the least likely helpers imaginable. His care can arrive through unexpected people, often in daily portions rather than a stockpile.",
+    "text": "God fed Elijah through ravens and then through a poor foreign widow, and when the brook ran dry, the next provision was already arranged. God's care can come through the most unexpected channels.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
@@ -372,20 +363,17 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The fire of the LORD burns up the sacrifice, the wood, the stones, the dust and the water in the trench, and the stunned people fall facedown confessing the LORD alone as God.",
-    "risk": "elevated",
+    "text": "The LORD's fire burns up the offering, the wood, the stones, the dust and the water in the trench, and the people fall face down declaring the LORD is God.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "up the sacrifice the wood the stones",
-      "the water in the trench",
-      "the fire of the lord"
+      "the water in the trench"
      ],
      "OriginalGuide": [
-      "burns up the sacrifice the wood the stones",
       "the water in the trench"
      ]
     },
-    "maxSeqSimToOriginal": 0.54,
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    }
   ],
@@ -478,32 +466,18 @@
    },
    {
     "field": "themes.summary",
-    "index": 1,
-    "text": "Ahab goes home angry and sullen because Naboth will not give up his family inheritance, and he lies on his bed refusing food.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "not give up his family"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.52,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
-    "text": "God points out to Elijah that Ahab has humbled himself, so the disaster will not come in Ahab's lifetime but in his son's.",
-    "risk": "elevated",
+    "text": "The LORD points out to Elijah that Ahab has humbled himself in sackcloth and fasting, so the disaster on his house will wait until his son's reign.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "ahab has humbled himself"
      ],
      "OriginalGuide": [
-      "that ahab has humbled himself so the disaster will not come in",
-      "lifetime but in his sons"
+      "that ahab has humbled himself"
      ]
     },
-    "maxSeqSimToOriginal": 0.84,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -516,32 +490,6 @@
  },
  "22": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Micaiah refuses to just echo the others, foretells Israel scattered like sheep without a shepherd, and describes a vision of a lying spirit sent to Ahab's prophets, so he is jailed.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "like sheep without a shepherd and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Micaiah resolved to say only what the LORD told him, even under pressure to agree with the majority. Truth is not decided by how many voices repeat something.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "only what the lord told him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 4,
@@ -558,14 +506,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "After Ahab's chariot is rinsed at the pool of Samaria, dogs lick up his blood just as the LORD's word had said.",
-    "risk": "elevated",
+    "text": "After Ahab dies from a stray arrow, his bloody chariot is washed at Samaria's pool and dogs lick up the blood, exactly as the LORD had said.",
+    "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "dogs lick up his blood just as the lords word had"
+     "NIV": [
+      "as the lord had said"
      ]
     },
-    "maxSeqSimToOriginal": 0.72,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    }
   ],

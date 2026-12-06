@@ -36,15 +36,6 @@
     },
     "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Once Joshua's generation died, a new generation grew up with no personal knowledge of the LORD or of what He had done for Israel.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.58,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -68,14 +59,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The LORD routs Sisera's chariots before Barak, and Sisera flees on foot to the tent of Jael, Heber's wife, who kills him as he sleeps, fulfilling Deborah's word.",
+    "text": "The LORD routs Sisera's army before Barak at Mount Tabor; Sisera flees on foot to the tent of Jael, Heber's wife, who kills him with a tent peg while he sleeps.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "on foot to the tent of jael"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    }
   ],
@@ -108,19 +99,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "When Israel cried out, God first sent a prophet to name the real problem before He sent a rescuer. Sometimes help begins with an honest diagnosis of how we drifted.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "a prophet to name the real problem"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -196,14 +174,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "After three years God sets Abimelech and Shechem against each other; Abimelech crushes Gaal's revolt, razes Shechem and burns its tower, but dies at Thebez when a woman drops a millstone on his head.",
-    "risk": "elevated",
+    "text": "After three years God stirs up hostility between Abimelech and Shechem; Abimelech crushes Gaal's revolt, burns the tower of Shechem, and dies at Thebez when a woman drops a millstone on him.",
+    "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "a woman drops a millstone on his head"
+      "a woman drops a millstone on"
      ]
     },
-    "maxSeqSimToOriginal": 0.31,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    },
    {
@@ -257,19 +235,6 @@
     },
     "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Jephthah promises to offer as a burnt offering whatever first comes out of his house to greet him, a pledge that leads straight to his daughter's tragedy.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "comes out of his house to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -283,21 +248,7 @@
   ]
  },
  "12": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Ephraim's men confront Jephthah for fighting Ammon without them and threaten to burn his house down with him inside it.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "threaten to burn his house down"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -306,22 +257,7 @@
   ]
  },
  "13": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Manoah prays for the messenger to return and teach them how to raise the boy; God answers, the angel repeats the instructions, refuses food, and keeps his name hidden as beyond understanding.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "and teach them how to raise the",
-      "manoah prays for the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -334,7 +270,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Samson sees a Philistine woman in Timnah and demands that his parents arrange the marriage despite their objections, while the narrator reveals the LORD was using this to confront the Philistines.",
+    "text": "Samson sees a Philistine woman in Timnah and demands that his parents arrange the marriage, though they object; the narrator explains that the LORD was using this to confront the Philistines.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -351,14 +287,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Samson's parents did not realize the LORD was behind his choice, seeking an opening against the Philistines who were ruling Israel at that time.",
+    "text": "Samson's parents had no idea the LORD was behind his choice of a Philistine bride, using it as an opening against the Philistines who ruled Israel then.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "not realize the lord"
+      "the philistines who ruled israel"
      ]
     },
-    "maxSeqSimToOriginal": 0.57,
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    }
   ],
@@ -381,33 +317,7 @@
   ]
  },
  "16": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Samson wakes expecting to shake free as before, unaware the LORD has left him, and the Philistines gouge out his eyes and set him grinding grain in a Gaza prison.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "the philistines gouge out"
-     ],
-     "OriginalGuide": [
-      "the lord has left him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Blind and mocked, Samson calls on the Lord GOD to remember him and give strength one final time so he can repay the Philistines for his eyes.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

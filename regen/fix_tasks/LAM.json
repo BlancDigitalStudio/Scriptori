@@ -1,0 +1,184 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-7"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 16",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The poet admits the city's ruin came because Jerusalem sinned greatly, as enemies enter the sanctuary and starving people trade treasures for food.",
+    "Speaking for herself, Jerusalem calls passersby to see her unmatched pain, confesses that the LORD is right because she rebelled, and asks God to deal with her gloating enemies too."
+   ],
+   "keyTakeaways": [
+    "Scripture makes room for raw grief. This chapter gives words to loss without rushing to explain it away or tie it up neatly.",
+    "Admitting that suffering came from one's own wrongdoing can go hand in hand with deep sorrow; Jerusalem both confesses and weeps.",
+    "The repeated cry that there is no comforter shows how isolating grief can be, and how much hurting people need someone to stay near them.",
+    "Even in shame and pain, the city keeps turning toward God and asking him to look, which is itself a form of faith."
+   ],
+   "themes": [
+    {
+     "title": "Confession",
+     "summary": "Jerusalem admits the LORD is in the right because she rebelled against his command, and asks all peoples to see her sorrow."
+    },
+    {
+     "title": "Loneliness",
+     "summary": "The city that once teemed with people now sits alone like a widow, though she was once great among the nations."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "4, 2, 5",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "19, 18, 20",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The poet describes the Lord in his anger tearing down Zion's strongholds, palaces, altar and sanctuary, acting toward his own people like an enemy.",
+    "Elders sit silent in the dust, children faint from hunger in their mothers' arms, and the poet weeps, noting that false prophets never exposed the people's sin.",
+    "Recognizing that God has carried out what he long warned, the poet urges Zion to pour out her heart to the Lord for her children and cries out to God to see the horror."
+   ],
+   "keyTakeaways": [
+    "Biblical lament does not hide hard thoughts about God. The poet says plainly that it feels as though God has become an enemy, and still speaks to him.",
+    "The suffering of children is a weight the poet cannot look away from; their hunger is placed at the center of his grief and his prayer.",
+    "Comforting lies do real damage. Prophets who never named the people's sin left them unprepared for what came.",
+    "When there is nothing left to say, the right move is still to bring everything to God, pouring the heart out like water before him."
+   ],
+   "themes": [
+    {
+     "title": "False Prophets",
+     "summary": "Jerusalem's prophets saw empty, foolish visions and never exposed her sin to prevent her captivity."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "1, 2-18",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "A single sufferer describes God's hand against him in vivid images of darkness, chains, a hunting bear and arrows, until he feels his strength and hope are gone.",
+    "Turning his mind deliberately, he finds hope in the LORD's unfailing compassion and faithfulness, and reflects that the Lord does not reject forever or take pleasure in causing pain.",
+    "He calls the people to examine themselves and return to God, weeps over the city, recalls God answering him from a pit, and asks God to judge his enemies."
+   ],
+   "keyTakeaways": [
+    "Hope here is not a feeling that simply shows up; the poet chooses to call certain truths about God to mind while his pain is still fresh.",
+    "God's mercy is described as renewed daily, which means even people living among ruins can find a reason to keep going one day at a time.",
+    "Waiting quietly for God is presented as good, not passive; it is a patient trust that he will act in his time.",
+    "The poet insists that God does not delight in bringing grief and does not approve of crushing prisoners or twisting justice, which shapes how suffering is understood.",
+    "Honest self-examination is part of returning to God; lament here includes looking at our own ways, not only at what others have done."
+   ],
+   "themes": [
+    {
+     "title": "Hope",
+     "summary": "Because the LORD's compassion never runs out, the poet says, his people are not wiped out, and his mercies come fresh each morning."
+    },
+    {
+     "title": "Repentance",
+     "summary": "The poet urges the people to search out and test their ways and turn back to the LORD."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "11-16"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "17"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "13, 14",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The poet contrasts Zion's former glory with its present ruin: precious people treated like cheap pottery, children begging for bread, and the once well-fed lying in garbage.",
+    "The people describe their useless hope in a foreign ally and the capture of their king, then hear that Zion's punishment is complete while Edom's is coming."
+   ],
+   "keyTakeaways": [
+    "Famine and siege can break down even the most basic human bonds. The chapter's horror shows how deeply sin and war damage a whole society.",
+    "Spiritual leaders carry heavy responsibility; the poet traces part of the city's fall to the sins of the very prophets and priests meant to guide it.",
+    "Even at the bottom, the poem ends with word that Zion's punishment has an end, while those who gloated will be held accountable."
+   ],
+   "themes": [
+    {
+     "title": "Devastation",
+     "summary": null
+    },
+    {
+     "title": "End of Punishment",
+     "summary": "Daughter Zion is told her punishment is complete and she will not be exiled again, while Edom's sins will be exposed."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 2-3",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "21, 22",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The survivors ask the LORD to remember their disgrace, listing how their land and homes went to strangers, and how they must even pay for water and wood.",
+    "They describe abuse of women, executed princes, forced labor and the end of music and joy, and confess that their sin has brought them down.",
+    "The prayer turns to the LORD's eternal throne, asks why he seems to forget them, begs him to restore them, and ends with the painful fear that he has rejected them."
+   ],
+   "keyTakeaways": [
+    "Asking God to remember is a bold kind of prayer; it lays every detail of suffering before him instead of hiding it.",
+    "The people both feel the weight of their ancestors' sins and admit their own; honest lament holds those truths together without excuses.",
+    "When everything else has fallen, God's rule still stands. The poem anchors itself on the LORD's lasting throne before it asks its hardest questions.",
+    "Real restoration has to start with God; the people ask him to turn them back to himself because they cannot fix themselves."
+   ],
+   "themes": [
+    {
+     "title": "God's Reign",
+     "summary": "The LORD remains forever, and his throne lasts from one generation to the next."
+    }
+   ]
+  }
+ }
+}

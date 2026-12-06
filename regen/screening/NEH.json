@@ -37,22 +37,9 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Many repaired the part of the wall in front of their own homes, suggesting that faithfulness often starts close to where we live.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "wall in front of their own homes"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "Eliashib the high priest and his fellow priests rebuild and dedicate the Sheep Gate, setting up its doors.",
+    "text": "Eliashib the high priest and his fellow priests set the pace by rebuilding and consecrating the Sheep Gate, with the men of Jericho working right beside them.",
     "risk": "elevated",
     "matches": {
      "NIV": [
@@ -62,23 +49,8 @@
       "eliashib the high priest and his fellow priests"
      ]
     },
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The men of Tekoa repair their portion, but their nobles refuse to bend their necks to the work of their Lord.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the men of tekoa"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.21,
-    "kjvQuote": [
-     "their necks to the work of their lord"
-    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -115,22 +87,27 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Nehemiah urges the nobles to give back fields, vineyards, olive groves and houses that same day, along with the interest they had charged.",
-    "risk": "elevated",
+    "text": "Nehemiah presses the nobles to give back the fields, vineyards, olive groves and houses that very day along with the interest they charged, and they agree under oath before the priests.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "fields vineyards olive groves and houses"
      ],
+     "EverydayScripture": [
+      "to give back the"
+     ],
      "OriginalGuide": [
-      "along with the interest they had charged",
-      "fields vineyards olive groves and houses"
+      "fields vineyards olive groves and houses",
+      "along with the interest they"
      ]
     },
-    "maxSeqSimToOriginal": 0.7,
+    "maxSeqSimToOriginal": 0.59,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Restitution"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -172,17 +149,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Nehemiah realizes God had not sent Shemaiah; Tobiah and Sanballat had hired him to speak against him.",
+    "text": "Nehemiah realizes Shemaiah's warning did not come from God; Tobiah and Sanballat had paid him to frighten Nehemiah into sinning so they could smear his name.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "tobiah and sanballat had hired him"
-     ],
      "OriginalGuide": [
-      "god had not sent shemaiah"
+      "tobiah and sanballat had paid him"
      ]
     },
-    "maxSeqSimToOriginal": 0.59,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    }
   ],
@@ -196,37 +170,7 @@
   ]
  },
  "7": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Because the city is large but thinly populated, God prompts Nehemiah to register the people, and he finds the record of the first exiles who returned with Zerubbabel.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "who returned with zerubbabel"
-     ],
-     "OriginalGuide": [
-      "nehemiah to register the people"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Nehemiah places Hananiah over Jerusalem because he was trustworthy and feared God more than most.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "and feared god more than most"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -239,15 +183,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "On the first day of the seventh month the people gather at the Water Gate and ask Ezra to read the law of Moses, which he reads aloud from morning until noon to all who can understand.",
+    "text": "On the first day of the seventh month the people gather at the Water Gate and ask Ezra to bring Moses' law; he reads from early morning until noon, and the crowd responds in worship.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "on the first day of the seventh month",
-      "the law of moses which"
+      "on the first day of the seventh month"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": [
      "the first day of the seventh month"
     ]
@@ -260,19 +203,6 @@
     "matches": {
      "OriginalGuide": [
       "levites help the people understand"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Studying further, the leaders discover the command to live in booths during the seventh-month feast, and the people joyfully build shelters and celebrate as they had not done since Joshua's day.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to live in booths during the"
      ]
     },
     "maxSeqSimToOriginal": 0.22,
@@ -294,18 +224,20 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The Levites read God's law clearly and explained its sense so the people could grasp what was being read.",
-    "risk": "elevated",
+    "text": "Jeshua and the other Levites read from God's law clearly and explain its meaning, so the crowd standing in place can actually grasp what is being read.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "so the people could grasp what"
+      "levites read from gods law"
      ]
     },
-    "maxSeqSimToOriginal": 0.74,
+    "maxSeqSimToOriginal": 0.57,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Understanding"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -313,22 +245,7 @@
   ]
  },
  "9": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "On the twenty-fourth day of the month, the Israelites gather fasting in sackcloth, separate from foreigners, read the law for hours and confess their sins and their ancestors' sins.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the twenty fourth day of the",
-      "day of the month the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -338,32 +255,6 @@
  },
  "10": {
   "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Their final pledge not to neglect God's house shows that worship needs steady, practical support, not just enthusiasm in a moment of revival.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "shows that worship needs steady"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The people join their leaders in a solemn oath to walk in the law God gave through Moses and keep all his commands.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "their leaders in a solemn oath to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.67,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -393,32 +284,18 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "To fill Jerusalem, the leaders live there and the people cast lots to bring one family in ten into the city, while the people bless those who volunteer to move.",
+    "text": "Since the leaders already live in Jerusalem, the rest of the people draw lots to send one of every ten households there, and the community honors those who volunteer to live in the city.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the people cast lots to bring one"
+      "the rest of the people",
+      "live in jerusalem the"
      ],
      "OriginalGuide": [
-      "people bless those who volunteer to"
+      "those who volunteer to live"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The rest of the people of Judah and Benjamin settle in towns and villages across the land, from Beersheba to the Valley of Hinnom and beyond.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "from beersheba to the valley of hinnom",
-      "of the people of judah",
-      "the rest of the people"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    },
    {
@@ -447,14 +324,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Before the dedication, the priests and Levites purify themselves, then the people, the gates and the wall.",
+    "text": "Before the dedication begins, the priests and Levites purify themselves and then carry out the same purification for the people, the gates and the wall.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "the people the gates and the wall"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    },
    {
@@ -475,23 +352,7 @@
   ]
  },
  "13": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Moab and Ammon hired Balaam to curse Israel, but God turned the curse into a blessing.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "turned the curse into a blessing"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.15,
-    "kjvQuote": [
-     "god turned the curse into a blessing"
-    ]
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

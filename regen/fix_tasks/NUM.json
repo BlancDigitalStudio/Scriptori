@@ -3,18 +3,14 @@
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "refs": "5-10"
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "refs": "11-31"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "People with skin disease, bodily discharges, or contact with a corpse are to be placed outside the camp so the camp where God lives among them is not made unclean."
+    "People with skin disease, bodily discharges, or contact with a corpse are to be placed outside the camp so the camp where God lives among them is not made unclean.",
+    "Anyone who wrongs another person is treated as having broken faith with the LORD and must own the wrong, repay the loss plus a fifth, and settle with the priest if no relative remains to receive it."
    ],
    "keyTakeaways": [
     "Wronging a neighbor is called unfaithfulness toward the LORD. How we treat people is never separate from how we stand with God.",
@@ -148,12 +144,6 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "6-14"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 2-3",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -169,6 +159,10 @@
     "Israel's travel schedule was set by God's cloud, not by convenience. Following God sometimes means waiting longer than we want, and sometimes moving sooner than we expect."
    ],
    "themes": [
+    {
+     "title": "Remembrance",
+     "summary": "Even while camped in the Sinai desert, Israel marked the Passover on its fixed evening in the first month, keeping their rescue from Egypt in memory on God's calendar."
+    },
     {
      "title": "Inclusion",
      "summary": "A foreigner living in Israel who wanted to keep the Passover could do so under the very same rules as someone born in the land."
@@ -187,12 +181,6 @@
     "index": 0,
     "refs": "5, 4-6",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "17, 16, 25",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -209,6 +197,10 @@
     "Getting what we demand from God is not always a blessing. The people's craving was granted, but their contempt for the LORD among them brought judgment."
    ],
    "themes": [
+    {
+     "title": "Shared Leadership",
+     "summary": "God's remedy for Moses' overload was to place part of the spirit on Moses upon seventy elders, turning one exhausted leader into a team."
+    },
     {
      "title": "God's Power",
      "summary": "When Moses doubted there was enough meat for so many, the LORD asked whether his arm was too short to do it."
@@ -252,40 +244,6 @@
    ]
   }
  },
- "14": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "11, 22-23",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "After the scouts' report, the people weep all night, wish they had died in Egypt, and plan to choose a new leader to take them back, even threatening to stone Joshua and Caleb for urging trust in the LORD.",
-    "The LORD threatens to destroy the people, but Moses pleads for them, appealing to God's reputation among the nations and his patient, forgiving character, and the LORD pardons them.",
-    "Yet that adult generation will die in the wilderness during forty years of wandering, except Caleb and Joshua; the faithless scouts die by plague, and a later attempt to invade without God ends in defeat."
-   ],
-   "keyTakeaways": [
-    "Unbelief here was not a lack of evidence. The people had seen God's signs again and again, yet still refused to trust him when the moment came.",
-    "Moses based his prayer on who God had already said he was. Asking God to act in line with his own revealed character is a strong way to pray.",
-    "Forgiveness and consequences can both be true. God pardoned the people, yet the generation that rejected the land would not enter it.",
-    "The children the adults feared would become victims were the very ones God promised to bring in. God's plans are not defeated by human fear.",
-    "Acting after God has said no is not repentance but more disobedience. Going up the hill without the LORD only led to defeat."
-   ],
-   "themes": [
-    {
-     "title": "God's Mercy",
-     "summary": "Moses reminded the LORD that he is patient and full of mercy, forgiving sin while not ignoring guilt."
-    },
-    {
-     "title": "Wholehearted Faith",
-     "summary": "Caleb would enter the land because he had a different spirit and followed the LORD completely."
-    }
-   ]
-  }
- },
  "17": {
   "replace": [
    {
@@ -319,44 +277,6 @@
     {
      "title": "Fear of God",
      "summary": null
-    }
-   ]
-  }
- },
- "18": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-7"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 5",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The priests receive portions of the people's holy offerings, firstfruits and firstborn animals, with firstborn sons and unclean animals redeemed by payment, as a lasting covenant of salt.",
-    "Aaron's family and the Levites receive no land, for the LORD is their portion; the Levites live on Israel's tithes and must give a tenth of the best of those tithes to the priests."
-   ],
-   "keyTakeaways": [
-    "After the people cried that coming near meant death, God answered by appointing priests to bear the responsibility. He provided a safe way for a holy God to live among sinful people.",
-    "The priesthood is called a gift of service. Ministry is not a prize to be seized, as Korah tried, but a gift received and carried with care.",
-    "God told Aaron he would be his share and inheritance instead of land. Having God himself can be a greater portion than any possession.",
-    "God's people were to support those who served full-time at the tabernacle. Caring for those in ministry was built into Israel's worship.",
-    "The Levites also had to give, and to give from the best. No one in God's community was exempt from generosity toward him."
-   ],
-   "themes": [
-    {
-     "title": "God as Inheritance",
-     "summary": "Aaron was told he would own no share of land in Israel, because the LORD himself would be what belonged to him."
-    },
-    {
-     "title": "Giving Back",
-     "summary": "The Levites, who lived on Israel's tithes, were to set aside a tenth of that tithe, taken from the best part, as their own offering to the LORD."
     }
    ]
   }
@@ -434,40 +354,6 @@
    ]
   }
  },
- "21": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "After the Canaanite king of Arad attacks and takes captives, Israel vows to destroy his cities if the LORD gives victory, and the LORD does, so the place is named Hormah.",
-    "When the people complain against God and Moses about food and water, venomous snakes bite and kill many, and after they confess, God has Moses set a bronze snake on a pole so those who look at it live.",
-    "Israel travels on toward Moab, receives water at Beer, and when Sihon of the Amorites and Og of Bashan come out to fight, Israel defeats both kings and settles in their lands."
-   ],
-   "keyTakeaways": [
-    "The long detour around Edom wore the people down, and their weariness hardened into contempt for the bread God supplied. Discouragement left unchecked can sour into ingratitude.",
-    "When the people admitted their sin, God did not simply remove the snakes but gave a way to live through looking at what he provided. Rescue came by trusting his remedy.",
-    "Jesus later pointed to the lifted snake to describe his own being lifted up. This strange story became a picture of salvation by looking in faith.",
-    "Moses prayed for people who had just spoken against him. Interceding for others does not depend on how they have treated us.",
-    "God told Moses not to fear Og. After years of fear and failure, Israel began to experience the victories God had promised."
-   ],
-   "themes": [
-    {
-     "title": "Healing",
-     "summary": "Anyone bitten by a snake who looked at the bronze serpent Moses put on a pole stayed alive."
-    },
-    {
-     "title": "Victory",
-     "summary": null
-    }
-   ]
-  }
- },
  "25": {
   "replace": [
    {
@@ -503,140 +389,23 @@
    ]
   }
  },
- "26": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "54-56"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "64, 63, 65",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "54, 53, 55-56",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "11, 9-10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "After the plague, the LORD tells Moses and Eleazar to count Israel's fighting men again on the plains of Moab, and each tribe's clans and totals are listed, with reminders of Korah's rebellion and Zelophehad's daughters.",
-    "The LORD explains that the land will be divided by lot, with larger tribes receiving larger shares and smaller tribes smaller ones.",
-    "The Levites are counted separately at 23,000, and the chapter notes that none of those counted at Sinai remain except Caleb and Joshua, just as the LORD had said."
-   ],
-   "keyTakeaways": [
-    "A whole generation passed away, yet the total number of Israel stayed nearly the same. God kept his people going even while judging those who rebelled.",
-    "God's warnings come true just as surely as his promises. What he said at Kadesh about the wilderness generation was fulfilled to the last man.",
-    "Korah's sons did not die with him. Each person stands before God for their own choices, and family history need not decide a person's future.",
-    "Caleb and Joshua remained, the only men who had trusted God at Kadesh. Faithfulness can make a lasting difference even when you are in the minority."
-   ],
-   "themes": []
-  }
- },
- "27": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7, 4, 8",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "17, 16, 18",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The five daughters of Zelophehad ask Moses for their father's inheritance since he had no sons, and the LORD agrees, setting a new rule for inheritance when there is no son.",
-    "The LORD tells Moses to climb a mountain and see the land he will not enter, because he and Aaron failed to honor God as holy at Meribah.",
-    "Moses asks God to appoint a leader so the people are not like sheep without a shepherd, and the LORD chooses Joshua, whom Moses commissions publicly by laying hands on him."
-   ],
-   "keyTakeaways": [
-    "Five women stood before the leaders and asked for what was right, and God said they were correct. God cares about people the existing rules overlooked.",
-    "One family's request led to a law that would help many others. Speaking up for justice can open doors for people who come after us.",
-    "When told he would die soon, Moses thought first about the people's need for a shepherd. Good leaders care about who comes after them.",
-    "Joshua was chosen because the Spirit was in him, and his authority was passed on publicly. Leadership among God's people is a trust handed on in plain view."
-   ],
-   "themes": [
-    {
-     "title": "Consequences",
-     "summary": "Moses could see the land from the mountain but would die before entering, because of his rebellion at the waters of Meribah."
-    }
-   ]
-  }
- },
- "28": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 3, 6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The LORD commands Israel to offer two year-old lambs every day, one in the morning and one in the evening, with flour, oil and wine, as a continual burnt offering.",
-    "Extra offerings are added each Sabbath and at the start of each month, including bulls, a ram, lambs and a goat as a sin offering.",
-    "Offerings are specified for Passover and the seven-day Feast of Unleavened Bread, and for the day of firstfruits after the weeks, with rest from regular work on the holy days."
-   ],
-   "keyTakeaways": [
-    "Worship framed every day, morning and evening. Meeting with God was meant to be a steady rhythm, not only a response to crisis.",
-    "Special days were added on top of the daily offering, never in place of it. Big celebrations do not replace ordinary, faithful devotion.",
-    "Even at joyful feasts, a sin offering was included to make atonement. Celebrating God's goodness goes hand in hand with remembering our need for forgiveness.",
-    "The calendar of Israel was organized around God's acts and gifts. How a community marks time shows what it values most."
-   ],
-   "themes": [
-    {
-     "title": "Holy Rest",
-     "summary": null
-    },
-    {
-     "title": "Atonement",
-     "summary": "A male goat was offered as a sin offering at the Feast of Unleavened Bread to make atonement for the people."
-    }
-   ]
-  }
- },
  "29": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-6"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "7-11"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "39"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "Ten days later comes a gathering where the people humble themselves and do no work at all, presenting a bull, a ram, seven lambs and a goat alongside the atonement sacrifice.",
     "Starting on the fifteenth day, a seven-day feast calls for many bulls, decreasing from thirteen to seven, plus rams, lambs and goats, followed by a solemn assembly on the eighth day."
    ],
    "keyTakeaways": [
     "Israel's year included a day for humbling themselves before God. Setting aside time for repentance is as much a part of worship as celebration.",
     "The sheer number of animals offered during the seven-day feast shows a generous, lavish response to God, not a minimal one.",
+    "The required calendar of worship did not crowd out personal devotion. Beside the fixed sacrifices there was still room for gifts people brought on their own, out of gratitude or promise.",
     "Moses passed on everything the LORD commanded. God's instructions were meant to be shared fully with the people, not kept by a few."
    ],
    "themes": [
@@ -655,76 +424,23 @@
    ]
   }
  },
- "30": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-2"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "5, 8, 12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "A young woman's vow in her father's house, or a wife's vow, stands unless her father or husband objects on the day he hears it, in which case the LORD releases her.",
-    "A widow's or divorced woman's vow is binding on her, and a husband who cancels his wife's vow after the day he hears it bears the guilt himself."
-   ],
-   "keyTakeaways": [
-    "Words spoken to God matter. A promise made to him was to be kept, which calls for thinking before we commit.",
-    "The LORD would forgive a woman whose vow was overruled. God did not hold people guilty for promises they were not free to keep.",
-    "Silence counted as agreement. Not speaking up when we have responsibility can be a decision in itself.",
-    "A husband who blocked a vow late carried the guilt himself. Those with authority are accountable for how they use it."
-   ],
-   "themes": [
-    {
-     "title": "Accountability",
-     "summary": "If a husband nullified his wife's vow some time after hearing it, he would carry her guilt."
-    }
-   ]
-  }
- },
  "31": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "25-54"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "2-3, 16"
-   },
    {
     "field": "themes",
     "index": 1,
     "refs": "19, 20-24",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "49, 50, 54",
     "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
     "At the LORD's command, Moses sends twelve thousand men, a thousand from each tribe, with Phinehas the priest, to bring judgment on Midian; they kill its men, five kings and Balaam, and take captives and plunder.",
-    "Moses is angry that the women were spared, since they had led Israel into sin at Peor on Balaam's advice, and he orders the killing of the boys and the women who had been with men, followed by seven days of purification."
+    "Moses is angry that the women were spared, since they had led Israel into sin at Peor on Balaam's advice, and he orders the killing of the boys and the women who had been with men, followed by seven days of purification.",
+    "The plunder is counted and split between the soldiers and the rest of Israel, with set shares for the priest and the Levites, and the officers, finding no soldier missing, bring gold to the LORD."
    ],
    "keyTakeaways": [
+    "The campaign is framed as the LORD's response to what Midian did at Peor. Luring God's people into idolatry is treated as a grave wrong against him, not a minor social offense.",
     "Balaam, who once spoke God's blessings, died among Israel's enemies. Having said true words about God does not protect someone who later works against his people.",
     "The violence of this chapter is hard to read, and Scripture does not ask readers to treat it lightly. It belongs to a specific moment of judgment, not to a pattern for God's people today.",
     "The spoils were shared between those who fought and those who stayed, with a portion set aside for God. The whole community and its worship benefited, not only the warriors.",
@@ -734,17 +450,16 @@
     {
      "title": "Divine Judgment",
      "summary": "Moses told the people to arm men to carry out the LORD's vengeance on Midian."
+    },
+    {
+     "title": "Thanksgiving",
+     "summary": "When the count showed that not one soldier was missing, the officers gave gold jewelry to the LORD, and it was kept in the tabernacle as a reminder for Israel."
     }
    ]
   }
  },
  "32": {
   "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "23"
-   },
    {
     "field": "themes",
     "index": 0,
@@ -762,6 +477,7 @@
     "Moses' first worry was not their preference for land but the effect on everyone else. Our choices can discourage others from following God.",
     "Moses used history to warn the present generation. Remembering past failures can protect us from repeating them.",
     "The tribes were allowed their request only if they still shared the burden with their brothers. Receiving a blessing does not release us from responsibility to the wider community.",
+    "Moses said that backing out would count as sin against the LORD, and its consequences would surely reach them. Breaking a commitment to God's people is never a private or harmless choice.",
     "A potential crisis was settled through honest conversation and a clear agreement. Conflicts among God's people can be resolved when both sides listen and commit."
    ],
    "themes": [
@@ -776,86 +492,8 @@
    ]
   }
  },
- "33": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "16-49"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Moses records, at the LORD's command, each stage of Israel's journey from Rameses in Egypt, through the sea and the wilderness, to Sinai.",
-    "The LORD commands Israel, once in Canaan, to drive out the inhabitants, destroy their idols and shrines, and divide the land by lot, warning that those left will become thorns in their sides."
-   ],
-   "keyTakeaways": [
-    "God had Moses write down every stop on the road. The long, hard stretches of a journey are worth remembering, because God was present in each of them.",
-    "The list starts with Israel leaving Egypt boldly while the Egyptians buried their firstborn. Every later step rested on that first act of rescue.",
-    "Places like Marah and Elim, bitter water and springs, sit side by side in the list. Faith journeys include both hardship and refreshment.",
-    "God warned that whatever Israel tolerated would later trouble them. Half-hearted obedience can leave behind problems that grow over time.",
-    "Removing idols was central to entering the land. Making room for God's rule meant tearing down rival objects of worship, not merely moving in."
-   ],
-   "themes": [
-    {
-     "title": "Remembrance",
-     "summary": "Moses wrote down the places Israel set out from, stage by stage, because the LORD commanded it."
-    },
-    {
-     "title": "God's Judgment",
-     "summary": null
-    },
-    {
-     "title": "Compromise",
-     "summary": "Any inhabitants Israel allowed to stay would become like splinters in their eyes and thorns in their sides."
-    }
-   ]
-  }
- },
- "34": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "13-15"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "18, 17, 29",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The LORD lays out the borders of Canaan that Israel will inherit, tracing the southern edge from the wilderness of Zin, the western edge at the Mediterranean, the northern line toward Hamath, and the eastern line down the Jordan to the Dead Sea.",
-    "The LORD names Eleazar the priest and Joshua to divide the land, along with one leader from each tribe, including Caleb for Judah."
-   ],
-   "keyTakeaways": [
-    "God's promise of land was not vague; it came with real borders and named places. His promises are concrete and can be trusted in specific ways.",
-    "The land was described as already belonging to Israel before they entered it. God spoke of his gift as certain even before it was received.",
-    "Caleb, who trusted God forty years earlier, was now chosen to help divide the land. Long faithfulness is honored in God's timing.",
-    "Every tribe had a representative in dividing the land. Fair processes that include everyone help guard against suspicion and conflict."
-   ],
-   "themes": [
-    {
-     "title": "Promised Inheritance",
-     "summary": "The LORD described Canaan, with its full borders, as the land that would fall to Israel as their inheritance."
-    },
-    {
-     "title": "Boundaries",
-     "summary": null
-    }
-   ]
-  }
- },
  "35": {
   "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "11-12"
-   },
    {
     "field": "keyTakeaways",
     "index": 2,
@@ -865,12 +503,6 @@
     "field": "themes",
     "index": 1,
     "refs": "30, 24",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "33, 31, 34",
     "summary": "sentence"
    }
   ],
@@ -882,6 +514,7 @@
    ],
    "keyTakeaways": [
     "Justice looked at intent and circumstances, not only outcomes. God's law separated hatred and ambush from tragic accidents.",
+    "Protection for the accused came before any verdict. Safe towns made sure that the anger of a grieving family would not take the place of a proper hearing before the community.",
     "Human life was so valuable that murder could not be settled with a payment. A life could not be bought back with money.",
     "Violence was said to pollute the land because the LORD lived there. How a society treats human life matters to God, who dwells among his people."
    ],
@@ -889,24 +522,16 @@
     {
      "title": "Refuge",
      "summary": "Six cities would give safety from the avenger to anyone, Israelite or foreigner, who killed a person by accident."
+    },
+    {
+     "title": "Sanctity of Life",
+     "summary": "Bloodshed was said to stain the land itself, and only the murderer's own death could clear it, since no payment could be accepted in exchange for his life."
     }
    ]
   }
  },
  "36": {
   "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "9, 7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "6",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -925,7 +550,16 @@
     "The daughters were given real freedom to choose their husbands, within a boundary that protected their tribe's future. God's guidance often provides room to choose within wise limits.",
     "The book that began with a census of a wilderness generation ends with families preparing to settle in the land. God carried his people from failure toward his promised future."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "Tribal Inheritance",
+     "summary": "The ruling kept each tribe's allotted land from drifting to another tribe through marriage, so that every tribe's portion stayed whole."
+    },
+    {
+     "title": "Guided Freedom",
+     "summary": "Zelophehad's daughters were left free to pick their own husbands, with one limit: the men had to come from a family within their father's tribe."
+    }
+   ]
   }
  }
 }

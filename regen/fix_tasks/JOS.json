@@ -1,37 +1,4 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8, 7",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "After Moses dies, the LORD speaks to his assistant Joshua, ordering him to lead Israel across the Jordan into a land stretching from the desert and Lebanon to the Euphrates and the Mediterranean.",
-    "The LORD assures Joshua of His lasting presence and repeatedly calls him to firm courage, tying his success to carefully keeping and constantly reflecting on the law Moses gave.",
-    "Joshua prepares the people to cross in three days and reminds the eastern tribes of their promise to fight alongside their brothers, and they pledge full loyalty to him."
-   ],
-   "keyTakeaways": [
-    "Leaders change, but God's purposes keep moving forward. The death of Moses did not end God's plan; it opened the next chapter with a new leader under the same God.",
-    "Courage here is not a personality trait Joshua already had but a response to God's presence. The command to be brave rests on the promise that God will not abandon him.",
-    "Success in Joshua's task was tied to knowing and living by God's word, talking about it and thinking on it constantly, rather than to clever strategy or raw strength.",
-    "The eastern tribes already had their land, yet they were asked to keep fighting until everyone else had rest too. Real community means not settling in while others still struggle."
-   ],
-   "themes": [
-    {
-     "title": "Courage",
-     "summary": "The LORD grounds His repeated call for Joshua to stand firm and not panic in one fact: wherever Joshua goes, his God goes along."
-    },
-    {
-     "title": "God's Presence",
-     "summary": "God promises Joshua that no enemy will be able to resist him for life, since the same God who stood by Moses will never walk away from him."
-    }
-   ]
-  }
- },
  "2": {
   "replace": [
    {
@@ -63,39 +30,6 @@
     {
      "title": "God's Sovereignty",
      "summary": "Rahab declares that Israel's God is not a local deity but the God who rules both the heavens above and the earth below."
-    }
-   ]
-  }
- },
- "3": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "10, 11",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Israel camps by the Jordan, and the officers instruct the people to follow the ark of the covenant at a set distance, since this is a road they have never traveled.",
-    "Joshua tells the people to set themselves apart for the LORD, and the LORD promises to honor Joshua so Israel will know He is with him as He was with Moses.",
-    "When the priests carrying the ark step into the flooded Jordan, the water upstream stops and piles up, and the whole nation crosses on dry ground near Jericho."
-   ],
-   "keyTakeaways": [
-    "The people were told to watch the ark and follow it because they did not know the way. When the path ahead is unfamiliar, keeping our eyes on God matters more than knowing every step.",
-    "Preparing the heart came before seeing God act. Joshua called the people to consecrate themselves the day before the miracle.",
-    "The water did not part until the priests' feet actually touched it. Sometimes faith means taking a real step before you see how God will provide.",
-    "The river was at flood stage during harvest, the worst time to cross. God chose a moment that made it clear the crossing was His doing, not Israel's."
-   ],
-   "themes": [
-    {
-     "title": "Consecration",
-     "summary": null
-    },
-    {
-     "title": "God's Power",
-     "summary": "As soon as the priests' feet touched the Jordan's edge, the waters coming downstream stopped and stood up in a heap far away at Adam."
     }
    ]
   }
@@ -242,45 +176,6 @@
    ]
   }
  },
- "11": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "18, 23"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Encouraged by the LORD, Joshua launches a surprise attack, crushes the coalition, disables their horses, burns their chariots, and then captures and burns Hazor, the leading city of the region.",
-    "Over a long campaign Joshua takes the whole land, defeats the Anakim, and gives the territory to the tribes, and the land finally rests from war."
-   ],
-   "keyTakeaways": [
-    "Numbers and military technology did not decide the outcome. A force as many as the sand on the shore still fell when the LORD gave the victory.",
-    "Burning the chariots meant Israel could not come to trust in that kind of power. Sometimes faithfulness involves letting go of resources that could replace our trust in God.",
-    "Instructions passed from the LORD to Moses to Joshua, and Joshua carried them out completely. Faithfulness is often about finishing what was handed to us, not inventing something new."
-   ],
-   "themes": [
-    {
-     "title": "Obedience",
-     "summary": "Just as the LORD commanded Moses and Moses commanded Joshua, Joshua did everything without leaving any command unfinished."
-    },
-    {
-     "title": "Dependence",
-     "summary": "Joshua does exactly what the LORD ordered with the captured warhorses and chariots, disabling the horses and burning the chariots instead of adding them to Israel's army."
-    },
-    {
-     "title": "Rest",
-     "summary": "Joshua takes the whole land as the LORD told Moses, divides it among the tribes, and the land rests from war."
-    }
-   ]
-  }
- },
  "12": {
   "replace": [
    {
@@ -311,109 +206,6 @@
     {
      "title": "Inheritance",
      "summary": null
-    }
-   ]
-  }
- },
- "13": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "8-13, 15-32"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The LORD tells an aging Joshua that much land still remains to be taken, lists those regions, and promises to drive out the inhabitants while Joshua divides the land by lot.",
-    "Twice the text notes that the tribe of Levi received no territory, because their share was the offerings to the LORD and, ultimately, the LORD Himself."
-   ],
-   "keyTakeaways": [
-    "Joshua's age did not cancel God's assignment. The LORD was honest that the work was unfinished and gave Joshua a role he could still fulfill.",
-    "The note that Israel did not drive out the Geshurites and Maachathites is a quiet warning: partial obedience leaves unfinished business that lingers for generations.",
-    "Levi's inheritance was not land but the LORD Himself. Belonging to God is presented as a greater portion than any piece of property.",
-    "The mention of Balaam's death recalls that those who oppose God's people and lead them astray do not escape accountability in the end."
-   ],
-   "themes": [
-    {
-     "title": "Unfinished Work",
-     "summary": "The LORD reminds an elderly Joshua that large stretches of land, such as Philistine territory and Geshur, are still not in Israel's hands."
-    },
-    {
-     "title": "God as Portion",
-     "summary": "Unlike the other tribes, Levi was given no land by Moses, since the LORD God of Israel Himself was to be their inheritance."
-    },
-    {
-     "title": "Incomplete Obedience",
-     "summary": "Israel did not drive out the Geshurites and Maachathites, so those peoples still lived among the Israelites."
-    }
-   ]
-  }
- },
- "14": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Caleb, now eighty-five, reminds Joshua how he alone with Joshua gave a faithful report as a spy forty-five years earlier, and how Moses promised him the land he walked on.",
-    "Caleb asks for the hill country where the Anakim live, trusting the LORD to help him drive them out, and Joshua blesses him and gives him Hebron."
-   ],
-   "keyTakeaways": [
-    "Dividing the land by lot placed the outcome in God's hands rather than in the hands of the most powerful tribes.",
-    "Caleb stood against the crowd decades earlier and waited forty-five years to see God's promise fulfilled. Faithfulness can involve a very long wait.",
-    "At eighty-five, Caleb did not ask for an easy retirement but for the hardest territory. Age need not shrink our willingness to trust God for big things.",
-    "Caleb's confidence rested on the LORD, not on his own strength: if the LORD was with him, he could do what God had said."
-   ],
-   "themes": [
-    {
-     "title": "Wholehearted Devotion",
-     "summary": "Caleb says the other spies made the people lose heart, but he followed the LORD his God completely."
-    },
-    {
-     "title": "God's Promises",
-     "summary": "Caleb tells Joshua the LORD has kept him alive these forty-five years, just as He said, and he is now eighty-five."
-    },
-    {
-     "title": "Bold Faith",
-     "summary": "Caleb asks for the hill country where the Anakim live in large walled cities, trusting the LORD to help him drive them out."
-    }
-   ]
-  }
- },
- "15": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "19, 18",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The borders of Judah's territory are traced in detail on every side, from the Salt Sea to the Mediterranean and from the southern wilderness up past Jerusalem.",
-    "Caleb drives the sons of Anak from Hebron, Othniel captures Debir and marries Caleb's daughter Achsah, and Achsah asks her father for springs of water and receives them.",
-    "A long register lists Judah's towns region by region, from the far south through the lowlands, hill country and wilderness, ending with the admission that Jerusalem's Jebusites stayed."
-   ],
-   "keyTakeaways": [
-    "Caleb's bold request in the previous chapter became reality. He actually drove out the Anakim from Hebron, showing that his faith led to action.",
-    "Achsah saw that her land needed water and asked for it directly. Her father responded generously, a picture of the value of asking for what we truly need.",
-    "The detailed boundaries and town lists show that God's promises landed in real places with real names, not in vague ideas.",
-    "The chapter ends honestly with a failure at Jerusalem. Even the leading tribe had places where it fell short of possessing the land fully."
-   ],
-   "themes": [
-    {
-     "title": "Promise Fulfilled",
-     "summary": "Following the LORD's instruction to Joshua, Caleb receives Hebron, the old city of Arba the ancestor of Anak, as his portion inside Judah."
-    },
-    {
-     "title": "Unfinished Conquest",
-     "summary": "Judah proves unable to remove the Jebusites from Jerusalem, so the narrator notes that the two peoples still share the city."
     }
    ]
   }
@@ -486,41 +278,6 @@
    ]
   }
  },
- "20": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "9"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The LORD tells Joshua to set up cities of refuge, as promised through Moses, where someone who killed a person by accident could escape the victim's avenging relative.",
-    "The person fleeing must explain the case to the city's elders, be protected until standing trial before the community, and may go home after the high priest dies.",
-    "Six cities are named, three on each side of the Jordan, open to Israelites and to foreigners living among them alike."
-   ],
-   "keyTakeaways": [
-    "God's law made a clear distinction between murder and accidental killing. Justice in Israel was meant to consider intent, not only outcome.",
-    "The cities of refuge restrained cycles of revenge. Rather than letting grief turn into private vengeance, God provided a place where the facts could be heard.",
-    "Refuge was not a loophole; the person still had to stand before the community for judgment. Protection and accountability were held together."
-   ],
-   "themes": [
-    {
-     "title": "Refuge",
-     "summary": "Someone who killed another person accidentally could run to one of these cities and be safe from the relative seeking revenge."
-    },
-    {
-     "title": "Justice",
-     "summary": "The elders were not to hand over the one who fled, since he killed his neighbor by accident and held no prior hatred."
-    },
-    {
-     "title": "Equality",
-     "summary": null
-    }
-   ]
-  }
- },
  "22": {
   "replace": [
    {
@@ -562,7 +319,7 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "refs": "13"
+    "refs": "13, 12"
    }
   ],
   "keep": {
