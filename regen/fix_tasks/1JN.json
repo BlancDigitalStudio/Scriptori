@@ -1,47 +1,4 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "5-7"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "8-10"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "9, 8, 10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "John opens by testifying that he and others heard, saw and touched the Word of life, Jesus, and they share this so readers can join their fellowship with the Father and Son."
-   ],
-   "keyTakeaways": [
-    "The Christian message is grounded in real, physical encounters with Jesus. The apostles were not passing along vague spiritual ideas but things they had seen and touched.",
-    "Knowing God is meant to lead to shared life with other believers and to a joy that is full, not to private religion.",
-    "Honesty about our sin is the doorway to freedom. Denial keeps us stuck, while confession opens us to God's forgiveness.",
-    "God's forgiveness is not a reluctant favor. It rests on his faithfulness and justice, made possible by the blood of Jesus."
-   ],
-   "themes": [
-    {
-     "title": "God's Light",
-     "summary": "The message heard from Christ is that God is light and there is no darkness in him at all."
-    }
-   ]
-  }
- },
  "2": {
   "replace": [
    {
@@ -53,17 +10,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "18-29"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "9-11"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -73,10 +19,15 @@
    "keyTakeaways": [
     "Falling into sin does not leave a believer without hope. Jesus stands as an advocate with the Father on behalf of those who fail.",
     "Claiming to know God means little if our lives look nothing like Jesus. Following him shows up in how we actually live.",
+    "Holding on to hatred leaves a person stumbling in the dark, unable to see where life is heading. Love for fellow believers keeps the path clear and steady.",
     "The pull of the world, whether physical cravings, envy of what we see, or pride in possessions, fades away, but doing God's will lasts.",
     "Staying anchored in the original message about Jesus protects us from teachers who would lead us away from him."
    ],
    "themes": [
+    {
+     "title": "Christ's Advocacy",
+     "summary": "John presents Jesus Christ the righteous as an advocate with the Father whose sacrifice, the propitiation for sin, reaches beyond the church to the whole world."
+    },
     {
      "title": "Worldliness",
      "summary": "Believers should not love the world or its things, for whoever loves the world does not have the Father's love in them."
@@ -94,44 +45,32 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-3"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "11-24"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "refs": "19-21"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "16, 17-18",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "20, 19, 21, 24",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "He contrasts God's children, who practice righteousness, with those who keep on sinning like the devil, explaining that Jesus came to take away sin and destroy the devil's works."
+    "He contrasts God's children, who practice righteousness, with those who keep on sinning like the devil, explaining that Jesus came to take away sin and destroy the devil's works.",
+    "Love for one another, unlike Cain's hatred, shows believers have passed from death to life; Christ's self-giving defines love, which must be practical, and obeying God brings confidence and the Spirit's assurance."
    ],
    "keyTakeaways": [
     "Being called God's children is not a title we earned. It flows from the lavish love of the Father, and it secures who we are now.",
     "Hope in Christ's return is not escapism. It motivates believers to pursue purity in the present.",
     "Hatred is treated with great seriousness. John links it to murder, showing that what we nurse in our hearts matters to God.",
-    "Love is proven by action. Seeing someone in need and closing our hearts to them calls into question whether God's love lives in us."
+    "Love is proven by action. Seeing someone in need and closing our hearts to them calls into question whether God's love lives in us.",
+    "Believers are not left at the mercy of a restless conscience. God knows them more completely than their own hearts do, and his verdict is the one that finally counts."
    ],
    "themes": [
     {
      "title": "God's Children",
      "summary": "The Father has shown such great love that believers are called the children of God."
+    },
+    {
+     "title": "Sacrificial Love",
+     "summary": "John defines love by pointing to Christ laying down his life for us, and concludes that believers should be willing to give their lives for one another."
+    },
+    {
+     "title": "Assurance",
+     "summary": "John answers a self-condemning heart by appealing to God's greater knowledge of all things, which steadies believers and gives them confidence before him."
     }
    ]
   }
@@ -140,99 +79,69 @@
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-6"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "7-16"
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "refs": "17-21"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "1-3"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "4"
    },
    {
     "field": "themes",
     "index": 0,
     "refs": "1, 2-3, 6",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8, 16, 7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "18, 17",
-    "summary": "sentence"
    }
   ],
   "keep": {
-   "mainIdeas": [],
+   "mainIdeas": [
+    "Because many false prophets are abroad, John tells believers to test the spirits, recognizing God's Spirit in those who confess that Jesus Christ came in the flesh, and assures them that God within them outmatches the world.",
+    "Since love comes from God, who is love and proved it by sending his Son for our sins, those who know him love one another, and his love comes to full maturity in them."
+   ],
    "keyTakeaways": [
+    "Not every spiritual claim deserves belief. Christians are called to examine teaching, and a key test is what it says about Jesus Christ having come in a real human body.",
+    "Believers do not face spiritual opposition in their own strength. The one who lives in them is stronger than anything at work in the world, which gives courage without arrogance.",
     "Real love begins with God, not us. He loved first and sent his Son, and our love for him and others is a response.",
     "Fear and love do not mix well. As we grow secure in God's love, the dread of punishment begins to lose its grip.",
     "Loving God cannot be separated from loving people. How we treat those around us shows whether our love for God is genuine."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "God's Love",
+     "summary": "Because love flows from God's very nature, John reasons that a person who never loves shows they do not truly know him."
+    },
+    {
+     "title": "Freedom from Fear",
+     "summary": "John sets love against fear, explaining that fear carries the torment of expected punishment, while love brought to completion leaves no room for it."
+    }
+   ]
   }
  },
  "5": {
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "refs": "6-13"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "4-5"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 5",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "11, 12-13",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "Everyone who believes Jesus is the Christ is born of God, loves God's children and keeps his commands, and that faith in Jesus as the Son of God is what overcomes the world.",
     "John assures believers that God hears prayers made according to his will, encourages prayer for a sinning brother, and ends by affirming Jesus as the true God and warning against idols."
    ],
    "keyTakeaways": [
     "God's commands are not crushing burdens. Loving him and obeying him go hand in hand and are not meant to grind us down.",
+    "Overcoming the world's pull does not depend on willpower. John links that victory to faith, to trusting that Jesus is the Son of God.",
     "Eternal life is not a vague reward but is found in a person. Having the Son means having life, and John wants believers to know that with confidence.",
     "Prayer rests on confidence that God listens when we ask in line with his will, which shapes both our boldness and our requests.",
     "Anything that takes God's place in our hearts can become an idol, so John's last word urges believers to guard their devotion."
    ],
    "themes": [
+    {
+     "title": "Overcoming Faith",
+     "summary": "Rather than human effort, John names faith as the means by which those born of God prevail over the world, specifically faith that Jesus is the Son of God."
+    },
+    {
+     "title": "Eternal Life",
+     "summary": "God's record about his Son is that eternal life is a gift located in Jesus, so having life depends on having the Son."
+    },
     {
      "title": "Confident Prayer",
      "summary": "Believers can be confident that if they ask anything according to God's will, he hears them."

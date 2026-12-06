@@ -3,22 +3,15 @@
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-4"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "5-16"
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "refs": "17-25"
    }
   ],
   "keep": {
-   "mainIdeas": [],
+   "mainIdeas": [
+    "Jude, brother of James, urges the called believers to defend the faith, because ungodly men have quietly slipped in, turning God's grace into license for immorality and denying the Lord Jesus.",
+    "Jude recalls Israel's unbelievers in the wilderness, rebellious angels and Sodom and Gomorrah as warnings, then condemns the intruders as greedy grumblers like Cain, Balaam and Korah, facing the judgment Enoch foretold."
+   ],
    "keyTakeaways": [
     "Grace is never permission to sin. Jude warns that treating God's kindness as an excuse for immorality is a serious distortion of the gospel.",
     "Even an archangel left judgment of the devil to the Lord. Humility in how we speak about spiritual matters and authority is wise.",

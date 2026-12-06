@@ -2,105 +2,22 @@
  "1": {
   "flags": [
    {
-    "field": "mainIdeas",
+    "field": "themes.summary",
     "index": 0,
-    "text": "Peter writes to scattered believers living as outsiders and praises God for giving them new birth into a living hope through Jesus' resurrection, with an inheritance kept safe in heaven.",
+    "text": "Peter traces the believer's new beginning to God's abundant mercy and anchors their hope in the resurrection of Jesus Christ from the dead.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "new birth into a living hope through"
-     ],
-     "OriginalGuide": [
-      "new birth into a living hope through jesus resurrection"
+      "the resurrection of jesus christ from the dead"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Their present trials refine faith like fire tests gold, and the salvation they now enjoy is the very grace the prophets searched for and angels long to see.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "trials refine faith like fire"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Christian hope is not wishful thinking. It rests on the fact that Jesus rose from the dead, and it points to an inheritance that cannot spoil or fade.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "jesus rose from the dead"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "People and their achievements wither like grass, but God's word lasts forever, giving a stable foundation for new life and sincere love.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "like grass but gods"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Through his great mercy God has given believers new birth into a living hope by raising Jesus Christ from the dead.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "new birth into a living hope",
-      "jesus christ from the dead"
-     ],
-     "OriginalGuide": [
-      "new birth into a living hope",
-      "great mercy god has given"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.6,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Since the one who called them is holy, believers are to be holy in every part of how they live.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Believers were not bought back with perishable silver or gold but with the precious blood of Christ, a spotless lamb.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "but with the precious blood of christ a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.16,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": [
-     "but with the precious blood of christ"
+     "the resurrection of jesus christ from the dead"
     ]
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Living Hope",
    "Holiness"
   ],
   "sources": [
@@ -110,70 +27,7 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Peter urges believers to drop malice and deceit, crave God's word like newborns crave milk, and come to Jesus, the living stone rejected by people but chosen by God.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the living stone rejected by"
-     ],
-     "OriginalGuide": [
-      "stone rejected by people"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Those who once were not a people are now God's chosen people and royal priesthood, called to declare his praises and live honorably so outsiders may glorify God.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "called to declare his praises"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Believers are a chosen people, a royal priesthood and a holy nation, called out of darkness into God's wonderful light to declare his praises.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "are a chosen people a royal priesthood"
-     ],
-     "OriginalGuide": [
-      "to declare his praises"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Christ personally carried our sins in his body on the cross so we could die to sin and live for righteousness, healed by his wounds.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "our sins in his body on the"
-     ],
-     "EverydayScripture": [
-      "our sins in his body on the",
-      "die to sin and live"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.15,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -185,99 +39,16 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Peter counsels wives to win unbelieving husbands through godly conduct and inner beauty, and tells husbands to honor their wives as fellow heirs of God's grace.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "husbands to honor their wives as fellow heirs of"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
-    "text": "When suffering for doing good, believers should not fear but honor Christ and be ready to explain their hope, remembering that Christ suffered once for sins to bring us to God.",
+    "text": "Those who suffer for doing right are blessed and should be ready to explain their hope, looking to Christ, who suffered once for sins to bring people to God and now rules over every power.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "be ready to explain their hope"
+      "should be ready to explain their hope",
+      "those who suffer for doing"
      ]
     },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Inner character, like a gentle and quiet spirit, is precious to God and lasts far longer than any outward style or appearance.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a gentle and quiet spirit"
-     ],
-     "OriginalGuide": [
-      "a gentle and quiet spirit"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Being ready to explain your hope does not mean winning debates. Peter pairs it with gentleness, respect and a clear conscience.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "with gentleness respect and a clear conscience"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.59,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "Christ, the righteous one, died for the unrighteous to bring us to God. Our access to God rests on what he did, not on our worthiness.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "for the unrighteous to bring"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "True beauty is the hidden person of the heart, a gentle and quiet spirit that God considers very valuable.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a gentle and quiet spirit"
-     ],
-     "OriginalGuide": [
-      "a gentle and quiet spirit"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Believers should not repay evil with evil or insult with insult, but give a blessing, because they were called to inherit one.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "not repay evil with evil or insult with insult but"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    }
   ],
@@ -292,24 +63,8 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "text": "Because the end of all things is near, Peter urges clear-minded prayer, deep love that covers many sins, cheerful hospitality, and using each gift to serve others for God's glory.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the end of all things is near"
-     ],
-     "OriginalGuide": [
-      "deep love that covers many sins"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
-    "text": "Believers should not be surprised by fiery trials but rejoice to share Christ's sufferings, never be ashamed of suffering as Christians, and entrust themselves to their faithful Creator.",
+    "text": "Peter prepares believers for fierce testing, saying that sharing Christ's sufferings leads to joy, that suffering as a Christian is no shame, and that sufferers should entrust themselves to their faithful Creator.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -319,20 +74,7 @@
       "entrust themselves to their faithful creator"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Above everything, believers should keep loving one another deeply, since love covers a multitude of sins.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "love covers a multitude of sins"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.24,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    }
   ],
@@ -348,68 +90,23 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Peter promises that the God of all grace will restore and strengthen them after suffering, then closes with greetings from Silvanus, Mark and the church with him.",
-    "risk": "elevated",
+    "text": "Peter closes with confidence that the God of all grace will make his suffering people complete and firm after a short time, then sends greetings through Silvanus, from Mark and from the church in Babylon.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "the god of all grace"
      ],
      "OriginalGuide": [
-      "the god of all grace will restore and strengthen",
-      "will restore and strengthen them after suffering"
+      "the god of all grace will"
      ]
     },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Leadership in God's church is about care, not control. Good leaders serve willingly, avoid greed, and lead by example.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "and lead by example"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Believers can throw all their worries onto God because he cares for them.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "because he cares for"
-     ],
-     "OriginalGuide": [
-      "because he cares for"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.67,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The devil prowls like a roaring lion looking for someone to devour, so believers must stay alert and resist him firm in faith.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "like a roaring lion looking for someone to devour"
-     ],
-     "OriginalGuide": [
-      "like a roaring lion looking for someone to devour",
-      "the devil prowls like a roaring lion"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Vigilance"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",

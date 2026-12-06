@@ -84,3 +84,69 @@
 - 1SA 25, 27: polygamy and no-survivor raids/lies reported, not approved.
 - 1SA 28: whether Samuel truly appeared at Endor debated; no encouragement of necromancy.
 - 1SA 31: Saul's suicide handled plainly and with care.
+
+## 1 Kings
+- 1KI 2: David's charges re Joab/Shimei and Solomon's executions presented as political narrative.
+- 1KI 9: Hiram's displeasure and forced labour reported without moralizing.
+- 1KI 12: v15 (turn of events "from the LORD") — sovereignty/responsibility balance kept modest.
+- 1KI 13: old prophet's lie and man of God's death — no speculation on reasons.
+- 1KI 14: KJV "sodomites" (v24) likely shrine prostitution; worded carefully.
+- 1KI 18: killing of Baal prophets (v40) narrative within covenant law, not a model.
+- 1KI 20: prophet struck / lion episode — hard passages, no speculation.
+- 1KI 22: lying spirit in Micaiah's vision — presented as his vision; no position taken.
+
+## Fix-round notes (pilot)
+- 1JN 5 mainIdeas[1] range includes 5:7 (Comma Johanneum); text mentions only Spirit, water, blood.
+- JUD mainIdeas[1] mentions Enoch prophecy as Jude quotes it.
+- 1PE 3: wives/husbands passage — wording stays close to the text.
+
+## 2 Kings
+- 2KI 1: fire on the soldiers (10-12) — God backing his word, not a model for revenge.
+- 2KI 2:23-24: "little children" likely youths; bears passage handled carefully.
+- 2KI 3:27: source/target of "great indignation" debated.
+- 2KI 5:18-19: Naaman's pardon request and "go in peace" read differently.
+- 2KI 6:33: speaker ambiguous.
+- 2KI 8:10: "may recover, yet shall surely die" explained variously.
+- 2KI 9-10: Jehu's violence/deceit not a model; 10:30 praise vs 10:29, 31.
+- 2KI 13:5 unnamed saviour; 13:21 not to support relic practices.
+- 2KI 16:3, 21:6: "pass through the fire" generally child sacrifice.
+- 2KI 18:25: Rab-shakeh's claim is enemy propaganda.
+- 2KI 20:19: Hezekiah's reply — humility or self-focus.
+- 2KI 22:20 vs 23:29: "in peace" vs death in battle.
+- 2KI 23:7: "sodomites" likely cult prostitutes.
+- 2KI 25:27-30: Jehoiachin's release as a hint of hope, not a stated promise.
+
+## Numbers
+- NUM 3: Levite clan totals sum to 22,300 vs v39 22,000 — not explained.
+- NUM 5: jealousy ritual described, not modelled.
+- NUM 8: Levite service age 25 here vs 30 in ch 4 — no harmonization asserted.
+- NUM 12: identity of the Cushite wife left open.
+- NUM 15: Sabbath-breaker stoning presented honestly, not applied today.
+- NUM 16: households vs 26:11 (Korah's sons survived) — worded carefully.
+- NUM 20: Moses' sin at Meribah debated; text names unbelief.
+- NUM 21: bronze serpent linked to Christ only via John 3:14.
+- NUM 22: God's anger at Balaam after permission debated.
+- NUM 24: star/sceptre (v17) as a Christian reading, not sole meaning.
+- NUM 25: Phinehas's act not a model for personal violence.
+- NUM 30: vow laws reflect patriarchal household; described, not prescribed.
+- NUM 31: killing of Midianite boys/women deeply troubling; presented as judgment tied to Peor.
+- NUM 35: high priest's death → Christ offered only as possible reading.
+
+## Deuteronomy
+- DEU 2, 3, 7, 20: destruction of Sihon/Og/Canaanite populations ethically hard; described, not commended.
+- DEU 7, 11, 28, 30: blessings/rain/restoration are covenant terms for Israel, not personal prosperity guarantees.
+- DEU 13: death penalty for enticement to idolatry is Israel's covenant law, not a model for coercion.
+- DEU 15, 23: servitude and interest laws reflect ancient economy; Israelite/foreigner distinction.
+- DEU 18: prophet like Moses — Acts 3, 7 apply to Jesus; also read as prophetic line.
+- DEU 19: eye for eye limits judicial punishment; not personal revenge.
+- DEU 21: captive wife, rebellious son hard texts; v23 cited in Gal 3:13.
+- DEU 22: sexual-conduct laws sensitive (25-27 protects victim); v5 application debated.
+- DEU 23: assembly exclusions debated; softened in Isa 56, Ruth.
+- DEU 24: divorce law discussed by Jesus (Matt 19, Mark 10); no settled position.
+- DEU 25: levirate marriage, vv11-12, Amalek command are hard texts.
+- DEU 28: siege cannibalism graphic.
+- DEU 29: v4 touches divine/human agency debate.
+- DEU 30: vv11-14 applied in Rom 10.
+- DEU 32: v8 textual variant; "devils" (v17) debated; vengeance imagery (41-42).
+- DEU 33: obscure poetic tribal blessings.
+- DEU 34: Moses' death and authorship question — no settled view.
