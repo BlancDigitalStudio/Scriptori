@@ -1,0 +1,50 @@
+{
+ "files": {
+  "Bible_Study_1_Corinthians_to_Philippians.json": {
+   "chapters": 45,
+   "errors": []
+  },
+  "Bible_Study_2_Kings_to_Proverbs.json": {
+   "chapters": 346,
+   "errors": []
+  },
+  "Bible_Study_Colossians_to_Philemon.json": {
+   "chapters": 26,
+   "errors": []
+  },
+  "Bible_Study_Ecclesiastes_to_Amos.json": {
+   "chapters": 229,
+   "errors": []
+  },
+  "Bible_Study_Hebrews_to_Jude.json": {
+   "chapters": 34,
+   "errors": []
+  },
+  "Bible_Study_Matthew_to_Romans.json": {
+   "chapters": 133,
+   "errors": []
+  },
+  "Bible_Study_Numbers_to_1_Kings.json": {
+   "chapters": 196,
+   "errors": []
+  },
+  "Bible_Study_Obadiah_to_Malachi.json": {
+   "chapters": 41,
+   "errors": []
+  },
+  "Bible_Study_Revelation.json": {
+   "chapters": 22,
+   "errors": []
+  }
+ },
+ "errors": [],
+ "baselineCommit": "5e211c16b266a48d1d09b04885a01de8f517c64f",
+ "modifiedOutsideScope": [],
+ "chaptersInStudyGuide": 1072,
+ "booksInStudyGuide": 63,
+ "statusCounts": {
+  "generated": 102,
+  "pending": 969,
+  "similarity_reviewed": 1
+ }
+}

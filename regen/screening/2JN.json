@@ -1,0 +1,103 @@
+{
+ "1": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "John, calling himself the elder, writes to a chosen lady and her children, rejoicing that some of them are living by the truth as the Father commanded.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "chosen lady and her children",
+      "as the father commanded"
+     ],
+     "OriginalGuide": [
+      "as the father commanded"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "He reminds them of the command they have had from the start, to love one another, explaining that love means living by God's commands.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "love means living by gods commands"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Truth and love belong together. John holds them side by side, showing that caring for people never means abandoning what is true about Jesus.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "truth and love belong together"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.32,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "The elder was overjoyed to find some of the lady's children living in the truth, just as the Father commanded.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "in the truth just as the father commanded",
+      "to find some of"
+     ],
+     "OriginalGuide": [
+      "in the truth just as the father commanded",
+      "to find some of"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.73,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Love means walking according to God's commands, and the command heard from the beginning is to walk in love.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "to gods commands and",
+      "according to gods commands"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Anyone who runs ahead and does not remain in Christ's teaching does not have God, but whoever remains in it has both the Father and the Son.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "has both the father and the son",
+      "anyone who runs ahead and does not"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Love"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "5-18"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "19-27"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "17-18"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "12, 2-4",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "5, 6-8",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "James, a servant of Jesus Christ writing to scattered believers, tells them to meet trials with joy, because testing builds endurance that makes faith mature and complete."
+   ],
+   "keyTakeaways": [
+    "Hard seasons are not wasted. James says testing can produce a steady, lasting endurance, so a painful stretch may be shaping you into someone more whole.",
+    "You can bring your confusion to God without fear of being scolded. He gives wisdom freely to those who ask and trust him rather than hedge their bets.",
+    "Blaming God for our temptations misses the real source. Sin usually starts with our own desires, grows when we feed them, and ends in death if left unchecked.",
+    "Hearing a sermon or reading Scripture is only half the job. Faith becomes real when it changes how we speak and how we treat vulnerable people."
+   ],
+   "themes": [
+    {
+     "title": "Obedience",
+     "summary": "Believers must be doers of the word and not just hearers, or they are only fooling themselves."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-9"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2-4, 9",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "13, 12",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "26, 17, 20",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Breaking even one point of God's law makes a person a lawbreaker, so believers should speak and act as people who will be judged, remembering that mercy triumphs over judgment.",
+    "Faith that never shows itself in action is dead, James argues, pointing to Abraham offering Isaac and Rahab sheltering the messengers as faith proven by what they did."
+   ],
+   "keyTakeaways": [
+    "How we treat people in church reveals what we really value. Favoring the impressive and sidelining the poor contradicts the faith we claim in Jesus.",
+    "God often sees riches where the world sees poverty. Those with little money may be rich in faith and heirs of his kingdom.",
+    "Nobody gets to pick the sins that matter. Seeing ourselves as lawbreakers too should make us quicker to show mercy to others.",
+    "Kind words without help are empty. If someone lacks food or clothing, faith responds with practical care, not just good wishes.",
+    "Even demons believe God exists. Saving faith is more than agreeing with facts; it trusts God enough to act, as Abraham and Rahab did."
+   ],
+   "themes": []
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-5"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "13-18"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "5, 6, 8",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "17, 13, 18",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The tongue is pictured as a fire and a restless poison that no one can fully tame, and it is wrong that the same mouth praises God and curses people made in his image."
+   ],
+   "keyTakeaways": [
+    "Words carry far more power than their size suggests. A single careless comment can spread damage like a spark in dry brush, so speech deserves real attention.",
+    "Every person bears God's likeness, so cursing or tearing down others is inconsistent with worshiping the God who made them.",
+    "Wisdom is measured less by how smart we sound and more by humility, gentleness and good deeds. Bitter envy is a sign something is off.",
+    "Peacemakers plant seeds that grow into a harvest of righteousness. Choosing peace over winning arguments is part of living wisely."
+   ],
+   "themes": [
+    {
+     "title": "Human Dignity",
+     "summary": "With the same tongue we praise the Father and curse people who are made in God's likeness."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "4-10"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "6, 7, 10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Quarrels among believers come from selfish cravings at war inside them, and their prayers go unanswered because they either do not ask or ask only to feed their pleasures.",
+    "Believers must stop slandering and judging one another, stop boasting about future plans as if life were in their control, and do the good they know they should do."
+   ],
+   "keyTakeaways": [
+    "Many conflicts are not really about the other person. They often grow out of wants inside us that we have not surrendered to God.",
+    "Prayer is not a tool for getting whatever we want. God cares about the motives behind our requests, not just the words.",
+    "Pride puts us at odds with God, but humility opens the door to more of his grace. He lifts up those who lower themselves before him.",
+    "Only God is the true lawgiver and judge. When we tear others down, we take a seat that is not ours.",
+    "Life is short and uncertain, like morning mist. Making plans is fine, but holding them loosely with a sense of dependence on God is wise."
+   ],
+   "themes": [
+    {
+     "title": "Nearness to God",
+     "summary": "When people come near to God he comes near to them, and they are called to clean their hands and purify their divided hearts."
+    },
+    {
+     "title": "Life's Brevity",
+     "summary": "No one knows what tomorrow brings, for life is like a vapor that shows up briefly and then vanishes."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "12"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "refs": "13-18"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "16, 13-15, 17-18",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "James warns wealthy oppressors that their hoarded riches are rotting and that the withheld wages of their field workers cry out to the Lord, who has heard.",
+    "Believers are urged to wait patiently for the Lord's coming like a farmer awaiting rain, not grumbling against each other and following the example of the prophets and Job.",
+    "The letter closes by calling believers to pray in every circumstance, call the elders for the sick, confess sins to one another, and lovingly bring back anyone who wanders from truth."
+   ],
+   "keyTakeaways": [
+    "God notices injustice even when the powerful seem untouchable. Cheating workers and living in selfish luxury are serious matters before him.",
+    "Patience is not passive waiting; it means steadying your heart while trusting God's timing, much as a farmer trusts the rains will come.",
+    "The story of Job reminds us that God's purposes in suffering end in compassion and mercy, even when the middle is long and painful."
+   ],
+   "themes": [
+    {
+     "title": "Patience",
+     "summary": "Like a farmer who waits for the early and late rains to bring the valuable crop, believers should be patient until the Lord comes."
+    },
+    {
+     "title": "Justice",
+     "summary": null
+    }
+   ]
+  }
+ }
+}

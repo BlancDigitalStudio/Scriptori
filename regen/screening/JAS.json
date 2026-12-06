@@ -1,0 +1,321 @@
+{
+ "1": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "He urges anyone short on wisdom to ask a generous God with steady trust, reminds rich and poor that earthly status fades, and explains that temptation grows from our own desires, not from God.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "own desires not from god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Believers should listen quickly, speak and anger slowly, and actually do what God's word says, showing real faith through a controlled tongue, care for orphans and widows, and moral purity.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "for orphans and widows and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.27,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "God does not change like shifting shadows; every truly good thing in your life is a gift from a steady, generous Father.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "does not change like shifting shadows"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.1,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "The person who holds steady under testing is blessed and will receive the crown of life God promised to those who love him.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "will receive the crown of life",
+      "promised to those who love him"
+     ],
+     "OriginalGuide": [
+      "will receive the crown of life",
+      "promised to those who love him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.59,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Anyone who lacks wisdom can ask God, who gives generously to everyone without scolding, and it will be given.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "ask god who gives generously to"
+     ],
+     "EverydayScripture": [
+      "ask god who gives generously to"
+     ],
+     "OriginalGuide": [
+      "to everyone without scolding and",
+      "ask god who gives"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.56,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Perseverance",
+   "Wisdom"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "James rebukes believers who give the best seats to a wealthy visitor while sending a poor man to stand, calling favoritism a sin against the royal law of loving your neighbor.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the royal law of loving your neighbor"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Showing special honor to a man with a gold ring and fine clothes while dismissing a poor man in shabby clothes is sinful favoritism.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "a poor man in shabby clothes",
+      "a gold ring and fine"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.12,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Judgment will be merciless to anyone who has shown no mercy, but mercy wins out over judgment.",
+    "risk": "elevated",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.63,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Just as a body without the spirit is dead, faith without works is dead too.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "body without the spirit is dead"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Impartiality",
+   "Mercy"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "James warns that teachers face stricter judgment and explains that the tongue, though small like a horse's bit or a ship's rudder, steers the whole course of a life.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "james warns that teachers face stricter judgment and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "True wisdom shows itself in humble, good conduct, while jealousy and selfish ambition come from below; heavenly wisdom is pure, peaceful, gentle, merciful and sincere.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "jealousy and selfish ambition come from"
+     ],
+     "OriginalGuide": [
+      "wisdom shows itself in humble"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "The tongue is a small part of the body, yet like a tiny spark it can set a whole forest ablaze.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the tongue is a small part of the body"
+     ],
+     "OriginalGuide": [
+      "the tongue is a small part of the body yet"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.62,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Wisdom from above is pure, peace-loving, gentle, open to reason, full of mercy and good fruit, impartial and sincere.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "full of mercy and good fruit impartial and sincere"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.54,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Speech"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "4": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Friendship with the world makes a person God's enemy, so James calls them to humble themselves, submit to God, resist the devil, draw near to God and grieve over sin.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to god resist the devil",
+      "near to god and"
+     ],
+     "EverydayScripture": [
+      "draw near to god and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "God opposes the proud but gives grace to the humble, so his people should submit to him.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "god opposes the proud but gives grace to the humble"
+     ],
+     "EverydayScripture": [
+      "god opposes the proud"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Humility"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "5": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Honesty should be so normal for us that oaths become unnecessary; a plain yes or no should be enough.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "yes or no should be enough"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Prayer is meant for every season, whether trouble, joy or sickness, and Elijah shows that ordinary people's earnest prayers matter to God.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "that ordinary peoples earnest prayers"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "The earnest prayer of a righteous person is powerful, so believers should confess sins to each other and pray for each other's healing.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "sins to each other and pray for each"
+     ],
+     "EverydayScripture": [
+      "prayer of a righteous person"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.15,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

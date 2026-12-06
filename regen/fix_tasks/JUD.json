@@ -1,0 +1,45 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-4"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "5-16"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "17-25"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [],
+   "keyTakeaways": [
+    "Grace is never permission to sin. Jude warns that treating God's kindness as an excuse for immorality is a serious distortion of the gospel.",
+    "Even an archangel left judgment of the devil to the Lord. Humility in how we speak about spiritual matters and authority is wise.",
+    "People who look impressive can be spiritually empty, like clouds that bring no rain or trees with no fruit.",
+    "Guarding your own faith is active work: growing in it, praying, and staying in God's love while waiting for Christ's mercy.",
+    "Those who doubt or drift need compassion and rescue, not just condemnation, though helping them requires care not to be drawn into sin ourselves."
+   ],
+   "themes": [
+    {
+     "title": "Defending Faith",
+     "summary": "Jude urges believers to contend earnestly for the faith that was delivered to God's people once for all."
+    },
+    {
+     "title": "Divine Judgment",
+     "summary": null
+    },
+    {
+     "title": "God's Keeping",
+     "summary": "God is able to keep believers from stumbling and present them blameless before his glory with great joy."
+    }
+   ]
+  }
+ }
+}

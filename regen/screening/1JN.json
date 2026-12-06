@@ -1,0 +1,466 @@
+{
+ "1": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The core message is that God is pure light with no darkness, so claiming closeness to him while living in darkness is a lie, but walking in the light brings fellowship and cleansing.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "in darkness is a lie"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.53,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Pretending we have no sin is self-deception, yet when we honestly confess our sins, God is faithful and just to forgive us and cleanse us completely.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "our sins god is faithful and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.42,
+    "kjvQuote": [
+     "is faithful and just to forgive us"
+    ]
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "The apostles proclaim what they have seen and heard so readers may share their fellowship, which is with the Father and his Son Jesus Christ.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "have seen and heard so"
+     ],
+     "OriginalGuide": [
+      "with the father and his son"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "If we confess our sins, God is faithful and just to forgive them and cleanse us from all unrighteousness.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "if we confess our sins"
+     ],
+     "OriginalGuide": [
+      "our sins god is faithful and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Fellowship",
+   "Confession"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "John writes so believers will not sin, but if they do, Jesus the righteous one pleads for them before the Father and is the atoning sacrifice for the whole world's sins.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "is the atoning sacrifice for"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "John warns that many antichrists have arisen who deny that Jesus is the Christ, and urges believers to remain in the truth they first heard and in Christ.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "that jesus is the christ"
+     ],
+     "OriginalGuide": [
+      "who deny that jesus is the christ"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Hatred blinds people and leaves them stumbling in the dark, while love keeps us walking in the light with clear sight.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "walking in the light"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "When anyone sins, believers have an advocate with the Father, Jesus Christ the righteous, who is the atoning sacrifice for their sins.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "is the atoning sacrifice for"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.32,
+    "kjvQuote": [
+     "have an advocate with the father jesus christ the righteous"
+    ]
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Advocacy",
+   "Abiding"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "John marvels at the Father's love that makes believers God's children, and says those who hope to be like Christ when he appears will purify themselves.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "like christ when he appears"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.53,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Love for fellow believers, shown in practical sacrifice like Christ laying down his life, proves we have passed from death to life and gives our hearts confidence before God.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "we have passed from death to life"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.18,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "When our own hearts condemn us, God is greater than our hearts and knows everything, which can steady an anxious conscience.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "god is greater than our hearts and"
+     ],
+     "OriginalGuide": [
+      "god is greater than our hearts and knows everything"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.7,
+    "kjvQuote": [
+     "condemn us god is greater than our"
+    ]
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "We know what love is because Christ laid down his life for us, so we should lay down our lives for our brothers and sisters.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "christ laid down his life for us",
+      "lay down our lives for our brothers",
+      "we know what love is"
+     ],
+     "EverydayScripture": [
+      "laid down his life for"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.23,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Even when our hearts condemn us, God is greater than our hearts and knows everything.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "god is greater than our hearts and"
+     ],
+     "OriginalGuide": [
+      "god is greater than our hearts and knows everything",
+      "when our hearts condemn us"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.85,
+    "kjvQuote": [
+     "condemn us god is greater than our"
+    ]
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Assurance"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "4": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "John tells believers to test every spirit, since false prophets abound, and teaches that the Spirit of God confesses that Jesus Christ has come in the flesh.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "that jesus christ has come in the flesh"
+     ],
+     "OriginalGuide": [
+      "that jesus christ has come in the flesh"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Love comes from God, who is love, and he showed it most clearly by sending his only Son as the sacrifice for our sins so we could live through him.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "love comes from god",
+      "sacrifice for our sins"
+     ],
+     "OriginalGuide": [
+      "by sending his only son"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "God's perfected love removes fear of judgment, and anyone who claims to love the unseen God while hating a fellow believer they can see is lying.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "anyone who claims to"
+     ],
+     "OriginalGuide": [
+      "to love the unseen god while hating a"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Spiritual claims should be tested, not swallowed whole. A key test is what someone says about Jesus truly coming as a human being.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "spiritual claims should be tested"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Believers do not need to be intimidated by the world's opposition, because the one living in them is greater than the one in the world.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "in them is greater than the one in the world"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.62,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Believers should not trust every spirit but test whether they come from God, since many false prophets have gone out into the world.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "many false prophets have gone out into the world",
+      "every spirit but test"
+     ],
+     "OriginalGuide": [
+      "from god since many false prophets"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Whoever does not love does not know God, because God is love.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "whoever does not love does not know god because god is love"
+     ],
+     "EverydayScripture": [
+      "whoever does not love does not know god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "There is no fear in love, for perfect love drives out fear, since fear is tied to punishment.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "there is no fear in love",
+      "perfect love drives out fear"
+     ],
+     "OriginalGuide": [
+      "love drives out fear"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Discernment"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "5": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Everyone who believes Jesus is the Christ is born of God, loves God's children, and keeps his commands, and this faith in Jesus as God's Son overcomes the world.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "jesus is the christ is born of god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": [
+     "jesus is the christ is born of god"
+    ]
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "God himself testifies about his Son, with the Spirit, the water and the blood agreeing, and his testimony is that eternal life is found in the Son.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the spirit the water and the blood"
+     ],
+     "OriginalGuide": [
+      "eternal life is found in"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.59,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Victory over the world's pressures does not come from willpower but from trusting that Jesus is the Son of God.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "that jesus is the son of god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": [
+     "that jesus is the son of god"
+    ]
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Everyone born of God overcomes the world, and the victory that conquers the world is our faith.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "everyone born of god overcomes the world"
+     ],
+     "OriginalGuide": [
+      "everyone born of god overcomes the world and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.67,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "God's testimony is that he has given us eternal life and this life is found in his Son.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "has given us eternal life and this life is"
+     ],
+     "OriginalGuide": [
+      "testimony is that he has given us eternal life and",
+      "life is found in his son"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.92,
+    "kjvQuote": [
+     "us eternal life and this life is"
+    ]
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

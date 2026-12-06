@@ -18,6 +18,10 @@ warm, human English. No KJV-style phrasing ("thee", "unto", "behold", inverted s
 explained by context. No hype, no clichés, no generic lines that could fit any chapter, no repetitive
 openers (vary sentence shapes; avoid starting many items with "God..." or "This chapter...").
 Avoid direct quotation of any translation (including KJV); express meaning in your own words.
+IMPORTANT: do not slip into wording you remember from modern translations (NIV, ESV, NLT, etc.) — e.g.
+"mercy triumphs over judgment", "shabby clothes", "fearfully and wonderfully made". Theme summaries
+especially must NOT be a modern re-translation of the verse: explain what it says or shows in fresh,
+explanatory wording of your own (you may keep proper nouns and ordinary key nouns).
 
 ## Fields
 **mainIdeas** (exact count from spec): what the chapter communicates. Each one a complete sentence of about

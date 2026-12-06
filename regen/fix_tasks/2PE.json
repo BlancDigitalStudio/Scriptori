@@ -1,0 +1,140 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-4"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "refs": "16-21"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "5-7, 8",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "16, 17-18",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "He urges them to work hard at adding goodness, knowledge, self-control, endurance, godliness, kindness and love to their faith, so their lives are fruitful and their calling confirmed.",
+    "Knowing his death is near, Peter insists the message about Christ is not a clever myth, since he witnessed Jesus' glory on the mountain, and Scripture came from the Holy Spirit."
+   ],
+   "keyTakeaways": [
+    "Believers are not left to scrape together spiritual resources alone. God's power has already provided what is needed to live a life that honors him.",
+    "Grace does not make effort pointless. Peter calls for real diligence in growing character, one quality building on another, ending in love.",
+    "Forgetting how much we have been forgiven makes us spiritually shortsighted. Remembering grace keeps our growth alive.",
+    "Reminders are not a waste of time. Even mature believers need to hear core truths again, and Peter made it a priority until his last days."
+   ],
+   "themes": [
+    {
+     "title": "Scripture",
+     "summary": "Prophecy never came from human will; holy people of God spoke as the Holy Spirit carried them along."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "4-10"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 2-3",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "9, 5, 7",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "19, 18, 20",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Peter warns that false teachers will sneak destructive ideas into the church, deny the Lord who bought them, and exploit believers out of greed, bringing judgment on themselves.",
+    "He describes these teachers as arrogant, sensual and greedy like Balaam, promising freedom while enslaved to corruption, and says turning back from known truth leaves people worse off."
+   ],
+   "keyTakeaways": [
+    "Not every confident religious voice can be trusted. Greed, sensuality and contempt for authority are warning signs that a teacher has gone wrong.",
+    "God's patience should not be mistaken for indifference. History shows he takes evil seriously and will bring judgment in his time.",
+    "Lot was distressed day after day by the wickedness around him, and God rescued him. God knows how to deliver his people out of trials.",
+    "Promises of freedom can be a trap. Whatever controls a person becomes their master, so true freedom is not doing whatever we feel like.",
+    "Knowing the truth carries responsibility. Hearing the way of righteousness and then turning away from it is a serious and tragic step."
+   ],
+   "themes": []
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "8-10"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "11-18"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "refs": "3-7"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "8-9"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "9, 8, 15",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "13, 10-12",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "18, 17",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Peter writes to stir their memory of the prophets and apostles, warning that mockers will come in the last days, sneering that Christ's promised return has not happened."
+   ],
+   "keyTakeaways": [
+    "Knowing how the story ends should shape how we live now. Future hope is meant to produce holiness, peace and diligence today.",
+    "Even the apostles admitted some Scripture is hard to understand. Humility and steadiness protect us from twisting it to our own harm.",
+    "The Christian life is ongoing growth in grace and in knowing Jesus, not a finish line reached at conversion."
+   ],
+   "themes": []
+  }
+ }
+}
