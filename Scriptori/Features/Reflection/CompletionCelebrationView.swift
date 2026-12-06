@@ -33,17 +33,15 @@ struct CompletionCelebrationView: View {
     var body: some View {
         ZStack {
             if result.streak.milestone != nil {
-                ConfettiView(colors: [palette.accent, .yellow, .orange, .white])
+                ConfettiView(colors: [palette.accent, Color(hex: 0xA9DDF0), Color(hex: 0x4E9FC0), .white])
             }
             VStack(spacing: 24) {
                 Spacer()
                 ZStack {
                     Circle()
-                        .fill(RadialGradient(colors: [.orange.opacity(0.55), .clear], center: .center, startRadius: 10, endRadius: 140))
+                        .fill(RadialGradient(colors: [Color(hex: 0x6FB8D6).opacity(0.5), .clear], center: .center, startRadius: 10, endRadius: 140))
                         .frame(width: 280, height: 280)
-                    Image(systemName: "flame.fill")
-                        .font(.system(size: 110))
-                        .foregroundStyle(LinearGradient(colors: [.yellow, .orange, .red], startPoint: .top, endPoint: .bottom))
+                    RippleDrop(size: 96)
                         .symbolEffect(.bounce, value: displayedCount)
                         .scaleEffect(flameScale)
                 }
@@ -71,7 +69,7 @@ struct CompletionCelebrationView: View {
                 }
                 Spacer()
                 Button("Done", action: onDone)
-                    .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.isLight ? .white : .black))
+                    .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.onForeground))
                     .padding(.horizontal, 24)
                     .padding(.bottom, 24)
             }

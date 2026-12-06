@@ -257,11 +257,6 @@ struct ReflectionView: View {
         let choices = chapter.reflection.questions.first { $0.id == answer.questionID }?.choices ?? []
         let cited = chapter.citedVerses(in: answer.prompt)
         return VStack(alignment: .leading, spacing: 20) {
-            Text("Question \(index + 1) of \(questionCount)")
-                .font(.caption.weight(.semibold))
-                .textCase(.uppercase)
-                .tracking(1.2)
-                .foregroundStyle(palette.secondaryForeground)
             Text(answer.prompt)
                 .font(Typography.display(26))
                 .fixedSize(horizontal: false, vertical: true)
@@ -416,7 +411,7 @@ struct ReflectionView: View {
                     Text(isLastStep ? (mode == .edit ? "Save changes" : "Complete today") : "Continue")
                 }
             }
-            .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.isLight ? .white : .black))
+            .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.onForeground))
             .disabled(!canAdvance || isSubmitting)
             .opacity(canAdvance ? 1 : 0.5)
         }
@@ -515,9 +510,9 @@ private struct RereadSheet: View {
                             Image(systemName: "bookmark.fill").foregroundStyle(.orange)
                         }
                     }
-                    .listRowBackground(isMarked ? Color.orange.opacity(0.12) : nil)
+                    .listRowBackground(isMarked ? palette.accent.opacity(0.14) : nil)
                     .swipeActions(edge: .trailing) {
-                        Button("Quote") { onQuote(verse) }.tint(.indigo)
+                        Button("Quote") { onQuote(verse) }.tint(palette.accent)
                     }
                     .id(verse.number)
                 }

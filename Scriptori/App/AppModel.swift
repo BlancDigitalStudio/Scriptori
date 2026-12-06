@@ -78,7 +78,22 @@ final class AppModel {
     var errorMessage: String?
 
     enum Tab: Hashable {
-        case today, journal, chapters, bookmarks, profile
+        case today, chapters, study, progress, profile
+    }
+
+    /// The three collections stacked under the My Study tab.
+    enum StudySection: String, CaseIterable, Identifiable {
+        case bookmarks, journal, notes
+
+        var id: String { rawValue }
+        var title: String { rawValue.capitalized }
+        var symbol: String {
+            switch self {
+            case .bookmarks: "bookmark.fill"
+            case .journal: "book.closed.fill"
+            case .notes: "note.text"
+            }
+        }
     }
 
     /// Chapters checked in on, derived from the journal.
@@ -86,6 +101,17 @@ final class AppModel {
 
     /// Verses saved with the bookmark: the journal's, plus the live marks on today's chapter.
     var bookmarks: Bookmarks { Bookmarks(entries: reflections, current: today?.session.progress) }
+
+    /// Notes written under verse cards: the journal's, plus the live ones on today's chapter.
+    var verseNotes: VerseNotes { VerseNotes(entries: reflections, current: today?.session.progress) }
+
+    /// What was done each day, for the monthly grid on Progress.
+    var activity: ActivityLog { ActivityLog(entries: reflections, recentDays: profile?.streak.recentDays ?? []) }
+
+    /// The look back at `quarter`, for the wrap.
+    func wrap(for quarter: Quarter) -> QuarterlyWrap {
+        QuarterlyWrap(quarter: quarter, entries: reflections, recentDays: profile?.streak.recentDays ?? [])
+    }
 
     /// The week so far, for the recap shown on the week's last day.
     var weeklyRecap: WeeklyRecap {
@@ -96,6 +122,18 @@ final class AppModel {
     var isWeeklyRecapDue = false
 
     var selectedTab: Tab = .today
+    /// Which collection My Study shows, picked from the stack that opens over its tab.
+    var studySection: StudySection = .bookmarks
+
+    /// The colour palette picked on Profile; kept on this device.
+    var theme: AppTheme = AppTheme(rawValue: UserDefaults.standard.string(forKey: AppTheme.storageKey) ?? "") ?? .default {
+        didSet { UserDefaults.standard.set(theme.rawValue, forKey: AppTheme.storageKey) }
+    }
+
+    /// Light, dark, or whatever the system uses, picked on Profile. Saved on this device.
+    var appearance: Appearance = Appearance(rawValue: UserDefaults.standard.string(forKey: Appearance.storageKey) ?? "") ?? .system {
+        didSet { UserDefaults.standard.set(appearance.rawValue, forKey: Appearance.storageKey) }
+    }
 
     enum BookChoice: Equatable {
         case firstBook
@@ -111,8 +149,10 @@ final class AppModel {
 
     func recommendedBooks(for answers: OnboardingAnswers? = nil, excluding excludedID: String? = nil) -> [BibleBook] {
         let answers = answers ?? profile?.onboarding
+        // Books the reader has already finished aren't suggested again; they stay in the full list.
+        let history = history
         return BookRecommender.recommend(
-            from: books.filter { $0.id != excludedID },
+            from: books.filter { $0.id != excludedID && !history.hasFinished($0) },
             intent: answers?.intent,
             familiarity: answers?.familiarity
         )

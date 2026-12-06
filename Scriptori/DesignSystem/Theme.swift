@@ -6,13 +6,17 @@ struct Palette: Identifiable, Hashable {
     let id: String
     let colors: [Color]
     let accent: Color
+    var isLight = false
+    /// Built from light/dark colour pairs, so it follows light and dark mode: then
+    /// `foreground` adapts too, and `isLight` is not used.
+    var isAdaptive = false
 
     static let dawn = Palette(id: "dawn", colors: [Color(hex: 0x2B1E3F), Color(hex: 0x7A4A6E), Color(hex: 0xE59A7A)], accent: Color(hex: 0xFFD3A8))
     static let meadow = Palette(id: "meadow", colors: [Color(hex: 0x10261E), Color(hex: 0x2F5D46), Color(hex: 0x9CC59A)], accent: Color(hex: 0xD8F0C8))
     static let ocean = Palette(id: "ocean", colors: [Color(hex: 0x0B1A2F), Color(hex: 0x1E4C72), Color(hex: 0x6FB1C8)], accent: Color(hex: 0xBFE9F5))
     static let dusk = Palette(id: "dusk", colors: [Color(hex: 0x14122B), Color(hex: 0x433A7A), Color(hex: 0xB28DD6)], accent: Color(hex: 0xE6D4FF))
     static let ember = Palette(id: "ember", colors: [Color(hex: 0x2A140E), Color(hex: 0x7E3B22), Color(hex: 0xE8A25C)], accent: Color(hex: 0xFFE0B5))
-    static let paper = Palette(id: "paper", colors: [Color(hex: 0xF7F1E6), Color(hex: 0xEFE4D2), Color(hex: 0xE3D3B8)], accent: Color(hex: 0x7A5230))
+    static let paper = Palette(id: "paper", colors: [Color(hex: 0xF7F1E6), Color(hex: 0xEFE4D2), Color(hex: 0xE3D3B8)], accent: Color(hex: 0x7A5230), isLight: true)
 
     static let all: [Palette] = [.dawn, .meadow, .ocean, .dusk, .ember, .paper]
 
@@ -20,8 +24,15 @@ struct Palette: Identifiable, Hashable {
         all.first { $0.id == name } ?? .dawn
     }
 
-    var isLight: Bool { id == "paper" }
-    var foreground: Color { isLight ? Color(hex: 0x2A2118) : .white }
+    var foreground: Color {
+        if isAdaptive { return Color(light: 0x2A2118, dark: 0xFFFFFF) }
+        return isLight ? Color(hex: 0x2A2118) : .white
+    }
+    /// Text on a button filled with `foreground`.
+    var onForeground: Color {
+        if isAdaptive { return Color(light: 0xFFFFFF, dark: 0x000000) }
+        return isLight ? .white : .black
+    }
     var secondaryForeground: Color { foreground.opacity(0.65) }
 
     var gradient: LinearGradient {
@@ -34,6 +45,11 @@ extension Color {
     static let brandTint = Color(UIColor { traits in
         traits.userInterfaceStyle == .dark ? UIColor(Color(hex: 0xE59A7A)) : UIColor(Color(hex: 0x7A4A6E))
     })
+
+    /// One colour in light mode and another in dark mode.
+    init(light: UInt32, dark: UInt32) {
+        self.init(UIColor { $0.userInterfaceStyle == .dark ? UIColor(Color(hex: dark)) : UIColor(Color(hex: light)) })
+    }
 
     init(hex: UInt32, opacity: Double = 1) {
         self.init(

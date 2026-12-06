@@ -189,7 +189,7 @@ struct ChapterMainIdeasCard: View {
                     HStack(alignment: .firstTextBaseline, spacing: 14) {
                         Text("\(index + 1)")
                             .font(.subheadline.weight(.bold))
-                            .foregroundStyle(palette.isLight ? Color.white : Color.black)
+                            .foregroundStyle(palette.onForeground)
                             .frame(width: 28, height: 28)
                             .background(palette.accent, in: .circle)
                         Text(idea)
@@ -378,7 +378,7 @@ struct ReflectionPromptCard: View {
                     .foregroundStyle(palette.secondaryForeground)
             }
             Button("Continue your reflection", systemImage: "arrow.right") { onFeelingSelected(feeling) }
-                .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.isLight ? .white : .black))
+                .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.onForeground))
         }
     }
 

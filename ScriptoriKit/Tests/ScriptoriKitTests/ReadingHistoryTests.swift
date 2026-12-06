@@ -26,6 +26,18 @@ struct ReadingHistoryTests {
         #expect(history.latest?.chapterID == "GEN.2")
     }
 
+    @Test func aBookIsFinishedOnceEveryChapterHasACheckIn() {
+        let philippians = books[2]
+        let partway = ReadingHistory(entries: (1...3).map { entry("PHP.\($0)", day: "2026-11-0\($0)", hour: 9) })
+        #expect(!partway.hasFinished(philippians))
+        let done = ReadingHistory(entries: (1...4).map { entry("PHP.\($0)", day: "2026-11-0\($0)", hour: 9) })
+        #expect(done.hasFinished(philippians))
+        // Starting it again doesn't make it unfinished.
+        let reread = ReadingHistory(entries: (1...4).map { entry("PHP.\($0)", day: "2026-11-0\($0)", hour: 9) } + [entry("PHP.1", day: "2026-11-09", hour: 9)])
+        #expect(reread.hasFinished(philippians))
+        #expect(!done.hasFinished(books[0]))
+    }
+
     @Test func resumesAtTheFirstChapterWithoutACheckIn() {
         let history = ReadingHistory(entries: [entry("PHP.1", day: "2026-11-01", hour: 9), entry("PHP.3", day: "2026-11-03", hour: 9)])
         #expect(history.nextPosition(in: "PHP", chapterCount: 4) == 1)

@@ -261,7 +261,7 @@ struct PaywallView: View {
         VStack(alignment: centered ? .center : .leading, spacing: 14) {
             benefit("rectangle.stack", "A new chapter every day, one swipe at a time", centered: centered)
             benefit("text.bubble", "Guided reflections & a private journal", centered: centered)
-            benefit("flame", "Streaks with a 24-hour Streak Repair", centered: centered)
+            benefit("drop", "Streaks with a 24-hour Streak Repair", centered: centered)
             benefit("cloud.rain", "Ambient rain, waves & wind, plus read-aloud", centered: centered)
             benefit("square.and.arrow.up", "Beautiful shareable verse cards", centered: centered)
         }

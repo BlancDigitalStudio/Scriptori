@@ -1,64 +1,91 @@
 import ScriptoriKit
 import SwiftUI
 
-struct JournalView: View {
+/// Journal entries as boxes: one per book, most recently reflected on first. A book opens its
+/// chapter boxes, and a chapter box opens its entry.
+struct JournalBoards: View {
     @Environment(AppModel.self) private var model
 
     var body: some View {
-        NavigationStack {
-            Group {
-                if model.reflections.isEmpty {
-                    ContentUnavailableView(
-                        "Your journal is empty",
-                        systemImage: "book.closed",
-                        description: Text("Finish today's chapter and reflect to add your first entry.")
+        if model.reflections.isEmpty {
+            StudyEmptyState(section: .journal).padding(.top, 60)
+        } else {
+            let groups = JournalBookGroup.groups(from: model.reflections)
+            BoardGrid(items: groups) { group in
+                let book = model.book(id: group.bookID)
+                NavigationLink(value: StudyRoute.book(.journal, group.bookID)) {
+                    BookBox(
+                        name: book?.name ?? group.chapters[0].reference,
+                        lines: [countLabel(group.entryCount, "entry", "entries")],
+                        seed: "journal\(group.bookID)"
                     )
-                } else {
-                    List(bookGroups, id: \.bookID) { group in
-                        Section {
-                            ForEach(group.chapters) { chapter in
-                                // A chapter reflected on once goes straight to its entry; one read
-                                // again opens the list of its entries.
-                                if let only = chapter.entries.first, chapter.entries.count == 1 {
-                                    NavigationLink(value: only.id) { JournalChapterRow(chapter: chapter) }
-                                } else {
-                                    NavigationLink(value: chapter.chapterID) { JournalChapterRow(chapter: chapter) }
-                                }
-                            }
-                        } header: {
-                            JournalBookHeader(book: model.book(id: group.bookID), fallbackName: group.chapters[0].reference, count: group.entryCount)
-                        }
-                    }
-                    .navigationDestination(for: UUID.self) { JournalDetailView(entryID: $0) }
-                    .navigationDestination(for: String.self) { JournalChapterView(chapterID: $0) }
                 }
+                .buttonStyle(.plain)
             }
-            .navigationTitle("Journal")
         }
-    }
-
-    /// The most recently reflected-on book first; within it, chapters by their latest entry.
-    private var bookGroups: [JournalBookGroup] {
-        JournalBookGroup.groups(from: model.reflections)
     }
 }
 
+/// A book's journal entries as numbered boxes, in chapter order. Each box opens its entry; a
+/// chapter journaled more than once gets a box per entry, told apart by date.
+struct JournalChapterBoards: View {
+    @Environment(AppModel.self) private var model
+    @Environment(\.appTheme) private var theme
+    let bookID: String
+
+    var body: some View {
+        let chapters = (JournalBookGroup.groups(from: model.reflections).first { $0.bookID == bookID }?.chapters ?? [])
+            .sorted { $0.number < $1.number }
+        let name = model.book(id: bookID)?.name ?? bookID
+        let boxes = chapters.flatMap { chapter in
+            chapter.entries.reversed().map { JournalBox(entry: $0, number: chapter.number, isReread: chapter.entries.count > 1) }
+        }
+        ScrollView {
+            BoardGrid(items: boxes, columns: 4) { box in
+                NavigationLink(value: StudyRoute.entry(box.entry.id)) {
+                    ChapterBox(
+                        number: box.number,
+                        caption: box.isReread ? box.entry.createdAt.formatted(.dateTime.month(.abbreviated).day()) : nil,
+                        seed: "journal\(box.entry.chapterID)",
+                        accessibilityTitle: "\(box.entry.chapterReference) entry, \(box.entry.createdAt.formatted(date: .abbreviated, time: .omitted))"
+                    )
+                }
+                .buttonStyle(.plain)
+            }
+        }
+        .themedBackground(theme)
+        .navigationTitle(name)
+        .overlay { if chapters.isEmpty { StudyEmptyState(section: .journal) } }
+    }
+}
+
+/// One entry's box on a book's journal page.
+private struct JournalBox: Identifiable {
+    let entry: ReflectionEntry
+    let number: Int
+    /// The chapter has other entries, so this box also shows its date.
+    let isReread: Bool
+    var id: UUID { entry.id }
+}
+
 /// A chapter's journal entries, newest first: more than one when the chapter was read again.
-private struct JournalChapterGroup: Identifiable {
+struct JournalChapterGroup: Identifiable {
     let chapterID: String
     let reference: String
     let entries: [ReflectionEntry]
 
     var id: String { chapterID }
-    var latest: ReflectionEntry { entries[0] }
+    var number: Int { ChapterID.parse(chapterID)?.number ?? 0 }
 }
 
-private struct JournalBookGroup {
+struct JournalBookGroup: Identifiable {
     let bookID: String
     let chapters: [JournalChapterGroup]
 
+    var id: String { bookID }
     var entryCount: Int { chapters.reduce(0) { $0 + $1.entries.count } }
 
+    /// The most recently reflected-on book first; within it, chapters by their latest entry.
     static func groups(from reflections: [ReflectionEntry]) -> [JournalBookGroup] {
         let sorted = reflections.sorted { $0.createdAt > $1.createdAt }
         var bookOrder: [String] = []
@@ -79,127 +106,19 @@ private struct JournalBookGroup {
     }
 }
 
-/// Every journal entry for one chapter, newest first.
-private struct JournalChapterView: View {
-    @Environment(AppModel.self) private var model
-    let chapterID: String
-
-    private var entries: [ReflectionEntry] {
-        model.reflections.filter { $0.chapterID == chapterID }.sorted { $0.createdAt > $1.createdAt }
-    }
-
-    var body: some View {
-        let entries = entries
-        List {
-            Section {
-                ForEach(entries) { entry in
-                    NavigationLink(value: entry.id) { JournalEntryRow(entry: entry) }
-                }
-            } footer: {
-                Text("You've reflected on this chapter \(entries.count) times.")
-            }
+/// A takeaway on its own line, with a small mark before it.
+private struct TakeawayLabelStyle: LabelStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 8) {
+            configuration.icon.font(.caption2).foregroundStyle(.tint)
+            configuration.title
         }
-        .navigationTitle(entries.first?.chapterReference ?? model.book(id: ChapterID.parse(chapterID)?.bookID)?.name ?? "Chapter")
-        .navigationBarTitleDisplayMode(.inline)
-        .overlay {
-            if entries.isEmpty { ContentUnavailableView("No entries", systemImage: "book.closed") }
-        }
-    }
-}
-
-private struct JournalBookHeader: View {
-    let book: BibleBook?
-    let fallbackName: String
-    let count: Int
-
-    var body: some View {
-        HStack(spacing: 10) {
-            if let book { BookCover(book: book, size: 24) }
-            Text(book?.name ?? fallbackName)
-                .font(.headline)
-                .foregroundStyle(.primary)
-                .textCase(nil)
-            Spacer()
-            Text("\(count) \(count == 1 ? "entry" : "entries")")
-                .font(.caption)
-                .foregroundStyle(.secondary)
-                .textCase(nil)
-        }
-    }
-}
-
-/// A chapter in the journal: its name, when it was last reflected on, and how many entries it has.
-private struct JournalChapterRow: View {
-    let chapter: JournalChapterGroup
-
-    var body: some View {
-        let latest = chapter.latest
-        HStack(spacing: 14) {
-            Image(systemName: latest.feelingSymbol ?? "book.fill")
-                .font(.title2)
-                .foregroundStyle(.tint)
-                .frame(width: 36)
-            VStack(alignment: .leading, spacing: 4) {
-                Text(chapter.reference).font(.headline)
-                Text(latest.createdAt, format: .dateTime.weekday(.wide).month().day())
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
-                if chapter.entries.count == 1, !latest.takeaways.isEmpty {
-                    Text(latest.takeaways.joined(separator: " · "))
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
-                }
-            }
-            Spacer()
-            if chapter.entries.count > 1 {
-                Text("\(chapter.entries.count) entries")
-                    .font(.caption.weight(.semibold))
-                    .padding(.horizontal, 8)
-                    .padding(.vertical, 3)
-                    .background(.tint.opacity(0.15), in: .capsule)
-                    .foregroundStyle(.tint)
-            }
-            if chapter.entries.contains(where: { $0.syncState == .pending }) {
-                Image(systemName: "icloud.slash").foregroundStyle(.secondary).accessibilityLabel("Not yet synced")
-            }
-        }
-        .padding(.vertical, 4)
-    }
-}
-
-/// One entry in a chapter's list, titled by the day it was written.
-private struct JournalEntryRow: View {
-    let entry: ReflectionEntry
-
-    var body: some View {
-        HStack(spacing: 14) {
-            Image(systemName: entry.feelingSymbol ?? "book.fill")
-                .font(.title2)
-                .foregroundStyle(.tint)
-                .frame(width: 36)
-            VStack(alignment: .leading, spacing: 4) {
-                Text(entry.createdAt, format: .dateTime.weekday(.wide).month().day().year())
-                    .font(.headline)
-                Text(entry.createdAt, format: .dateTime.hour().minute())
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
-                if !entry.takeaways.isEmpty {
-                    Text(entry.takeaways.joined(separator: " · "))
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
-                }
-            }
-            Spacer()
-            if entry.syncState == .pending {
-                Image(systemName: "icloud.slash").foregroundStyle(.secondary).accessibilityLabel("Not yet synced")
-            }
-        }
-        .padding(.vertical, 4)
     }
 }
 
 struct JournalDetailView: View {
     @Environment(AppModel.self) private var model
+    @Environment(\.appTheme) private var theme
     let entryID: UUID
 
     @State private var chapter: BibleChapter?
@@ -214,64 +133,53 @@ struct JournalDetailView: View {
                     if let feeling = entry.feelingLabel {
                         // A plain row: a `Label` inside `LabeledContent` left a large empty gap here.
                         HStack(spacing: 8) {
-                            Text("Feeling")
+                            Text("Feeling").bold().foregroundStyle(.tint)
                             Spacer()
                             Image(systemName: entry.feelingSymbol ?? "heart.text.square").foregroundStyle(.tint)
                             Text(feeling).foregroundStyle(.secondary)
                         }
                     }
                     if !entry.takeaways.isEmpty {
-                        LabeledContent("Key takeaways", value: entry.takeaways.joined(separator: ", "))
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text("Key takeaways").bold().foregroundStyle(.tint)
+                            // One per line, so each reads on its own.
+                            ForEach(entry.takeaways, id: \.self) { takeaway in
+                                Label(takeaway, systemImage: "sparkle")
+                                    .font(.subheadline)
+                                    .foregroundStyle(.secondary)
+                                    .labelStyle(TakeawayLabelStyle())
+                            }
+                        }
+                        .padding(.vertical, 2)
                     }
                     if let updatedAt = entry.updatedAt {
                         LabeledContent("Edited", value: updatedAt.formatted(date: .abbreviated, time: .shortened))
                     }
                 }
                 ForEach(entry.answers.filter(\.isAnswered), id: \.questionID) { answer in
-                    Section(answer.prompt) {
+                    Section {
                         if let choice = answer.choice {
                             // The picked option, drawn like the selected chip in the reflection.
                             Text(choice)
                                 .font(.subheadline.weight(.medium))
                                 .padding(.horizontal, 14)
                                 .padding(.vertical, 9)
-                                .background(Color.brandTint, in: .capsule)
+                                .background(.tint, in: .capsule)
                                 .foregroundStyle(.white)
                         }
                         if !answer.text.isEmpty {
                             Text(answer.text)
                         }
-                    }
-                }
-                let notes = entry.verseNotes
-                    .filter { !$0.value.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
-                    .sorted { $0.key < $1.key }
-                if !notes.isEmpty {
-                    Section("Your notes") {
-                        ForEach(notes, id: \.key) { note in
-                            let verse = chapter?.verses.first { $0.number == note.key }
-                            NavigationLink {
-                                JournalNotePage(note: note.value, verse: verse, reference: verse.flatMap { v in chapter?.reference(for: [v]) })
-                            } label: {
-                                Text(note.value).lineLimit(2)
-                            }
-                        }
-                    }
-                }
-                if let chapter, !entry.highlights.isEmpty {
-                    Section("Verses you marked") {
-                        ForEach(chapter.verses.filter { entry.highlights.contains($0.number) }) { verse in
-                            NavigationLink {
-                                JournalVersePage(verse: verse, reference: chapter.reference(for: [verse]))
-                            } label: {
-                                numberedRow(verse.number) {
-                                    Text(verse.text).font(.system(.body, design: .serif)).lineLimit(2)
-                                }
-                            }
-                        }
+                    } header: {
+                        // The question, in the palette's colour like the labels above.
+                        Text(answer.prompt)
+                            .font(.headline)
+                            .foregroundStyle(.tint)
+                            .textCase(nil)
                     }
                 }
             }
+            .themedBackground(theme)
             .navigationTitle(entry.chapterReference)
             .toolbar {
                 Button("Edit") { isEditing = true }
@@ -279,79 +187,12 @@ struct JournalDetailView: View {
             }
             .sheet(isPresented: $isEditing) {
                 if let chapter {
-                    ReflectionView(editing: entry, chapter: chapter, palette: .named(chapter.palette))
+                    ReflectionView(editing: entry, chapter: chapter, palette: theme.palette)
                 }
             }
             .task { chapter = await model.chapter(id: entry.chapterID) }
         } else {
             ContentUnavailableView("Entry not found", systemImage: "book.closed")
         }
-    }
-
-    /// A verse number beside a short preview; the full text opens on its own page.
-    private func numberedRow(_ number: Int, @ViewBuilder content: () -> some View) -> some View {
-        HStack(alignment: .firstTextBaseline, spacing: 10) {
-            Text("\(number)")
-                .font(.caption.weight(.semibold))
-                .foregroundStyle(.secondary)
-                .monospacedDigit()
-            content()
-        }
-    }
-}
-
-/// A marked verse from a journal entry, in full.
-private struct JournalVersePage: View {
-    let verse: BibleVerse
-    let reference: String
-
-    var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 14) {
-                Text(verse.text).font(.system(.title3, design: .serif))
-                Text(reference.uppercased())
-                    .font(.footnote.weight(.semibold))
-                    .tracking(1.5)
-                    .foregroundStyle(.secondary)
-            }
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(24)
-        }
-        .navigationTitle("Verse \(verse.number)")
-        .navigationBarTitleDisplayMode(.inline)
-    }
-}
-
-/// A note from a journal entry, in full, with the verse it was written on below it.
-private struct JournalNotePage: View {
-    let note: String
-    let verse: BibleVerse?
-    let reference: String?
-
-    var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 24) {
-                Text(note).font(.title3)
-                if let verse {
-                    VStack(alignment: .leading, spacing: 10) {
-                        Text("Written on").font(.subheadline.weight(.semibold)).foregroundStyle(.secondary)
-                        Text(verse.text).font(.system(.body, design: .serif))
-                        if let reference {
-                            Text(reference.uppercased())
-                                .font(.footnote.weight(.semibold))
-                                .tracking(1.5)
-                                .foregroundStyle(.secondary)
-                        }
-                    }
-                    .padding(16)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(.tint.opacity(0.08), in: .rect(cornerRadius: 16))
-                }
-            }
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(24)
-        }
-        .navigationTitle("Note")
-        .navigationBarTitleDisplayMode(.inline)
     }
 }
