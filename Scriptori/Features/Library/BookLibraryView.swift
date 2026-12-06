@@ -5,15 +5,16 @@ import SwiftUI
 struct BookCover: View {
     let book: BibleBook
     var size: CGFloat = 52
+    @Environment(\.appTheme) private var theme
 
     var body: some View {
-        let palette = Palette.named(book.palette)
+        let cover = theme.coverColors(seed: book.id)
         RoundedRectangle(cornerRadius: size * 0.24)
-            .fill(palette.gradient)
+            .fill(LinearGradient(colors: cover.colors, startPoint: .top, endPoint: .bottom))
             .overlay {
                 Text(book.id.prefix(3).capitalized)
                     .font(.system(size: size * 0.3, weight: .semibold, design: .serif))
-                    .foregroundStyle(palette.foreground)
+                    .foregroundStyle(cover.foreground)
             }
             .overlay(RoundedRectangle(cornerRadius: size * 0.24).strokeBorder(.white.opacity(0.2)))
             .frame(width: size, height: size)
@@ -168,9 +169,10 @@ struct BookPreviewView: View {
     let onStart: () -> Void
 
     @State private var sample: (verse: BibleVerse, reference: String)?
+    @Environment(\.appTheme) private var theme
 
     var body: some View {
-        let palette = Palette.named(book.palette)
+        let palette = theme.palette
         ZStack {
             PaletteBackground(palette: palette)
             VStack(spacing: 0) {
@@ -239,7 +241,7 @@ struct BookPreviewView: View {
                             .multilineTextAlignment(.center)
                     }
                     Button(startLabel, action: onStart)
-                        .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.isLight ? .white : .black))
+                        .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.onForeground))
                 }
                 .padding(.horizontal, 24)
                 .padding(.bottom, 16)
@@ -266,15 +268,17 @@ struct BookPreviewView: View {
 struct ChangeBookScreen: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.appTheme) private var theme
 
     var body: some View {
         ZStack {
-            PaletteBackground(palette: .dawn)
+            PaletteBackground(palette: theme.palette)
             ScrollView {
                 BookLibraryView(
                     books: model.books,
                     recommended: model.recommendedBooks(excluding: model.profile?.plan.bookID),
                     answers: model.profile?.onboarding,
+                    foreground: theme.palette.foreground,
                     startNote: "Opens on the Today tab, ready to read. Your streak and journal stay as they are, and switching back picks up where you left off."
                 ) { book in
                     Task {
@@ -285,7 +289,7 @@ struct ChangeBookScreen: View {
                 .padding(20)
             }
         }
-        .foregroundStyle(.white)
+        .foregroundStyle(theme.palette.foreground)
         .navigationTitle("Change book")
         .navigationBarTitleDisplayMode(.inline)
         .toolbarBackground(.hidden, for: .navigationBar)
@@ -296,18 +300,20 @@ struct ChangeBookScreen: View {
 /// chosen, or after the current book is finished.
 struct BookChoiceView: View {
     @Environment(AppModel.self) private var model
+    @Environment(\.appTheme) private var theme
     let reason: AppModel.BookChoice
 
     var body: some View {
         ZStack {
-            PaletteBackground(palette: .dawn)
+            PaletteBackground(palette: theme.palette)
             ScrollView {
                 VStack(alignment: .leading, spacing: 20) {
                     header
                     BookLibraryView(
                         books: model.books,
                         recommended: model.recommendedBooks(excluding: finishedBookID),
-                        answers: model.profile?.onboarding
+                        answers: model.profile?.onboarding,
+                        foreground: theme.palette.foreground
                     ) { book in
                         Task { await model.chooseBook(book.id) }
                     }
@@ -316,7 +322,7 @@ struct BookChoiceView: View {
                 .padding(.top, 20)
             }
         }
-        .foregroundStyle(.white)
+        .foregroundStyle(theme.palette.foreground)
     }
 
     private var finishedBookID: String? {

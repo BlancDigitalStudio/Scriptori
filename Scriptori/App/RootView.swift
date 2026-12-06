@@ -24,6 +24,9 @@ struct RootView: View {
             }
         }
         .animation(.easeInOut(duration: 0.4), value: model.phase)
+        .environment(\.appTheme, model.theme)
+        .tint(model.theme.tint)
+        .preferredColorScheme(model.appearance.colorScheme)
         .alert("Something went wrong", isPresented: Binding(get: { model.errorMessage != nil }, set: { if !$0 { model.errorMessage = nil } })) {
             Button("OK", role: .cancel) {}
         } message: {
@@ -33,9 +36,11 @@ struct RootView: View {
 }
 
 struct LaunchView: View {
+    @Environment(\.appTheme) private var theme
+
     var body: some View {
         ZStack {
-            PaletteBackground(palette: .dawn)
+            PaletteBackground(palette: theme.palette)
             VStack(spacing: 12) {
                 Image(systemName: "leaf.fill")
                     .font(.system(size: 44))
@@ -43,38 +48,62 @@ struct LaunchView: View {
                 Text("Scriptori")
                     .font(Typography.display(36))
             }
-            .foregroundStyle(.white)
+            .foregroundStyle(theme.palette.foreground)
         }
     }
 }
 
 struct MainTabView: View {
     @Environment(AppModel.self) private var model
+    /// The Bookmarks / Journal / Notes stack fanned out over the My Study tab.
+    @State private var isStudyStackOpen = false
 
     var body: some View {
         @Bindable var model = model
-        TabView(selection: $model.selectedTab) {
+        TabView(selection: tabSelection) {
             ScriptoriFeedView()
                 .tabItem { Label("Today", systemImage: "leaf") }
                 .tag(AppModel.Tab.today)
-            JournalView()
-                .tabItem { Label("Journal", systemImage: "book.closed") }
-                .tag(AppModel.Tab.journal)
             ChaptersView()
                 .tabItem { Label("Chapters", systemImage: "book.pages") }
                 .tag(AppModel.Tab.chapters)
-            BookmarksView()
-                .tabItem { Label("Bookmarks", systemImage: "bookmark") }
-                .tag(AppModel.Tab.bookmarks)
+            MyStudyView()
+                .tabItem { Label("My Study", systemImage: "square.stack.fill") }
+                .tag(AppModel.Tab.study)
+            FootprintView()
+                .tabItem { Label("Progress", systemImage: "chart.bar.xaxis") }
+                .tag(AppModel.Tab.progress)
             ProfileView()
                 .tabItem { Label("Profile", systemImage: "person.crop.circle") }
                 .tag(AppModel.Tab.profile)
         }
-        // White reads on the Today feed's dark palettes; Journal and Profile use system backgrounds.
-        .tint(model.selectedTab == .today ? .white : .brandTint)
+        // The feed's own foreground reads on its backdrop; every other tab uses the theme's tint.
+        .tint(model.selectedTab == .today && !isStudyStackOpen ? model.theme.palette.foreground : model.theme.tint)
+        .overlay {
+            StudyStack(isOpen: $isStudyStackOpen) { section in
+                model.studySection = section
+                model.selectedTab = .study
+            }
+        }
         .sheet(isPresented: $model.isWeeklyRecapDue) {
             WeeklyRecapView()
                 .onAppear { model.weeklyRecapSeen() }
         }
+    }
+
+    /// Tapping My Study opens the stack instead of switching straight to it; the tab is
+    /// selected once a collection is picked. Tapping it again while open closes the stack.
+    private var tabSelection: Binding<AppModel.Tab> {
+        Binding(
+            get: { model.selectedTab },
+            set: { tab in
+                if tab == .study {
+                    withAnimation(.easeOut(duration: 0.2)) { isStudyStackOpen.toggle() }
+                } else {
+                    isStudyStackOpen = false
+                    model.selectedTab = tab
+                }
+            }
+        )
     }
 }

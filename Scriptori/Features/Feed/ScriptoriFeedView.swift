@@ -12,6 +12,8 @@ struct ScriptoriFeedView: View {
     @State private var resumingCheckIn = false
     @State private var editingEntry: ReflectionEntry?
     @State private var showBookPicker = false
+    /// Height of the note and action bar under the verses, so cards keep their verses above it.
+    @State private var dockHeight: CGFloat = 130
 
     var body: some View {
         if let today = model.today, let profile = model.profile {
@@ -25,7 +27,7 @@ struct ScriptoriFeedView: View {
 
     private func feed(today: TodayContext, profile: UserProfile) -> some View {
         let session = today.session
-        let palette = Palette.named(today.chapter.palette)
+        let palette = model.theme.palette
         let prefs = profile.preferences
 
         return ZStack {
@@ -62,22 +64,15 @@ struct ScriptoriFeedView: View {
                     .transition(.move(edge: .top).combined(with: .opacity))
                 }
                 Spacer()
-                if session.focusedPage != nil {
-                    HStack {
-                        Spacer()
-                        VerseGroupingPicker(selection: session.versesPerCard, foreground: palette.foreground) { count in
-                            withAnimation(.spring(duration: 0.35)) {
-                                model.updatePreferences { $0.versesPerCard = count }
-                            }
-                        }
-                    }
-                    .padding(.horizontal, 20)
-                    .padding(.bottom, 16)
-                    .transition(.move(edge: .bottom).combined(with: .opacity))
-                }
             }
-            .animation(.easeInOut(duration: 0.25), value: session.focusedPage != nil)
             .animation(.spring(duration: 0.4), value: model.banner)
+
+            // Fixed under the verses: only the verses move when swiping.
+            if let page = session.focusedPage {
+                dock(for: page, today: today, palette: palette, prefs: prefs)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
+                    .transition(.opacity)
+            }
         }
         // Cards are sized to the screen; the checkpoint note keyboard must not resize them.
         .ignoresSafeArea(.keyboard)
@@ -132,24 +127,14 @@ struct ScriptoriFeedView: View {
                 onNoteChange: { today.session.setNote($0, for: checkpoint) }
             )
         case .verses(let page):
-            let reference = today.chapter.reference(for: page.verses)
             VerseCardView(
                 chapter: today.chapter,
                 verses: page.verses,
                 typeface: prefs.typeface,
                 palette: palette,
                 isMarked: today.session.isMarked(page),
-                // Listen stays on from card to card, so every card shows Stop until it's tapped.
-                isSpeaking: model.audio.isListening,
-                ambientSound: prefs.ambientSound,
                 onToggleMark: { today.session.toggleMark(page) },
-                onShare: { sharePage = page },
-                onListen: { model.audio.toggleSpeaking(page.verses, reference: reference) },
-                onSelectAmbient: { sound in model.updatePreferences { $0.ambientSound = sound } },
-                onToggleTypeface: { model.updatePreferences { $0.typeface = $0.typeface == .serif ? .sans : .serif } },
-                note: today.session.verseNote(for: page),
-                otherNotes: today.session.otherVerseNotes(on: page),
-                onNoteChange: { today.session.setVerseNote($0, for: page) }
+                bottomInset: dockHeight + 36
             )
         case .reflection:
             ReflectionPromptCard(
@@ -169,6 +154,34 @@ struct ScriptoriFeedView: View {
                 onContinue: { Task { await model.continueToNextChapter() } }
             )
         }
+    }
+
+    private func dock(for page: VersePage, today: TodayContext, palette: Palette, prefs: ReadingPreferences) -> some View {
+        let session = today.session
+        let reference = today.chapter.reference(for: page.verses)
+        return VerseDock(
+            pageID: page.id,
+            palette: palette,
+            typeface: prefs.typeface,
+            isMarked: session.isMarked(page),
+            // Listen stays on from card to card, so the dock shows Stop until it's tapped.
+            isSpeaking: model.audio.isListening,
+            ambientSound: prefs.ambientSound,
+            versesPerCard: session.versesPerCard,
+            note: session.verseNote(for: page),
+            otherNotes: session.otherVerseNotes(on: page),
+            onNoteChange: { session.setVerseNote($0, for: page) },
+            onToggleMark: { session.toggleMark(page) },
+            onShare: { sharePage = page },
+            onListen: { model.audio.toggleSpeaking(page.verses, reference: reference) },
+            onSelectAmbient: { sound in model.updatePreferences { $0.ambientSound = sound } },
+            onToggleTypeface: { model.updatePreferences { $0.typeface = $0.typeface == .serif ? .sans : .serif } },
+            onCycleVersesPerCard: {
+                let range = ReadingPreferences.versesPerCardRange
+                model.updatePreferences { $0.versesPerCard = $0.versesPerCard >= range.upperBound ? range.lowerBound : $0.versesPerCard + 1 }
+            },
+            onRestingHeight: { dockHeight = $0 }
+        )
     }
 
     private func upNextLabel(_ assignment: DailyAssignment) -> String? {
@@ -248,24 +261,24 @@ struct CardPager<Card: View>: View {
     let onFocus: (String) -> Void
     @ViewBuilder let card: (FeedItem) -> Card
 
-    @State private var dragOffset: CGFloat = 0
     @State private var isDragging = false
 
     private var currentIndex: Int {
         items.firstIndex { $0.id == focusedID } ?? 0
     }
 
+    /// One card at a time. A swipe up or down swaps it for the next or previous one with a
+    /// quick fade: the text stays put under the finger rather than sliding.
     var body: some View {
         GeometryReader { geometry in
             let height = geometry.size.height
             let current = currentIndex
-            let visible = items.indices.filter { abs($0 - current) <= 1 }
             ZStack(alignment: .top) {
-                ForEach(visible, id: \.self) { index in
-                    card(items[index])
+                if items.indices.contains(current) {
+                    card(items[current])
                         .frame(width: geometry.size.width, height: height)
-                        .offset(y: CGFloat(index - current) * height + dragOffset)
-                        .id(items[index].id)
+                        .id(items[current].id)
+                        .transition(.opacity)
                 }
             }
             .frame(width: geometry.size.width, height: height, alignment: .top)
@@ -285,33 +298,25 @@ struct CardPager<Card: View>: View {
     private func drag(height: CGFloat, current: Int) -> some Gesture {
         DragGesture(minimumDistance: 12)
             .onChanged { value in
-                let dy = value.translation.height
-                guard isDragging || abs(dy) > abs(value.translation.width) else { return }
+                guard !isDragging, abs(value.translation.height) > abs(value.translation.width) else { return }
                 isDragging = true
-                let atEdge = (current == 0 && dy > 0) || (current == items.count - 1 && dy < 0)
-                dragOffset = atEdge ? dy * 0.25 : dy
             }
             .onEnded { value in
                 guard isDragging else { return }
                 isDragging = false
                 let dy = value.translation.height
                 let projected = value.predictedEndTranslation.height
-                var target = current
-                if dy < -height * 0.2 || projected < -height * 0.5 {
-                    target = current + 1
-                } else if dy > height * 0.2 || projected > height * 0.5 {
-                    target = current - 1
+                if dy < -height * 0.08 || projected < -height * 0.25 {
+                    move(to: current + 1)
+                } else if dy > height * 0.08 || projected > height * 0.25 {
+                    move(to: current - 1)
                 }
-                move(to: target)
             }
     }
 
     private func move(to index: Int) {
-        let clamped = min(max(index, 0), items.count - 1)
-        withAnimation(.spring(response: 0.38, dampingFraction: 0.9)) {
-            dragOffset = 0
-            if items.indices.contains(clamped) { onFocus(items[clamped].id) }
-        }
+        guard items.indices.contains(index), index != currentIndex else { return }
+        withAnimation(.easeInOut(duration: 0.2)) { onFocus(items[index].id) }
     }
 }
 
@@ -322,10 +327,7 @@ private struct EncouragementBanner: View {
 
     var body: some View {
         HStack(alignment: .top, spacing: 12) {
-            Image(systemName: "flame.fill")
-                .font(.title2)
-                .foregroundStyle(.orange)
-                .symbolEffect(.bounce, value: banner.id)
+            RippleDrop(size: 22)
             VStack(alignment: .leading, spacing: 2) {
                 Text(banner.title).font(.subheadline.weight(.bold))
                 Text(banner.message)

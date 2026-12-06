@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 struct PrimaryButtonStyle: ButtonStyle {
     var tint: Color = .white
@@ -35,7 +36,7 @@ struct Chip: View {
             .padding(.horizontal, 14)
             .padding(.vertical, 9)
             .background(isSelected ? tint : tint.opacity(0.12), in: .rect(cornerRadius: 18))
-            .foregroundStyle(isSelected ? Color.black : tint)
+            .foregroundStyle(isSelected ? (tint.isLight ? Color.black : Color.white) : tint)
             .overlay(RoundedRectangle(cornerRadius: 18).strokeBorder(tint.opacity(isSelected ? 0 : 0.25)))
         }
         .buttonStyle(.plain)
@@ -101,9 +102,8 @@ struct StreakBadge: View {
 
     var body: some View {
         HStack(spacing: 4) {
-            Image(systemName: "flame.fill")
+            RippleDrop(size: 14, isActive: count > 0)
                 .symbolEffect(.bounce, value: count)
-                .foregroundStyle(count > 0 ? AnyShapeStyle(LinearGradient(colors: [.yellow, .orange], startPoint: .top, endPoint: .bottom)) : AnyShapeStyle(.white.opacity(0.5)))
             Text("\(count)")
                 .contentTransition(.numericText())
                 .monospacedDigit()
@@ -115,5 +115,14 @@ struct StreakBadge: View {
         .overlay(Capsule().strokeBorder(isAtRisk ? Color.orange : .clear, lineWidth: 1.5))
         .accessibilityElement(children: .combine)
         .accessibilityLabel("\(count) day streak")
+    }
+}
+
+extension Color {
+    /// Whether text on this colour should be dark.
+    var isLight: Bool {
+        var red: CGFloat = 0, green: CGFloat = 0, blue: CGFloat = 0, alpha: CGFloat = 0
+        guard UIColor(self).getRed(&red, green: &green, blue: &blue, alpha: &alpha) else { return true }
+        return 0.299 * red + 0.587 * green + 0.114 * blue > 0.6
     }
 }

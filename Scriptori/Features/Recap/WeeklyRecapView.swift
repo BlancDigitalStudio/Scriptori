@@ -7,9 +7,10 @@ import SwiftUI
 struct WeeklyRecapView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.appTheme) private var theme
     @State private var featured: (verse: BibleVerse, reference: String)?
 
-    private let palette = Palette.dusk
+    private var palette: Palette { theme.palette }
     /// Fixed Sunday-to-Saturday columns, as on Profile.
     private static let dayLabels = ["S", "M", "T", "W", "Th", "F", "Sat"]
 
@@ -32,7 +33,7 @@ struct WeeklyRecapView: View {
             }
             .scrollIndicators(.hidden)
         }
-        .foregroundStyle(.white)
+        .foregroundStyle(palette.foreground)
         .overlay(alignment: .topTrailing) {
             Button { dismiss() } label: {
                 Image(systemName: "xmark")
@@ -40,7 +41,7 @@ struct WeeklyRecapView: View {
                     .frame(width: 32, height: 32)
                     .background(.ultraThinMaterial, in: .circle)
             }
-            .foregroundStyle(.white)
+            .foregroundStyle(palette.foreground)
             .padding(16)
             .accessibilityLabel("Close")
         }
@@ -71,9 +72,9 @@ struct WeeklyRecapView: View {
                         .font(.caption2.weight(day == recap.today ? .bold : .regular))
                         .opacity(day == recap.today ? 1 : 0.7)
                     ZStack {
-                        Circle().fill(.white.opacity(read ? 0.18 : 0.06))
+                        Circle().fill(palette.foreground.opacity(read ? 0.18 : 0.06))
                         if read {
-                            Image(systemName: "flame.fill").foregroundStyle(.orange)
+                            RippleDrop(size: 16)
                         } else if day == recap.today {
                             Circle().strokeBorder(palette.accent, style: StrokeStyle(lineWidth: 2, dash: [4, 3]))
                         }
@@ -90,7 +91,7 @@ struct WeeklyRecapView: View {
     private func stats(_ recap: WeeklyRecap) -> some View {
         HStack(spacing: 12) {
             tile("\(recap.chaptersRead)", recap.chaptersRead == 1 ? "chapter" : "chapters", "book.fill")
-            tile("\(model.displayedStreak)", "day streak", "flame.fill")
+            tile("\(model.displayedStreak)", "day streak", "drop.fill")
             tile("\(recap.savedVerses.count)", recap.savedVerses.count == 1 ? "verse saved" : "verses saved", "bookmark.fill")
         }
     }
@@ -103,7 +104,7 @@ struct WeeklyRecapView: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(14)
-        .background(.white.opacity(0.1), in: .rect(cornerRadius: 18))
+        .background(palette.foreground.opacity(0.1), in: .rect(cornerRadius: 18))
     }
 
     private func feelingRow(_ feeling: String) -> some View {
@@ -112,7 +113,7 @@ struct WeeklyRecapView: View {
                 .font(.title2)
                 .foregroundStyle(palette.accent)
                 .frame(width: 44, height: 44)
-                .background(.white.opacity(0.1), in: .circle)
+                .background(palette.foreground.opacity(0.1), in: .circle)
             VStack(alignment: .leading, spacing: 2) {
                 Text("You felt mostly \(feeling.lowercased())").font(.headline)
                 Text("Keep the thread going tomorrow.").font(.subheadline).opacity(0.75)
@@ -129,7 +130,7 @@ struct WeeklyRecapView: View {
                         .font(.subheadline.weight(.medium))
                         .padding(.horizontal, 14)
                         .padding(.vertical, 8)
-                        .background(.white.opacity(0.14), in: .capsule)
+                        .background(palette.foreground.opacity(0.14), in: .capsule)
                 }
             }
         }
@@ -148,7 +149,7 @@ struct WeeklyRecapView: View {
         }
         .padding(18)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(.white.opacity(0.1), in: .rect(cornerRadius: 22))
+        .background(palette.foreground.opacity(0.1), in: .rect(cornerRadius: 22))
     }
 
     /// Ends on what to do now: today's chapter if it's still waiting, the next book if the last
@@ -161,17 +162,17 @@ struct WeeklyRecapView: View {
                 Text("Read \(today.chapter.reference) today to make it \(recap.daysRead.count + 1) of 7 days.\(chaptersLeftLine.map { " \($0)" } ?? "")")
                     .opacity(0.8)
                 Button("Read today's chapter") { open(.today) }
-                    .buttonStyle(PrimaryButtonStyle())
+                    .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.onForeground))
             } else if model.bookChoice != nil {
                 Text("Ready for a new book?").font(.title3.bold())
                 Text("Pick what you'd like to read next and keep your streak going.").opacity(0.8)
                 Button("Choose a book") { open(.today) }
-                    .buttonStyle(PrimaryButtonStyle())
+                    .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.onForeground))
             } else {
                 Text(recap.daysRead.count >= 7 ? "Every day this week" : "Today is done").font(.title3.bold())
                 Text([upNextLine, chaptersLeftLine].compactMap { $0 }.joined(separator: " ")).opacity(0.8)
                 Button("Done") { dismiss() }
-                    .buttonStyle(PrimaryButtonStyle())
+                    .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.onForeground))
             }
         }
         .padding(.top, 4)

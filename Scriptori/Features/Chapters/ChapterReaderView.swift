@@ -20,7 +20,7 @@ struct ChapterReaderView: View {
     private var savedVerses: Set<Int> { model.bookmarks.verses(in: chapterID) }
 
     var body: some View {
-        let palette = chapter.map { Palette.named($0.palette) } ?? .dawn
+        let palette = model.theme.palette
         ZStack {
             PaletteBackground(palette: palette)
             Group {
@@ -40,7 +40,8 @@ struct ChapterReaderView: View {
         }
         .navigationTitle(chapter?.reference ?? "")
         .navigationBarTitleDisplayMode(.inline)
-        .toolbarColorScheme(palette.isLight ? .light : .dark, for: .navigationBar)
+        // An adaptive palette already follows light/dark mode, so the bar does too.
+        .toolbarColorScheme(palette.isAdaptive ? nil : (palette.isLight ? .light : .dark), for: .navigationBar)
         .toolbar {
             if chapter != nil {
                 ToolbarItem(placement: .topBarTrailing) { groupingMenu }

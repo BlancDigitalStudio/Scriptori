@@ -109,7 +109,7 @@ struct OnboardingView: View {
             } label: {
                 if isFinishing { ProgressView().tint(.black) } else { Text(title) }
             }
-            .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.isLight ? .white : .black))
+            .buttonStyle(PrimaryButtonStyle(tint: palette.foreground, foreground: palette.onForeground))
             .disabled(isFinishing)
             .padding(.horizontal, 24)
             .padding(.bottom, 24)
@@ -207,7 +207,7 @@ struct OnboardingView: View {
                     planRow("book.pages", "\(book.chapterCount) chapter\(book.chapterCount == 1 ? "" : "s"), one a day")
                     planRow("clock", "About \(book.minutesPerDay) minutes a day")
                     planRow("sparkles", "A short reflection to finish each day")
-                    planRow("flame.fill", "A streak that grows as you go")
+                    planRow("drop.fill", "A streak that grows as you go")
                 }
                 .padding(20)
                 .frame(maxWidth: .infinity, alignment: .leading)

@@ -1,116 +1,113 @@
 import ScriptoriKit
 import SwiftUI
 
+/// The Profile tab: the colour palette, reminders, the subscription and the account, with
+/// sign out and delete at the bottom.
 struct ProfileView: View {
     @Environment(AppModel.self) private var model
+    @Environment(\.appTheme) private var theme
+    @State private var showPaywall = false
     @State private var manageSubscriptionFailed = false
+    @State private var restoreMessage: String?
     @State private var confirmDelete = false
     @State private var reauthProvider: AuthProvider?
     @State private var deleteError: String?
-    @State private var streakInfo: StreakInfoSheet.Kind?
-    @State private var showWeeklyRecap = false
+
+    static let supportEmail = "support@scriptori.app"
 
     var body: some View {
         NavigationStack {
-            if let profile = model.profile {
-                List {
-                    Section { stats(profile) }
-                    Section("This week") {
-                        WeekStrip(days: model.weeklyRecap.daysRead)
-                        Button("See your week") { showWeeklyRecap = true }
-                    }
-                    bookSection(profile.plan)
+            List {
+                if let profile = model.profile {
+                    header(profile)
+                    appearanceSection
+                    paletteSection
                     reminderSection(profile.preferences)
+                    subscriptionSection(profile.subscription)
+                    accountSection(profile)
                     signOutRow
                 }
-                .navigationTitle(profile.displayName ?? "Profile")
-                .toolbar {
-                    ToolbarItem(placement: .topBarTrailing) {
-                        NavigationLink { SettingsView() } label: {
-                            Image(systemName: "gearshape")
-                        }
-                        .accessibilityLabel("Settings")
-                    }
+            }
+            .themedBackground(theme)
+            .navigationTitle("Profile")
+            .sheet(isPresented: $showPaywall) { PaywallView(isDismissible: true) }
+            .manageSubscriptionsFailureAlert(isPresented: $manageSubscriptionFailed)
+            .alert("Restore purchases", isPresented: Binding(get: { restoreMessage != nil }, set: { if !$0 { restoreMessage = nil } })) {
+                Button("OK", role: .cancel) {}
+            } message: {
+                Text(restoreMessage ?? "")
+            }
+            .sheet(isPresented: Binding(get: { reauthProvider != nil }, set: { if !$0 { reauthProvider = nil } })) {
+                if let reauthProvider {
+                    ConfirmIdentitySheet(provider: reauthProvider) { Task { await deleteAccount() } }
                 }
-                .manageSubscriptionsFailureAlert(isPresented: $manageSubscriptionFailed)
-                .sheet(isPresented: Binding(get: { reauthProvider != nil }, set: { if !$0 { reauthProvider = nil } })) {
-                    if let reauthProvider {
-                        ConfirmIdentitySheet(provider: reauthProvider) { Task { await deleteAccount() } }
-                    }
-                }
-                .alert("Couldn't delete your account", isPresented: Binding(get: { deleteError != nil }, set: { if !$0 { deleteError = nil } })) {
-                    Button("OK", role: .cancel) {}
-                } message: {
-                    Text(deleteError ?? "")
-                }
-                .sheet(isPresented: $showWeeklyRecap) { WeeklyRecapView() }
-                .sheet(item: $streakInfo) { kind in
-                    StreakInfoSheet(kind: kind, current: model.displayedStreak, longest: profile.streak.longest, days: model.weeklyRecap.daysRead)
-                }
+            }
+            .alert("Couldn't delete your account", isPresented: Binding(get: { deleteError != nil }, set: { if !$0 { deleteError = nil } })) {
+                Button("OK", role: .cancel) {}
+            } message: {
+                Text(deleteError ?? "")
             }
         }
     }
 
-    private func stats(_ profile: UserProfile) -> some View {
-        HStack {
-            stat("\(model.displayedStreak)", "Current streak", "flame.fill", .orange) { streakInfo = .current }
-            Divider()
-            stat("\(profile.streak.longest)", "Longest", "trophy.fill", .yellow) { streakInfo = .longest }
-            Divider()
-            // Every chapter read, a chapter read again included: the same count the completion screen gives.
-            stat("\(model.history.chapters.reduce(0) { $0 + $1.checkInCount })", "Chapters", "book.fill", .green) { model.selectedTab = .chapters }
-            Divider()
-            stat("\(model.reflections.count)", "Reflections", "text.bubble.fill", .purple) { model.selectedTab = .journal }
-        }
-        .padding(.vertical, 6)
-    }
-
-    private func stat(_ value: String, _ label: String, _ symbol: String, _ tint: Color, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            VStack(spacing: 4) {
-                Image(systemName: symbol).foregroundStyle(tint)
-                Text(value).font(.title3.bold()).monospacedDigit().foregroundStyle(.primary)
-                Text(label).font(.caption2).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.7)
-            }
-            .frame(maxWidth: .infinity)
-            .contentShape(.rect)
-        }
-        .buttonStyle(.borderless)
-        .accessibilityLabel("\(label): \(value)")
-    }
-
-    /// The current book first, then every other book with a check-in (most recent first), then
-    /// books that were begun but have no check-in yet.
-    private func bookSection(_ plan: PlanProgress) -> some View {
-        let history = model.history
-        let begun = Array(plan.startedBookIDs.reversed())
-        let started = ([plan.bookID].compactMap { $0 } + history.startedBookIDs + begun).reduce(into: [String]()) {
-            if !$0.contains($1) { $0.append($1) }
-        }
-        return Section(started.count > 1 ? "Your books" : "Your book") {
-            ForEach(started, id: \.self) { bookID in
-                if let book = model.book(id: bookID) {
-                    let isCurrent = bookID == plan.bookID
-                    Button {
-                        if !isCurrent { Task { await model.chooseBook(bookID) } } else { model.selectedTab = .today }
-                    } label: {
-                        StartedBookRow(
-                            book: book,
-                            progress: history.progress(in: bookID, chapterCount: book.chapterCount, plan: plan),
-                            isCurrent: isCurrent,
-                            isBegun: plan.startedBookIDs.contains(bookID)
-                        )
+    private func header(_ profile: UserProfile) -> some View {
+        Section {
+            HStack(spacing: 14) {
+                let name = profile.displayName ?? profile.email ?? "Disciple"
+                Text(String(name.prefix(1)).uppercased())
+                    .font(.title2.weight(.semibold))
+                    .frame(width: 56, height: 56)
+                    .background(LinearGradient(colors: theme.coverColors(seed: name).colors, startPoint: .top, endPoint: .bottom), in: .circle)
+                    .foregroundStyle(theme.coverColors(seed: name).foreground)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(profile.displayName ?? "Disciple").font(.headline)
+                    if let email = profile.email {
+                        Text(email).font(.subheadline).foregroundStyle(.secondary)
                     }
-                    .buttonStyle(.plain)
-                    .accessibilityHint(isCurrent ? "Open today's chapter" : "Switch to \(book.name)")
                 }
             }
-            NavigationLink {
-                ChangeBookScreen()
-            } label: {
-                Label(started.isEmpty ? "Choose a book" : "Browse all books", systemImage: "books.vertical")
-            }
+            .padding(.vertical, 4)
         }
+    }
+
+    // MARK: Appearance
+
+    private var appearanceSection: some View {
+        @Bindable var model = model
+        return Section {
+            Picker("Appearance", selection: $model.appearance) {
+                ForEach(Appearance.allCases) { Text($0.title).tag($0) }
+            }
+            .pickerStyle(.segmented)
+            .listRowBackground(Color.clear)
+            .listRowInsets(EdgeInsets())
+        } header: {
+            Text("Appearance")
+        } footer: {
+            Text("Light or dark for the whole app, in any palette. System follows your iPhone's setting.")
+        }
+        .sensoryFeedback(.selection, trigger: model.appearance)
+    }
+
+    // MARK: Palette
+
+    private var paletteSection: some View {
+        Section {
+            ForEach(AppTheme.allCases) { option in
+                Button {
+                    withAnimation(.easeInOut(duration: 0.35)) { model.theme = option }
+                } label: {
+                    PaletteRow(theme: option, isSelected: option == model.theme)
+                }
+                .buttonStyle(.plain)
+                .accessibilityAddTraits(option == model.theme ? .isSelected : [])
+            }
+        } header: {
+            Text("Color palette")
+        } footer: {
+            Text("Colors the whole app: your Today feed, the monthly grid on Progress, your study boards and your wrap.")
+        }
+        .sensoryFeedback(.selection, trigger: model.theme)
     }
 
     private func reminderSection(_ prefs: ReadingPreferences) -> some View {
@@ -126,7 +123,59 @@ struct ProfileView: View {
         }
     }
 
-    /// Sign out and delete share one row; the account details live in Settings.
+    private func subscriptionSection(_ status: SubscriptionState) -> some View {
+        Section {
+            LabeledContent("Plan", value: planLabel(status))
+            if let expires = status.expiresAt {
+                LabeledContent(expiryLabel(status), value: expires.formatted(date: .abbreviated, time: .omitted))
+            }
+            if status.hasAccess {
+                Button("Manage subscription") {
+                    Task { await model.openManageSubscriptions(onFailure: { manageSubscriptionFailed = true }) }
+                }
+            } else {
+                Button("Start free trial") { showPaywall = true }
+            }
+            Button("Restore purchases") { Task { await restore() } }
+        } header: {
+            Text("Subscription")
+        } footer: {
+            // Friendly and short: where to write if something about billing looks off.
+            Text("Questions about a charge or your plan? We're happy to help — email us at [\(Self.supportEmail)](mailto:\(Self.supportEmail)).")
+        }
+    }
+
+    private func accountSection(_ profile: UserProfile) -> some View {
+        Section("Account") {
+            if let email = profile.email { LabeledContent("Email", value: email) }
+            LabeledContent("Signed in with", value: profile.authProvider.rawValue.capitalized)
+        }
+    }
+
+    private func restore() async {
+        do {
+            try await model.subscriptions.restorePurchases()
+            if !model.subscriptions.status.hasAccess { restoreMessage = "No active subscription found." }
+        } catch {
+            restoreMessage = error.localizedDescription
+        }
+    }
+
+    private func planLabel(_ status: SubscriptionState) -> String {
+        switch status.tier {
+        case .free: "Free"
+        case .monthly: status.isInTrial ? "Free Trial - Monthly" : "Monthly"
+        case .annual: status.isInTrial ? "Free Trial - Annual" : "Annual"
+        }
+    }
+
+    /// A trial ends rather than renews: the paid plan starts then, or access stops if it's cancelled.
+    private func expiryLabel(_ status: SubscriptionState) -> String {
+        if status.isInTrial { return "Trial ends" }
+        return status.willAutoRenew ? "Renews" : "Expires"
+    }
+
+    /// Sign out and delete share one row at the bottom.
     private var signOutRow: some View {
         Section {
             HStack(spacing: 12) {
@@ -138,6 +187,8 @@ struct ProfileView: View {
                     Text("Delete account").frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.bordered)
+                // The app-wide palette tint would otherwise hide that this one is destructive.
+                .tint(.red)
                 // Attached to the button, not the whole list, so the dialog opens beside it.
                 .confirmationDialog("Delete your account and all reflections?", isPresented: $confirmDelete, titleVisibility: .visible) {
                     // Shown with any active plan, renewing or not: whether it renews is only as
@@ -200,141 +251,37 @@ struct ProfileView: View {
     }
 }
 
-private struct StartedBookRow: View {
-    let book: BibleBook
-    /// Progress in the round being read: after a book is finished and started again, it counts
-    /// up from zero again.
-    let progress: ReadingHistory.BookProgress
-    let isCurrent: Bool
-    /// The reader got into a chapter of this book (so it's listed), even if none is finished.
-    let isBegun: Bool
-
-    private var summary: String {
-        var text = "\(progress.read) of \(book.chapterCount) chapters read"
-        if isBegun, progress.read == 0, !progress.isRereading { text = "Started · " + text }
-        if progress.isRereading {
-            text += " · reading again"
-        } else if progress.isComplete, progress.round > 1 {
-            text += " · read \(progress.round) times"
-        }
-        return text
-    }
+/// One palette on Profile: its swatches as pills, like a colour card, with its name.
+private struct PaletteRow: View {
+    let theme: AppTheme
+    let isSelected: Bool
 
     var body: some View {
-        HStack(spacing: 12) {
-            BookCover(book: book, size: 40)
+        HStack(spacing: 14) {
+            HStack(spacing: 4) {
+                ForEach(Array(theme.swatches.enumerated()), id: \.offset) { _, color in
+                    Capsule()
+                        .fill(color)
+                        .overlay(Capsule().strokeBorder(.primary.opacity(0.08)))
+                        .frame(width: 16, height: 38)
+                }
+            }
+            // Room for five swatches, so every palette's name lines up.
+            .frame(width: 96, alignment: .leading)
             VStack(alignment: .leading, spacing: 4) {
-                HStack(spacing: 6) {
-                    Text(book.name)
-                    if isCurrent {
-                        Text("Reading")
-                            .font(.caption2.weight(.semibold))
-                            .padding(.horizontal, 6)
-                            .padding(.vertical, 2)
-                            .background(.tint.opacity(0.15), in: .capsule)
-                            .foregroundStyle(.tint)
+                Text(theme.name).font(.headline)
+                HStack(spacing: 3) {
+                    ForEach(theme.ramp.indices, id: \.self) { index in
+                        RoundedRectangle(cornerRadius: 2).fill(theme.ramp[index]).frame(width: 10, height: 10)
                     }
                 }
-                Text(summary)
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-                ProgressView(value: Double(min(progress.read, book.chapterCount)), total: Double(book.chapterCount))
             }
-            if !isCurrent {
-                Text("Switch")
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(.tint)
-            }
+            Spacer()
+            Image(systemName: isSelected ? "checkmark.circle.fill" : "circle")
+                .font(.title3)
+                .foregroundStyle(isSelected ? AnyShapeStyle(theme.tint) : AnyShapeStyle(.tertiary))
         }
+        .padding(.vertical, 4)
         .contentShape(.rect)
-    }
-}
-
-/// Explains whichever streak number was tapped on the Profile tab, and only that one.
-private struct StreakInfoSheet: View {
-    enum Kind: String, Identifiable {
-        case current, longest
-        var id: String { rawValue }
-    }
-
-    @Environment(\.dismiss) private var dismiss
-    let kind: Kind
-    let current: Int
-    let longest: Int
-    let days: [DayKey]
-
-    var body: some View {
-        NavigationStack {
-            List {
-                switch kind {
-                case .current:
-                    Section {
-                        explainer("flame.fill", .orange, "Current streak", "\(current) day\(current == 1 ? "" : "s")",
-                                  "Days in a row, up to today, with at least one chapter checked in. Miss a day and it starts over, unless you finish the next day's chapter within 24 hours.")
-                    }
-                    Section("This week") { WeekStrip(days: days) }
-                    Section {
-                        Text("Checking in on more than one chapter in a day counts toward Chapters, but adds one day to your streak.")
-                            .font(.footnote)
-                            .foregroundStyle(.secondary)
-                    }
-                case .longest:
-                    Section {
-                        explainer("trophy.fill", .yellow, "Longest streak", "\(longest) day\(longest == 1 ? "" : "s")",
-                                  "Your best run ever. It never goes down, so it's the number to beat.")
-                    }
-                }
-            }
-            .navigationTitle(kind == .current ? "Current streak" : "Longest streak")
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
-        }
-        .presentationDetents([.medium, .large])
-    }
-
-    private func explainer(_ symbol: String, _ tint: Color, _ title: String, _ value: String, _ detail: String) -> some View {
-        HStack(alignment: .top, spacing: 12) {
-            Image(systemName: symbol).foregroundStyle(tint).font(.title3).frame(width: 28)
-            VStack(alignment: .leading, spacing: 4) {
-                HStack {
-                    Text(title).font(.headline)
-                    Spacer()
-                    Text(value).font(.headline.monospacedDigit())
-                }
-                Text(detail).font(.subheadline).foregroundStyle(.secondary)
-            }
-        }
-        .padding(.vertical, 4)
-    }
-}
-
-private struct WeekStrip: View {
-    let days: [DayKey]
-
-    /// Fixed Sunday-to-Saturday columns. "Th" and "Sat" stay distinct from Tuesday and Sunday.
-    private static let labels = ["S", "M", "T", "W", "Th", "F", "Sat"]
-
-    var body: some View {
-        let today = DayKey(AppClock.now)
-        // Gregorian weekday is 1 for Sunday, whichever day the locale treats as the start of the week.
-        let sunday = today.adding(days: 1 - Calendar.current.component(.weekday, from: today.startDate()))
-        HStack {
-            ForEach(0..<7, id: \.self) { offset in
-                let day = sunday.adding(days: offset)
-                let done = days.contains(day)
-                VStack(spacing: 6) {
-                    Text(Self.labels[offset])
-                        .font(.caption2)
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.7)
-                        .foregroundStyle(day == today ? .primary : .secondary)
-                    Image(systemName: done ? "flame.fill" : "circle")
-                        .foregroundStyle(done ? Color.orange : Color.secondary.opacity(0.4))
-                        .font(.title3)
-                }
-                .frame(maxWidth: .infinity)
-            }
-        }
-        .padding(.vertical, 4)
     }
 }
