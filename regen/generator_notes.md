@@ -163,3 +163,11 @@
 - 1CH 23: Levite age 30 (v3) vs 20 (24, 27).
 - 1CH 25: musicians "prophesying" debated.
 - 1CH 29: "second time" (v22) refers to 23:1.
+
+## Psalms 127-150
+- PSA 128, 144: covenant/national blessing, not personal guarantees.
+- PSA 129, 137 (7-9), 139 (19-22), 140 (9-11), 149 (6-9): imprecations/judgment presented as honest lament or historical setting, not license for revenge/violence.
+- PSA 132: v11 applied to Jesus in Acts 2:30.
+- PSA 138: "before the gods" (v1), v2b debated.
+- PSA 139: v16 not pressed into predestination.
+- PSA 140: v3 quoted in Rom 3:13. PSA 141: vv5-7 obscure. PSA 143: v2 echoed in Rom 3:20, Gal 2:16.
