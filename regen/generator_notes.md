@@ -150,3 +150,16 @@
 - DEU 32: v8 textual variant; "devils" (v17) debated; vengeance imagery (41-42).
 - DEU 33: obscure poetic tribal blessings.
 - DEU 34: Moses' death and authorship question — no settled view.
+
+## 1 Chronicles
+- 1CH 4: Jabez prayer (9-10) kept descriptive; no prosperity promise.
+- 1CH 10: Saul's suicide described; "all his house died" (v6) vs genealogies in ch 8-9.
+- 1CH 13: Uzza's death tied to holiness and procedure (15:13).
+- 1CH 16: 8-36 parallels Pss 105, 96, 106.
+- 1CH 17: throne promise applied to Jesus in NT; carefully worded.
+- 1CH 20: v3 disputed (execution vs forced labour); Bathsheba episode omitted by Chronicles.
+- 1CH 21: Satan (v1) vs LORD (2 Sam 24:1); reason census sinful not stated.
+- 1CH 22, 28: prosperity/"not fail thee" promises applied to Solomon, not retargeted.
+- 1CH 23: Levite age 30 (v3) vs 20 (24, 27).
+- 1CH 25: musicians "prophesying" debated.
+- 1CH 29: "second time" (v22) refers to 23:1.
