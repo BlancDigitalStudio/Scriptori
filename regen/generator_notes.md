@@ -245,3 +245,13 @@
 - 2CH 7 themes[0] (7:14): worded as God's reply to Solomon about Israel's land — confirm not a personal promise.
 - EZR 10 themes[0] "Hope": covers Shechaniah's proposal to send away foreign wives and children — needs careful look.
 - 2CH 11 themes[2]: KJV "devils" (11:15) rendered "demon idols" — confirm.
+
+## Psalms 69-100
+- PSA 69: NT uses (v9 John 2:17/Rom 15:3; v21; vv22-23 Rom 11:9-10; v25 Acts 1:20); v5 confession; curses as honest prayer.
+- PSA 72: no messianic claim (no NT quote); v20 editorial note. PSA 73:24 afterlife vs honour debated.
+- PSA 74, 76, 79, 83, 85: historical occasions not identified; Leviathan poetic.
+- PSA 75: speaker shift to God (vv2-3). PSA 78:2 in Matt 13:35. PSA 80:17 "son of man" = king/nation.
+- PSA 82: "gods" debated; v6 in John 10:34. PSA 84:11 trust, not material promise.
+- PSA 86:2 "holy" = devoted. PSA 87: Rahab = Egypt; "born in Zion" debated. PSA 88 unresolved ending kept.
+- PSA 89: Davidic covenant; Luke 1:32-33, Acts 13:22. PSA 91: misused in Matt 4:6; not a no-harm guarantee.
+- PSA 94: vengeance left to God; v11 in 1 Cor 3:20. PSA 95:7-11 in Heb 3-4. PSA 100:3 textual alternative.
