@@ -1,44 +1,4 @@
 {
- "2": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-2"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "18-29"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Knowing God shows itself in obeying him and loving fellow believers, and John tells his readers not to love the passing world with its cravings and pride."
-   ],
-   "keyTakeaways": [
-    "Falling into sin does not leave a believer without hope. Jesus stands as an advocate with the Father on behalf of those who fail.",
-    "Claiming to know God means little if our lives look nothing like Jesus. Following him shows up in how we actually live.",
-    "Holding on to hatred leaves a person stumbling in the dark, unable to see where life is heading. Love for fellow believers keeps the path clear and steady.",
-    "The pull of the world, whether physical cravings, envy of what we see, or pride in possessions, fades away, but doing God's will lasts.",
-    "Staying anchored in the original message about Jesus protects us from teachers who would lead us away from him."
-   ],
-   "themes": [
-    {
-     "title": "Christ's Advocacy",
-     "summary": "John presents Jesus Christ the righteous as an advocate with the Father whose sacrifice, the propitiation for sin, reaches beyond the church to the whole world."
-    },
-    {
-     "title": "Worldliness",
-     "summary": "Believers should not love the world or its things, for whoever loves the world does not have the Father's love in them."
-    },
-    {
-     "title": "Abiding",
-     "summary": "John urges his little children to remain in Christ so they can be confident and unashamed when he appears."
-    }
-   ]
-  }
- },
  "3": {
   "replace": [
    {
@@ -78,11 +38,6 @@
  "4": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "17-21"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "1, 2-3, 6",
@@ -92,7 +47,8 @@
   "keep": {
    "mainIdeas": [
     "Because many false prophets are abroad, John tells believers to test the spirits, recognizing God's Spirit in those who confess that Jesus Christ came in the flesh, and assures them that God within them outmatches the world.",
-    "Since love comes from God, who is love and proved it by sending his Son for our sins, those who know him love one another, and his love comes to full maturity in them."
+    "Since love comes from God, who is love and proved it by sending his Son for our sins, those who know him love one another, and his love comes to full maturity in them.",
+    "Mature love gives believers boldness about the day of judgment and drives out the dread of punishment, and since our love answers God's love, claiming to love God while hating a fellow believer is exposed as a lie."
    ],
    "keyTakeaways": [
     "Not every spiritual claim deserves belief. Christians are called to examine teaching, and a key test is what it says about Jesus Christ having come in a real human body.",

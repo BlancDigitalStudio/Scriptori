@@ -1,54 +1,10 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "refs": "36"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "17, 16",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "On the plains of Moab in the fortieth year, Moses begins retelling Israel's story, starting with God's command to leave Mount Horeb and take the land promised to Abraham, Isaac and Jacob.",
-    "Moses recalls how the growing nation became too much for him to carry alone, so he appointed wise tribal leaders and charged the judges to rule fairly for everyone, including foreigners.",
-    "At Kadesh-barnea the people listened to the spies' fears instead of God's promise, refused to enter, then attacked without God's blessing and were routed, so that generation was barred from the land."
-   ],
-   "keyTakeaways": [
-    "Leadership was never meant to rest on one person. Sharing responsibility with capable, trusted people is wise, and it protects both the leader and those being served.",
-    "Justice belongs to God, so judges were not to favor the important or fear the powerful. Fairness that treats the small and the outsider equally reflects God's own character.",
-    "Fear can twist our reading of God's motives. The people decided God brought them out of Egypt because he hated them, even though he had carried them like a father carries a son.",
-    "Regret after disobedience is not the same as obedience. Charging into battle after God said no only compounded the first rebellion and ended in painful defeat."
-   ],
-   "themes": [
-    {
-     "title": "Unbelief",
-     "summary": "Even after seeing God lead them with fire at night and cloud by day, the people still refused to trust him with the land."
-    },
-    {
-     "title": "God's Care",
-     "summary": "In the wilderness the Lord carried Israel the way a man carries his own son, all the way to this place."
-    }
-   ]
-  }
- },
  "2": {
   "replace": [
    {
     "field": "themes",
     "index": 0,
     "refs": "7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "9, 5, 19",
     "summary": "sentence"
    }
   ],
@@ -66,87 +22,12 @@
    ],
    "themes": [
     {
+     "title": "Divine Boundaries",
+     "summary": "Israel had to leave Moab alone because the Lord himself had assigned Ar to Lot's descendants, so other peoples' borders also rested on God's gift."
+    },
+    {
      "title": "Judgment Fulfilled",
      "summary": "Thirty-eight years passed from Kadesh-barnea to the brook Zered, until every fighting man of that generation had died as God had sworn."
-    }
-   ]
-  }
- },
- "3": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "23-29"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Og king of Bashan, the last of the giant people with an enormous iron bed, comes out to fight, but God gives Israel his sixty walled cities.",
-    "Moses divides the conquered land east of the Jordan among Reuben, Gad and half of Manasseh, on condition their soldiers cross over and fight for their brothers."
-   ],
-   "keyTakeaways": [
-    "Past victories are meant to build courage for what lies ahead. Joshua was told to remember what he had seen God do to two kings and not be afraid.",
-    "Receiving your own blessing does not release you from caring about others. The eastern tribes had to keep fighting until their fellow Israelites also had rest.",
-    "Moses was honest with God about his deep desire, and God answered no. Faithful people can bring real longing to God and still accept a hard answer.",
-    "When one leader's season ends, part of his job is to prepare and encourage the next one. Moses' final task was to build up Joshua."
-   ],
-   "themes": [
-    {
-     "title": "Courage",
-     "summary": "Israel need not fear the kingdoms ahead, because the Lord their God is the one who fights for them."
-    },
-    {
-     "title": "Shared Responsibility",
-     "summary": "The men of Reuben and Gad must cross armed ahead of the other tribes, leaving families and cattle behind, until their brothers also receive rest."
-    },
-    {
-     "title": "Accepting No",
-     "summary": "When Moses begs to cross over, God tells him that is enough and to stop raising the matter, though he may look at the land from Pisgah."
-    }
-   ]
-  }
- },
- "4": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "9-31"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "9-10"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "29, 30-31",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "39, 35",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Moses urges Israel to keep God's laws without adding or subtracting, since obeying them will show the nations how wise Israel is and how near their God is.",
-    "Moses points to the unmatched events of the Exodus and Sinai as proof that the Lord alone is God, then sets apart three cities of refuge east of the Jordan."
-   ],
-   "keyTakeaways": [
-    "Because God revealed himself by a voice rather than a visible form, any attempt to capture him in an image shrinks him and leads people away from the real God.",
-    "Even after warning of exile, Moses holds out hope: people who seek God with their whole heart in their distress will find him, because he is merciful.",
-    "God's love for Israel's ancestors, not Israel's greatness, explains why he chose and rescued them. His choosing begins in his own love.",
-    "The cities of refuge show that God's law distinguishes between murder and accidental killing, protecting a person who caused a death without hatred or intent."
-   ],
-   "themes": [
-    {
-     "title": "God's Nearness",
-     "summary": "No other great nation has a god so close to them, ready to hear whenever they call on him, as Israel has in the Lord."
     }
    ]
   }
@@ -162,18 +43,6 @@
     "field": "keyTakeaways",
     "index": 1,
     "refs": "7"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 4",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "12, 10-11",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -189,115 +58,16 @@
    ],
    "themes": [
     {
+     "title": "Wholehearted Love",
+     "summary": "Because the Lord alone is Israel's God, the love he deserves cannot be partial; it involves the heart, the soul and all of a person's strength."
+    },
+    {
+     "title": "Forgetfulness",
+     "summary": "Moses foresees that full stomachs in houses Israel never built could make them forget the Lord who freed them from slavery in Egypt."
+    },
+    {
      "title": "Passing On Faith",
      "summary": null
-    }
-   ]
-  }
- },
- "7": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "9-10"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7, 8, 6",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "9, 12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Israel is commanded to destroy the seven nations of Canaan, avoid marrying them, and tear down their altars and idols so they will not be drawn into other gods.",
-    "Moses explains that God chose Israel as his own people not because they were many, for they were the smallest, but simply because he loved them and kept his oath.",
-    "If Israel obeys, God promises fruitfulness, health and victory, driving out the nations gradually, and Israel must burn idols without keeping their silver or gold."
-   ],
-   "keyTakeaways": [
-    "God's choice of Israel rested on his love and faithfulness, not their size or merit. Being loved by God is a gift that humbles rather than flatters.",
-    "Close ties that pull the heart away from God were treated as a serious danger. What we bind ourselves to tends to shape what we worship.",
-    "Fear of a stronger enemy is answered by memory: remembering what God did to Pharaoh was meant to steady Israel facing nations larger than themselves.",
-    "God's timing can be gradual on purpose. Driving out the nations little by little protected Israel from wild animals overrunning an empty land."
-   ],
-   "themes": [
-    {
-     "title": "Idolatry",
-     "summary": "Israel must burn the carved idols and not covet their silver or gold, since taking it would trap them in something God detests."
-    }
-   ]
-  }
- },
- "8": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 16",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Moses tells Israel to remember the forty wilderness years, where God humbled and tested them and fed them manna to teach that people live by his word, not bread alone.",
-    "Moses describes the good land ahead, full of water, grain, fruit and minerals, and tells Israel to praise God when they have eaten and are satisfied.",
-    "He warns that prosperity could make them proud and forgetful, crediting their own strength for wealth, and that forgetting God would bring the same ruin as the nations."
-   ],
-   "keyTakeaways": [
-    "Hard seasons can expose what is really in our hearts. The wilderness was a test meant to reveal whether Israel would trust and obey.",
-    "Human life depends on more than food. Manna taught that we need God's word as truly as we need daily bread, a truth Jesus later quoted when tempted.",
-    "God's discipline is compared to a father training his son. It is meant to shape and do good, not to crush.",
-    "Gratitude is the right response to plenty. Thanking God after a full meal guards the heart against taking blessings for granted.",
-    "Success easily breeds the thought 'I did this myself.' Remembering that even the ability to earn comes from God keeps pride in check."
-   ],
-   "themes": [
-    {
-     "title": "Pride",
-     "summary": "Moses warns Israel not to tell themselves that their own power and strength earned all their wealth."
-    },
-    {
-     "title": "Discipline",
-     "summary": "Israel should understand that the Lord corrects them the way a father corrects his son."
-    }
-   ]
-  }
- },
- "10": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "19, 18",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God has Moses carve two new stone tablets, writes the Ten Commandments on them again, and has them placed in a wooden ark, showing the covenant was renewed after the golden calf.",
-    "A brief travel note records Aaron's death and Eleazar's succession, and explains that the tribe of Levi was set apart to carry the ark and serve, with the Lord as their inheritance.",
-    "Moses sums up what God asks: to fear, love and serve him wholeheartedly, to soften their stubborn hearts, and to love foreigners as the God who cares for the vulnerable does."
-   ],
-   "keyTakeaways": [
-    "God rewrote the broken tablets. After serious failure he was willing to renew the relationship rather than abandon his people.",
-    "What God asks is not complicated, though it is demanding: reverence, love, obedience and service from the whole heart, all for the people's own good.",
-    "God's greatness shows up in how he treats the powerless. The Lord of lords defends orphans and widows and provides food and clothing for foreigners.",
-    "Remembering our own past hardship should make us kinder. Israel was to love strangers because they had once been strangers in Egypt."
-   ],
-   "themes": [
-    {
-     "title": "Devotion",
-     "summary": "Moses asks what the Lord requires, and answers that Israel should fear him, walk in his ways, love him and serve him with all their heart and soul."
-    },
-    {
-     "title": "Heart Change",
-     "summary": "Israel is told to circumcise their hearts and stop being stiff-necked, a call for inner change rather than outward ritual."
     }
    ]
   }
@@ -305,30 +75,16 @@
  "12": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-14"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "29-32"
-   },
-   {
     "field": "keyTakeaways",
     "index": 3,
     "refs": "16, 23-25"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "23, 16, 24",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "Ordinary meat may be slaughtered and eaten anywhere, but blood must never be eaten, and holy gifts like tithes and vows must be eaten at the chosen place with joy."
+    "Moses commands Israel to tear down every pagan shrine in Canaan and to bring their offerings only to the one place God will choose for his name, celebrating there with their households.",
+    "Ordinary meat may be slaughtered and eaten anywhere, but blood must never be eaten, and holy gifts like tithes and vows must be eaten at the chosen place with joy.",
+    "Once the nations are gone, Israel must not research or copy their worship, which even included burning their own children, and must keep God's commands without adding or removing anything."
    ],
    "keyTakeaways": [
     "God is to be worshiped on his terms, not ours. Israel was told not to do whatever seemed right to each person but to follow his direction.",
@@ -344,152 +100,10 @@
     {
      "title": "Joy",
      "summary": "At the chosen place Israel's whole household, servants and Levites included, is to eat and celebrate before God for everything he has blessed."
-    }
-   ]
-  }
- },
- "13": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "4",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Even if a prophet or dreamer performs a sign that comes true, Israel must reject him if he urges them to follow other gods, since God is testing their love.",
-    "If a close family member or dearest friend secretly urges the worship of other gods, Israel must not shield them but bring them to judgment.",
-    "If reports say a whole town has turned to other gods, Israel must investigate carefully, and if it is true, destroy the town and keep nothing from it."
-   ],
-   "keyTakeaways": [
-    "Impressive signs are not enough to prove a message is from God. What a messenger says about God matters more than what he can do.",
-    "Loyalty to God was to come before even the closest human relationships. The text takes seriously how persuasive loved ones can be.",
-    "Serious accusations required careful investigation before any action. Even in grave matters, Israel had to find out whether the report was really true.",
-    "Turning people away from the God who rescued them is treated as an extremely serious wrong, because it pulls them away from the source of their freedom."
-   ],
-   "themes": [
-    {
-     "title": "Testing",
-     "summary": "When a prophet's sign comes true but he urges other gods, God is testing whether Israel loves him with all their heart and soul."
     },
     {
-     "title": "Discernment",
-     "summary": "When a town is reported to have turned to other gods, Israel must ask, search and investigate thoroughly to confirm the report is true."
-    }
-   ]
-  }
- },
- "15": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "2, 1",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Every seventh year, Israelite creditors must cancel debts owed by fellow Israelites, with the goal that there be no poor people among them.",
-    "Israel must lend freely and gladly to poor neighbors, not refusing because the year of release is near, since there will always be needy people in the land.",
-    "Hebrew servants go free in the seventh year with generous provisions unless they choose to stay, and firstborn animals belong to God and are eaten before him."
-   ],
-   "keyTakeaways": [
-    "Generosity is a matter of the heart, not just the hand. God warned against the calculating thought that withholds help because giving might cost too much.",
-    "Releasing someone from debt or service was not enough; they were to be sent off with plenty. God's idea of freedom includes a fresh start.",
-    "Israel's own story of being rescued from slavery was the reason to treat servants well. Mercy received should become mercy given.",
-    "The text is realistic that need will never fully disappear, and draws from that not despair but a standing call to keep an open hand."
-   ],
-   "themes": [
-    {
-     "title": "Open-Handedness",
-     "summary": "Since the poor will always be in the land, Israel is commanded to open their hand wide to the needy brother."
-    },
-    {
-     "title": "Redeemed Living",
-     "summary": "Israel must remember they were slaves in Egypt whom the Lord redeemed, and so treat freed servants generously."
-    }
-   ]
-  }
- },
- "16": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "9-17"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 1",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "19, 18, 20",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Israel must keep Passover with unleavened bread at the place God chooses, remembering the hurried night God brought them out of Egypt.",
-    "Judges must be appointed in every town to rule justly without bribes or favoritism, and no sacred poles or pillars may be set up beside God's altar."
-   ],
-   "keyTakeaways": [
-    "Festivals were memory tools. Eating the bread of affliction helped each generation remember how God rescued their ancestors in haste.",
-    "Celebration before God was meant to be wide and inclusive, deliberately reaching servants, foreigners and the fatherless, not just the comfortable.",
-    "Giving was to match what each had received, not a fixed burden. Everyone came with something, according to their ability.",
-    "Bribes corrupt even good and wise people. Pursuing justice wholeheartedly protects a community's life together.",
-    "Joy is commanded, not just permitted. God wanted his people to be glad in the harvest and in his blessing."
-   ],
-   "themes": [
-    {
-     "title": "Celebration",
-     "summary": "At the Feast of Tabernacles Israel is to rejoice with sons, daughters, servants, Levites, foreigners, orphans and widows."
-    }
-   ]
-  }
- },
- "17": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "6"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "6, 4",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "17, 16",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Israel must offer only unblemished animals, and anyone proven by two or three witnesses to worship other gods is to be put to death.",
-    "Legal cases too hard for local judges go to the priests and judge at the place God chooses, and their ruling must be followed.",
-    "If Israel wants a king, he must be God's choice, an Israelite, and must not pile up horses, wives or wealth, but copy and read God's law daily."
-   ],
-   "keyTakeaways": [
-    "Giving God our damaged leftovers dishonors him. Offerings were to be whole and without defect.",
-    "Power is dangerous to the heart. The king was warned specifically against horses, many wives and great wealth because they would draw him away from God.",
-    "Even the highest leader was to stay under God's word, reading it every day so he would remain humble and not feel superior to his fellow Israelites.",
-    "A community needs trusted ways to settle hard disputes. Israel had a higher court for cases too difficult for local judges."
-   ],
-   "themes": [
-    {
-     "title": "Humble Leadership",
-     "summary": "The king must read his copy of the law all his life so his heart is not lifted above his fellow Israelites."
+     "title": "Sanctity of Life",
+     "summary": "Israel could eat meat freely but had to pour the blood on the ground, because blood represented the animal's life, which was not theirs to consume."
     }
    ]
   }

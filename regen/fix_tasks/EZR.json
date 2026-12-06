@@ -1,0 +1,285 @@
+{
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "36-63"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The chapter lists the first group of exiles who returned with Zerubbabel, recorded by family lines and by hometowns across Judah, each returning to their own city.",
+    "The whole assembly totals over forty-two thousand plus servants and animals, and some family heads give generously toward rebuilding the house of God before settling in their towns."
+   ],
+   "keyTakeaways": [
+    "Long lists of names remind us that God's work is carried by real, ordinary families, and each person who stepped out in faith was worth recording.",
+    "Identity and belonging mattered to the returning community; they took care to connect their present to the covenant story they came from.",
+    "When the leaders lacked clarity on the priests' records, they chose to wait for God's guidance rather than guess, a sign of humility in uncertain decisions.",
+    "The family heads gave according to what they were able, showing that generosity is measured by willingness and capacity, not by matching someone else's gift."
+   ],
+   "themes": [
+    {
+     "title": "Belonging",
+     "summary": "Some returnees from Tel-melah and other places could not show which father's house they came from or whether they were of Israel."
+    },
+    {
+     "title": "Holiness",
+     "summary": "Priestly families whose genealogy records could not be found were set aside from serving as priests."
+    },
+    {
+     "title": "Generosity",
+     "summary": "Chief family heads gave freely, each as they were able, to the treasury for rebuilding God's house on its site."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "12, 13",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "In the seventh month the people gather in Jerusalem, and Jeshua and Zerubbabel rebuild the altar on its old base and resume daily burnt offerings despite fear of the surrounding peoples.",
+    "They keep the Feast of Tabernacles and restore the regular offerings, then pay workers and arrange for cedar from Lebanon, as Cyrus had permitted.",
+    "In the second year the temple foundation is laid with trumpets and songs of thanks, while older men who remembered the first temple weep loudly amid the shouts of joy."
+   ],
+   "keyTakeaways": [
+    "Before any walls or temple stood, the people restored worship at the altar, showing that meeting with God came first in their rebuilding.",
+    "They worshiped even while afraid of their neighbors; faith does not require the absence of fear but chooses obedience in its presence.",
+    "Their praise centered on God's goodness and lasting mercy toward Israel, not on their own achievement in laying a foundation.",
+    "Joy and grief can rise together; the elders mourned what was lost while the younger generation celebrated what was beginning.",
+    "Shared work, organized leadership and every group doing its part made the start of the temple a community effort, not a one-person project."
+   ],
+   "themes": [
+    {
+     "title": "Worship",
+     "summary": "Jeshua and Zerubbabel rebuild the altar of Israel's God and offer burnt offerings as the law of Moses directs."
+    },
+    {
+     "title": "Thanksgiving",
+     "summary": "When the foundation is laid, the people sing in turns, praising the LORD for being good and for his never-ending mercy to Israel."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "11-12"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Stirred by the prophets Haggai and Zechariah, Zerubbabel and Jeshua start building the house of God again, with the prophets helping them.",
+    "Tatnai, the regional governor, questions who authorized the work, but God watches over the Jewish elders so the building continues while a letter goes to King Darius.",
+    "The elders explain that their ancestors' sin led to the exile and that Cyrus had decreed the temple's rebuilding, so the governor asks Darius to search the royal records."
+   ],
+   "keyTakeaways": [
+    "God's word through his prophets can restart work that fear and politics had stopped; renewed courage often begins with hearing God again.",
+    "Even under official scrutiny, the builders were not left alone; the chapter says God's eye was on them, guarding the work in the waiting period.",
+    "Calm, truthful explanation and appeal to proper authority can be a wise response to challenge, rather than panic or defiance."
+   ],
+   "themes": [
+    {
+     "title": "Prophetic Encouragement",
+     "summary": "Haggai and Zechariah speak in the name of Israel's God, and Zerubbabel and Jeshua rise up to resume building with the prophets alongside them."
+    },
+    {
+     "title": "God's Watchfulness",
+     "summary": "Because God's eye was on the Jewish elders, the officials could not halt the work while the matter went to Darius."
+    },
+    {
+     "title": "Confession",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "6": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "13-22"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "15, 14",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Darius orders a search, and Cyrus's original decree is found at Achmetha, authorizing the temple's rebuilding and its funding from the royal treasury.",
+    "Darius tells the governor to leave the work alone, pay its expenses and supply sacrifices, threatening severe punishment on anyone who alters his decree."
+   ],
+   "keyTakeaways": [
+    "The very inquiry meant to stop the work ended up funding it; God can turn opposition into provision.",
+    "Twelve goats offered for all Israel show that the small returning community still saw itself as part of the whole covenant people.",
+    "Worship was organized carefully, with priests and Levites set in their divisions as Moses' book directed, showing that order serves devotion.",
+    "Outsiders who turned from the practices of the nations to seek the LORD were welcomed to share Passover, so the community was defined by seeking God, not by birth alone.",
+    "The joy in this chapter is credited to the LORD himself, who made his people glad and changed a king's heart toward them."
+   ],
+   "themes": [
+    {
+     "title": "Providence",
+     "summary": "A scroll recording Cyrus's decree turns up at Achmetha in Media, confirming the right to rebuild God's house."
+    },
+    {
+     "title": "Joy",
+     "summary": "The returned exiles keep the feast of unleavened bread for seven days with joy because the LORD made them glad and turned the king's heart toward them."
+    }
+   ]
+  }
+ },
+ "7": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "10, 6",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "9, 6, 28",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Ezra, a priest descended from Aaron and a skilled teacher of Moses' law, travels from Babylon to Jerusalem in Artaxerxes' seventh year because God's gracious hand was on him.",
+    "Artaxerxes gives Ezra a letter authorizing willing Israelites to go, supplying silver, gold and offerings, exempting temple workers from taxes, and empowering him to appoint judges and teach God's law.",
+    "Ezra blesses the LORD for moving the king's heart to honor the temple and for showing him favor, which gives him courage to gather leaders for the journey."
+   ],
+   "keyTakeaways": [
+    "Ezra's order was study first, then obedience, then teaching; a person's influence on others grows out of what they have taken to heart themselves.",
+    "The repeated phrase about God's hand being on Ezra explains his success; his skill mattered, but the chapter credits God's kindness for opening doors.",
+    "Ezra responded to good news with praise rather than pride, recognizing that the king's generosity came from God's work in a ruler's heart.",
+    "Being reminded of God's favor gave Ezra strength to take the next step and recruit others, showing how gratitude can fuel courage."
+   ],
+   "themes": [
+    {
+     "title": "Praise",
+     "summary": "Ezra blesses the God of his ancestors for placing in the king's heart a desire to beautify the LORD's house in Jerusalem."
+    }
+   ]
+  }
+ },
+ "8": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "21, 23",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "22",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Ezra lists the family heads who traveled with him, and at the Ahava river he finds no Levites, so he sends trusted men to Iddo, who supplies Levites and temple servants.",
+    "Ashamed to request a military escort after telling the king God protects those who seek him, Ezra calls a fast to ask God for a safe journey, and God answers.",
+    "Ezra weighs out the treasure to twelve leading priests, charges them to guard it as holy, and after a protected journey it is reweighed and recorded at the temple, followed by offerings."
+   ],
+   "keyTakeaways": [
+    "Ezra noticed a gap in his team and acted to fill it before leaving, showing that good leadership pays attention to who is missing, not just who is present.",
+    "Ezra wanted his actions to match his words about God; trusting God publicly sometimes means choosing a path that looks riskier.",
+    "Fasting and humble prayer were how this community sought direction, treating safety and guidance as things to ask God for rather than assume.",
+    "Spiritual trust did not cancel practical care; the treasure was weighed, guarded, rechecked and recorded, showing that faith and accountability go together.",
+    "The returnees offered sacrifices for all Israel, again seeing their small group as part of the whole people of God."
+   ],
+   "themes": [
+    {
+     "title": "Accountability",
+     "summary": "In the house of God, Meremoth and other priests and Levites count and weigh every item, and the full weight is written down."
+    }
+   ]
+  }
+ },
+ "9": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "13-14"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "6, 7",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Leaders report to Ezra that many returned Israelites, including priests, Levites and officials, have married women from surrounding peoples and taken up their detestable practices.",
+    "Ezra tears his clothes, pulls hair from his head and beard, and sits stunned until the evening sacrifice, joined by others who tremble at God's words.",
+    "Kneeling, Ezra prays a confession that owns the nation's long history of sin, marvels at God's mercy in leaving a remnant, and admits they cannot stand before a righteous God."
+   ],
+   "keyTakeaways": [
+    "Ezra grieved over sin he had not personally committed, identifying with his people by saying 'we' and 'our' rather than pointing fingers.",
+    "Compromise among leaders is especially serious, because the chapter notes that the rulers were foremost in this unfaithfulness.",
+    "The prayer offers no excuses and asks for nothing; it simply declares God righteous, showing that honest confession begins with agreeing with God."
+   ],
+   "themes": [
+    {
+     "title": "Faithfulness",
+     "summary": "The princes tell Ezra that Israel's people, priests and Levites have not kept themselves apart from the surrounding peoples' detestable practices."
+    },
+    {
+     "title": "Mercy",
+     "summary": "For a brief moment God has shown grace by leaving a remnant and giving them a secure peg in his holy place."
+    }
+   ]
+  }
+ },
+ "10": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 3",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "As Ezra weeps and prays before the temple, a large crowd gathers, and Shechaniah confesses the people's sin and proposes a covenant to send away the foreign wives and their children.",
+    "Ezra fasts in mourning, and a summons calls all returned exiles to Jerusalem within three days, where they sit trembling in heavy rain as Ezra calls them to confess and separate.",
+    "The assembly agrees but asks for an orderly process, so leaders examine each case over three months, and the chapter closes with a list of the men involved, including priests."
+   ],
+   "keyTakeaways": [
+    "Shechaniah saw hope even after admitting serious sin; confession in this chapter is not the end of the story but the doorway to change.",
+    "Leaders sometimes need others to stand with them; Shechaniah's promise of support helped Ezra rise up and act.",
+    "The people recognized that real change would take time and order, and asked for a careful process instead of a rushed mass decision.",
+    "The chapter is painfully honest that sin's consequences reached families and children, reminding readers that unfaithfulness rarely harms only one person."
+   ],
+   "themes": [
+    {
+     "title": "Repentance",
+     "summary": "Ezra tells the gathered men to confess to the LORD God of their fathers and do what pleases him by separating from the peoples of the land."
+    },
+    {
+     "title": "Accountability",
+     "summary": "Priests from Jeshua's family pledge to send away their wives and, admitting guilt, offer a ram as a guilt offering."
+    }
+   ]
+  }
+ }
+}

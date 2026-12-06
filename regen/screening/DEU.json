@@ -1,36 +1,6 @@
 {
  "1": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "Caleb stands out because he followed the Lord wholeheartedly when others shrank back, reminding us that one person's steady trust matters even when the crowd goes another way.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "because he followed the lord wholeheartedly"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Judges must listen to small and great alike and not be intimidated by anyone, because judgment ultimately belongs to God.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "small and great alike"
-     ],
-     "OriginalGuide": [
-      "small and great alike"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.63,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -56,31 +26,20 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Moses reminds Israel that for forty years in the great wilderness the Lord was with them and they went without nothing they needed.",
+    "text": "Moses reminds Israel that the Lord had watched over every step of their forty years in the vast wilderness, and their needs were always covered.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "for forty years in the"
+      "forty years in the vast wilderness"
      ]
     },
-    "maxSeqSimToOriginal": 0.57,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God tells Israel not to touch Moab because he himself had given Ar to the descendants of Lot.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "given ar to the descendants of lot"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Provision"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -89,20 +48,6 @@
  },
  "3": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Moses pleads to enter the promised land, but God refuses, tells him to view it from Pisgah, and commands him to strengthen Joshua to lead instead.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "enter the promised land but god",
-      "to enter the promised land"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -127,65 +72,12 @@
  "4": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Recalling Horeb, where they heard God's voice but saw no shape, Moses warns against making any image or worshiping the sun, moon and stars, and predicts exile if they do.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "heard gods voice but saw no"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Faith fades when memory fades. Israel was told to guard what they had seen and pass it on to children and grandchildren so it would not slip away.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "to children and grandchildren so it"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 2,
     "text": "Even after warning of exile, Moses holds out hope: people who seek God with their whole heart in their distress will find him, because he is merciful.",
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Even scattered among the nations, Israel will find the Lord if they search for him with all their heart and soul.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "with all their heart and soul"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Moses tells Israel to take it to heart that the Lord is God in heaven above and on the earth below, and there is no other.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the lord is god in heaven above and on the earth below",
-      "that the lord is god in heaven above and on the earth"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
     "kjvQuote": []
    }
   ],
@@ -250,54 +142,36 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Once Israel enjoys cities, houses and vineyards they did not build or plant, they must not forget the Lord, chase other gods, or test him as they did at Massah.",
+    "text": "Moses warns that once Israel enjoys cities, houses, wells and vineyards they did not build, they must not forget the Lord, chase other gods, or test him as they did at Massah.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "houses and vineyards they did not build"
+      "and vineyards they did not build"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    },
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Faith is passed on most naturally in ordinary life: at home, on the road, at bedtime and in the morning, not only in formal teaching.",
+    "text": "Faith is passed on less through formal lessons than through everyday conversation. Talking about God at home, on the road, at bedtime and in the morning weaves him into ordinary life.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "at home on the road at bedtime and in the morning",
-      "not only in formal"
+      "at home on the road at bedtime and in the morning"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Israel is to love the Lord their God with all their heart, all their soul and all their strength.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "god with all their heart all their soul and all their"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "When Israel has eaten and is full in houses and vineyards they never worked for, they must be careful not to forget the God who freed them from Egypt.",
+    "text": "Because the Lord alone is Israel's God, the love he deserves cannot be partial; it involves the heart, the soul and all of a person's strength.",
     "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "be careful not to forget the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.25,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],
@@ -314,19 +188,6 @@
   "flags": [
    {
     "field": "keyTakeaways",
-    "index": 1,
-    "text": "God keeps covenant love for a thousand generations with those who love him, yet he does not ignore those who hate him. His faithfulness and justice belong together.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "for a thousand generations with those who love him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
     "index": 4,
     "text": "God's timing can be gradual on purpose. Driving out the nations little by little protected Israel from wild animals overrunning an empty land.",
     "risk": "needs_review",
@@ -336,36 +197,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The Lord did not pick Israel for being numerous, since they were the fewest of all peoples, but because he loved them.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "were the fewest of all peoples"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Israel should know that the Lord is the faithful God who keeps covenant and steadfast mercy to a thousand generations of those who love him.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "to a thousand generations of those who love him",
-      "know that the lord is"
-     ],
-     "OriginalGuide": [
-      "to a thousand generations of those who love him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.67,
     "kjvQuote": []
    }
   ],
@@ -402,24 +233,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "God let Israel go hungry and then fed them manna to show that people live not on bread alone but on everything God speaks.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "on bread alone but on"
-     ],
-     "OriginalGuide": [
-      "go hungry and then fed them manna",
-      "not on bread alone",
-      "that people live not"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.75,
     "kjvQuote": []
    }
   ],
@@ -489,22 +302,11 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Israel must love the foreigner, since they themselves were once foreigners living in Egypt.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "they themselves were once foreigners"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.74,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Hospitality"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -563,46 +365,17 @@
  "12": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Israel must destroy every Canaanite worship site and not worship the Lord in that way, but instead bring offerings to the one place God will choose for his name.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "not worship the lord"
-     ],
-     "OriginalGuide": [
-      "offerings to the one place god",
-      "not worship the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Moses warns Israel not to copy the worship of the nations they replace, who even burned their children to their gods, and not to add to or subtract from God's commands.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "not to add to or subtract from"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "Respect for blood as the life of a creature taught that life belongs to God, even in the everyday act of eating meat.",
+    "text": "Even everyday meals carried a reminder that life belongs to God. Pouring out the blood before eating taught Israel to treat life as sacred, not as something to consume casually.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "that life belongs to god even"
+      "that life belongs to god",
+      "pouring out the blood"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.22,
     "kjvQuote": []
    },
    {
@@ -616,20 +389,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Israel must not eat blood, because the blood is the life of the animal, and must pour it out on the ground like water.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "pour it out on the ground like water",
-      "blood because the blood is the life"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.2,
     "kjvQuote": []
    }
   ],
@@ -653,20 +412,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Israel is to follow the Lord, revere him, keep his commands, listen to his voice, serve him and hold fast to him.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "serve him and hold fast to him",
-      "listen to his voice"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -716,24 +461,11 @@
     },
     "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "At the end of every seven years each creditor must cancel what his neighbor owes, because it is the Lord's release.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "at the end of every seven years"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": [
-     "at the end of every seven years"
-    ]
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Debt Release"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -742,39 +474,6 @@
  },
  "16": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The Feast of Weeks and the Feast of Tabernacles are times of joyful celebration that include children, servants, Levites, foreigners, orphans and widows, with each person giving as blessed.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the feast of weeks and the feast of tabernacles"
-     ],
-     "OriginalGuide": [
-      "foreigners orphans and widows"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "For seven days Israel eats unleavened bread of affliction to remember all their lives the day they left Egypt in haste.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "left egypt in haste"
-     ],
-     "OriginalGuide": [
-      "remember all their lives",
-      "they left egypt in"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -787,22 +486,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Judges must not twist justice or show favoritism or take a bribe, because a gift blinds the wise and twists the words of the righteous.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the wise and twists the words of the righteous"
-     ],
-     "OriginalGuide": [
-      "blinds the wise and twists the words of the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.62,
     "kjvQuote": []
    }
   ],
@@ -818,48 +501,18 @@
  "17": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "No one could be condemned to death on the word of a single witness. God's law built safeguards against false or careless accusations.",
+    "field": "themes.summary",
+    "index": 0,
+    "text": "No one could be executed on a single person's testimony; capital cases needed two or three witnesses after careful inquiry confirmed the charge.",
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "A person may be put to death only on the testimony of two or three witnesses, never on one witness alone.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "on the testimony of two or three witnesses"
-     ],
-     "OriginalGuide": [
-      "the testimony of two or three"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The king must not gather many horses, many wives, or great amounts of silver and gold, lest his heart turn away.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "amounts of silver and gold"
-     ],
-     "OriginalGuide": [
-      "amounts of silver and gold"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Due Process"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -1217,8 +870,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "everyone from leaders to",
-      "generations not yet present"
+      "generations not yet present",
+      "everyone from leaders to"
      ]
     },
     "maxSeqSimToOriginal": 0.51,

@@ -2,36 +2,16 @@
  "1": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-4"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "5-9"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "9, 6-7, 18",
-    "summary": "sentence"
-   },
-   {
     "field": "themes",
     "index": 1,
     "refs": "8, 7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "5, 9, 17",
     "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "After Moses dies, the LORD speaks to his assistant Joshua, ordering him to lead Israel across the Jordan into a land stretching from the desert and Lebanon to the Euphrates and the Mediterranean.",
+    "The LORD assures Joshua of His lasting presence and repeatedly calls him to firm courage, tying his success to carefully keeping and constantly reflecting on the law Moses gave.",
     "Joshua prepares the people to cross in three days and reminds the eastern tribes of their promise to fight alongside their brothers, and they pledge full loyalty to him."
    ],
    "keyTakeaways": [
@@ -40,7 +20,16 @@
     "Success in Joshua's task was tied to knowing and living by God's word, talking about it and thinking on it constantly, rather than to clever strategy or raw strength.",
     "The eastern tribes already had their land, yet they were asked to keep fighting until everyone else had rest too. Real community means not settling in while others still struggle."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "Courage",
+     "summary": "The LORD grounds His repeated call for Joshua to stand firm and not panic in one fact: wherever Joshua goes, his God goes along."
+    },
+    {
+     "title": "God's Presence",
+     "summary": "God promises Joshua that no enemy will be able to resist him for life, since the same God who stood by Moses will never walk away from him."
+    }
+   ]
   }
  },
  "2": {
@@ -49,25 +38,17 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "8-11"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "12-24"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "4-6, 12-13"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "Joshua sends two spies to Jericho, where they stay at the house of Rahab, a prostitute, who hides them from the king's men and sends the search party off on a false trail."
+    "Joshua sends two spies to Jericho, where they stay at the house of Rahab, a prostitute, who hides them from the king's men and sends the search party off on a false trail.",
+    "The spies swear to spare Rahab's household if she ties a scarlet cord in her window and keeps quiet; she lowers them from the wall, and they return to report that the land is theirs."
    ],
    "keyTakeaways": [
     "God's reputation traveled ahead of His people. Stories of what He had done reached Jericho long before Israel's army did, and those stories led one woman to faith.",
     "Rahab was an outsider with a questionable past, yet she is the one in Jericho who recognizes the true God. Nobody's background puts them beyond the reach of God's mercy.",
+    "Rahab's courage put her own life at risk, and once she believed, her first request was for her parents and siblings. Real faith tends to think about the people we love, not only ourselves.",
     "The scarlet cord turned a promise into a visible sign. Rahab had to trust the agreement and act on it, tying the cord in the window just as she was told."
    ],
    "themes": [
@@ -166,12 +147,6 @@
    },
    {
     "field": "themes",
-    "index": 0,
-    "refs": "9, 2-7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
     "index": 2,
     "refs": "15, 14",
     "summary": "sentence"
@@ -188,6 +163,10 @@
     "Joshua asked whose side the visitor was on, but the real question was whether Joshua was on God's side. God is not a tool for our agendas; we come to Him in humble worship."
    ],
    "themes": [
+    {
+     "title": "Covenant Identity",
+     "summary": "After the wilderness-born men are circumcised, the LORD says the shame of Egypt has been rolled off Israel, which is why the place gets the name Gilgal."
+    },
     {
      "title": "Provision",
      "summary": "The day after Israel ate the produce of Canaan, the manna ended and they lived on the land's harvest that year."
@@ -232,11 +211,6 @@
  "7": {
   "replace": [
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "7-10"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "21, 1, 11",
@@ -252,6 +226,7 @@
    "keyTakeaways": [
     "One person's hidden sin affected the whole community. The text treats Israel as a people bound together, where private wrongdoing had public consequences.",
     "Israel's overconfidence about Ai followed right after a great victory. Success can make us careless, and the text notes no one sought the LORD before the attack.",
+    "Joshua poured out raw complaint and worry for God's reputation, yet the LORD told him to stand up because there was a real problem to fix. Prayer sometimes leads us to action rather than replacing it.",
     "Achan's confession traces a familiar pattern: he saw, he wanted, he took, and he hid. Sin often grows step by step from desire into concealment.",
     "Sin that is hidden is not hidden from God. The account is a grave reminder that God takes covenant betrayal seriously, and that His anger turned only after the wrong was removed."
    ],
@@ -267,109 +242,6 @@
    ]
   }
  },
- "8": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 18",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "35, 32, 34",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The LORD reassures Joshua and tells him to attack Ai again, this time setting an ambush behind the city and allowing Israel to keep the spoil and livestock.",
-    "Israel pretends to flee, drawing Ai's army out, while the ambush seizes and burns the city; Ai's forces are trapped and destroyed and its king is executed.",
-    "Joshua builds an altar on Mount Ebal, writes a copy of the law on stones, and reads every word of it to all Israel, including women, children and foreigners."
-   ],
-   "keyTakeaways": [
-    "After failure and judgment, God spoke encouragement again. Dealing honestly with sin opened the way to a fresh start rather than permanent defeat.",
-    "Ironically, Israel was now allowed to keep the plunder Achan had stolen at Jericho. Waiting for what God gives is better than grabbing what He has forbidden.",
-    "God's help did not rule out careful planning. Joshua used strategy and effort, while trusting that the LORD was the one giving the city into his hand.",
-    "Right after the victory, Joshua stopped to worship and renew commitment to God's law. Remembering whose people they were mattered more than celebrating success.",
-    "The whole community, from leaders to children and outsiders, heard the entire law. God's word was meant for everyone, not just a religious elite."
-   ],
-   "themes": [
-    {
-     "title": "Worship",
-     "summary": null
-    }
-   ]
-  }
- },
- "9": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "19, 18, 20",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "While Canaanite kings band together to fight Israel, the people of Gibeon disguise themselves as travelers from a distant land, with worn clothes and moldy bread, to win a peace treaty.",
-    "Israel's leaders inspect the provisions but do not ask the LORD for direction, and they swear an oath of peace with the Gibeonites.",
-    "Three days later the trick is exposed, but Israel honors its oath; the Gibeonites are spared and assigned to cut wood and carry water for the community and the LORD's altar."
-   ],
-   "keyTakeaways": [
-    "Israel's mistake was not a lack of information but a lack of prayer. Decisions that look obvious can still go wrong when we rely only on what we can see.",
-    "Even a promise made under false pretenses was kept, because it was sworn in the LORD's name. Integrity means keeping our word even when it costs us.",
-    "The Gibeonites acted out of fear of Israel's God, and though they lied, they ended up living and serving near the LORD's altar. God can work even through messy human choices.",
-    "The people grumbled against their leaders, but the leaders took responsibility and found a way to honor both their oath and the community."
-   ],
-   "themes": [
-    {
-     "title": "Seeking Guidance",
-     "summary": "Israel's men examined the travelers' food but did not consult the LORD before making their decision."
-    },
-    {
-     "title": "Deception",
-     "summary": "The Gibeonites show their dry, moldy bread and torn wineskins, claiming everything had been fresh when they set out."
-    }
-   ]
-  }
- },
- "10": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "14, 11, 42",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Five Amorite kings led by the king of Jerusalem attack Gibeon for making peace with Israel, and Joshua marches all night to defend his new allies.",
-    "The LORD throws the enemy into panic, sends deadly hailstones, and at Joshua's request the sun and moon stand still, a day unlike any other because the LORD fought for Israel.",
-    "The five kings are found hiding in a cave and executed, and Joshua goes on to conquer city after city across the southern region, as the LORD commanded."
-   ],
-   "keyTakeaways": [
-    "Israel kept its treaty with Gibeon even when it meant war. A commitment made in God's name was honored at real cost, not just when convenient.",
-    "The text stresses that more died from God's hailstones than from Israel's swords. The victory belonged to the LORD, not to Israel's army.",
-    "Joshua prayed boldly in a desperate moment, and the LORD listened. The chapter presents this as unique, not as a formula, but it shows God responding to a person's request.",
-    "Joshua used the defeat of the kings to encourage his officers, repeating the words of courage he himself had once received from the LORD.",
-    "The repeated accounts of total destruction are difficult to read. The text frames them as God's judgment carried out on His command, not as a model for human violence."
-   ],
-   "themes": [
-    {
-     "title": "Alliance",
-     "summary": null
-    },
-    {
-     "title": "Courage",
-     "summary": "Joshua tells his commanders not to fear or lose heart, because the LORD will do the same to every enemy they face."
-    }
-   ]
-  }
- },
  "11": {
   "replace": [
    {
@@ -378,39 +250,29 @@
     "refs": "1-5"
    },
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "6-15"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "15"
-   },
-   {
     "field": "keyTakeaways",
     "index": 3,
     "refs": "18, 23"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "6, 9",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "Encouraged by the LORD, Joshua launches a surprise attack, crushes the coalition, disables their horses, burns their chariots, and then captures and burns Hazor, the leading city of the region.",
     "Over a long campaign Joshua takes the whole land, defeats the Anakim, and gives the territory to the tribes, and the land finally rests from war."
    ],
    "keyTakeaways": [
     "Numbers and military technology did not decide the outcome. A force as many as the sand on the shore still fell when the LORD gave the victory.",
-    "Burning the chariots meant Israel could not come to trust in that kind of power. Sometimes faithfulness involves letting go of resources that could replace our trust in God."
+    "Burning the chariots meant Israel could not come to trust in that kind of power. Sometimes faithfulness involves letting go of resources that could replace our trust in God.",
+    "Instructions passed from the LORD to Moses to Joshua, and Joshua carried them out completely. Faithfulness is often about finishing what was handed to us, not inventing something new."
    ],
    "themes": [
     {
      "title": "Obedience",
      "summary": "Just as the LORD commanded Moses and Moses commanded Joshua, Joshua did everything without leaving any command unfinished."
+    },
+    {
+     "title": "Dependence",
+     "summary": "Joshua does exactly what the LORD ordered with the captured warhorses and chariots, disabling the horses and burning the chariots instead of adding them to Israel's army."
     },
     {
      "title": "Rest",
@@ -459,28 +321,12 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "8-13, 15-32"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "14, 33"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2-6",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "33, 14",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "The LORD tells an aging Joshua that much land still remains to be taken, lists those regions, and promises to drive out the inhabitants while Joshua divides the land by lot."
+    "The LORD tells an aging Joshua that much land still remains to be taken, lists those regions, and promises to drive out the inhabitants while Joshua divides the land by lot.",
+    "Twice the text notes that the tribe of Levi received no territory, because their share was the offerings to the LORD and, ultimately, the LORD Himself."
    ],
    "keyTakeaways": [
     "Joshua's age did not cancel God's assignment. The LORD was honest that the work was unfinished and gave Joshua a role he could still fulfill.",
@@ -489,6 +335,14 @@
     "The mention of Balaam's death recalls that those who oppose God's people and lead them astray do not escape accountability in the end."
    ],
    "themes": [
+    {
+     "title": "Unfinished Work",
+     "summary": "The LORD reminds an elderly Joshua that large stretches of land, such as Philistine territory and Geshur, are still not in Israel's hands."
+    },
+    {
+     "title": "God as Portion",
+     "summary": "Unlike the other tribes, Levi was given no land by Moses, since the LORD God of Israel Himself was to be their inheritance."
+    },
     {
      "title": "Incomplete Obedience",
      "summary": "Israel did not drive out the Geshurites and Maachathites, so those peoples still lived among the Israelites."
@@ -534,33 +388,17 @@
  "15": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "20-63"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "19, 18",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "13, 20",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "63",
     "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
     "The borders of Judah's territory are traced in detail on every side, from the Salt Sea to the Mediterranean and from the southern wilderness up past Jerusalem.",
-    "Caleb drives the sons of Anak from Hebron, Othniel captures Debir and marries Caleb's daughter Achsah, and Achsah asks her father for springs of water and receives them."
+    "Caleb drives the sons of Anak from Hebron, Othniel captures Debir and marries Caleb's daughter Achsah, and Achsah asks her father for springs of water and receives them.",
+    "A long register lists Judah's towns region by region, from the far south through the lowlands, hill country and wilderness, ending with the admission that Jerusalem's Jebusites stayed."
    ],
    "keyTakeaways": [
     "Caleb's bold request in the previous chapter became reality. He actually drove out the Anakim from Hebron, showing that his faith led to action.",
@@ -568,39 +406,14 @@
     "The detailed boundaries and town lists show that God's promises landed in real places with real names, not in vague ideas.",
     "The chapter ends honestly with a failure at Jerusalem. Even the leading tribe had places where it fell short of possessing the land fully."
    ],
-   "themes": []
-  }
- },
- "16": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "10"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The lot for Joseph's descendants is described, running from the Jordan near Jericho through the hill country around Bethel and west to the sea.",
-    "The borders of Ephraim's territory are traced, with some of Ephraim's towns set within Manasseh's land."
-   ],
-   "keyTakeaways": [
-    "Joseph's two sons each became a tribe, a sign that God's blessing on Joseph continued generations after his life.",
-    "Shared towns and overlapping borders meant Ephraim and Manasseh had to live closely with each other. Belonging to God's people involves learning to share space.",
-    "Ephraim chose to profit from the Canaanites in Gezer rather than drive them out. Compromise can look practical in the moment while falling short of what God asked."
-   ],
    "themes": [
     {
-     "title": "Inheritance",
-     "summary": null
+     "title": "Promise Fulfilled",
+     "summary": "Following the LORD's instruction to Joshua, Caleb receives Hebron, the old city of Arba the ancestor of Anak, as his portion inside Judah."
     },
     {
-     "title": "Shared Belonging",
-     "summary": "Some towns set apart for Ephraim lay inside the territory of Manasseh, along with their villages."
-    },
-    {
-     "title": "Compromise",
-     "summary": "Ephraim did not drive the Canaanites out of Gezer, but let them stay and put them to forced labor."
+     "title": "Unfinished Conquest",
+     "summary": "Judah proves unable to remove the Jebusites from Jerusalem, so the narrator notes that the two peoples still share the city."
     }
    ]
   }
@@ -634,39 +447,6 @@
     {
      "title": "Fear",
      "summary": "Joseph's tribes say the hill country is too small and the Canaanites in the valley have chariots of iron."
-    }
-   ]
-  }
- },
- "18": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 2",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Israel gathers at Shiloh and sets up the tabernacle there, but seven tribes still have not received their land, and Joshua asks how long they will put it off.",
-    "Joshua sends three men from each of the seven tribes to survey the land, write it up in seven parts, and return so he can cast lots before the LORD at Shiloh.",
-    "Benjamin's lot falls between Judah and Joseph, and its borders and cities are listed, including Jericho, Bethel, Gibeon and Jerusalem."
-   ],
-   "keyTakeaways": [
-    "Placing the tabernacle at the center of the land showed that worship was meant to be at the heart of Israel's life in Canaan.",
-    "The land had been given, yet seven tribes were slow to take it. Delay and passivity can keep us from what God has already provided.",
-    "Joshua paired God's gift with practical steps: survey, write it down, and come back. Faith and careful planning work together.",
-    "Casting the lots before the LORD at Shiloh reminded everyone that the division of land was God's decision, not a political deal."
-   ],
-   "themes": [
-    {
-     "title": "Worship",
-     "summary": "The whole community gathers at Shiloh and sets up the tabernacle there after the land is brought under control."
-    },
-    {
-     "title": "God's Guidance",
-     "summary": null
     }
    ]
   }
@@ -741,63 +521,22 @@
    ]
   }
  },
- "21": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "44",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The Levite family heads remind Israel's leaders at Shiloh that the LORD commanded towns for them, and the tribes give cities with pasturelands out of their own land.",
-    "By lot, the priests and the other Levite clans of Kohath, Gershon and Merari receive forty-eight towns scattered throughout all the tribes, including the cities of refuge.",
-    "The chapter concludes that the LORD gave Israel the land He swore to their ancestors, gave them rest, and not one of His good promises failed."
-   ],
-   "keyTakeaways": [
-    "The Levites spoke up to claim what God had commanded for them. Trusting God's provision did not mean staying silent about what He had promised.",
-    "Every tribe gave up some of its own land so the Levites could live among them. Supporting those who serve God was a shared responsibility.",
-    "Scattering the Levites across Israel placed teachers of God's ways in every region rather than concentrating them in one place.",
-    "The book pauses to declare that God kept every good word He had spoken. Looking back over a long story can reveal His faithfulness more clearly than any single moment."
-   ],
-   "themes": [
-    {
-     "title": "God's Faithfulness",
-     "summary": "Not a single good thing the LORD had promised to Israel went unfulfilled; every word came true."
-    },
-    {
-     "title": "Generosity",
-     "summary": "At the LORD's command, the Israelites gave cities and pasturelands from their own inheritance to the Levites."
-    }
-   ]
-  }
- },
  "22": {
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-9"
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "refs": "21-34"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "17-18, 20"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "Joshua commends Reuben, Gad and half of Manasseh for fighting alongside their brothers, urges them to stay devoted to the LORD, and sends them home east of the Jordan with rich plunder.",
     "When these tribes build a large altar by the Jordan, the rest of Israel assumes rebellion, prepares for war, and sends Phinehas and ten leaders to confront them."
    ],
    "keyTakeaways": [
     "Joshua's parting words go beyond rules: love God, walk in His ways, hold tightly to Him, and serve Him with everything you are.",
+    "The western tribes remembered Peor and Achan, when the sin of a few brought suffering on everyone. Their fierce reaction came from knowing that unfaithfulness rarely stays private.",
     "Before going to war, the western tribes sent a delegation to talk. Asking questions before acting can prevent a devastating misunderstanding.",
     "The eastern tribes answered an accusation calmly and appealed to God who knows the heart. Honest explanation defused what could have become a civil war.",
     "Their worry was that a river would one day make their children feel cut off from God. Passing faith to the next generation was worth taking deliberate steps to protect."

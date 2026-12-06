@@ -13,19 +13,6 @@
     },
     "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "The Amalekite expected a reward for bringing the crown, but tried to profit from Saul's death; seeking advantage from someone else's disaster can backfire badly.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the amalekite expected a reward for"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -40,51 +27,46 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "David asks the LORD where to go, moves to Hebron with his family and men, is anointed king over Judah, and thanks the men of Jabesh-gilead for burying Saul.",
+    "text": "Guided by the LORD, David moves to Hebron, where Judah anoints him king, and he sends thanks to the men of Jabesh-gilead for giving Saul a proper burial.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the men of jabesh gilead"
+      "to the men of jabesh gilead"
      ],
      "EverydayScripture": [
-      "thanks the men of jabesh gilead"
+      "the men of jabesh gilead"
      ],
      "OriginalGuide": [
-      "the men of jabesh gilead",
-      "is anointed king over judah",
-      "asks the lord where"
+      "the men of jabesh gilead"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "A deadly contest at the pool of Gibeon turns into battle; Abner reluctantly kills Joab's brother Asahel, and Joab finally calls off the fighting when Abner pleads for an end.",
+    "text": "At the pool of Gibeon a contest between Abner's and Joab's men turns into a battle; Abner kills Joab's brother Asahel during the pursuit, and the fighting ends only when Abner appeals to Joab.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "at the pool of gibeon"
      ],
      "OriginalGuide": [
-      "contest at the pool of gibeon"
+      "at the pool of gibeon",
+      "asahel during the pursuit and"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Abner shouts to Joab asking whether the sword must keep devouring and warns that civil war will end in bitterness.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "to joab asking whether the sword must keep devouring"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.71,
+    "text": "Abner shouts to Joab from the hilltop, asking whether killing must go on endlessly and warning that the end of fighting between kinsmen will be bitter.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -97,22 +79,6 @@
  },
  "3": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "During a long war between Saul's family and David's, David grows stronger while Saul's house weakens, and six sons are born to David in Hebron.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "born to david in hebron"
-     ],
-     "OriginalGuide": [
-      "david grows stronger while sauls house weakens"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
    {
     "field": "mainIdeas",
     "index": 1,
@@ -137,24 +103,7 @@
   ]
  },
  "4": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Rather than rewarding them, David condemns the brothers for killing an innocent man in his own home, has them executed, and buries Ish-bosheth's head in Abner's tomb.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "an innocent man in his own"
-     ],
-     "OriginalGuide": [
-      "an innocent man in his own"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Justice"
   ],
@@ -182,17 +131,10 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "David understood that the LORD raised his kingdom for the sake of Israel, not for David's own glory; blessing and position are meant to serve others.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "his kingdom for the sake of"
-     ],
-     "OriginalGuide": [
-      "his kingdom for the sake of israel not for"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.65,
+    "text": "David recognized that the LORD had made his kingdom great for the good of Israel, not for David's own sake. Influence that comes from God is meant to serve other people.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -208,17 +150,10 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Wearing a linen ephod, David dances before the LORD with all his strength as the ark comes up.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "wearing a linen ephod"
-     ],
-     "OriginalGuide": [
-      "wearing a linen ephod david"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.71,
+    "text": "Wearing a simple linen ephod, David dances before the LORD with every bit of his strength, and later tells Michal his celebration was aimed at the LORD who chose him.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -232,28 +167,12 @@
  "7": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Living at peace in his cedar palace, David wants to build a house for the ark, and Nathan the prophet first encourages him to go ahead.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "wants to build a"
-     ],
-     "OriginalGuide": [
-      "to build a house for the ark"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
-    "text": "Sitting before the LORD, David asks who he is and what his family is that God has brought him so far.",
-    "risk": "elevated",
+    "text": "David goes in and sits before the LORD, wondering who he and his family are that God has carried them this far, and still promised more for the future.",
+    "risk": "needs_review",
     "matches": {},
-    "maxSeqSimToOriginal": 0.63,
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    }
   ],
@@ -271,23 +190,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Toi king of Hamath sends gifts to congratulate David, and David dedicates this silver, gold and bronze to the LORD along with the plunder from the nations he conquered.",
+    "text": "King Toi of Hamath sends his son with gifts of silver, gold and bronze to honor David's victory over their common enemy, and David dedicates these and all the captured treasure to the LORD.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "silver gold and bronze to the lord"
+      "silver gold and bronze to"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "After David places garrisons in Edom and the Edomites serve him, the narrator notes that the LORD kept David safe wherever he went.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.58,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    }
   ],
@@ -319,14 +229,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "David asks if any of Saul's family is left so he can show them the kind of kindness that comes from God.",
-    "risk": "elevated",
+    "text": "David asks Ziba whether anyone from Saul's family survives to whom he can show God's own kind of kindness, and learns of Jonathan's lame son.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "show them the kind of kindness"
+      "anyone from sauls family"
      ]
     },
-    "maxSeqSimToOriginal": 0.6,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    }
   ],
@@ -342,62 +252,34 @@
  "10": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Hanun listened to suspicious advisers and turned an act of sympathy into an insult; assuming the worst about others' motives can start conflicts no one needed.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "an act of sympathy into an insult"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "Ammon's princes persuade Hanun that David's comforters are really spies sent to scout the city and bring it down.",
+    "text": "Ammon's princes convince Hanun that David's comforters are really spies, so he shaves off half of each man's beard and cuts their robes off at the hips.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "really spies sent to scout"
+     "NIV": [
+      "off half of each mans beard"
      ]
     },
-    "maxSeqSimToOriginal": 0.59,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Joab tells Abishai that whichever of them is overpowered, the other will come to his rescue.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "abishai that whichever of them",
-      "come to his rescue"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.79,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Joab urges his troops to be strong and fight bravely for their people and God's cities, and lets the LORD do as he sees fit.",
+    "text": "Caught between two armies, Joab arranges with his brother Abishai that whichever of them is losing ground will get help from the other.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "to be strong and fight bravely"
+      "abishai that whichever of them"
      ]
     },
-    "maxSeqSimToOriginal": 0.57,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Suspicion",
-   "Courage"
+   "Suspicion"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -493,8 +375,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "years in jerusalem without",
-      "seeing the kings face"
+      "seeing the kings face",
+      "years in jerusalem without"
      ]
     },
     "maxSeqSimToOriginal": 0.5,

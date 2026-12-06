@@ -2,82 +2,20 @@
  "1": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "After Moses dies, the LORD calls Joshua to lead Israel across the Jordan River into the land He promised their ancestors, describing its wide borders.",
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Joshua is told to keep the book of the law constantly on his lips and in his thoughts, because obeying it is what will make his path succeed.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the jordan river into the land"
-     ],
-     "EverydayScripture": [
-      "across the jordan river into the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The LORD repeatedly tells Joshua to be strong and brave, to keep the law Moses gave close at all times, and to trust that He will be with him wherever he goes.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "that he will be with him wherever he goes"
-     ],
-     "OriginalGuide": [
-      "tells joshua to be strong and brave",
-      "will be with him wherever he goes",
-      "to keep the law"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The LORD tells Joshua not to be afraid or discouraged, because his God will go with him everywhere he goes.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "afraid or discouraged because"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.68,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Joshua is to keep the book of the law on his lips and think about it day and night so he will obey it.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "it day and night so",
       "the book of the law"
      ],
      "OriginalGuide": [
-      "the book of the law on"
+      "joshua is told to keep the",
+      "the book of the law"
      ]
     },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The LORD promises Joshua that just as He was with Moses, He will be with him and never let him down or leave him.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "joshua that just as he was with moses he will be with",
-      "as he was with moses he will be with him and never",
-      "promises joshua that just as he was with moses he will be"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.84,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],
@@ -95,43 +33,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Rahab tells the spies that her people are terrified because they heard what the LORD did at the Red Sea and to Sihon and Og, and she confesses that the LORD is God over heaven and earth.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "that the lord is god"
-     ],
-     "OriginalGuide": [
-      "confesses that the lord is god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The spies promise to spare Rahab and her family if she hangs a scarlet cord in her window and keeps their mission secret, then they escape and report back to Joshua.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "the spies promise to spare rahab and her family"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Rahab's faith was not just an opinion; she risked her life to protect the spies and asked boldly for mercy for her whole family.",
+    "text": "On the rooftop Rahab explains that Jericho is terrified, because news of the Red Sea and Israel's defeat of Sihon and Og convinced her that Israel's God rules heaven and earth.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "her life to protect the spies and"
+      "news of the red sea and",
+      "defeat of sihon and og"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -179,15 +89,11 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Joshua tells Israel that the ark crossing ahead of them is proof that the living God is among them and will drive out the nations.",
+    "text": "Joshua tells Israel that the coming crossing will prove a living God is among them and will surely drive out the seven nations of Canaan.",
     "risk": "elevated",
     "matches": {
-     "NIV": [
-      "that the living god is among"
-     ],
      "OriginalGuide": [
-      "that the living god is among them and will",
-      "drive out the nations"
+      "living god is among them and will surely drive out the"
      ]
     },
     "maxSeqSimToOriginal": 0.61,
@@ -220,20 +126,21 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "When children ask about the stones, parents are to explain that the Jordan's water was cut off before the ark of the covenant.",
-    "risk": "elevated",
+    "text": "The stones from the riverbed are meant to prompt children's questions, so parents can explain that the Jordan stopped flowing when the ark of the covenant crossed.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "was cut off before the ark of the covenant"
+      "the ark of the covenant"
      ],
      "EverydayScripture": [
       "the ark of the covenant"
+     ],
+     "OriginalGuide": [
+      "that the jordan stopped flowing"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": [
-     "cut off before the ark of the covenant"
-    ]
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -250,7 +157,7 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Near Jericho, Joshua meets a man with a drawn sword who calls himself commander of the LORD's army, and Joshua bows and removes his sandals on holy ground.",
+    "text": "Near Jericho Joshua meets an armed man who identifies himself as commander of the LORD's army, and Joshua bows in worship and removes his sandals on holy ground.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
@@ -264,23 +171,17 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "Manna stopped once the land could feed them. God's provision can change form as our circumstances change, without His care ever ending.",
+    "text": "Manna stopped the day after Israel ate Canaan's grain. God's care does not always come the same way; the miraculous gave way to ordinary harvests, and both were His provision.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "manna stopped the day after"
+     ],
      "OriginalGuide": [
-      "gods provision can change form as"
+      "manna stopped the day after israel ate"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "After the new generation is circumcised, the LORD says He has taken away the shame of Egypt from them, and the place is named Gilgal.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.6,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    },
    {
@@ -302,17 +203,17 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The commander of the LORD's army tells Joshua to take off his shoe because the ground where he stands is holy.",
-    "risk": "elevated",
+    "text": "The commander of the LORD's army has Joshua take off his shoes, because the ground under him has become holy through the LORD's presence.",
+    "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "joshua to take off his"
+      "take off his shoes because"
      ],
      "OriginalGuide": [
-      "the commander of the lords army tells joshua to"
+      "the commander of the lords army"
      ]
     },
-    "maxSeqSimToOriginal": 0.67,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
@@ -365,14 +266,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Joshua sends the two former spies into Rahab's house to bring her and her family out, just as they had sworn.",
+    "text": "Joshua sends the two former spies into Rahab's house to bring her and her family out, honoring the oath they had sworn to her.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
       "joshua sends the two"
      ]
     },
-    "maxSeqSimToOriginal": 0.75,
+    "maxSeqSimToOriginal": 0.7,
     "kjvQuote": []
    }
   ],
@@ -388,31 +289,22 @@
  "7": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Joshua brought his confusion and fear honestly to God, even questioning Him. God answered, but also told him to get up and deal with the real problem.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "to get up and deal with the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "Achan admits he saw a fine robe from Babylon along with silver and gold, wanted them, took them, and buried them in his tent.",
+    "text": "Achan admits that a fine robe from Babylon, two hundred shekels of silver and a gold bar caught his eye, so he took them and buried them in his tent.",
     "risk": "elevated",
     "matches": {
+     "NIV": [
+      "two hundred shekels of silver and a"
+     ],
      "OriginalGuide": [
-      "wanted them took them and buried them in his tent",
-      "he saw a fine robe"
+      "took them and buried them in his tent"
      ]
     },
-    "maxSeqSimToOriginal": 0.81,
-    "kjvQuote": []
+    "maxSeqSimToOriginal": 0.57,
+    "kjvQuote": [
+     "two hundred shekels of silver and a"
+    ]
    },
    {
     "field": "themes.summary",
@@ -456,32 +348,18 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "The LORD tells Joshua not to fear or lose heart, but to take the army back to Ai because He has given it to him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "tells joshua not to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.54,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 1,
-    "text": "Joshua reads aloud every word Moses commanded, both blessings and curses, to the whole assembly including women, children and foreigners.",
-    "risk": "elevated",
+    "text": "Joshua reads every single command of Moses aloud to the whole assembly, so that women, little children and resident foreigners hear it along with everyone else.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "to the whole assembly"
      ],
      "OriginalGuide": [
-      "to the whole assembly including women children and foreigners",
-      "blessings and curses to the"
+      "to the whole assembly"
      ]
     },
-    "maxSeqSimToOriginal": 0.61,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    }
   ],
@@ -502,24 +380,6 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The leaders tell the grumbling people they cannot harm the Gibeonites because they have sworn to them by the LORD God of Israel.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "the gibeonites because they"
-     ],
-     "OriginalGuide": [
-      "harm the gibeonites because they"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.59,
-    "kjvQuote": [
-     "them by the lord god of israel"
-    ]
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -532,24 +392,7 @@
   ]
  },
  "10": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "No day before or since was like that one, when the LORD listened to a man's voice and fought on Israel's behalf.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "when the lord listened to a"
-     ],
-     "OriginalGuide": [
-      "the lord listened to a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -562,80 +405,29 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Jabin king of Hazor gathers a huge northern coalition with countless horses and chariots at the waters of Merom to fight Israel.",
-    "risk": "needs_review",
+    "text": "Jabin, king of Hazor, rallies the northern kings and peoples into a vast coalition with countless horses and chariots, and they camp together at the waters of Merom to fight Israel.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "at the waters of merom to fight"
+      "camp together at the waters of merom to fight"
      ]
     },
-    "maxSeqSimToOriginal": 0.28,
+    "maxSeqSimToOriginal": 0.18,
     "kjvQuote": [
-     "at the waters of merom to fight"
+     "together at the waters of merom to fight"
     ]
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The LORD tells Joshua not to fear, Israel defeats the coalition, cripples the horses and burns the chariots, and Joshua captures and burns Hazor, the chief city.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the lord tells joshua not to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Joshua's legacy is summed up as complete obedience: he left nothing undone that the LORD had commanded through Moses.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the lord had commanded through moses"
-     ],
-     "EverydayScripture": [
-      "that the lord had commanded"
-     ],
-     "OriginalGuide": [
-      "that the lord had commanded"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
    },
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "The conquest took a long time, not a few days. God's promises unfolded through years of persistent effort before the land had rest.",
+    "text": "The conquest took a long time, even though the summary fits in a sentence. Rest arrived at the end of a long, hard road, which is a reminder that God's promises may unfold slowly.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the land had rest"
-     ],
      "OriginalGuide": [
       "the conquest took a long time"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The LORD tells Joshua not to fear the coalition and instructs him to hamstring their horses and burn their chariots.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "to hamstring their horses and burn their chariots"
-     ],
-     "OriginalGuide": [
-      "the lord tells joshua not to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    },
    {
@@ -667,18 +459,18 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The chapter lists the kings Moses and Israel defeated east of the Jordan, Sihon and Og, whose land went to Reuben, Gad and half of Manasseh.",
+    "text": "The chapter first recalls the land east of the Jordan taken under Moses from Sihon of Heshbon and Og of Bashan, territory given to Reuben, Gad and half of Manasseh.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "east of the jordan sihon",
       "to reuben gad and"
      ],
      "EverydayScripture": [
-      "reuben gad and half of manasseh"
+      "reuben gad and half of manasseh",
+      "the land east of the jordan"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    }
   ],
@@ -712,7 +504,7 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The chapter reviews the land east of the Jordan that Moses had already given to Reuben, Gad and half of Manasseh, noting that some peoples there were never driven out.",
+    "text": "The chapter reviews the land east of the Jordan that Moses had already assigned, tracing the borders and towns given to Reuben, Gad and half of Manasseh.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -723,34 +515,7 @@
       "the land east of the jordan"
      ]
     },
-    "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The tribe of Levi receives no territory, because the offerings to the LORD and the LORD Himself are their inheritance.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.58,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The LORD tells Joshua he has grown old, yet a great deal of land is still left to be taken.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Moses gave Levi no territory, because the LORD God of Israel Himself was that tribe's inheritance.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.53,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    }
   ],
@@ -768,18 +533,20 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Eleazar the priest, Joshua and the tribal leaders begin dividing Canaan among the nine and a half tribes by lot, following what the LORD commanded through Moses.",
+    "text": "Eleazar the priest, Joshua and the tribal heads begin assigning the land west of the Jordan by lot, while the text explains why Levi gets towns but no territory and Joseph counts as two tribes.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the nine and a half tribes",
-      "the lord commanded through moses"
+      "west of the jordan"
      ],
      "EverydayScripture": [
-      "nine and a half tribes"
+      "the land west of the jordan"
+     ],
+     "OriginalGuide": [
+      "west of the jordan"
      ]
     },
-    "maxSeqSimToOriginal": 0.22,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    },
    {
@@ -832,65 +599,32 @@
  "15": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "A long list names the towns of Judah by region, and the chapter ends noting that Judah could not drive the Jebusites out of Jerusalem.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "not drive the jebusites out of jerusalem"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "Achsah asks her father for a blessing of water springs to go with her dry southern land, and he gives her the upper and lower springs.",
-    "risk": "elevated",
+    "text": "Achsah points out that her father gave her dry southern land and asks him for water sources as a gift, so Caleb grants her both the upper and lower springs.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "her the upper and lower springs"
+      "the upper and lower springs"
      ],
      "OriginalGuide": [
-      "and he gives her the upper and lower springs"
+      "the upper and lower springs"
      ]
     },
-    "maxSeqSimToOriginal": 0.54,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Following the LORD's command, Joshua gives Caleb a share within Judah, the city of Arba, known as Hebron.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "following the lords command joshua gives caleb"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.61,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Judah's people could not drive the Jebusites out of Jerusalem, so the two groups kept living there side by side.",
+    "text": "Following the LORD's instruction to Joshua, Caleb receives Hebron, the old city of Arba the ancestor of Anak, as his portion inside Judah.",
     "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "not drive the jebusites out of jerusalem",
-      "drive the jebusites out of jerusalem so"
-     ]
-    },
+    "matches": {},
     "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Inheritance"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -898,24 +632,7 @@
   ]
  },
  "16": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Ephraim does not drive out the Canaanites in Gezer, who remain living among them as forced laborers.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "does not drive out the canaanites in"
-     ],
-     "OriginalGuide": [
-      "not drive out the canaanites in gezer who"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Inheritance",
    "Compromise"
@@ -931,22 +648,19 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Joshua tells the tribes of Joseph that if they are so many, they should go up and clear the forest for themselves.",
-    "risk": "elevated",
+    "text": "Joshua answers the complaint of Joseph's descendants by telling them that a people so large and strong should go clear the forest and claim the hill country.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "tribes of joseph that if they",
-      "clear the forest for themselves",
-      "the tribes of joseph"
+      "should go clear the forest"
      ]
     },
-    "maxSeqSimToOriginal": 0.79,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Justice",
-   "Responsibility"
+   "Justice"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -955,21 +669,7 @@
   ]
  },
  "18": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Joshua asks the Israelites how long they will hold back from taking the land the LORD their ancestors' God has given them.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the israelites how long"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.63,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -982,14 +682,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "After all the tribes have their land, Israel gives Joshua the town he asked for, Timnath-serah, and the division of the land at Shiloh is completed.",
+    "text": "Once every tribe has its share, Israel gives Joshua the town of Timnath-serah he requested, and the allotment ends before the LORD at the tabernacle entrance in Shiloh.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the town he asked for timnath serah"
+     "EverydayScripture": [
+      "the town of timnath serah"
      ]
     },
-    "maxSeqSimToOriginal": 0.27,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    },
    {
@@ -1031,10 +731,14 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "The same protection was offered to foreigners as to native Israelites. God's justice was not meant to depend on someone's background.",
+    "text": "These safe cities were open to resident foreigners as well as Israelites. In God's design, a fair hearing was not a privilege reserved for insiders.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.53,
+    "matches": {
+     "OriginalGuide": [
+      "to resident foreigners as well as israelites"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -1052,14 +756,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The LORD gave Israel rest on every side, as He had sworn, and no enemy could stand against them.",
-    "risk": "elevated",
+    "text": "As He had sworn to their ancestors, the LORD gave Israel peace on every border, with no enemy able to hold out against them.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "rest on every side"
+     "OriginalGuide": [
+      "israel peace on every"
      ]
     },
-    "maxSeqSimToOriginal": 0.74,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -1077,40 +781,35 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Joshua commends the eastern tribes for faithfully helping their brothers, urges them to love and serve the LORD wholeheartedly, and sends them home with blessing and plunder.",
+    "text": "Joshua commends Reuben, Gad and half of Manasseh for fighting alongside their brothers, urges them to stay devoted to the LORD, and sends them home east of the Jordan with rich plunder.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "joshua commends the eastern tribes for"
+     "NIV": [
+      "east of the jordan",
+      "devoted to the lord"
+     ],
+     "EverydayScripture": [
+      "reuben gad and half of manasseh",
+      "east of the jordan"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The eastern tribes explain that the altar is a witness, not for sacrifices, so future generations will know they too belong to the LORD, and war is avoided.",
+    "text": "The eastern tribes explain that the altar is only a witness so their descendants will never be told they have no share in the LORD, and Phinehas and all Israel are satisfied.",
     "risk": "elevated",
     "matches": {
+     "NIV": [
+      "have no share in the lord"
+     ],
      "OriginalGuide": [
-      "the eastern tribes explain that the altar is a"
+      "the eastern tribes explain that the altar is"
      ]
     },
-    "maxSeqSimToOriginal": 0.68,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Israel took faithfulness seriously because they remembered past sins like Peor and Achan, whose effects spread to everyone. History shaped their concern.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "past sins like peor and achan"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -1135,15 +834,14 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Israel lived in cities they did not build and ate from vineyards they did not plant. Much of what we enjoy is received as a gift rather than earned.",
+    "text": "Israel settled into towns, vineyards and olive groves that others had built and planted. Recognizing how much of life comes to us as a gift can humble us and stir gratitude.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "in cities they did not build and",
-      "from vineyards they did not plant"
+     "NIV": [
+      "vineyards and olive groves that"
      ]
     },
-    "maxSeqSimToOriginal": 0.53,
+    "maxSeqSimToOriginal": 0.11,
     "kjvQuote": []
    },
    {

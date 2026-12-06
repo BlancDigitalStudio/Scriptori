@@ -1,60 +1,15 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "10, 13-16"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Three days after David returns to Ziklag from fighting the Amalekites, a young man arrives from Saul's camp with torn clothes and reports that Israel lost and Saul and Jonathan are dead.",
-    "The messenger, an Amalekite, claims he finished off the wounded Saul at Saul's request and hands David the crown and armband, but David has him executed for striking the LORD's anointed king.",
-    "David composes a lament for Saul and Jonathan, honoring their courage, grieving Israel's loss, and expressing deep love for Jonathan as a brother and friend."
-   ],
-   "keyTakeaways": [
-    "David mourns the man who hunted him for years instead of celebrating his rival's fall, showing that grief for an enemy can be more honest than relief.",
-    "David treats the king's office as set apart by the LORD, refusing to let anyone treat violence against God's anointed as a small thing, even when the king was flawed.",
-    "Lament has a place in the life of faith; David puts loss into words, teaches the song to others, and lets a whole nation grieve together."
-   ],
-   "themes": [
-    {
-     "title": "Grief",
-     "summary": "David's song pictures Saul and Jonathan as swift and strong, united even in death, and calls Israel's women to weep for Saul."
-    },
-    {
-     "title": "Respect for Authority",
-     "summary": null
-    },
-    {
-     "title": "Friendship",
-     "summary": "David calls Jonathan his brother and says Jonathan's love for him was more remarkable than the love of women."
-    }
-   ]
-  }
- },
  "2": {
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-7"
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "refs": "12-32"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "26, 27-28, 30-31",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "Guided by the LORD, David moves to Hebron, where Judah anoints him king, and he sends thanks to the men of Jabesh-gilead for giving Saul a proper burial.",
     "Saul's army commander Abner makes Saul's son Ish-bosheth king over the northern tribes, so Israel splits between Ish-bosheth and David, who rules Judah from Hebron."
    ],
    "keyTakeaways": [
@@ -72,184 +27,10 @@
     {
      "title": "Divided Nation",
      "summary": "Abner sets Ish-bosheth on the throne over the northern tribes while Judah stays with David, splitting Israel in two."
-    }
-   ]
-  }
- },
- "3": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "After Ish-bosheth accuses Abner over Saul's concubine, Abner angrily switches sides, returns Michal to David, and persuades Israel's elders and Benjamin to accept David as king.",
-    "Joab secretly lures Abner back and murders him to avenge Asahel; David publicly mourns Abner, curses Joab's family line, and admits the sons of Zeruiah are too hard for him to control."
-   ],
-   "keyTakeaways": [
-    "Abner knew all along that the LORD had promised the kingdom to David, yet he only acted on it when his pride was hurt; knowing God's will is not the same as honoring it.",
-    "Phaltiel walking behind Michal and weeping is a reminder that political deals often carry hidden human costs for people with no say in them.",
-    "Joab used a private conversation at the gate as cover for revenge; personal grudges disguised as loyalty can do enormous damage.",
-    "David's open mourning and fasting convinced the people he had no part in Abner's death; integrity is often shown by how we respond to wrongs done in our name.",
-    "Even an anointed king felt weak before violent men and left final justice to the LORD; leaders do not have to pretend to have full control."
-   ],
-   "themes": [
-    {
-     "title": "God's Purposes",
-     "summary": "Abner tells the elders that the LORD promised to rescue Israel from the Philistines through his servant David, so they should make David king."
     },
     {
-     "title": "Revenge",
-     "summary": "Joab draws Abner aside in Hebron's gate and stabs him in the belly to pay him back for killing Asahel."
-    },
-    {
-     "title": "Integrity",
-     "summary": "Because David fasts and grieves openly, all Israel recognizes that the king had not ordered Abner's death."
-    }
-   ]
-  }
- },
- "4": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "9-12"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "When Ish-bosheth hears Abner is dead he loses courage, and the narrator introduces Jonathan's son Mephibosheth, lamed as a child when his nurse fled after Saul's death.",
-    "Two of Ish-bosheth's own captains, Rechab and Baanah, sneak into his house at midday, murder him in bed, and carry his head to David at Hebron."
-   ],
-   "keyTakeaways": [
-    "The killers dressed up their murder as the LORD's vengeance for David; using God's name to justify violence does not make it right.",
-    "David trusts the LORD who has rescued him from every trouble, so he refuses to take a shortcut to power through someone else's crime.",
-    "The brief note about young Mephibosheth reminds readers that power struggles leave vulnerable people hurt and forgotten, and it prepares for kindness shown to him later."
-   ],
-   "themes": [
-    {
-     "title": "Divine Deliverance",
-     "summary": "David swears by the LORD who has rescued his life out of every hardship before refusing to reward the assassins."
-    },
-    {
-     "title": "Justice",
-     "summary": "David says wicked men who killed a righteous man on his bed in his own house must answer for his blood."
-    },
-    {
-     "title": "Betrayal",
-     "summary": null
-    }
-   ]
-  }
- },
- "5": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "12"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "All Israel's tribes come to David at Hebron, recall that the LORD called him to shepherd and lead them, and anoint him king over the whole nation at age thirty.",
-    "David captures the Jebusite fortress of Zion despite its defenders' mocking, makes Jerusalem the city of David, grows powerful, and receives building help from Hiram of Tyre.",
-    "When the Philistines attack twice in the valley of Rephaim, David asks the LORD each time and wins by following different instructions, including waiting for a sound in the treetops."
-   ],
-   "keyTakeaways": [
-    "Israel's leaders describe kingship as shepherding people, which suggests that leadership in God's eyes is about caring for others, not simply holding power.",
-    "David's rise came after years of waiting; the promise made long before was fulfilled in the LORD's timing, through both delays and setbacks.",
-    "Winning once did not make David assume he knew what to do the next time; he asked the LORD again and received a completely different plan.",
-    "Burning the idols the Philistines left behind shows that the gods they carried into battle could not save them or even themselves."
-   ],
-   "themes": [
-    {
-     "title": "Servant Leadership",
-     "summary": "The tribes remind David that the LORD told him he would feed and care for Israel like a shepherd and be its leader."
-    },
-    {
-     "title": "God's Presence",
-     "summary": "David keeps growing in strength and greatness because the LORD God of hosts is with him."
-    },
-    {
-     "title": "Dependence on God",
-     "summary": "David is told to circle behind the Philistines and move when he hears marching in the mulberry treetops, because the LORD is going ahead of him."
-    }
-   ]
-  }
- },
- "6": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "14, 15, 21-22",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "David leads a joyful procession to bring the ark of God to Jerusalem on a new cart, but when the oxen stumble Uzzah grabs the ark and the LORD strikes him dead.",
-    "Angry and afraid, David leaves the ark with Obed-edom for three months, and after hearing how the LORD blesses that household he brings it to Jerusalem with sacrifices and celebration.",
-    "David dances with all his strength before the LORD, and when Saul's daughter Michal mocks him for undignified behavior, he answers that he worships before the LORD who chose him."
-   ],
-   "keyTakeaways": [
-    "Uzzah's death is unsettling, yet it shows that God's holiness is real and not to be handled casually, even by well-meaning people in an exciting moment.",
-    "David's honest anger and fear are recorded without being hidden; it is possible to struggle with God's actions and still keep moving toward him.",
-    "The second attempt was marked by careful worship and sacrifice, suggesting that joy and reverence belong together in approaching God.",
-    "David's generosity in giving food to every man and woman shows worship spilling over into care for the whole community.",
-    "Michal cared about how a king should look, while David cared about the LORD watching; worship can feel embarrassing to others when it is wholehearted."
-   ],
-   "themes": [
-    {
-     "title": "God's Holiness",
-     "summary": "When Uzzah reaches out and grabs the ark as the oxen stumble, the LORD's anger burns and he dies beside it."
-    },
-    {
-     "title": "Blessing",
-     "summary": "The LORD blesses Obed-edom and his whole household during the three months the ark stays in his home."
-    }
-   ]
-  }
- },
- "7": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-3"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "18, 19-21",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "That night the LORD tells Nathan that David will not build him a house; instead the LORD will build David a 'house', a lasting dynasty, with a son who will build the temple and a throne established forever.",
-    "David sits before the LORD amazed, praising his greatness, recalling his rescue of Israel, and asking him to do just as he has promised."
-   ],
-   "keyTakeaways": [
-    "Even good intentions for God need his direction; Nathan's quick approval had to be corrected, showing that sincere plans should still be held openly before the LORD.",
-    "The LORD reminds David he took him from following sheep; whatever position someone reaches, it began with God's grace, not personal achievement.",
-    "The LORD promises discipline for wrongdoing in David's line but not the removal of his steady love, as happened with Saul, showing that correction and covenant love can go together.",
-    "David's response is humble wonder rather than pride; real prayer often starts by remembering who God is and how little we deserve.",
-    "David prays God's promises back to him, asking him to do what he said; prayer can rest on what God has already spoken."
-   ],
-   "themes": [
-    {
-     "title": "Covenant Promise",
-     "summary": "The LORD promises that David's house and kingdom will stand secure and his throne will last forever."
-    },
-    {
-     "title": "God's Faithfulness",
-     "summary": "David declares that the Lord GOD is truly God, that his words are true, and that he has promised good to his servant."
+     "title": "Cost of Conflict",
+     "summary": "Abner shouts to Joab from the hilltop, asking whether killing must go on endlessly and warning that the end of fighting between kinsmen will be bitter."
     }
    ]
   }
@@ -260,12 +41,6 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "9-12"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "14, 6",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -280,6 +55,10 @@
     "Good leadership involves organizing trustworthy people into clear roles; David's kingdom is shown as more than one man's achievement."
    ],
    "themes": [
+    {
+     "title": "Divine Protection",
+     "summary": "After David stations garrisons throughout Edom and its people become his subjects, the narrator again credits the LORD with keeping David safe on every campaign."
+    },
     {
      "title": "Justice",
      "summary": "As king over all Israel, David carries out judgment and fairness for every one of his people."
@@ -327,11 +106,6 @@
  "10": {
   "replace": [
    {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "2-4"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "3, 4",
@@ -342,12 +116,6 @@
     "index": 1,
     "refs": "11, 9-10",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "12, 13",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -357,11 +125,17 @@
     "The Syrians regroup under Hadarezer's commander Shobach, but David defeats them at Helam, and the Syrian vassal kings make peace with Israel and stop helping Ammon."
    ],
    "keyTakeaways": [
+    "Hanun's officials took a sincere gesture of sympathy and read it as a plot. Assuming the worst about someone's motives can turn kindness into insult and push people toward conflict.",
     "David protected his shamed messengers by letting them wait in Jericho until their beards grew back, showing care for people's dignity.",
     "Joab's plan to help whichever side struggled shows the strength of mutual support; people facing pressure together do better than those standing alone.",
     "Joab calls for courage but leaves the result to the LORD; it is possible to give full effort while trusting God with the outcome."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "Surrender to God",
+     "summary": "Joab urges his men to fight hard for their people and the towns belonging to God, then leaves the battle's result in the LORD's hands."
+    }
+   ]
   }
  },
  "12": {

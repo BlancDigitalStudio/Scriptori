@@ -139,15 +139,6 @@
     },
     "maxSeqSimToOriginal": 0.16,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The Kohathites could carry the sanctuary items but were not to touch any holy thing, or they would die.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -164,20 +155,20 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Anyone who wrongs another person must confess, repay the full amount plus a fifth to the one harmed, and if no relative remains to receive it, the payment goes to the priest.",
+    "text": "Anyone who wrongs another person must admit it and pay back the full amount plus a fifth, and if no relative is left to receive it, the payment goes to the priest.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "anyone who wrongs another"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.59,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "When a husband suspects his wife of secret adultery with no witness, he brings her to the priest, who leads a ritual with bitter water that leaves the verdict to the LORD.",
+    "text": "When a husband suspects his wife of secret adultery with no witness, he brings her to the priest for a ritual with an oath and bitter water, leaving the verdict to the LORD.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
@@ -227,33 +218,18 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "A Nazirite let the hair grow long during the whole vow as a visible sign of being set apart for the LORD.",
-    "risk": "needs_review",
+    "text": "The Nazirite's uncut hair was a visible sign that the whole period of the vow belonged to the LORD as holy time.",
+    "risk": "elevated",
     "matches": {
-     "EverydayScripture": [
-      "sign of being set apart for"
+     "OriginalGuide": [
+      "the nazirites uncut hair was a visible sign that"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The priests were to ask that the LORD turn his face toward Israel with favor and grant them peace.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the lord turn his face toward"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.62,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Blessing"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -285,17 +261,19 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "When Moses enters the tent to speak with the LORD, he hears a voice speaking to him from above the atonement cover on the ark, between the two cherubim.",
+    "text": "After all the gifts are recorded, Moses goes into the tent of meeting and hears the LORD speaking to him from above the mercy seat between the two cherubim.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "above the atonement cover on the ark",
-      "to speak with the lord he",
-      "voice speaking to him from",
+      "the tent of meeting and",
+      "into the tent of meeting",
       "between the two cherubim"
+     ],
+     "EverydayScripture": [
+      "the tent of meeting"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    },
    {
@@ -309,23 +287,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The leaders of Israel's tribes brought six covered carts and twelve oxen to help with the work of the tabernacle.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "six covered carts and twelve",
-      "the work of the tabernacle"
-     ],
-     "OriginalGuide": [
-      "six covered carts and twelve oxen"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],
@@ -341,14 +302,15 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Aaron sets up the seven lamps so they shine in front of the gold lampstand, which was hammered out following the pattern the LORD had shown Moses.",
+    "text": "Aaron sets up the seven lamps so they shine toward the front of the golden lampstand, which was hammered out according to the pattern the LORD had shown Moses.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the pattern the lord had shown moses"
+      "the pattern the lord had shown moses",
+      "toward the front of the"
      ]
     },
-    "maxSeqSimToOriginal": 0.24,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    },
    {
@@ -362,19 +324,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Aaron presented the Levites before the LORD as Israel's own offering so they could carry out his service.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the levites before the lord as"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    }
   ],
@@ -390,43 +339,39 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Men made unclean by a dead body ask Moses why they must miss Passover, and the LORD provides a second Passover a month later for the unclean or travelers, while also welcoming foreigners under the same rules.",
+    "text": "Men made unclean by a dead body ask Moses why they must miss the Passover, and the LORD answers by allowing a second Passover one month later for such cases.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "made unclean by a dead body",
-      "under the same rules"
+      "made unclean by a dead body"
      ]
     },
-    "maxSeqSimToOriginal": 0.25,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Israel kept the Passover at evening on the fourteenth day of the first month in the Sinai wilderness, as commanded.",
+    "text": "In the Sinai wilderness Israel kept the Passover on the fourteenth day of the first month at evening, following every detail the LORD had given.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "on the fourteenth day of the first month"
+      "on the fourteenth day of the first month",
+      "the lord had given"
      ]
     },
-    "maxSeqSimToOriginal": 0.28,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": [
-     "on the fourteenth day of the first month"
+     "kept the passover on the fourteenth day of the first month at"
     ]
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "A foreigner living among Israel who wanted to keep the Passover could do so under the same rule as the native-born.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "as the native born"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.63,
+    "text": "A foreigner living in Israel who wanted to keep the Passover could do so under the very same rules as someone born in the land.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    },
    {
@@ -451,24 +396,7 @@
   ]
  },
  "10": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "On the twentieth day of the second month the cloud lifts, and Israel leaves Sinai for the first time, marching tribe by tribe in the order God set, with the tabernacle carried among them.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "on the twentieth day of the second month",
-      "day of the second month the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.2,
-    "kjvQuote": [
-     "on the twentieth day of the second month"
-    ]
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -492,48 +420,34 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Moses refused to be jealous for his own position and wished all God's people had the Spirit. Secure leaders celebrate when God works through others.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "all gods people had the spirit"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "The people wept over remembering the fish, cucumbers, melons, leeks, onions and garlic they ate in Egypt.",
+    "text": "Longing for Egypt's fish, cucumbers, melons, leeks, onions and garlic, the people treated the daily manna as if it were nothing at all.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "cucumbers melons leeks onions and garlic"
      ]
     },
-    "maxSeqSimToOriginal": 0.18,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The LORD said he would put some of the spirit on Moses onto the elders so they could carry the people's load with him.",
-    "risk": "elevated",
+    "text": "The LORD planned to give the seventy elders a portion of the spirit resting on Moses so the weight of the people would no longer fall on him alone.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "on moses onto the elders so they could",
-      "would put some of the spirit"
+      "of the spirit resting on moses"
      ]
     },
-    "maxSeqSimToOriginal": 0.74,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Discontent"
+   "Shared Leadership"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -546,18 +460,18 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Miriam is struck with a skin disease; Aaron pleads, Moses prays for her healing, and she is kept outside the camp seven days while the people wait for her return.",
+    "text": "When the cloud lifts, Miriam has a skin disease; Aaron pleads, Moses prays for her healing, and she is kept outside the camp seven days while Israel waits for her return.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "outside the camp seven days"
      ],
      "OriginalGuide": [
-      "miriam is struck with a skin disease",
-      "moses prays for her healing and"
+      "moses prays for her healing and",
+      "waits for her return"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    },
    {
@@ -567,22 +481,6 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The text pauses to say that Moses was more humble than anyone else living on the earth.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "more humble than anyone else"
-     ],
-     "OriginalGuide": [
-      "more humble than anyone else"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.6,
     "kjvQuote": []
    }
   ],
@@ -600,27 +498,13 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 1,
-    "text": "Caleb quieted the people and said they should go up right away and take the land, because they could certainly do it.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "caleb quieted the people and",
-      "and take the land"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.71,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
     "text": "The scouts said they saw the descendants of Anak there and felt as small as grasshoppers beside them.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the descendants of anak",
-      "descendants of anak there"
+      "descendants of anak there",
+      "the descendants of anak"
      ],
      "OriginalGuide": [
       "felt as small as grasshoppers",
@@ -632,7 +516,6 @@
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Courage",
    "Fear"
   ],
   "sources": [
@@ -646,18 +529,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The LORD asked how long the people would refuse to believe him despite all the miraculous signs he had done among them.",
+    "text": "The LORD asked how long Israel would keep provoking him and refusing to trust him, after all the signs he had already performed among them.",
     "risk": "elevated",
     "matches": {
-     "NIV": [
-      "all the miraculous signs"
-     ],
      "OriginalGuide": [
-      "the lord asked how long",
-      "people would refuse to"
+      "the lord asked how long"
      ]
     },
-    "maxSeqSimToOriginal": 0.84,
+    "maxSeqSimToOriginal": 0.65,
     "kjvQuote": []
    }
   ],
@@ -687,23 +566,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "A man found gathering wood on the Sabbath is stoned at the LORD's command, and Israelites are told to wear tassels with a blue cord to remember and obey God's commands.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "found gathering wood on the sabbath",
-      "with a blue cord"
-     ],
-     "EverydayScripture": [
-      "gathering wood on the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.2,
     "kjvQuote": []
    },
    {
@@ -775,19 +637,6 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Moses and Aaron fell on their faces and pleaded that the whole congregation not be destroyed for a few. Real leaders intercede even for people turning against them.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "and pleaded that the whole"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "The ground split open under the rebels and swallowed them along with their tents and belongings.",
@@ -799,17 +648,6 @@
     },
     "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Aaron stood between the dead and the living with his incense, and the plague was stopped.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": [
-     "stood between the dead and the living"
-    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -840,18 +678,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Aaron's staff is kept before the ark as a sign to rebels, and the frightened people cry out that anyone who comes near the tabernacle will die.",
+    "text": "The LORD has Aaron's staff kept before the ark as a lasting warning to rebels, and the frightened people cry out that anyone coming near the tabernacle will die.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "comes near the tabernacle",
-      "who comes near the"
-     ],
      "OriginalGuide": [
-      "kept before the ark as a"
+      "kept before the ark as a lasting"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    },
    {
@@ -870,37 +704,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The LORD said the staff of the man he chose would sprout, putting an end to the grumbling against Moses and Aaron.",
-    "risk": "elevated",
+    "text": "The LORD said the rod belonging to the man he had chosen would blossom, settling the people's grumbling against Moses and Aaron once and for all.",
+    "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "belonging to the man"
+     ],
      "OriginalGuide": [
-      "staff of the man he chose would sprout putting an end to",
-      "of the man he chose would sprout putting an end to the",
-      "the staff of the man he chose would sprout putting an end",
-      "said the staff of the man he chose would sprout putting an",
       "grumbling against moses and aaron"
      ]
     },
-    "maxSeqSimToOriginal": 0.89,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Aaron's staff for the tribe of Levi had budded, flowered and grown ripe almonds overnight.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the tribe of levi"
-     ],
-     "EverydayScripture": [
-      "for the tribe of levi"
-     ],
-     "OriginalGuide": [
-      "aarons staff for the tribe of levi had"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    }
   ],
@@ -916,64 +730,27 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The LORD makes Aaron and his sons responsible for the sanctuary and the altar, with the Levites assisting them, so that no unauthorized person comes near and wrath does not fall on Israel again.",
+    "text": "The LORD tells Aaron that he and his sons will answer for any wrong done in the sanctuary, while the Levites assist them but must keep away from the altar and the holy objects.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the sanctuary and the altar"
-     ],
      "EverydayScripture": [
-      "responsible for the sanctuary"
-     ],
-     "OriginalGuide": [
-      "for the sanctuary and the altar",
-      "not fall on israel again"
+      "the sanctuary while the levites assist"
      ]
     },
-    "maxSeqSimToOriginal": 0.57,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Aaron and his sons were to bear the guilt connected with the sanctuary and with their priestly work.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "aaron and his sons were to"
-     ],
-     "OriginalGuide": [
-      "aaron and his sons were to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Aaron would receive no land among Israel because the LORD himself was his share and inheritance.",
+    "text": "Aaron's family had to carry the guilt connected with the sanctuary and guard the altar, so that God's anger would not break out on Israel again.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "the lord himself was"
+      "gods anger would not"
      ]
     },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The Levites were to present a tenth of the tithes they received, taken from the best part, as an offering to the LORD.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "as an offering to the lord",
-      "present a tenth of"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
@@ -989,7 +766,7 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Anyone who touches a dead body, enters a tent where someone died, or touches a bone or grave becomes unclean for seven days and must be sprinkled with this water on the third and seventh days.",
+    "text": "Anyone who touches a corpse, enters a tent where someone died, or touches a bone or grave is unclean seven days and is cleansed by being sprinkled with the ash water on the third and seventh days.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -1006,14 +783,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "A clean man gathered the heifer's ashes and kept them in a clean place outside the camp to make water for removing impurity.",
+    "text": "A clean man stored the heifer's ashes outside the camp, and later they were mixed with running water in a vessel to cleanse those made unclean.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "clean place outside the camp"
+      "outside the camp and"
+     ],
+     "OriginalGuide": [
+      "the heifers ashes outside the camp"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    },
    {
@@ -1045,61 +825,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Because Moses and Aaron did not trust God enough to honor him as holy before the people, the LORD says they will not lead Israel into the promised land.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "into the promised land"
-     ],
-     "OriginalGuide": [
-      "moses and aaron did not trust god enough to honor him as",
-      "not trust god enough to honor him as holy before the people",
-      "aaron did not trust god enough to honor him as holy before",
-      "did not trust god enough to honor him as holy before the",
-      "and aaron did not trust god enough to honor him as holy",
-      "because moses and aaron did not trust god enough to honor him",
-      "not lead israel into the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.89,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Israel asked respectfully and offered to pay, yet Edom still refused, and Israel turned away rather than fight their relatives. Not every closed door must be forced open.",
+    "text": "The LORD tells Moses and Aaron that because they did not trust him or display his holiness before the people, they will not lead Israel into the land; the place is named Meribah.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "and israel turned away rather than"
+      "not lead israel into the land"
      ]
     },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The LORD told Moses and Aaron that because they did not trust him to show his holiness before Israel, they would not bring the people into the land.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "On Mount Hor Moses took Aaron's garments and dressed Eleazar in them, and Aaron died there on the summit.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "and aaron died there on"
-     ],
-     "OriginalGuide": [
-      "and aaron died there on"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.59,
     "kjvQuote": []
    }
   ],
@@ -1129,47 +862,19 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Israel journeys toward Moab, receives water at Beer, and defeats Sihon king of the Amorites and Og king of Bashan, taking their lands.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "sihon king of the amorites and",
-      "and og king of bashan"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Long, hard roads can wear down faith. The people grew impatient on the detour around Edom, and that discouragement quickly turned into contempt for God's provision.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the people grew impatient on the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.18,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
-    "text": "The people came to Moses admitting they had sinned by speaking against the LORD and him, and asked him to pray the snakes away.",
+    "text": "Bitten and dying, the people went to Moses, owned that their words against the LORD and against him were sin, and begged him to pray the serpents away.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "the people came to moses"
+      "against the lord and against"
      ],
      "OriginalGuide": [
-      "they had sinned by speaking against the lord and him and",
-      "him to pray the snakes away"
+      "and begged him to pray the"
      ]
     },
-    "maxSeqSimToOriginal": 0.88,
+    "maxSeqSimToOriginal": 0.65,
     "kjvQuote": []
    }
   ],
@@ -1194,19 +899,6 @@
     },
     "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God told Balaam not to go with Balak's men and not to curse Israel, because the people were already blessed.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "god told balaam not to go with"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.76,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -1230,38 +922,9 @@
     },
     "maxSeqSimToOriginal": 0.25,
     "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "God's reliability is a deep comfort. What he promises, he does; he is not like people who lie or go back on their word.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "is not like people who lie or"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Balaam asked how he could curse people whom God himself had not cursed.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "god himself had not cursed",
-      "balaam asked how he could"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.86,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Blessing"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -1312,27 +975,23 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The LORD gives Phinehas a covenant of peace and a lasting priesthood for his zeal, and commands Israel to treat Midian as an enemy for leading them astray.",
-    "risk": "elevated",
+    "text": "The LORD grants Phinehas and his descendants a lasting priesthood as a covenant of peace, then commands Moses to treat the Midianites as enemies because they lured Israel into sin at Peor.",
+    "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "a covenant of peace and a lasting priesthood for his"
+     "NIV": [
+      "treat the midianites as enemies"
      ]
     },
-    "maxSeqSimToOriginal": 0.51,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "God promised Phinehas and his descendants a covenant of peace and a permanent priesthood.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "a covenant of peace and a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.62,
+    "text": "The LORD rewarded Phinehas with his covenant of peace, a pledge that the priesthood would remain with him and his family line permanently.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -1868,8 +1527,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the land as an inheritance",
-      "one leader from each tribe"
+      "one leader from each tribe",
+      "the land as an inheritance"
      ],
      "OriginalGuide": [
       "one leader from each tribe"
@@ -2016,8 +1675,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "as the lord commanded moses and",
-      "just as the lord commanded moses"
+      "just as the lord commanded moses",
+      "as the lord commanded moses and"
      ]
     },
     "maxSeqSimToOriginal": 0.43,

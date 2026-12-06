@@ -1,37 +1,4 @@
 {
- "4": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "15, 19-20",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Kohathite men aged thirty to fifty are counted to carry the most holy objects, but only after Aaron and his sons wrap each item, since touching or even looking at them would bring death.",
-    "The Gershonites are assigned the curtains, coverings and hangings, and the Merarites the frames, bars, posts and pegs, both working under the direction of Ithamar the priest.",
-    "Moses and Aaron count the working Levites by clan, finding 2,750 Kohathites, 2,630 Gershonites and 3,200 Merarites, for 8,580 men in all."
-   ],
-   "keyTakeaways": [
-    "God provided a careful way for the Kohathites to serve without dying. His holiness is dangerous, but his instructions are given so his people may live.",
-    "The priests covered the holy things before anyone else came near. Access to God's presence had layers and limits, which shows how seriously the people were to take it.",
-    "Hauling poles and cords was listed as real service in God's house. Unseen, physical work done for him is not beneath notice.",
-    "Service was assigned to men in their prime years and organized under named leaders. Doing God's work well involves structure, accountability and fitting people to tasks."
-   ],
-   "themes": [
-    {
-     "title": "Care for Servants",
-     "summary": "The LORD told Moses and Aaron to protect the Kohathite clan from being wiped out by assigning each man his load."
-    },
-    {
-     "title": "Shared Work",
-     "summary": "The Merarites were given the tabernacle's boards, bars, pillars and sockets, with each item assigned by name."
-    }
-   ]
-  }
- },
  "5": {
   "replace": [
    {
@@ -78,12 +45,6 @@
     "index": 0,
     "refs": "5, 8",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "26, 24-25, 27",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -102,6 +63,10 @@
     {
      "title": "Fresh Start",
      "summary": "After a sudden death defiled the vow, the person shaved, offered birds and a lamb, and began the days of dedication again."
+    },
+    {
+     "title": "Divine Favor",
+     "summary": "The priestly blessing asks the LORD to turn his attention toward Israel with approval and to grant them peace, marking them with his name."
     }
    ]
   }
@@ -112,12 +77,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "89"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 2",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -132,6 +91,10 @@
     "The chapter of gifts ends with God speaking. The point of the tabernacle was not the silver and gold but meeting with the LORD and hearing his voice."
    ],
    "themes": [
+    {
+     "title": "Practical Generosity",
+     "summary": "The tribal leaders started their giving with something useful, six covered wagons and twelve oxen shared between pairs of leaders to haul the tabernacle."
+    },
     {
      "title": "Equal Honor",
      "summary": "Nahshon of Judah brought a silver plate, a silver bowl, a gold dish of incense, and animals, and each leader after him brought the same."
@@ -149,12 +112,6 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-4"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "11, 13-15",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -175,6 +132,10 @@
      "summary": "Moses sprinkled purifying water on the Levites, who shaved their bodies and washed their clothes to become clean."
     },
     {
+     "title": "Belonging to God",
+     "summary": "Aaron presented the Levites before the LORD like a wave offering from Israel, setting them apart so that they would be the LORD's own."
+    },
+    {
      "title": "Life Seasons",
      "summary": "At age fifty Levites retired from the heavy work but could still assist their brothers in keeping watch at the tent."
     }
@@ -193,12 +154,6 @@
     "index": 0,
     "refs": "5, 2-3",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "14",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -215,54 +170,18 @@
    ],
    "themes": [
     {
+     "title": "Inclusion",
+     "summary": "A foreigner living in Israel who wanted to keep the Passover could do so under the very same rules as someone born in the land."
+    },
+    {
      "title": "Guidance",
      "summary": "Whenever the cloud lifted from the tent, Israel broke camp, and wherever it settled, they pitched their tents."
     }
    ]
   }
  },
- "10": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "11-28"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The LORD has Moses make two silver trumpets for the priests to blow, signaling the people to gather, the camps to move out, the army to go to war, and festivals to be celebrated.",
-    "Moses urges his relative Hobab to come and guide them, and as the ark goes ahead, Moses prays for the LORD to rise against his enemies and to return to Israel's thousands."
-   ],
-   "keyTakeaways": [
-    "The trumpets in battle would bring Israel to God's remembrance. Calling out to God in trouble was part of how his people fought.",
-    "Trumpets also sounded on days of joy and feasting. God's people were meant to celebrate before him, not only to cry out in danger.",
-    "Moses trusted God's cloud yet still asked Hobab for his local knowledge. Depending on God does not rule out welcoming the practical wisdom of others.",
-    "Moses' short prayers framed each start and stop of the journey. Beginnings and pauses alike are good moments to ask for God's presence."
-   ],
-   "themes": [
-    {
-     "title": "Community Signals",
-     "summary": null
-    },
-    {
-     "title": "Setting Out",
-     "summary": "In the second year the cloud rose from the tabernacle, and Israel moved from the Sinai wilderness until it stopped in the wilderness of Paran."
-    },
-    {
-     "title": "Prayer",
-     "summary": "When the ark moved out, Moses asked the LORD to rise up and scatter those who hated him, and when it stopped, to return to Israel."
-    }
-   ]
-  }
- },
  "11": {
   "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "28-29"
-   },
    {
     "field": "themes",
     "index": 0,
@@ -286,6 +205,7 @@
     "Craving the past can make people forget it was slavery. Israel romanticized Egypt's food and treated God's daily provision as boring.",
     "Moses brought his exhaustion and even his despair straight to God. Scripture makes room for honest complaint offered to God, and God answered with help rather than rebuke.",
     "God's answer to an overwhelmed leader was to share the load with others. No one is meant to carry the weight of a whole community alone.",
+    "Joshua wanted to protect Moses' position, but Moses had no interest in guarding his status. A secure leader is glad when God works through others, even outside the expected channels.",
     "Getting what we demand from God is not always a blessing. The people's craving was granted, but their contempt for the LORD among them brought judgment."
    ],
    "themes": [
@@ -302,12 +222,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "10-16"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -324,45 +238,16 @@
    ],
    "themes": [
     {
+     "title": "Humility",
+     "summary": "The narrator breaks into the story to note that Moses had less self-importance than anyone on earth, which helps explain why he made no reply to his siblings."
+    },
+    {
      "title": "Revelation",
      "summary": "The LORD spoke with Moses directly and plainly rather than through riddles, dreams or visions as with other prophets."
     },
     {
      "title": "Intercession",
      "summary": "When Miriam became diseased, Moses called out and begged God to heal her right away."
-    }
-   ]
-  }
- },
- "13": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "30",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "At the LORD's command, Moses sends twelve tribal leaders, including Caleb and Hoshea whom he renames Joshua, to explore Canaan and report on its people, cities and produce.",
-    "The scouts explore the land for forty days and bring back a cluster of grapes so large that two men carry it on a pole, along with pomegranates and figs.",
-    "Although the land is rich, most scouts insist its people and walled cities are too strong; Caleb urges going in at once, but the others spread a fearful report, saying they felt like grasshoppers."
-   ],
-   "keyTakeaways": [
-    "Every scout saw the same land and fruit, but they reached opposite conclusions. What we focus on, God's promise or the obstacles, shapes the story we tell.",
-    "God called Canaan the land he was giving them, yet he still had them look at it carefully. Faith does not mean ignoring reality; it means weighing it alongside God's word.",
-    "The scouts' fear grew as they talked, moving from strong people to a land that devours its inhabitants. Fear tends to exaggerate and spread.",
-    "Seeing themselves as grasshoppers, the scouts assumed others saw them that way too. A shrunken view of ourselves often comes from leaving God out of the picture."
-   ],
-   "themes": [
-    {
-     "title": "God's Promise",
-     "summary": "The LORD told Moses to send men to explore Canaan, the land he was giving to the Israelites."
-    },
-    {
-     "title": "Fear",
-     "summary": "The scouts said they saw the descendants of Anak there and felt as small as grasshoppers beside them."
     }
    ]
   }
@@ -401,80 +286,6 @@
    ]
   }
  },
- "15": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "32-41"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Right after the wilderness judgment, the LORD gives rules for offerings to bring once Israel is living in the land, specifying grain, oil and wine with each animal, the same for native and foreigner.",
-    "Sacrifices are provided for unintentional sins of the whole community or an individual, but anyone who sins defiantly despises the LORD's word and must be cut off."
-   ],
-   "keyTakeaways": [
-    "These laws begin with when you enter the land. Even after the failure at Kadesh, God was still speaking of the future he promised.",
-    "Foreigners living among Israel were under the same law and stood the same way before the LORD. God's standards and welcome were not divided by ethnicity.",
-    "God distinguished between sins of weakness or ignorance and sins of open defiance. Hidden mistakes could be atoned for, while deliberate contempt for his word was far more serious.",
-    "The Sabbath case shows how seriously the covenant signs were to be taken in Israel's life. Its severity is uncomfortable, and it is meant to be.",
-    "The tassels were a daily, visible reminder to obey rather than follow one's own desires. People need practical habits that bring God's word back to mind."
-   ],
-   "themes": [
-    {
-     "title": "Equality",
-     "summary": "The same law and the same way of offering applied to Israelites and to foreigners living among them."
-    },
-    {
-     "title": "Defiant Sin",
-     "summary": "Anyone who sinned with a high hand, native or foreigner, insulted the LORD and was to be cut off from the people."
-    },
-    {
-     "title": "Remembering",
-     "summary": "Blue-corded tassels on their garments would prompt Israelites to recall the LORD's commands and not chase their own desires."
-    }
-   ]
-  }
- },
- "16": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "22, 45"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "48, 46-47",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Korah, a Levite, joins Dathan, Abiram and 250 respected leaders to challenge Moses and Aaron, claiming the whole community is holy and accusing the two of exalting themselves.",
-    "In a test with incense before the LORD, the ground opens and swallows Dathan, Abiram and Korah's people, and fire consumes the 250 men, whose bronze censers are hammered into a covering for the altar as a warning.",
-    "The next day the people blame Moses and Aaron for the deaths, a plague breaks out, and Aaron runs with burning incense to stand between the dead and the living until it stops."
-   ],
-   "keyTakeaways": [
-    "Korah used true-sounding words, that all God's people are holy, to cover a grab for power. Spiritual language can be misused for selfish ambition.",
-    "Moses asked Korah whether being near God in Levite service was too small a thing. Discontent can blind us to the privileges we already have.",
-    "Aaron literally stood in the gap between death and life. The scene shows how atonement before God can hold back judgment and protect others.",
-    "The people quickly blamed the wrong ones for God's judgment. When hearts are set against God's order, even clear signs get reinterpreted as grievances."
-   ],
-   "themes": [
-    {
-     "title": "Rebellion",
-     "summary": "Korah and his followers accused Moses and Aaron of going too far and placing themselves above the LORD's people."
-    },
-    {
-     "title": "Divine Judgment",
-     "summary": "The ground split open under the rebels and swallowed them along with their tents and belongings."
-    }
-   ]
-  }
- },
  "17": {
   "replace": [
    {
@@ -486,12 +297,6 @@
     "field": "themes",
     "index": 0,
     "refs": "5, 2-3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8",
     "summary": "sentence"
    }
   ],
@@ -507,6 +312,10 @@
     "The people swung from rebellion to terror. Seeing God's holiness clearly can leave us asking how anyone can come near him, a question the next chapter begins to answer."
    ],
    "themes": [
+    {
+     "title": "New Life",
+     "summary": "Overnight in the tent, Aaron's rod for the house of Levi went from dry wood to buds, flowers and ripe almonds all at once."
+    },
     {
      "title": "Fear of God",
      "summary": null
@@ -526,18 +335,6 @@
     "index": 0,
     "refs": "1, 5",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "20, 23-24",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "26, 29-30",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -552,7 +349,16 @@
     "God's people were to support those who served full-time at the tabernacle. Caring for those in ministry was built into Israel's worship.",
     "The Levites also had to give, and to give from the best. No one in God's community was exempt from generosity toward him."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "God as Inheritance",
+     "summary": "Aaron was told he would own no share of land in Israel, because the LORD himself would be what belonged to him."
+    },
+    {
+     "title": "Giving Back",
+     "summary": "The Levites, who lived on Israel's tithes, were to set aside a tenth of that tithe, taken from the best part, as their own offering to the LORD."
+    }
+   ]
   }
  },
  "19": {
@@ -598,23 +404,6 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "12-13"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "17-21"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "12, 13, 24",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "28, 25-26, 29",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -626,28 +415,27 @@
     "Even great leaders can fail under pressure. Moses' frustration with the people spilled into how he handled God's command, and it cost him dearly.",
     "God still gave the water despite Moses' wrong approach. His care for thirsty people did not depend on his servant's perfect obedience.",
     "Leaders are held to a high standard because they represent God before others. How we act in front of people says something about who God is.",
+    "Israel asked Edom courteously, offered to pay even for water, and turned aside when refused. Not every closed door had to be forced open, especially with a related people.",
     "Aaron's death was public and orderly, with his role passed to Eleazar. God's work continues beyond any single leader's lifetime."
    ],
    "themes": [
     {
+     "title": "Honoring God",
+     "summary": "At Meribah, Moses and Aaron failed to trust the LORD and to show his holiness to the people, and so lost the privilege of bringing Israel into the land."
+    },
+    {
      "title": "Provision",
      "summary": "After Moses struck the rock twice, water flowed out in plenty for the people and their animals to drink."
+    },
+    {
+     "title": "Succession",
+     "summary": "On top of Mount Hor, Moses moved Aaron's priestly garments onto Eleazar, and Aaron died there with his office already handed to his son."
     }
    ]
   }
  },
  "21": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "10-35"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "4-5"
-   },
    {
     "field": "themes",
     "index": 1,
@@ -658,9 +446,11 @@
   "keep": {
    "mainIdeas": [
     "After the Canaanite king of Arad attacks and takes captives, Israel vows to destroy his cities if the LORD gives victory, and the LORD does, so the place is named Hormah.",
-    "When the people complain against God and Moses about food and water, venomous snakes bite and kill many, and after they confess, God has Moses set a bronze snake on a pole so those who look at it live."
+    "When the people complain against God and Moses about food and water, venomous snakes bite and kill many, and after they confess, God has Moses set a bronze snake on a pole so those who look at it live.",
+    "Israel travels on toward Moab, receives water at Beer, and when Sihon of the Amorites and Og of Bashan come out to fight, Israel defeats both kings and settles in their lands."
    ],
    "keyTakeaways": [
+    "The long detour around Edom wore the people down, and their weariness hardened into contempt for the bread God supplied. Discouragement left unchecked can sour into ingratitude.",
     "When the people admitted their sin, God did not simply remove the snakes but gave a way to live through looking at what he provided. Rescue came by trusting his remedy.",
     "Jesus later pointed to the lifted snake to describe his own being lifted up. This strange story became a picture of salvation by looking in faith.",
     "Moses prayed for people who had just spoken against him. Interceding for others does not depend on how they have treated us.",
@@ -678,89 +468,12 @@
    ]
   }
  },
- "22": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Terrified by Israel's size and victories, Balak king of Moab sends leaders with payment to hire Balaam, a well-known diviner, to curse Israel, but God tells Balaam not to go because Israel is blessed.",
-    "Balak sends higher officials with bigger promises; Balaam says he cannot go beyond the LORD's word, yet asks again, and God lets him go on the condition that he speak only what God says.",
-    "On the road, the angel of the LORD blocks Balaam's way three times; his donkey sees it and turns aside, the LORD lets the donkey speak, and Balaam's eyes are opened before he continues to Balak."
-   ],
-   "keyTakeaways": [
-    "Balak believed a curse could be bought. But blessing and cursing were in God's hands, not for sale to the highest bidder.",
-    "Balaam said the right words about obeying God, yet kept reopening a question God had already answered. Saying no to temptation once and then entertaining it again is a warning sign.",
-    "A donkey saw what a famous seer could not. Spiritual reputation does not guarantee spiritual sight, and God can use the most unlikely means to get our attention.",
-    "Balaam's anger at his donkey blinded him to the fact that she had saved his life. Frustration can make us attack the very things God uses to protect us.",
-    "Even someone hired to oppose God's people could be compelled to speak only God's words. God's purposes cannot be hijacked by human schemes."
-   ],
-   "themes": [
-    {
-     "title": "Spiritual Blindness",
-     "summary": null
-    },
-    {
-     "title": "God's Word",
-     "summary": "Balaam told Balak he had no power of his own and would speak only the word God put in his mouth."
-    }
-   ]
-  }
- },
- "23": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "19"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "8, 11-12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Balak builds seven altars and offers sacrifices, but when Balaam meets God, he returns to bless Israel instead of cursing them, saying he cannot curse those God has not cursed.",
-    "Balak moves Balaam to Pisgah to try again, and Balaam declares that God does not lie or change his mind, has blessed Israel, and is with them as their king.",
-    "Frustrated, Balak tells Balaam to neither curse nor bless, then takes him to Peor for a third attempt with seven more altars."
-   ],
-   "keyTakeaways": [
-    "Changing locations and offering more sacrifices could not change God's mind. People sometimes try to manipulate God, but his word stands.",
-    "No sorcery or divination could work against the people God had chosen to bless. Their security lay in God, not in their own strength.",
-    "Balaam even wished for a death like the righteous. One can admire God's people from a distance without truly joining them, a contrast the rest of his story bears out."
-   ],
-   "themes": [
-    {
-     "title": "God's Faithfulness",
-     "summary": "Balaam declared that God is not a human who lies or changes his mind; what he has spoken, he will carry out."
-    },
-    {
-     "title": "Divine Protection",
-     "summary": "No omen or spell could succeed against Jacob, and people would marvel at what God had done for Israel."
-    }
-   ]
-  }
- },
  "25": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 2,
     "refs": "10-13, 16-18"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "12, 13",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -782,6 +495,10 @@
     {
      "title": "Zeal",
      "summary": "The LORD said Phinehas turned away his anger because Phinehas was jealous for God's honor among the people."
+    },
+    {
+     "title": "Priestly Covenant",
+     "summary": "The LORD rewarded Phinehas with his covenant of peace, a pledge that the priesthood would remain with him and his family line permanently."
     }
    ]
   }

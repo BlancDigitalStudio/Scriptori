@@ -1,23 +1,7 @@
 {
  "1": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Adonijah announces that he will be king and equips himself with chariots, horsemen, and fifty runners to parade his claim.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "adonijah announces that he will be king and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.62,
-    "kjvQuote": []
-   }
-  ],
-  "themeTitlesSameAsOriginal": [
-   "Ambition"
-  ],
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -34,33 +18,7 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Solomon asks the LORD for an understanding heart so he can judge the people and tell right from wrong.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "the people and tell right from wrong",
-      "for an understanding heart so he can"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.86,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Solomon describes himself as only a little child who does not know how to go out or come in as king.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.54,
-    "kjvQuote": [
-     "how to go out or come in"
-    ]
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Humility",
    "Justice"
@@ -72,41 +30,8 @@
   ]
  },
  "4": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Everyone in Judah and Israel lives in safety under their own vine and fig tree from Dan to Beersheba during Solomon's reign.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "own vine and fig tree",
-      "from dan to beersheba"
-     ],
-     "OriginalGuide": [
-      "under their own vine and fig tree"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "God grants Solomon exceptional wisdom and a breadth of understanding compared to the sand along the seashore.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "and a breadth of understanding"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   }
-  ],
-  "themeTitlesSameAsOriginal": [
-   "Wisdom"
-  ],
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -114,22 +39,10 @@
   ]
  },
  "5": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Hiram rejoices at Solomon's request and praises the LORD for giving David a wise son to rule the great nation.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "david a wise son to rule"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   }
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Cooperation"
   ],
-  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -141,14 +54,14 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Dating the temple from the exodus ties it to the story of rescue from Egypt. Worship in Israel was rooted in remembering what God had already done.",
+    "text": "Dating the temple from the exodus ties Solomon's building project to the rescue from Egypt. The house of worship is presented as the next step in a long story of God freeing his people.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "dating the temple from the exodus"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    },
    {
@@ -162,22 +75,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Solomon prepares an inner sanctuary covered in pure gold as the place for the ark of the LORD's covenant.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the ark of the lords covenant"
-     ],
-     "OriginalGuide": [
-      "the ark of the lords covenant"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    }
   ],
@@ -195,32 +92,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Solomon spends thirteen years building his own palace complex, including the House of the Forest of Lebanon, a judgment hall, and a house for Pharaoh's daughter.",
+    "text": "Solomon spends thirteen years on his own palace complex, including the cedar-pillared House of the Forest of Lebanon, a hall for judging cases, and a residence for Pharaoh's daughter.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "of the forest of lebanon a"
      ],
-     "EverydayScripture": [
-      "building his own palace"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.23,
-    "kjvQuote": [
-     "the house of the forest of lebanon"
-    ]
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Hiram also makes ten wheeled stands and basins and many bronze utensils, while Solomon provides gold furnishings and stores David's dedicated treasures in the temple.",
-    "risk": "needs_review",
-    "matches": {
      "OriginalGuide": [
-      "davids dedicated treasures in the temple"
+      "thirteen years on his own palace"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    },
    {
@@ -251,47 +133,18 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The priests bring the ark of the covenant into the most holy place, and the cloud of the LORD's glory fills the temple so that the priests cannot continue serving.",
+    "text": "The elders and priests carry the ark of the covenant into the inner sanctuary beneath the cherubim's wings, and a cloud of the LORD's glory fills the finished house.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the ark of the covenant",
-      "the most holy place and"
+      "the ark of the covenant"
      ],
      "EverydayScripture": [
-      "the ark of the covenant into the"
-     ],
-     "OriginalGuide": [
-      "the priests cannot continue"
+      "the ark of the covenant into the",
+      "carry the ark of the covenant"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Solomon admits that even the highest heavens cannot contain God, let alone a building. God's greatness is far beyond any place, yet he chooses to listen to people.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "even the highest heavens cannot contain god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "The prayer assumes people will fail, since no one is without sin. Its hope rests on God's willingness to forgive those who turn back to him honestly.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "those who turn back to him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    }
   ],
@@ -323,52 +176,16 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "The queen came because Solomon's fame was connected to the name of the LORD. A life marked by God's wisdom can draw curious people toward God himself.",
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Silver becomes as ordinary in Jerusalem as stones and cedar as common as lowland sycamore trees, a picture of riches so plentiful they lose their value.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "to the name of the lord"
-     ],
-     "OriginalGuide": [
-      "a life marked by"
+      "in jerusalem as stones and cedar as"
      ]
     },
     "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Solomon answers every one of the queen of Sheba's questions, and nothing she asks is too hidden for him to explain.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "solomon answers every one of the",
-      "nothing she asks is too",
-      "the queen of shebas"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.82,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Solomon makes silver as common as stones in Jerusalem and cedar as plentiful as sycamore trees in the lowlands.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "and cedar as plentiful as sycamore"
-     ],
-     "OriginalGuide": [
-      "as common as stones in jerusalem and cedar as plentiful as sycamore",
-      "makes silver as common as stones in jerusalem and cedar as plentiful",
-      "silver as common as stones in jerusalem and cedar as plentiful as"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.85,
     "kjvQuote": []
    }
   ],
@@ -382,42 +199,7 @@
   ]
  },
  "11": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Even in judgment, God holds back for the sake of David and Jerusalem. His loyalty to his promises tempers his anger toward sin.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "for the sake of david"
-     ],
-     "OriginalGuide": [
-      "for the sake of david and jerusalem",
-      "even in judgment god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "As Solomon ages, his wives draw his heart toward other gods so that it is no longer fully devoted to the LORD as David's was.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "fully devoted to the lord"
-     ],
-     "OriginalGuide": [
-      "fully devoted to the lord as davids was",
-      "his heart toward other gods"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.68,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -427,19 +209,6 @@
  },
  "12": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The ten northern tribes break away and make Jeroboam their king, and a prophet named Shemaiah stops Rehoboam from going to war against them.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "northern tribes break away and make jeroboam"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 3,
@@ -491,32 +260,16 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "As soon as Ahijah hears her footsteps at the door, he calls Jeroboam's wife by name and asks why she is pretending to be someone else.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "her footsteps at the door he",
-      "to be someone else"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
-    "text": "Judah builds high places, sacred pillars, and Asherah poles on every high hill and under every green tree.",
+    "text": "Judah sets up high places, images and groves on hill after hill and under shady trees, taking on the very practices of the nations the LORD had driven out.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "and asherah poles on every high hill and under every"
+      "practices of the nations the lord had driven out"
      ]
     },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": [
-     "on every high hill and under every green tree"
-    ]
+    "maxSeqSimToOriginal": 0.16,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -527,21 +280,7 @@
   ]
  },
  "15": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Abijam reigns briefly in Judah following his father's sins, yet God keeps a lamp burning in Jerusalem for David's sake.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "a lamp burning in jerusalem for davids sake"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Reform"
   ],
@@ -556,30 +295,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The prophet Jehu announces judgment on Baasha's house, and Baasha's son Elah is murdered while drunk by Zimri, who wipes out Baasha's family.",
+    "text": "The prophet Jehu son of Hanani announces doom on Baasha's family, and after Baasha dies, his officer Zimri kills the drunken King Elah and wipes out the whole house.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "jehu announces judgment on baashas house and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Israel splits in two, with half the people following Tibni and the other half following Omri as king.",
-    "risk": "elevated",
-    "matches": {
      "NIV": [
-      "and the other half"
-     ],
-     "OriginalGuide": [
-      "and the other half"
+      "the prophet jehu son of hanani"
      ]
     },
-    "maxSeqSimToOriginal": 0.63,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    }
   ],
@@ -594,22 +317,6 @@
  },
  "17": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "God sends Elijah to a starving widow in Zarephath, a foreign town, and her flour and oil miraculously last throughout the drought after she feeds him first.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "god sends elijah to"
-     ],
-     "OriginalGuide": [
-      "and her flour and oil"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
    {
     "field": "mainIdeas",
     "index": 2,
@@ -627,15 +334,14 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "God provided for Elijah through ravens and a brook, and then through a poor widow. His care often arrives through unlikely means and one day at a time.",
+    "text": "God kept Elijah alive through ravens and then through a poor foreign widow, the least likely helpers imaginable. His care can arrive through unexpected people, often in daily portions rather than a stockpile.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "and then through a poor widow",
-      "god provided for elijah"
+      "through ravens and then through a poor"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    },
    {
@@ -665,51 +371,21 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "Elijah asks the people how long they will waver between two choices, telling them to follow the LORD if he is God or Baal if he is.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "follow the lord if he is god or baal if",
-      "will waver between two choices"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.8,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 1,
-    "text": "The LORD's fire falls and burns up the offering, the wood, the stones, and the dust, and even laps up the water in the trench.",
+    "text": "The fire of the LORD burns up the sacrifice, the wood, the stones, the dust and the water in the trench, and the stunned people fall facedown confessing the LORD alone as God.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "the wood the stones and the",
-      "up the water in the trench"
+      "up the sacrifice the wood the stones",
+      "the water in the trench",
+      "the fire of the lord"
      ],
      "OriginalGuide": [
-      "fire falls and burns up the",
-      "the wood the stones and the",
-      "up the water in the trench"
+      "burns up the sacrifice the wood the stones",
+      "the water in the trench"
      ]
     },
-    "maxSeqSimToOriginal": 0.79,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Elijah prays at the evening offering that the God of Abraham, Isaac, and Israel would show this day that he is God in Israel.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "god of abraham isaac and israel"
-     ],
-     "EverydayScripture": [
-      "the god of abraham isaac and israel"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    }
   ],
@@ -725,14 +401,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "At Mount Horeb God asks Elijah why he is there, then passes by not in wind, earthquake, or fire but in a quiet sound, and gives him new assignments.",
+    "text": "At Mount Horeb God meets Elijah, not in wind, earthquake or fire but in a quiet sound, listens to his complaint, and sends him to anoint Hazael, Jehu and Elisha.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
       "not in wind earthquake or fire but in a"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
@@ -750,51 +426,19 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "God was not found in the dramatic wind, earthquake, or fire, but in a quiet sound. God's presence is not always loud or spectacular.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "wind earthquake or fire but in a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Elijah sits under a broom tree in the wilderness and asks the LORD to take his life, saying he has had enough.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "to take his life saying he has had enough",
-      "in the wilderness and asks",
-      "elijah sits under a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.86,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
-    "text": "An angel touches Elijah a second time and tells him to get up and eat because the journey ahead is too much for him.",
-    "risk": "elevated",
+    "text": "The angel of the LORD wakes Elijah a second time with food because the road ahead is too long for him, and that meal carries him forty days to Horeb.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "is too much for",
-      "get up and eat"
-     ],
-     "EverydayScripture": [
-      "tells him to get"
+      "the angel of the lord"
      ],
      "OriginalGuide": [
-      "eat because the journey ahead is too much for him"
+      "the angel of the lord"
      ]
     },
-    "maxSeqSimToOriginal": 0.74,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -806,63 +450,7 @@
   ]
  },
  "20": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Ahab's reply that a soldier putting on armor should not boast like one taking it off is a timeless warning against celebrating before the outcome is known.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "armor should not boast like one"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.19,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "God helped even Ahab, a king who served Baal, so that Israel would know he is the LORD. His actions in history are ultimately about making himself known.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "would know he is the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Because the Syrians call the LORD a god of hills and not valleys, God promises to hand their huge army to Israel.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "promises to hand their"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.62,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The prophet tells Ahab that because he released a man God had marked for destruction, his own life will be taken in exchange.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "prophet tells ahab that"
-     ],
-     "OriginalGuide": [
-      "prophet tells ahab that because he"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

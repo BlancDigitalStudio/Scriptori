@@ -30,16 +30,21 @@ def needs_regen(f):
 for b in sys.argv[1:]:
     gen = json.load(open(R / "generated" / f"{b}.json")); scr = json.load(open(R / "screening" / f"{b}.json"))
     tasks = {}
+    hp = R / "history" / f"{b}.jsonl"
+    hist = [json.loads(l) for l in open(hp)] if hp.exists() else []
+    regenerated_by_ch = {}
+    for e in hist: regenerated_by_ch.setdefault(e["chapter"].split(".")[1], set()).add((e["field"], e["index"]))
     for c, v in scr.items():
-        flags = []
+        flags = []; regenerated = regenerated_by_ch.get(c, set())
         for f in v["flags"]:
             key = f"{f['field']}:{f['index']}:{h(f['text'])}"
             if key in decisions.get(f"{b}.{c}", {}): continue
             kw = set(re.findall(r"[a-z0-9]+", " ".join(json.load(open(KJV / f"{b}.json"))["chapters"][int(c) - 1]).lower().replace("'", "")))
-            if (needs_regen_later(f, kw) if LATER else needs_regen(f)): flags.append(f)
+            later = LATER or (f["field"].split(".")[0], f["index"]) in regenerated
+            if (needs_regen_later(f, kw) if later else needs_regen(f)): flags.append(f)
             else:
                 decisions.setdefault(f"{b}.{c}", {})[key] = {"decision": "cleared", "by": "triage rule",
-                    "note": ("Later-round triage: overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk." if LATER else "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk.")}
+                    "note": ("Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk." if later else "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk.")}
         if not flags: continue
         slots = {(f["field"], f["index"]) for f in flags}
         ch = gen[c]; rep = []; keep = {"mainIdeas": [], "keyTakeaways": [], "themes": []}
