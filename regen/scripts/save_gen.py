@@ -6,6 +6,7 @@ Validates against regen/specs/<OSIS>.json (counts, null pattern) and merges into
 import json, sys, pathlib, re
 R = pathlib.Path(__file__).resolve().parents[1]
 b = sys.argv[1]
+import fcntl; _lock = open(R / "generated" / ".lock", "w"); fcntl.flock(_lock, fcntl.LOCK_EX)
 spec = json.load(open(R / "specs" / f"{b}.json"))
 new = json.load(sys.stdin)
 out_p = R / "generated" / f"{b}.json"

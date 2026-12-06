@@ -82,7 +82,7 @@ for b in books:
                   "sources": ["NIV PDF (book text)"] + (["Everyday Scripture page"] if es else []) + ["Original study guide"]}
     (R / "screening" / f"{b}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
     with open(R / "screening" / f"{b}.runs.jsonl", "a") as log:
-        log.write(json.dumps({"at": __import__("datetime").datetime.utcnow().isoformat(), "results": res}, ensure_ascii=False) + "\n")
+        log.write(json.dumps({"at": __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat(), "results": res}, ensure_ascii=False) + "\n")
     n = sum(len(v["flags"]) for v in res.values())
     summary[b] = {"chapters": len(res), "flagged": n,
                   "elevated": sum(1 for v in res.values() for x in v["flags"] if x["risk"] == "elevated")}

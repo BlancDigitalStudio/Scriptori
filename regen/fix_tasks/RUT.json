@@ -1,0 +1,107 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "19-22"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "During a famine in the time of the judges, Elimelech moves his family from Bethlehem to Moab, where he and both his sons die, leaving Naomi with two Moabite daughters-in-law.",
+    "Hearing that the LORD has provided food in Judah, Naomi heads home and urges Orpah and Ruth to go back to their families; Orpah leaves, but Ruth vows to stay with Naomi and her God."
+   ],
+   "keyTakeaways": [
+    "The book opens with loss upon loss and does not rush past it. Scripture makes room for people whose lives have been emptied by grief.",
+    "Naomi's bitterness is spoken honestly to God and to others. Faith does not always sound cheerful; sometimes it sounds like a hurting person telling the truth about their pain.",
+    "Ruth chose loyalty when it offered her nothing in return: no husband, no security, a foreign land. Love sometimes means sticking with someone when walking away would be easier.",
+    "Ruth's commitment was not only to Naomi but to Naomi's God. Choosing to belong to God's people can begin with choosing to stand beside one of them."
+   ],
+   "themes": [
+    {
+     "title": "Loyalty",
+     "summary": "Ruth tells Naomi to stop urging her to leave, because wherever Naomi goes and stays, Ruth will go and stay too."
+    },
+    {
+     "title": "Grief",
+     "summary": "Naomi asks the women of Bethlehem to call her Mara, saying the Almighty has made her life very bitter."
+    },
+    {
+     "title": "Conversion",
+     "summary": "Ruth declares that Naomi's people will become her people, and Naomi's God will become her God."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "12, 11",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Ruth goes out to gather leftover grain behind the harvesters and happens to end up in the field of Boaz, a wealthy relative of Naomi's late husband.",
+    "Boaz notices Ruth, protects her, invites her to drink and eat with his workers, praises her kindness to Naomi, and quietly tells his men to leave extra grain for her.",
+    "Ruth brings home a large amount of barley, Naomi recognizes Boaz as a close relative who can redeem the family, and Ruth keeps working in his fields through the harvest."
+   ],
+   "keyTakeaways": [
+    "Ruth did not wait for rescue; she went out and did humble, hard work to provide for Naomi. Her faithfulness showed up in daily effort.",
+    "The text says Ruth just happened to come to Boaz's field. God's care often works through ordinary circumstances that only later reveal their meaning.",
+    "Boaz greeted his workers with blessing and protected a vulnerable foreign woman. Faith in God shaped how he treated the people around him.",
+    "Boaz was generous in a way that preserved Ruth's dignity, letting extra grain fall so she could gather it herself instead of making her feel like a charity case.",
+    "Naomi's bitterness begins to soften into blessing as she sees the LORD's kindness has not stopped. Hope can return slowly, through small signs of care."
+   ],
+   "themes": [
+    {
+     "title": "Providence",
+     "summary": null
+    },
+    {
+     "title": "Kindness",
+     "summary": "Boaz tells his young men to let Ruth gather among the sheaves and even to pull out handfuls on purpose for her."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "15, 14, 16",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "17, 21-22",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "At the town gate before ten elders, Boaz offers the closer relative the chance to redeem Elimelech's land, but he declines once he learns it includes marrying Ruth.",
+    "Boaz publicly buys the property and takes Ruth as his wife to preserve her late husband's name, and the people bless the marriage.",
+    "The LORD gives Ruth a son, Obed, whom the women celebrate as Naomi's restorer; the book closes with a genealogy showing Obed became grandfather of King David."
+   ],
+   "keyTakeaways": [
+    "Boaz handled the matter openly, with witnesses and proper procedure. Doing right by others includes doing it transparently.",
+    "The nearer relative protected his own inheritance, while Boaz was willing to take on cost for someone else's family. Redemption here involves sacrifice.",
+    "Naomi, who once said she came home empty, now holds a grandson in her arms. God can bring fullness to lives that seemed finished.",
+    "The women say Ruth's love is worth more to Naomi than seven sons. Faithful love from an unexpected person can be among life's greatest gifts.",
+    "A Moabite widow became the great-grandmother of David. God's purposes for His people reach through outsiders and ordinary families in ways no one could have predicted."
+   ],
+   "themes": [
+    {
+     "title": "Redemption",
+     "summary": "Boaz tells the elders and townspeople they are witnesses that he has bought everything that belonged to Elimelech and his sons from Naomi."
+    }
+   ]
+  }
+ }
+}

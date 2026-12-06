@@ -3,6 +3,7 @@
 Only slots listed in regen/fix_tasks/<OSIS>.json are accepted. Old items are archived in regen/history/<OSIS>.jsonl."""
 import json, sys, pathlib, re, datetime
 R = pathlib.Path(__file__).resolve().parents[1]; b = sys.argv[1]
+import fcntl; _lock = open(R / "generated" / ".lock", "w"); fcntl.flock(_lock, fcntl.LOCK_EX)
 gp = R / "generated" / f"{b}.json"; gen = json.load(open(gp))
 tasks = json.load(open(R / "fix_tasks" / f"{b}.json")); new = json.load(sys.stdin); errs = []
 for c, items in new.items():
@@ -23,7 +24,7 @@ with open(R / "history" / f"{b}.jsonl", "a") as h:
         for it in items:
             f, i = it["field"], it["index"]; old = gen[str(c)][f][i]
             h.write(json.dumps({"chapter": f"{b}.{c}", "field": f, "index": i, "old": old,
-                                "at": datetime.datetime.utcnow().isoformat()}, ensure_ascii=False) + "\n")
+                                "at": datetime.datetime.now(datetime.timezone.utc).isoformat()}, ensure_ascii=False) + "\n")
             gen[str(c)][f][i] = ({"title": it["title"], "summary": it["summary"], "refs": it["refs"]} if f == "themes"
                                   else {"text": it["text"], "refs": it["refs"]})
 gp.write_text(json.dumps(gen, indent=1, ensure_ascii=False)); print("replaced", sum(len(v) for v in new.values()), "items")

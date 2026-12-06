@@ -1,0 +1,964 @@
+{
+ "2": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "18, 21, 26"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "8, 4-7",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Hannah sings a prayer of praise celebrating a holy God who humbles the proud, lifts up the poor and weak, and will give strength to his chosen king.",
+    "Eli's sons Hophni and Phinehas abuse their role as priests, grabbing sacrifice meat by force and sleeping with women at the tabernacle, while young Samuel faithfully serves and grows.",
+    "A prophet confronts Eli for honoring his sons above God and announces that his family will lose the priesthood, both sons dying on one day, while God raises up a faithful priest."
+   ],
+   "keyTakeaways": [
+    "Hannah's song shows that God sees what the world overlooks. Status, wealth and strength can be reversed by him in a moment, so pride is foolish and hope for the lowly is real.",
+    "Leaders who use holy things for personal gain do deep damage; the sons' greed made ordinary people despise the offerings brought to God.",
+    "Knowing about sin and only scolding mildly is not enough. Eli warned his sons but kept benefiting from their abuse, and God held him responsible.",
+    "God's principle is clear and searching: he honors those who honor him, and those who treat him with contempt will come to be lightly regarded."
+   ],
+   "themes": [
+    {
+     "title": "God's Holiness",
+     "summary": "Hannah declares that no one is holy like the LORD, that there is no one besides him, and no rock compares with Israel's God."
+    },
+    {
+     "title": "Honoring God",
+     "summary": "Through the man of God, the LORD tells Eli that he will honor people who honor him, but those who despise him will be disregarded."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "refs": "7-9"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "In a time when messages from God are rare, the LORD calls the boy Samuel by name three times at night, and Samuel keeps running to Eli until Eli realizes God is speaking.",
+    "When Samuel answers that he is listening, God reveals that he will soon judge Eli's household because Eli knew of his sons' sins and did not restrain them.",
+    "Samuel reluctantly tells Eli everything, Eli accepts God's decision, and as Samuel grows all Israel recognizes him as the LORD's trusted prophet."
+   ],
+   "keyTakeaways": [
+    "Real listening means making room for what God wants to say, even when the message is heavy and not what we would choose to hear.",
+    "Telling the truth can be frightening, especially to someone we respect; Samuel was afraid yet held nothing back when Eli asked.",
+    "Eli's response shows a kind of humble surrender, accepting that the LORD will do what is right, though it came after years of failing to act.",
+    "God can break a long silence through an unlikely person. A young boy became the channel through whom the LORD revealed himself again to Israel."
+   ],
+   "themes": [
+    {
+     "title": "God's Call",
+     "summary": "The LORD comes and stands near Samuel, calling his name twice, and Samuel replies that he is ready and listening."
+    },
+    {
+     "title": "Judgment",
+     "summary": "God tells Samuel he will judge Eli's household because Eli knew his sons were disgracing themselves and did not stop them."
+    },
+    {
+     "title": "Trustworthy Word",
+     "summary": "As Samuel grows, the LORD is with him and lets none of his prophetic words fail or fall to the ground."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-9"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "21, 22",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Israel suffers a far worse defeat: thirty thousand soldiers die, Eli's sons Hophni and Phinehas are killed, and the Philistines capture the ark of God.",
+    "Hearing that the ark is taken, the aged Eli falls and dies, and his dying daughter-in-law names her newborn Ichabod, mourning that the glory has left Israel."
+   ],
+   "keyTakeaways": [
+    "Sacred objects cannot be used like good-luck charms. Israel treated the ark as a tool to force a win rather than seeking the God it represented.",
+    "Loud excitement is not the same as real faith; Israel's shout shook the ground, yet nothing in their hearts had turned back to God.",
+    "The warning given to Eli in earlier chapters came true exactly, showing that God's word of judgment is not empty talk.",
+    "Losing a sense of God's presence is a grief deeper than personal loss, as the young mother's last words about the departed glory show."
+   ],
+   "themes": [
+    {
+     "title": "Superstition",
+     "summary": null
+    },
+    {
+     "title": "Fulfilled Judgment",
+     "summary": "Just as warned, the ark is captured and both of Eli's sons, Hophni and Phinehas, are killed on the same day in battle."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "8-12"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "4, 3",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The Philistines place the captured ark beside their god Dagon in Ashdod, and twice the statue is found face down before it, the second time broken.",
+    "The LORD strikes the people of Ashdod with painful tumors, so they move the ark to Gath, where the same plague and panic break out.",
+    "When the ark reaches Ekron, the terrified city demands it be sent back to Israel, as death and disease spread and their cries rise to heaven."
+   ],
+   "keyTakeaways": [
+    "Israel's defeat did not mean Israel's God was defeated. Even in enemy territory, the LORD showed that no rival god could stand before him.",
+    "Trying to fit the true God alongside other gods does not work; Dagon could not even stay standing in his own temple."
+   ],
+   "themes": [
+    {
+     "title": "Divine Judgment",
+     "summary": "The LORD's hand presses heavily on Ashdod and its region, bringing destruction and afflicting the people with tumors."
+    },
+    {
+     "title": "Fear",
+     "summary": "The people of Ekron cry out that the ark of Israel's God has been brought to them to kill them and their people."
+    }
+   ]
+  }
+ },
+ "7": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "9, 5, 8",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "12",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "After the ark rests twenty years at Kirjath-jearim, Samuel calls Israel to return to God wholeheartedly, and the people get rid of their Baal and Ashtoreth idols.",
+    "At Mizpah the people fast and confess their sin; when the Philistines attack, Samuel prays and offers a sacrifice, and the LORD routs the enemy with thunder.",
+    "Samuel sets up a stone named Ebenezer to mark God's help, the Philistines are held back, lost towns are recovered, and Samuel judges Israel throughout his life."
+   ],
+   "keyTakeaways": [
+    "Returning to God involves more than feelings of regret; it means removing the rivals that have taken his place and choosing to serve him alone.",
+    "Honest confession is a turning point. Israel's victory came after they admitted, without excuses, that they had sinned against the LORD.",
+    "Fear can push people toward prayer rather than away from it; Israel begged Samuel to keep crying out to God for them, and God answered.",
+    "Marking moments of God's help gives future reminders that he has been faithful so far, a reason to keep trusting him in what lies ahead."
+   ],
+   "themes": [
+    {
+     "title": "Repentance",
+     "summary": "Samuel urges Israel that if they truly return to the LORD, they must remove foreign gods and the Ashtaroth and serve him only."
+    }
+   ]
+  }
+ },
+ "8": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "9, 18-22"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "20, 5, 19",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Because Samuel's sons are corrupt judges who take bribes, Israel's elders ask the aging Samuel to appoint a king so they can be like other nations.",
+    "Samuel is upset and prays, and God explains that the people are really rejecting him as their King, yet tells Samuel to grant the request with a solemn warning.",
+    "Samuel describes how a king will take their sons, daughters, land and produce, but the people insist on having a king, and God tells Samuel to give them one."
+   ],
+   "keyTakeaways": [
+    "A godly parent cannot guarantee godly children. Samuel's sons chose money over justice, and their failure shaped the whole nation's direction.",
+    "Wanting to fit in with everyone else can quietly push God out of the center; Israel's real goal was to be like the nations around them.",
+    "When people turn away from a faithful leader, the deeper issue may be their relationship with God, not with the leader himself."
+   ],
+   "themes": [
+    {
+     "title": "Rejecting God",
+     "summary": "The LORD tells Samuel the people have not rejected him personally; they have rejected God from ruling over them."
+    },
+    {
+     "title": "Costly Choices",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "10": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "17-27"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "6, 9-10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Samuel privately anoints Saul as leader and predicts a series of signs, all of which happen, including the Spirit of God coming on Saul as he prophesies.",
+    "Saul keeps quiet about the kingship when his uncle asks what Samuel said, mentioning only that the donkeys were found."
+   ],
+   "keyTakeaways": [
+    "When God calls someone, he also equips them; Saul received a changed heart and the Spirit's power for the role ahead.",
+    "Detailed signs that came true confirmed God's message to Saul and gave him reason to trust that God was with him.",
+    "Even a chosen leader can shrink back in fear; Saul's hiding among the supplies shows the gap between outward stature and inner confidence.",
+    "God granted the king the people requested while still naming their choice honestly as turning away from the One who had rescued them.",
+    "New leaders will face both support and scorn. Some brave men followed Saul, while troublemakers mocked him, and he wisely chose silence."
+   ],
+   "themes": [
+    {
+     "title": "Ingratitude",
+     "summary": "Samuel reminds Israel that the God who rescued them from every hardship is the one they have now rejected by demanding a king."
+    },
+    {
+     "title": "Restraint",
+     "summary": "Worthless men sneer that Saul cannot save them and bring him no gifts, yet Saul keeps quiet."
+    }
+   ]
+  }
+ },
+ "11": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "13, 12",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Nahash the Ammonite besieges Jabesh-gilead and offers peace only if he can gouge out every man's right eye, so the town sends for help across Israel.",
+    "Moved by the Spirit of God and burning with anger, Saul rallies all Israel and leads a dawn attack that crushes the Ammonite army and rescues Jabesh.",
+    "Saul refuses to execute those who had doubted him, crediting the LORD with the victory, and the people confirm him as king at Gilgal with joyful sacrifices."
+   ],
+   "keyTakeaways": [
+    "Anger at cruelty and injustice can be right and useful when it moves people to protect the vulnerable, as Saul's did.",
+    "Unity among God's people often grows when they recognize God at work; a holy fear brought the tribes out together.",
+    "Victory is a moment for mercy, not revenge. Saul spared his critics because the day belonged to the LORD's rescue.",
+    "Celebrating God's help together and renewing commitment before him helps a community move forward with shared purpose."
+   ],
+   "themes": [
+    {
+     "title": "Spirit's Empowerment",
+     "summary": "When Saul hears the news from Jabesh, the Spirit of God comes on him and his anger burns fiercely."
+    },
+    {
+     "title": "Deliverance",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "12": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "refs": "23"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "22, 24",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "23, 19",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "In a farewell speech, Samuel asks the people to name anything he has stolen or any bribe he has taken, and they confirm that he has led them honestly.",
+    "Samuel reviews Israel's history of forgetting God, suffering, crying out and being rescued, and says both people and king will do well only if they obey the LORD.",
+    "God sends thunder and rain during wheat harvest to show the wrong of asking for a king, and Samuel urges the frightened people to serve God wholeheartedly and promises to keep praying."
+   ],
+   "keyTakeaways": [
+    "A clean record of integrity gives a leader credibility to speak hard truth. Samuel invited public scrutiny before calling the nation to account.",
+    "Remembering how God has acted in the past helps people see their present choices clearly and avoid repeating old patterns.",
+    "A human leader does not replace the need to follow God personally; the king and the people alike stood under the LORD's commands.",
+    "Past wrongdoing does not have to end the relationship. Samuel told the people not to be afraid but to keep following God from that point on."
+   ],
+   "themes": [
+    {
+     "title": "Integrity",
+     "summary": "Samuel asks the people whose ox or donkey he has taken, whom he has cheated or oppressed, or from whom he has accepted a bribe."
+    }
+   ]
+  }
+ },
+ "13": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "13, 9-12",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "14",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "After Jonathan attacks a Philistine outpost, a massive Philistine army gathers at Michmash, and terrified Israelites hide in caves or flee while Saul waits at Gilgal.",
+    "When Samuel does not arrive within seven days and his troops scatter, Saul offers the burnt offering himself, and Samuel says his kingdom will not last because he disobeyed.",
+    "Israel is left weak and outnumbered, raided by Philistine bands and without blacksmiths, so only Saul and Jonathan have swords or spears."
+   ],
+   "keyTakeaways": [
+    "Pressure exposes what we really trust. As his army melted away, Saul relied on doing a ritual rather than waiting for God's instructions.",
+    "Reasonable-sounding excuses do not change disobedience into obedience; Saul explained himself, but Samuel still called it foolish.",
+    "God looks for leaders whose hearts are aligned with his, not merely people with a title or impressive looks.",
+    "Fear spreads quickly among people when the odds look overwhelming, and it can leave a community practically defenseless."
+   ],
+   "themes": [
+    {
+     "title": "Fear",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "14": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "6, 10, 12",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Trusting that God can save by many or few, Jonathan and his armor-bearer climb up to a Philistine outpost, defeat it, and spark a panic that turns into a great Israelite victory.",
+    "Saul's rash oath forbidding food weakens his troops; Jonathan unknowingly eats honey, and the starving soldiers later eat meat with the blood until Saul builds an altar.",
+    "When God is silent, Saul's lot falls on Jonathan and Saul vows his son must die, but the people rescue Jonathan; the chapter closes with Saul's wars and family."
+   ],
+   "keyTakeaways": [
+    "God's power does not depend on numbers. Jonathan's bold faith rested on the conviction that the LORD can rescue through a few as easily as many.",
+    "Courage is contagious; one person's faithful step drew hiding Israelites back into the fight and turned the battle.",
+    "Showy, impulsive vows can harm the very people they are meant to help. Saul's oath left his army faint and led them into sin.",
+    "Pride can make a leader more concerned with saving face than with justice, as Saul was ready to kill his own son over his reckless command.",
+    "Sometimes ordinary people see more clearly than their leader; the soldiers recognized God's hand with Jonathan and refused to let him die."
+   ],
+   "themes": [
+    {
+     "title": "Rash Vows",
+     "summary": "Saul puts his men under a curse against eating anything before evening so he can get revenge, leaving them weak and hungry."
+    },
+    {
+     "title": "God's Deliverance",
+     "summary": "The LORD rescues Israel that day, and the fighting spreads as far as Beth-aven."
+    }
+   ]
+  }
+ },
+ "15": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-9"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "24, 30",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "29, 28",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "God tells Samuel he regrets making Saul king, and when Samuel confronts him, Saul claims obedience and blames the people, but Samuel declares that obeying matters more than sacrifice.",
+    "Saul admits he feared the people, yet seems most concerned with his public honor; Samuel announces the kingdom is torn from him, executes Agag, and never visits Saul again."
+   ],
+   "keyTakeaways": [
+    "Partial obedience that keeps the parts we like is still disobedience. Saul followed the instructions only where it cost him nothing.",
+    "Religious activity cannot cover for ignoring what God has said; God wants listening hearts more than impressive offerings.",
+    "Shifting blame and polishing excuses make sin worse, not better. Saul repeatedly pointed to the people instead of owning his choices.",
+    "Caring more about what people think than what God says is a dangerous trap, especially for leaders, as Saul's fear and request for honor show.",
+    "Doing what is right can still bring sorrow; Samuel grieved for Saul and cried out all night even while delivering God's verdict."
+   ],
+   "themes": [
+    {
+     "title": "Obedience",
+     "summary": "Samuel asks whether the LORD prefers burnt offerings to obedience, declaring that listening to him is better than the finest sacrifice."
+    }
+   ]
+  }
+ },
+ "16": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "7, 6",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "13, 12",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "God sends Samuel to Bethlehem to anoint one of Jesse's sons as the next king, and Samuel goes under the cover of offering a sacrifice to avoid Saul's anger.",
+    "After God passes over Jesse's impressive older sons, Samuel anoints the youngest, David, who is out tending sheep, and the Spirit of the LORD comes powerfully on him.",
+    "As the Spirit leaves Saul and a tormenting spirit troubles him, Saul's servants recommend David as a skilled harpist, and David's music brings Saul relief."
+   ],
+   "keyTakeaways": [
+    "People judge by looks and stature, but God pays attention to the heart. Even a seasoned prophet like Samuel needed that correction.",
+    "Being overlooked by your own family does not mean God has overlooked you; David was not even invited until Samuel insisted.",
+    "God's plans often unfold quietly. David was anointed king yet returned to everyday service, first with sheep and then in Saul's court.",
+    "Faithfully developed skills can open doors God uses; David's music, courage and good sense brought him into the king's presence."
+   ],
+   "themes": [
+    {
+     "title": "Comfort",
+     "summary": "When the troubling spirit comes on Saul, David plays the harp, and Saul is refreshed and the spirit leaves him."
+    }
+   ]
+  }
+ },
+ "17": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "25-40"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "refs": "46-47"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "37, 45",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The giant Philistine champion Goliath challenges Israel to send one man to fight him, and for forty days Saul and his army are paralyzed by fear.",
+    "Declaring that the battle belongs to the LORD, David kills Goliath with a sling and stone, the Philistines flee, and Saul asks who this young man's father is."
+   ],
+   "keyTakeaways": [
+    "How we see a problem depends on how we see God. Israel measured Goliath against themselves, while David measured him against the living God.",
+    "Past experiences of God's help can build courage for present challenges, as David remembered the lion and the bear.",
+    "We do not have to fight in someone else's armor; David faced his challenge with the tools and gifts God had already trained him to use.",
+    "Criticism from those closest to us can be sharp and unfair, as Eliab's was; David answered briefly and kept his focus."
+   ],
+   "themes": [
+    {
+     "title": "Fear",
+     "summary": "Hearing the Philistine's challenge, Saul and all Israel are shaken and deeply afraid."
+    },
+    {
+     "title": "God's Battle",
+     "summary": "David says everyone gathered will learn that the LORD does not save by sword and spear, because the battle belongs to him."
+    }
+   ]
+  }
+ },
+ "18": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "12, 15, 29"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Jonathan forms a deep bond with David, makes a covenant with him and gives him his own robe and weapons, while David succeeds in every mission Saul assigns.",
+    "When women sing that David has killed tens of thousands compared with Saul's thousands, Saul becomes jealous and afraid, twice throwing a spear at David.",
+    "Saul offers his daughters in marriage hoping the Philistines will kill David, but David survives, marries Michal, and grows even more respected as Saul becomes his lasting enemy."
+   ],
+   "keyTakeaways": [
+    "True friendship can be generous and selfless; Jonathan, the king's son, freely gave David symbols of his own status.",
+    "Jealousy grows when we compare ourselves with others, and left unchecked it can turn admiration into suspicion and even violence.",
+    "Consistent wisdom and faithfulness can outlast the schemes of those who wish us harm, as David's behavior kept earning trust and respect."
+   ],
+   "themes": [
+    {
+     "title": "Friendship",
+     "summary": "Jonathan's soul becomes closely bound to David's, and he loves him as much as he loves himself."
+    },
+    {
+     "title": "Jealousy",
+     "summary": "Furious at the women's song crediting David with ten thousands, Saul wonders what David could gain next but the kingdom."
+    },
+    {
+     "title": "God's Presence",
+     "summary": "David acts wisely in everything he does, because the LORD is with him."
+    }
+   ]
+  }
+ },
+ "20": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "41, 42",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "David tells Jonathan he is only a step from death, and the two plan a test at the new moon feast to discover Saul's true intentions.",
+    "Jonathan renews his covenant with David, asking him to show lasting kindness to his family, and they agree on an arrow signal to communicate the result.",
+    "Saul explodes at Jonathan for siding with David and throws a spear at him, so Jonathan signals David to flee, and the two friends part in tears."
+   ],
+   "keyTakeaways": [
+    "Loyalty sometimes costs a great deal. Jonathan chose to protect his friend even though it meant giving up his own path to the throne.",
+    "Faithful friendships are strengthened when commitments are made openly before God and remembered over time.",
+    "Uncontrolled anger blinds people and hurts those closest to them; Saul insulted and attacked his own son.",
+    "Grief is a fitting response to broken relationships and unjust situations. David and Jonathan wept openly at their parting."
+   ],
+   "themes": [
+    {
+     "title": "Covenant Loyalty",
+     "summary": "Jonathan asks David to keep showing the LORD's kindness to his family forever, even after David's enemies are gone."
+    },
+    {
+     "title": "Unchecked Anger",
+     "summary": "Saul throws a spear at Jonathan, making it clear to his son that he is determined to kill David."
+    }
+   ]
+  }
+ },
+ "21": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "10-15"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Fleeing alone, David comes to the priest Ahimelech at Nob, claims to be on a secret mission for Saul, and receives the holy bread since no ordinary bread is available.",
+    "Doeg the Edomite, Saul's chief herdsman, is present at Nob, and David asks for a weapon and receives the sword of Goliath that was kept there."
+   ],
+   "keyTakeaways": [
+    "Fear can push even a faithful person into deception; the story reports David's lies honestly without holding them up as an example.",
+    "Human need and God's holy things meet in this scene, as the priest gave consecrated bread to hungry men who had none.",
+    "A single overlooked detail, like Doeg's presence, can carry serious consequences that are not yet visible in the moment."
+   ],
+   "themes": [
+    {
+     "title": "Desperation",
+     "summary": null
+    },
+    {
+     "title": "Provision",
+     "summary": "With no common bread available, the priest gives David the holy showbread that had been removed from the LORD's presence."
+    },
+    {
+     "title": "Fear",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "22": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "22, 23",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "David hides in the cave of Adullam, where his family and about four hundred distressed, indebted and discontented men join him, and he moves his parents to safety in Moab.",
+    "Saul accuses his officials of conspiracy, and Doeg reports that Ahimelech helped David, so Saul summons the priest and rejects his honest defense.",
+    "When Saul's guards refuse to kill the LORD's priests, Doeg slaughters eighty-five priests and the town of Nob; only Abiathar escapes to David, who accepts responsibility and protects him."
+   ],
+   "keyTakeaways": [
+    "God can gather unlikely people around his purposes; David's band began with the stressed, indebted and dissatisfied.",
+    "Paranoia and self-pity distort judgment, leading a leader to see enemies everywhere and to punish the innocent.",
+    "Refusing to obey an evil order is an act of courage; Saul's guards would not raise their hands against the LORD's priests.",
+    "Owning the harm our choices caused others, as David did with Abiathar, is a mark of integrity even when we cannot undo it."
+   ],
+   "themes": [
+    {
+     "title": "Refuge",
+     "summary": "People in trouble, in debt or bitter in spirit gather to David at Adullam, and he becomes leader of about four hundred men."
+    },
+    {
+     "title": "Abuse of Power",
+     "summary": "Saul orders his guards to kill the LORD's priests for helping David, but the servants refuse to lift a hand against them."
+    }
+   ]
+  }
+ },
+ "23": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "14, 27-28",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "David asks the LORD twice whether to rescue the town of Keilah from Philistine raiders, and with God's assurance he defeats them despite his men's fear.",
+    "Learning from God that Keilah's people will hand him over to Saul, David leaves, and in the wilderness of Ziph Jonathan visits him to strengthen his faith.",
+    "The Ziphites betray David's location, and Saul nearly traps him at Maon until a report of a Philistine invasion forces Saul to turn back."
+   ],
+   "keyTakeaways": [
+    "Seeking God's direction before acting, and asking again when doubts arise, is wise rather than weak, as David's repeated inquiries show.",
+    "Doing good does not always earn loyalty; the town David rescued would have turned him over to his enemy.",
+    "Encouraging a friend toward God in a dark season is a precious gift, like Jonathan's visit in the wilderness.",
+    "God's protection can arrive through events no one planned, such as a sudden invasion that pulled Saul away at the critical moment.",
+    "Religious language can be used to bless wrong actions; Saul praised the Ziphites in the LORD's name for helping him hunt an innocent man."
+   ],
+   "themes": [
+    {
+     "title": "Seeking Guidance",
+     "summary": "David asks the LORD whether to attack the Philistines at Keilah, and God tells him to go and save the town."
+    },
+    {
+     "title": "Encouragement",
+     "summary": "Jonathan goes to David in the woods and strengthens his confidence in God."
+    }
+   ]
+  }
+ },
+ "24": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-7"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "refs": "4, 6, 10"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Conscience-stricken even for that, David follows Saul out, bows before him, shows the piece of robe as proof he meant no harm, and leaves judgment to the LORD.",
+    "Saul weeps, admits David is more righteous than he is, acknowledges David will be king, and asks David to swear not to wipe out his family."
+   ],
+   "keyTakeaways": [
+    "A tender conscience is a gift; David felt guilty even about a small act of disrespect toward the king God had anointed.",
+    "Entrusting justice to God frees us from having to settle every score ourselves, even when we have been badly wronged.",
+    "Kindness shown to an enemy can expose the truth and soften hearts, at least for a moment, as it did when Saul wept."
+   ],
+   "themes": [
+    {
+     "title": "Restraint",
+     "summary": "David tells his men the LORD forbids him from raising a hand against his master, since Saul is the LORD's anointed."
+    },
+    {
+     "title": "Divine Justice",
+     "summary": "David asks the LORD to judge between him and Saul and to avenge him, but insists his own hand will not touch the king."
+    },
+    {
+     "title": "Repentance",
+     "summary": "Saul weeps and tells David he is more righteous, since David repaid him with good while Saul repaid evil."
+    }
+   ]
+  }
+ },
+ "25": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "33, 3, 32",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "After Samuel's death, David asks wealthy Nabal for provisions in return for protecting his shepherds, but Nabal insults him, and David sets out with four hundred men to kill Nabal's household.",
+    "Nabal's wise wife Abigail hurries to meet David with generous gifts and persuades him not to shed blood and avenge himself, and David thanks God for sending her.",
+    "When Abigail tells Nabal what happened, he is struck down and dies about ten days later; David praises God for vindicating him and marries Abigail."
+   ],
+   "keyTakeaways": [
+    "Even good people can be swept toward violence by wounded pride. David, who had spared Saul, nearly destroyed a whole household over an insult.",
+    "Wise, timely words can turn someone away from a terrible decision; Abigail's humility and insight changed David's course.",
+    "Being open to correction is a sign of strength. David accepted Abigail's counsel and blessed God for stopping him.",
+    "Arrogance and ingratitude lead to ruin; Nabal's harsh refusal to repay kindness revealed the foolishness his name suggested.",
+    "Leaving vengeance to God spares us from regret; Abigail reminded David that one day he would be glad he had not shed blood needlessly."
+   ],
+   "themes": [
+    {
+     "title": "Foolishness",
+     "summary": "Abigail tells David not to pay attention to Nabal, because his name means fool and foolishness is exactly what he shows."
+    },
+    {
+     "title": "Vengeance",
+     "summary": "Hearing of Nabal's death, David praises the LORD for defending him and keeping him from doing evil himself."
+    }
+   ]
+  }
+ },
+ "26": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "9, 11, 23",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Betrayed again by the Ziphites, David sneaks into Saul's camp at night with Abishai and finds Saul asleep, but forbids Abishai to kill the LORD's anointed.",
+    "Taking only Saul's spear and water jug while a deep sleep from the LORD covers the camp, David calls from a distant hill and rebukes Abner for failing to guard the king.",
+    "David pleads his innocence to Saul, who admits he has sinned and acted foolishly; David returns the spear, entrusts himself to God, and they part ways."
+   ],
+   "keyTakeaways": [
+    "Doing the right thing twice is not easier than once; David faced the same temptation again and again chose to trust God's timing.",
+    "Letting God deal with an enemy, whether through death, battle or time, is an act of faith rather than passivity.",
+    "Admitting foolishness is a start, but it does not replace real change; Saul's confession did not end the danger David faced.",
+    "Faithful people can ask God to honor their integrity and look to him, not people, for their ultimate rescue."
+   ],
+   "themes": [
+    {
+     "title": "Trust in God",
+     "summary": "David says the LORD himself will strike Saul, or he will die naturally, or he will fall in battle."
+    },
+    {
+     "title": "Confession",
+     "summary": "Saul admits he has sinned, promises not to harm David again, and confesses he has played the fool and gone badly wrong."
+    }
+   ]
+  }
+ },
+ "27": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 4",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Convinced Saul will eventually kill him, David takes his six hundred men and their families to live among the Philistines under Achish, king of Gath, and Saul stops pursuing him.",
+    "Achish gives David the town of Ziklag, where he lives for a year and four months among the Philistines.",
+    "David raids peoples like the Amalekites, leaving no survivors, while telling Achish he has attacked Judah, so that Achish trusts him completely."
+   ],
+   "keyTakeaways": [
+    "Exhaustion and fear can shape our conclusions; David reasoned with himself and decided his only hope lay outside God's land, without any record of seeking God first.",
+    "Living a double life requires constant deception, and the chapter shows how far David went to keep his story hidden.",
+    "Scripture tells hard truths about its heroes; David's ruthless raids and lies are recorded honestly rather than polished."
+   ],
+   "themes": [
+    {
+     "title": "Survival",
+     "summary": null
+    },
+    {
+     "title": "Deception",
+     "summary": "When Achish asks where David has raided, David claims he attacked the southern regions of Judah and its allied clans."
+    }
+   ]
+  }
+ },
+ "28": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "7, 3, 8-9",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "18, 17, 19",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "As the Philistines gather for war, Achish expects David to fight with him, while Saul, terrified and receiving no answer from God, seeks out a medium at Endor.",
+    "In disguise, Saul asks the medium to bring up Samuel; Samuel appears and declares that because of Saul's disobedience the kingdom goes to David and Saul and his sons will die tomorrow.",
+    "Saul collapses in fear and exhaustion, and the woman and his servants persuade him to eat a meal before he goes out into the night."
+   ],
+   "keyTakeaways": [
+    "Turning to forbidden sources in desperation shows how far someone can drift; Saul broke his own ban on mediums when God felt silent.",
+    "God's silence can be a consequence of a long pattern of ignoring him, not a sudden abandonment, as Samuel's words tie Saul's situation to past disobedience.",
+    "No clever method can change what God has already declared; going to the medium only confirmed the judgment Saul feared.",
+    "Fear without faith can drain a person completely; Saul fell to the ground with no strength left after hearing Samuel's words.",
+    "Even in a dark scene, simple compassion appears, as the woman cared for Saul's physical needs and urged him to eat."
+   ],
+   "themes": [
+    {
+     "title": "Divine Silence",
+     "summary": "When Saul inquires of the LORD, God gives no answer through dreams, Urim, or prophets."
+    }
+   ]
+  }
+ },
+ "29": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "4, 3, 5",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "As the Philistine armies march to battle against Israel, David and his men march at the rear with Achish.",
+    "The Philistine commanders object, fearing David will turn on them during battle to win back Saul's favor, and they remember the song about his ten thousands.",
+    "Achish praises David's loyalty but sends him back, and David protests yet leaves early the next morning while the Philistines go on to Jezreel."
+   ],
+   "keyTakeaways": [
+    "God can use the suspicion of others to spare someone from an impossible situation; David was kept from fighting against his own people.",
+    "A reputation follows us, for better or worse, and can shape how others treat us long after the events that formed it.",
+    "Living with divided loyalties creates tension that cannot last; David's protest shows how tangled his position had become."
+   ],
+   "themes": [
+    {
+     "title": "Providence",
+     "summary": null
+    },
+    {
+     "title": "Divided Loyalty",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "30": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "6, 8",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "24, 23, 26",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "David and his men return to find Ziklag burned and their families captured by Amalekites; the grieving men talk of stoning David, but he finds strength in the LORD.",
+    "After asking God and being told to pursue, David is guided by an abandoned, starving Egyptian slave to the raiders, defeats them, and recovers every person and possession.",
+    "David insists that the exhausted men who stayed behind share equally in the plunder, making it a lasting rule, and sends gifts to the elders of Judah."
+   ],
+   "keyTakeaways": [
+    "When everything collapses and even friends turn against us, it is possible to find strength by turning to God rather than to despair.",
+    "Grief is not a lack of faith; David and his men wept until they could not weep anymore before they rose to act.",
+    "Kindness to someone overlooked can open unexpected doors, as caring for a sick, abandoned servant led David straight to the rescue.",
+    "Recognizing that every victory is God's gift leads to generosity, not entitlement, toward those who could not do as much.",
+    "Those who serve behind the scenes matter as much as those on the front lines; David treated guarding the supplies as equal to fighting."
+   ],
+   "themes": [
+    {
+     "title": "Restoration",
+     "summary": "David recovers everything the Amalekites had taken, both small and great, including sons, daughters and goods, with nothing missing."
+    }
+   ]
+  }
+ },
+ "31": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "6, 2-5",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "12, 11, 13",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The Philistines overpower Israel at Mount Gilboa, killing Jonathan and two other sons of Saul, and Saul is badly wounded by archers.",
+    "When his armor-bearer refuses to kill him, Saul falls on his own sword, and his armor-bearer follows him in death; Israelites in nearby towns flee and the Philistines occupy them.",
+    "The Philistines behead Saul and display his body on the wall of Beth-shan, but the brave men of Jabesh-gilead recover the bodies, bury them, and fast seven days."
+   ],
+   "keyTakeaways": [
+    "Saul's story ends in tragedy, a sober reminder that a life that began with great promise can unravel through repeated disobedience.",
+    "The consequences of a leader's choices often fall on others too; Saul's sons, including faithful Jonathan, died beside him.",
+    "Kindness remembered can inspire courage; the people of Jabesh, whom Saul once rescued, risked their lives to honor him in death.",
+    "Mourning honestly, even for flawed people, is a fitting response to loss, as the men of Jabesh showed by burying and fasting."
+   ],
+   "themes": [
+    {
+     "title": "Defeat",
+     "summary": "Seeing Israel's army flee and Saul and his sons dead, Israelites abandon their cities and the Philistines move in."
+    }
+   ]
+  }
+ }
+}
