@@ -2,6 +2,22 @@
  "1": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The Son is named heir of all things, the one through whom God made the worlds, the radiance of God's glory and the true stamp of his person, who cleansed sins himself and then sat down at God's right hand.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the radiance of gods glory and the"
+     ],
+     "OriginalGuide": [
+      "at gods right hand"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.27,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 3,
     "text": "Angels are pictured as servants sent to help those who will inherit salvation, a reminder that heaven's attention is turned toward the good of God's people.",
@@ -187,14 +203,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The writer urges readers to move beyond foundational teachings like repentance, faith, washings, laying on of hands, resurrection, and judgment toward maturity.",
+    "text": "The writer urges readers to go on toward maturity rather than laying again the first basics: repentance, faith toward God, teaching about baptisms, laying on of hands, resurrection, and eternal judgment.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "the writer urges readers to"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    }
   ],
@@ -404,19 +420,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Surrounded by witnesses of faith, believers are urged to throw off what hinders them and run with endurance, keeping their eyes on Jesus, who endured the cross.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "of faith believers are"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "Believers have come not to the terrifying Mount Sinai but to the heavenly Jerusalem and Jesus, so they must not refuse God's voice but worship him with reverence in an unshakable kingdom.",
     "risk": "needs_review",
@@ -486,20 +489,15 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Freedom from the love of money goes hand in hand with being satisfied with what one has, because the Lord's pledge never to desert his people lets them call him helper and fear no human.",
+    "text": "Readers are told to live without greed and be satisfied with what they have, because the Lord has promised never to leave them, so they can call him their helper and not fear people.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "from the love of money"
-     ],
-     "EverydayScripture": [
-      "the love of money"
-     ],
      "OriginalGuide": [
-      "freedom from the love of money"
+      "has promised never to leave",
+      "readers are told to"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],

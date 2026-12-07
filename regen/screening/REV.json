@@ -1,6 +1,20 @@
 {
  "1": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "On the island of Patmos, where he was because of God's word and his witness to Jesus, John sees the risen Christ in dazzling glory among seven golden candlesticks, who comforts him and tells him to write.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "on the island of patmos"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.28,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Faithful Witness"
   ],
@@ -236,19 +250,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The first four trumpets bring disasters striking a third of the land, sea, fresh water, and sky, and an eagle-like messenger warns of three woes still to come.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "land sea fresh water and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 1,
     "text": "The prayers of believers rise before God and are connected to what happens next on earth, a reminder that prayer is not wasted words.",
@@ -317,19 +318,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The angel raises his hand and swears by the eternal Creator that there will be no more delay, and that at the seventh trumpet God's hidden purpose, announced to the prophets, will be completed.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "the angel raises his"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    },
    {
@@ -418,8 +406,8 @@
       "three and a half days"
      ],
      "OriginalGuide": [
-      "the breath of life from god",
-      "three and a half days the"
+      "three and a half days the",
+      "the breath of life from god"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
@@ -449,6 +437,19 @@
      ]
     },
     "maxSeqSimToOriginal": 0.32,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "In the vision, the one who accused the believers day and night is thrown down, and they overcome him by the Lamb's blood and their testimony, so the accuser does not have the last word.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "him by the lambs blood and their testimony"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
@@ -623,6 +624,22 @@
     "kjvQuote": []
    },
    {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "The song links God's judgments being made plain with worship: because he alone is holy and his acts are shown openly, it asks who would not fear him and says all nations will come before him.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "alone is holy and"
+     ],
+     "OriginalGuide": [
+      "because he alone is holy and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "Those who overcame the beast, its image and its number stand on a sea of glass with God's harps, singing the song of Moses and of the Lamb.",
@@ -671,14 +688,23 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "An angel shows John a vision of a lavishly dressed woman called Babylon the Great riding a blasphemous scarlet beast, a symbol of corrupt power that has seduced the world and killed God's people.",
+    "text": "An angel shows John the judgment of the great harlot: a richly dressed woman named Babylon the Great, sitting on a scarlet beast full of names of blasphemy, drunk with the blood of the saints.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "drunk with the blood of the saints",
+      "sitting on a scarlet beast"
+     ],
+     "EverydayScripture": [
+      "sitting on a scarlet beast",
+      "angel shows john the"
+     ],
      "OriginalGuide": [
-      "an angel shows john a"
+      "drunk with the blood of",
+      "an angel shows john"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    },
    {
@@ -709,14 +735,22 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "God's people are called to separate themselves from a corrupt system's sins, showing that faithfulness may require refusing to share in a culture's wrongdoing.",
-    "risk": "needs_review",
+    "text": "A voice from heaven calls God's people to come out of Babylon so they will not share in her sins or her plagues, showing that God cares that his people stay apart from evil.",
+    "risk": "elevated",
     "matches": {
+     "NIV": [
+      "will not share in her sins"
+     ],
      "OriginalGuide": [
-      "gods people are called to"
+      "babylon so they will not share in her sins or her plagues",
+      "of babylon so they will not share in her sins or her",
+      "people to come out of babylon so they will not share in",
+      "to come out of babylon so they will not share in her",
+      "come out of babylon so they will not share in her sins",
+      "out of babylon so they will not share in her sins or"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.67,
     "kjvQuote": []
    },
    {
@@ -729,8 +763,8 @@
       "piled up to heaven"
      ],
      "OriginalGuide": [
-      "people to come out of",
-      "her sins or her plagues"
+      "her sins or her plagues",
+      "people to come out of"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -796,8 +830,8 @@
       "into the fiery lake"
      ],
      "OriginalGuide": [
-      "the rider called faithful and true",
-      "and the beast and false prophet"
+      "and the beast and false prophet",
+      "the rider called faithful and true"
      ]
     },
     "maxSeqSimToOriginal": 0.52,
@@ -875,6 +909,34 @@
      "OriginalGuide": [
       "face the second death",
       "freely to the thirsty"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "The vision ends with a new heaven and a new earth and with God himself coming to live among his people, which shows his aim is to dwell with them.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "a new heaven and a new earth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": [
+     "a new heaven and a new earth"
+    ]
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "The city's gates bear the names of Israel's twelve tribes and its foundations the names of the Lamb's twelve apostles, so both are written into the very structure of God's holy city.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the names of israels twelve tribes and"
      ]
     },
     "maxSeqSimToOriginal": 0.47,

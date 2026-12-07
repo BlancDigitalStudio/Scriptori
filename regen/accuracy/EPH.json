@@ -12,34 +12,42 @@
   "contentHash": "dcd239d0ae6d"
  },
  "4": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "9ae7edf9af09",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Presents as settled that church leaders' task is to equip ordinary believers to do the ministry (modern 'equip the saints' wording). The KJV lists apostles, prophets, evangelists, pastors and teachers given 'for the perfecting of the saints, for the work of the ministry, for the edifying of the body'; how these purposes relate and what offices are meant is debated, and the text does not say leaders should not do ministry themselves."
+    "action": "rewrite",
+    "note": "removed settled claim about leaders' role and modern 'equip' wording",
+    "at": "2026-12-07T12:14:07.062484+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'appoints leaders to equip God's people' reads the gifts of v.11 as church offices and uses modern 'equip' wording; KJV says 'he gave some apostles, some prophets...' for perfecting the saints, work of the ministry and edifying the body. Church-office questions are debated and should not be settled."
+    "action": "rewrite",
+    "note": "kept KJV list of gifts; no settled office claim or modern wording",
+    "at": "2026-12-07T12:14:07.062484+00:00"
    }
-  ],
-  "contentHash": "503ab50218a6"
+  ]
  },
  "5": {
   "status": "ok",
   "contentHash": "2c95312bab1e"
  },
  "6": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "119722a6683a",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Claims Paul's words to masters 'were countercultural', an unsupported historical claim; the chapter only says masters should do the same things, forbear threatening, and remember their Master in heaven who has no respect of persons."
+    "action": "rewrite",
+    "note": "removed unsupported historical claim",
+    "at": "2026-12-07T12:14:07.062484+00:00"
    }
-  ],
-  "contentHash": "439cf9f138eb"
+  ]
  }
 }

@@ -6821,6 +6821,17 @@
      "freedom from the love of money"
     ]
    }
+  },
+  "themes.summary:0:d3b5abe50f": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "has promised never to leave",
+     "readers are told to"
+    ]
+   }
   }
  },
  "REV.3": {
@@ -7016,6 +7027,25 @@
      "an angel shows john a"
     ]
    }
+  },
+  "mainIdeas:0:fcf56d4aa4": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "drunk with the blood of the saints",
+     "sitting on a scarlet beast"
+    ],
+    "EverydayScripture": [
+     "sitting on a scarlet beast",
+     "angel shows john the"
+    ],
+    "OriginalGuide": [
+     "drunk with the blood of",
+     "an angel shows john"
+    ]
+   }
   }
  },
  "REV.18": {
@@ -7081,6 +7111,21 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "keyTakeaways:0:65667c4e19": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "keyTakeaways:3:ee65096562": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "the names of israels twelve tribes and"
+    ]
+   }
   }
  },
  "REV.22": {

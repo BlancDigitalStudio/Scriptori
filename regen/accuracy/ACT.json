@@ -64,15 +64,18 @@
   ]
  },
  "6": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "3ce086a97db8",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Says Stephen was 'full of grace and power'; KJV v8 says 'full of faith and power' ('grace and power' is modern-translation wording)."
+    "action": "rewrite",
+    "note": "v8 'full of faith and power'",
+    "at": "2026-12-07T12:13:54.239608+00:00"
    }
-  ],
-  "contentHash": "e22e8e345d73"
+  ]
  },
  "7": {
   "status": "ok",
@@ -87,26 +90,32 @@
   "contentHash": "b85c8b2d1dc2"
  },
  "10": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "45a0d7a7dd50",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "'does not play favorites' (and 'shows no favoritism', 'reveres God' in themes[0]) is modern-translation wording (NIV); KJV v34-35 has 'no respecter of persons' and 'feareth him'."
+    "action": "rewrite",
+    "note": "v34-35 'no respecter of persons', 'feareth him'",
+    "at": "2026-12-07T12:13:54.239608+00:00"
    }
-  ],
-  "contentHash": "e57cc785fd79"
+  ]
  },
  "11": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "7f8cb2b3e7f6",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Calls the Antioch church 'mostly Gentile'. The text says the scattered believers first preached to Jews only (v19), then some spoke to the Grecians (v20), and many believed; it gives no composition of the church."
+    "action": "rewrite",
+    "note": "removed unsupported 'mostly Gentile'; v19-20 Jews and Grecians",
+    "at": "2026-12-07T12:13:54.239608+00:00"
    }
-  ],
-  "contentHash": "79afb94e2bf0"
+  ]
  },
  "12": {
   "status": "ok",
@@ -131,5 +140,89 @@
  "17": {
   "status": "ok",
   "contentHash": "26d2adea2aaf"
+ },
+ "18": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Misstates v27-28: it was the brethren (at Ephesus) who wrote exhorting the disciples in Achaia to receive Apollos, not 'the Corinthian believers' writing ahead. Also conflates the two results: in Achaia Apollos 'helped them much which had believed through grace' (v27), while his public Scripture demonstration was against the Jews (v28)."
+   }
+  ],
+  "contentHash": "84571f12c189"
+ },
+ "19": {
+  "status": "ok",
+  "contentHash": "2f0151e3307d"
+ },
+ "20": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "'savage wolves' is modern-translation wording (NIV); KJV v29 has 'grievous wolves'."
+   }
+  ],
+  "contentHash": "d609d2540324"
+ },
+ "21": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Presents Paul's taking part in the purification rite (v23-26) as a model ('Flexibility on nonessentials can serve unity'). The text only describes the act, never endorses it as a model, and the plan ends in the temple riot; it also decides which matters are 'nonessential'."
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "Says Philip's prophesying daughters joined 'a chorus of forewarnings'. v9 says only that they prophesied; nothing says they warned Paul. The Tyre disciples (v4) and Agabus (v11) are the warners."
+   }
+  ],
+  "contentHash": "830f1d43cd3b"
+ },
+ "22": {
+  "status": "ok",
+  "contentHash": "991ad3647d3c"
+ },
+ "23": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Says Paul 'quickly admitted his harsh words' and (mainIdeas[0]) 'apologizes'. In v5 Paul says he did not know Ananias was the high priest and quotes the law against speaking evil of a ruler; he does not retract or admit his rebuke (v3)."
+   }
+  ],
+  "contentHash": "d06bf763cf48"
+ },
+ "24": {
+  "status": "ok",
+  "contentHash": "5c689b3cb0bd"
+ },
+ "25": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Says 'Leaders repeatedly tried to please the crowd'. The text has one official, Festus, 'willing to do the Jews a pleasure' (v9) and later saying the Jewish multitude cried that Paul should not live (v24). It does not show leaders repeatedly courting a crowd."
+   }
+  ],
+  "contentHash": "9bf0623106ba"
+ },
+ "26": {
+  "status": "ok",
+  "contentHash": "7842cb56e033"
+ },
+ "27": {
+  "status": "ok",
+  "contentHash": "f00d6fbb969e"
+ },
+ "28": {
+  "status": "ok",
+  "contentHash": "79778e4f7125"
  }
 }

@@ -318,15 +318,18 @@
   "contentHash": "35d48586fccc"
  },
  "40": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "adc999742f09",
+  "resolutions": [
    {
     "field": "themes",
     "index": 2,
-    "problem": "Says eight stone tables stood inside the north gate. KJV 40:39-42 has eight tables in total (two and two in the porch, two and two outside, v41), and only four of them are of hewn stone (v42)."
+    "action": "rewrite",
+    "note": "v41 eight tables in all; v42 four of hewn stone",
+    "at": "2026-12-07T12:14:01.937558+00:00"
    }
-  ],
-  "contentHash": "42f089bed13f"
+  ]
  },
  "41": {
   "status": "ok",
@@ -345,20 +348,25 @@
   "contentHash": "a36adf76ad8c"
  },
  "45": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "182a6a0df721",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Makes the prince the one who purifies the sanctuary each new year. In KJV 45:18-20 the cleansing with a bullock's blood is done by Ezekiel and the priest (v19, 'the priest shall take of the blood'), not the prince. The prince's duties (v17, 22-25) are supplying offerings for the feasts, new moons and sabbaths."
+    "action": "rewrite",
+    "note": "vv18-20 cleansing done by Ezekiel and the priest, not the prince; prince supplies offerings (v17, 22-25)",
+    "at": "2026-12-07T12:14:01.937558+00:00"
    },
    {
     "field": "themes",
     "index": 2,
-    "problem": "Says the blood was applied 'in the first and seventh months'. KJV 45:18-20 has the cleansing on the first day of the first month and again on 'the seventh day of the month' (the same month), not in the seventh month. The seventh month (v25) is only the feast of seven days, with no blood-on-doorposts ritual."
+    "action": "rewrite",
+    "note": "vv18-20: first and seventh day of the first month",
+    "at": "2026-12-07T12:14:01.937558+00:00"
    }
-  ],
-  "contentHash": "c410f4aa482d"
+  ]
  },
  "46": {
   "status": "ok",

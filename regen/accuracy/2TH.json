@@ -4,15 +4,18 @@
   "contentHash": "e4f648331157"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "2cbd35bc78f4",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'a great rebellion and a self-exalting lawless figure' uses modern-translation wording ('rebellion', 'lawless') not in the KJV, which has 'a falling away first, and that man of sin be revealed, the son of perdition'. Reading 'falling away' as rebellion and the identity/timing of this figure are debated end-times questions; keep the KJV terms."
+    "action": "rewrite",
+    "note": "kept KJV terms; no end-times identification",
+    "at": "2026-12-07T12:14:07.178545+00:00"
    }
-  ],
-  "contentHash": "14fd333144ba"
+  ]
  },
  "3": {
   "status": "ok",

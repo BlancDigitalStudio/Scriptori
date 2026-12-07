@@ -1,19 +1,24 @@
 {
  "1": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "379920d2bf4c",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Cites v3 but discusses vv.5-6 (love then washing); v3 is the blessing on readers. It also duplicates keyTakeaways[2], and 'rescue grows out of affection not duty' is not stated."
+    "action": "rewrite",
+    "note": "now matches v3 and no longer duplicates the next takeaway",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'lampstands' is modern wording (KJV 'candlesticks'); 'Exiled' is not stated, KJV says only that John was on Patmos 'for the word of God'."
+    "action": "rewrite",
+    "note": "KJV 'candlesticks'; removed unstated 'exiled'",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    }
-  ],
-  "contentHash": "02383648990b"
+  ]
  },
  "2": {
   "status": "ok",
@@ -40,60 +45,75 @@
   "contentHash": "bbfc2e2089f8"
  },
  "8": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "6052c7bd14fe",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'eagle-like messenger' is borrowed from modern translations (ESV/NIV 'eagle'); KJV says 'an angel flying through the midst of heaven'."
+    "action": "rewrite",
+    "note": "follows KJV 'angel flying through the midst of heaven'",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Claims the one-third limit means 'room for people to turn back'; ch. 8 says nothing of repentance or purpose of the limit."
+    "action": "rewrite",
+    "note": "removed unsupported purpose (repentance) of the limit",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Says the judgments reflect 'human rebellion and its consequences'; ch. 8 gives no cause for the trumpet judgments, so this is unsupported."
+    "action": "rewrite",
+    "note": "removed unsupported cause; describes what the vision shows",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    }
-  ],
-  "contentHash": "e74bedc98503"
+  ]
  },
  "9": {
   "status": "ok",
   "contentHash": "5a35cb4fe216"
  },
  "10": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "045f4d004efe",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'no more delay' is modern-translation wording (NIV/ESV); KJV 10:6 says 'that there should be time no longer'. Same in themes[1] ('the waiting is over'), which also states a settled timing reading."
+    "action": "rewrite",
+    "note": "explanatory wording of 'time no longer' without a settled timing reading; themes[1] adjusted likewise",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    }
-  ],
-  "contentHash": "6b8b005d57dc"
+  ]
  },
  "11": {
   "status": "ok",
   "contentHash": "7d17333d7cda"
  },
  "12": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a8cace50bd3e",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'her other children' is modern wording (ESV 'rest of her offspring'); KJV says 'the remnant of her seed', and the chapter does not identify them."
+    "action": "rewrite",
+    "note": "follows KJV 'remnant of her seed' without identifying them",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Leaps from the vision of the accuser cast down (12:10) to a promise that believers need not live under condemnation; the chapter does not say this."
+    "action": "rewrite",
+    "note": "stays within vv10-11; removed added promise",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    }
-  ],
-  "contentHash": "d63a0ba24456"
+  ]
  },
  "13": {
   "status": "ok",
@@ -104,72 +124,89 @@
   "contentHash": "bf957d56eb02"
  },
  "15": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "00470b4b6805",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Reads v4 as 'a larger movement toward universal praise'; the verse says all nations shall come and worship, but ch. 15 does not say how, and the phrase leans on a disputed (universalist) reading of nations and judgment."
+    "action": "rewrite",
+    "note": "removed 'universal praise' reading; stays with v4",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    }
-  ],
-  "contentHash": "556045041675"
+  ]
  },
  "16": {
   "status": "ok",
   "contentHash": "ec4959130fa1"
  },
  "17": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "c9491fa617e9",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "States as fact that the beast is 'a symbol of corrupt power'; the text only says the woman is the great city (v18) and gives no such explanation of the beast here, and Babylon/beast identifications are disputed."
+    "action": "rewrite",
+    "note": "removed interpretive identification of the beast",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    }
-  ],
-  "contentHash": "97fd25cc8008"
+  ]
  },
  "18": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a979eda5d6ab",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Treats Babylon as 'a corrupt system' and 'a culture' as settled; ch. 18 describes a great city in a vision and does not say what it stands for."
+    "action": "rewrite",
+    "note": "keeps Babylon as the city of the vision without identifying it",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    }
-  ],
-  "contentHash": "06251cde26f3"
+  ]
  },
  "19": {
   "status": "ok",
   "contentHash": "a26a1b510334"
  },
  "20": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "7bb84d40d733",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'Hades' is modern-translation wording; KJV 20:13-14 has 'death and hell'."
+    "action": "rewrite",
+    "note": "KJV 'death and hell'",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    }
-  ],
-  "contentHash": "d7cb4d269548"
+  ]
  },
  "21": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "763aefbfa364",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "States as fact that the tribes' and apostles' names picture 'one people of God from both old and new covenants'; the chapter only lists the names on gates and foundations and gives no such explanation (disputed interpretation)."
+    "action": "rewrite",
+    "note": "removed disputed interpretation; describes the vision",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "'The Bible's story does not end with souls escaping the world' is an added claim not made in ch. 21 and contrasts against an unnamed view."
+    "action": "rewrite",
+    "note": "removed contrast with an unnamed view",
+    "at": "2026-12-07T12:14:03.089883+00:00"
    }
-  ],
-  "contentHash": "b1eff8178f45"
+  ]
  },
  "22": {
   "status": "ok",

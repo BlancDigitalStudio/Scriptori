@@ -12,14 +12,17 @@
   "contentHash": "4d7627b45531"
  },
  "4": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f5b3874a5bfd",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Says Mark was 'once a source of tension' and now restored, and frames Onesimus as restored; none of that is in Colossians 4. The chapter only says Marcus is Barnabas' sister's son, that they had received commandments about him and should receive him if he comes, and that Onesimus is 'a faithful and beloved brother, who is one of you'. The backstory is imported from outside the chapter."
+    "action": "rewrite",
+    "note": "removed backstory not in the chapter",
+    "at": "2026-12-07T12:14:07.123349+00:00"
    }
-  ],
-  "contentHash": "e839b3c59df9"
+  ]
  }
 }
