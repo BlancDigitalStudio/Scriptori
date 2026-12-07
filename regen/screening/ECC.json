@@ -1,0 +1,521 @@
+{
+ "1": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Our eyes and ears never get enough, suggesting that the restless hunger many people feel cannot be filled simply by seeing or hearing more.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "our eyes and ears"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 7 notes that all rivers flow into the sea, yet the sea never fills, and the water keeps returning.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "flow into the sea yet the sea"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.11,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Transience"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Brought to hate his toil because he must leave it to someone who may be a fool, he concludes that simple enjoyment of food, drink and work comes from God's hand.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "simple enjoyment of food drink and work comes from gods hand"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Wisdom is genuinely better than foolishness, even though it cannot rescue anyone from death.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "it cannot rescue anyone from death"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.65,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Reflecting on human labor, he says God has made everything beautiful in its time and placed a sense of eternity in people's hearts, though they cannot grasp his whole work.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "has made everything beautiful in its time"
+     ],
+     "OriginalGuide": [
+      "god has made everything beautiful in its time and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.41,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Injustice is real and visible, but the Preacher holds onto the conviction that God will one day judge both the righteous and the wicked.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "both the righteous and the wicked"
+     ],
+     "EverydayScripture": [
+      "both the righteous and the wicked"
+     ],
+     "OriginalGuide": [
+      "judge both the righteous and the wicked"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.6,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 17 records the Preacher's conviction that God will judge the righteous and the wicked, since every work has its time.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the righteous and the wicked"
+     ],
+     "EverydayScripture": [
+      "the righteous and the wicked"
+     ],
+     "OriginalGuide": [
+      "the righteous and the wicked"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Seasons"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "4": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "He observes that much hard work is driven by rivalry with neighbors, and describes a lonely man who works endlessly with no family and never asks who his labor is for.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "much hard work is driven by"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 1 describes the tears of the oppressed, who have no comforter while power sits with those crushing them.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the tears of the oppressed"
+     ],
+     "OriginalGuide": [
+      "the tears of the oppressed who have no comforter"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Oppression",
+   "Companionship"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "5": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Promises made to God should be kept; it is better not to make a vow at all than to make one and break it.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "to make a vow"
+     ],
+     "OriginalGuide": [
+      "to god should be kept"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.65,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Everyone leaves this world as empty-handed as they came, which puts the pursuit of wealth in its proper perspective.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "everyone leaves this world as empty handed as they"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.56,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Being able to enjoy what we have, including our work, is a gift from God that keeps life from being consumed by anxious reflection.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "a gift from god that"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 2 warns against rash words before God, since he is in heaven and we are on earth, so words should be few.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "before god since he is in heaven and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.64,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 19 calls wealth, along with the power to enjoy it and rejoice in one's work, a gift of God.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "wealth along with the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.52,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Reverence"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "6": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "He closes by noting that human appetite is never filled, that people cannot argue with one mightier than they, and that no one knows what is truly good or what comes after.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "no one knows what is truly good"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 12 asks who knows what is good for people during their brief, shadow-like life, or what will follow them.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "who knows what is good for"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Human Limits"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "7": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Longing for the 'good old days' can be an unwise way of dodging the present, which is where we are actually called to live.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "longing for the good old days"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 2 says the house of mourning is better than the house of feasting, because death is everyone's end and the living should take it to heart.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "and the living should take it to heart"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 29 notes that God made people upright, but they have gone searching for many devices of their own.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "god made people upright but they have"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "8": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "No one, however wise, can figure out all of God's work, so humility and gratitude are fitting responses to the mystery of life.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "no one however wise can"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Delayed Justice",
+   "Mystery"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "9": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "The Preacher reflects that the righteous and the wise are in God's hand, yet the same fate of death comes to everyone, good and bad alike.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "that the righteous and the wise"
+     ],
+     "OriginalGuide": [
+      "the righteous and the wise are in gods"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 4 says anyone joined to the living still has hope, since a living dog is better than a dead lion.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": [
+     "a living dog is better than a dead lion"
+    ]
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "10": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "The Preacher opens by showing how a small bit of foolishness can spoil a wise person's reputation, just as dead flies make perfume stink.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "just as dead flies make perfume stink",
+      "a small bit of foolishness can",
+      "foolishness can spoil a"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "11": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Young people are encouraged to enjoy life fully, yet to live knowing they are accountable to God for how they use their freedom.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "to enjoy life fully"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "12": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Using pictures of a snapped silver cord and a broken golden bowl, he describes death, when the body returns to dust and the spirit returns to God who gave it.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "and the spirit returns to god who gave it"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "An epilogue describes the Preacher as a careful teacher of true words and concludes that the whole duty of people is to fear God and keep his commandments, since he will judge everything.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "fear god and keep his commandments"
+     ],
+     "OriginalGuide": [
+      "is to fear god and keep his"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 13 sums up the matter: fear God and keep his commandments, because this is everyone's whole duty.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the matter fear god and keep his commandments"
+     ],
+     "OriginalGuide": [
+      "fear god and keep his"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.54,
+    "kjvQuote": [
+     "matter fear god and keep his commandments"
+    ]
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Aging"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

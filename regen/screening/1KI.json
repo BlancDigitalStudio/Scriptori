@@ -79,7 +79,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Solomon spends thirteen years on his own palace complex, including the cedar-pillared House of the Forest of Lebanon, a hall of judgment, and a residence for Pharaoh's daughter, all of costly cut stone.",
+    "text": "Solomon spends thirteen years on his own palace complex, including the cedar-pillared House of the Forest of Lebanon, a throne hall for judging, and a residence for Pharaoh's daughter, all of fine cut stone.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -89,7 +89,7 @@
       "thirteen years on his own palace"
      ]
     },
-    "maxSeqSimToOriginal": 0.24,
+    "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
    },
    {
@@ -161,23 +161,6 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Under Solomon, silver became as common in Jerusalem as ordinary stones and cedar as plentiful as the sycamore trees of the lowlands.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "stones and cedar as plentiful as",
-      "as common in jerusalem as"
-     ],
-     "OriginalGuide": [
-      "and cedar as plentiful as"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -248,21 +231,7 @@
   ]
  },
  "14": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Judah set up high places, sacred pillars and Asherah poles on every high hill and beneath every leafy tree, outdoing even their ancestors in sin.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "and asherah poles on every high hill and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.14,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -320,19 +289,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "God fed Elijah through ravens and then through a poor foreign widow, and when the brook ran dry, the next provision was already arranged. God's care can come through the most unexpected channels.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "through ravens and then through a poor"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    },
    {
@@ -462,22 +418,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The LORD points out to Elijah that Ahab has humbled himself in sackcloth and fasting, so the disaster on his house will wait until his son's reign.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "ahab has humbled himself"
-     ],
-     "OriginalGuide": [
-      "that ahab has humbled himself"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],

@@ -255,3 +255,24 @@
 - PSA 86:2 "holy" = devoted. PSA 87: Rahab = Egypt; "born in Zion" debated. PSA 88 unresolved ending kept.
 - PSA 89: Davidic covenant; Luke 1:32-33, Acts 13:22. PSA 91: misused in Matt 4:6; not a no-harm guarantee.
 - PSA 94: vengeance left to God; v11 in 1 Cor 3:20. PSA 95:7-11 in Heb 3-4. PSA 100:3 textual alternative.
+
+## Proverbs 14-31, Ecclesiastes, Song of Solomon
+- PRO 16:4 sovereignty wording modest. PRO 17:8 bribery described not approved (cf. v23). PRO 18:1 obscure.
+- PRO 19:18, 20:30, 22:15, 23:13-14, 29:15-17: rod/discipline read in ancient setting; harsh physical punishment not endorsed.
+- PRO 22:6 general pattern, not guarantee. PRO 25:22 coals of fire — readings vary. PRO 26:4-5 call for judgment; 26:10 hard.
+- PRO 29:18 "vision" = revelation, not goal-setting. PRO 30:4 Christ hint only as possibility.
+- PRO 31:6-7 not general advice; 31:10-31 ideal portrait, not checklist.
+- ECC: Preacher's identity debated; "vanity" = breath; despairing statements part of the search; death passages not used for afterlife doctrine; 5:6 angel/messenger; 7:16-17 debated; 7:26-28 not verdict on women; 8:2-5 practical; 10:19 observation; 11:1 readings vary; 12:2-6 interpretive.
+- SNG: speakers interpretive; allegory as one view; sensual imagery restrained; 3:1-4/5:2-8 possibly dreams; 5:7 beating described; 6:12-13, 8:8-12 obscure.
+
+## Fix-round notes (Jeremiah, Lamentations)
+- JER 23 theme[0] Messianic Hope: no Christ claim in summary; NT link in a kept takeaway.
+- JER 17 theme[1] / takeaway on deceptive heart: check for overlap.
+
+## Ezekiel 1-24
+- EZK 1, 10: visions described, not decoded. EZK 3 watchman = Ezekiel's accountability, not loss of salvation. EZK 4 no date calculations.
+- EZK 5:10, 9, 16, 22, 23: graphic siege/judgment/sexual allegory handled with restraint; female imagery = city.
+- EZK 8 Tammuz not elaborated. EZK 11 new-heart promise to exiles. EZK 12, 17, 19 kings/princes not named beyond text.
+- EZK 13:18-21 bands/veils uncertain. EZK 14:9 hard text; Daniel (v14) identity debated.
+- EZK 17 cedar shoot messianic reading not asserted. EZK 18 not used to settle eternal-security debates.
+- EZK 20:25-26 difficult. EZK 21:27 messianic reading unsettled; vv10, 13 obscure. EZK 24 nothing added about his wife.

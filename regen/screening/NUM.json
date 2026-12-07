@@ -153,19 +153,6 @@
  "5": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "When a husband suspects his wife of secret adultery and there is no witness, the law sets out a ritual before the priest, with an oath and water mixed with tabernacle dust, leaving the verdict to God.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "when a husband suspects his wife"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
     "text": "Wronging a neighbor is called unfaithfulness toward the LORD. How we treat people is never separate from how we stand with God.",
@@ -205,14 +192,10 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The Nazirite's uncut hair was a visible sign that, for the whole length of the vow, this person was set apart as holy to the LORD.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "the nazirites uncut hair was a visible sign that"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
+    "text": "A Nazirite's uncut hair worked as a visible sign, for the whole length of the vow, that this person belonged to the LORD in a special way.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -246,22 +229,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The long record of gifts closes with Moses going into the tent to talk with God and hearing the LORD answer him from above the ark, between the two cherubim.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "between the two cherubim"
-     ],
-     "EverydayScripture": [
-      "him from above the ark"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 2,
     "text": "Some holy work could not be made easier by wagons. The Kohathites still carried the sacred objects themselves, reflecting the care required in handling what belongs to God.",
@@ -287,14 +254,16 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Aaron is told how to set the seven lamps so their light falls in front of the lampstand, a piece hammered from gold according to the design God had shown Moses.",
+    "text": "Aaron is told how to set up the seven lamps so their light falls toward the front of the lampstand, which had been hammered out of gold following the design God showed Moses.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "in front of the lampstand"
+      "toward the front of the",
+      "set up the seven lamps",
+      "front of the lampstand"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.25,
     "kjvQuote": []
    },
    {
@@ -323,7 +292,7 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Men made unclean by a dead body ask why they must miss the Passover, and God sets a second date one month later, while warning that anyone who skips it without cause will be cut off.",
+    "text": "Men made unclean by a dead body ask Moses why they must miss the Passover, and God sets a second date a month later for anyone unclean or traveling, while warning those who simply skip it.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
@@ -386,19 +355,6 @@
     },
     "maxSeqSimToOriginal": 0.2,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Longing for the fish, cucumbers, melons, leeks, onions and garlic of Egypt, the people turned the food of their slavery into a reason to scorn the manna God supplied.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "cucumbers melons leeks onions and garlic"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -416,17 +372,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "When the cloud lifts, Miriam is struck with a skin disease; Aaron pleads with Moses, Moses cries to God for her, and she is kept outside the camp seven days while the nation waits.",
+    "text": "When the cloud lifts, Miriam has a skin disease; Aaron pleads, Moses prays for her, and God has her stay outside the camp seven days while the whole people waits for her before moving on.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "outside the camp seven days"
+      "stay outside the camp seven days"
      ],
      "OriginalGuide": [
-      "miriam is struck with a skin disease"
+      "moses prays for her"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    },
    {
@@ -458,8 +414,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "descendants of anak there",
-      "the descendants of anak"
+      "the descendants of anak",
+      "descendants of anak there"
      ],
      "OriginalGuide": [
       "felt as small as grasshoppers",
@@ -619,7 +575,7 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "God has Aaron's staff kept in front of the ark as a lasting warning to rebels, and the people, now terrified, cry out that anyone approaching the tabernacle seems doomed.",
+    "text": "God has Aaron's budded staff kept in front of the ark as a lasting warning to rebels, and the frightened people cry out that anyone who approaches the tabernacle is doomed.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
@@ -629,7 +585,7 @@
       "the ark as a lasting"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
@@ -643,19 +599,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "God said the staff of the man he picked would sprout, a test meant to settle the dispute over Aaron and silence Israel's grumbling against their leaders.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "god said the staff of the man he"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    }
   ],
@@ -707,35 +650,32 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Touching a corpse, a human bone or a grave, or being in a tent where someone died, makes a person unclean for seven days, and cleansing comes by sprinkling with the ash water on the third and seventh days.",
+    "text": "Anyone who touches a corpse, a bone or a grave, or enters a tent where someone has died, stays unclean seven days and must be sprinkled with the ash water on the third and seventh days.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "a human bone or a grave or",
-      "on the third and seventh days"
+      "on the third and seventh days",
+      "bone or a grave or",
+      "anyone who touches a"
      ],
      "OriginalGuide": [
       "on the third and seventh days"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The red cow's ashes were stored in a clean place outside the camp so that, mixed with running water, they could restore anyone defiled by death.",
+    "text": "The heifer's ashes were stored in a clean place outside the camp as a ready supply, later mixed with running water to cleanse anyone defiled by death.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "clean place outside the camp",
-      "outside the camp so"
-     ],
-     "OriginalGuide": [
-      "outside the camp so"
+      "clean place outside the camp"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    },
    {
@@ -763,22 +703,7 @@
   ]
  },
  "20": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Because Moses and Aaron failed to trust God and to treat him as holy before the people, God rules that neither will lead Israel into the land, and the spot becomes known as Meribah, the place of quarreling.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "him as holy before the people",
-      "lead israel into the land"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -900,19 +825,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "God rewards Phinehas with a lasting covenant of peace and priesthood for his family, then orders Israel to treat the Midianites as enemies for luring them into sin at Peor.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "treat the midianites as enemies"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "The LORD rewarded Phinehas with his covenant of peace, a pledge that the priesthood would remain with him and his family line permanently.",
@@ -1018,23 +930,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "The first day of the seventh month is a sacred day marked by trumpet blasts, with no ordinary work and a set burnt offering and sin offering added to the regular monthly and daily ones.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the first day of the seventh month"
-     ],
-     "OriginalGuide": [
-      "the first day of the seventh month",
-      "marked by trumpet blasts"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "Starting on the fifteenth day, a seven-day feast calls for many bulls, decreasing from thirteen to seven, plus rams, lambs and goats, followed by a solemn assembly on the eighth day.",
     "risk": "needs_review",
@@ -1053,8 +948,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "on the tenth day of",
-      "day of the seventh month"
+      "day of the seventh month",
+      "on the tenth day of"
      ],
      "OriginalGuide": [
       "day of the seventh month"
@@ -1113,15 +1008,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Soldiers who had killed or touched the dead stayed outside the camp seven days, cleansing themselves, their captives and their belongings on the third and seventh days before coming back in.",
+    "text": "Even after a battle the LORD had ordered, soldiers who had killed or touched the dead stayed outside the camp seven days and cleansed themselves, their captives and their belongings.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "on the third and seventh days",
       "outside the camp seven days"
      ]
     },
-    "maxSeqSimToOriginal": 0.19,
+    "maxSeqSimToOriginal": 0.2,
     "kjvQuote": []
    }
   ],
@@ -1145,19 +1039,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Moses challenged Gad and Reuben for wanting to settle while their fellow Israelites went to war, and they agreed to march armed ahead of the others until every tribe had its land.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "while their fellow israelites went"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    },
    {
@@ -1212,8 +1093,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "eleazar the priest and joshua",
-      "one leader from each tribe"
+      "one leader from each tribe",
+      "eleazar the priest and joshua"
      ],
      "OriginalGuide": [
       "one leader from each tribe"
@@ -1275,32 +1156,6 @@
     },
     "maxSeqSimToOriginal": 0.21,
     "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "A death sentence could not rest on one person's word. Requiring more than one witness guarded against false accusation and showed how carefully a life was to be weighed.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "requiring more than one witness"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "No one could be executed for murder on a single witness's testimony, and the community had to decide each case between the killer and the avenger by set standards.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "could be executed for murder"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -1313,21 +1168,7 @@
   ]
  },
  "36": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Mahlah, Tirzah, Hoglah, Milcah and Noah followed the LORD's instruction by marrying cousins on their father's side, so their land stayed in Manasseh.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "cousins on their fathers side"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.15,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Obedience"
   ],

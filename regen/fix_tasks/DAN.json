@@ -1,0 +1,471 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "8-16"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "17-21"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "8, 12-13",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "17, 20",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Nebuchadnezzar of Babylon besieges Jerusalem, carries off temple vessels, and selects gifted young men from Judah's royal and noble families to be retrained for service in his palace."
+   ],
+   "keyTakeaways": [
+    "The defeat of Jerusalem is described as the Lord handing the king over, a reminder that even national disaster does not slip outside God's rule.",
+    "Daniel's faithfulness began as a quiet decision in his heart before it ever became a public stand, which suggests that convictions are usually settled long before they are tested.",
+    "Daniel's request was respectful and creative rather than defiant, offering the official a fair test; holding firm convictions does not require being harsh toward those in authority.",
+    "The wisdom and favor these young exiles enjoyed are credited to God, not just to their talent, showing that their success in a foreign court rested on his gift."
+   ],
+   "themes": [
+    {
+     "title": "God's Sovereignty",
+     "summary": "Jerusalem's king and some of the temple vessels fall into Nebuchadnezzar's hands because the Lord gives them over to him."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "28, 22, 47",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "44, 34-35",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "18, 17",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Troubled by a dream, Nebuchadnezzar demands that his wise men tell him both the dream and its meaning, and orders them all killed when they admit no human can do it.",
+    "Daniel and his friends pray for mercy, the secret is revealed to Daniel at night, and he praises God as the one who removes kings and reveals hidden things.",
+    "Daniel describes a great statue shattered by a stone that becomes a mountain, explains that God will set up an unending kingdom, and is honored and promoted by the king."
+   ],
+   "keyTakeaways": [
+    "When facing a death sentence, Daniel's first move was to gather his friends to pray together, showing that crisis is a time to seek God alongside others.",
+    "Daniel thanked God immediately after the answer came, before going to the king, letting gratitude come ahead of action.",
+    "Daniel refused to take credit for the revelation and pointed the king to the God in heaven, a model of humility when given an unusual gift.",
+    "Even the mightiest human empires in the dream are temporary and end up like chaff blown away, while the kingdom God establishes lasts forever.",
+    "Human expertise has real limits, as the wise men themselves admit; some things can be known only when God chooses to make them known."
+   ],
+   "themes": []
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "18, 16-17",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Nebuchadnezzar sets up a huge gold statue and orders all officials and peoples to bow to it when the music plays, on pain of being thrown into a blazing furnace.",
+    "Shadrach, Meshach and Abed-nego are reported for refusing, and they tell the furious king their God can rescue them, but they will not worship his image either way.",
+    "Thrown bound into an overheated furnace, the three walk free and unharmed with a fourth figure, and the king praises their God and promotes them."
+   ],
+   "keyTakeaways": [
+    "The three men trusted God's power without demanding a guaranteed outcome; their loyalty did not depend on being rescued.",
+    "Pressure to conform often comes wrapped in spectacle and crowd behavior, yet faithfulness may mean standing apart when everyone else bows.",
+    "God did not keep his servants out of the furnace but was present with them in it, showing that deliverance can come through trouble rather than around it.",
+    "The king's challenge about which god could rescue them is answered in front of the whole court, as the fire fails to even scorch their hair or clothes."
+   ],
+   "themes": [
+    {
+     "title": "God's Presence",
+     "summary": "The astonished king sees four men walking loose and unhurt in the middle of the fire, the fourth looking like a divine being."
+    },
+    {
+     "title": "Idolatry",
+     "summary": "A herald orders every people and language to fall down and worship Nebuchadnezzar's gold image as soon as the music sounds."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "30, 37",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "17, 25, 32",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Nebuchadnezzar opens with a public letter praising the Most High, then recounts a dream of a vast, sheltering tree that a holy messenger orders cut down, leaving only a bound stump.",
+    "Daniel, troubled, explains that the tree is the king himself, who will be driven out to live like an animal until he learns that heaven rules, and urges him to turn from sin and show mercy to the poor.",
+    "A year later, while boasting over Babylon, the king loses his sanity and lives in the fields; when he finally looks up to heaven, his mind and kingdom are restored and he praises God."
+   ],
+   "keyTakeaways": [
+    "Nebuchadnezzar's fall came at the moment he credited his own power for everything he had built, a sharp warning about how pride rewrites the story of our success.",
+    "Daniel spoke a hard truth to a powerful man, yet did it with visible concern for him, showing that honesty and compassion can go together.",
+    "Daniel tied the king's repentance to concrete justice, especially kindness toward the poor, suggesting that turning from sin shows up in how we treat the vulnerable.",
+    "The stump left in the ground signaled that judgment was meant to humble, not simply destroy, and God restored the king once he acknowledged heaven's rule.",
+    "The chapter comes to us as a pagan king's own testimony, a reminder that God can bring even the proudest person to honest worship."
+   ],
+   "themes": [
+    {
+     "title": "Restoration",
+     "summary": "When the king lifts his eyes to heaven, his understanding returns and he blesses and honors the one who lives forever."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "25-31"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "At a huge banquet, King Belshazzar drinks from the sacred vessels taken from Jerusalem's temple while praising idols, and a mysterious hand writes on the palace wall.",
+    "On the queen's advice Daniel is summoned; he declines the rewards and reminds Belshazzar how God humbled Nebuchadnezzar, a lesson the young king knew but ignored."
+   ],
+   "keyTakeaways": [
+    "Belshazzar's guilt was heavier because he knew what had happened to Nebuchadnezzar and still refused to humble himself; knowing the right lesson is not the same as learning it.",
+    "Treating holy things as party props revealed contempt for the God of Israel, showing how irreverence can be a symptom of a heart set against him.",
+    "Daniel's indifference to scarlet robes and gold chains freed him to tell the king the truth plainly, since he was not trying to win favor.",
+    "The God who holds our very breath and directs our paths deserves honor, unlike idols of metal and stone that cannot see, hear or know anything.",
+    "Judgment arrived suddenly in the middle of celebration, a sobering reminder that the time to humble ourselves before God is now."
+   ],
+   "themes": [
+    {
+     "title": "Divine Judgment",
+     "summary": "Daniel explains that God has measured Belshazzar on scales and found him lacking, and has brought his reign to an end."
+    },
+    {
+     "title": "Irreverence",
+     "summary": "Belshazzar, his nobles, wives and concubines drink wine from the gold and silver temple vessels taken from Jerusalem."
+    },
+    {
+     "title": "Refusing Humility",
+     "summary": "Daniel charges Belshazzar with failing to humble his heart even though he knew everything that had happened to Nebuchadnezzar."
+    }
+   ]
+  }
+ },
+ "6": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "23, 26-27"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "22, 23, 27",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Daniel rises to high office under Darius, and jealous officials, unable to find any fault in his work, trick the king into signing a decree banning prayer to anyone but him for thirty days.",
+    "Daniel keeps praying three times a day toward Jerusalem as usual, is reported, and a grieving Darius is forced by his own law to have him thrown to the lions.",
+    "After a sleepless night, Darius finds Daniel unharmed because God shut the lions' mouths, punishes the accusers, and orders his realm to revere Daniel's living God."
+   ],
+   "keyTakeaways": [
+    "Daniel's enemies could find no corruption or carelessness in his public work, showing that a life of faith includes being trustworthy and competent on the job.",
+    "Daniel did not change his habit of prayer to avoid trouble or to make a show; he simply kept doing what he had always done, which reveals how deep a steady routine of prayer can run.",
+    "Darius learned that power can trap the powerful, since his own flattering decree bound him to harm a man he respected."
+   ],
+   "themes": [
+    {
+     "title": "Faithful Prayer",
+     "summary": "Knowing the decree is signed, Daniel goes home and kneels three times a day at his open windows facing Jerusalem, praying and giving thanks as before."
+    },
+    {
+     "title": "Integrity",
+     "summary": "Daniel's rivals search for grounds to accuse him but find no error or fault, because he is faithful in his duties."
+    }
+   ]
+  }
+ },
+ "7": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-8"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "9-14"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "14, 13, 27",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "A heavenly attendant explains that the beasts are kings, the little horn will oppress the holy ones for a set time, and then judgment will give the kingdom to God's people forever."
+   ],
+   "keyTakeaways": [
+    "The beastly powers in the vision look overwhelming, yet they are judged in a single scene before God's throne, which puts frightening world events in a larger perspective.",
+    "The oppression of the holy ones is real but limited to a set period; the vision does not pretend suffering is absent, but it insists suffering is not the final word.",
+    "The everlasting kingdom given to the son of man figure contrasts with every temporary empire. Jesus later took 'Son of Man' as his own title, and many Christians see that connection here.",
+    "Daniel did not hide his distress or pretend to understand everything; he asked questions and held what he saw in his heart, an honest response to hard revelation.",
+    "The promise that God's people will share in his kingdom shows that God's purpose includes not just defeating evil but restoring those who belong to him."
+   ],
+   "themes": [
+    {
+     "title": "Divine Judgment",
+     "summary": "The Ancient of Days takes his seat on a fiery throne, countless attendants serve him, the court sits, and the books are opened."
+    },
+    {
+     "title": "Persecution",
+     "summary": "The arrogant horn speaks against the Most High and wears down his holy ones for a limited period of time."
+    }
+   ]
+  }
+ },
+ "8": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "10-14"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "11, 10, 25",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "25, 24",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "In a vision by the Ulai River, Daniel sees a powerful two-horned ram crushed by a swift goat whose great horn breaks into four, and from one of these a little horn grows.",
+    "Gabriel explains that the ram and goat are the kings of Media-Persia and Greece and describes a fierce, deceitful king who will be broken without human hands, leaving Daniel exhausted."
+   ],
+   "keyTakeaways": [
+    "Empires that seem unstoppable in one season are themselves overthrown in the next, a humbling reminder that no human power is permanent.",
+    "The arrogant king does great harm, yet his end comes without any human hand, which points to God as the one who finally brings proud oppressors down.",
+    "The question of how long the sanctuary would be trampled receives an answer with an end point, assuring God's people that their trouble has limits.",
+    "Deceit and false peace are named as tools of the oppressive king, a warning that evil does not always arrive looking violent.",
+    "Daniel was physically overwhelmed by the vision, yet he got up and returned to his work, showing faith that carries on with ordinary duties even when much remains unclear."
+   ],
+   "themes": [
+    {
+     "title": "God's Limits",
+     "summary": "When asked how long the sanctuary will be trampled, the answer is two thousand three hundred evenings and mornings, after which it will be restored."
+    }
+   ]
+  }
+ },
+ "9": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "5, 6, 20",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Reading Jeremiah's prophecy of seventy years of desolation, Daniel turns to God with fasting and sackcloth, confessing that Israel has sinned and ignored the prophets.",
+    "Daniel pleads for God to turn his anger from Jerusalem and restore his ruined sanctuary, appealing not to Israel's goodness but to God's great mercy and his own name.",
+    "While Daniel is still praying, Gabriel arrives with a message about seventy sevens decreed for the people and city, involving an anointed ruler, destruction and an end to sacrifice."
+   ],
+   "keyTakeaways": [
+    "Daniel's study of Scripture led him straight into prayer, showing that reading God's word is meant to move us toward God, not just to satisfy curiosity.",
+    "Daniel confessed using 'we' and included himself among the guilty, modeling honest repentance that does not stand apart from the failures of one's own community.",
+    "His prayer rests entirely on God's character, his faithfulness to the covenant and his compassion, rather than on any claim that the people deserved help.",
+    "Gabriel says the answer was sent at the very start of Daniel's prayer, a reminder that God hears long before we see the reply.",
+    "The vision speaks of ending sin, atoning for wrongdoing and bringing lasting righteousness, showing that God's ultimate purpose is to deal with evil at its root."
+   ],
+   "themes": [
+    {
+     "title": "God's Mercy",
+     "summary": "Daniel says his people do not bring their requests based on their own righteousness but because of God's great compassion."
+    },
+    {
+     "title": "Answered Prayer",
+     "summary": "Gabriel explains that a word went out at the beginning of Daniel's pleading, and he came to explain it because Daniel is deeply loved."
+    }
+   ]
+  }
+ },
+ "10": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-9"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "10-14"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "15-21"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "13, 20-21",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "19, 18, 8",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [],
+   "keyTakeaways": [
+    "Daniel was heard from the first day he humbled himself to understand, even though the answer took three weeks to arrive; a delay is not the same as being ignored.",
+    "The chapter hints at unseen conflict behind earthly kingdoms, suggesting that human history is not the whole picture of what is going on.",
+    "God's messenger repeatedly touched and strengthened Daniel, showing that God does not just give hard revelations but also gives the strength to bear them.",
+    "Being called greatly loved did not make Daniel feel strong; the reassurance came to him at his weakest, when he had no breath left."
+   ],
+   "themes": [
+    {
+     "title": "Heard Prayer",
+     "summary": "The messenger tells Daniel not to fear, because from the first day he set his heart to understand and humble himself, his words were heard."
+    }
+   ]
+  }
+ },
+ "11": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "36-45"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "35, 33",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "36, 37, 45",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The messenger foretells kings of Persia, a mighty king whose empire is split four ways, and long wars and alliances between a king of the north and a king of the south.",
+    "A contemptible ruler takes power through flattery and deceit, turns against the holy covenant, defiles the sanctuary and stops the daily sacrifice, while faithful people resist and some suffer."
+   ],
+   "keyTakeaways": [
+    "The long, tangled record of scheming kings shows how often human ambition ends in betrayal and collapse; alliances built on self-interest rarely hold.",
+    "Under pressure, some are won over by flattery, while those who truly know their God stand firm and act with courage, showing that relationship with God sustains faithfulness.",
+    "Faithful teachers may suffer and fall, yet the text says their trials refine and purify, which honestly admits suffering while giving it meaning.",
+    "However high the self-exalting king rises, his story ends with him alone and helpless, a reminder that arrogance against God has a limit set by God."
+   ],
+   "themes": [
+    {
+     "title": "Faithful Courage",
+     "summary": "While the ruler corrupts covenant-breakers with flattery, people who really know their God will be strong and take action."
+    }
+   ]
+  }
+ },
+ "12": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-4"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "5-10"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "refs": "2"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 13",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The chapter closes with puzzling day counts, a blessing on those who persevere, and a personal promise that Daniel will rest and rise to his reward at the end."
+   ],
+   "keyTakeaways": [
+    "Those who are wise and lead others toward righteousness are given a lasting, shining honor, suggesting that helping others toward God has eternal significance.",
+    "Even Daniel, after all his visions, admitted he did not understand, which invites humility about how much anyone can know of the future.",
+    "Faithful waiting is blessed; the call is less about calculating dates than about remaining steadfast until the end.",
+    "Daniel's final instruction was simply to go his way, rest and trust that he would rise to receive his allotted place, a quiet hope for an ordinary faithful life."
+   ],
+   "themes": [
+    {
+     "title": "Deliverance",
+     "summary": "In an unequaled time of distress, Michael arises and everyone found written in the book is rescued."
+    },
+    {
+     "title": "Faithful Waiting",
+     "summary": "A blessing is pronounced on the one who keeps waiting and reaches the one thousand three hundred thirty-five days."
+    }
+   ]
+  }
+ }
+}

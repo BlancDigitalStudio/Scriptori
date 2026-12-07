@@ -1,51 +1,6 @@
 {
- "3": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "15, 14",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The LORD announces he will remove Jerusalem's supplies and its whole leadership class, leaving immature rulers, social chaos and no one willing to take charge of the ruins.",
-    "Judah's leaders shamelessly flaunt their sin, and the LORD stands up as judge against the elders and princes who have stripped his vineyard and crushed the poor.",
-    "The proud, showy women of Zion will lose their long list of jewelry and fine clothing, trading beauty for mourning as the city's men fall in war."
-   ],
-   "keyTakeaways": [
-    "When a society rejects God, one consequence can be the collapse of wise leadership, leaving a vacuum where nobody is able or willing to lead well.",
-    "Sin that is openly displayed rather than hidden is a sign of deep spiritual decay, and Isaiah says such people bring harm on themselves.",
-    "Amid national judgment, the righteous are told it will go well with them, showing that God sees and distinguishes individuals even in collective disaster.",
-    "God takes it personally when leaders profit from the poor; he describes their exploitation as grinding the faces of his people.",
-    "Status symbols and outward display offer no protection when God judges; what people pride themselves on can be stripped away overnight."
-   ],
-   "themes": [
-    {
-     "title": "Leadership",
-     "summary": "Verse 12 laments that those guiding God's people lead them astray and wipe out the paths they should walk on."
-    },
-    {
-     "title": "Pride",
-     "summary": "Verse 16 condemns the daughters of Zion for walking haughtily with outstretched necks and flirting eyes, making their ankle ornaments jingle."
-    }
-   ]
-  }
- },
  "4": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "2-4"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 2",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 1,
@@ -56,6 +11,7 @@
   "keep": {
    "mainIdeas": [
     "With so many men killed in war, seven women plead to be married to one man just to escape the disgrace of being unmarried and childless.",
+    "After judgment the LORD's branch and the land's produce become the pride of Israel's survivors, and everyone left in Jerusalem is called holy once the city is cleansed.",
     "The LORD will cover Mount Zion with cloud by day and fire by night, like a tent that shelters his people from heat, storm and rain."
    ],
    "keyTakeaways": [
@@ -65,192 +21,12 @@
    ],
    "themes": [
     {
+     "title": "Remnant",
+     "summary": "According to verse 3, survivors in Zion receive a new identity: everyone recorded among Jerusalem's living will be known as holy."
+    },
+    {
      "title": "God's Protection",
      "summary": "Verse 6 pictures a shelter giving shade from daytime heat and a hiding place from storm and rain."
-    }
-   ]
-  }
- },
- "5": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "20-21"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Isaiah sings a love song about a carefully tended vineyard that yields only sour wild grapes, revealing that the vineyard is Israel and Judah, who produced bloodshed and cries instead of justice.",
-    "A series of woes condemns land-grabbing, all-day drinking, mocking God's plans, twisting moral truth, self-made wisdom, and judges who acquit the guilty for bribes.",
-    "Because they threw away the LORD's law, his anger burns against them, and he will whistle for a swift, tireless foreign army that roars in like lions and leaves the land in darkness."
-   ],
-   "keyTakeaways": [
-    "God's question about what more he could have done for his vineyard shows that judgment comes after generous, patient care, not before it.",
-    "The fruit God looks for is described in social terms: fair treatment and right living, not just religious activity or national success.",
-    "Greed that buys up everything until others have no place to live is treated as a serious sin, not as clever business.",
-    "Party life and pleasure are not condemned in themselves here, but a life of feasting that never notices what God is doing leads to ruin."
-   ],
-   "themes": [
-    {
-     "title": "Fruitfulness",
-     "summary": "Verse 4 has the vineyard owner asking what more he could have done, since he expected good grapes and got only wild ones."
-    },
-    {
-     "title": "Moral Confusion",
-     "summary": "Verse 20 pronounces woe on people who label evil as good and good as evil, swapping darkness with light and bitter with sweet."
-    },
-    {
-     "title": "Divine Justice",
-     "summary": "Verse 16 says the LORD of hosts will be exalted through judgment, and the holy God shown holy by acting in righteousness."
-    }
-   ]
-  }
- },
- "6": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-4"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 1-4",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "8, 9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Overwhelmed by his own sin, Isaiah cries out that he is ruined, and a seraph touches his lips with a burning coal from the altar to remove his guilt.",
-    "When the Lord asks who will go, Isaiah volunteers, but he is sent to a people who will not listen until the land is emptied, leaving only a stump with holy seed in it."
-   ],
-   "keyTakeaways": [
-    "A clear sight of God's holiness exposes our own sin; Isaiah's first response to God's glory was not excitement but a deep sense of his own uncleanness.",
-    "God does not leave a confessing person in despair; he provides the cleansing himself, taking away guilt before sending anyone out.",
-    "Isaiah's willingness to go came after he was forgiven, suggesting that grace received is what makes a person ready to serve.",
-    "Faithful service is not measured by results; Isaiah was called to speak even though most hearers would harden their hearts.",
-    "Even in a harsh commission, God leaves a stump with a holy seed, a small sign that his purposes survive judgment."
-   ],
-   "themes": [
-    {
-     "title": "Confession",
-     "summary": "Verse 5 has Isaiah crying that he is ruined, a man of unclean lips among an unclean-lipped people, because he has seen the King."
-    }
-   ]
-  }
- },
- "7": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 4",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "14, 15-16",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "When Syria and northern Israel ally against Jerusalem, King Ahaz and his people shake with fear, and Isaiah meets him to say these two kings are just smoldering stubs whose plot will fail.",
-    "Ahaz refuses God's offer of a sign with pious-sounding words, so the Lord gives one anyway: a young woman will bear a son named Immanuel, and both enemy lands will be abandoned before he grows up.",
-    "Because Ahaz will not trust God, the LORD will bring Assyria like a hired razor, leaving Judah's vineyards overgrown with thorns and its few survivors living on milk and honey."
-   ],
-   "keyTakeaways": [
-    "God's word to a panicking king was to stay calm and not lose heart; fear of powerful enemies often feels much bigger than they actually are to God.",
-    "Faith is presented as the foundation for stability: if the king will not believe, he will not stand firm.",
-    "Refusing God's help can be dressed up in religious language; Ahaz's polite refusal of a sign actually wore out God's patience.",
-    "Matthew's Gospel sees the Immanuel sign fulfilled in Jesus' birth, so this promise of 'God with us' carries meaning far beyond Ahaz's day.",
-    "Turning down God's way does not leave a person safe; Ahaz's fear-driven choices opened the door to an even more dangerous power."
-   ],
-   "themes": [
-    {
-     "title": "Faith",
-     "summary": "Verse 9 warns that if the people will not believe, they will not be made secure or established."
-    }
-   ]
-  }
- },
- "8": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "13, 12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Isaiah names his newborn son Maher-shalal-hash-baz, a sign that Assyria will plunder Damascus and Samaria before the boy can say 'father' or 'mother.'",
-    "Because Judah rejected God's gentle waters, Assyria will flood the land like a river up to the neck, yet every nation's scheme against God's people will fail because God is with them.",
-    "The LORD tells Isaiah not to share the people's panic but to fear God alone, to wait for him, and to reject mediums who consult the dead instead of God's teaching."
-   ],
-   "keyTakeaways": [
-    "Choosing loud, impressive power over God's quiet provision can backfire; Judah traded the gentle stream of Shiloah for a flood that overwhelmed them.",
-    "The fear of God is offered as a replacement for the fear of everything else; when he is treated as holy, other threats lose their grip.",
-    "The same God who is a safe sanctuary for some becomes a stone to trip over for those who refuse him, an image the New Testament later applies to Christ.",
-    "Waiting for God when he seems hidden is itself an act of faith; Isaiah chose to keep looking for the LORD even while God's face was turned away.",
-    "Turning to the dead or to occult guidance for answers is shown as foolish, because the living God has already given his word as a light."
-   ],
-   "themes": [
-    {
-     "title": "Waiting",
-     "summary": "Verse 17 shows Isaiah resolving to wait for the LORD and keep looking for him, even though he hides his face from Jacob's house."
-    },
-    {
-     "title": "God's Word",
-     "summary": "Verse 20 sends people back to the law and the testimony, saying anyone who speaks otherwise has no light in them."
-    }
-   ]
-  }
- },
- "9": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "6-7"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 1",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Galilee and the northern lands that were humbled will see a great light, as God shatters the oppressor's yoke and brings joy like a harvest.",
-    "Meanwhile proud northern Israel refuses to turn back after disaster, so God's anger remains stretched out as leaders mislead, wickedness burns like fire and the people devour one another."
-   ],
-   "keyTakeaways": [
-    "Matthew's Gospel sees the light dawning on Galilee fulfilled when Jesus began his work there, showing God's light reaching people in their darkest places.",
-    "The promised ruler's names point to someone who brings wise counsel, divine strength, fatherly care and lasting peace, not just military victory.",
-    "This hope rests not on human effort but on God's own passion; it is the zeal of the LORD that will make it happen.",
-    "Pride can respond to disaster by vowing to rebuild bigger rather than asking what went wrong, and Israel's boast to replace bricks with stone shows that attitude.",
-    "When leaders and teachers deceive, the people who follow them are harmed too, so those who guide others carry a heavy responsibility."
-   ],
-   "themes": [
-    {
-     "title": "Messianic Hope",
-     "summary": "Verse 6 announces a child born and a son given, with government resting on his shoulder and titles such as Wonderful, Counsellor and Prince of Peace."
-    },
-    {
-     "title": "Hardened Hearts",
-     "summary": "Verse 13 explains that the people do not turn back to the one who struck them or seek the LORD of hosts."
     }
    ]
   }
@@ -263,11 +39,6 @@
     "refs": "1-4"
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "20-34"
-   },
-   {
     "field": "themes",
     "index": 2,
     "refs": "21, 20, 22",
@@ -276,7 +47,8 @@
   ],
   "keep": {
    "mainIdeas": [
-    "God uses Assyria as his rod to punish a godless nation, but the arrogant Assyrian king credits his own strength, so God will burn away his glory like a forest fire."
+    "God uses Assyria as his rod to punish a godless nation, but the arrogant Assyrian king credits his own strength, so God will burn away his glory like a forest fire.",
+    "A remnant of Israel will return to trust the mighty God, so Zion need not fear Assyria; though its army advances town by town toward Jerusalem, the LORD will cut it down like a forest."
    ],
    "keyTakeaways": [
     "Injustice can be legal; Isaiah condemns people who use official decrees and paperwork to strip the vulnerable of their rights.",
@@ -333,169 +105,12 @@
    ]
   }
  },
- "13": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "6-16"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "6, 9",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "11",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "19, 20-22",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Isaiah announces a heavy message against Babylon: the LORD gathers armies from far away as instruments of his anger to destroy the land.",
-    "God names the Medes as the attackers who cannot be bought off, and he declares that proud Babylon will become as empty as Sodom and Gomorrah, inhabited only by wild animals."
-   ],
-   "keyTakeaways": [
-    "No empire is beyond God's reach; even the most splendid power of its time stands accountable to him for its pride and cruelty.",
-    "The chapter does not make war look clean; its horrors are described plainly, reminding readers that judgment is grievous, not entertainment.",
-    "Pride is singled out as something God opposes; the arrogance of the powerful is precisely what he promises to bring to an end.",
-    "God can use nations as tools in history without approving everything they do, yet he remains the one who directs the outcome."
-   ],
-   "themes": []
-  }
- },
- "14": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "32",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The LORD promises to show mercy to Israel again, return them to their land, and give them rest from hard slavery, with foreigners joining them.",
-    "Freed Israel will sing a taunt over the fallen king of Babylon, who wanted to climb above God's throne but ends up in the grave, mocked by other dead kings and denied an honorable burial.",
-    "God swears that his purpose will stand: he will crush Assyria in his land, and he warns Philistia not to celebrate early, while Zion remains a refuge for his poor."
-   ],
-   "keyTakeaways": [
-    "Tyranny does not last forever; the oppressor who seemed unstoppable is finally silenced, and the whole earth breathes a sigh of relief.",
-    "The desire to set ourselves above God lies at the root of the king's downfall; grasping for the highest place leads instead to the lowest.",
-    "Death strips away pomp and power; the once-feared ruler arrives among the dead as weak as anyone else.",
-    "When God has settled a purpose, no human power can cancel it, which offers stability to those who trust him.",
-    "In a world of shifting alliances and threats, the answer given to the nations is that the LORD has founded Zion as a place where the poor can trust."
-   ],
-   "themes": [
-    {
-     "title": "Pride's Downfall",
-     "summary": "The king of Babylon, called a shining star of the morning, is mocked for falling from the heavens and being cut down to the earth."
-    },
-    {
-     "title": "Sovereign Purpose",
-     "summary": "The LORD of hosts has made his plan, and since his hand is stretched out, no one can cancel it or turn it back."
-    }
-   ]
-  }
- },
- "15": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Moabites everywhere mourn with shaved heads, sackcloth and loud wailing, while refugees flee south carrying what possessions they can as the land dries up.",
-    "The prophet himself cries out for Moab, yet God warns that still more disaster is coming, with even the survivors facing lions."
-   ],
-   "keyTakeaways": [
-    "A prophet can announce judgment and still grieve over it; Isaiah's heart cries out for an enemy nation, showing that judgment is not a reason to gloat.",
-    "Wealth carefully stored up offers little security when disaster comes; the Moabites can only carry away what fits in their arms.",
-    "Grief spreads across a whole society when a nation collapses; the chapter lets readers hear that sorrow rather than skipping past it."
-   ],
-   "themes": [
-    {
-     "title": "Sudden Judgment",
-     "summary": "In one night, Ar and Kir of Moab are ruined and fall completely silent."
-    },
-    {
-     "title": "Lament",
-     "summary": "Across Moab people put on sackcloth and wail in the streets and on the rooftops, weeping without stopping."
-    },
-    {
-     "title": "Compassion",
-     "summary": "The prophet says his own heart cries out for Moab as its fugitives run toward Zoar."
-    }
-   ]
-  }
- },
- "17": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-6"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7, 8",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "A small remnant will be left like a few olives on a stripped tree, and those survivors will turn from handmade altars and idols back to their Maker.",
-    "Israel's ruin comes because it forgot the God who saved it, and though roaring nations rush like floodwaters, God will rebuke them and scatter them overnight."
-   ],
-   "keyTakeaways": [
-    "Forming alliances against God's people does not protect a nation; Damascus and Ephraim fall together.",
-    "Sometimes loss strips away false securities so that people finally look to their Creator instead of the things their own hands made.",
-    "Forgetting God is portrayed as a root problem; busy planting and growing cannot produce a lasting harvest when the Rock of strength is ignored.",
-    "Threats that seem overwhelming at night can be gone by morning when God acts; the raging of nations does not have the final say."
-   ],
-   "themes": [
-    {
-     "title": "Remnant",
-     "summary": null
-    },
-    {
-     "title": "Forgetting God",
-     "summary": "Israel is told that because it forgot the God of its salvation and the Rock of its strength, its planting will end in a ruined harvest."
-    }
-   ]
-  }
- },
  "18": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 2,
     "refs": "7"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 5",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "7",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -510,44 +125,16 @@
    ],
    "themes": [
     {
+     "title": "God's Timing",
+     "summary": "Verse 4 portrays the LORD resting and watching from his dwelling, as steady as shimmering heat or harvest dew, until his moment to act arrives."
+    },
+    {
      "title": "Divine Pruning",
      "summary": "Before harvest, when the blossom becomes a ripening grape, God will cut away the shoots with pruning knives."
-    }
-   ]
-  }
- },
- "19": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "22, 20-25",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The LORD comes to Egypt riding a swift cloud, and Egypt's idols tremble as the nation descends into civil war, confusion and rule by a harsh master.",
-    "The Nile dries up, ruining fishermen and linen workers, while Pharaoh's famous advisers prove foolish and lead Egypt astray like a staggering drunk.",
-    "Surprisingly, God promises that Egypt will one day know him, worship him and be healed, and that Egypt, Assyria and Israel will be blessed together as his people."
-   ],
-   "keyTakeaways": [
-    "The gods and experts a nation trusts can collapse together; Egypt's idols and its celebrated wise men both fail when God acts.",
-    "Human wisdom that ignores God's purposes becomes foolishness, no matter how ancient or prestigious its pedigree.",
-    "An economy depends on resources people cannot ultimately control; when the river fails, entire trades are undone.",
-    "God's discipline can be aimed at healing: he strikes Egypt and then heals it when it turns to him.",
-    "The closing vision shows God's surprising generosity, calling former enemies of Israel his people and the work of his hands."
-   ],
-   "themes": [
+    },
     {
-     "title": "Foolish Wisdom",
-     "summary": "The princes of Zoan and Pharaoh's wise counselors are exposed as foolish, unable to explain what the LORD has planned for Egypt."
+     "title": "Universal Worship",
+     "summary": "Verse 7 closes the oracle with a surprise, as the distant people once known for power and dread arrive at Mount Zion carrying a gift for the LORD of hosts."
     }
    ]
   }
@@ -558,12 +145,6 @@
     "field": "themes",
     "index": 0,
     "refs": "3, 2",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "4",
     "summary": "sentence"
    }
   ],
@@ -580,75 +161,12 @@
    ],
    "themes": [
     {
+     "title": "Shame",
+     "summary": "Verse 4 spells out what the sign meant, as Assyria's king would march off Egypt's and Ethiopia's people, young and old, exposed and barefoot, to Egypt's disgrace."
+    },
+    {
      "title": "Misplaced Trust",
      "summary": "People of the coastland will realize that the nations they ran to for help against Assyria offer no way out."
-    }
-   ]
-  }
- },
- "21": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "In a vision that leaves Isaiah shaken and in pain, Elam and Media are summoned to attack, while careless leaders feast and a watchman is posted to report what comes.",
-    "The watchman sees riders arrive and announces that Babylon has fallen and its idols lie shattered, a message Isaiah passes on to his crushed people.",
-    "Short oracles follow: someone from Seir keeps asking the watchman how long the night will last, and Arabia's tribes face war, flight and the loss of Kedar's glory within a year."
-   ],
-   "keyTakeaways": [
-    "Receiving a hard vision affected Isaiah physically and emotionally; serving God's truth does not make a person numb to its weight.",
-    "Partying while danger approaches is a recurring human blind spot; Babylon's leaders set tables while armies gather.",
-    "Idols cannot protect the nations that trust them; when Babylon falls, its carved gods lie broken on the ground.",
-    "The watchman's answer to Seir is an open invitation: those who want to inquire may keep asking and come back, which suggests God does not shut out sincere questions."
-   ],
-   "themes": [
-    {
-     "title": "Watchfulness",
-     "summary": "The Lord tells Isaiah to post a watchman who must report whatever he sees."
-    },
-    {
-     "title": "Honest Inquiry",
-     "summary": "When someone from Seir asks what remains of the night, the watchman says morning and night are coming and invites further asking."
-    }
-   ]
-  }
- },
- "22": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "11, 8-10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Isaiah weeps over Jerusalem, the 'valley of vision', whose people celebrate on rooftops even as disaster, flight and invasion arrive.",
-    "The city prepares for siege by inspecting walls, tearing down houses and storing water, but never looks to God, and when called to repent it chooses partying instead.",
-    "God condemns Shebna, a royal steward building himself a showy tomb, and promises to give his office to Eliakim, though even that secure peg will eventually give way."
-   ],
-   "keyTakeaways": [
-    "Careful planning is not wrong, but planning that leaves out God misses the one who shaped the city and its future.",
-    "When God calls for grief and repentance, carefree indulgence becomes a refusal; Jerusalem's 'eat and drink' attitude showed hearts unwilling to turn.",
-    "Public office is a trust, not a monument to oneself; Shebna's self-promotion led to his removal.",
-    "Good leaders serve like a father to the people under their care, which is the role God assigned to Eliakim.",
-    "Even the most dependable human leader has limits; too much weight hung on one person can bring them down."
-   ],
-   "themes": [
-    {
-     "title": "Refusing Repentance",
-     "summary": null
-    },
-    {
-     "title": "Stewardship",
-     "summary": null
     }
    ]
   }
@@ -664,12 +182,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "15-18"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "9, 8",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -684,6 +196,10 @@
    ],
    "themes": [
     {
+     "title": "Humbled Pride",
+     "summary": "Verse 9 names the LORD of hosts as the one behind Tyre's ruin, showing that his aim was to expose the emptiness of human glory and the honor its merchants enjoyed."
+    },
+    {
      "title": "Fleeting Wealth",
      "summary": "The ships of Tarshish are told to wail because their stronghold has been ruined."
     },
@@ -697,31 +213,15 @@
  "25": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "6-8"
-   },
-   {
     "field": "keyTakeaways",
     "index": 2,
     "refs": "6-7"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 5",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8, 7",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
     "Isaiah praises the LORD for his faithful long-planned purposes, for bringing down a fortified enemy city, and for being shelter for the poor in their storms.",
+    "On his mountain the LORD of hosts will host a lavish banquet for all peoples, remove the shroud hanging over the nations, end death's power and comfort every grieving face.",
     "God's people will rejoice that their waiting has been rewarded with his rescue, while proud Moab is brought down to the dust."
    ],
    "keyTakeaways": [
@@ -732,164 +232,18 @@
    ],
    "themes": [
     {
+     "title": "Refuge",
+     "summary": "Verse 4 praises the LORD as the strength of the poor and needy, a shelter for them when ruthless people hit them like a storm battering a wall."
+    },
+    {
+     "title": "Victory over Death",
+     "summary": "Verse 8 looks ahead to a time when death is defeated for good, the Lord GOD personally deals with every tear, and his people's disgrace is lifted."
+    },
+    {
      "title": "Rewarded Waiting",
      "summary": "People will say that this is the God they waited for, and they will be glad and celebrate his salvation."
     }
    ]
-  }
- },
- "26": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "16-21"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "19",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Judah sings of a strong city protected by God's salvation, where the righteous enter and those who keep their minds on the LORD are guarded in peace.",
-    "The singer longs for God through the night, waits for his judgments to teach the world righteousness, and admits that other rulers have controlled them though they honor God alone."
-   ],
-   "keyTakeaways": [
-    "Lasting peace is tied to where we set our minds; steady trust in the LORD is what the song connects with being kept safe.",
-    "Longing for God can be an honest, night-time ache, not only a daytime feeling; spiritual desire is pictured as a search that starts early.",
-    "Kindness alone does not always change a wicked person; the chapter recognizes that some refuse to learn even when shown favor.",
-    "Our own efforts cannot produce salvation; the people admit they labored hard and brought forth only wind.",
-    "Hope can reach beyond the grave; the promise that the dead will awake and sing points to God's power over death."
-   ],
-   "themes": [
-    {
-     "title": "Steady Trust",
-     "summary": "God guards in complete peace the person whose mind is fixed on him, because that person trusts him."
-    },
-    {
-     "title": "Longing for God",
-     "summary": "With all his soul the speaker yearns for God in the night and seeks him early, since judgments teach the world righteousness."
-    }
-   ]
-  }
- },
- "27": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "3-5"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 2",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "13, 12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "On that day the LORD will defeat Leviathan, the twisting sea monster, and will tend Israel as a vineyard he waters and guards day and night.",
-    "God's discipline of Israel is measured, not as severe as his punishment of its enemies, and its purpose is to remove guilt by smashing idolatrous altars.",
-    "The chapter ends with a great trumpet gathering God's scattered people one by one from Assyria and Egypt to worship him in Jerusalem."
-   ],
-   "keyTakeaways": [
-    "No force of chaos or evil is too strong for God; the monster that stands for hostile powers falls to his sword.",
-    "God's discipline of his own people is restrained and aims at cleansing, especially from the idols that pulled them away.",
-    "God gathers his people individually, not as a faceless crowd; the scattered are collected one by one."
-   ],
-   "themes": [
-    {
-     "title": "Peace with God",
-     "summary": "Anyone who opposes God is invited instead to cling to his protection and make peace with him."
-    }
-   ]
-  }
- },
- "29": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "13, 14",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "18, 19, 24",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God warns Ariel, Jerusalem, that despite its regular festivals he will besiege it and bring it low, yet the attacking nations will vanish suddenly like a dream.",
-    "The people are spiritually blind and asleep, honoring God with their lips while their hearts are far away, and they hide their plans as if their Maker could not see.",
-    "God promises a reversal: the deaf will hear, the blind will see, the humble will rejoice, the ruthless will disappear, and Jacob's descendants will honor God's holy name."
-   ],
-   "keyTakeaways": [
-    "Religious routine is no guarantee of faithfulness; Jerusalem kept its yearly festivals while heading toward judgment.",
-    "Worship can become mere words learned from human rules; God looks for hearts that are actually near him, as Jesus later stressed.",
-    "Trying to hide plans from God is like clay telling the potter it has no idea what it is doing.",
-    "When people refuse to see, God's word can become like a sealed book to them, closed to both the educated and the uneducated.",
-    "God's coming changes favor the humble and poor and expose those who twist justice and trap honest people with words."
-   ],
-   "themes": [
-    {
-     "title": "God as Potter",
-     "summary": "Like clay denying the potter made it, the people turn things upside down and claim their Maker lacks understanding."
-    }
-   ]
-  }
- },
- "30": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "18-33"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "15, 16",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "18, 19",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "21, 20",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God rebukes Judah for sending envoys and treasure to Egypt for protection without consulting him, since Egypt's help will prove useless and shameful.",
-    "Isaiah must write down that the people want prophets to say only pleasant things; because they reject God's call to rest and quiet trust, their security will crack like a bulging wall."
-   ],
-   "keyTakeaways": [
-    "Making plans without asking God, then seeking cover from powerful allies, piles one wrong on top of another.",
-    "People sometimes prefer comforting falsehood to uncomfortable truth; asking only for pleasant messages is itself a form of rebellion.",
-    "Strength may be found in turning back to God and resting in him, not in frantic escape plans; Judah's refusal shows how hard that kind of trust can be.",
-    "God's patience is purposeful; he waits in order to show grace, and those who wait for him are called blessed.",
-    "Hard seasons do not mean God has stopped guiding; even with bread of adversity, he promises direction about which way to walk."
-   ],
-   "themes": []
   }
  },
  "31": {
@@ -908,18 +262,6 @@
     "field": "keyTakeaways",
     "index": 3,
     "refs": "6-7"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "5, 4",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -933,234 +275,16 @@
    ],
    "themes": [
     {
+     "title": "Misplaced Trust",
+     "summary": "Verse 1 criticizes people who count horses and chariots as their security while never looking to the Holy One of Israel or asking the LORD for help."
+    },
+    {
+     "title": "Divine Defense",
+     "summary": "Verse 5 compares the LORD of hosts to birds hovering over Jerusalem, showing that he will shield, rescue and spare the city himself."
+    },
+    {
      "title": "Repentance",
      "summary": "Israel is called to turn back to the God they have so deeply rebelled against, discarding their silver and gold idols."
-    }
-   ]
-  }
- },
- "32": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "15"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "9, 10-11",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Isaiah describes a coming king and leaders who rule justly, becoming shelter for the people, while dull minds begin to understand and fools are no longer mistaken for noble people.",
-    "Complacent women of Jerusalem are warned to tremble and mourn, because harvests will fail and the busy, joyful city will be abandoned to thorns and wild animals.",
-    "This desolation lasts until God's Spirit is poured out from above, transforming the wilderness and bringing justice, righteousness, peace and secure homes."
-   ],
-   "keyTakeaways": [
-    "Good leadership protects people the way a great rock gives shade in a scorching land; power used rightly is a shelter, not a threat.",
-    "Character eventually becomes clear; schemers who exploit the poor are exposed, while generous people are sustained by their generosity.",
-    "Comfortable complacency can blind people to danger; the chapter calls those at ease to wake up and take God's warning seriously.",
-    "Peace is presented as the fruit of righteousness, which suggests that lasting quiet and security grow out of right living and just community."
-   ],
-   "themes": [
-    {
-     "title": "Spirit's Renewal",
-     "summary": "Ruin lasts until the Spirit is poured out from on high and the wilderness becomes a fruitful field."
-    }
-   ]
-  }
- },
- "33": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "15-24"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "1"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "14-15"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Isaiah pronounces woe on a treacherous destroyer and prays for God's grace, confident that the exalted LORD fills Zion with justice and is a stable treasure for his people.",
-    "As peace envoys weep and the land withers under broken agreements, the LORD announces that now he will rise up, and even sinners in Zion ask who can live near his consuming fire."
-   ],
-   "keyTakeaways": [
-    "Waiting people can pray for God's strength morning by morning, not only once; dependence on him is a daily rhythm.",
-    "Reverence for the LORD is described as a treasure that gives stability to uncertain times.",
-    "The final picture joins safety with forgiveness; God's people are secure not because they are strong but because the LORD saves and pardons them."
-   ],
-   "themes": [
-    {
-     "title": "Integrity",
-     "summary": "The person who lives rightly and speaks honestly, rejects profit from oppression and refuses bribes will be able to dwell with God."
-    },
-    {
-     "title": "Reverence",
-     "summary": "Wisdom and knowledge will give stability to Zion's times, and reverence for the LORD is its treasure."
-    },
-    {
-     "title": "God as King",
-     "summary": "The LORD is described as the people's judge, lawgiver and king, the one who will save them."
-    }
-   ]
-  }
- },
- "34": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8, 5-6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Isaiah summons every nation on earth to listen, announcing that the LORD's anger has turned against all their armies and that the heavens themselves will shake and fade.",
-    "Edom, called Idumea, is singled out for a bloody judgment pictured as a sacrifice at Bozrah, a day of payback on behalf of Zion.",
-    "The ruined land is described as burning pitch and then as an empty wasteland given over to owls, ravens and wild animals, with no rulers left."
-   ],
-   "keyTakeaways": [
-    "The opening call to all nations shows that God's justice is not a local matter; every people and power is accountable to him, however strong its armies look.",
-    "Edom's long hostility toward God's people did not go unnoticed. Scripture presents God as the one who settles wrongs done to the vulnerable, even when it takes a long time.",
-    "The appeal to read and check the LORD's book suggests that his warnings are meant to be tested against what actually happens, because his word does not fall short."
-   ],
-   "themes": [
-    {
-     "title": "Divine Judgment",
-     "summary": "Verse 2 says the LORD's anger rests on every nation and its armies, which he has marked out for destruction."
-    },
-    {
-     "title": "Reliable Word",
-     "summary": "Verse 16 invites people to search the LORD's book and see that none of the creatures named will be missing, since his mouth commanded it."
-    }
-   ]
-  }
- },
- "35": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "3-7"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "4, 3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "10, 8-9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "In sharp contrast to Edom's wasteland, the dry desert is pictured bursting into bloom and joy as it sees the glory and splendor of the LORD.",
-    "A safe road called the Way of Holiness will lead the redeemed home to Zion, where they arrive singing and sorrow runs away from them."
-   ],
-   "keyTakeaways": [
-    "Hope is meant to be passed along. The command to steady weak hands and shaky knees calls believers to speak courage into people who are afraid.",
-    "God's coming is described as both justice and rescue; the same arrival that answers wrongdoing brings safety and wholeness to his people.",
-    "When Jesus later pointed to the blind seeing and the lame walking as signs of his work, he echoed this picture of God coming to restore broken bodies.",
-    "The road home is described as holy and protected, and even simple travelers will not get lost on it. Returning to God depends on his provision more than our cleverness."
-   ],
-   "themes": [
-    {
-     "title": "Restoration",
-     "summary": "Verse 1 pictures the wilderness and desert becoming glad and blooming like a flower."
-    }
-   ]
-  }
- },
- "36": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "11-22"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "In Hezekiah's fourteenth year, the Assyrian king Sennacherib captures Judah's fortified towns and sends his official Rabshakeh with a large army to Jerusalem.",
-    "Rabshakeh mocks Judah's trust in Egypt and in the LORD, twisting Hezekiah's religious reforms and even claiming the LORD sent Assyria to destroy the land."
-   ],
-   "keyTakeaways": [
-    "Rabshakeh's central question is about trust. Pressure often aims at the same place: convincing people that whatever they rely on, including God, will fail them.",
-    "Leaning on Egypt is compared to leaning on a cracked reed that pierces the hand. Human alliances can wound those who make them their final security.",
-    "The enemy mixed truth and lies, using Hezekiah's removal of the high places against him and claiming divine permission. Spiritual-sounding arguments still need testing.",
-    "Obeying the king's order not to answer, the officials refused to argue with a mocker. Sometimes the wisest response to intimidation is silence and taking the matter to proper authority."
-   ],
-   "themes": [
-    {
-     "title": "Misplaced Trust",
-     "summary": "Verse 6 likens relying on Pharaoh of Egypt to leaning on a broken reed that goes into a man's hand."
-    },
-    {
-     "title": "Intimidation",
-     "summary": "Verse 13 shows Rabshakeh standing and shouting in the Jews' language so the people on the wall would hear the great king's threats."
-    },
-    {
-     "title": "Arrogance",
-     "summary": "Verse 20 has Rabshakeh asking which god of these lands ever rescued its land from Assyria, assuming the LORD is no different."
-    }
-   ]
-  }
- },
- "37": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "8-20"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Hezekiah responds to the threats with sackcloth and goes to the temple, asking Isaiah to pray, and Isaiah answers that Sennacherib will hear a report, return home and die there.",
-    "Through Isaiah, God rebukes Assyria's pride, promises that a remnant will take root, and defends the city; his angel strikes the Assyrian camp, and Sennacherib is later killed by his sons."
-   ],
-   "keyTakeaways": [
-    "Hezekiah did not hide his distress or pretend to be strong. He brought his weakness honestly into God's presence and asked others to pray with him.",
-    "Spreading the letter before the LORD is a vivid picture of prayer: taking the actual threatening thing and laying it out before God rather than carrying it alone.",
-    "Hezekiah's request centered on God's reputation among the nations, not only his own safety. Prayer can widen our concerns beyond ourselves.",
-    "Assyria thought its conquests were its own achievement, but God says he had planned and allowed them long before. Proud rulers act within limits they cannot see.",
-    "Sennacherib died in the temple of his own god, unable to protect himself, which quietly answers his earlier boast that no god could deliver from him."
-   ],
-   "themes": [
-    {
-     "title": "Prayer",
-     "summary": "Verse 14 describes Hezekiah reading the letter, going up to the LORD's house, and spreading it out before the LORD."
-    },
-    {
-     "title": "God's Sovereignty",
-     "summary": "Verse 26 has God telling the Assyrian king that he had planned long ago the very conquests the king boasted about."
-    },
-    {
-     "title": "Deliverance",
-     "summary": "Verse 36 reports that the angel of the LORD struck the Assyrian camp, leaving 185,000 dead by morning."
     }
    ]
   }

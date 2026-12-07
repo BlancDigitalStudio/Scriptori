@@ -1,0 +1,702 @@
+{
+ "1": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Reverence"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The LORD himself is the source of wisdom, guarding the paths of those who live uprightly and giving them understanding of what is right and fair.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "is the source of wisdom"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.25,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Wisdom is praised as more valuable than silver, gold or jewels, and the LORD used wisdom to found the earth and set the heavens in place.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "set the heavens in place"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 5 calls for trusting the LORD wholeheartedly rather than leaning on one's own understanding.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "leaning on ones own understanding"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Trust"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "4": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "5": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Using images of a private well and fountain, the father urges his son to find delight in his own wife, since the LORD sees every path a person takes.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "every path a person takes"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.25,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "6": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Diligence"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "7": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Seduction"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "8": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 27 puts Wisdom on the scene when the LORD prepared the heavens and marked out a boundary on the face of the deep, so the created order carries her imprint.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "on the face of the deep"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.2,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Creation"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "9": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "In the middle of the chapter, sayings explain that mockers resist correction while wise people welcome it, and that reverence for the LORD is where wisdom begins.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "reverence for the lord is",
+      "mockers resist correction while"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Teachability"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "10": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "11": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 14 notes that people fall where there is no guidance, but safety comes through many counselors.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "where there is no guidance"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.13,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Generosity"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "12": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The middle proverbs value humble work and kindness, even toward animals, and observe that fools think they are always right while the wise listen to advice.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the wise listen to advice"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "13": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 12 admits that a long-postponed hope wears down the heart, while a longing finally met is like a tree of life that revives the whole person.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "is like a tree of life"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.52,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Companionship"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "14": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Treating poor people with contempt is treated as an insult to the God who made them, so kindness to the needy is part of honoring him.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the god who made them",
+      "kindness to the needy"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 31 says oppressing the poor insults their Maker, while showing them mercy honors him.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "oppressing the poor insults"
+     ],
+     "OriginalGuide": [
+      "oppressing the poor insults"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Compassion"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "15": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "The chapter opens with the power of words, showing how a gentle reply can calm anger while harsh speech inflames it, and how wise speech spreads knowledge.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the power of words"
+     ],
+     "OriginalGuide": [
+      "can calm anger while harsh"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.42,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Religious performance cannot cover for a crooked life; the LORD turns away from the offerings of the wicked yet listens closely to the plain prayers of people who pursue what is right.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the lord turns away"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Gentle Speech"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "16": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Self-Control"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "17": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Opening sayings prefer a dry crust eaten in peace to a house full of feasting and quarrels, note that a wise servant can outrank a shameful son, and show the LORD testing hearts.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "a house full of feasting"
+     ],
+     "OriginalGuide": [
+      "a dry crust eaten in peace",
+      "a house full of feasting and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Loyal Friendship"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "18": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Listening"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "19": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "People may have many plans in mind, but it is the LORD's purpose that will last, so seeking counsel and staying teachable is wise.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "20": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "No one can honestly claim to have made their own heart completely pure, a humbling truth that leaves every person in need of God's mercy.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "no one can honestly claim"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Things gained through deceit may taste sweet at first but turn bitter later, like a mouthful that ends up full of gravel.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "taste sweet at first but"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.11,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "21": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The chapter closes by declaring that no human wisdom or plan can succeed against the LORD, and that even well-prepared armies depend on him for victory.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "can succeed against the lord"
+     ],
+     "OriginalGuide": [
+      "can succeed against the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Justice"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "22": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 1 says a good name and being well regarded are worth choosing over great riches, silver and gold.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Reputation"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "23": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verses 4-5 warn against exhausting oneself for wealth, since riches sprout wings and fly off like an eagle.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "sprout wings and fly off"
+     ],
+     "OriginalGuide": [
+      "sprout wings and fly",
+      "exhausting oneself for wealth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "24": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "25": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Self-Control"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "26": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Conflict often dies down when the gossip stops, just as a fire goes out without wood, so refusing to pass on rumors is a real way to make peace.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "a fire goes out without"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Discernment"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "27": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "The chapter opens with cautions against boasting about tomorrow or praising oneself, and notes how heavy a fool's anger and how overpowering envy can be.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "against boasting about tomorrow"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 1 warns against boasting about tomorrow because one day can bring what nobody foresaw, and verse 2 leaves any praise to come from a stranger.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "warns against boasting about tomorrow"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Humility",
+   "Friendship",
+   "Stewardship"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "28": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Hiding our sins does not lead anywhere good, but admitting them and turning away from them opens the door to mercy.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "opens the door to mercy"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 13 says covering up sins leads nowhere, but confessing and leaving them brings mercy.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Confession"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "29": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "30": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 8 asks God for neither poverty nor riches, only the bread that is enough.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "neither poverty nor riches only",
+      "for neither poverty nor riches"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Contentment",
+   "Humility"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "31": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The chapter ends with her family's praise, concluding that charm and beauty fade but a woman who reveres the LORD deserves honor for the fruit of her work.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Reverence"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

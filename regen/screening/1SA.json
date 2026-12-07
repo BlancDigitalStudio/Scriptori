@@ -73,8 +73,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "bring the ark of the",
-      "the ark of the covenant"
+      "the ark of the covenant",
+      "bring the ark of the"
      ],
      "EverydayScripture": [
       "the ark of the covenant from"
@@ -95,22 +95,11 @@
     },
     "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Phinehas's dying wife names her newborn Ichabod, explaining that Israel's glory has gone because the ark of God has been taken.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the ark of god has been"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Grief"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -179,12 +168,11 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Samuel offers a young lamb as a whole burnt offering and pleads with the LORD on Israel's behalf, and the LORD responds to him.",
-    "risk": "elevated",
+    "text": "Samuel's offering of a young lamb at Mizpah, joined to his cry to the LORD on Israel's behalf, was the prayer God answered as the Philistines advanced.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the lord on israels behalf and the lord",
-      "as a whole burnt offering"
+      "to the lord on israels behalf"
      ]
     },
     "maxSeqSimToOriginal": 0.27,
@@ -238,14 +226,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "At Mizpah, Samuel rebukes Israel for rejecting God and then casts lots; Saul is chosen but found hiding among the baggage, and he is publicly hailed as king.",
+    "text": "At Mizpah Samuel rebukes Israel for rejecting God, then uses lots that single out Saul, who is found hiding among the baggage; most acclaim him king, though some scoff.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "but found hiding among the baggage and"
+      "found hiding among the baggage"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    }
   ],
@@ -343,19 +331,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Saul admits he broke the LORD's command because he was afraid of the people and gave in to them, yet still begs Samuel to honor him before the elders.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "was afraid of the people and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
    }
   ],
@@ -628,24 +603,7 @@
   ]
  },
  "28": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Samuel tells Saul the kingdom has gone to David because Saul failed to obey the LORD and did not carry out his judgment on Amalek.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "obey the lord and"
-     ],
-     "OriginalGuide": [
-      "the lord and did not carry out his"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Desperation",
    "Consequences"
@@ -710,23 +668,6 @@
     },
     "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "David rules that the men who stayed with the supplies get the same share as those who fought, because the plunder is something the LORD gave.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "who stayed with the supplies"
-     ],
-     "OriginalGuide": [
-      "get the same share as",
-      "who stayed with the supplies"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.54,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -741,39 +682,34 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "On a single day at Gilboa, Saul, his three sons, his armor-bearer and his men all die together.",
-    "risk": "elevated",
+    "text": "Saul, three of his sons, his armor-bearer and his men all fell on Gilboa on a single day, bringing Saul's reign to a grim close.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "his armor bearer and"
      ],
      "OriginalGuide": [
-      "saul his three sons his armor bearer and"
+      "sons his armor bearer and"
      ]
     },
-    "maxSeqSimToOriginal": 0.61,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The fighting men of Jabesh-gilead march through the night to take the bodies of Saul and his sons down from the wall of Beth-shan and bring them home.",
+    "text": "Jabesh-gilead's fighters marched through the night to take the bodies of Saul and his sons down from Beth-shan's wall, refusing to leave their king dishonored.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "the bodies of saul and his sons",
-      "from the wall of beth shan and"
+      "the bodies of saul and his sons"
      ],
      "OriginalGuide": [
-      "to take the bodies of saul and his sons down from the",
-      "night to take the bodies of saul and his sons down from",
-      "men of jabesh gilead march"
+      "night to take the bodies of saul and his sons down from"
      ]
     },
-    "maxSeqSimToOriginal": 0.72,
-    "kjvQuote": [
-     "from the wall of beth shan and"
-    ]
+    "maxSeqSimToOriginal": 0.6,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [

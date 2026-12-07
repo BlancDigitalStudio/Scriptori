@@ -1,0 +1,155 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "5-7"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "4, 3",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Micah, from Moresheth, speaks in the days of Judah's kings Jotham, Ahaz and Hezekiah, calling the whole earth to hear as the LORD comes down and mountains melt beneath him.",
+    "Micah grieves openly because the incurable wound has reached Judah's gates, and he lists town after town that will mourn as disaster and exile come."
+   ],
+   "keyTakeaways": [
+    "The God who makes mountains melt like wax is not a distant idea. Micah presents his holiness as overwhelming, which is why sin is taken so seriously.",
+    "Sin in a nation often starts at its center. Micah identifies the capital cities, the seats of power and worship, as the source of the people's wrongdoing.",
+    "A true prophet does not deliver judgment coldly. Micah wails and goes barefoot in grief over the coming disaster to his own people.",
+    "Disaster can reach places people assumed were safe. Those who waited anxiously for good found that trouble had come right to Jerusalem's gate."
+   ],
+   "themes": [
+    {
+     "title": "Idolatry",
+     "summary": "All of Samaria's carved images will be shattered and its temple earnings burned, because they were gathered as a prostitute's pay."
+    },
+    {
+     "title": "Lament",
+     "summary": "Micah says he will weep and wail and walk barefoot and stripped, howling like jackals and mourning like owls."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "12-13"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 1",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "12, 13",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Woe is announced on people who lie awake plotting how to seize others' fields and houses and then carry out their schemes simply because they have the power.",
+    "People tell Micah to stop prophesying, preferring a preacher who promises wine and beer, while they rob travelers and drive women and children from their homes."
+   ],
+   "keyTakeaways": [
+    "Wrongdoing often begins in private planning long before it becomes action. Micah condemns schemes hatched at night and carried out in daylight.",
+    "Having the power to take something does not make it right. Seizing land and homes destroyed families' livelihoods and inheritance.",
+    "People often want spiritual voices that make them comfortable rather than ones that tell the truth. A preacher of easy pleasures was exactly what they wanted.",
+    "Even amid harsh judgment, God's plan includes gathering and leading his people. He is described as a shepherd-king who goes before them."
+   ],
+   "themes": [
+    {
+     "title": "False Prophecy",
+     "summary": "A liar who promises to preach about wine and strong drink would be exactly the kind of prophet these people want."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "9-12"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "11, 1-3, 9-10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Micah confronts Israel's rulers, who should know justice but instead hate good and devour the people as if butchering meat for a pot, so God will not answer their cries.",
+    "Prophets who announce peace when fed and declare war on those who do not pay them will be left in darkness, while Micah is filled with power by the Spirit to name Israel's sin."
+   ],
+   "keyTakeaways": [
+    "Leadership is meant to serve justice. When those in power use people for their own gain, Micah describes it in shocking terms as eating them alive.",
+    "Spiritual leaders who shape their message to whoever pays them have lost their calling; truth that is for sale is no longer truth.",
+    "Courage to speak hard truths comes from God's Spirit, not personal boldness. Micah says the Spirit filled him with power and justice to expose sin.",
+    "Assuming God is on our side while living unjustly is a dangerous delusion. Jerusalem's leaders believed no harm could come to them, yet their corruption brought ruin."
+   ],
+   "themes": [
+    {
+     "title": "Spirit's Empowerment",
+     "summary": "Micah says he is filled with power by the LORD's Spirit, and with justice and strength, to declare Israel's sin."
+    },
+    {
+     "title": "False Security",
+     "summary": "Corrupt leaders lean on the LORD and say no disaster can reach them because he is among them."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "5"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "3, 4",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "2, 1, 5",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Micah looks ahead to the last days, when the LORD's mountain will be raised high and many nations will come to learn his ways, turning weapons into farm tools and living in peace.",
+    "God promises to gather the lame, the scattered and the afflicted, turning them into a strong remnant over whom he will reign in Zion forever.",
+    "Zion is pictured as a woman in labor who must go to Babylon, yet there she will be rescued, and the nations gathered against her will be threshed like sheaves."
+   ],
+   "keyTakeaways": [
+    "Lasting peace in Micah's vision grows out of people learning God's ways. Swords become plowshares when nations come to be taught by him.",
+    "The hope pictured here is simple and personal: everyone sitting safely under their own vine and fig tree with nothing to fear.",
+    "God's future people are built from those the world counted out: the limping, the exiled and the hurt. Weakness is not a barrier to belonging.",
+    "Pain is not always a sign that hope is gone. Labor pains lead to birth, and even exile to Babylon becomes the place where God redeems."
+   ],
+   "themes": [
+    {
+     "title": "Redemption",
+     "summary": "Daughter Zion will go to Babylon, and there the LORD will rescue and redeem her from her enemies' hand."
+    }
+   ]
+  }
+ }
+}

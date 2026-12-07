@@ -3,19 +3,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Jerusalem is pictured as a lonely widow weeping at night, once great and full of people, now emptied, betrayed by former allies and with no one to comfort her.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "is pictured as a lonely widow"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "Speaking for herself, Jerusalem calls passersby to see her unmatched pain, confesses that the LORD is right because she rebelled, and asks God to deal with her gloating enemies too.",
     "risk": "needs_review",
@@ -26,19 +13,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Jerusalem weeps bitterly through the night with tears on her cheeks, and none of her former lovers comfort her.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "night with tears on her cheeks"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.62,
     "kjvQuote": []
    },
    {
@@ -56,7 +30,6 @@
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Grief",
    "Confession"
   ],
   "sources": [
@@ -66,31 +39,10 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The Lord bent his bow like an enemy and poured out his fury like fire on the tent of daughter Zion.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "like fire on the tent of"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Zion is urged to rise in the night and pour out her heart before the Lord, lifting her hands for her starving children.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.59,
-    "kjvQuote": []
-   }
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Intercession"
   ],
-  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -98,26 +50,10 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The speaker says he has seen affliction under the rod of God's anger and been led into darkness rather than light.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "darkness rather than light"
-     ],
-     "OriginalGuide": [
-      "has seen affliction under the rod of",
-      "the speaker says he"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
-   }
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Affliction"
   ],
-  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -125,52 +61,7 @@
   ]
  },
  "4": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The LORD's anger has burned Zion to its foundations, an outcome the nations thought impossible, and the poet blames prophets and priests who shed innocent blood.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "prophets and priests who shed innocent blood"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Watching for rescue from a nation that could not save them left the people's eyes worn out; misplaced trust deepens disappointment.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a nation that could not save"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.11,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Jerusalem fell because of the sins of her prophets and priests, who shed the blood of righteous people within the city.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "because of the sins of her prophets and"
-     ],
-     "OriginalGuide": [
-      "because of the sins of her prophets and",
-      "priests who shed the blood of",
-      "prophets and priests who shed"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.71,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -195,32 +86,15 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "The people ask the LORD to remember what has happened to them and to look closely at their disgrace.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "ask the lord to remember what has happened to them and to",
-      "the people ask the lord to remember what has happened to them",
-      "the lord to remember what has happened to them and to look",
-      "people ask the lord to remember what has happened to them and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.97,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
-    "text": "The people ask the LORD to turn them back to himself so they will return, and to renew their days as before.",
-    "risk": "elevated",
+    "text": "The survivors admit that only the LORD can bring them back to himself, and they ask him to make their days like the old ones again.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "the people ask the lord to",
-      "them back to himself"
+      "bring them back to himself and"
      ]
     },
-    "maxSeqSimToOriginal": 0.6,
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    }
   ],

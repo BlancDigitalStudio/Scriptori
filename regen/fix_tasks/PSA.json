@@ -5,12 +5,6 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "2-3"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -26,6 +20,10 @@
    ],
    "themes": [
     {
+     "title": "Delight in Scripture",
+     "summary": "Verse 2 locates this person's happiness in the law of the LORD, something they enjoy and keep pondering at every hour rather than merely obey."
+    },
+    {
      "title": "Spiritual Fruitfulness",
      "summary": "Someone rooted in God is pictured as a tree beside rivers of water whose leaves stay green and whose fruit comes at the right season."
     },
@@ -36,53 +34,8 @@
    ]
   }
  },
- "2": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-3"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 1-3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7, 6, 8",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "11, 10, 12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "From heaven the LORD laughs at their scheming, speaks in anger, and announces that he has already installed his king on Zion and named him his Son with the nations as his inheritance.",
-    "The psalm ends by urging the rulers of the earth to wise up, serve the LORD with reverent joy, honor the Son, and find blessing by taking refuge in him."
-   ],
-   "keyTakeaways": [
-    "Human resistance to God can look large and organized, yet from heaven's view it is empty plotting that cannot overturn what God has decided.",
-    "People often see God's rule as a restraint to escape, but the psalm presents it as the only safe place, ending with blessing for all who trust in the king.",
-    "The New Testament reads this psalm as pointing to Jesus as God's anointed Son, which invites Christians to see his kingship as both a warning and a welcome.",
-    "God's warning to the powerful comes with an invitation; even rulers set against him are given time to learn, change course and serve."
-   ],
-   "themes": []
-  }
- },
  "3": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "3-6"
-   },
    {
     "field": "themes",
     "index": 0,
@@ -93,6 +46,7 @@
   "keep": {
    "mainIdeas": [
     "The psalmist is surrounded by a growing crowd of enemies who claim that God will not rescue him.",
+    "Turning to God, the psalmist names the LORD as his protection and the one who restores his honor, recalls being answered, and says he slept safely and no longer fears huge armies.",
     "He calls on God to rise and save him, confident that the LORD defeats the wicked and that rescue and blessing belong to God's people."
    ],
    "keyTakeaways": [
@@ -119,12 +73,6 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "2-5"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 1",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -140,6 +88,10 @@
    ],
    "themes": [
     {
+     "title": "Belonging to God",
+     "summary": "Verse 3 gives the reason for the psalmist's confidence: the LORD has set the godly person apart for himself, so his call will not go unheard."
+    },
+    {
      "title": "Self-Examination",
      "summary": "Listeners are urged to stand in awe and avoid sin, searching their own hearts quietly while lying on their beds."
     },
@@ -150,166 +102,12 @@
    ]
   }
  },
- "6": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "6, 7",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Feeling crushed under God's discipline, the psalmist begs the LORD not to correct him in anger but to show mercy and heal a body and soul that are badly shaken.",
-    "He pleads for God to turn back and rescue him for the sake of his steady love, describing nights of groaning and tears that soak his bed and eyes worn out by grief.",
-    "Suddenly confident, he tells evildoers to leave because the LORD has heard his weeping and will accept his prayer, and his enemies will be put to shame."
-   ],
-   "keyTakeaways": [
-    "The Bible makes room for raw, physical grief in prayer; tears, exhaustion and sleepless nights can be offered honestly to God without being cleaned up first.",
-    "Asking God how long a hard season will last is not a lack of faith, and the psalmist rests that question on God's loyal love rather than on his own deserving.",
-    "Being heard by God can change a person's outlook before circumstances change, as the psalm turns from tears to confidence in a single breath."
-   ],
-   "themes": [
-    {
-     "title": "God's Mercy",
-     "summary": "He asks the LORD to turn, rescue his soul and save him because of God's steadfast mercy."
-    },
-    {
-     "title": "Heard Prayer",
-     "summary": "The LORD has listened to the sound of his weeping and will accept his prayer."
-    }
-   ]
-  }
- },
- "7": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "8, 3-5",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Hunted by an enemy who could tear him apart like a lion, the psalmist takes refuge in God and offers to accept ruin if he is truly guilty of the wrong he is accused of.",
-    "He calls on God to rise as judge over the nations, to vindicate his integrity, end the evil of the wicked and uphold the just, since God tests hearts and minds.",
-    "Unless the wicked turn, God's weapons are ready, and their schemes rebound on them like a pit they dig and fall into, leading the psalmist to praise God's righteousness."
-   ],
-   "keyTakeaways": [
-    "When falsely accused, the psalmist opens himself to God's scrutiny instead of simply defending himself, which is a humble way to seek justice.",
-    "God judges by what is in the heart, not just by outward appearance, which is both a comfort to the wronged and a warning to the deceitful.",
-    "God's anger against evil comes with a condition, if a person does not turn, which leaves the door open for repentance.",
-    "Evil often carries the seeds of its own collapse; plots against others tend to trap the one who plans them."
-   ],
-   "themes": [
-    {
-     "title": "Divine Justice",
-     "summary": "The righteous God examines hearts and inner motives, and the psalmist asks him to end wickedness and establish the just."
-    },
-    {
-     "title": "Self-Destructive Evil",
-     "summary": "The wicked man digs a pit and then falls into the very hole he made."
-    }
-   ]
-  }
- },
- "8": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "3-4"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalm opens and closes with wonder at how majestic the LORD's name is across the whole earth, his glory reaching beyond the skies.",
-    "Even the voices of small children and babies become a source of strength that silences God's enemies.",
-    "Gazing at the moon and stars, the psalmist marvels that God pays attention to humans and has given them honor and responsibility over animals, birds and sea creatures."
-   ],
-   "keyTakeaways": [
-    "Human worth is a gift from God, who crowned people with glory and honor; dignity is grounded in his care, not in our achievements.",
-    "Authority over creation is given by God, which implies people are stewards answerable to him rather than owners who can do as they like.",
-    "God chooses weakness, like the praise of infants, to put down hostile power, turning ordinary expectations of strength upside down."
-   ],
-   "themes": [
-    {
-     "title": "Human Dignity",
-     "summary": "God made humans only slightly below heavenly beings and placed honor and glory on them like a crown."
-    },
-    {
-     "title": "Creation's Wonder",
-     "summary": "Considering the heavens, moon and stars as the work of God's fingers moves the psalmist to amazement."
-    },
-    {
-     "title": "Stewardship",
-     "summary": null
-    }
-   ]
-  }
- },
- "9": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-6"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "1, 11"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "9, 10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The LORD reigns forever as a fair judge of the world and a stronghold for the oppressed who never abandons those who seek him or forgets the cry of the afflicted.",
-    "Asking for mercy from those who hate him, he declares that the nations fall into their own traps and asks God to rise so that people realize they are only mortals."
-   ],
-   "keyTakeaways": [
-    "Those who are poor or pushed aside may feel forgotten, but the psalm insists that God remembers their cry and their hope will not be lost forever.",
-    "Knowing God's character leads to trust; people who know his name lean on him because he does not abandon those who look for him.",
-    "Nations and powerful people need reminders that they are only human; pride forgets that limit, and God's judgment restores it.",
-    "God's justice is not random but reveals who he is; the way he judges makes him known."
-   ],
-   "themes": [
-    {
-     "title": "Righteous Judgment",
-     "summary": "The eternal LORD has set up his throne for judgment and will judge the world fairly and the peoples with uprightness."
-    },
-    {
-     "title": "Hope",
-     "summary": "The needy will not stay forgotten, and the hope of the afflicted will not perish forever."
-    }
-   ]
-  }
- },
  "10": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 1,
     "refs": "3-11"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 11",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "4, 3, 6",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -325,6 +123,14 @@
    ],
    "themes": [
     {
+     "title": "Divine Silence",
+     "summary": "The psalm opens by asking why the LORD keeps his distance in trouble, while the wicked in verse 11 treat that apparent absence as proof that God has forgotten."
+    },
+    {
+     "title": "Pride",
+     "summary": "Verse 4 traces the wicked man's refusal to seek God back to the pride on his face, which pushes God out of his thoughts altogether."
+    },
+    {
      "title": "Divine Advocacy",
      "summary": "God sees mischief and spite, and the helpless commit themselves to him as the helper of the fatherless."
     }
@@ -333,11 +139,6 @@
  },
  "11": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "6-7"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -348,7 +149,8 @@
   "keep": {
    "mainIdeas": [
     "Friends advise the psalmist to fly off like a bird to the hills because the wicked are aiming arrows in the dark and society's foundations seem to be crumbling.",
-    "He answers that the LORD is still on his throne in heaven, watching every person closely and testing the righteous while hating those who love violence."
+    "He answers that the LORD is still on his throne in heaven, watching every person closely and testing the righteous while hating those who love violence.",
+    "The psalm closes by picturing judgment falling like fire and storm on the wicked, while the righteous LORD, who loves justice, looks with favor on the upright."
    ],
    "keyTakeaways": [
     "When everything seems to be collapsing, panic says run, but faith looks up and remembers who is still on the throne.",
@@ -363,137 +165,6 @@
     {
      "title": "God's Throne",
      "summary": null
-    }
-   ]
-  }
- },
- "12": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "5",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalmist cries for help because loyal, godly people seem to have vanished and everyone speaks empty words, flattery and two-faced talk.",
-    "He asks God to silence boastful tongues that claim no one is their master, and the LORD answers that he will rise to protect the oppressed and the groaning poor.",
-    "In contrast to human lies, the LORD's words are as pure as refined silver, and he will guard his people even while the wicked strut around and vileness is celebrated."
-   ],
-   "keyTakeaways": [
-    "A culture can become saturated with spin and flattery, and the psalm honestly names how lonely that feels for someone trying to stay faithful.",
-    "Treating our words as our own property with no one to answer to is a form of pride that God takes seriously.",
-    "God's promises can be relied on because, unlike human talk, they have been tested and contain nothing false.",
-    "The groans of the poor move God to act, showing that his concern begins where human power ignores suffering."
-   ],
-   "themes": [
-    {
-     "title": "Trustworthy Words",
-     "summary": "The LORD's words are pure like silver refined in a clay furnace and purified seven times over."
-    },
-    {
-     "title": "Deceptive Speech",
-     "summary": "People speak empty things to one another with smooth lips and a divided heart."
-    }
-   ]
-  }
- },
- "13": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Four times the psalmist asks how long God will forget him and hide his face, while sorrow fills his days and his enemy gains the upper hand.",
-    "He pleads with the LORD to look and answer and to brighten his eyes, fearing death and his enemy's gloating if God does not act.",
-    "In a sudden turn he declares his trust in God's steadfast love, expects to rejoice in rescue and promises to sing because the LORD has been generous to him."
-   ],
-   "keyTakeaways": [
-    "Repeated, persistent complaint to God is a real form of prayer; the psalmist keeps talking to the very God who feels absent.",
-    "Wrestling alone with thoughts all day long can deepen sorrow, and bringing those thoughts to God is part of the way through.",
-    "Trust can be a choice made before feelings change, anchored in God's loyal love and the memory of his past goodness."
-   ],
-   "themes": [
-    {
-     "title": "Honest Prayer",
-     "summary": "He begs the LORD his God to consider and answer him and to give light to his eyes before he sleeps in death."
-    },
-    {
-     "title": "Steadfast Love",
-     "summary": "He has trusted in God's mercy and expects his heart to rejoice in God's salvation."
-    }
-   ]
-  }
- },
- "14": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "7, 5-6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The fool lives as if there were no God, and that inner denial produces corrupt and disgusting deeds.",
-    "Looking down from heaven for anyone who truly understands and seeks him, the LORD finds that all have turned aside and none does good.",
-    "Evildoers who devour God's people and mock the poor will be terrified because God is with the righteous, and the psalm longs for salvation to come from Zion."
-   ],
-   "keyTakeaways": [
-    "Denying God often begins in the heart rather than in argument, and it shows up in how a person treats others.",
-    "The psalm's verdict that no one does good on their own humbles everyone, and the New Testament uses it to show that all people need God's grace.",
-    "Those who exploit the vulnerable may mock their faith, but the LORD himself stands as refuge for the poor.",
-    "The final longing for God to restore his people shows that the answer to human corruption must come from God, not from human effort."
-   ],
-   "themes": [
-    {
-     "title": "Folly",
-     "summary": "The fool tells himself there is no God, and corruption and vile deeds follow."
-    },
-    {
-     "title": "Universal Sin",
-     "summary": null
-    }
-   ]
-  }
- },
- "15": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 1",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalm asks who may live in the LORD's tent and stay on his holy hill, raising the question of what kind of person can live near a holy God.",
-    "The answer describes someone whose life and inner speech are honest, who does not gossip or harm a neighbor, honors those who fear God and keeps promises even when costly.",
-    "Such a person refuses to exploit others through interest on loans or bribes against the innocent, and the psalm says they will never be shaken."
-   ],
-   "keyTakeaways": [
-    "Closeness to God is tied to everyday ethics: honesty, how we talk about others and how we handle money all matter to him.",
-    "Truthfulness starts in the heart, not merely on the lips, so integrity includes being honest with ourselves.",
-    "Keeping a promise even when it hurts reflects a faithful character that values the word given over personal convenience.",
-    "Refusing to profit from another's weakness or to bend justice for money is part of what godliness looks like in public life."
-   ],
-   "themes": [
-    {
-     "title": "Faithful Promises",
-     "summary": "This person swears an oath even to his own harm and does not change his word."
-    },
-    {
-     "title": "Economic Justice",
-     "summary": "He does not lend money at interest or take a bribe to harm the innocent, and he will not be moved."
     }
    ]
   }
@@ -539,12 +210,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "13-15"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "8, 7",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -560,6 +225,10 @@
    ],
    "themes": [
     {
+     "title": "Tender Protection",
+     "summary": "Verse 8 uses two intimate pictures for God's care, guarding the psalmist like the apple of the eye and hiding him in the shadow of his wings."
+    },
+    {
      "title": "Sincerity",
      "summary": "God has examined his heart and visited him at night, finding nothing, and he has resolved not to sin with his mouth."
     },
@@ -570,58 +239,12 @@
    ]
   }
  },
- "18": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "16, 17-19",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The king declares his love for the LORD, piling up images like rock, fortress, shield and high tower, and recalls crying out to God when death's ropes and floods closed in.",
-    "God answers in a dramatic storm, shaking the earth, riding the wind, thundering and shooting lightning, then reaching down from above to pull the king out of deep waters into a spacious place.",
-    "Reflecting on God's faithfulness to the upright, the king credits God with his strength, victories and rule over nations and ends with praise for mercy to his anointed and his descendants."
-   ],
-   "keyTakeaways": [
-    "Love for God can grow out of experiences of rescue; the psalm begins with affection, not just duty.",
-    "When we feel overwhelmed and outmatched, God is pictured as stooping down personally to grab hold of the one who cries to him.",
-    "God's rescue is rooted in his delight in his servant, suggesting that his care flows from relationship and not mere duty.",
-    "God deals with people in ways that match their hearts, showing mercy to the merciful while resisting the twisted and the proud.",
-    "Real strength is received rather than self-made; the king credits his success, steady feet and light in darkness to God."
-   ],
-   "themes": [
-    {
-     "title": "God as Refuge",
-     "summary": "The LORD is called a rock, fortress, deliverer, shield, horn of salvation and high tower for the one who trusts him."
-    },
-    {
-     "title": "God's Faithfulness",
-     "summary": "God's way is perfect, his word proves true, and he shields all who trust in him."
-    }
-   ]
-  }
- },
  "19": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 1,
     "refs": "7-11"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7, 8-10",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "14, 12-13",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -639,6 +262,14 @@
     {
      "title": "General Revelation",
      "summary": "The heavens announce God's glory and the sky displays the work of his hands."
+    },
+    {
+     "title": "Scripture's Power",
+     "summary": "Verse 7 credits the law of the LORD with power to bring a person back to life inwardly and to give real wisdom to those with little experience."
+    },
+    {
+     "title": "Heart and Speech",
+     "summary": "The closing prayer in verse 14 offers both spoken words and private reflections to the LORD, called the psalmist's strength and redeemer, hoping they will please him."
     }
    ]
   }
@@ -646,32 +277,16 @@
  "20": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "5-6"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7, 8",
-    "summary": "sentence"
-   },
-   {
     "field": "themes",
     "index": 1,
     "refs": "1, 2-4",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "6",
     "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
     "The people pray for their king on a day of trouble, asking God to answer, protect, send help from the sanctuary, accept his offerings and grant his plans.",
+    "The people promise to celebrate the king's victory with banners raised in God's name, and a voice then declares certainty that the LORD will rescue his anointed with powerful help from heaven.",
     "Contrasting those who trust in chariots and horses, the people declare that they rely on the LORD's name, and they close with a plea for God to save."
    ],
    "keyTakeaways": [
@@ -679,76 +294,14 @@
     "Military power and resources can become objects of trust, but the psalm points to God's character as the only reliable foundation.",
     "Confidence in God can be voiced before the outcome is visible, as the people speak of victory while still asking for help."
    ],
-   "themes": []
-  }
- },
- "21": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-6"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The king trusts the LORD and remains steady through God's steadfast love, and the psalm then speaks of God's hand finding and consuming all his enemies.",
-    "The psalm ends by calling on the LORD to be lifted high in his own strength so that the people can sing of his power."
-   ],
-   "keyTakeaways": [
-    "A king's success is credited entirely to God's gifts, a reminder that honor and position are things received rather than earned on our own.",
-    "Stability comes from God's steadfast love, not from status; even a crowned king stands firm only because he trusts.",
-    "The hard language about enemies reflects confidence that evil plans against God will fail; it expresses God's justice rather than a call for personal revenge.",
-    "Worship ultimately focuses on God's strength rather than the king's, keeping the spotlight where it belongs."
-   ],
    "themes": [
     {
-     "title": "Answered Prayer",
-     "summary": "God has given the king what his heart desired and has not refused the request of his lips."
+     "title": "Misplaced Trust",
+     "summary": "Verse 7 contrasts nations that count on chariots and horses with God's people, who hold on to the name of the LORD, and verse 8 shows which side is left standing."
     },
     {
-     "title": "Divine Judgment",
-     "summary": null
-    }
-   ]
-  }
- },
- "22": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "27, 28-31",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalmist cries out that God has forsaken him and does not answer day or night, even though God is holy and rescued Israel's ancestors when they trusted him.",
-    "Mocked as less than human and surrounded by enemies pictured as bulls, lions and dogs, he describes his body wasting away, his hands and feet attacked and his clothes divided by lots.",
-    "After begging God to come near and save him, he breaks into praise among the congregation, announcing that God heard the afflicted and that all nations and future generations will worship him."
-   ],
-   "keyTakeaways": [
-    "Feeling abandoned by God can be voiced in prayer; the psalmist still calls him my God while asking why he seems absent.",
-    "Remembering God's past faithfulness, to our ancestors and to us from birth, can anchor us when present experience feels empty.",
-    "The gospels show Jesus praying this psalm on the cross, which suggests that he entered fully into human suffering and abandonment.",
-    "God does not look away from the suffering of the afflicted; the psalm insists he heard the cry even when it seemed he was silent.",
-    "One person's deliverance becomes a story told to the nations and to people not yet born, so personal rescue opens out into worldwide worship."
-   ],
-   "themes": [
-    {
-     "title": "Abandonment",
-     "summary": "The psalmist asks his God why he has been forsaken and why help seems so far from his groaning."
-    },
-    {
-     "title": "Suffering Servant",
-     "summary": "His enemies split his garments among themselves and gamble for his clothing."
+     "title": "Assurance",
+     "summary": "In verse 6 the mood shifts to certainty, as the speaker states that the LORD rescues his anointed and will answer him from heaven with the strength of his right hand."
     }
    ]
   }
@@ -759,16 +312,12 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-3"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "5-6"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "Even when walking through the darkest valley where death seems near, the writer refuses to be ruled by fear because the shepherd is present with rod and staff."
+    "Even when walking through the darkest valley where death seems near, the writer refuses to be ruled by fear because the shepherd is present with rod and staff.",
+    "God then appears as a generous host honoring his guest before enemies, and the writer expects goodness and loyal love to pursue him for life, ending with a lasting home in the LORD's house."
    ],
    "keyTakeaways": [
     "Being cared for by God does not mean skipping dark seasons; the psalm expects deep valleys but finds that the shepherd walks through them with his sheep.",
@@ -798,17 +347,6 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-2"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "3-4"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "8, 7, 9-10",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -818,6 +356,7 @@
    ],
    "keyTakeaways": [
     "Since everything and everyone belongs to God, nothing we hold is ultimately ours; that reality invites humility and grateful stewardship.",
+    "Coming near God is not casual; the psalm links access to his presence with both outward conduct and inner motives, which invites honest self-examination before worship.",
     "Integrity in speech matters to God; refusing to make deceitful promises is part of what marks people who truly seek him.",
     "Worship begins with recognizing who God is; the repeated question about the King of glory pushes the reader to see his strength and majesty clearly."
    ],
@@ -829,18 +368,16 @@
     {
      "title": "Holiness",
      "summary": "Only those whose hands are clean and hearts pure, who do not chase empty things or swear falsely, may stand on the LORD's hill."
+    },
+    {
+     "title": "Divine Kingship",
+     "summary": "Verse 8 answers the question posed to the gates by identifying the King of glory as the LORD himself, powerful and proven victorious in battle."
     }
    ]
   }
  },
  "25": {
   "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 5, 9, 12",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 1,
@@ -863,124 +400,18 @@
    ],
    "themes": [
     {
+     "title": "Divine Guidance",
+     "summary": "Verse 4 turns the psalmist's prayer into a request for instruction, wanting to learn the LORD's ways and paths rather than chart a route of his own."
+    },
+    {
      "title": "Waiting on God",
      "summary": null
     }
    ]
   }
  },
- "26": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 11",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalmist asks the LORD to judge and examine him, claiming he has walked with integrity and kept God's steadfast love before his eyes.",
-    "He describes refusing to sit with deceitful and wicked people, and instead coming to God's altar with clean hands to give thanks and tell of God's wonders.",
-    "He asks not to share the fate of violent and bribe-taking people, renews his commitment to integrity, and promises to bless the LORD among the gathered people."
-   ],
-   "keyTakeaways": [
-    "Inviting God to search our hearts takes courage; the psalm shows someone willing to be tested rather than hiding behind appearances.",
-    "The writer's integrity rests on trust in God and a steady awareness of his love, not on pride in personal goodness.",
-    "The company we choose shapes us, and the psalmist deliberately keeps distance from deceit and corruption.",
-    "Love for God's house leads naturally to public thanksgiving, telling others about the good things God has done."
-   ],
-   "themes": [
-    {
-     "title": "Worship",
-     "summary": "He loves the place where God's house stands and his glory lives, and goes around the altar giving thanks aloud."
-    },
-    {
-     "title": "Separation from Evil",
-     "summary": null
-    }
-   ]
-  }
- },
- "27": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "4, 8",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Calling the LORD his light, rescue and stronghold, the writer declares he will not be afraid even if enemies attack or an entire army surrounds him.",
-    "His single great desire is to live near God, gazing on his beauty and seeking him in the temple, where he expects shelter in trouble and reasons to sing.",
-    "The tone turns to urgent prayer as he begs God not to hide or abandon him amid false accusers, then ends by urging himself and others to wait for the LORD with courage."
-   ],
-   "keyTakeaways": [
-    "Fear loses some of its power when we remember who God is; the psalm answers its own questions about fear by naming the LORD as light and strength.",
-    "Having one central desire, to be near God and know him, can steady a life that is pulled in many directions.",
-    "Confidence and anxious pleading sit side by side in this psalm, showing that real faith can move between bold trust and desperate prayer.",
-    "Even if the closest human relationships fail, the writer trusts that the LORD will take him in, offering hope to those who feel rejected."
-   ],
-   "themes": [
-    {
-     "title": "Courage",
-     "summary": "Because the LORD is light, rescue and the strength of his life, the psalmist sees no one worth fearing."
-    },
-    {
-     "title": "Waiting",
-     "summary": "The closing call is to wait for the LORD and take heart, trusting him to make the heart strong."
-    }
-   ]
-  }
- },
- "28": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "6, 2",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalmist cries to the LORD as his rock, afraid that if God stays silent he will be like those going down to death, and lifts his hands toward the holy place.",
-    "He asks not to be swept away with hypocrites who speak friendly words while planning harm, and calls on God to repay them for what they have done.",
-    "Praising God for hearing his prayer, he calls the LORD his strength and shield, and then prays for God's anointed king and for the whole people to be saved and carried."
-   ],
-   "keyTakeaways": [
-    "God's silence can feel like a kind of death to people who depend on him, and the psalm gives permission to say that honestly.",
-    "Saying peaceful words while hiding harmful intentions is a serious wrong; the psalm treats such hypocrisy as deserving God's judgment.",
-    "Prayers for justice can be brought to God instead of being carried out by our own hands; the writer leaves repayment in God's hands.",
-    "A shift from pleading to praise within one prayer shows that being heard by God can change our outlook even before circumstances change."
-   ],
-   "themes": [
-    {
-     "title": "Divine Justice",
-     "summary": "The psalmist asks God to repay evildoers according to their deeds and the work of their hands."
-    },
-    {
-     "title": "God as Protector",
-     "summary": "The LORD is named as strength and shield, and the heart that trusted him is helped and bursts into song."
-    }
-   ]
-  }
- },
  "29": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-2"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 1, 9",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -990,6 +421,7 @@
   ],
   "keep": {
    "mainIdeas": [
+    "The psalm begins by calling on the mighty to honor the LORD for his glory and power, and to bow before him as the holy and beautiful one he is.",
     "A powerful storm is described as the voice of the LORD thundering over waters, snapping cedars of Lebanon, flashing fire and shaking the wilderness.",
     "The LORD is enthroned above the flood as King forever, and the psalm closes with a promise that he gives strength and peace to his people."
    ],
@@ -1001,300 +433,18 @@
    ],
    "themes": [
     {
+     "title": "Worship",
+     "summary": "Verse 2 treats honoring the LORD's name as a debt owed to him and calls for worship shaped by holiness, and by verse 9 his temple rings with talk of his glory."
+    },
+    {
      "title": "God's Power",
      "summary": "The LORD's voice is pictured breaking even the great cedars of Lebanon."
     }
    ]
   }
  },
- "30": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "5, 11",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalmist praises the LORD for lifting him up, healing him after he cried for help, and keeping him from going down to death while enemies hoped to gloat.",
-    "He invites God's faithful people to sing, explaining that God's anger is brief while his favor brings life, and that grief in the night gives way to morning joy.",
-    "He recalls how his confident prosperity collapsed when God hid his face, how he pleaded for mercy, and how God turned his mourning into dancing and lasting thanks."
-   ],
-   "keyTakeaways": [
-    "Times of ease can breed overconfidence; the writer admits he once believed nothing could shake him, until he learned how much he depended on God.",
-    "Sorrow is real and may last a whole night, but the psalm insists it is not the final word for those whom God restores.",
-    "Praying in desperate moments can include honest reasoning with God, as the writer asks what praise could come from his dead body.",
-    "Rescue is meant to lead to gratitude that is spoken aloud, so the writer vows not to stay silent but to thank God always."
-   ],
-   "themes": [
-    {
-     "title": "Healing",
-     "summary": "After crying out to the LORD, the writer was healed and brought back from the edge of the grave."
-    },
-    {
-     "title": "Thanksgiving",
-     "summary": "The writer's mourning is replaced by dancing and his sackcloth by gladness, so he will thank God forever."
-    }
-   ]
-  }
- },
- "31": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "5"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Taking refuge in the LORD as rock and fortress, the psalmist asks to be freed from a hidden trap and entrusts his very life into God's hand.",
-    "He describes deep grief, failing strength, guilt, and being shunned by neighbors and forgotten like a broken pot while enemies plot to kill him.",
-    "Holding on to the confession that his times are in God's hand, he asks for rescue, praises God's stored-up goodness, and urges the faithful to love the LORD and take courage."
-   ],
-   "keyTakeaways": [
-    "Isolation and slander can make a person feel like a cracked, discarded jar; the psalm gives words to that pain instead of hiding it.",
-    "Believing that our times are in God's hand does not erase danger, but it moves ultimate control of our life away from our enemies.",
-    "Panic can lead us to conclude God has abandoned us, yet the writer admits he spoke hastily and that God had heard him all along.",
-    "God's goodness is described as treasure set aside for those who honor and trust him, sheltering them from proud people and quarrelsome tongues."
-   ],
-   "themes": [
-    {
-     "title": "Trust",
-     "summary": "The psalmist commits his spirit into God's hand, confident that the God of truth has redeemed him."
-    },
-    {
-     "title": "God's Sovereignty",
-     "summary": "Declaring that his times are in God's hand, the writer asks for rescue from those hunting him."
-    },
-    {
-     "title": "Shelter",
-     "summary": "God hides those who trust him in the secret place of his presence, away from human pride and attacking words."
-    }
-   ]
-  }
- },
- "32": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2, 5",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalm opens by calling people blessed when their wrongdoing is forgiven, their sin covered, and the LORD no longer counts guilt against them.",
-    "The writer recalls how hiding his sin wore him down body and soul under God's heavy hand, until he confessed openly and was forgiven.",
-    "God promises to instruct and guide, warning against being stubborn like a mule, and the psalm ends contrasting the sorrows of the wicked with the mercy surrounding those who trust."
-   ],
-   "keyTakeaways": [
-    "Unconfessed sin can weigh on the whole person, affecting body and spirit; keeping silent about it is not neutral.",
-    "Forgiveness comes on the other side of honest confession; once the writer stopped hiding, God pardoned him.",
-    "Real happiness is linked here not to success or comfort but to being forgiven and living without deceit before God; the apostle Paul later drew on these lines in Romans.",
-    "God prefers to guide people who respond willingly rather than having to restrain them like animals that only move by force."
-   ],
-   "themes": [
-    {
-     "title": "Confession",
-     "summary": "When the writer admitted his sin and stopped hiding his guilt, the LORD forgave it."
-    },
-    {
-     "title": "Guidance",
-     "summary": "God promises to teach the way to go and to guide with his watchful eye."
-    }
-   ]
-  }
- },
- "33": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "18, 19, 22",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The upright are called to praise the LORD with skilled music and a new song because his word is right, his works faithful, and the earth full of his goodness.",
-    "By simply speaking, God created the heavens and gathered the seas, and his plans stand forever while the schemes of nations come to nothing.",
-    "Looking down on all humanity, the LORD knows every heart; armies and war horses cannot save, but his eye is on those who hope in his mercy."
-   ],
-   "keyTakeaways": [
-    "Praise is fitting for people who know God's goodness, and the call to play skillfully suggests worship deserves our best effort.",
-    "The God who made everything by his word is not threatened by human plans; his purposes outlast every nation's strategy.",
-    "Military strength, wealth and physical power are poor places to put ultimate trust; the psalm calls them empty for real safety.",
-    "God sees every person and understands what drives them, which can be both sobering and comforting.",
-    "Hope in God is expressed as patient waiting, with a prayer that his mercy would match the trust his people place in him."
-   ],
-   "themes": [
-    {
-     "title": "Creation",
-     "summary": "The heavens and all their stars came into being through the LORD's word and the breath of his mouth."
-    },
-    {
-     "title": "God's Sovereignty",
-     "summary": "Whatever the LORD plans stands for all time, while the plans of nations are brought to nothing."
-    }
-   ]
-  }
- },
- "34": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2-3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "18, 17, 19",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The writer resolves to praise the LORD constantly and invites humble people to join him, testifying that God heard him and freed him from his fears.",
-    "Readers are urged to experience for themselves that the LORD is good, and are taught that honoring God means guarding the tongue, turning from evil, and pursuing peace.",
-    "The LORD listens to the righteous and stays close to the brokenhearted, rescuing them from their many troubles while evil ultimately destroys the wicked."
-   ],
-   "keyTakeaways": [
-    "Praise grows when shared; the writer wants others to magnify God together with him, not just watch him worship alone.",
-    "God's goodness is something to be tasted and tested by experience, not only believed in theory.",
-    "A good life, according to this psalm, involves practical choices: honest speech, avoiding evil, doing good and actively chasing peace.",
-    "Faithful people still face many afflictions; the psalm does not promise an easy life but promises God's nearness and rescue.",
-    "People who are crushed in spirit are not overlooked; the LORD is described as especially near to them."
-   ],
-   "themes": [
-    {
-     "title": "God's Goodness",
-     "summary": "People are invited to taste and see for themselves that the LORD is good and that trusting him brings blessing."
-    }
-   ]
-  }
- },
- "35": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "17, 22",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalmist asks the LORD to take up shield and spear on his behalf, and prays that those hunting him without reason would be shamed and caught in their own traps.",
-    "He describes how people he had cared for, even fasting and grieving when they were sick, repaid him with false accusations and mocking delight at his trouble.",
-    "Asking how long God will only watch, he pleads for God to wake up and judge rightly, and looks ahead to praising God with those who support his cause."
-   ],
-   "keyTakeaways": [
-    "When we are attacked unfairly, we can bring the whole case to God and ask him to be our defender rather than taking revenge into our own hands.",
-    "Being repaid with evil for kindness is a deep wound; the psalm honestly records the pain of betrayal by people one had prayed and mourned for.",
-    "Asking God how long he will wait is not a lack of faith but an honest part of prayer in Scripture.",
-    "Prayers that ask God to shame enemies are cries for justice from someone wronged; they do not license personal cruelty but entrust the outcome to a righteous judge."
-   ],
-   "themes": [
-    {
-     "title": "Divine Justice",
-     "summary": "The psalmist asks God to arm himself with shield and buckler and rise up to help him against those fighting him."
-    },
-    {
-     "title": "Betrayal",
-     "summary": "Those he had grieved and fasted for when they were sick paid back his goodness with evil and false charges."
-    }
-   ]
-  }
- },
- "36": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "5, 7, 10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalm portrays a wicked person who has no fear of God, flatters himself, speaks deceitfully, and lies awake planning harm without rejecting evil.",
-    "In sharp contrast, it celebrates the LORD's love reaching the heavens, his faithfulness, his deep justice, and the shelter and abundance he gives to people who trust him.",
-    "The writer asks God to keep showing love to those who know him and to protect him from the proud, picturing evildoers fallen and unable to rise."
-   ],
-   "keyTakeaways": [
-    "Self-deception is part of how evil grows; the wicked person here flatters himself so much that he cannot see his own sin.",
-    "What we think about at night and in private reveals our direction; the evildoer plans harm in bed and drifts into a bad path.",
-    "God's love and faithfulness are bigger than human wickedness, so dwelling on his character can steady us when evil seems loud.",
-    "Real life and real understanding come from God himself; the psalm pictures him as the spring of life and the light by which we see."
-   ],
-   "themes": [
-    {
-     "title": "Human Sinfulness",
-     "summary": "The wicked person has no awe of God at all, and his sin speaks to him from deep inside."
-    },
-    {
-     "title": "Source of Life",
-     "summary": "Life flows from God like a spring, and only in his light do people truly see."
-    }
-   ]
-  }
- },
- "37": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7, 9, 34",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "11, 9, 29",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalm urges readers not to fret over or envy evildoers, because their success is brief, but to trust the LORD, do good, delight in him, and commit their way to him.",
-    "Though the wicked plot and attack the poor and upright, their weapons will turn on themselves, while the LORD upholds the righteous and cares for them in hard times.",
-    "An older voice reflects on what he has seen, urging readers to turn from evil, keep God's way and wait for him, since the wicked vanish but the upright find peace."
-   ],
-   "keyTakeaways": [
-    "Anger and envy at people who get ahead by doing wrong can eat away at us; the psalm counsels calm trust instead of stewing.",
-    "Delighting in God changes what we want; the promise about the heart's desires is tied to finding our joy in him first.",
-    "Having a little with integrity is better than great wealth gained by wickedness, a message that runs against common values.",
-    "Good people still stumble, but the psalm assures that God's hand keeps them from being thrown down for good.",
-    "This psalm takes a long view; it asks readers to look at how lives end over time rather than judge by the success of the moment."
-   ],
-   "themes": [
-    {
-     "title": "Trust",
-     "summary": "Handing one's path over to the LORD and trusting him leads to his acting on one's behalf."
-    }
-   ]
-  }
- },
  "39": {
   "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 4, 11",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7, 12",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -1314,41 +464,14 @@
     "Chasing wealth and status is called empty busyness, since no one knows who will end up with what they gathered.",
     "When everything else proves fragile, the writer asks what he is waiting for and concludes that his hope can rest only in the Lord."
    ],
-   "themes": []
-  }
- },
- "40": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 1, 13",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8, 6-7",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "After waiting patiently, the writer tells how the LORD heard him, pulled him out of a muddy pit, set him on solid rock and gave him a new song that leads others to trust.",
-    "He says God wants a listening, obedient heart more than sacrifices, declares his delight in doing God's will, and describes telling the gathered people about God's faithfulness.",
-    "Surrounded again by troubles and his own sins, he asks God to hurry to rescue him and shame those seeking his life, confessing he is poor and needy yet remembered by God."
-   ],
-   "keyTakeaways": [
-    "Waiting on God is not passive; the writer waited and cried out, and God bent down to listen.",
-    "Our stories of rescue can draw other people toward trusting God when they see what he has done for us.",
-    "Ritual without an obedient heart misses what God most wants; the book of Hebrews later applies these words to Jesus' willing obedience.",
-    "Past deliverance does not mean future trouble will never come; the same psalm moves from celebration back to urgent need.",
-    "Feeling poor and needy is not a barrier to God; the psalm ends with the comfort that the Lord still thinks about such a person."
-   ],
    "themes": [
     {
-     "title": "Testimony",
-     "summary": "He has not kept God's faithfulness and saving help hidden but has told them openly to the great assembly."
+     "title": "Life's Brevity",
+     "summary": "Verse 5 compares a human lifetime to a handbreadth, so small before God that even a person at their strongest amounts to little more than vapor."
+    },
+    {
+     "title": "Hope in God",
+     "summary": "Having seen how fleeting everything is, the psalmist in verse 7 turns to the Lord as the only place his expectation can safely rest."
     }
    ]
   }
@@ -2556,17 +1679,6 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-6"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "19-20"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "11, 10, 12",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -2577,12 +1689,17 @@
    "keyTakeaways": [
     "Faith does not always bring instant relief. The psalmist prays and still cannot be comforted, and Scripture includes that honestly rather than hiding it.",
     "Hard questions about whether God still cares can be asked directly to him. The psalm models doubt that keeps talking to God instead of walking away.",
-    "Remembering is a deliberate choice. The turning point comes when the psalmist decides to think on what God has done rather than only on his own pain."
+    "Remembering is a deliberate choice. The turning point comes when the psalmist decides to think on what God has done rather than only on his own pain.",
+    "God's guidance can be real even when it cannot be traced. Israel never saw his footprints in the sea, yet they reached safety through ordinary human leaders like Moses and Aaron."
    ],
    "themes": [
     {
      "title": "Sleepless Anguish",
      "summary": null
+    },
+    {
+     "title": "Remembrance",
+     "summary": "Deciding to recall the LORD's works and his wonders of old becomes the psalmist's way out of despair, redirecting both his thoughts and his conversation."
     },
     {
      "title": "Hidden Guidance",
@@ -2591,198 +1708,8 @@
    ]
   }
  },
- "78": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "11, 42"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "38, 39",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalmist, speaking as a teacher, insists on telling the next generation God's mighty deeds and laws so they will trust God and not repeat their ancestors' stubbornness.",
-    "He recounts how God split the sea, led by cloud and fire, and gave water from rock and manna and meat in the desert, yet Israel kept doubting and testing him.",
-    "After recalling the plagues on Egypt and the gift of the land, the psalm describes Israel's idolatry and God's rejection of Shiloh, then his choice of Judah, Zion and the shepherd David."
-   ],
-   "keyTakeaways": [
-    "Faith is meant to be passed down. Parents and elders are called to tell children about God's works so each generation can place its hope in him.",
-    "Words of repentance can be shallow. After judgment the people sought God, but their flattering speech hid hearts that were not truly loyal.",
-    "God's patience is remarkable. Knowing people are fragile, like a breeze that passes, he often held back his anger and forgave instead of destroying them.",
-    "Good leadership combines a sincere heart with real skill. David is pictured guiding God's people with integrity and capable hands."
-   ],
-   "themes": [
-    {
-     "title": "Generational Faith",
-     "summary": "The fathers are told not to hide God's praises, power and wonders from their children but to show them to the next generation."
-    },
-    {
-     "title": "Unbelief",
-     "summary": "In the wilderness the people doubted whether God could set a table of food for them in the desert."
-    }
-   ]
-  }
- },
- "79": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "5-9"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2-3",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The people lament that foreign nations have invaded Jerusalem, defiled the temple, left it in ruins and left the bodies of God's servants unburied for birds and animals.",
-    "They ask God to answer the taunt 'Where is their God?' by avenging his servants and hearing the prisoners' groans, promising to thank him forever as his flock."
-   ],
-   "keyTakeaways": [
-    "Lament gives words to collective horror. The psalm does not soften the scene of a ruined city and unburied dead; it brings that grief straight to God.",
-    "Confession and complaint can share the same prayer. The people ask for rescue and, at the same time, ask God to cleanse their sins.",
-    "The strongest appeal is to God's own reputation. They ask him to act so his name is honored, not simply so their suffering ends.",
-    "God is asked to notice the groans of prisoners and those condemned to die, a reminder that he sees people others have written off."
-   ],
-   "themes": [
-    {
-     "title": "Forgiveness",
-     "summary": null
-    },
-    {
-     "title": "God's Name",
-     "summary": "The people ask why other nations should be allowed to sneer and ask where Israel's God is."
-    }
-   ]
-  }
- },
- "80": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 7, 19",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "1",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The people call on God as the Shepherd of Israel, enthroned above the cherubim, to wake up his strength and save them, repeating a refrain asking him to restore them and let his face shine.",
-    "They picture Israel as a vine God brought out of Egypt and planted until it filled the land, now left with broken walls for passersby and wild boars to ravage.",
-    "They beg God to look down and care for the vine he planted and strengthen the man at his right hand, promising not to turn away again."
-   ],
-   "keyTakeaways": [
-    "Real restoration starts with God turning toward us. The repeated refrain shows that the people's deepest need is God's favor shining on them again.",
-    "Suffering can feel like eating and drinking tears. Scripture gives room to say plainly that sorrow has become someone's daily bread.",
-    "God's past care becomes the basis for a bold request. Because he planted the vine so carefully, the people dare to ask why he let it be trampled.",
-    "Renewed life and renewed faithfulness are linked. The people ask God to revive them so they can keep calling on his name."
-   ],
-   "themes": [
-    {
-     "title": "Broken Protection",
-     "summary": "The people ask why God has broken down the vine's walls so everyone walking by can strip its fruit."
-    }
-   ]
-  }
- },
- "81": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "16, 13-14",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Israel is called to sing loudly and play instruments at the appointed new moon festival, a celebration God established when he brought them out of Egypt.",
-    "God speaks, recalling how he lifted burdens off their shoulders, answered them in trouble and tested them at Meribah, and commands them to worship no foreign god.",
-    "God grieves that his people refused to listen, so he let them follow their own plans, though he longed to defeat their enemies and feed them richly."
-   ],
-   "keyTakeaways": [
-    "Joyful, loud worship has a place in God's people's life; celebration is part of remembering who rescued them.",
-    "God's commands rest on what he has already done. He reminds Israel that he freed them from slavery before he asks for their exclusive loyalty.",
-    "One of the saddest outcomes is being left to our own desires. God letting people go their own way is presented as a serious consequence, not a freedom.",
-    "God's longing for his people is real. His wish that they had listened shows a heart that wanted to bless them, not simply to control them."
-   ],
-   "themes": [
-    {
-     "title": "Joyful Worship",
-     "summary": null
-    },
-    {
-     "title": "Exclusive Loyalty",
-     "summary": "God commands that no foreign god be found among his people and that they not bow to any other god."
-    }
-   ]
-  }
- },
- "82": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "3-5"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 4",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God takes his place in a great assembly and judges among those called 'gods', accusing them of unfair rulings that favor the wicked.",
-    "Though called gods and children of the Most High, they will die like ordinary people, and the psalmist calls on God himself to rise and judge the earth."
-   ],
-   "keyTakeaways": [
-    "Anyone entrusted with authority answers to God. Those who judge others are themselves under his judgment, especially for how they treat the powerless.",
-    "Justice is not abstract; it means actually protecting orphans, the poor and the needy from people who would exploit them.",
-    "No title or rank lifts a person above death. Even the mighty fall like everyone else, which puts human power in its place and points to God as true judge."
-   ],
-   "themes": [
-    {
-     "title": "Accountability",
-     "summary": "God stands in the assembly of the mighty and passes judgment among those called gods."
-    },
-    {
-     "title": "Mortality",
-     "summary": "Despite their high status, these rulers will die like ordinary men and fall like any prince."
-    }
-   ]
-  }
- },
  "83": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "9-18"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 3, 5",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -2793,7 +1720,8 @@
   "keep": {
    "mainIdeas": [
     "The psalmist urges God not to stay silent, because a coalition of enemies is plotting to wipe Israel out so its name will be forgotten.",
-    "The alliance is named, including Edom, Moab, Ammon, Amalek, the Philistines, Tyre and Assyria, all joined against God's people."
+    "The alliance is named, including Edom, Moab, Ammon, Amalek, the Philistines, Tyre and Assyria, all joined against God's people.",
+    "He asks God to treat them as he treated Midian, Sisera and Jabin, driving them off like stubble in a storm so they are shamed and everyone learns the LORD alone is Most High."
    ],
    "keyTakeaways": [
     "God's silence can feel unbearable when danger is real. The psalm gives permission to ask God, urgently, to stop being still and act.",
@@ -2803,6 +1731,10 @@
    ],
    "themes": [
     {
+     "title": "Conspiracy",
+     "summary": "The enemies' scheme in verse 4 aims at total destruction, seeking to end Israel's existence as a nation and erase every memory of its name."
+    },
+    {
      "title": "God's Silence",
      "summary": null
     }
@@ -2811,12 +1743,6 @@
  },
  "84": {
   "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "6, 5, 7",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -2840,6 +1766,10 @@
     {
      "title": "Longing for God",
      "summary": "The psalmist's soul yearns and even faints for the LORD's courts, and his heart and body cry out to the living God."
+    },
+    {
+     "title": "Pilgrim Strength",
+     "summary": "Verse 6 shows that pilgrims who rely on God do more than endure the dry valley of Baca; their passage turns it into a place of wells and rain-filled pools."
     }
    ]
   }
@@ -2856,18 +1786,6 @@
     "index": 0,
     "refs": "6, 4-7",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "2, 3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "10, 11",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -2881,42 +1799,14 @@
     "Listening is part of prayer. The psalmist stops to hear what God will say, and the warning not to return to folly shows peace is meant to change how people live.",
     "In God's character, qualities that seem to pull apart, like mercy and truth or righteousness and peace, come together and fit."
    ],
-   "themes": []
-  }
- },
- "86": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-7"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "11, 12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "He declares that no god compares with the LORD, that all nations will come to worship him, and asks to be taught God's way with an undivided heart.",
-    "Facing proud and violent people who ignore God, he calls on God's compassion and asks for strength and a sign of favor that will shame his enemies."
-   ],
-   "keyTakeaways": [
-    "We can come to God on the basis of his character rather than our track record; the psalmist grounds his plea in God being good and ready to forgive.",
-    "A divided heart is a real struggle. Asking God to unite our heart to honor him admits we need help to be wholehearted.",
-    "Wanting to learn God's way is part of praying in trouble. Even under pressure, the psalmist asks to be taught, not only to be rescued.",
-    "When people around us act without any regard for God, the steady answer is to remember who he is: compassionate, gracious, patient and faithful."
-   ],
    "themes": [
     {
-     "title": "God's Mercy",
-     "summary": "The Lord is described as full of compassion and grace, slow to anger and abundant in mercy and truth."
+     "title": "Forgiveness",
+     "summary": "The psalm looks back on a time when God pardoned his people's iniquity, covered every sin and set aside the full heat of his anger."
     },
     {
-     "title": "God's Uniqueness",
-     "summary": "Among all the gods none is like the Lord, and no works compare with his."
+     "title": "Harmony",
+     "summary": "Verse 10 pictures mercy and truth, righteousness and peace, as companions coming together, showing God's qualities working in unity rather than competing."
     }
    ]
   }
@@ -2927,12 +1817,6 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "4-6"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "4, 5-6",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -2951,6 +1835,10 @@
      "summary": "Glorious things are said about Zion, which is called the city of God."
     },
     {
+     "title": "Inclusion",
+     "summary": "Verse 4 lists Rahab, Babylon, Philistia, Tyre and Ethiopia among those who know God, a surprising roll call treating foreign peoples as native members of Zion."
+    },
+    {
      "title": "Source of Joy",
      "summary": "Singers and instrument players declare that every one of their springs is found in Zion."
     }
@@ -2963,17 +1851,6 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "6-9"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "15"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "6, 3-5",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -2984,9 +1861,14 @@
    "keyTakeaways": [
     "Not every prayer ends on a bright note. This psalm closes in darkness, showing that Scripture has room for people whose suffering has not lifted.",
     "Keeping on talking to God is itself faith. Even when he feels rejected, the psalmist still addresses the LORD as the God of his salvation and prays every morning.",
-    "Isolation is one of suffering's deepest wounds. The psalmist grieves losing friends and loved ones as much as his physical distress."
+    "Isolation is one of suffering's deepest wounds. The psalmist grieves losing friends and loved ones as much as his physical distress.",
+    "For some people suffering is lifelong. The psalmist describes affliction since his youth that has worn him down to confusion, and the Bible lets that experience stand without a quick fix."
    ],
    "themes": [
+    {
+     "title": "Despair",
+     "summary": "Verse 6 reveals the depth of his despair as he describes being placed by God in the lowest pit, in darkness and the deeps, as good as dead."
+    },
     {
      "title": "Persistent Prayer",
      "summary": "Despite everything, he keeps crying to the LORD and plans for his prayer to meet God each morning."
@@ -2998,37 +1880,456 @@
    ]
   }
  },
- "102": {
+ "90": {
   "replace": [
    {
     "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-2"
+   },
+   {
+    "field": "mainIdeas",
     "index": 1,
-    "refs": "12-22"
+    "refs": "3-11"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 1, 4",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "6, 5, 10",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "12",
+    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "A suffering person pours out a raw complaint, describing a wasting body, sleepless loneliness like a lone bird, mocking enemies and a sense of being under God's anger.",
-    "Though his own life feels cut short, he contrasts the aging heavens and earth with God, who never changes, and finds hope for the children of God's servants."
+    "The people ask God to teach them to count their days wisely, to return with mercy that makes them glad, and to make the work of their hands last."
    ],
    "keyTakeaways": [
-    "Scripture gives words to people who feel physically wrecked and utterly alone. Bringing that honest misery to God is a form of prayer, not a lack of faith.",
-    "The God who rules from heaven bends down to hear the groaning of prisoners and the prayers of people with nothing, so no one is too low to be noticed.",
-    "When our own days feel short and fragile, God's unchanging nature becomes the anchor that our hope can rest on.",
-    "The psalmist expects his story to be written down so that future generations will praise the LORD, reminding us that faith is passed on through remembered rescues."
+    "Our sense of security is best anchored in someone older than the mountains. God's eternity is the steady backdrop against which our short lives make sense.",
+    "Facing the shortness of life honestly is a path to wisdom, not despair; counting our days helps us decide what really matters.",
+    "Even our hidden sins are fully visible to God. The psalm treats this seriously instead of brushing it aside, which makes his mercy all the more needed.",
+    "Ordinary work matters to God. The people ask him to establish the work of their hands, hoping their daily labor will have lasting value."
+   ],
+   "themes": []
+  }
+ },
+ "91": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-2"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 2, 9",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Using images of a bird sheltering its young under its wings, the psalm describes God protecting the faithful from traps, plague, terror at night and arrows by day.",
+    "God himself speaks at the end, promising to rescue, answer, be present in trouble with, and honor the one who loves him and knows his name."
+   ],
+   "keyTakeaways": [
+    "Protection in this psalm starts with relationship. The promises are tied to dwelling near God and making him one's refuge, not to a formula or charm.",
+    "Trust in God can loosen fear's grip; the psalm addresses specific fears of night and day and sets God's faithfulness against each of them.",
+    "God promises to be with his people in trouble, not merely to keep trouble away. His presence in hard times is part of the comfort here.",
+    "This psalm is poetry of confidence, not a guarantee that believers never suffer. Jesus refused to use its words to force God's hand, which is a guide for reading it."
    ],
    "themes": [
     {
-     "title": "Lament",
-     "summary": "The sufferer feels his days vanishing like smoke and his bones burning like a fireplace, describing deep bodily and emotional distress."
+     "title": "God's Protection",
+     "summary": "God covers his people with his feathers, gives shelter under his wings, and his truth acts as their shield."
     },
     {
-     "title": "God's Eternity",
-     "summary": "Even the earth and heavens will wear out like old clothes and be changed, but God remains the same with years that never end."
+     "title": "God's Presence",
+     "summary": "When the one who loves God calls, God will answer and be with him in trouble, rescuing and honoring him."
+    }
+   ]
+  }
+ },
+ "92": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-5"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "12-15"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "refs": "1-2"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 2-4",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "12, 13",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Senseless people do not realize that the wicked, though they sprout like grass, are headed for destruction, while the LORD is exalted forever."
+   ],
+   "keyTakeaways": [
+    "The success of the wicked is short-lived compared with God's permanence. What looks impressive now may wither, while the LORD remains on high.",
+    "Aging does not have to mean fading. People rooted in God can keep growing and bearing fruit when they are old.",
+    "A fruitful life points beyond itself. The flourishing of the righteous serves to show that God is upright and dependable as a rock."
+   ],
+   "themes": [
+    {
+     "title": "Lifelong Fruitfulness",
+     "summary": "Those planted in God's house will still produce fruit in old age and stay full of life."
+    }
+   ]
+  }
+ },
+ "93": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-2"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "3-4"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "5"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 2",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "4, 3",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "5",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [],
+   "keyTakeaways": [
+    "The stability of the world rests on God's rule, not on human control. Because he reigns, the ground under our lives is not finally shaky.",
+    "Overwhelming forces can be loud without being in charge. The psalm admits the roar of the waters while insisting the LORD is stronger.",
+    "God's word and his holiness go together; what he says can be trusted, and the place where he is worshiped is to reflect his purity."
+   ],
+   "themes": []
+  }
+ },
+ "94": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "8-15"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The psalmist calls on God, the judge of the earth to whom vengeance belongs, to act against proud people who crush God's people and murder widows, foreigners and orphans.",
+    "Recalling how God's mercy held him up when his foot was slipping and comforted his anxious thoughts, he trusts God to defend him and bring the wicked's evil back on them."
+   ],
+   "keyTakeaways": [
+    "Crying out for justice is right when the vulnerable are harmed. The psalm is moved especially by violence against widows, outsiders and fatherless children.",
+    "Assuming God does not see is foolish. The Creator of eyes and ears is not blind or deaf to what people do.",
+    "God's correction can be a blessing. Being taught and disciplined by him is described as a sign of his care, not his rejection.",
+    "Anxiety is not a sign of failed faith; when the psalmist's thoughts multiplied, God's comfort brought him joy.",
+    "Injustice can wear the clothing of law. The psalm warns that corrupt rulers can frame harm through legal decrees, and God has no partnership with them."
+   ],
+   "themes": [
+    {
+     "title": "Divine Justice",
+     "summary": "The psalmist calls on God, to whom vengeance belongs, to shine forth and repay the proud as judge of the earth."
     },
     {
-     "title": "Compassion",
-     "summary": "The LORD looks down from his holy place to hear prisoners groaning and to free those sentenced to die."
+     "title": "God's Knowledge",
+     "summary": "The one who planted the ear surely hears, and the one who formed the eye surely sees."
+    },
+    {
+     "title": "Sustaining Mercy",
+     "summary": "When the psalmist said his foot was slipping, the LORD's mercy held him up."
+    }
+   ]
+  }
+ },
+ "95": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-5"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "6, 1-2",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "5, 4",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "It calls them to bow and kneel before the LORD their maker, since they are the people he shepherds and the sheep under his care.",
+    "The mood shifts to warning: today, if they hear God's voice, they must not harden their hearts like the wilderness generation who tested God and were barred from his rest."
+   ],
+   "keyTakeaways": [
+    "Worship has more than one posture. The psalm moves from loud, joyful singing to quiet kneeling, and both fit the God who made us.",
+    "Belonging to God as his sheep is the reason for bowing before him; worship grows out of knowing whose we are.",
+    "Responding to God has an urgency about it. The word 'today' warns against putting off listening until our hearts have grown hard.",
+    "Seeing God's works does not guarantee trust. The wilderness generation watched him act for years and still went astray in their hearts."
+   ],
+   "themes": [
+    {
+     "title": "Hardened Hearts",
+     "summary": "If they hear God's voice today, they are told not to harden their hearts as Israel did in the wilderness."
+    }
+   ]
+  }
+ },
+ "96": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-3"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "4-9"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "3, 2, 10",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "9, 6",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "13, 10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The nations are to hear that the LORD reigns, and heaven, earth, sea, fields and forests are pictured rejoicing because he is coming to judge the world fairly."
+   ],
+   "keyTakeaways": [
+    "Good news about God is meant to be shared widely; the psalm pushes praise outward to all peoples, not just to one nation.",
+    "False gods are empty compared with the Creator. What people make into idols cannot match the one who made the heavens.",
+    "God's coming judgment is pictured as something to celebrate, because he judges with righteousness and truth rather than corruption.",
+    "Worship involves the whole person and even the whole creation; offering, reverence and joy all belong together before God."
+   ],
+   "themes": []
+  }
+ },
+ "97": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "3-7"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 9",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "2, 6",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "10, 11",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The LORD reigns, so the whole earth and distant coastlands are told to rejoice, though he is surrounded by clouds and darkness and his throne rests on righteousness and justice.",
+    "Zion rejoices in God's judgments, and those who love the LORD are called to hate evil, trusting him to protect them and give light and gladness to the upright."
+   ],
+   "keyTakeaways": [
+    "God's rule is both mysterious and morally solid. Clouds and darkness surround him, yet his throne is built on what is right and just.",
+    "Boasting in idols ends in shame. Anything treated as ultimate besides God will eventually prove empty.",
+    "Loving God includes rejecting evil; the psalm links devotion to him with a real distaste for wrongdoing.",
+    "Joy for the upright is pictured as seed already sown; light and gladness are planted for them even if the harvest is still growing."
+   ],
+   "themes": []
+  }
+ },
+ "98": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-3"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "7-9"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "4, 5-6",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "All the earth is urged to shout for joy and make loud music to the LORD the King with harps, voices, trumpets and horns."
+   ],
+   "keyTakeaways": [
+    "Fresh acts of God call for fresh praise. The new song is a response to what he has actually done, not routine words.",
+    "God's faithfulness to Israel became a display for the whole world; his loyalty to his promises was meant to be seen by every nation.",
+    "Fair judgment is good news. Creation rejoices at God's coming because he will set things right with equity."
+   ],
+   "themes": [
+    {
+     "title": "Salvation",
+     "summary": "Every corner of the earth has seen how God saved, after he remembered his mercy and faithfulness toward Israel."
+    },
+    {
+     "title": "Creation's Joy",
+     "summary": "The rivers are pictured clapping their hands and the hills singing together before the LORD."
+    }
+   ]
+  }
+ },
+ "99": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "6-9"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "9, 3, 5",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "6, 7-8",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The LORD reigns, enthroned between the cherubim and great in Zion, so the peoples should tremble and praise his awesome name because he is holy.",
+    "The mighty King loves justice and has established fairness and righteousness in Israel, so the people are called to exalt him and worship at his footstool."
+   ],
+   "keyTakeaways": [
+    "God's holiness is the heartbeat of this psalm. The repeated line that he is holy reminds worshipers that he is unlike anyone else and worthy of awe.",
+    "Real power in God's hands is joined to a love of justice; his strength is used to establish what is fair and right.",
+    "God both forgives and holds people accountable. Even with leaders who prayed and obeyed, he pardoned them while still dealing with their wrong deeds.",
+    "Leaders and ordinary worshipers alike stand before the same holy God; even honored figures like Moses and Samuel are remembered mainly as people who called on him."
+   ],
+   "themes": [
+    {
+     "title": "Justice",
+     "summary": "The King's strength loves justice, and God has set up fairness and righteousness in Jacob."
+    }
+   ]
+  }
+ },
+ "100": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "3"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "4-5"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "3",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "5",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Every land is invited to shout joyfully to the LORD, serve him gladly and come into his presence singing."
+   ],
+   "keyTakeaways": [
+    "Serving God is meant to be glad, not grudging. The psalm pairs service with joy and singing.",
+    "Knowing we were made by God and belong to him reshapes identity; we are not self-made but cared for like sheep in his pasture.",
+    "Thankfulness is the doorway into worship, and it rests on God's goodness, lasting mercy and faithfulness that does not run out across generations."
+   ],
+   "themes": [
+    {
+     "title": "Thanksgiving",
+     "summary": "Worshipers are invited to come through his gates with thanks and into his courts with praise."
     }
    ]
   }
@@ -3039,18 +2340,6 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-5"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "12, 3, 10",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "13, 8, 14",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -3067,265 +2356,16 @@
    ],
    "themes": [
     {
+     "title": "Forgiveness",
+     "summary": "Verse 12 uses the endless gap between east and west to show how completely the LORD has carried our transgressions away from us."
+    },
+    {
+     "title": "Fatherly Compassion",
+     "summary": "Verse 13 likens the LORD's tender care for those who fear him to a father's pity for his children, a care rooted in knowing how fragile they are."
+    },
+    {
      "title": "Human Frailty",
      "summary": "A person's life is like grass or a field flower that a passing wind blows away, leaving no trace behind."
-    }
-   ]
-  }
- },
- "104": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "21, 27-30"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalm pictures the LORD as a majestic King wrapped in light, who set the earth on firm foundations and commanded the flood waters to stay within their boundaries.",
-    "It celebrates how God waters the land and provides food, shelter and seasons for animals and people alike, from wild goats and lions to farmers at work.",
-    "Marveling at the sea and all creatures who depend on God for food and breath, the psalmist vows lifelong praise and prays that sin would disappear from the earth."
-   ],
-   "keyTakeaways": [
-    "The natural world is not random background; the psalm treats springs, trees, birds and even night itself as evidence of God's careful wisdom.",
-    "God provides not only bread for survival but wine and oil that bring joy, showing a Creator who cares about delight as well as need.",
-    "Ordinary daily work, going out in the morning and laboring until evening, fits within the rhythm God built into creation.",
-    "Wonder at creation naturally leads to worship and to longing for a world free of the wickedness that spoils it."
-   ],
-   "themes": [
-    {
-     "title": "Creation",
-     "summary": "The psalmist exclaims that God's works are many and varied, all made in wisdom, so the earth overflows with his riches."
-    },
-    {
-     "title": "Providence",
-     "summary": "All creatures look to God to supply their food at the right time, and when he opens his hand they are filled."
-    },
-    {
-     "title": "Joyful Praise",
-     "summary": "The psalmist resolves to sing to the LORD for as long as he lives, finding his thoughts about God sweet."
-    }
-   ]
-  }
- },
- "105": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "8, 9-11, 42",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Israel is called to give thanks, seek the LORD and remember his wonders, because he has kept the covenant promise of Canaan he made to Abraham, Isaac and Jacob.",
-    "The psalm traces God's protection of the small, wandering family of patriarchs and his use of Joseph, sold as a slave and imprisoned, to prepare a way through famine.",
-    "It recounts how God sent Moses and Aaron, struck Egypt with plagues, then led, fed and watered Israel in the wilderness and brought them into the land to obey his laws."
-   ],
-   "keyTakeaways": [
-    "Remembering God's past faithfulness is presented as an act of worship; telling the story of what he has done strengthens trust for the present.",
-    "God's promises do not depend on the size or strength of his people. He protected Abraham's family when they were only a handful of outsiders.",
-    "Joseph's story shows that painful seasons of waiting and unjust suffering can be part of how God tests a person and accomplishes a larger purpose.",
-    "The psalm credits every step of the rescue from Egypt to God, from the plagues to the cloud, fire, quail and water from the rock.",
-    "God's gifts come with a purpose. The land was given so that his people would keep his ways, linking grace with grateful obedience."
-   ],
-   "themes": [
-    {
-     "title": "Remembrance",
-     "summary": "The descendants of Abraham and Jacob are urged to recall the amazing works, signs and rulings that God has done."
-    },
-    {
-     "title": "Providence",
-     "summary": "Before the famine struck, God sent Joseph ahead of his family, though Joseph was first sold into slavery."
-    }
-   ]
-  }
- },
- "106": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-7"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "6, 47",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "44-45, 1, 8",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalm lists Israel's repeated rebellions after the exodus, including craving, envying Moses, worshiping the golden calf, rejecting the land and joining Baal worship.",
-    "Even in the land they adopted pagan practices, including child sacrifice, yet God heard their cries again and again, so the psalm ends by asking him to gather and save his people."
-   ],
-   "keyTakeaways": [
-    "Honest confession includes owning our own sin, not just blaming previous generations. The psalmist says plainly that 'we' have sinned along with our ancestors.",
-    "Getting what we demand is not always a blessing. Israel received their request but suffered inner emptiness alongside it.",
-    "Forgetting what God has done is shown to be the root of drifting away; the people quickly lost sight of his wonders and turned elsewhere.",
-    "Absorbing the values of the surrounding culture led Israel step by step into horrific evil, a sober warning about how slowly compromise can deepen.",
-    "God's patience is remarkable. Despite repeated rebellion, he listened when his people cried out and remembered his covenant."
-   ],
-   "themes": [
-    {
-     "title": "Idolatry",
-     "summary": "At Horeb the people made a metal calf and traded the glory of God for the image of a grass-eating ox."
-    }
-   ]
-  }
- },
- "107": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8, 1-2, 15, 21, 31",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Those the LORD has rescued are called to thank him, and the psalm illustrates with wanderers lost in the desert and prisoners in darkness who cried out and were delivered.",
-    "Further scenes show sick people near death because of their own folly and sailors caught in a violent storm, both rescued when they called on the LORD.",
-    "The closing section describes God turning fertile land into desert and wilderness into springs, humbling princes and lifting up the poor, and urges the wise to reflect on his love."
-   ],
-   "keyTakeaways": [
-    "The repeated pattern of trouble, a cry for help and rescue shows that it is never too late to call on God, whatever led us into distress.",
-    "Some suffering in the psalm comes from people's own rebellion and foolishness, yet God still responds to their cries with rescue.",
-    "Being rescued should lead to telling the story. Those who have experienced God's help are invited to speak up and give public thanks.",
-    "God satisfies deep longing, not only physical need, filling the hungry soul with good things.",
-    "Careful reflection on how God works in history and in individual lives is presented as the path to understanding his steadfast love."
-   ],
-   "themes": [
-    {
-     "title": "Deliverance",
-     "summary": "When the sailors cried out in their trouble, the LORD calmed the storm, quieted the waves and brought them to the harbor they wanted."
-    },
-    {
-     "title": "Reversal",
-     "summary": "God pours contempt on princes and sends them wandering, yet raises the poor out of their affliction."
-    }
-   ]
-  }
- },
- "108": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 5",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "He asks God to rescue his beloved people and recalls God's holy declaration that Israel's territories belong to him and that neighboring nations like Moab, Edom and Philistia will be subdued.",
-    "Facing a fortified city, he admits God seems to have rejected them, yet asks for help, declaring human help useless and trusting God for victory."
-   ],
-   "keyTakeaways": [
-    "A settled heart can choose praise before circumstances change; the psalmist praises first and asks for help afterward.",
-    "Worship is meant to reach beyond our own group. The psalmist wants to praise God openly among all peoples.",
-    "Feeling rejected by God and still turning to him for help can exist side by side in genuine faith.",
-    "Relying ultimately on human strength is called empty; real courage comes from trusting that God is the one who wins the battle."
-   ],
-   "themes": [
-    {
-     "title": "Confident Worship",
-     "summary": "Because his heart is settled, the psalmist calls his harp and lyre to wake as he rises early to sing."
-    },
-    {
-     "title": "Dependence",
-     "summary": "The psalmist asks God for help in trouble because the help that humans offer is worthless."
-    }
-   ]
-  }
- },
- "109": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "21-31"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "31, 21-22, 26",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The psalmist begs God not to stay silent, because liars he has treated with love and kindness are attacking him with hateful words and repaying good with evil.",
-    "A long series of harsh curses asks that the persecutor lose his position, family, possessions and memory, because he loved cursing and hounded the poor and brokenhearted."
-   ],
-   "keyTakeaways": [
-    "Betrayal by people we have treated kindly is one of the deepest hurts, and Scripture allows us to bring that pain to God in full force.",
-    "Rather than taking revenge himself, the psalmist turns his outrage into prayer and leaves judgment in God's hands.",
-    "The harsh requests focus on a specific evil: a person who refused mercy and preyed on the poor and broken. God takes such cruelty seriously.",
-    "When others curse us, we can still ask for God's blessing; their words do not have the final say over our lives.",
-    "The psalm closes with a picture of God standing at the right side of the poor, defending them against those who condemn them."
-   ],
-   "themes": [
-    {
-     "title": "Betrayal",
-     "summary": "The psalmist's enemies paid him back with evil for good and hatred in return for his love."
-    },
-    {
-     "title": "Divine Justice",
-     "summary": "The persecutor is condemned because he forgot to show kindness and hunted down the poor, needy and brokenhearted."
-    }
-   ]
-  }
- },
- "110": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-2"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "4",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "This king's people offer themselves willingly on the day of his power, and the LORD swears an unbreakable oath that he is a priest forever like Melchizedek.",
-    "The Lord at the king's right hand will crush hostile rulers and judge the nations, and the king will be refreshed along the way and lift his head in victory."
-   ],
-   "keyTakeaways": [
-    "The New Testament reads this psalm as pointing to Jesus, who is described as seated at God's right hand; it shapes how Christians understand his authority.",
-    "A ruler who is also a permanent priest joins power with the work of bringing people to God, a combination Hebrews explores in depth.",
-    "God's promises here are sealed by an oath he will not take back, which speaks to the reliability of his purposes."
-   ],
-   "themes": [
-    {
-     "title": "Judgment",
-     "summary": "The Lord at the king's right hand will strike down kings on the day his anger is revealed."
     }
    ]
   }
@@ -3336,17 +2376,6 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "4-6"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "4"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "10",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -3356,10 +2385,15 @@
    ],
    "keyTakeaways": [
     "God's works are worth studying; people who enjoy them search them out, suggesting faith grows through careful attention, not only feeling.",
+    "God wants his deeds remembered, not just experienced once. Recalling what he has done helps people recognize his kindness and tender heart toward them.",
     "Wisdom begins with a right posture toward God, a reverent awe that shows itself in doing what he commands.",
     "God's commands are presented as trustworthy and lasting rather than arbitrary, because they come from his truth and uprightness."
    ],
    "themes": [
+    {
+     "title": "Reverent Awe",
+     "summary": "In verse 10 awe toward the LORD is treated as the foundation stone of all wisdom, with good understanding growing among those who keep his commandments."
+    },
     {
      "title": "Redemption",
      "summary": "God sent rescue to his people and established his covenant forever, so his name is holy and awe-inspiring."
@@ -3377,24 +2411,6 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-3"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 5",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "6, 5",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "7-8, 9",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -3407,7 +2423,20 @@
     "People who feel discarded or overlooked matter to God, who delights in restoring dignity to the poor and needy.",
     "The psalm honors the deep sorrow of a childless woman by naming her joy as something God cares about; the verse celebrates a gift rather than promising one to every reader."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "Majesty",
+     "summary": "Verse 4 places the LORD high over every nation and sets his glory above the heavens, which leads straight into the question of who could compare with him."
+    },
+    {
+     "title": "Divine Humility",
+     "summary": "Verse 6 shows the God who lives on high stooping low simply to look at heaven and earth, a striking picture of greatness that bends down."
+    },
+    {
+     "title": "Reversal",
+     "summary": "Verses 7-8 show the LORD lifting the poor from the dust and the needy from the dunghill and giving them seats among the princes of his people."
+    }
+   ]
   }
  },
  "114": {
@@ -3416,12 +2445,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "7-8"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7, 2",
-    "summary": "sentence"
    },
    {
     "field": "themes",
@@ -3442,6 +2465,10 @@
    ],
    "themes": [
     {
+     "title": "Awe",
+     "summary": "Verse 7 answers the poem's playful questions: the whole earth ought to shake in the presence of the Lord, the God of Jacob."
+    },
+    {
      "title": "Provision",
      "summary": "God transformed a rock into a pool and hard flint into a spring of water."
     }
@@ -3452,24 +2479,14 @@
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "refs": "4-8"
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "refs": "9-18"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "9, 10-11",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "The psalm asks God to act for the glory of his own name and love, not his people's, answering nations who mock by asking where Israel's God is."
+    "The psalm asks God to act for the glory of his own name and love, not his people's, answering nations who mock by asking where Israel's God is.",
+    "The nations' idols are mocked as silver and gold made by people, with mouths, eyes, ears and feet that never work, and those who trust them end up just as lifeless."
    ],
    "keyTakeaways": [
     "Real worship redirects credit away from ourselves; the psalm begins by refusing glory and giving it to God's name.",
@@ -3485,75 +2502,10 @@
     {
      "title": "Idolatry",
      "summary": "Those who make idols and everyone who trusts in them will become like those powerless images."
-    }
-   ]
-  }
- },
- "116": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-4"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "12-13, 17",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Reflecting on God's grace, he tells his soul to rest, because God saved him from death, tears and stumbling, even when he despaired of people.",
-    "Asking how he can repay God, he resolves to lift the cup of salvation, keep his vows publicly and offer thanks as God's servant in Jerusalem's temple courts."
-   ],
-   "keyTakeaways": [
-    "Love for God here grows out of experience: being heard in desperate trouble produces lifelong trust and prayer.",
-    "After a crisis, the soul may need to be told to rest again, remembering how generously God has acted.",
-    "The deaths of God's faithful people are costly and significant in his sight, not unnoticed or cheap.",
-    "Gratitude becomes concrete through public thanksgiving and keeping promises made to God."
-   ],
-   "themes": [
-    {
-     "title": "Answered Prayer",
-     "summary": "Because the LORD bent down to listen to his voice, the psalmist will call on him for the rest of his life."
     },
     {
-     "title": "Rest",
-     "summary": "The psalmist tells his soul to return to its rest because the LORD has been generous to him."
-    }
-   ]
-  }
- },
- "117": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "In the shortest psalm, every nation and people on earth is summoned to praise the LORD.",
-    "The reason given is that God's love toward his people is powerful, overwhelming their need.",
-    "The psalm closes by declaring that the LORD's faithfulness lasts forever, followed by a final call to praise."
-   ],
-   "keyTakeaways": [
-    "Praise of Israel's God was always meant to be global; even this brief psalm looks beyond one nation to all peoples.",
-    "Worship does not need to be long to be full. Two verses hold both a call to praise and solid reasons for it.",
-    "God's love and truth are the foundation for praise, not changing moods or circumstances."
-   ],
-   "themes": [
-    {
-     "title": "Steadfast Love",
-     "summary": "The LORD's kindness toward his people is described as great and powerful."
-    },
-    {
-     "title": "Faithfulness",
-     "summary": "The truth of the LORD continues forever, giving a lasting reason for praise."
+     "title": "Trust",
+     "summary": "Verse 9 calls Israel to put its confidence in the LORD, grounding that call in his role as help and shield for those who depend on him."
     }
    ]
   }
@@ -3569,18 +2521,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "19-29"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2-4, 29",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "22, 23",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -3596,40 +2536,16 @@
    ],
    "themes": [
     {
-     "title": "Courage",
-     "summary": "With the LORD on his side, the psalmist will not be afraid of what any person can do to him."
-    }
-   ]
-  }
- },
- "120": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7, 6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Remembering that the LORD heard him before, the psalmist asks to be rescued from people who lie about him and deceive.",
-    "He addresses the deceitful tongue directly, saying its punishment will be like a warrior's sharp arrows and burning coals.",
-    "He grieves living for so long among people like distant, hostile tribes who hate peace and answer his words of peace with war."
-   ],
-   "keyTakeaways": [
-    "Lies and slander do real damage, and God hears those who suffer under them.",
-    "Wanting peace does not guarantee others will respond peacefully; sometimes the faithful must live with ongoing hostility.",
-    "Feeling like an outsider in one's own surroundings is a real experience of faith, and it can become the starting point of a journey toward God."
-   ],
-   "themes": [
-    {
-     "title": "Deception",
-     "summary": "The psalmist prays to be delivered from lying lips and a tongue that deceives."
+     "title": "Enduring Mercy",
+     "summary": "The first and final verses bracket the psalm with the same call to thanksgiving, grounding all its praise in the LORD's goodness and a mercy that has no end."
     },
     {
-     "title": "Answered Prayer",
-     "summary": "When he was in distress he called out to the LORD, and the LORD answered him."
+     "title": "Courage",
+     "summary": "With the LORD on his side, the psalmist will not be afraid of what any person can do to him."
+    },
+    {
+     "title": "Unexpected Choice",
+     "summary": "Verse 22 uses a building image in which a stone the builders discarded ends up holding the most important place at the corner, a turnaround credited to the LORD."
     }
    ]
   }
@@ -3640,27 +2556,11 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-2"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "3-4"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "2, 1",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "4, 3",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "God is pictured as a guardian who keeps his people's footing steady and never dozes off, because the one watching over Israel never sleeps.",
     "Like shade beside a traveler, the LORD protects day and night and watches over every going out and coming in, now and forever."
    ],
    "keyTakeaways": [
@@ -3672,6 +2572,14 @@
     {
      "title": "God's Protection",
      "summary": "The LORD is the keeper who acts as shade at the traveler's right hand."
+    },
+    {
+     "title": "Creator's Help",
+     "summary": "Verse 2 locates the psalmist's help not in the hills themselves but in the LORD who made heaven and earth, the one greater than everything he made."
+    },
+    {
+     "title": "Vigilance",
+     "summary": "Verse 4 assures that the keeper of Israel never grows drowsy or drifts off, so his watch over his people has no gaps."
     }
    ]
   }
@@ -3682,17 +2590,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "6-9"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "6-8"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 4",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -3702,9 +2599,14 @@
    ],
    "keyTakeaways": [
     "Going to worship together can be a source of real gladness, not just duty, especially when others invite us along.",
-    "Worship and justice belong together; the city that held God's house also held the courts where judgment was given."
+    "Worship and justice belong together; the city that held God's house also held the courts where judgment was given.",
+    "Caring about the place where God's people gather includes praying for its peace; love for a community shows itself in seeking its good for the sake of others."
    ],
    "themes": [
+    {
+     "title": "Joyful Worship",
+     "summary": "Verse 1 recalls the gladness the psalmist felt at an invitation to go up to the house of the LORD, the same journey the tribes make to give thanks."
+    },
     {
      "title": "Peace",
      "summary": "People are urged to pray for Jerusalem's peace, with those who love the city enjoying security."
@@ -3720,35 +2622,13 @@
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "refs": "1"
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "refs": "2"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 1",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "4",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "The psalmist turns his gaze upward to the LORD, who reigns in the heavens.",
     "They plead for mercy because they are worn out by the scorn of comfortable, arrogant people."
    ],
    "keyTakeaways": [
@@ -3756,16 +2636,24 @@
     "Contempt from proud and comfortable people can wear the soul down, and it is right to name that weariness before God.",
     "When we have no strength left to argue, a simple repeated cry for mercy is enough to bring to God."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "Dependence",
+     "summary": "Verse 2 compares the people to servants and a maiden watching the hand of a master or mistress, waiting on the LORD until his mercy arrives."
+    },
+    {
+     "title": "Mercy",
+     "summary": "Verse 3 doubles its plea for the LORD's mercy because the people have absorbed more contempt than they can bear."
+    },
+    {
+     "title": "Contempt",
+     "summary": "Verse 4 names the source of their weariness: the mocking of comfortable people at ease and the disdain of the proud."
+    }
+   ]
   }
  },
  "124": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-3"
-   },
    {
     "field": "themes",
     "index": 1,
@@ -3775,6 +2663,7 @@
   ],
   "keep": {
    "mainIdeas": [
+    "Israel is invited to admit that if the LORD had not taken their side when enemies attacked, they would have been swallowed alive by their enemies' fury.",
     "The danger is pictured as a flood that would have swept over them completely.",
     "Praising God, they describe escaping like a bird from a broken trap and declare that their help is in the LORD, the Creator."
    ],
@@ -3799,11 +2688,6 @@
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "refs": "1"
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "refs": "2-3"
    },
@@ -3817,16 +2701,12 @@
     "index": 0,
     "refs": "1, 2",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "4, 5",
-    "summary": "sentence"
    }
   ],
   "keep": {
-   "mainIdeas": [],
+   "mainIdeas": [
+    "Those who trust the LORD are compared to Mount Zion, a mountain that stays firmly in place and lasts forever."
+   ],
    "keyTakeaways": [
     "Stability in life comes from trusting God, not from avoiding every storm.",
     "God's presence is pictured as surrounding his people on every side, like protective mountains.",
@@ -3837,6 +2717,10 @@
     {
      "title": "God's Presence",
      "summary": "Just as mountains ring Jerusalem, the LORD surrounds his people now and always."
+    },
+    {
+     "title": "Two Paths",
+     "summary": "Verses 4-5 set two outcomes side by side: God's goodness for the upright in heart, and removal with evildoers for those who turn to crooked ways."
     }
    ]
   }

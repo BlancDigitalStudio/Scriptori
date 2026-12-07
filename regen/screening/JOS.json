@@ -15,14 +15,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Up on the roof, Rahab explains to the spies that Jericho has been terrified ever since hearing about the Red Sea and the defeat of Sihon and Og, and she confesses the LORD as God over all.",
+    "text": "Up on the roof, Rahab tells the spies that news of the Red Sea and the defeat of Sihon and Og has drained Jericho's courage, and she confesses that Israel's God rules everywhere.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "the red sea and the defeat of sihon and og"
+      "news of the red sea and the defeat of sihon and og"
      ]
     },
-    "maxSeqSimToOriginal": 0.37,
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    }
   ],
@@ -75,8 +75,8 @@
     "matches": {
      "NIV": [
       "of the lord of all the earth",
-      "the ark of the lord",
-      "that the living god is"
+      "that the living god is",
+      "the ark of the lord"
      ],
      "OriginalGuide": [
       "that the living god is"
@@ -114,20 +114,24 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The twelve stones were to serve as a lasting reminder, so that when children asked about them, parents could explain how the Jordan stopped flowing before the ark.",
+    "text": "The twelve stones were meant to spark children's questions, giving parents the chance to explain how the Jordan stopped flowing when the ark of the covenant went through.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "the ark of the covenant went"
+     ],
+     "EverydayScripture": [
+      "the ark of the covenant"
+     ],
      "OriginalGuide": [
-      "the jordan stopped flowing before the ark"
+      "the jordan stopped flowing"
      ]
     },
     "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Remembrance"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -139,31 +143,15 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Near Jericho, Joshua meets an armed man who identifies himself as commander of the LORD's army; Joshua bows to the ground and is told to remove his sandals on holy ground.",
+    "text": "Near Jericho Joshua confronts an armed stranger who turns out to be the commander of the LORD's army rather than an ally of either side; Joshua bows in worship and removes his sandals.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "commander of the lords army",
-      "to remove his sandals"
+      "the commander of the lords army",
+      "and removes his sandals"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "The manna stopped the day after Israel first ate Canaan's grain. God's way of providing can change from miraculous to ordinary, and both forms come from the same faithful hand.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the manna stopped the day after"
-     ],
-     "OriginalGuide": [
-      "the manna stopped the day after israel"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    },
    {
@@ -185,14 +173,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Before any battle plans are given, the commander of the LORD's army makes Joshua take off his sandals, because the ground near Jericho has become holy.",
+    "text": "Joshua's bare feet before the commander of the LORD's army show that reckoning with God's presence came before any plan for taking Jericho.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "the commander of the lords army"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    }
   ],
@@ -241,22 +229,11 @@
     },
     "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Joshua sends the two former spies to bring Rahab and all her relatives out safely, honoring the oath they had sworn, and she goes on living among Israel.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "joshua sends the two"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Promise Keeping"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -265,19 +242,6 @@
  },
  "7": {
   "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Achan admits that seeing a fine Babylonian robe, silver and a gold bar made him want them, so he took them and buried them under his tent.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "took them and buried them"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.6,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -416,11 +380,10 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The chapter first recalls the lands east of the Jordan, from the Arnon to Mount Hermon, taken from Sihon and Og under Moses and given to Reuben, Gad and half of Manasseh.",
+    "text": "The chapter begins east of the Jordan, recalling how Moses and Israel defeated Sihon and Og and handed their lands, from the Arnon to Hermon, to Reuben, Gad and half of Manasseh.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "east of the jordan from the arnon",
       "to reuben gad and"
      ],
      "EverydayScripture": [
@@ -579,26 +542,7 @@
   ]
  },
  "17": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Joshua tells the tribes of Joseph that if they are truly so numerous, they should go clear the forest in the hill country and make room for themselves.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "in the hill country and"
-     ],
-     "OriginalGuide": [
-      "tribes of joseph that if they",
-      "they should go clear the forest",
-      "the tribes of joseph"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.69,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Justice"
   ],
@@ -619,19 +563,6 @@
  },
  "19": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Once every tribe has its share, Israel gives Joshua the town of Timnath-serah that he requested, and the division of the land is completed by lot before the LORD at Shiloh.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "the town of timnath serah"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 1,
@@ -725,17 +656,15 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The eastern tribes explain that the altar is only a witness so their children will never be told they have no share in the LORD; Phinehas is satisfied, and war is avoided.",
+    "text": "The eastern tribes explain that the altar is a model meant only as evidence for future generations that they too belong to the LORD; the delegation is satisfied, war is avoided, and the altar is named Ed.",
     "risk": "elevated",
     "matches": {
-     "NIV": [
-      "have no share in the lord"
-     ],
      "OriginalGuide": [
-      "the eastern tribes explain that the altar is"
+      "the eastern tribes explain that the altar is a",
+      "for future generations that they too"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.61,
     "kjvQuote": []
    }
   ],
@@ -757,19 +686,6 @@
  },
  "24": {
   "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Israel settled into towns, vineyards and olive groves that others had built and planted. Recognizing how much we have received without earning it can keep pride and entitlement in check.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "vineyards and olive groves that"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.11,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,

@@ -70,47 +70,8 @@
    ]
   }
  },
- "27": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "24, 15",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "After crossing the Jordan, Israel must set up large plastered stones on Mount Ebal, write the law on them clearly, and build an altar of uncut stones for offerings.",
-    "Moses and the priests declare that Israel has now become the Lord's people, and six tribes are assigned to Mount Gerizim to bless and six to Mount Ebal for curses.",
-    "The Levites pronounce twelve curses on hidden sins such as secret idolatry, mistreating parents, misleading the blind, incest and bribery, and the people answer Amen to each."
-   ],
-   "keyTakeaways": [
-    "God's word was meant to be public and plain. Writing the law clearly on stones at the entrance to the land kept it in front of everyone.",
-    "Many of the cursed acts happen in secret. God sees what is done in hiding, even when no human court ever could.",
-    "The curses repeatedly protect the vulnerable: the blind, foreigners, orphans, widows and innocent people targeted for murder.",
-    "Saying Amen meant agreeing out loud. The whole community took personal ownership of God's standards rather than leaving them to leaders.",
-    "Worship and joy came before the curses. Israel was to offer peace offerings, eat and rejoice at the altar on Ebal."
-   ],
-   "themes": [
-    {
-     "title": "God's Word",
-     "summary": "Israel must write every word of this law very clearly on the plastered stones."
-    },
-    {
-     "title": "Protecting the Vulnerable",
-     "summary": "A curse is pronounced on anyone who twists justice for the foreigner, the orphan or the widow."
-    }
-   ]
-  }
- },
  "31": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-8"
-   },
    {
     "field": "themes",
     "index": 1,
@@ -120,6 +81,7 @@
   ],
   "keep": {
    "mainIdeas": [
+    "Now 120 and barred from crossing the Jordan, Moses tells Israel that the LORD and Joshua will lead them over, then publicly hands Joshua the task with words of encouragement.",
     "Moses writes down the law, gives it to the priests and elders, and commands it be read to all Israel every seventh year at the Feast of Tabernacles.",
     "God tells Moses that Israel will turn to other gods after his death, so Moses is to write a song as a witness, and Joshua is commissioned at the tent of meeting."
    ],
@@ -138,39 +100,6 @@
     {
      "title": "Succession",
      "summary": "God charges Joshua son of Nun to be strong and courageous, since he will bring Israel into the land and God will be with him."
-    }
-   ]
-  }
- },
- "34": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 1-3",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "From the top of Pisgah on Mount Nebo, God shows Moses the whole promised land and reminds him it is the land sworn to Abraham, Isaac and Jacob.",
-    "Moses dies in Moab at one hundred twenty, still strong and clear-sighted, God buries him in an unknown place, and Israel mourns him for thirty days.",
-    "Joshua, filled with wisdom through Moses' laying on of hands, now leads Israel, and the book ends by honoring Moses as unmatched among the prophets."
-   ],
-   "keyTakeaways": [
-    "God kept his promise to the patriarchs even though Moses did not enter the land. His purposes are bigger than any one person's lifetime.",
-    "Grief has its place. Israel took thirty days to mourn Moses before moving forward, showing that loss deserves honest time.",
-    "Faithful leaders prepare others to carry on. Joshua was ready because Moses had invested in him and laid hands on him.",
-    "Moses' greatness lay in his closeness to God. The Lord knew him face to face, a relationship that set him apart from every later prophet in Israel."
-   ],
-   "themes": [
-    {
-     "title": "Mourning",
-     "summary": "Israel spent thirty days weeping for Moses on the plains of Moab, giving their loss its full season before that period of mourning came to a close."
-    },
-    {
-     "title": "Prophetic Legacy",
-     "summary": "The book closes by noting that Israel never again saw a prophet equal to Moses, who had unmatched closeness with the LORD and carried out the great signs in Egypt."
     }
    ]
   }

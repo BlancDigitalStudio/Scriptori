@@ -1,107 +1,4 @@
 {
- "5": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "11-31"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "People with skin disease, bodily discharges, or contact with a corpse are to be placed outside the camp so the camp where God lives among them is not made unclean.",
-    "Anyone who wrongs another person is treated as having broken faith with the LORD and must own the wrong, repay the loss plus a fifth, and settle with the priest if no relative remains to receive it."
-   ],
-   "keyTakeaways": [
-    "Wronging a neighbor is called unfaithfulness toward the LORD. How we treat people is never separate from how we stand with God.",
-    "Real repentance included both admitting the wrong out loud and making it right with extra payment. Saying sorry was meant to be matched by repair.",
-    "Suspicion in a marriage was not to be settled by a husband's anger or private punishment. The matter was brought before God, who alone knows what is hidden.",
-    "The laws of the camp rested on the fact that God lived in the middle of it. His nearness gave everyday purity and honesty their weight."
-   ],
-   "themes": [
-    {
-     "title": "God's Presence",
-     "summary": "Unclean people were sent outside the camp so they would not defile the place where the LORD lived among Israel."
-    },
-    {
-     "title": "Restitution",
-     "summary": "A guilty person had to confess the sin and repay what was taken, adding a fifth, to the one who was wronged."
-    },
-    {
-     "title": "Hidden Sin",
-     "summary": "If a wife's unfaithfulness was concealed with no witness, the case was placed before the LORD through the priest."
-    }
-   ]
-  }
- },
- "6": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 8",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Any man or woman may take a Nazirite vow of special dedication to the LORD, avoiding all grape products, leaving their hair uncut, and staying away from dead bodies, even of close family.",
-    "If someone dies suddenly near a Nazirite, the vow is defiled and must start over after shaving, offerings, and rededication; when the vow is completed, the person brings offerings and burns the shaved hair.",
-    "The LORD gives Aaron and his sons words of blessing to speak over Israel, asking for God's protection, kindness, attention and peace, and promising to bless them himself."
-   ],
-   "keyTakeaways": [
-    "The Nazirite vow was open to women as well as men. Wholehearted devotion to God was not limited to priests or to one gender.",
-    "Dedication to God sometimes meant giving up good and ordinary things, not because they were sinful but to show that one's life was set apart for him.",
-    "Even an accidental defilement interrupted the vow. God took the vow seriously, but he also provided a way to make atonement and begin again.",
-    "The blessing came from God, not from the priests' own power. They spoke the words, but God put his name on his people and promised to do the blessing himself."
-   ],
-   "themes": [
-    {
-     "title": "Fresh Start",
-     "summary": "After a sudden death defiled the vow, the person shaved, offered birds and a lamb, and began the days of dedication again."
-    },
-    {
-     "title": "Divine Favor",
-     "summary": "The priestly blessing asks the LORD to turn his attention toward Israel with approval and to grant them peace, marking them with his name."
-    }
-   ]
-  }
- },
- "7": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "89"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "When the tabernacle is finished and anointed, the tribal leaders give six carts and twelve oxen, which Moses hands to the Gershonites and Merarites, but not to the Kohathites, who carry holy things on their shoulders.",
-    "Over twelve days, each tribal leader brings an identical gift of silver, gold, grain, incense and animals for dedicating the altar, and each gift is recorded in full."
-   ],
-   "keyTakeaways": [
-    "Every tribe gave exactly the same offering, and every one was written out in full. God noticed and honored each tribe's gift equally, with none ranked above another.",
-    "The carts were handed out according to the work each clan had to do. Good resources are meant to serve the task, not status.",
-    "Some holy work could not be made easier by wagons. The Kohathites still carried the sacred objects themselves, reflecting the care required in handling what belongs to God.",
-    "The chapter of gifts ends with God speaking. The point of the tabernacle was not the silver and gold but meeting with the LORD and hearing his voice."
-   ],
-   "themes": [
-    {
-     "title": "Practical Generosity",
-     "summary": "The tribal leaders started their giving with something useful, six covered wagons and twelve oxen shared between pairs of leaders to haul the tabernacle."
-    },
-    {
-     "title": "Equal Honor",
-     "summary": "Nahshon of Judah brought a silver plate, a silver bowl, a gold dish of incense, and animals, and each leader after him brought the same."
-    },
-    {
-     "title": "God Speaks",
-     "summary": "Moses heard the LORD's voice coming from above the cover of the ark, between the cherubim, when he went in to speak with him."
-    }
-   ]
-  }
- },
  "8": {
   "replace": [
    {
@@ -174,40 +71,6 @@
    ]
   }
  },
- "11": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 4-6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "When the people complain, fire from the LORD burns the edge of the camp until Moses prays, and soon after, the people weep for the meat and vegetables of Egypt, tired of manna.",
-    "Moses, overwhelmed, tells God the burden is too heavy and asks to die, so the LORD places some of Moses' spirit on seventy elders, who prophesy, including Eldad and Medad back in the camp.",
-    "The LORD sends a huge flock of quail, but while the people are still eating, he strikes them with a severe plague, and the place is named for those who craved."
-   ],
-   "keyTakeaways": [
-    "Craving the past can make people forget it was slavery. Israel romanticized Egypt's food and treated God's daily provision as boring.",
-    "Moses brought his exhaustion and even his despair straight to God. Scripture makes room for honest complaint offered to God, and God answered with help rather than rebuke.",
-    "God's answer to an overwhelmed leader was to share the load with others. No one is meant to carry the weight of a whole community alone.",
-    "Joshua wanted to protect Moses' position, but Moses had no interest in guarding his status. A secure leader is glad when God works through others, even outside the expected channels.",
-    "Getting what we demand from God is not always a blessing. The people's craving was granted, but their contempt for the LORD among them brought judgment."
-   ],
-   "themes": [
-    {
-     "title": "Shared Leadership",
-     "summary": "God's remedy for Moses' overload was to place part of the spirit on Moses upon seventy elders, turning one exhausted leader into a team."
-    },
-    {
-     "title": "God's Power",
-     "summary": "When Moses doubted there was enough meat for so many, the LORD asked whether his arm was too short to do it."
-    }
-   ]
-  }
- },
  "12": {
   "replace": [
    {
@@ -250,12 +113,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "10-13"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 2-3",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -270,6 +127,10 @@
     "The people swung from rebellion to terror. Seeing God's holiness clearly can leave us asking how anyone can come near him, a question the next chapter begins to answer."
    ],
    "themes": [
+    {
+     "title": "Divine Choice",
+     "summary": "The test of the twelve rods was designed so that God himself would point out his chosen man by making that rod blossom, putting an end to Israel's grumbling."
+    },
     {
      "title": "New Life",
      "summary": "Overnight in the tent, Aaron's rod for the house of Levi went from dry wood to buds, flowers and ripe almonds all at once."
@@ -318,112 +179,6 @@
    ]
   }
  },
- "20": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "12-13"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Miriam dies at Kadesh, and when the people run out of water they quarrel with Moses; God tells him to speak to the rock, but Moses scolds the people and strikes it twice, and water pours out.",
-    "Edom refuses Israel passage despite polite requests, and at Mount Hor Aaron's priestly clothes are placed on his son Eleazar before Aaron dies, and Israel mourns him thirty days."
-   ],
-   "keyTakeaways": [
-    "Even great leaders can fail under pressure. Moses' frustration with the people spilled into how he handled God's command, and it cost him dearly.",
-    "God still gave the water despite Moses' wrong approach. His care for thirsty people did not depend on his servant's perfect obedience.",
-    "Leaders are held to a high standard because they represent God before others. How we act in front of people says something about who God is.",
-    "Israel asked Edom courteously, offered to pay even for water, and turned aside when refused. Not every closed door had to be forced open, especially with a related people.",
-    "Aaron's death was public and orderly, with his role passed to Eleazar. God's work continues beyond any single leader's lifetime."
-   ],
-   "themes": [
-    {
-     "title": "Honoring God",
-     "summary": "At Meribah, Moses and Aaron failed to trust the LORD and to show his holiness to the people, and so lost the privilege of bringing Israel into the land."
-    },
-    {
-     "title": "Provision",
-     "summary": "After Moses struck the rock twice, water flowed out in plenty for the people and their animals to drink."
-    },
-    {
-     "title": "Succession",
-     "summary": "On top of Mount Hor, Moses moved Aaron's priestly garments onto Eleazar, and Aaron died there with his office already handed to his son."
-    }
-   ]
-  }
- },
- "25": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "10-13, 16-18"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Camped at Shittim, Israelite men begin sleeping with Moabite women, who invite them to sacrifice to their gods, and Israel joins in worshiping Baal of Peor, provoking the LORD's anger.",
-    "As the people weep at the tabernacle, an Israelite leader brazenly brings a Midianite woman into his tent; Phinehas the priest kills them both, and a plague that killed 24,000 stops."
-   ],
-   "keyTakeaways": [
-    "Balaam's curses failed, but Israel was still harmed by its own choices. Outside threats can be less dangerous than compromise from within.",
-    "Sexual sin and idolatry were tied together here. What begins as attraction or social invitation can lead the heart into worship of other gods.",
-    "Zimri sinned openly while others were grieving before God. Public defiance of God in a time of repentance showed how deep the rebellion ran.",
-    "The text presents Phinehas' zeal as turning away God's wrath. Within its setting, it shows how seriously God viewed this betrayal of the covenant."
-   ],
-   "themes": [
-    {
-     "title": "Idolatry",
-     "summary": "Israel attached itself to Baal of Peor, eating sacrifices and bowing down to Moabite gods, and the LORD's anger burned."
-    },
-    {
-     "title": "Zeal",
-     "summary": "The LORD said Phinehas turned away his anger because Phinehas was jealous for God's honor among the people."
-    },
-    {
-     "title": "Priestly Covenant",
-     "summary": "The LORD rewarded Phinehas with his covenant of peace, a pledge that the priesthood would remain with him and his family line permanently."
-    }
-   ]
-  }
- },
- "29": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-6"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Ten days later comes a gathering where the people humble themselves and do no work at all, presenting a bull, a ram, seven lambs and a goat alongside the atonement sacrifice.",
-    "Starting on the fifteenth day, a seven-day feast calls for many bulls, decreasing from thirteen to seven, plus rams, lambs and goats, followed by a solemn assembly on the eighth day."
-   ],
-   "keyTakeaways": [
-    "Israel's year included a day for humbling themselves before God. Setting aside time for repentance is as much a part of worship as celebration.",
-    "The sheer number of animals offered during the seven-day feast shows a generous, lavish response to God, not a minimal one.",
-    "The required calendar of worship did not crowd out personal devotion. Beside the fixed sacrifices there was still room for gifts people brought on their own, out of gratitude or promise.",
-    "Moses passed on everything the LORD commanded. God's instructions were meant to be shared fully with the people, not kept by a few."
-   ],
-   "themes": [
-    {
-     "title": "Repentance",
-     "summary": "On the tenth day of the seventh month, Israel was to gather, humble themselves and refrain from all work."
-    },
-    {
-     "title": "Celebration",
-     "summary": null
-    },
-    {
-     "title": "Freewill Giving",
-     "summary": "The fixed festival offerings were in addition to whatever vows and voluntary offerings the people chose to bring."
-    }
-   ]
-  }
- },
  "31": {
   "replace": [
    {
@@ -454,110 +209,6 @@
     {
      "title": "Thanksgiving",
      "summary": "When the count showed that not one soldier was missing, the officers gave gold jewelry to the LORD, and it was kept in the tabernacle as a reminder for Israel."
-    }
-   ]
-  }
- },
- "32": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "6, 17, 20-21",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The tribes of Reuben and Gad, who own many livestock, ask Moses to let them settle in the grazing land east of the Jordan instead of crossing into Canaan.",
-    "Moses warns that their request could discourage the other tribes just as the scouts did at Kadesh, bringing God's anger again, and reminds them of the forty years of wandering.",
-    "The two tribes promise to fight alongside the others until the land is taken, so Moses agrees, warning them of the consequences if they fail, and gives them, with half of Manasseh, the eastern lands."
-   ],
-   "keyTakeaways": [
-    "Moses' first worry was not their preference for land but the effect on everyone else. Our choices can discourage others from following God.",
-    "Moses used history to warn the present generation. Remembering past failures can protect us from repeating them.",
-    "The tribes were allowed their request only if they still shared the burden with their brothers. Receiving a blessing does not release us from responsibility to the wider community.",
-    "Moses said that backing out would count as sin against the LORD, and its consequences would surely reach them. Breaking a commitment to God's people is never a private or harmless choice.",
-    "A potential crisis was settled through honest conversation and a clear agreement. Conflicts among God's people can be resolved when both sides listen and commit."
-   ],
-   "themes": [
-    {
-     "title": "Integrity",
-     "summary": "Moses told the two tribes to build their towns and pens, but to carry out exactly what they had promised."
-    },
-    {
-     "title": "Wholehearted Faith",
-     "summary": "Of the generation from Egypt, only Caleb and Joshua followed the LORD fully and would see the promised land."
-    }
-   ]
-  }
- },
- "35": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "30"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "30, 24",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The other tribes must give the Levites forty-eight towns with surrounding pasturelands, contributing in proportion to the size of their own territory.",
-    "Six of these towns are to be cities of refuge, open to Israelites and foreigners alike, where someone who killed a person by accident can flee from the avenger until a fair hearing.",
-    "The law distinguishes deliberate murder, which requires death on the testimony of more than one witness, from accidental killing, whose perpetrator must stay in the refuge city until the high priest dies, because shed blood pollutes the land where God lives."
-   ],
-   "keyTakeaways": [
-    "Justice looked at intent and circumstances, not only outcomes. God's law separated hatred and ambush from tragic accidents.",
-    "Protection for the accused came before any verdict. Safe towns made sure that the anger of a grieving family would not take the place of a proper hearing before the community.",
-    "Human life was so valuable that murder could not be settled with a payment. A life could not be bought back with money.",
-    "Violence was said to pollute the land because the LORD lived there. How a society treats human life matters to God, who dwells among his people."
-   ],
-   "themes": [
-    {
-     "title": "Refuge",
-     "summary": "Six cities would give safety from the avenger to anyone, Israelite or foreigner, who killed a person by accident."
-    },
-    {
-     "title": "Sanctity of Life",
-     "summary": "Bloodshed was said to stain the land itself, and only the murderer's own death could clear it, since no payment could be accepted in exchange for his life."
-    }
-   ]
-  }
- },
- "36": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "10, 11-12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Leaders from Zelophehad's clan point out that if his daughters marry outside their tribe, their land will pass to another tribe and be lost to Manasseh.",
-    "Through Moses, the LORD agrees and rules that the daughters may marry whomever they choose within their father's tribe, so each tribe keeps its inheritance.",
-    "Zelophehad's five daughters obey, marrying cousins within Manasseh, and the book closes by summarizing the commands given on the plains of Moab."
-   ],
-   "keyTakeaways": [
-    "A good ruling for one group could raise a fair concern for another. God listened to both the daughters earlier and the clan leaders now, refining the law to serve everyone.",
-    "The daughters were given real freedom to choose their husbands, within a boundary that protected their tribe's future. God's guidance often provides room to choose within wise limits.",
-    "The book that began with a census of a wilderness generation ends with families preparing to settle in the land. God carried his people from failure toward his promised future."
-   ],
-   "themes": [
-    {
-     "title": "Tribal Inheritance",
-     "summary": "The ruling kept each tribe's allotted land from drifting to another tribe through marriage, so that every tribe's portion stayed whole."
-    },
-    {
-     "title": "Guided Freedom",
-     "summary": "Zelophehad's daughters were left free to pick their own husbands, with one limit: the men had to come from a family within their father's tribe."
     }
    ]
   }

@@ -1,0 +1,248 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "4-9"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "10-11"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "7"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 3",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "10, 11",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "God tells the prophet Hosea to marry Gomer, a woman associated with unfaithfulness, as a living picture of how Israel has abandoned the Lord."
+   ],
+   "keyTakeaways": [
+    "Hosea's own family life became the message, showing that God's grief over unfaithfulness is personal and relational, not merely a matter of broken rules.",
+    "The children's names are painful, yet they make clear that turning away from God carries real consequences for a whole people.",
+    "God's final word reverses the harsh names, showing that judgment is not the end of the story for those he chooses to restore."
+   ],
+   "themes": [
+    {
+     "title": "Broken Covenant",
+     "summary": "God names the third child Lo-ammi, declaring that Israel is not his people and he will not be their God."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "19-20"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "8, 5",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "19, 20, 23",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Speaking as a wronged husband, the Lord accuses Israel of chasing other lovers, the Baals, and crediting them with the grain, wine and wool he himself provided.",
+    "God announces he will block her paths, take back his gifts, end her festivals and expose her, so that she realizes life was better with her first husband.",
+    "Then God promises to win her back in the wilderness, turn the valley of trouble into a door of hope, and bind her to himself forever in faithfulness and compassion."
+   ],
+   "keyTakeaways": [
+    "Israel's deepest failure was not knowing where her blessings came from; forgetting God as the giver can quietly lead people to trust other sources.",
+    "God sometimes allows paths to be blocked and comforts to be removed so that people will recognize their emptiness and turn back to him.",
+    "After judgment, God speaks tenderly and leads his people into the wilderness, not to punish further but to renew the relationship.",
+    "God wants to be known as a husband, not a master, revealing that he desires a relationship of love rather than fear or mere duty."
+   ],
+   "themes": [
+    {
+     "title": "Pursuing Love",
+     "summary": "God says he will draw her into the wilderness and speak kindly to her heart, making the valley of Achor a doorway of hope."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "4-5"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "1",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "5, 4",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Hosea buys her back with silver and barley and asks her to wait many days in faithfulness, with him committing himself to her as well."
+   ],
+   "keyTakeaways": [
+    "Hosea was asked to love someone who had betrayed him, a vivid picture of how God's love keeps pursuing people who have wandered from him.",
+    "Restoration involved a costly price and a period of waiting, suggesting that renewed relationships take both sacrifice and time to rebuild trust.",
+    "The goal of Israel's season of loss is a return marked by reverent awe at God's goodness, showing that discipline aims at renewed relationship."
+   ],
+   "themes": [
+    {
+     "title": "Redeeming Love",
+     "summary": "Hosea pays fifteen silver pieces and a measure and a half of barley to bring the woman back to himself."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-3"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "4-10"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "12, 13, 17",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Israel consults wooden idols, sacrifices on hilltops and drifts into immorality, and Judah is warned not to follow Ephraim's stubborn path."
+   ],
+   "keyTakeaways": [
+    "The absence of truthfulness, loyal kindness and knowledge of God shows up quickly in violence and broken relationships, linking how we know God with how we treat others.",
+    "People suffer when God's truth is neglected, and leaders who were meant to teach it carry special responsibility for that neglect.",
+    "When leaders and people share the same corruption, no one is left to correct anyone; spiritual decline spreads through a whole community.",
+    "Wine and immorality are described as taking away understanding, a reminder that some habits slowly dull our ability to think clearly about God.",
+    "Even the land and its creatures are said to mourn under human sin, suggesting that wrongdoing affects more than just the people who commit it."
+   ],
+   "themes": [
+    {
+     "title": "Knowing God",
+     "summary": "The Lord says his people are being ruined because they lack knowledge, since the priests rejected it and forgot his law."
+    },
+    {
+     "title": "Moral Decay",
+     "summary": "Swearing, lying, killing, stealing and adultery break out until one act of bloodshed follows another."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "13-15"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "15",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "God calls the priests, the people and the royal house to account, saying they have been a trap to others and that their unfaithfulness is fully known to him.",
+    "Alarms sound in Benjamin as judgment approaches, and both Ephraim and Judah are told that God's discipline will eat away at them like a moth and rot."
+   ],
+   "keyTakeaways": [
+    "Their deeds kept them from returning to God; patterns of behavior can harden into barriers that make turning back harder.",
+    "Bringing flocks and herds to seek God was useless while their hearts stayed unfaithful, showing that outward religious effort cannot replace honest repentance.",
+    "Looking to a powerful nation for healing failed, a warning against trusting human solutions to problems that are spiritual at their core.",
+    "Nothing about Ephraim was hidden from God, which is unsettling for the unfaithful but also means God sees clearly what needs to be healed.",
+    "God's withdrawal is purposeful, waiting for his people to acknowledge their wrong and look for him in their distress."
+   ],
+   "themes": [
+    {
+     "title": "Misplaced Trust",
+     "summary": "Seeing their sickness and wound, Ephraim turns to the king of Assyria, who is unable to heal or cure them."
+    },
+    {
+     "title": "Hindered Repentance",
+     "summary": "Their actions do not allow them to return to God, because a spirit of unfaithfulness fills them and they do not know the Lord."
+    }
+   ]
+  }
+ },
+ "6": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "4-6"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "6, 3",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The people urge one another to return to the Lord, confident that he who wounded them will heal them and revive them within days.",
+    "Israel has broken the covenant, and places like Gilead and even the priests are marked by violence and unfaithfulness, while Judah also faces a harvest of judgment."
+   ],
+   "keyTakeaways": [
+    "Words of returning to God can sound right yet fade quickly; God looks for loyalty that lasts beyond the moment of crisis.",
+    "Religious ritual means little to God without faithful love and real knowledge of him, a point Jesus later echoed when challenging the religious leaders of his day.",
+    "God's question about what to do with Ephraim and Judah reveals his anguish over a people he loves but who keep slipping away.",
+    "When those meant to guide others in worship commit violence, the corruption runs especially deep and grieves God greatly."
+   ],
+   "themes": [
+    {
+     "title": "Fleeting Devotion",
+     "summary": null
+    },
+    {
+     "title": "Covenant Breaking",
+     "summary": null
+    }
+   ]
+  }
+ }
+}

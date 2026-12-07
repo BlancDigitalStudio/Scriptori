@@ -1,0 +1,131 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "6, 7-8",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "11, 14",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Malachi's message opens with God declaring his love for Israel, and when the people doubt it, he points to how he chose Jacob's line while Edom, Esau's nation, lies in ruins.",
+    "God accuses the priests of despising his name by offering blind, lame and sick animals, gifts they would never dare present to their own governor.",
+    "Rather than accept such careless worship, God wishes someone would shut the temple doors, declaring that his name will be honored among the nations and cursing those who cheat him in their vows."
+   ],
+   "keyTakeaways": [
+    "People can grow so used to God's care that they ask where his love is; God responds by pointing back to concrete history, not to their present feelings.",
+    "Worship that gives God our leftovers reveals what we actually think of him, even when we would never speak that contempt out loud.",
+    "Religious routine can become a weary chore that people sniff at, and God takes that boredom as a sign of a deeper loss of honor for him.",
+    "God's greatness does not depend on one group's devotion; his name is destined to be honored from east to west among the nations."
+   ],
+   "themes": [
+    {
+     "title": "God's Love",
+     "summary": "When the people ask how God has loved them, he answers that he loved Jacob and set him apart from his brother Esau."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-6"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "7-12"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "6-7"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "3, 2",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "6, 7",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Some complain that serving God is pointless while the arrogant prosper, but those who fear the LORD talk together and God records their names in a book of remembrance."
+   ],
+   "keyTakeaways": [
+    "God's coming is not only comfort but also a refining fire; he aims to purify his people so their worship becomes genuine and acceptable again.",
+    "Justice for workers, widows, orphans and foreigners stands right beside sexual faithfulness and honesty in God's list of what he will judge.",
+    "Holding back tithes showed how Israel treated God under the covenant; his challenge to test him was given to that nation and should not be turned into a money-making formula.",
+    "When faith seems unrewarded, God notices those who keep honoring him and speaking about him together, and he promises to treat them as his treasured own."
+   ],
+   "themes": []
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "2-3"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "4-6"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 3",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "2",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [],
+   "keyTakeaways": [
+    "The same day of God's action means destruction for the arrogant and healing for those who fear him, showing that how we stand with God matters deeply.",
+    "Before looking forward, God points his people back to the instruction he already gave through Moses, showing that faithful waiting includes obeying what is known.",
+    "Restored relationships between generations are part of the renewal God promises, since turning hearts toward one another is how the coming curse is averted."
+   ],
+   "themes": [
+    {
+     "title": "Reconciliation",
+     "summary": "Elijah will be sent to turn fathers' hearts to their children and children's hearts to their fathers before the great and dreadful day."
+    }
+   ]
+  }
+ }
+}

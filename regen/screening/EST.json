@@ -25,19 +25,6 @@
     },
     "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Mordecai learns of a plot against the king, tells Queen Esther, and she reports it to the king in Mordecai's name.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "a plot against the king"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.63,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -62,19 +49,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Wounded pride can grow into hatred far beyond the original offense, as Haman's anger at one man became a plan to destroy a whole people.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "a plan to destroy a whole people"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],
@@ -101,48 +75,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Courage often begins with dependence. Before risking her life, Esther asks her community to fast with her rather than acting alone.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "esther asks her community to fast with her"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "In every province the king's decree reached, Jews mourned with fasting, weeping and wailing, many lying in sackcloth and ashes.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "with fasting weeping and wailing many"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.19,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Esther tells Mordecai to gather the Jews of Shushan to fast three days for her, and says she will go to the king and accept death if it comes.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "will go to the king"
-     ],
-     "OriginalGuide": [
-      "she will go to the king"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],
@@ -182,37 +114,6 @@
     },
     "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Esther asks that the king and Haman attend a second banquet, promising to make her request known the next day.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "esther asks that the king and haman"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Haman says all his wealth and honor mean nothing to him as long as he sees Mordecai the Jew sitting at the king's gate.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "sitting at the kings gate"
-     ],
-     "OriginalGuide": [
-      "his wealth and honor"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": [
-     "mordecai the jew sitting at the kings gate"
-    ]
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -238,19 +139,6 @@
     },
     "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Haman arrives to ask for Mordecai's execution, but the king asks him how to honor someone, and Haman, assuming it means himself, describes a lavish public tribute.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "the king asks him how to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -263,46 +151,7 @@
   ]
  },
  "7": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "When the furious king asks who dared plan this, Esther names Haman, who panics and falls on Esther's couch begging for his life just as the king returns.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "begging for his life just as"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Esther names wicked Haman as the adversary and enemy, and Haman is struck with terror before the king and queen.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "before the king and queen"
-     ],
-     "OriginalGuide": [
-      "before the king and queen"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.72,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Haman is hanged on the very gallows he had built for Mordecai, and the king's anger finally cools.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Advocacy",
    "Exposure"
@@ -318,10 +167,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Esther falls at the king's feet and begs him with tears to stop the evil plan Haman devised against the Jews.",
+    "text": "Esther falls at the king's feet in tears, begging him to cancel the scheme of Haman the Agagite, because she cannot stand by while her kindred are destroyed.",
     "risk": "elevated",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.67,
+    "matches": {
+     "OriginalGuide": [
+      "at the kings feet in tears begging him to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    }
   ],
@@ -335,55 +188,19 @@
  "9": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Mordecai and Esther send letters establishing the yearly festival of Purim, named after the lot Haman cast, with feasting, gifts to one another and gifts to the poor.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "to one another and gifts to the poor"
-     ],
-     "EverydayScripture": [
-      "purim named after the"
-     ],
-     "OriginalGuide": [
-      "to one another and gifts to the poor"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Celebration in Scripture often includes generosity. Purim joined feasting with sending food to friends and gifts to the poor.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "and gifts to the poor"
-     ],
-     "OriginalGuide": [
-      "and gifts to the poor"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.63,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "On the very day the Jews' enemies hoped to overpower them, the tables turned and the Jews gained control over those who hated them.",
+    "text": "The thirteenth of Adar, when the Jews' enemies expected to overpower them, ends instead with the Jews gaining the upper hand over those who hated them.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "hoped to overpower them"
+      "the upper hand over those who hated them"
      ],
      "OriginalGuide": [
-      "and the jews gained",
-      "enemies hoped to overpower"
+      "the upper hand over those who hated them"
      ]
     },
-    "maxSeqSimToOriginal": 0.68,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    }
   ],
@@ -398,22 +215,6 @@
  },
  "10": {
   "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Mordecai uses his high position to seek the good of his people, a reminder that influence is best used for the welfare of others.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the good of his people"
-     ],
-     "OriginalGuide": [
-      "the good of his people a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -433,20 +234,22 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Mordecai's greatness and his promotion by the king are written in the chronicles of the kings of Media and Persia.",
+    "text": "The greatness to which the king raised Mordecai is said to be preserved, along with Ahasuerus's mighty acts, in the chronicles of the kings of Media and Persia.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "of the kings of media and persia"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": [
      "the chronicles of the kings of media and persia"
     ]
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Legacy"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",

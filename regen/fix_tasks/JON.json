@@ -1,0 +1,164 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "11-17"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "9-10"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "4-5, 12"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "16, 14",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "God tells the prophet Jonah to go and warn the great city of Nineveh about its evil, but Jonah boards a ship for Tarshish to run from the LORD.",
+    "God sends a violent storm; the pagan sailors pray and throw cargo overboard while Jonah sleeps, until lots reveal he is the cause and he admits he is fleeing the Creator."
+   ],
+   "keyTakeaways": [
+    "Running from God's call often means moving 'down' step by step: down to Joppa, down into the ship, down into sleep. Disobedience can quietly lead us further away.",
+    "The pagan sailors show more compassion and reverence than the prophet, rowing hard to save him and praying not to shed innocent blood. God can be at work in unexpected people.",
+    "Even Jonah's flight cannot outrun God's purposes. The storm and the fish are signs that God is pursuing his runaway prophet rather than abandoning him."
+   ],
+   "themes": [
+    {
+     "title": "Running from God",
+     "summary": "Instead of going to Nineveh, Jonah went down to Joppa and paid for passage to Tarshish to get away from the LORD's presence."
+    },
+    {
+     "title": "God's Sovereignty",
+     "summary": "The LORD hurled a powerful wind onto the sea, stirring up a storm so fierce the ship nearly broke apart."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "8-10"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "6, 9-10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "From inside the fish, Jonah prays, describing how he called to the LORD in his distress from the depths and God heard him.",
+    "Jonah pictures himself sinking under waves, seaweed around his head, cut off from God's sight, yet still looking toward God's temple and remembering the LORD as his life faded."
+   ],
+   "keyTakeaways": [
+    "Prayer is possible from the lowest place imaginable. Jonah's situation was the result of his own disobedience, yet God still listened when he cried out.",
+    "Feeling banished from God's sight does not mean we must stop looking toward him. Jonah turned his attention to God precisely when he felt farthest away.",
+    "Clinging to empty substitutes for God means giving up the faithful love that could be ours; idols promise much and give nothing back.",
+    "Jonah's prayer ends in gratitude before he even reaches land. Thanksgiving can begin while circumstances are still unresolved."
+   ],
+   "themes": [
+    {
+     "title": "Answered Prayer",
+     "summary": "Jonah says he called to the LORD in his trouble, and from deep in the grave God heard his voice."
+    },
+    {
+     "title": "Gratitude",
+     "summary": "Jonah promises to offer sacrifices with thankful songs and keep his vows, confessing that salvation belongs to the LORD."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "10"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 2-3",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "10, 5-8",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "God speaks to Jonah a second time, and this time he goes to vast Nineveh and announces that in forty days the city will be overthrown.",
+    "The people of Nineveh believe God and fast; the king leaves his throne, sits in ashes and orders everyone, even animals, to fast, pray and abandon violence."
+   ],
+   "keyTakeaways": [
+    "God gives second chances to his servants. After Jonah's failure, the same call comes again, showing God had not given up on him.",
+    "Repentance in Nineveh went beyond rituals like sackcloth and fasting; the king specifically called people to turn from violence, showing real change involves how we treat others.",
+    "The king's 'who knows?' shows humility. The Ninevites did not presume on mercy but threw themselves on God's compassion anyway.",
+    "God's warnings can be invitations. Nineveh's announced judgment was set aside when the people changed, revealing his deep desire to show mercy even to Israel's enemies."
+   ],
+   "themes": [
+    {
+     "title": "Humility",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "5-9"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "11, 10",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "2, 1, 3",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Jonah is furious that God spared Nineveh and admits he fled because he knew God was gracious and merciful, then asks to die.",
+    "God points out that Jonah cared about a plant he never worked for, and asks whether he should not care about Nineveh's many people and animals, leaving the question open."
+   ],
+   "keyTakeaways": [
+    "It is possible to know exactly who God is, gracious and slow to anger, and still resent that grace when it reaches people we think do not deserve it.",
+    "God responds to Jonah's anger with questions rather than instant punishment, patiently inviting him to examine whether his anger is right.",
+    "Our emotions can be strongly attached to our own comfort. Jonah was overjoyed by shade and devastated by its loss but unmoved by a city full of people.",
+    "God's compassion extends to those who are confused and lost, and even to animals. His care is wider than our sense of who belongs.",
+    "The book ends with God's question unanswered, which presses readers to consider their own response to mercy shown to others."
+   ],
+   "themes": [
+    {
+     "title": "Misplaced Priorities",
+     "summary": "The LORD notes that Jonah felt pity for a plant that sprang up in one night and died the next, though he never tended it."
+    }
+   ]
+  }
+ }
+}

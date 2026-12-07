@@ -326,14 +326,14 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "Even an everyday meal carried a reminder that life belongs to God. Draining the blood onto the ground turned something as common as eating meat into a small act of respect toward the Creator.",
+    "text": "Even an ordinary meal could become an act of obedience. Draining the blood before eating was a small habit, repeated in every home, that kept Israel aware that life belongs to God.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "that life belongs to god"
      ]
     },
-    "maxSeqSimToOriginal": 0.2,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    },
    {
@@ -526,18 +526,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "During a long siege, Israel may cut down trees that bear no food to build siege works, but must leave fruit trees standing because people depend on them.",
+    "text": "The chapter ends with a practical limit for long sieges: wood for ramps and siege works must come from trees that bear no food, while the orchards around the city are left standing.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "may cut down trees that",
-      "to build siege works"
-     ],
-     "OriginalGuide": [
-      "during a long siege israel"
+     "EverydayScripture": [
+      "the chapter ends with a"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.14,
     "kjvQuote": []
    }
   ],
@@ -649,8 +645,8 @@
       "and the lord has declared"
      ],
      "OriginalGuide": [
-      "the lord has declared",
-      "his treasured holy people"
+      "his treasured holy people",
+      "the lord has declared"
      ]
     },
     "maxSeqSimToOriginal": 0.48,
@@ -667,22 +663,7 @@
   ]
  },
  "27": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Several curses target wrongs done out of sight, like attacking a neighbor in secret or hiding a carved idol, reminding Israel that God sees what others cannot.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "reminding israel that god sees what others cannot",
-      "several curses target wrongs done"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.71,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -739,29 +720,13 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "At 120, Moses tells Israel he will not cross the Jordan, but the LORD will go ahead of them to defeat the nations as he did Sihon and Og, and Joshua will lead them in.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "will not cross the jordan but"
-     ],
-     "OriginalGuide": [
-      "he will not cross the jordan"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "God tells Moses that Israel will turn to other gods after his death, so Moses is to write a song as a witness, and Joshua is commissioned at the tent of meeting.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "will turn to other gods",
-      "at the tent of meeting"
+      "at the tent of meeting",
+      "will turn to other gods"
      ],
      "EverydayScripture": [
       "god tells moses that"
@@ -773,17 +738,17 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Every seventh year at the Feast of Tabernacles the law was to be read aloud to the whole gathered nation, women, children and foreigners included, so all could learn to revere the LORD.",
+    "text": "The plan for a public reading of the law every seventh year at the Feast of Tabernacles treated men, women, children and foreigners alike as learners, passing reverence for the LORD to the next generation.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "learn to revere the lord"
+     "EverydayScripture": [
+      "to the next generation"
      ],
      "OriginalGuide": [
-      "women children and foreigners"
+      "men women children and foreigners"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
@@ -835,23 +800,6 @@
  },
  "34": {
   "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "From Pisgah Moses was shown the land from Gilead to Dan and down to Zoar, proof that the oath to Abraham, Isaac and Jacob was about to be fulfilled, though he himself would not enter.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "oath to abraham isaac and jacob",
-      "land from gilead to dan"
-     ],
-     "OriginalGuide": [
-      "oath to abraham isaac and jacob"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
