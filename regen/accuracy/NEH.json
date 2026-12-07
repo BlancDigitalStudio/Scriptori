@@ -8,30 +8,36 @@
   "contentHash": "49541107cdf3"
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "84f294d9b5ff",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Range 20-32 is said to include Tekoa's nobles refusing to help, but that is verse 5 (in the first section); verses 20-32 only mention the Tekoites repairing a second section (v27)."
+    "action": "rewrite",
+    "note": "Tekoa nobles are in v5, outside this range",
+    "at": "2026-12-07T06:49:33.826261+00:00"
    }
-  ],
-  "contentHash": "657232a489da"
+  ]
  },
  "4": {
   "status": "ok",
   "contentHash": "b22def325368"
  },
  "5": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "be2290eea81f",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Claims the wall project 'nearly stalled' because of the exploitation; the chapter never says work stopped or was threatened, only that there was a great outcry over debt, mortgages and enslaved children."
+    "action": "rewrite",
+    "note": "removed claim that the project nearly stalled",
+    "at": "2026-12-07T06:49:33.826261+00:00"
    }
-  ],
-  "contentHash": "0148ca0ac481"
+  ]
  },
  "6": {
   "status": "ok",
@@ -62,14 +68,17 @@
   "contentHash": "1c1be45468d6"
  },
  "13": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "73381cebbd34",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Says the people neglected their covenant promises 'within a short time'; the chapter places this after Nehemiah's return in Artaxerxes' 32nd year (v6), i.e. long after the wall (20th year), so the lapse came over years, not a short time."
+    "action": "rewrite",
+    "note": "replaced 'within a short time' with the text's setting of Nehemiah's absence",
+    "at": "2026-12-07T06:49:33.826261+00:00"
    }
-  ],
-  "contentHash": "68704a16037f"
+  ]
  }
 }

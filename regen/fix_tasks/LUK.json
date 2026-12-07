@@ -40,12 +40,6 @@
     "index": 0,
     "refs": "27, 28, 35",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "46, 47-49",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -65,110 +59,10 @@
     {
      "title": "Mercy",
      "summary": "Because the Father is merciful, followers are to refuse to judge or condemn and to pardon others, with the promise that they will be treated the same way."
-    }
-   ]
-  }
- },
- "7": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "9, 7-8, 50",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "A Roman centurion trusts Jesus to heal his servant from a distance with only a word, and Jesus also raises a widow's only son from the dead at Nain.",
-    "When the imprisoned John sends messengers asking if Jesus is the one expected, Jesus points to his works, then praises John and criticizes a generation that rejected both of them.",
-    "At a Pharisee's dinner, a woman known as a sinner weeps over Jesus' feet and anoints them, and Jesus uses a story of two debtors to explain her great love and forgives her."
-   ],
-   "keyTakeaways": [
-    "The centurion, a Gentile with power and money, felt unworthy for Jesus to enter his house, and Jesus praised his faith above any he had seen in Israel.",
-    "Jesus is moved by a widow burying her only son, and he acts before she asks for anything, which shows that his care notices grief and loss without waiting for a request.",
-    "Even John the Baptist had doubts while in prison, and Jesus answered him with evidence rather than scolding, so honest questions can be brought to him.",
-    "Critics complained that John was too strict and Jesus too friendly with sinners; people determined to reject God can always find an excuse.",
-    "In the story of two debtors, the one forgiven more loves more, so the woman's extravagant tenderness shows how deeply she knows she has been pardoned, while Simon's cold hospitality shows how little he recognizes his own need."
-   ],
-   "themes": [
-    {
-     "title": "Compassion",
-     "summary": "Seeing the widow of Nain walking behind her only son's body, Jesus is moved with pity and tells her to stop weeping."
     },
     {
-     "title": "Forgiveness",
-     "summary": "Jesus tells of two debtors, one with a large debt and one with a small one, both cancelled, and applies it to a sinful woman whose great love shows how much she has been forgiven."
-    }
-   ]
-  }
- },
- "8": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "50, 48, 54-55",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jesus travels through towns with the Twelve and several women who support him from their own means, and he tells a parable about seed landing on four kinds of ground, which he explains as different responses to God's word.",
-    "Jesus redefines his family as those who hear and do God's word, calms a deadly storm on the lake, and frees a man tormented by many demons, whose neighbors then beg Jesus to leave.",
-    "On his way to heal Jairus' dying daughter, Jesus is touched by a woman with years of bleeding and heals her, and then he raises the twelve-year-old girl after news arrives that she has died."
-   ],
-   "keyTakeaways": [
-    "Luke names women like Mary Magdalene, Joanna and Susanna as committed supporters of Jesus' work, showing that their part in his mission mattered and was remembered.",
-    "Hearing God's word is not the end of the story; worry, wealth, pleasure and shallow roots can choke it, while an honest heart holds on and bears fruit slowly.",
-    "The disciples woke Jesus in panic, and he calmed the storm, yet he also asked where their faith was, inviting them to trust him even when he seems to be asleep.",
-    "The healed man wanted to travel with Jesus, but Jesus sent him home to tell his own people what God had done, since faithful witness often begins among those who know us best.",
-    "Jesus would not let the healed woman slip away unseen; he called her daughter and gave her peace, restoring her place among people as well as her health."
-   ],
-   "themes": [
-    {
-     "title": "Receptivity",
-     "summary": "Jesus explains that the seed is God's word, and only the hearers with an honest, good heart, unlike those on the path, rock or among thorns, keep it and patiently bear fruit."
-    },
-    {
-     "title": "Jesus' Authority",
-     "summary": "After Jesus rebukes the wind and waves into calm, his frightened disciples ask what kind of man even the weather obeys."
-    }
-   ]
-  }
- },
- "10": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "25-42"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jesus sends seventy followers ahead in pairs to bring peace, heal and announce God's kingdom, and warns of serious consequences for towns that reject his message.",
-    "The seventy return thrilled that demons obeyed them, but Jesus tells them to rejoice more that their names are written in heaven, and he thanks the Father for revealing truth to the childlike."
-   ],
-   "keyTakeaways": [
-    "Jesus describes the need for people to bring in God's harvest as huge and tells his followers to ask God to send workers, which makes prayer the starting point of mission instead of an afterthought.",
-    "Spiritual success can become a source of pride; our deepest joy should rest on belonging to God, not on what we accomplish for him.",
-    "Jesus is overflowing with joy when he thanks the Father for revealing truth to simple, humble people instead of the clever, a reminder that real understanding of God comes as a gift received with open hands.",
-    "The lawyer wanted to define who counted as a neighbor, but Jesus turns the question around and asks who acted like one, so love is measured by the one who shows it rather than by who deserves it.",
-    "Serving Jesus is good, but anxious busyness can crowd out the one thing that matters most, which is spending time listening to him."
-   ],
-   "themes": [
-    {
-     "title": "Mercy",
-     "summary": "The lawyer admits that the true neighbor was the one who took pity on the wounded man, and Jesus tells him to go and live the same way."
-    },
-    {
-     "title": "Love",
-     "summary": "Asked how to gain eternal life, a lawyer sums up the law as loving the Lord with all heart, soul, strength and mind and loving his neighbor, and Jesus says to do this and live."
-    },
-    {
-     "title": "Devotion",
-     "summary": "Jesus tells a worried Martha that she is fretting over many things when just one matters, and Mary's choice of it will not be stripped away."
+     "title": "Obedience",
+     "summary": "Calling Jesus Lord while ignoring his words is pointless; the person who hears and acts is like a builder who dug deep and set the house on rock."
     }
    ]
   }
@@ -179,12 +73,6 @@
     "field": "keyTakeaways",
     "index": 3,
     "refs": "27-28"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "39, 40, 44",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -205,179 +93,12 @@
      "summary": "Jesus urges his followers to keep asking, seeking and knocking, promising that the one who asks will receive."
     },
     {
+     "title": "Inner Purity",
+     "summary": "Jesus charges Pharisees with scrubbing the outside of cup and dish while greed fills the inside, and compares them to unmarked graves people walk over unaware."
+    },
+    {
      "title": "Kingdom Power",
      "summary": "Answering the charge that he uses Beelzebub's power, Jesus argues that a divided kingdom collapses and that his casting out demons by God's finger shows the kingdom has arrived, like a stronger man defeating an armed one."
-    }
-   ]
-  }
- },
- "15": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7, 10, 5-6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "When religious leaders grumble that Jesus welcomes and eats with sinners, he answers with stories of a shepherd who searches for one missing sheep and a woman who hunts for one lost coin.",
-    "Jesus tells of a younger son who cashes out his inheritance, wastes it far from home, hits bottom feeding pigs, and comes back to a father who runs to embrace him and throws a feast.",
-    "The older son, who always stayed and obeyed, refuses to join the celebration, and the father goes out to plead with him, reminding him that the lost brother has come back to life."
-   ],
-   "keyTakeaways": [
-    "God is not passive about people who wander off; like a searching shepherd and a sweeping homemaker, he goes looking, and he celebrates when one person comes back.",
-    "The younger son rehearsed a speech about working as a hired hand, but the father cut him off with a robe, a ring and a party, picturing grace far bigger than anyone expects.",
-    "A person can live near the father for years, keeping every rule, and still be far from his heart; the older son's resentment shows that self-righteousness is its own way of being lost.",
-    "The father goes out to both sons, the reckless one and the resentful one, and the story ends with an open question about whether the older brother will come in."
-   ],
-   "themes": [
-    {
-     "title": "Grace",
-     "summary": "While the returning son is still far down the road, his father spots him, is filled with pity, runs to him, and hugs and kisses him."
-    },
-    {
-     "title": "Resentment",
-     "summary": "The older son complains that after years of working hard and never disobeying he never received even a young goat to celebrate with friends."
-    }
-   ]
-  }
- },
- "16": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "13, 14",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jesus tells of a dishonest manager who, about to be fired, cuts his master's debtors' bills to win friends, and uses the story to teach about wise, faithful use of money.",
-    "Mocked by money-loving Pharisees, Jesus says God sees the heart and rejects what people admire, affirms that the law still stands, and gives a brief word on divorce and remarriage.",
-    "Jesus tells of a wealthy man who ignored a sick beggar named Lazarus at his gate; after death their positions are reversed, and Abraham says Scripture already gives enough warning."
-   ],
-   "keyTakeaways": [
-    "The point of the manager story is foresight: if worldly people plan cleverly for their future, followers of Jesus should use money with eternity in mind.",
-    "How a person handles small amounts and other people's property reveals whether they can be trusted with greater and truer riches.",
-    "Money competes for loyalty like a rival master; no one can give wholehearted devotion to both God and wealth.",
-    "The rich man's failure was not mainly what he did but what he ignored; daily he passed a suffering man at his own gate and did nothing.",
-    "Abraham's reply that Moses and the prophets are enough, and that even someone returning from the dead would not persuade people who ignore them, shows that dramatic signs cannot replace a willingness to listen to Scripture."
-   ],
-   "themes": [
-    {
-     "title": "Stewardship",
-     "summary": "Jesus says that someone trustworthy with very little will be trustworthy with much, and someone dishonest in little will be dishonest in much."
-    },
-    {
-     "title": "Reversal",
-     "summary": "Abraham tells the rich man that he received good things in life while Lazarus received bad, but now Lazarus is comforted and he suffers."
-    }
-   ]
-  }
- },
- "17": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "7-10"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jesus warns against causing others to stumble, tells his disciples to forgive a repentant brother again and again, and teaches that even small faith is powerful and that servants do their duty without demanding praise.",
-    "On the road to Jerusalem Jesus heals ten men with leprosy, but only one, a Samaritan, comes back to thank him, and Jesus tells him his faith has made him well.",
-    "Asked when the kingdom arrives, Jesus says it will not come with visible signs, that the Son of Man will appear suddenly like lightning after suffering, and that people must stay alert, as in Noah's and Lot's days."
-   ],
-   "keyTakeaways": [
-    "Forgiveness in Jesus' community is meant to be repeated, not rationed; when someone keeps coming back sincerely sorry, the door stays open.",
-    "Faith's power does not depend on its size but on the God it trusts; even a seed-sized faith is enough to start with.",
-    "Ten were healed but only one returned to give thanks, and it was the outsider; gratitude is a mark of faith that should not be taken for granted.",
-    "Ordinary routines like eating, buying and building can lull people into ignoring God; Jesus calls for readiness rather than speculation about times and places."
-   ],
-   "themes": [
-    {
-     "title": "Forgiveness",
-     "summary": "Jesus tells disciples to correct a wrongdoing brother and to forgive him when he repents, even if he wrongs them seven times in one day and returns each time."
-    },
-    {
-     "title": "Gratitude",
-     "summary": "Seeing that he is healed, one of the ten lepers, a Samaritan, turns back, praises God loudly and falls at Jesus' feet to thank him."
-    },
-    {
-     "title": "Watchfulness",
-     "summary": null
-    }
-   ]
-  }
- },
- "21": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "36, 34-35, 28",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Watching people give at the temple, Jesus says a poor widow who put in two tiny coins gave more than all the rich, because she gave everything she had to live on.",
-    "When some admire the temple's beauty, Jesus predicts it will be torn down, warns against false messiahs, and tells his followers to expect wars, disasters, persecution and betrayal, promising them wisdom to answer.",
-    "Jesus foretells Jerusalem surrounded by armies and trampled by foreigners, then cosmic signs and the Son of Man arriving in a cloud, and urges his followers to stay alert while he teaches daily in the temple."
-   ],
-   "keyTakeaways": [
-    "God measures giving by the heart and the cost to the giver, not by the size of the gift, so a small offering can be worth more than a large one.",
-    "Even the most impressive human structures are temporary; only Jesus' words outlast heaven and earth.",
-    "Jesus warned that many would claim to speak for him and announce that the time is near; his followers should be careful about anyone who claims special knowledge of the end.",
-    "Jesus did not promise his followers an easy road; he spoke plainly about hatred and betrayal, and called them to hold on with patient endurance.",
-    "Heavy partying and constant worry can both dull a person spiritually; Jesus calls for steady alertness and prayer in ordinary life."
-   ],
-   "themes": [
-    {
-     "title": "Generosity",
-     "summary": "Jesus observes wealthy donors giving from their surplus while a poor widow drops in two small coins, and says she gave more because she put in everything she had to live on."
-    },
-    {
-     "title": "Endurance",
-     "summary": "Jesus tells his followers that by standing firm with patience they will gain their lives."
-    }
-   ]
-  }
- },
- "23": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "34, 43",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The council brings Jesus to Pilate, who sends him to Herod and back; though both find no crime worthy of death, Pilate gives in to the crowd, frees the rebel and murderer Barabbas, and hands Jesus over.",
-    "Simon of Cyrene is made to carry the cross, Jesus warns the weeping women of Jerusalem about coming suffering, and he is crucified between two criminals while praying for his executioners' forgiveness.",
-    "Darkness falls and the temple curtain tears as Jesus entrusts his spirit to the Father and dies; a centurion declares him righteous, and Joseph of Arimathea buries him while the women watch."
-   ],
-   "keyTakeaways": [
-    "Pilate declared Jesus innocent three times yet still condemned him, a sobering picture of how public pressure can override what a person knows is right.",
-    "Jesus died in place of the guilty in a very literal way, as a man convicted of rebellion and murder walked free while the innocent one was condemned.",
-    "Jesus asks the Father to forgive the very people carrying out his execution, saying they do not grasp what they are doing, which shows mercy extended in the middle of cruelty rather than after it.",
-    "One of the two criminals admits his punishment is deserved, trusts Jesus with his future, and is promised a place with him that very day, a sign that acceptance with God is not earned by good deeds.",
-    "Jesus' last words were a calm handing over of his spirit to the Father, showing trust in God even at the moment of death."
-   ],
-   "themes": [
-    {
-     "title": "Innocence",
-     "summary": "The second criminal admits that the two of them deserve their punishment, but says Jesus has done nothing wrong."
-    },
-    {
-     "title": "Trust",
-     "summary": "Crying out loudly, Jesus places his spirit into the Father's hands and then breathes his last."
     }
    ]
   }

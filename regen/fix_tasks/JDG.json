@@ -1,1 +1,37 @@
-{}
+{
+ "3": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "15-21, 31"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The LORD leaves certain nations in Canaan to test Israel, but Israel intermarries with them and worships their gods, forgetting the LORD.",
+    "After eight years under a Mesopotamian king, Israel cries for help, and the LORD's Spirit empowers Othniel, Caleb's younger brother, to defeat the oppressor and bring forty years of peace.",
+    "When Moab's king Eglon oppresses Israel, the left-handed Benjamite Ehud kills him in private, rallies Israel to defeat Moab, and Shamgar later strikes down six hundred Philistines."
+   ],
+   "keyTakeaways": [
+    "Marriage and close alliance with people who worshiped other gods pulled Israel away from the LORD, showing how relationships can shape what we ultimately love.",
+    "The LORD even used enemy nations as instruments of discipline, which suggests that hard seasons can be part of God's dealings with his people, not outside his reach.",
+    "Othniel's success is credited to the Spirit of the LORD coming on him, not to his family name or skill. Real rescue in Judges starts with God's initiative and power."
+   ],
+   "themes": [
+    {
+     "title": "Testing",
+     "summary": "The nations left in Canaan served as a test to reveal whether Israel would follow the commands the LORD had given their ancestors through Moses."
+    },
+    {
+     "title": "Spiritual Compromise",
+     "summary": null
+    },
+    {
+     "title": "Deliverance",
+     "summary": "When Israel cried out under Eglon, the LORD answered by raising up Ehud, a left-handed man from Benjamin, to set them free."
+    }
+   ]
+  }
+ }
+}

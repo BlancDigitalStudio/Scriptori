@@ -107,11 +107,6 @@
  "10": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "11-21"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "11, 14-15",
@@ -121,6 +116,7 @@
   "keep": {
    "mainIdeas": [
     "Jesus describes a sheepfold in which the shepherd enters by the gate and sheep know his voice, then calls himself the gate, in contrast to thieves who only steal and destroy.",
+    "Jesus contrasts a hired hand who runs from the wolf with the shepherd who gives his life willingly, mentions other sheep to be brought in, and his words split the listeners.",
     "At the winter Feast of Dedication, Jesus says no one can snatch his sheep from his or the Father's hand and claims oneness with the Father, so opponents try to stone him and he withdraws beyond the Jordan."
    ],
    "keyTakeaways": [
@@ -138,42 +134,6 @@
     {
      "title": "Christ's Deity",
      "summary": "In verse 30 Jesus states that he and the Father are one, which his hearers took as a claim to be God."
-    }
-   ]
-  }
- },
- "11": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "18-44"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "When his friend Lazarus falls ill, Jesus deliberately waits two days before going to Bethany, saying the sickness will bring glory to God, and by the time he arrives Lazarus has been buried four days.",
-    "The miracle leads many to believe but alarms the council; the high priest Caiaphas says one man should die for the nation, and from then on the leaders plot Jesus' death."
-   ],
-   "keyTakeaways": [
-    "Jesus loved Mary, Martha and Lazarus, yet stayed away two more days; a delay that feels like neglect can still sit inside his care and larger purposes.",
-    "Jesus received the raw honesty of both sisters, who each told him their brother would have lived if he had come sooner, showing that grief and faith can be spoken together.",
-    "Jesus wept at the tomb even though he knew he was about to raise Lazarus, revealing that he truly feels the sorrow of death alongside those who grieve.",
-    "Jesus offers more than a future hope; he presents himself as the source of resurrection life, so that trusting him reaches beyond death itself.",
-    "Clear evidence does not always produce faith; the same miracle that led some to believe hardened others into planning murder."
-   ],
-   "themes": [
-    {
-     "title": "Resurrection",
-     "summary": "Jesus told Martha that he himself is the source of rising and living, a claim he backed by summoning Lazarus from the tomb still wrapped in grave cloths."
-    },
-    {
-     "title": "Compassion",
-     "summary": "Verse 35 records that Jesus broke into tears at Lazarus's grave, which onlookers took as proof of his love."
-    },
-    {
-     "title": "Substitution",
-     "summary": "Caiaphas argued that one man dying for the people was better than the nation perishing, and John adds that this death would also gather God's scattered children."
     }
    ]
   }
@@ -218,12 +178,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "31-38"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "14, 4-5, 15",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -240,46 +194,16 @@
    ],
    "themes": [
     {
+     "title": "Humble Service",
+     "summary": "Having washed the disciples' feet, their Lord and Teacher says he has set a pattern and that they ought to wash one another's feet."
+    },
+    {
      "title": "Betrayal",
      "summary": "Verses 26-27 show Jesus handing Judas a dipped piece of bread, after which Satan enters Judas and he goes out."
     },
     {
      "title": "Love",
      "summary": "In verse 34 Jesus gives a new command for his followers to love each other in the same way he has loved them."
-    }
-   ]
-  }
- },
- "14": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "6, 7, 9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jesus calms his anxious disciples by saying he is going to prepare a place for them in his Father's house and will return to take them to be with him.",
-    "Thomas asks about the way, and Jesus says he is the way to the Father; Philip asks to see the Father, and Jesus replies that knowing him is seeing the Father, and promises answered prayer in his name.",
-    "Jesus promises another Helper, the Spirit of truth, who will live in his followers and teach them, and he leaves them a peace unlike anything the world offers."
-   ],
-   "keyTakeaways": [
-    "Jesus' answer to troubled hearts is not a technique but himself; he invites his friends to trust him just as they trust God.",
-    "Christian hope about the future is personal at its core: the best part of the promise is being with Jesus where he is.",
-    "If people want to know what God is like, Jesus points them to himself; his words and actions show the Father's character.",
-    "Love for Jesus and obedience to him go together; Jesus linked keeping his words with the Father and Son making their home with that person.",
-    "The peace Jesus offers does not depend on calm circumstances, since he gave it on the night before his arrest while his friends were afraid."
-   ],
-   "themes": [
-    {
-     "title": "Assurance",
-     "summary": "Jesus told his anxious disciples to calm their hearts, since his Father's house has many rooms and he would go ahead to prepare a place and come back for them."
-    },
-    {
-     "title": "Holy Spirit",
-     "summary": "The Father would send, at Jesus' request and in his name, a Helper called the Spirit of truth, who would teach the disciples and remind them of what Jesus had said."
     }
    ]
   }
@@ -323,11 +247,6 @@
  "17": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "3, 25-26",
@@ -338,16 +257,11 @@
     "index": 1,
     "refs": "15, 11-12",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "21, 22-23",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "Jesus opens his prayer by asking the Father to glorify him, describing eternal life as knowing the one true God, and reporting that he has completed the work he was given.",
     "Jesus prays for the disciples the Father gave him, asking that they be guarded and kept from the evil one, made holy by truth, and sent into the world as he was.",
     "Jesus also prays for all future believers, asking that they be one as he and the Father are one so the world will believe, and that they will one day be with him to see his glory."
    ],
@@ -358,7 +272,12 @@
     "Hours before his arrest, Jesus prayed for people who would believe in the future, meaning later believers were on his heart that night.",
     "The unity of Jesus' followers is meant to be a visible sign to the world that the Father sent him and loves them, so division among believers is no small matter."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "Unity",
+     "summary": "Jesus prays that all who believe become one as he and the Father are one, so that the world may recognize that the Father sent him."
+    }
+   ]
   }
  },
  "18": {

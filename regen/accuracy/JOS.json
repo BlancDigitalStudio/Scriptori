@@ -24,26 +24,32 @@
   "contentHash": "43ca095d5fec"
  },
  "7": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e4e9732cf5a2",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Claims 'the text notes no one sought the LORD before the attack'; ch. 7:2-4 only says the spies advised sending 2-3 thousand men and nothing is said about whether they inquired of the LORD. This is an unsupported claim presented as something the text notes."
+    "action": "rewrite",
+    "note": "no longer claims the text explicitly notes a failure to seek the LORD",
+    "at": "2026-12-07T06:49:33.797979+00:00"
    }
-  ],
-  "contentHash": "e0ff7c9c78e0"
+  ]
  },
  "8": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "23252a1119b6",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Says Israel could keep 'the plunder Achan had stolen at Jericho'. Achan took devoted (accursed) items from Jericho that were forbidden; at Ai (8:2, 27) the LORD permitted the spoil and cattle of Ai. These are different things, so the 'irony' misstates the sequence."
+    "action": "rewrite",
+    "note": "distinguishes Ai's permitted spoil from Jericho's devoted things",
+    "at": "2026-12-07T06:49:33.797979+00:00"
    }
-  ],
-  "contentHash": "4b1da0c50d05"
+  ]
  },
  "9": {
   "status": "ok",
@@ -54,15 +60,18 @@
   "contentHash": "4a5088d48c7c"
  },
  "11": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ef74330228c2",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "States the purpose of burning the chariots as keeping Israel from trusting in that power; 11:6, 9 only record the LORD's command to hough the horses and burn the chariots and Joshua's obedience. No reason is given, so the stated motive is unsupported."
+    "action": "rewrite",
+    "note": "removed stated motive not in the text",
+    "at": "2026-12-07T06:49:33.797979+00:00"
    }
-  ],
-  "contentHash": "7171cd4a5b3d"
+  ]
  },
  "12": {
   "status": "ok",
@@ -89,15 +98,18 @@
   "contentHash": "3dc3e0d597a0"
  },
  "18": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "532bc9790341",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Says the tabernacle was placed 'at the center of the land' and so showed worship was at the heart of life; the chapter only says Israel assembled at Shiloh and set up the tabernacle there, and says nothing about Shiloh being central or about what it symbolized."
+    "action": "rewrite",
+    "note": "removed claim that Shiloh was central and the symbolism",
+    "at": "2026-12-07T06:49:33.797979+00:00"
    }
-  ],
-  "contentHash": "611d0daa011e"
+  ]
  },
  "19": {
   "status": "ok",
@@ -108,15 +120,18 @@
   "contentHash": "7c29b9feae74"
  },
  "21": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ff1271627940",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Claims the scattering of Levite cities placed teachers of God's ways in every region; the chapter only lists the 48 cities and never mentions a teaching role or purpose for the dispersal."
+    "action": "rewrite",
+    "note": "removed unsupported teaching-role claim",
+    "at": "2026-12-07T06:49:33.797979+00:00"
    }
-  ],
-  "contentHash": "72e3ab73671e"
+  ]
  },
  "22": {
   "status": "ok",

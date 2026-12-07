@@ -71,7 +71,24 @@
   ]
  },
  "5": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Suffering is not the last word in Peter's outlook. He prays with confidence that the God of all grace, who called believers to eternal glory, will mature, steady and strengthen them after their brief hardship.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the god of all grace who called"
+     ],
+     "OriginalGuide": [
+      "the god of all grace"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Vigilance"
   ],

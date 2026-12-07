@@ -1,43 +1,4 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "4-8"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "3, 2, 6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Nahum's vision concerns Nineveh, the capital of Assyria, and opens by describing the Lord as jealous for his people and as a powerful judge who will not clear the guilty.",
-    "God announces that Nineveh's plots will end and its idols be destroyed, while Judah's yoke will be broken and a messenger will bring news of peace."
-   ],
-   "keyTakeaways": [
-    "God's patience is real but not endless; being slow to anger does not mean he will ignore wickedness forever.",
-    "The same God whose power shakes the earth is a fortress for people who trust him, and he knows them personally.",
-    "For people crushed by an oppressor, God's justice is good news; it means the cruelty they have suffered will not have the last word.",
-    "Schemes against God and his purposes cannot succeed in the end, however strong or united the schemers appear."
-   ],
-   "themes": [
-    {
-     "title": "Good News",
-     "summary": "A messenger's feet appear on the mountains announcing peace, and Judah is told to keep its feasts and vows."
-    }
-   ]
-  }
- },
  "3": {
   "replace": [
    {

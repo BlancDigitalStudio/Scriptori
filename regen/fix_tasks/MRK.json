@@ -1,38 +1,4 @@
 {
- "4": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "40, 38-39, 41",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Teaching from a boat, Jesus tells the parable of a farmer whose seed lands on four kinds of soil, then privately explains it as different ways people receive God's word.",
-    "Short sayings and parables about a lamp, careful listening, seed that grows on its own, and a tiny mustard seed show how God's kingdom grows quietly yet surely.",
-    "Crossing the lake at night, the disciples panic in a violent storm while Jesus sleeps; he calms wind and waves with a word and questions their lack of faith."
-   ],
-   "keyTakeaways": [
-    "Hearing God's message is not the same as letting it take root. Shallow enthusiasm, trouble, worry, and the pull of money can all keep it from bearing fruit.",
-    "How carefully we listen matters. Those who take in what they hear and act on it are given more understanding over time.",
-    "God's work often grows in ways we cannot see or explain, like seed sprouting while a farmer sleeps. Our part is faithful sowing, not controlling every result.",
-    "Small and unimpressive beginnings are no measure of what God can bring about; the kingdom starts like the tiniest seed and becomes something large and sheltering.",
-    "Fear in a crisis can make us doubt that Jesus cares, yet the storm story shows he is present and has power over what overwhelms us."
-   ],
-   "themes": [
-    {
-     "title": "Receptive Hearts",
-     "summary": "The sower's seed that lands in good soil is the message heard and welcomed, and it yields grain in multiplied amounts."
-    },
-    {
-     "title": "Kingdom Growth",
-     "summary": null
-    }
-   ]
-  }
- },
  "6": {
   "replace": [
    {
@@ -72,11 +38,6 @@
  "8": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-21"
-   },
-   {
     "field": "themes",
     "index": 2,
     "refs": "34, 35-37",
@@ -85,6 +46,7 @@
   ],
   "keep": {
    "mainIdeas": [
+    "Jesus feeds four thousand with seven loaves, refuses the Pharisees' demand for a sign, and then scolds his disciples for misreading a warning about leaven despite what they had seen.",
     "A blind man at Bethsaida is healed in two stages, and then at Caesarea Philippi Peter declares that Jesus is the Christ.",
     "Jesus openly predicts his suffering, death, and rising, rebukes Peter for resisting it, and calls anyone who follows him to deny themselves and take up their cross."
    ],
@@ -107,121 +69,12 @@
    ]
   }
  },
- "12": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "30-31, 29, 33",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jesus tells a parable of tenant farmers who beat the owner's servants and kill his beloved son, a story the religious leaders recognize is aimed at them.",
-    "Opponents try to trap Jesus with questions about paying taxes to Caesar and the resurrection, and a sincere scribe asks which commandment matters most.",
-    "Jesus raises a question about the Messiah as David's Lord, warns against showy scribes who exploit widows, and praises a poor widow who gives everything."
-   ],
-   "keyTakeaways": [
-    "God is patient, sending messenger after messenger, but rejecting his Son is a serious matter with real consequences.",
-    "Jesus refused to be trapped into a false choice. We owe governments what belongs to them, but our deepest allegiance belongs to God.",
-    "Jesus told the Sadducees their error came from not knowing the Scriptures or God's power; the Lord is God of the living, so death does not end his covenant care.",
-    "Love for God with everything we are and love for our neighbor sit at the heart of all God's commands, above religious rituals.",
-    "God measures generosity by the heart and the cost, not the size of the gift; the widow's two small coins were worth more than large donations."
-   ],
-   "themes": [
-    {
-     "title": "Rejection",
-     "summary": "Jesus quoted the scripture about a stone the builders threw away becoming the main cornerstone."
-    },
-    {
-     "title": "Sacrificial Giving",
-     "summary": "A poor widow dropped two tiny coins into the temple offering box, and Jesus said she had given more than all the wealthy donors."
-    }
-   ]
-  }
- },
- "13": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "24-37"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "As they leave the temple, Jesus predicts its stones will all be torn down, and on the Mount of Olives four disciples ask when this will happen and what sign will precede it.",
-    "Jesus warns of deceivers, wars, persecution, betrayal by family, and great distress, urging his followers to stay alert, endure, and rely on the Holy Spirit when put on trial."
-   ],
-   "keyTakeaways": [
-    "Even impressive religious buildings are temporary. Jesus' words, by contrast, will outlast heaven and earth.",
-    "Jesus' main concern was not satisfying curiosity about dates but keeping his followers from being misled by false messiahs and alarming news.",
-    "Faithfulness may cost something, even within families, but Jesus promised the Spirit's help under pressure and called for endurance to the end.",
-    "Since not even the Son claimed to know the timing, anyone who predicts dates is overreaching. Our task is to stay faithful and attentive with the work we have been given."
-   ],
-   "themes": [
-    {
-     "title": "Discernment",
-     "summary": "Jesus warned that false messiahs and prophets would perform signs and wonders to lead people astray, so his followers must not believe them."
-    },
-    {
-     "title": "Endurance",
-     "summary": "Though followers would be hated by everyone because of Jesus, whoever holds firm to the very end will be rescued."
-    },
-    {
-     "title": "Watchfulness",
-     "summary": "Jesus likened himself to a householder who may return at evening, midnight, rooster-crow or morning, so his servants must stay awake."
-    }
-   ]
-  }
- },
- "14": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "36, 35, 39",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "As leaders plot Jesus' death, a woman anoints him with costly perfume at Bethany, which Jesus calls preparation for his burial, and Judas agrees to betray him for money.",
-    "At the Passover meal Jesus foretells his betrayal, shares bread and cup as his body and blood of the covenant, and predicts Peter's denial; then he prays in anguish in Gethsemane.",
-    "Judas betrays Jesus with a kiss, the disciples flee, the council condemns him for claiming to be the Christ, and Peter denies knowing him three times before weeping."
-   ],
-   "keyTakeaways": [
-    "What some saw as waste, Jesus called a beautiful act. Devotion offered to him wholeheartedly is never thrown away, even when others criticize it.",
-    "Jesus' death was not an accident. He spoke of his body and blood given for many, showing he went to the cross knowingly and on purpose.",
-    "Jesus honestly asked the Father to remove his suffering yet surrendered to the Father's will. Honest prayer and trusting submission can go together.",
-    "Good intentions are not enough on their own. The disciples wanted to stay alert, but weariness won, and Jesus urged them to watch and pray against temptation.",
-    "Peter's bold promise collapsed under pressure from a servant girl's questions. Overconfidence in our own loyalty can set us up for failure."
-   ],
-   "themes": [
-    {
-     "title": "Devotion",
-     "summary": "Jesus defended the woman who poured costly ointment on his head, saying she had done what she could and anointed him ahead of his burial."
-    },
-    {
-     "title": "Betrayal",
-     "summary": "Judas gave the arresting crowd a signal, greeting Jesus as teacher and kissing him so they would know whom to seize."
-    }
-   ]
-  }
- },
  "15": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 2,
     "refs": "33-47"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "15, 10-14",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -237,6 +90,10 @@
     "When most disciples had fled, faithful women stayed and watched, and Joseph risked his reputation to give Jesus a proper burial."
    ],
    "themes": [
+    {
+     "title": "Injustice",
+     "summary": "Though Pilate asks what evil Jesus has done, he gives in to a crowd stirred up by priests and hands Jesus over to be crucified."
+    },
     {
      "title": "Suffering",
      "summary": "At the ninth hour Jesus called out loudly in Aramaic, asking his God why he had been abandoned."

@@ -4,31 +4,39 @@
   "contentHash": "43f9c920b72a"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "0e392b0fb492",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Says Judah is listed first among the tribes; ch.2 lists Reuben, Simeon, Levi first (vv.1-2) and Judah is only the first tribe given detailed treatment."
+    "action": "rewrite",
+    "note": "Judah is the first tribe treated in detail, not the first listed",
+    "at": "2026-12-07T06:49:33.585587+00:00"
    }
-  ],
-  "contentHash": "6ac8cd2b2f22"
+  ]
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "03dfb57752cf",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Says thirteen sons were born in Jerusalem; the text (v.8) totals them as 'nine' after the four sons of Bath-shua, so the count is not as stated."
+    "action": "reject",
+    "note": "v4: six born in Hebron; v5 four sons of Bath-shua (including Solomon) plus vv6-8 nine more = thirteen born in Jerusalem; v9 Tamar their sister",
+    "at": "2026-12-07T06:49:33.585587+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Claims the list traces 'every generation that sat on David's throne'; vv.10-16 skip several kings (e.g. Athaliah, Jehoahaz) and omit some names, so 'every' is unsupported."
+    "action": "rewrite",
+    "note": "removed claim that every generation on the throne is listed",
+    "at": "2026-12-07T06:49:33.585587+00:00"
    }
-  ],
-  "contentHash": "6295970a4124"
+  ]
  },
  "4": {
   "status": "ok",
@@ -43,20 +51,25 @@
   "contentHash": "337c4109731f"
  },
  "7": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "51ae60719bc8",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Says the fighting-men counts for both Issachar and Benjamin were taken in David's time; only Issachar's figure (v.2) is dated to David's days. Benjamin's numbers (vv.7-11) carry no date."
+    "action": "rewrite",
+    "note": "only Issachar's number is dated to David's days",
+    "at": "2026-12-07T06:49:33.585587+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Asserts the Jehoshua of v.27 is Joshua who led Israel and that he came from Ephraim's grieving household; the chapter does not identify him, and he is about ten generations after Ephraim's mourning. Same identification in mainIdeas[2]."
+    "action": "rewrite",
+    "note": "no longer asserts Jehoshua came directly from the grieving household or identifies him beyond the text",
+    "at": "2026-12-07T06:49:33.585587+00:00"
    }
-  ],
-  "contentHash": "efd68dcd62af"
+  ]
  },
  "8": {
   "status": "ok",
@@ -75,20 +88,25 @@
   "contentHash": "a7099eccd4fc"
  },
  "12": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "d8df859ce8d5",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Says neighbors brought food 'from far away'; v40 says those 'nigh them' (near), including Issachar, Zebulun and Naphtali, brought it."
+    "action": "rewrite",
+    "note": "v40 says those nigh them brought food, not people from far away",
+    "at": "2026-12-07T06:49:33.585587+00:00"
    },
    {
     "field": "themes",
     "index": 2,
-    "problem": "Says neighbors came 'from as far as' Issachar, Zebulun, Naphtali; v40 says they were nigh (near) and brought provisions."
+    "action": "reject",
+    "note": "v40 says those nigh them, 'even unto Issachar and Zebulun and Naphtali', brought food; 'even unto' means as far as, so 'from as far as Issachar, Zebulun and Naphtali' matches the verse",
+    "at": "2026-12-07T06:49:33.585587+00:00"
    }
-  ],
-  "contentHash": "354b213fb12f"
+  ]
  },
  "13": {
   "status": "ok",
@@ -103,15 +121,18 @@
   "contentHash": "23fe4956cbba"
  },
  "16": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5194ff75e08e",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Says David gave bread, meat and raisins; v3 (KJV) says a loaf of bread, a good piece of flesh and a flagon of wine."
+    "action": "rewrite",
+    "note": "v3 KJV: bread, flesh and a flagon of wine",
+    "at": "2026-12-07T06:49:33.585587+00:00"
    }
-  ],
-  "contentHash": "3322a11e7dd7"
+  ]
  },
  "17": {
   "status": "ok",
@@ -126,15 +147,18 @@
   "contentHash": "8a42d11368ab"
  },
  "20": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "03172612956e",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Says the captives were put to work with saws and iron tools; v3 says David cut them with saws, harrows of iron and axes (killing/torturing them), not set them to labor."
+    "action": "rewrite",
+    "note": "v3 KJV says David cut them with saws, harrows and axes; some read this as forced labor (cf. 2 Sam 12:31), so wording follows the KJV without deciding",
+    "at": "2026-12-07T06:49:33.585587+00:00"
    }
-  ],
-  "contentHash": "a0f3ae32bb62"
+  ]
  },
  "21": {
   "status": "ok",

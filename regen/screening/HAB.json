@@ -2,43 +2,29 @@
  "1": {
   "flags": [
    {
-    "field": "mainIdeas",
+    "field": "themes.summary",
     "index": 0,
-    "text": "Habakkuk complains to the Lord that he keeps crying out about violence and injustice in Judah, yet God seems not to listen or act.",
+    "text": "The prophet asks how long he must call for help while seeing wrongdoing, strife and a justice system that never delivers.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "god seems not to listen or"
+      "asks how long he must"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Habakkuk asks the Lord how long he must cry about violence without God hearing or rescuing.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "how long he must cry"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.63,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Habakkuk says God's eyes are too pure to look on evil, so he asks why God is silent while the wicked swallow the more righteous.",
-    "risk": "elevated",
+    "text": "Habakkuk is puzzled because the LORD's eyes are too pure to watch evil, yet he seems silent as the wicked swallow people more upright than themselves.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "eyes are too pure to look on evil",
-      "silent while the wicked swallow"
+      "eyes are too pure to"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.19,
     "kjvQuote": []
    }
   ],
@@ -67,19 +53,6 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The vision awaits its appointed time; though it seems slow, Habakkuk should wait, because it will certainly arrive.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "awaits its appointed time"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
@@ -116,24 +89,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Habakkuk asks the Lord to revive his work in their years and, in the middle of anger, to remember mercy.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The Lord is Habakkuk's strength, making his feet sure like a deer's so he can walk on the heights.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    }
   ],

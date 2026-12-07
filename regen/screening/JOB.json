@@ -104,8 +104,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "friends to streams that",
-      "streams that dry up"
+      "streams that dry up",
+      "friends to streams that"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -532,33 +532,6 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Job says the realm of the dead lies fully exposed before God, a reminder that no place, not even death itself, lies beyond his sight.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the realm of the dead lies"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Job declares that God stretches the northern sky over empty space, hangs the earth on nothing, holds water in clouds, and shatters the sea's proud monster.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "hangs the earth on nothing",
-      "god stretches the northern"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "Job concludes that all these marvels are only the outskirts of God's ways, a faint whisper compared with the thunder of his might that nobody can fully grasp.",
@@ -664,8 +637,8 @@
       "do not hesitate to spit in"
      ],
      "OriginalGuide": [
-      "keep their distance and do not hesitate to spit in his face",
-      "him keep their distance and do not hesitate to spit in his"
+      "him keep their distance and do not hesitate to spit in his",
+      "keep their distance and do not hesitate to spit in his face"
      ]
     },
     "maxSeqSimToOriginal": 0.73,

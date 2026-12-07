@@ -4,15 +4,18 @@
   "contentHash": "f7c7734ed260"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "bd5ebdb56877",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Asserts as settled that mocking God's messenger is 'ultimately contempt for God himself' and that the she-bear mauling shows God taking his name seriously. The text (vv.23-24) gives no stated reason beyond Elisha cursing them in the LORD's name; this imposes an unsupported explanation on a difficult passage."
+    "action": "rewrite",
+    "note": "removed imposed explanation; hard passage left honest; reasons behind the judgment are debated",
+    "at": "2026-12-07T06:49:33.670802+00:00"
    }
-  ],
-  "contentHash": "d2c210952a25"
+  ]
  },
  "3": {
   "status": "ok",
@@ -27,15 +30,18 @@
   "contentHash": "087bea4b7f40"
  },
  "6": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "9ae08fe34df9",
+  "resolutions": [
    {
     "field": "themes",
     "index": 2,
-    "problem": "Attributes the words 'this evil is of the LORD; what should I wait for the LORD any longer?' to the king's messenger. In v.33 the speaker is the king, who has arrived after his messenger (and keyTakeaways[4] itself treats the king as the one in despair); the messenger only arrives and does not draw this conclusion."
+    "action": "rewrite",
+    "note": "v33 speaker is ambiguous (messenger or the king who follows him, cf. 7:2); wording no longer assigns it to the messenger",
+    "at": "2026-12-07T06:49:33.670802+00:00"
    }
-  ],
-  "contentHash": "6642e3964b5d"
+  ]
  },
  "7": {
   "status": "ok",
@@ -90,20 +96,25 @@
   "contentHash": "78a74a2e5515"
  },
  "20": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "39f48380ae08",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Says Hezekiah showed the envoys his treasures out of 'eagerness to impress' and 'showing off'. The chapter (vv.12-13) gives no motive; it says only that he hearkened to the envoys and showed them everything. The pride motive is an unsupported addition."
+    "action": "rewrite",
+    "note": "removed unstated motive of showing off",
+    "at": "2026-12-07T06:49:41.750899+00:00"
    },
    {
     "field": "themes",
     "index": 2,
-    "problem": "Theme 'Pride' is not stated in 2 Kings 20; the text records only that Hezekiah showed the Babylonian envoys everything and does not say why or call it pride, so the title imposes an unsupported motive."
+    "action": "rewrite",
+    "note": "pride motive not stated in the text; theme now tracks the announced consequence",
+    "at": "2026-12-07T06:49:41.750899+00:00"
    }
-  ],
-  "contentHash": "1f6c53b3fb03"
+  ]
  },
  "21": {
   "status": "ok",

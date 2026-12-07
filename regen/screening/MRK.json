@@ -64,24 +64,10 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "After silencing the wind and waves, Jesus asked his frightened crew why they were so afraid and whether they still had no faith.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "so afraid and whether they still"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.62,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Kingdom Growth",
-   "Trust"
+   "Kingdom Growth"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -105,18 +91,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Jesus is rejected in his hometown synagogue, where he marvels at their unbelief, and then sends the twelve out in pairs with authority and almost no supplies.",
-    "risk": "elevated",
+    "text": "In his hometown Jesus is dismissed as the carpenter they know and accomplishes little, then sends the twelve out in pairs with authority over unclean spirits and minimal supplies.",
+    "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "jesus is rejected in his hometown"
-     ],
      "OriginalGuide": [
-      "jesus is rejected in his hometown",
       "sends the twelve out in pairs"
      ]
     },
-    "maxSeqSimToOriginal": 0.65,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    }
   ],
@@ -145,14 +127,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Jesus feeds four thousand with seven loaves, refuses the Pharisees' demand for a sign, and warns his slow-to-understand disciples about the corrupting influence of the Pharisees and Herod.",
+    "text": "Jesus feeds four thousand with seven loaves, refuses the Pharisees' demand for a sign, and then scolds his disciples for misreading a warning about leaven despite what they had seen.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "jesus feeds four thousand"
      ]
     },
-    "maxSeqSimToOriginal": 0.59,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    },
    {
@@ -185,14 +167,18 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Anyone wanting to walk behind Jesus must set aside their own agenda and carry a cross, a road where clinging to life loses it.",
+    "text": "Anyone who wants to follow Jesus must set aside self and carry a cross, because gaining the whole world is worthless if the soul is lost.",
     "risk": "needs_review",
     "matches": {
+     "EverydayScripture": [
+      "wants to follow jesus"
+     ],
      "OriginalGuide": [
-      "must set aside their own"
+      "anyone who wants to follow",
+      "gaining the whole world"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -240,8 +226,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "through a needles eye",
-      "to enter gods kingdom"
+      "to enter gods kingdom",
+      "through a needles eye"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -280,26 +266,6 @@
     },
     "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Jesus ranked loving the Lord with heart, soul, mind and strength first, and loving your neighbor as yourself right alongside it.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "your neighbor as yourself"
-     ],
-     "EverydayScripture": [
-      "loving your neighbor as yourself",
-      "loving the lord with"
-     ],
-     "OriginalGuide": [
-      "heart soul mind and strength"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -325,25 +291,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "After the distress, the Son of Man will appear in clouds and gather his chosen ones; no one but the Father knows the day, so Jesus urges constant watchfulness.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the son of man will"
-     ],
-     "EverydayScripture": [
-      "the son of man will"
-     ],
-     "OriginalGuide": [
-      "the father knows the day"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    },
    {
@@ -410,15 +357,6 @@
     },
     "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "In Gethsemane Jesus asked that the cup of suffering pass from him, yet placed the Father's desire above his own.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.58,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -435,29 +373,16 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Darkness covers the land, Jesus cries out and dies, the temple curtain splits, a centurion confesses him, and Joseph of Arimathea lays the body in a rock tomb.",
+    "text": "Darkness covers the land, Jesus cries out and dies, the temple curtain splits, a centurion names him God's Son, and Joseph of Arimathea buries him while women watch.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "cries out and dies",
-      "and joseph of arimathea"
+      "and joseph of arimathea",
+      "joseph of arimathea buries"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Knowing the priests had acted from envy, Pilate still freed Barabbas and handed Jesus over to be crucified, wanting to satisfy the crowd.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "wanting to satisfy the crowd",
-      "handed jesus over to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    },
    {

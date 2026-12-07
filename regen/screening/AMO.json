@@ -13,19 +13,6 @@
     },
     "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Ammon's soldiers ripped open pregnant women in Gilead just to enlarge their territory, and God treats that expansion by slaughtering the defenseless as a crime demanding fire.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "open pregnant women in gilead just to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -121,14 +108,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "God swears by himself that he loathes Jacob's pride and will give up the city, while the people brag about a worthless victory won, they think, by their own strength.",
+    "text": "The LORD swears by himself that he despises Jacob's pride and palaces, while the people brag that they won power with their own horns.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "swears by himself that he"
+      "the lord swears by himself that he"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    }
   ],
@@ -179,8 +166,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "god warns of a",
-      "famine not of food"
+      "famine not of food",
+      "god warns of a"
      ]
     },
     "maxSeqSimToOriginal": 0.47,

@@ -96,17 +96,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "For those who honor God's name, a sun of righteousness will rise with healing, and they will trample the wicked, who are left as ashes underfoot.",
+    "text": "For people who revere the LORD's name a different outcome waits: a rising sun of righteousness brings healing, they grow joyfully like stall-fed calves, and the wicked become ashes beneath their feet.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "sun of righteousness will rise with healing"
-     ],
      "OriginalGuide": [
-      "sun of righteousness will rise with healing"
+      "who revere the lords name"
      ]
     },
-    "maxSeqSimToOriginal": 0.54,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    },
    {
@@ -121,17 +118,19 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "For people who revere the LORD's name, the sun of righteousness will rise bringing healing, and they will burst out with the joy of calves let out of a stall.",
+    "text": "For those who respect the LORD's name, the Sun of righteousness will rise with healing in its wings, and they will go out leaping like calves.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "name the sun of righteousness will rise"
+      "name the sun of righteousness will rise with healing in its wings",
+      "the sun of righteousness will rise with healing in its wings and"
      ],
      "OriginalGuide": [
-      "who revere the lords name the sun of righteousness will rise"
+      "lords name the sun of righteousness will rise with healing in its",
+      "the lords name the sun of righteousness will rise with healing in"
      ]
     },
-    "maxSeqSimToOriginal": 0.61,
+    "maxSeqSimToOriginal": 0.81,
     "kjvQuote": []
    },
    {
@@ -145,6 +144,7 @@
    }
   ],
   "themeTitlesSameAsOriginal": [
+   "Healing",
    "Reconciliation"
   ],
   "sources": [

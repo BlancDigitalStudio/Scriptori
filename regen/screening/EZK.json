@@ -256,24 +256,7 @@
   ]
  },
  "10": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "God's glory leaves in stages: it first rises to the temple threshold, filling the building with cloud and brightness, then lifts above the cherubim and moves to the east gate as the creatures rise.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "above the cherubim and"
-     ],
-     "OriginalGuide": [
-      "glory leaves in stages"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -290,8 +273,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "to the exiles in babylonia",
-      "the glory of the lord"
+      "the glory of the lord",
+      "to the exiles in babylonia"
      ],
      "EverydayScripture": [
       "the glory of the lord"
@@ -363,22 +346,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "God says the elders who keep idols in their hearts and set their guilt before their eyes are poor candidates for guidance, and that he will answer them himself.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "idols in their hearts and"
-     ],
-     "OriginalGuide": [
-      "idols in their hearts"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    }
   ],
@@ -502,8 +469,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "house of israel will serve",
-      "the whole house of israel"
+      "the whole house of israel",
+      "house of israel will serve"
      ]
     },
     "maxSeqSimToOriginal": 0.21,
@@ -1063,14 +1030,21 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The glory that once left now comes back through the east gate and fills the house, signaling that God is again taking up residence among his people.",
+    "text": "The glory of the LORD enters the temple through the east gate and fills the house, matching the vision Ezekiel saw earlier, so that he falls on his face.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "the glory of the lord"
+     ],
+     "EverydayScripture": [
+      "the glory of the lord",
+      "falls on his face"
+     ],
      "OriginalGuide": [
       "through the east gate and fills the"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    },
    {
@@ -1099,22 +1073,6 @@
  },
  "44": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Ezekiel is shown the outer east gate, which stays closed because the LORD entered through it, with only the prince allowed to sit in its porch and eat before the LORD.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "ezekiel is shown the"
-     ],
-     "OriginalGuide": [
-      "because the lord entered through it"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -1149,19 +1107,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Giving the prince his own allotment works as a built-in check on power: a leader with his own provision has no excuse to take what belongs to everyone else.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "giving the prince his own"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    }
   ],

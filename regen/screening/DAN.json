@@ -45,20 +45,21 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Facing execution, Daniel explains the problem to his three friends, and together they ask the God of heaven for mercy over the secret so that none of them dies with the other sages.",
-    "risk": "needs_review",
+    "text": "Facing the death decree, Daniel informs Hananiah, Mishael and Azariah so that together they ask the God of heaven for mercy about the secret.",
+    "risk": "elevated",
     "matches": {
+     "NIV": [
+      "hananiah mishael and azariah so"
+     ],
      "OriginalGuide": [
-      "the god of heaven for mercy"
+      "the god of heaven for mercy about the"
      ]
     },
-    "maxSeqSimToOriginal": 0.37,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Prayer"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -102,21 +103,7 @@
   ]
  },
  "4": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The chapter states the purpose of the king's ordeal in verses 17, 25 and 32: living people must recognize that the Most High governs human kingdoms and hands them to whomever he chooses.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "them to whomever he chooses"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Pride"
   ],
@@ -151,17 +138,17 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The scene shifts to a heavenly court where the Ancient of Days sits in blazing glory, the beast with the boasting horn is destroyed, and one like a son of man receives lasting rule over all peoples.",
-    "risk": "needs_review",
+    "text": "The scene shifts to heaven, where the Ancient of days takes his throne, the books are opened, the boastful horn's beast is destroyed, and a figure like a son of man receives an everlasting kingdom.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "one like a son of man"
+      "like a son of man"
      ],
      "OriginalGuide": [
-      "one like a son of man receives"
+      "like a son of man receives an everlasting kingdom"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    },
    {
@@ -194,22 +181,6 @@
  "8": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The little horn grows until it attacks the heavenly host, ends the daily sacrifice and throws down the sanctuary; when a holy one asks how long, the answer is a set period of 2,300 evenings and mornings.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "2 300 evenings and mornings"
-     ],
-     "OriginalGuide": [
-      "2 300 evenings and mornings"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 4,
     "text": "Daniel was physically overwhelmed by the vision, yet he got up and returned to his work, showing faith that carries on with ordinary duties even when much remains unclear.",
@@ -229,8 +200,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "against the prince of princes",
-      "the prince of the host"
+      "the prince of the host",
+      "against the prince of princes"
      ],
      "OriginalGuide": [
       "against the prince of princes"
@@ -265,36 +236,6 @@
  "10": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "After three weeks of mourning and fasting, Daniel sees a dazzling man dressed in linen by the Tigris; his companions flee in terror and he is left alone, drained of strength.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "man dressed in linen"
-     ],
-     "OriginalGuide": [
-      "three weeks of mourning and fasting"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "A hand lifts Daniel up, and the messenger says Daniel's prayer was heard from the first day but he was held back twenty-one days until Michael helped, and now he has come to explain Daniel's people's future.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "heard from the first day",
-      "twenty one days until michael"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "The messenger tells Daniel not to fear, because from the first day he set his heart to understand and humble himself, his words were heard.",
@@ -310,18 +251,24 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The messenger says the prince of Persia resisted him for twenty-one days until Michael came to help, and that the struggle will carry on with Michael as his only ally.",
+    "text": "The messenger explains that the prince of Persia resisted him for twenty-one days, that Michael came to help, and that he must return to fight and then face the prince of Greece.",
     "risk": "elevated",
     "matches": {
+     "NIV": [
+      "the prince of greece"
+     ],
      "OriginalGuide": [
-      "him for twenty one days until michael came to help"
+      "the messenger explains that the prince of persia",
+      "him for twenty one days"
      ]
     },
-    "maxSeqSimToOriginal": 0.64,
+    "maxSeqSimToOriginal": 0.65,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Unseen Conflict"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -333,17 +280,15 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The vision closes with a king who exalts himself above every god and honors a foreign god of fortresses, then a last clash between south and north, ending with him pitching his tents and meeting his end with no helper.",
+    "text": "A king who exalts himself above every god, honors a foreign deity with gold and spreads his rule for profit, is attacked from south and north, and still meets his end with no one to help him.",
     "risk": "elevated",
     "matches": {
-     "NIV": [
-      "himself above every god and"
-     ],
      "OriginalGuide": [
+      "his end with no one to help him",
       "a king who exalts himself above every god"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.6,
     "kjvQuote": []
    },
    {
@@ -399,22 +344,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Michael arises during an unparalleled time of trouble, those written in the book are delivered, many who sleep in the dust awake to differing fates, and Daniel is told to seal the book.",
+    "text": "Michael will rise during a time of unmatched distress, those listed in the book are rescued, sleepers in the dust wake to opposite fates, and Daniel is told to seal up the words.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "who sleep in the dust"
-     ],
      "EverydayScripture": [
       "daniel is told to"
      ],
      "OriginalGuide": [
-      "and daniel is told to seal the",
-      "who sleep in the dust",
-      "an unparalleled time of"
+      "and daniel is told to seal"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    },
    {
@@ -433,24 +373,22 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Many who sleep in the dust will wake, some to lasting life and others to disgrace and contempt that does not end.",
-    "risk": "elevated",
+    "text": "Sleepers in the dust of the earth wake to two different ends, and Daniel is told he will rest and then stand in his appointed lot.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "who sleep in the dust"
+      "in the dust of the earth"
      ],
      "OriginalGuide": [
-      "who sleep in the dust",
-      "life and others to"
+      "in the dust of the earth",
+      "and daniel is told"
      ]
     },
-    "maxSeqSimToOriginal": 0.67,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Resurrection"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",

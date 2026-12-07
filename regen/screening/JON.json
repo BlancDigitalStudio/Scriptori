@@ -4,17 +4,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Jonah tells the sailors to throw him overboard; after rowing hard in vain and pleading for mercy, they do, the sea calms, they worship, and God provides a great fish to hold Jonah three days.",
+    "text": "At Jonah's own suggestion the crew reluctantly throw him overboard after failing to row to shore; the sea calms, the sailors worship the LORD, and a great fish swallows Jonah for three days.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "the sailors to throw him overboard"
-     ],
      "OriginalGuide": [
-      "the sailors to throw him"
+      "and a great fish swallows jonah"
      ]
     },
-    "maxSeqSimToOriginal": 0.34,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],
@@ -30,14 +27,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Jonah contrasts those who cling to worthless idols with himself, promises a thank offering and the vow he made, says rescue belongs to the LORD, and is deposited on dry land by the fish.",
+    "text": "Jonah contrasts those who cling to worthless idols with himself, promising a thankful sacrifice and declaring that rescue belongs to the LORD, and then the fish spits him onto dry land.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "those who cling to worthless idols"
+     ],
+     "OriginalGuide": [
+      "him onto dry land"
      ]
     },
-    "maxSeqSimToOriginal": 0.16,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    }
   ],
@@ -79,24 +79,18 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "God contrasts Jonah's pity for a plant he never tended with his own concern for Nineveh's huge population, people who cannot tell right from left, along with its animals.",
+    "text": "The LORD sets Jonah's pity for a short-lived gourd he never tended beside his own right to spare Nineveh, home to many people who could not tell right from left, and livestock.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "people who cannot tell"
-     ],
      "OriginalGuide": [
-      "people who cannot tell right from left",
-      "with his own concern for ninevehs"
+      "tell right from left and"
      ]
     },
-    "maxSeqSimToOriginal": 0.58,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Compassion"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",

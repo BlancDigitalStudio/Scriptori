@@ -24,20 +24,25 @@
   "contentHash": "d452cf6411af"
  },
  "7": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b65bc17cc5bc",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "v47 says the bronze was left unweighed 'because they were exceeding many'; it says nothing about lavish generosity toward God versus minimal giving. The generosity claim is unsupported by the text."
+    "action": "rewrite",
+    "note": "removed unsupported generosity-versus-minimal-giving claim",
+    "at": "2026-12-07T06:49:33.614220+00:00"
    },
    {
     "field": "themes",
     "index": 2,
-    "problem": "Theme 'Generosity' is not supported: v47 only notes the quantity of bronze was too great to weigh; the verse is about abundance, not giving or generosity."
+    "action": "rewrite",
+    "note": "theme moved from unsupported generosity to dedication of David's gifts in v51",
+    "at": "2026-12-07T06:49:33.614220+00:00"
    }
-  ],
-  "contentHash": "1141a661d9f4"
+  ]
  },
  "8": {
   "status": "ok",
@@ -68,20 +73,25 @@
   "contentHash": "c875afcc367e"
  },
  "15": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b68112aa8a81",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Says Asa deposed his 'grandmother' Maachah; the KJV text (v10, v13) calls her 'Maachah his mother' (and v2 gives the same name for Abijam's mother). Grandmother is not stated in the chapter."
+    "action": "rewrite",
+    "note": "vv10, 13 call Maachah his mother; grandmother not stated in the chapter",
+    "at": "2026-12-07T06:49:33.614220+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "States Asa removed his own 'grandmother'; the chapter (v13) says 'Maachah his mother'. The grandmother relationship is an unsupported addition."
+    "action": "rewrite",
+    "note": "removed grandmother relationship",
+    "at": "2026-12-07T06:49:33.614220+00:00"
    }
-  ],
-  "contentHash": "3ef6b53129ca"
+  ]
  },
  "16": {
   "status": "ok",

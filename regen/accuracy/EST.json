@@ -16,15 +16,18 @@
   "contentHash": "c2395c0a47eb"
  },
  "5": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "90f21631cd9e",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Credits Esther's 'prayerful preparation' and implies the king's favor followed from her courage; the text mentions fasting (4:16) but no prayer, and 5:1-2 simply says she obtained favor in his sight without giving the cause."
+    "action": "rewrite",
+    "note": "removed mention of prayer and the implied cause of the king's favor",
+    "at": "2026-12-07T06:49:33.699978+00:00"
    }
-  ],
-  "contentHash": "c77813a9a712"
+  ]
  },
  "6": {
   "status": "ok",

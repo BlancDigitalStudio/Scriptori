@@ -17,14 +17,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "A third child is named Lo-ammi, meaning not my people, yet the chapter ends by turning the names around, promising countless descendants and a reunited Judah and Israel under one leader.",
-    "risk": "needs_review",
+    "text": "A promise follows the harsh names: Israel's people will become countless, those once called not-my-people will be named children of the living God, and Judah and Israel will unite under one leader.",
+    "risk": "elevated",
     "matches": {
+     "NIV": [
+      "called not my people"
+     ],
      "OriginalGuide": [
-      "lo ammi meaning not my people"
+      "called not my people will be named children of the living god"
      ]
     },
-    "maxSeqSimToOriginal": 0.25,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    },
    {
@@ -39,14 +42,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Though they were called not God's people, the Israelites will become countless as the sand and be gathered under a single head.",
+    "text": "Where the verdict not-my-people was spoken, the sand-like multitude of Israel will instead be called sons of the living God and gathered under one head.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "not gods people the israelites will"
+     "NIV": [
+      "be called sons of the living god"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    }
   ],
@@ -85,65 +88,64 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "God tells Hosea to love once more a woman who is loved by another man and is an adulteress, mirroring his own love for Israelites who turn to other gods.",
-    "risk": "needs_review",
+    "text": "The LORD tells Hosea to love a woman who is loved by another and is an adulteress, as a picture of his own love for Israel despite its devotion to other gods.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "turn to other gods",
-      "is loved by another"
+      "is loved by another and is an adulteress"
      ],
      "OriginalGuide": [
-      "god tells hosea to love"
+      "tells hosea to love"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Israel will spend many days without king, prince, sacrifice, sacred pillar, ephod or household idols, and afterward will come back to seek the LORD and David their king.",
+    "text": "Israel too will spend a long stretch without king, prince, sacrifice or sacred objects, and afterward will turn back to seek the LORD and David their king, approaching him in reverence.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
       "to seek the lord and david their king"
      ]
     },
-    "maxSeqSimToOriginal": 0.57,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Hosea is told to love a woman who is an adulteress, matching the way the LORD keeps loving Israelites who look to other gods.",
+    "text": "Hosea is told to love an adulteress who belongs to another, matching the way the LORD still loves Israel while its people chase other gods and wine cakes.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "hosea is told to love a woman",
-      "the lord keeps loving"
+      "hosea is told to love"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "After many days without king, sacrifice or idols, the Israelites will come back to seek the LORD and David their king, trembling at his goodness.",
+    "text": "After many days without king, sacrifice or idols, Israel will come back to seek the LORD and David their king, trembling at his goodness in later days.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
       "to seek the lord and david their king",
       "and david their king trembling",
-      "the israelites will come back",
       "without king sacrifice or idols"
      ]
     },
-    "maxSeqSimToOriginal": 0.61,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Return"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -176,22 +178,6 @@
  "5": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "When Ephraim and Judah recognize their sickness and turn to Assyria, that king cannot heal them; the LORD will tear them like a lion and withdraw until they admit their guilt and seek him.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "until they admit their guilt and"
-     ],
-     "OriginalGuide": [
-      "admit their guilt and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
     "text": "Their deeds kept them from returning to God; patterns of behavior can harden into barriers that make turning back harder.",
@@ -223,14 +209,17 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "God says he will withdraw to his place until they acknowledge their guilt, expecting that in their distress they will look for him earnestly.",
+    "text": "The LORD says he will go back to his place until they own up to their offence, when distress will make them look for him early.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "will go back to"
+     ],
      "OriginalGuide": [
-      "god says he will"
+      "says he will go back to his"
      ]
     },
-    "maxSeqSimToOriginal": 0.57,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -267,26 +256,6 @@
     },
     "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Ephraim acts like a foolish dove, calling on Egypt and then flying to Assyria instead of seeking the Lord.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The people return, but not to the Most High, and are compared to a bow that cannot be relied on.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.16,
-    "kjvQuote": [
-     "return but not to the most high"
-    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -299,19 +268,6 @@
  "8": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "By paying foreign nations for protection, multiplying altars for sin and forgetting their Maker, Israel and Judah face exile and fire on their cities.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "forgetting their maker israel and judah"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
     "text": "Saying 'we know you' to God means little when people have rejected what is good; claims of relationship must match how one lives.",
@@ -322,20 +278,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The calf of Samaria was made by a workman, so it is no god and will be smashed to pieces.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "of samaria was made by a",
-      "and will be smashed to pieces"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.78,
     "kjvQuote": []
    }
   ],
@@ -349,37 +291,7 @@
   ]
  },
  "9": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The days of reckoning have come, and the people scorn God's prophet as a fool, having corrupted themselves deeply as in the dark days of Gibeah.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the days of reckoning"
-     ],
-     "OriginalGuide": [
-      "scorn gods prophet as a fool"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Finding Israel was like finding grapes in the wilderness or a fig tree's first fruit, before they turned to Baal-peor.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "was like finding grapes in the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.2,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -392,17 +304,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Israel is urged to plant righteousness, reap mercy, and break up unplowed ground, because it is time to seek the Lord.",
-    "risk": "needs_review",
+    "text": "Israel is urged to break up its fallow ground while it is time to seek the LORD, until he comes and sends righteousness down like rain.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "it is time to seek the lord"
+      "it is time to seek the lord until he comes and"
      ],
      "OriginalGuide": [
-      "it is time to seek the lord"
+      "it is time to seek the lord until he"
      ]
     },
-    "maxSeqSimToOriginal": 0.57,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": [
      "it is time to seek the lord"
     ]
@@ -417,19 +329,6 @@
  },
  "11": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "God's heart recoils at destroying Ephraim completely; as the Holy One, not a man, he promises to roar like a lion and bring his trembling children home.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the holy one not a man"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 3,
@@ -446,11 +345,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Israel was loved as a young child, and the Lord called his son out of Egypt.",
+    "text": "The LORD called his son out of Egypt, taught Ephraim to walk and led them with cords of kindness, yet they did not see that he was their healer.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "led them with cords of"
+     ],
      "EverydayScripture": [
       "called his son out of egypt"
+     ],
+     "OriginalGuide": [
+      "led them with cords of"
      ]
     },
     "maxSeqSimToOriginal": 0.24,
@@ -459,20 +364,21 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "God's children will come trembling like birds from Egypt and doves from Assyria, and he will settle them in their homes.",
+    "text": "When the LORD roars like a lion, his children will come trembling like birds from Egypt and Assyria, and he will settle them in their homes.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "will come trembling like birds from egypt",
       "will settle them in their homes",
-      "children will come trembling"
+      "his children will come trembling"
      ]
     },
-    "maxSeqSimToOriginal": 0.59,
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
+   "Parental Love",
    "Compassion"
   ],
   "sources": [
@@ -482,22 +388,7 @@
   ]
  },
  "12": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Hosea urges the people to turn to their God, hold on to mercy and justice, and keep waiting on him continually.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "and justice and keep waiting",
-      "god hold on to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -556,48 +447,6 @@
  },
  "14": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The book ends by urging the wise to understand that the Lord's ways are right: the righteous walk in them, while rebels stumble.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "are right the righteous walk in them"
-     ],
-     "OriginalGuide": [
-      "that the lords ways are right"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Israel is told to bring words to the Lord, asking him to remove all sin and accept them with grace.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "to the lord asking him to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The Lord promises to heal their turning away and to love them freely because his anger has turned aside.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "love them freely because his anger has turned"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.67,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,

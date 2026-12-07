@@ -2,19 +2,6 @@
  "1": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Before God's anger, seas dry up, mountains shake and no one can stand, yet he is good and a safe refuge for those who trust him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "refuge for those who trust him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 1,
     "text": "The same God whose power shakes the earth is a fortress for people who trust him, and he knows them personally.",
@@ -25,34 +12,18 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "The Lord is good, a stronghold when trouble comes, and he knows those who take shelter in him.",
+    "index": 1,
+    "text": "The LORD is slow to anger yet will never declare the guilty innocent, and his fury pours out like fire so that rocks break apart.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the lord is good a"
-     ],
-     "OriginalGuide": [
-      "the lord is good a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.54,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The Lord is slow to become angry and immense in power, yet he will never declare the guilty innocent.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the lord is slow to"
+      "the lord is slow to anger"
      ],
      "OriginalGuide": [
       "the lord is slow to"
      ]
     },
-    "maxSeqSimToOriginal": 0.67,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
@@ -120,10 +91,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Woe is pronounced on the city soaked in blood, packed with lies and robbery and never without victims.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.56,
+    "text": "Nineveh is called the city of blood, full of lies and loot, with whips cracking, chariots clattering and bodies piled so high that people trip on them.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the city of blood full of lies"
+     ],
+     "OriginalGuide": [
+      "the city of blood full of lies and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    },
    {

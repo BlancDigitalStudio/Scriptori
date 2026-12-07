@@ -22,21 +22,7 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Priests, Levites, temple servants and residents repair the stretches near their own homes until the circuit returns to the Sheep Gate, though Tekoa's nobles refuse to help.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "priests levites temple servants and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.25,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

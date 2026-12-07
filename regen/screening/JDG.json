@@ -46,7 +46,21 @@
   ]
  },
  "3": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "The deliverers here are surprising: a left-handed Benjamite who hid his dagger on the unexpected side, and Shamgar, who struck down six hundred Philistines with nothing more than an ox goad. God can work through unlikely people and tools.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "who struck down six hundred philistines with"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.25,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

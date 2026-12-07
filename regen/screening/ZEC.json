@@ -4,18 +4,10 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Returning to Jerusalem with compassion, the LORD pledges that his house will be rebuilt there and a surveyor's line stretched over the city.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "house will be rebuilt"
-     ],
-     "OriginalGuide": [
-      "his house will be rebuilt there and a",
-      "stretched over the city"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.65,
+    "text": "The LORD tells his messenger to announce that he has returned to Jerusalem with mercy, that his house will be built there and that Zion will be comforted again.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],
@@ -32,15 +24,19 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Zion is urged to celebrate because God is coming to live among her, many nations will join him as his people, and the whole world is told to hush as he stirs.",
+    "text": "Zion is told to sing because the LORD is coming to live among her, many nations will join him as his people, and all humanity is called to silence as he rises to act.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "because the lord is",
+      "the lord is coming"
+     ],
      "OriginalGuide": [
       "is coming to live among",
       "many nations will join"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
@@ -168,14 +164,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Zechariah is told to collect silver and gold from returned exiles, have crowns made, and place one on Joshua the high priest, an act that sets up the promise of the Branch that follows.",
-    "risk": "needs_review",
+    "text": "Zechariah is told to collect silver and gold from exiles recently arrived from Babylon and shape crowns, which are to be set on the head of Joshua the high priest.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
+      "on the head of joshua the high priest",
       "zechariah is told to"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.62,
     "kjvQuote": []
    },
    {
@@ -213,34 +210,32 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The four chariots are explained as heavenly spirits who have been standing in the presence of the Lord of all the earth and now go out to patrol it.",
-    "risk": "elevated",
+    "text": "Four chariots come out between brass mountains as spirits that stand before the Lord of all the earth and travel through it at his command.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "standing in the presence of the lord of",
       "the lord of all the earth"
-     ],
-     "OriginalGuide": [
-      "the presence of the lord"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
+    "maxSeqSimToOriginal": 0.28,
+    "kjvQuote": [
+     "before the lord of all the earth"
+    ]
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "People from far away will come to help construct the LORD's temple, though the passage ties the fulfillment of this picture to careful listening to God.",
+    "text": "Those living far away will come and help build the temple, but the passage attaches a condition: the promise holds only if the people diligently listen to the LORD.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "far away will come"
+      "far away will come and help"
      ],
      "OriginalGuide": [
-      "people from far away will"
+      "help build the temple"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -310,8 +305,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "because of the blood of",
-      "like jewels in a crown"
+      "like jewels in a crown",
+      "because of the blood of"
      ]
     },
     "maxSeqSimToOriginal": 0.14,
@@ -320,30 +315,26 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Zion is told to celebrate because her king arrives righteous and bringing rescue, yet mounted on a donkey's colt instead of a war horse.",
+    "text": "Zion is told to shout because her king is arriving, upright and bringing rescue, yet gentle enough to ride on a donkey's colt.",
     "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "is told to celebrate because"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "This ruler removes the chariots, war horses and bows from the land, announces peace to the nations, and holds authority stretching from sea to sea.",
-    "risk": "needs_review",
+    "text": "Chariots, war horses and battle bows will be removed, and the king will announce peace to the nations while his rule stretches from sea to sea.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
       "peace to the nations"
      ],
      "OriginalGuide": [
-      "peace to the nations and"
+      "and the king will announce peace to the nations"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -360,14 +351,15 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The people are told to ask the LORD, not idols and diviners, for the spring rains, since those false sources gave empty comfort and left the people wandering like sheep without a shepherd.",
+    "text": "The people are told to ask the LORD for seasonal rain, because idols and diviners offer only lies and empty comfort, leaving them wandering like sheep without a shepherd.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "people wandering like sheep without a shepherd"
+      "wandering like sheep without a shepherd",
+      "lies and empty comfort leaving"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    },
    {
@@ -441,14 +433,19 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "God promises to pour out a spirit of kindness and prayer on Jerusalem, so that people grieve over one they pierced, with every family mourning separately and bitterly.",
+    "text": "God pours out a spirit of grace and prayer on Jerusalem, the people look on the one they pierced, and grief spreads through the land with each family mourning separately.",
     "risk": "elevated",
     "matches": {
+     "NIV": [
+      "a spirit of grace and"
+     ],
      "OriginalGuide": [
-      "god promises to pour out a spirit of"
+      "god pours out a spirit of grace and",
+      "people look on the one they pierced",
+      "look on the one they pierced and"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    },
    {
@@ -503,18 +500,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The LORD will rule as king over the whole earth, and survivors from the nations that attacked Jerusalem will travel there each year to worship him and keep the Feast of Tabernacles.",
+    "text": "The LORD will be king over the whole earth with a single name, and survivors among the nations will go up yearly to bow to him and keep the feast of tabernacles.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "king over the whole earth"
+      "the lord will be king over the whole earth"
      ],
      "OriginalGuide": [
-      "survivors from the nations that attacked jerusalem will",
-      "king over the whole earth and"
+      "the lord will be king over the whole earth with"
      ]
     },
-    "maxSeqSimToOriginal": 0.57,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    },
    {

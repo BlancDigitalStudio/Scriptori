@@ -31,15 +31,15 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Jesus ordered the dove sellers to carry their birds out and stop making his Father's house into a trading floor.",
-    "risk": "elevated",
+    "text": "Finding animals and money tables in the temple, Jesus whips them out and tells the dove sellers to stop turning his Father's house into a marketplace.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "his fathers house into a",
+      "stop turning his fathers house into a",
       "the dove sellers to"
      ]
     },
-    "maxSeqSimToOriginal": 0.67,
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    }
   ],
@@ -208,14 +208,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "On the feast's last day Jesus invites the thirsty to come to him, the crowd splits over who he is, and officers sent to seize him return empty-handed while Nicodemus urges fairness.",
-    "risk": "elevated",
+    "text": "On the feast's last day Jesus invites the thirsty to come and drink, the crowd splits over who he is, and the officers sent to seize him return impressed while Nicodemus urges a fair hearing.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "jesus invites the thirsty to come to him"
+      "jesus invites the thirsty to come"
      ]
     },
-    "maxSeqSimToOriginal": 0.37,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    },
    {
@@ -262,7 +262,7 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Jesus calls himself the light of the world, answers the Pharisees' challenge by pointing to his Father's testimony, and warns that those who reject him will die in their sins.",
+    "text": "Jesus calls himself the light of the world, defends his testimony by pointing to the Father, and warns skeptics who reject who he is that they will die in their sins.",
     "risk": "elevated",
     "matches": {
      "NIV": [
@@ -276,7 +276,7 @@
       "jesus calls himself the light of the world"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
@@ -317,35 +317,20 @@
  "10": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Jesus calls himself the good shepherd who gives up his life willingly for the sheep, unlike a hired hand who runs, and mentions other sheep, causing a split among listeners.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "jesus calls himself the good shepherd"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "Jesus calls himself the good shepherd who knows his sheep as the Father knows him, and who gives up his life on their behalf.",
+    "text": "The good shepherd knows his sheep as the Father knows him and, unlike a hired hand who runs from the wolf, lays down his life for them.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
+      "lays down his life for",
       "as the father knows"
      ],
-     "EverydayScripture": [
-      "jesus calls himself the good shepherd"
-     ],
      "OriginalGuide": [
-      "the good shepherd who knows his sheep"
+      "lays down his life for"
      ]
     },
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    }
   ],
@@ -361,21 +346,20 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Martha meets Jesus and hears that he is the resurrection and the life; Mary weeps, Jesus is deeply moved, and at the opened tomb he calls Lazarus out alive.",
-    "risk": "elevated",
+    "text": "Arriving after Lazarus has lain four days in the tomb, Jesus declares himself the resurrection and the life, weeps with the grieving sisters, and calls Lazarus out of the grave.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "the resurrection and the life"
      ],
      "EverydayScripture": [
-      "the resurrection and the life",
-      "jesus is deeply moved and"
+      "the resurrection and the life"
      ],
      "OriginalGuide": [
-      "that he is the resurrection and the life"
+      "himself the resurrection and the life"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    },
    {
@@ -419,14 +403,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Mary poured a pound of costly nard on Jesus' feet and dried them with her hair, and Jesus said she had kept it for the day of his burial.",
-    "risk": "needs_review",
+    "text": "Mary pours very costly spikenard on Jesus' feet and wipes them with her hair, filling the house with fragrance, and Jesus says she kept it for his burial.",
+    "risk": "elevated",
     "matches": {
-     "EverydayScripture": [
-      "for the day of his burial"
+     "OriginalGuide": [
+      "them with her hair filling the house with"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    }
   ],
@@ -444,28 +428,27 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "With Judas gone, Jesus speaks of the glory coming to the Son, gives a new command to love one another, and tells Peter that he will deny him three times.",
+    "text": "With Judas gone into the night, Jesus speaks of glory, gives a new command to love one another as a mark of discipleship, and warns Peter that his promised loyalty will fail.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "command to love one another and"
+      "command to love one another"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "After washing the disciples' feet, Jesus, their Lord and teacher, told them to wash one another's feet as a pattern he had set.",
+    "text": "Having washed the disciples' feet, their Lord and Teacher says he has set a pattern and that they ought to wash one another's feet.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "jesus their lord and teacher",
-      "washing the disciples feet"
+      "their lord and teacher"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],
@@ -479,31 +462,7 @@
   ]
  },
  "14": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Jesus called himself the way, the truth and the life, saying no one reaches the Father except through him and that to know him is to know the Father.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the truth and the life",
-      "the father except through"
-     ],
-     "EverydayScripture": [
-      "the way the truth and the life",
-      "the father except through him"
-     ],
-     "OriginalGuide": [
-      "the way the truth and the life"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": [
-     "the way the truth and the life"
-    ]
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -527,11 +486,11 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The Spirit will show the world its error about sin, righteousness and judgment, lead the disciples into the truth, and bring honor to Jesus by passing on what is his.",
+    "text": "Jesus explains that the Spirit of truth will expose the world's wrong about sin, righteousness and judgment, lead the disciples into truth step by step, and bring honor to Jesus.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "error about sin righteousness and judgment"
+      "about sin righteousness and judgment"
      ]
     },
     "maxSeqSimToOriginal": 0.48,
@@ -561,19 +520,6 @@
  "17": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Looking up to heaven, Jesus prays that the Father will honor him as he has honored the Father, and says that knowing God and his sent Son is eternal life.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "jesus prays that the father will"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
     "text": "Eternal life is described here not mainly as endless time but as a relationship of truly knowing God and the Son he sent.",
@@ -585,44 +531,53 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Jesus defines eternal life as knowing the one true God and Jesus Christ whom he sent, and promises to keep making the Father known to his followers.",
+    "text": "Life of the lasting kind is described as knowing the only true God and Jesus Christ whom he sent, as Jesus has made the Father's name known to his own.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "true god and jesus christ whom"
+      "the only true god and jesus christ whom"
      ],
      "OriginalGuide": [
-      "true god and jesus christ whom he sent",
-      "promises to keep making the father known"
+      "as knowing the only true god and jesus christ whom he sent"
      ]
     },
-    "maxSeqSimToOriginal": 0.6,
-    "kjvQuote": []
+    "maxSeqSimToOriginal": 0.61,
+    "kjvQuote": [
+     "the only true god and jesus christ whom"
+    ]
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Jesus asked the Father not to take his followers out of the world but to guard them from the evil one, as he had kept them while with them.",
+    "text": "Jesus asks the Father not to remove his followers from the world but to guard them from the evil one, keeping them in the Father's name.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "the world but to guard them from the evil one"
+      "asks the father not to remove his followers from the world but",
+      "to remove his followers from the world but to guard them from",
+      "not to remove his followers from the world but to guard them",
+      "father not to remove his followers from the world but to guard",
+      "jesus asks the father not to remove his followers from the world",
+      "the father not to remove his followers from the world but to",
+      "followers from the world but to guard them from the evil one",
+      "his followers from the world but to guard them from the evil",
+      "remove his followers from the world but to guard them from the"
      ]
     },
-    "maxSeqSimToOriginal": 0.69,
+    "maxSeqSimToOriginal": 0.87,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Jesus prayed that all who believe would be one, just as he and the Father are in one another, so the world would come to believe the Father sent him.",
-    "risk": "elevated",
+    "text": "Jesus prays that all who believe become one as he and the Father are one, so that the world may recognize that the Father sent him.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "believe the father sent him"
+      "jesus prays that all"
      ]
     },
-    "maxSeqSimToOriginal": 0.6,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    }
   ],
@@ -659,21 +614,18 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Jesus told Pilate that he was born and came into the world to testify to the truth, and everyone who belongs to the truth listens to him.",
-    "risk": "elevated",
+    "text": "Jesus tells Pilate he was born to testify to the truth, and that all who belong to the truth listen to him, while Pilate answers with a shrug.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "came into the world to testify to the truth"
+      "to testify to the truth"
      ],
      "OriginalGuide": [
-      "and came into the world to testify to the truth and everyone",
-      "he was born and came into the world to testify to the",
-      "born and came into the world to testify to the truth and",
-      "was born and came into the world to testify to the truth",
-      "truth listens to him"
+      "to testify to the truth and",
+      "jesus tells pilate he was born"
      ]
     },
-    "maxSeqSimToOriginal": 0.83,
+    "maxSeqSimToOriginal": 0.59,
     "kjvQuote": []
    }
   ],
@@ -692,18 +644,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Carrying his own cross to Golgotha, Jesus is crucified between two men under Pilate's multilingual sign, soldiers draw lots for his garment, and he entrusts his mother to the beloved disciple.",
+    "text": "Jesus carries his cross to Golgotha and is crucified under a sign naming him king, soldiers gamble for his seamless coat, and he entrusts his mother to the disciple he loved.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "carrying his own cross"
-     ],
      "OriginalGuide": [
-      "entrusts his mother to the beloved disciple",
-      "lots for his garment"
+      "entrusts his mother to the",
+      "to the disciple he loved"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -775,18 +724,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "After breakfast Jesus asks Peter three times whether he loves him, tells him to care for his sheep, and hints at the kind of death Peter will face before saying to follow him.",
+    "text": "After breakfast Jesus asks Peter three times whether he loves him, answers each reply with a charge to care for his sheep, and hints at the death Peter will face while telling him to follow.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the kind of death"
-     ],
      "OriginalGuide": [
       "jesus asks peter three times",
       "care for his sheep"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    }
   ],

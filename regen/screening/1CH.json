@@ -12,19 +12,6 @@
   "flags": [
    {
     "field": "keyTakeaways",
-    "index": 0,
-    "text": "Judah's line is listed first among the tribes even though it includes wrongdoing and failure. God's purposes moved forward through flawed families, not polished ones.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "judahs line is listed first"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
     "index": 2,
     "text": "An Egyptian servant named Jarha married into Sheshan's family and carried on its line for many generations. Outsiders became part of Judah's story in ordinary, family ways.",
     "risk": "needs_review",
@@ -295,6 +282,22 @@
  "12": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "The three-day gathering ended with nearby tribes, reaching as far as Issachar, Zebulun and Naphtali, sending loads of food because Israel was full of joy. Shared purpose spilled over into generosity and celebration.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "as issachar zebulun and naphtali"
+     ],
+     "OriginalGuide": [
+      "as far as issachar zebulun and naphtali"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "Fighting men came to Hebron with whole hearts to crown David over all Israel, and the rest of the nation shared that single purpose.",
@@ -384,8 +387,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "sound of marching in the",
-      "to strike the philistine army"
+      "to strike the philistine army",
+      "sound of marching in the"
      ]
     },
     "maxSeqSimToOriginal": 0.18,

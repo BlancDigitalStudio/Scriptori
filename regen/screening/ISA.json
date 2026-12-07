@@ -401,8 +401,8 @@
     "matches": {
      "NIV": [
       "the shoots with pruning knives",
-      "becomes a ripening grape",
-      "harvest when the blossom"
+      "harvest when the blossom",
+      "becomes a ripening grape"
      ],
      "OriginalGuide": [
       "before harvest when the blossom"
@@ -806,20 +806,6 @@
  "39": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Isaiah announces that Babylon will one day carry off the palace treasures and some of Hezekiah's own descendants, and the king accepts the message, relieved that his lifetime will stay peaceful.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "some of hezekiahs own descendants",
-      "will one day carry off"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "Hezekiah calls the prophet's word good because there will be peace and truth in his own days, though his sons will pay.",
@@ -940,17 +926,18 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "God takes his servant by the hand and sends him as a covenant for the people and a light for the nations, giving sight to the blind and freeing prisoners from darkness.",
+    "text": "The LORD calls his servant in righteousness to be a covenant for the people and a light for the Gentiles, opening blind eyes and freeing prisoners from dark cells.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "a covenant for the people and a light for the"
+      "to be a covenant for the people and a light for the",
+      "be a covenant for the people and a light for the gentiles"
      ],
-     "EverydayScripture": [
-      "sight to the blind"
+     "OriginalGuide": [
+      "a light for the gentiles opening blind eyes and freeing"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.61,
     "kjvQuote": []
    }
   ],
@@ -1090,20 +1077,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "God explains that he holds back his anger and spares Israel from being wiped out for the sake of his own name, using hardship to test them while refusing to let his reputation be dishonored.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "for the sake of his own name",
-      "holds back his anger"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "If Israel had paid attention to God's commands, its peace would have flowed like a river and its righteousness like ocean waves.",
@@ -1129,19 +1102,6 @@
  },
  "49": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The LORD widens the servant's task from restoring Israel to bringing light to the whole world, promising that despised and imprisoned people will be freed, fed and led home from distant lands while creation celebrates.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "restoring israel to bringing light to the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -1547,21 +1507,7 @@
   ]
  },
  "64": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "The prayer begins with a plea for God to tear open the sky and come down so powerfully that mountains shake and nations tremble, recalling his past awesome deeds and his unmatched care for those who wait.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "for god to tear open the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

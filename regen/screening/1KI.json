@@ -224,7 +224,19 @@
   ]
  },
  "15": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Asa stripped Maachah, a woman of his own royal family, of her rank as queen because she had made an idol, and he burned it. Loyalty to God may sometimes require painful choices close to home.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.18,
+    "kjvQuote": [
+     "queen because she had made an idol"
+    ]
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Reform"
   ],

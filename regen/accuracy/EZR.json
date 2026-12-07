@@ -8,15 +8,18 @@
   "contentHash": "911e922a51f4"
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5d8db57f70ae",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Says the elders mourned while 'the younger generation' celebrated; verse 12 says many priests, Levites and fathers wept while many (not identified as younger) shouted for joy. The age split is not in the text."
+    "action": "rewrite",
+    "note": "v12: ancient men wept, many shouted; no age split for the rejoicers",
+    "at": "2026-12-07T06:49:33.737636+00:00"
    }
-  ],
-  "contentHash": "f6a294bbaac1"
+  ]
  },
  "4": {
   "status": "ok",

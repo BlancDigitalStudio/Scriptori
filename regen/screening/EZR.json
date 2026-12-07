@@ -98,6 +98,23 @@
     },
     "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Joy and grief can rise together; older leaders who remembered the first temple wept aloud while many others shouted for joy, and the two sounds could not be told apart.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "while many others shouted for joy"
+     ],
+     "OriginalGuide": [
+      "older leaders who remembered the first temple wept",
+      "while many others shouted"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.53,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [

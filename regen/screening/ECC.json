@@ -69,24 +69,10 @@
     },
     "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The Preacher says that being able to eat from one's wealth, accept one's share and find gladness in labor is itself a gift from God.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "is itself a gift from god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Reverence",
-   "Enjoyment"
+   "Reverence"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -99,15 +85,15 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The Preacher asks who can say what is truly good for a person during a fleeting, shadow-like life, or what will happen on earth after they are gone.",
-    "risk": "elevated",
+    "text": "No one can say what is good for a person during his brief shadow-like life, or what will happen after him, and no one can argue with someone stronger.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "what is truly good for a person",
-      "life or what will happen"
+      "life or what will happen after",
+      "good for a person"
      ]
     },
-    "maxSeqSimToOriginal": 0.63,
+    "maxSeqSimToOriginal": 0.57,
     "kjvQuote": []
    }
   ],

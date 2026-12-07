@@ -1,1 +1,38 @@
-{}
+{
+ "3": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "12-13"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "In the seventh month the people gather in Jerusalem, and Jeshua and Zerubbabel rebuild the altar on its old base and resume daily burnt offerings despite fear of the surrounding peoples.",
+    "They keep the Feast of Tabernacles and restore the regular offerings, then pay workers and arrange for cedar from Lebanon, as Cyrus had permitted.",
+    "In the second year the temple foundation is laid with trumpets and songs of thanks, while older men who remembered the first temple weep loudly amid the shouts of joy."
+   ],
+   "keyTakeaways": [
+    "Before any walls or temple stood, the people restored worship at the altar, showing that meeting with God came first in their rebuilding.",
+    "They worshiped even while afraid of their neighbors; faith does not require the absence of fear but chooses obedience in its presence.",
+    "Their praise centered on God's goodness and lasting mercy toward Israel, not on their own achievement in laying a foundation.",
+    "Shared work, organized leadership and every group doing its part made the start of the temple a community effort, not a one-person project."
+   ],
+   "themes": [
+    {
+     "title": "Worship",
+     "summary": "Jeshua and Zerubbabel rebuild the altar of Israel's God and offer burnt offerings as the law of Moses directs."
+    },
+    {
+     "title": "Thanksgiving",
+     "summary": "When the foundation is laid, the people sing in turns, praising the LORD for being good and for his never-ending mercy to Israel."
+    },
+    {
+     "title": "Mixed Emotions",
+     "summary": "When the temple foundation is laid, older priests who remembered the first house weep loudly while others shout for joy, so the two sounds blur together and carry far."
+    }
+   ]
+  }
+ }
+}

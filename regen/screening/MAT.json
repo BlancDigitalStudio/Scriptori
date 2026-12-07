@@ -182,7 +182,7 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "When Pharisees object to his dinner with tax collectors and sinners, Jesus answers that doctors serve the sick and that God cares more about compassion than ritual offerings.",
+    "text": "Jesus answers the Pharisees' complaint about eating with tax collectors and sinners by saying he came for the sick, and that God wants compassion more than sacrifice.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -198,22 +198,19 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Seeing crowds worn out and aimless like sheep without a shepherd, Jesus is moved with pity and tells his disciples the harvest is huge but workers are few, so they should ask for more.",
+    "text": "Seeing crowds worn down and scattered like sheep without a shepherd, Jesus is stirred and asks his followers to pray for workers for a large harvest.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "his disciples the harvest is",
       "like sheep without a shepherd"
-     ],
-     "OriginalGuide": [
-      "crowds worn out and"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
+   "Mercy",
    "Compassion"
   ],
   "sources": [
@@ -253,27 +250,27 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "John, in prison, hears about Jesus' works and sends disciples to ask whether he is the expected one; Jesus points to healings and good news for the poor, and warns against stumbling over him.",
-    "risk": "needs_review",
+    "text": "From prison John sends followers to ask whether Jesus is the expected one, and Jesus replies by pointing to the healings and good news happening around them, blessing those who are not tripped up by him.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "is the expected one jesus points to"
+      "to ask whether jesus is the expected one"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Jesus thanks the Father for hiding these things from the self-assured while showing them to the childlike, and says that knowing the Father comes only through the Son.",
+    "text": "Jesus thanks the Father for showing these things to the childlike rather than the learned, and says only the Son can reveal who the Father is.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "for hiding these things from the"
+      "to the childlike rather than"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
    }
   ],
@@ -433,7 +430,7 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Jesus' face shines like the sun and his clothes turn dazzling white while Moses and Elijah appear and talk with him before three astonished disciples.",
+    "text": "On the mountain Jesus' face glows like the sun and his clothes turn bright white while Moses and Elijah talk with him before three disciples.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -516,25 +513,10 @@
   ]
  },
  "20": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Jesus says anyone wanting to be great among his followers must act as a servant, just as he came to serve and to give his life as a payment freeing many.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "to serve and to give his life as a"
-     ],
-     "OriginalGuide": [
-      "came to serve and to give his life as a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   }
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Servant Leadership"
   ],
-  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -581,32 +563,10 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Jesus tells the Sadducees they misunderstand Scripture and God's power, since God calling himself the God of Abraham, Isaac and Jacob shows he is God of the living.",
+    "text": "Answering the Sadducees, Jesus says they misunderstand Scripture and God's power, and that God introduced himself to Abraham, Isaac and Jacob as the God of the living.",
     "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the god of abraham isaac and jacob",
-      "is god of the living"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Asked for the greatest commandment, Jesus names loving the Lord with heart, soul and mind, then a second like it, loving your neighbor as yourself, as the support for all the Law and Prophets.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "your neighbor as yourself"
-     ],
-     "EverydayScripture": [
-      "loving your neighbor as yourself",
-      "loving the lord with"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -618,21 +578,7 @@
   ]
  },
  "23": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Jesus mourns over Jerusalem, which kills the prophets sent to it, saying he longed to gather its people like a hen with chicks, but they refused, so their house is left abandoned until they welcome him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "jerusalem which kills the prophets"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Hypocrisy",
    "Lament"
@@ -817,20 +763,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The risen Jesus sends his followers to make disciples among all nations, to teach them to keep everything he commanded, and promises to remain with them to the end of the age.",
+    "text": "The risen Jesus sends his followers to make learners of every nation, baptizing and teaching them, and promises to stay with them until the age ends.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the end of the age"
-     ],
-     "EverydayScripture": [
-      "end of the age"
-     ],
      "OriginalGuide": [
       "jesus sends his followers to"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    }
   ],

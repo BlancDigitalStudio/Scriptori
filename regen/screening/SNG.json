@@ -69,21 +69,18 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The woman begs the daughters of Jerusalem, if they find her beloved, to let him know that she is faint with love for him.",
+    "text": "After losing her beloved, the woman begs the daughters of Jerusalem to tell him, if they find him, that she is faint with love.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "she is faint with love",
-      "if they find her beloved"
+      "she is faint with love"
      ]
     },
-    "maxSeqSimToOriginal": 0.74,
+    "maxSeqSimToOriginal": 0.65,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Desire"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -120,14 +117,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The woman states that she belongs to her beloved and that his longing is aimed at her, an assurance of being truly wanted.",
-    "risk": "needs_review",
+    "text": "The woman declares that she belongs to her beloved and that his desire is directed toward her.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
       "that she belongs to her beloved and"
      ]
     },
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.7,
     "kjvQuote": []
    },
    {
