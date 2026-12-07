@@ -136,5 +136,77 @@
    }
   ],
   "contentHash": "3ae1fdf9f1d6"
+ },
+ "17": {
+  "status": "ok",
+  "contentHash": "58dffe23136b"
+ },
+ "18": {
+  "status": "ok",
+  "contentHash": "40f0a87809d9"
+ },
+ "19": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "'caged' is borrowed from modern versions; KJV says the lion was put 'in ward in chains' and brought 'into holds'."
+   }
+  ],
+  "contentHash": "e8a4b7bb2d46"
+ },
+ "20": {
+  "status": "ok",
+  "contentHash": "09117c2f5213"
+ },
+ "21": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "'crown and turban' borrows modern wording; KJV v.26 says 'Remove the diadem, and take off the crown'."
+   }
+  ],
+  "contentHash": "5a8b076c1c2a"
+ },
+ "22": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'stand in the breach' is modern phrasing; KJV v.30: 'make up the hedge, and stand in the gap' (themes[2] 'rebuild the broken wall' likewise)."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "'immigrants' (and 'foreigner' in themes[0]) is not KJV wording; KJV says 'the stranger'."
+   }
+  ],
+  "contentHash": "7e41ab07909d"
+ },
+ "23": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "Names spelled 'Oholibah'/'Oholah' (also in themes[0]) follow modern translations; KJV spells them Aholibah and Aholah."
+   }
+  ],
+  "contentHash": "3f1a201fcbc0"
+ },
+ "24": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "'corrosion' (also themes[0]) is modern wording; KJV speaks of the pot's 'scum' and 'filthiness'."
+   }
+  ],
+  "contentHash": "0e01fa887cf4"
  }
 }

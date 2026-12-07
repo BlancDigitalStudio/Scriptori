@@ -1,0 +1,53 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "a784a79f9331"
+ },
+ "2": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'Cut to the heart' is modern-translation wording; KJV 2:37 says 'pricked in their heart'."
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "'the crooked age' / 'stung crowd' borrows modern-translation phrasing; KJV 2:40 reads 'this untoward generation' and 2:37 'pricked in their heart'."
+   }
+  ],
+  "contentHash": "12824f0db935"
+ },
+ "3": {
+  "status": "ok",
+  "contentHash": "1ad5be108aa9"
+ },
+ "4": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "'son of encouragement' is modern-translation wording; KJV 4:36 says 'The son of consolation'. Also the claim that generosity flowed 'not from pressure' is not stated in the chapter."
+   }
+  ],
+  "contentHash": "64ad1bf1eddb"
+ },
+ "5": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "'jealous high priest' borrows modern wording; KJV 5:17 says they were 'filled with indignation'."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Gamaliel's speech (5:35-39) is a non-believing Pharisee's argument, not presented by the text as a general 'principle' that human movements collapse; it treats a descriptive statement as a rule the text does not endorse."
+   }
+  ],
+  "contentHash": "da7c6f7b9fcf"
+ }
+}

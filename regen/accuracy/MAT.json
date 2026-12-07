@@ -1,0 +1,109 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "8fc180b3cf2e"
+ },
+ "2": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'Bethlehem's young boys' - KJV v16 says Herod slew 'all the children' in Bethlehem and its coasts from two years old and under; 'boys' is borrowed from modern translations."
+   }
+  ],
+  "contentHash": "86b737cf0dcf"
+ },
+ "3": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "'winnowing fork' and 'barn' are modern-translation wording; KJV v12 has 'fan' and 'garner'."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "'sandals' is borrowed modern wording; KJV v11 says 'shoes I am not worthy to bear'."
+   }
+  ],
+  "contentHash": "ab5da3becab7"
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "db8ebb8de236"
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "63771d784178"
+ },
+ "6": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "'Worry cannot add a single moment to life' follows modern translations; KJV v27 says taking thought cannot 'add one cubit unto his stature'."
+   }
+  ],
+  "contentHash": "10a8ecc4bc5f"
+ },
+ "7": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "'speck' is borrowed from modern translations; KJV vv3-5 uses 'mote'."
+   }
+  ],
+  "contentHash": "54cd812f1cfa"
+ },
+ "8": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "Calls the centurion a 'Roman officer'; the chapter only says 'centurion' and gives no nationality - unsupported addition."
+   }
+  ],
+  "contentHash": "a46d1e68ef85"
+ },
+ "9": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "'wineskins' is borrowed modern wording; KJV v17 says 'new wine into old bottles' (and 'a piece of new cloth' for the patch)."
+   }
+  ],
+  "contentHash": "16855eaabc14"
+ },
+ "10": {
+  "status": "ok",
+  "contentHash": "21f3c0865668"
+ },
+ "11": {
+  "status": "ok",
+  "contentHash": "d2870c0c288a"
+ },
+ "12": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "'snuffing a smoldering wick' is modern-translation wording; KJV v20 says 'smoking flax shall he not quench'."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Turns the unclean-spirit saying (vv43-45) into a general rule about filling the empty space with God; the text itself applies it only to 'this wicked generation' (v45), so the general principle is not stated by the chapter."
+   }
+  ],
+  "contentHash": "360e9403d3e1"
+ }
+}
