@@ -1,0 +1,217 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "5, 3-4, 10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul reminds Timothy why he left him in Ephesus: to stop certain people from spreading different teaching and endless speculation that breeds arguments instead of faith and love.",
+    "Paul explains that God's law is good when used rightly, exposing wrongdoing that clashes with the healthy teaching of the gospel entrusted to him.",
+    "Paul recalls how Jesus showed mercy to him, a former persecutor, as an example of patience for future believers, and charges Timothy to fight well with faith and a clean conscience."
+   ],
+   "keyTakeaways": [
+    "The goal of Christian teaching is love coming from a clean heart, an honest conscience and real faith; teaching that only stirs debate has missed the point.",
+    "No one is too far gone for Jesus; Paul calls himself the worst of sinners and still became a living display of Christ's patience.",
+    "Remembering what grace has done for you can turn naturally into worship of the eternal, unseen and only wise God.",
+    "Faith needs the companion of a good conscience; ignoring conscience can wreck a person's faith like a ship breaking apart."
+   ],
+   "themes": [
+    {
+     "title": "Mercy to Sinners",
+     "summary": "Paul calls it a trustworthy saying that Christ Jesus entered the world to rescue sinners, and he counts himself the foremost."
+    },
+    {
+     "title": "Good Conscience",
+     "summary": "Paul urges Timothy to keep faith and a clean conscience, warning that some who discarded theirs wrecked their faith."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "4-7"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul urges the church to pray and give thanks for all people, including rulers, so believers can live peaceful, godly lives.",
+    "Paul gives instructions for worship: men are to pray without anger or quarreling, and women are to be marked by modesty and good works, followed by debated directions about women teaching."
+   ],
+   "keyTakeaways": [
+    "Praying for leaders, even ones we did not choose or agree with, is part of a Christian's responsibility, not an optional extra.",
+    "God's heart reaches toward every person; his desire for people to be saved and know the truth should widen our prayers and our concern.",
+    "Jesus alone stands between God and humanity, so no one needs another go-between to approach God.",
+    "Anger and arguing poison prayer; lifting up hands to God fits best with a heart that has let go of hostility.",
+    "Paul values character over display: a life of good deeds says more about devotion to God than expensive clothes or jewelry."
+   ],
+   "themes": [
+    {
+     "title": "Prayer for All",
+     "summary": "Paul asks that requests, prayers and thanks be offered for every person, including kings and everyone in authority."
+    },
+    {
+     "title": "One Mediator",
+     "summary": "Paul declares there is a single God and a single go-between for God and people, the human Christ Jesus."
+    },
+    {
+     "title": "Godly Character",
+     "summary": "Paul says women who claim to follow God should be adorned with good works rather than costly clothing and display."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 3-7",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "16, 15",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul lists the character needed in a church overseer, such as self-control, hospitality, ability to teach, a well-managed home, spiritual maturity and a good reputation with outsiders.",
+    "Deacons, too, must be serious, honest, not greedy, tested first, and faithful in family life, and those who serve well gain standing and confidence in their faith.",
+    "Paul explains he writes so Timothy knows how to conduct himself in God's household, the church, and celebrates the great mystery of Christ revealed in the flesh."
+   ],
+   "keyTakeaways": [
+    "Character matters more than charisma for church leadership; nearly every item Paul lists is about how a person lives, not how gifted they are.",
+    "How someone treats their own family is a real test of whether they can care for God's people.",
+    "Rushing new believers into leadership can feed pride; trust and responsibility are best given after a season of proven faithfulness.",
+    "The church is not just a gathering of individuals but the household of the living God, called to uphold the truth about Jesus."
+   ],
+   "themes": [
+    {
+     "title": "Faithful Service",
+     "summary": "Deacons who serve well earn a good standing and gain great confidence in the faith that rests in Christ Jesus."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "4, 3, 5",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "12, 15-16",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul warns that some will abandon the faith for deceptive teaching that bans marriage and certain foods, though everything God made is good when received with thanks.",
+    "He tells Timothy to teach these things, avoid silly myths, and train himself in godliness, which benefits this life and the next, because his hope is in the living God.",
+    "Paul encourages young Timothy to be an example to believers, to devote himself to Scripture reading, teaching and his God-given gift, and to watch both his life and his doctrine."
+   ],
+   "keyTakeaways": [
+    "Rules that make faith look stricter are not automatically holier; Paul calls some of these bans deceptive because they reject good gifts God made.",
+    "Food and the ordinary good things of life can be enjoyed with gratitude, since prayer and God's word set them apart for his purposes.",
+    "Spiritual growth takes training; just as athletes practice, followers of Jesus can deliberately build habits that shape a godly life.",
+    "Age is not the measure of spiritual influence; a young person can lead by how they speak, live, love, trust and stay pure.",
+    "What we believe and how we live belong together; paying attention to both protects us and helps the people listening to us."
+   ],
+   "themes": [
+    {
+     "title": "Spiritual Training",
+     "summary": "Physical training helps somewhat, Paul says, but godliness is useful in every way, holding promise for now and the future."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "8, 4, 16",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "5, 3, 9-10",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "21, 19-20",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul tells Timothy to treat church members like family, with respect for older people and purity toward younger ones.",
+    "He gives detailed guidance on caring for widows, stressing that families should support their own relatives so the church can help widows who truly have no one.",
+    "Paul instructs that faithful elders be honored and paid, that accusations against them need witnesses, and that Timothy act without favoritism, recognizing that both sins and good deeds eventually come to light."
+   ],
+   "keyTakeaways": [
+    "Seeing the church as a family shapes how we correct and care for one another, with the gentleness and respect owed to parents and siblings.",
+    "Caring for your own family members is a real expression of faith; neglecting them contradicts what a believer claims to believe.",
+    "Generosity works best with wisdom; Paul wanted the church's help aimed at those genuinely in need rather than spread thin.",
+    "People who work hard teaching and leading deserve fair support and honor, just as a working animal or laborer deserves to be fed and paid.",
+    "Fairness protects everyone: accusations need evidence, and leaders should not play favorites or rush to endorse people they barely know."
+   ],
+   "themes": []
+  }
+ },
+ "6": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "11-21"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "18, 17, 19",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul tells believers who were slaves in that society to respect their masters so God's name is not dishonored, and warns against conceited teachers who argue endlessly and treat godliness as a way to make money.",
+    "He explains that true wealth is godliness joined with being satisfied, warning that the craving for riches traps people and leads them away from faith."
+   ],
+   "keyTakeaways": [
+    "Using religion as a path to profit is a warning sign; Paul links that mindset with pride, quarrels and a corrupted grasp of the truth.",
+    "Contentment is freeing: since we arrive with nothing and leave with nothing, basic needs met can be enough for a full life.",
+    "Wanting money above all is a trap that can cause deep pain and pull people away from faith, so it calls for running the other way.",
+    "Wealth is not condemned, but the rich are warned not to feel superior or rely on it, and to use it for generosity and good works.",
+    "Faithfulness is an active struggle, sustained by looking to the unseen God who alone is immortal and rules over every ruler."
+   ],
+   "themes": [
+    {
+     "title": "Contentment",
+     "summary": "Paul says real profit comes from godliness paired with a satisfied heart, not from chasing more possessions."
+    },
+    {
+     "title": "Danger of Greed",
+     "summary": "Paul warns that loving money gives rise to every kind of evil and has led some astray from the faith into great grief."
+    }
+   ]
+  }
+ }
+}

@@ -61,5 +61,103 @@
    }
   ],
   "contentHash": "7f8c92642f1e"
+ },
+ "15": {
+  "status": "ok",
+  "contentHash": "74e4f7e7f49d"
+ },
+ "16": {
+  "status": "ok",
+  "contentHash": "27fd51d60e37"
+ },
+ "17": {
+  "status": "ok",
+  "contentHash": "d7b507689834"
+ },
+ "18": {
+  "status": "ok",
+  "contentHash": "b5170cfcb25b"
+ },
+ "19": {
+  "status": "ok",
+  "contentHash": "07fd3517c7ed"
+ },
+ "20": {
+  "status": "ok",
+  "contentHash": "80431d58cd90"
+ },
+ "21": {
+  "status": "ok",
+  "contentHash": "22bffa46c582"
+ },
+ "22": {
+  "status": "ok",
+  "contentHash": "b9160ccae9a0"
+ },
+ "23": {
+  "status": "ok",
+  "contentHash": "25df98d5cc1f"
+ },
+ "24": {
+  "status": "ok",
+  "contentHash": "4fb7cca48c22"
+ },
+ "25": {
+  "status": "ok",
+  "contentHash": "bd4fde2aa968"
+ },
+ "26": {
+  "status": "ok",
+  "contentHash": "b5727193926b"
+ },
+ "27": {
+  "status": "ok",
+  "contentHash": "0603f5cb65cf"
+ },
+ "28": {
+  "status": "ok",
+  "contentHash": "392620c9b5ae"
+ },
+ "29": {
+  "status": "ok",
+  "contentHash": "1215bb8bc862"
+ },
+ "30": {
+  "status": "ok",
+  "contentHash": "6b80ed0c0279"
+ },
+ "31": {
+  "status": "ok",
+  "contentHash": "4b0f9ab4db82"
+ },
+ "32": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "Title 'Righteous Anger' endorses Elihu's wrath, but the text only says his wrath was kindled (vv.2-3,5); it never calls it righteous, and Elihu's view is not affirmed by the book."
+   }
+  ],
+  "contentHash": "d222b865f4ae"
+ },
+ "33": {
+  "status": "ok",
+  "contentHash": "36776200cad0"
+ },
+ "34": {
+  "status": "ok",
+  "contentHash": "b3ad0e395a9c"
+ },
+ "35": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Elihu's claim (vv.6-8) that Job's sin or righteousness cannot affect God and only affects people is stated as unattributed fact; it is Elihu's argument, and the book's prologue (1:8, 2:3) shows God delighting in Job's integrity, so it should not be presented as settled teaching."
+   }
+  ],
+  "contentHash": "b5d26a55fa4b"
  }
 }

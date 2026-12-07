@@ -397,3 +397,11 @@
 - 1CO 15:29 obscure; no end-time scheme. 1CO 16:2 proportional giving, not reward promise.
 - 2CO 2 offender/letter unidentified. 2CO 4:4 god of this world = Satan. 2CO 5 intermediate state kept to text.
 - 2CO 6:14 kept general. 2CO 8-9 giving voluntary, not financial-gain promise. 2CO 10:3-5 arguments, not power technique. 2CO 12 thorn unidentified.
+
+## 2 Thessalonians – Philemon
+- 2TH 1 judgment sober, no scheme; 2TH 2 man of sin / restrainer unsettled.
+- 1TI 1:20 "delivered unto Satan" not over-defined. 1TI 2:9-15 women in worship, "saved in childbearing" — debated, described only.
+- 1TI 3 offices, "husband of one wife", v11 — no structure endorsed. 1TI 4:10 no universalism implied.
+- 1TI 5 widows list first-century; v23 personal advice. 1TI 6, TIT 2:9-10, PHM: slavery described, not endorsed; 1TI 6 not prosperity teaching.
+- 2TI 2:11-13 assurance unsettled; 2TI 3:1 no scheme. TIT 1 elders — no polity; v12 Cretan quote used by Paul against false teachers.
+- TIT 2:3-5 application debated; TIT 3:5 regeneration/baptism unsettled. PHM: Onesimus "had left" (KJV doesn't say ran away); manumission implication debated.
