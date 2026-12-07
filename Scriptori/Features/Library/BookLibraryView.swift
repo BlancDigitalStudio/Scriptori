@@ -85,22 +85,30 @@ struct BookLibraryView: View {
     @State private var query = ""
     @State private var previewing: BibleBook?
 
+    /// A plain `VStack`: 66 books are few enough to lay out at once, and a lazy stack inside
+    /// the caller's `ScrollView` guessed the heights of rows it hadn't built yet, which left
+    /// gaps while scrolling and empty space after Revelation. Every row's identity is unique,
+    /// too: a book can be both recommended and in its group, and a group's title can come
+    /// round twice (Job and then Proverbs are both "Wisdom", with Psalms between them).
     var body: some View {
-        LazyVStack(alignment: .leading, spacing: 12, pinnedViews: []) {
+        VStack(alignment: .leading, spacing: 12) {
             if query.isEmpty, !recommended.isEmpty {
                 sectionHeader("Recommended for you")
                 ForEach(recommended) { book in
                     BookCard(book: book, reason: book.reason(for: answers), foreground: foreground) { previewing = book }
+                        .id("recommended.\(book.id)")
                 }
                 sectionHeader("Browse all \(books.count) books")
                     .padding(.top, 12)
             }
             searchField
-            ForEach(groups, id: \.title) { group in
-                sectionHeader(group.title)
-                    .padding(.top, 8)
-                ForEach(group.books) { book in
-                    BookCard(book: book, foreground: foreground) { previewing = book }
+            ForEach(Array(groups.enumerated()), id: \.offset) { _, group in
+                VStack(alignment: .leading, spacing: 12) {
+                    sectionHeader(group.title)
+                        .padding(.top, 8)
+                    ForEach(group.books) { book in
+                        BookCard(book: book, foreground: foreground) { previewing = book }
+                    }
                 }
             }
             if groups.isEmpty {

@@ -1,6 +1,7 @@
 import Foundation
 import Observation
 import ScriptoriKit
+import StoreKit
 
 /// Today's chapter, its feed session, and where it sits in the plan.
 struct TodayContext {
@@ -78,10 +79,10 @@ final class AppModel {
     var errorMessage: String?
 
     enum Tab: Hashable {
-        case today, chapters, journey, progress, settings
+        case today, journey, progress, settings
     }
 
-    /// What a chapter in My Journey holds, in the order its switcher shows them.
+    /// What a chapter in Journey holds, in the order its switcher shows them.
     enum StudySection: String, CaseIterable, Identifiable {
         case journal, notes, bookmarks
 
@@ -123,7 +124,7 @@ final class AppModel {
 
     var selectedTab: Tab = .today
 
-    /// Unfinished check-ins on chapters set aside for another book, so My Journey can count
+    /// Unfinished check-ins on chapters set aside for another book, so Journey can count
     /// a reflection as started before it's done.
     private(set) var setAsideDrafts: [String: ReflectionEntry] = [:]
 
@@ -173,8 +174,44 @@ final class AppModel {
         return try? await content?.chapter(id: id, translation: translation)
     }
 
-    /// The Bible the reader chose; the default until they do.
-    var translation: BibleTranslation { profile?.preferences.translation ?? .default }
+    /// The Bible the reader reads in: the one they chose (the default until they do), except
+    /// that a reader in the UK never gets the KJV (see `TranslationLicensing`).
+    var translation: BibleTranslation {
+        TranslationLicensing.resolve(profile?.preferences.translation ?? .default, kjvRestricted: isKJVRestricted)
+    }
+
+    /// The versions this reader may pick from.
+    var availableTranslations: [BibleTranslation] {
+        TranslationLicensing.available(kjvRestricted: isKJVRestricted)
+    }
+
+    /// What onboarding starts on.
+    var defaultTranslation: BibleTranslation {
+        TranslationLicensing.resolve(.default, kjvRestricted: isKJVRestricted)
+    }
+
+    /// The reader is in the UK, where the KJV can't be shown. Checked from the device at once,
+    /// then again once the App Store says which country the account is in.
+    private(set) var isKJVRestricted = TranslationLicensing.isKJVRestricted(storefrontCountry: nil) {
+        didSet {
+            guard isKJVRestricted != oldValue, let today, today.chapter.translation != translation.code else { return }
+            showToday(in: translation)
+        }
+    }
+    @ObservationIgnored private var storefrontUpdates: Task<Void, Never>?
+
+    /// Follows the App Store account's country, which can change while the app is open.
+    private func followStorefront() {
+        storefrontUpdates?.cancel()
+        storefrontUpdates = Task { [weak self] in
+            let country = await TranslationLicensing.currentStorefrontCountry()
+            self?.isKJVRestricted = TranslationLicensing.isKJVRestricted(storefrontCountry: country)
+            for await storefront in Storefront.updates {
+                guard !Task.isCancelled else { return }
+                self?.isKJVRestricted = TranslationLicensing.isKJVRestricted(storefrontCountry: storefront.countryCode)
+            }
+        }
+    }
 
     /// A verse from chapter 1 to preview a book: its first theme's key verse, else verse 1.
     func sampleVerse(for book: BibleBook) async -> (verse: BibleVerse, reference: String)? {
@@ -309,6 +346,7 @@ final class AppModel {
             errorMessage = "Couldn't load today's reading. Please reinstall the app."
         }
         subscriptions.onStatusChange = { [weak self] status in self?.subscriptionChanged(status) }
+        followStorefront()
         await subscriptions.start()
 
         #if DEBUG
@@ -330,6 +368,9 @@ final class AppModel {
         // Someone who confirmed the address in the mail app comes back here: continue at once.
         if auth.isAwaitingEmailVerification { _ = try? await confirmEmailVerified() }
         audio.resumeIfNeeded()
+        // The region or time zone may have changed while the app was away.
+        let country = await TranslationLicensing.currentStorefrontCountry()
+        isKJVRestricted = TranslationLicensing.isKJVRestricted(storefrontCountry: country)
         await subscriptions.refreshEntitlements()
         guard let profile else { return }
         if let today, today.session.progress.day != DayKey(AppClock.now) {
@@ -868,7 +909,7 @@ final class AppModel {
             bookChoice = nil
         }
         do {
-            let chapter = try await content.chapter(id: assignment.chapterID, translation: profile.preferences.translation)
+            let chapter = try await content.chapter(id: assignment.chapterID, translation: translation)
             let local = await store.load(ChapterProgress.self, for: .chapterProgress, namespace: profile.id)
             let paused = await pausedChapters(keeping: local, cloud: cloud, currentChapterID: chapter.id, userID: profile.id)
             var saved = await settleProgress(local: local, cloud: cloud, chapterID: chapter.id, userID: profile.id)
@@ -1009,7 +1050,7 @@ final class AppModel {
             audio.setSound(prefs.ambientSound)
         }
         if prefs.translation != before.translation {
-            showToday(in: prefs.translation)
+            showToday(in: translation)
         }
         Task {
             await persistProfile()

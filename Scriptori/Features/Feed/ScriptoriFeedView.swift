@@ -51,7 +51,7 @@ struct ScriptoriFeedView: View {
                     streak: model.displayedStreak,
                     streakStatus: model.streakStatus,
                     foreground: palette.foreground,
-                    translation: prefs.translation,
+                    translation: model.translation,
                     onSelectTranslation: { choice in model.updatePreferences { $0.translation = choice } },
                     onChangeBook: { showBookPicker = true }
                 )
@@ -161,6 +161,7 @@ struct ScriptoriFeedView: View {
         let reference = today.chapter.reference(for: page.verses)
         return VerseDock(
             pageID: page.id,
+            verse: page.firstVerse,
             palette: palette,
             typeface: prefs.typeface,
             isMarked: session.isMarked(page),
@@ -168,21 +169,17 @@ struct ScriptoriFeedView: View {
             isSpeaking: model.audio.isListening,
             ambientSound: prefs.ambientSound,
             versesPerCard: session.versesPerCard,
-            note: session.verseNote(for: page),
-            otherNotes: session.otherVerseNotes(on: page),
-            // A chapter read again after finishing its book: what was written here last time.
-            earlierNotes: VerseNotes.earlier(
-                in: model.reflections,
-                chapterID: today.chapter.id,
-                verses: page.firstVerse...page.lastVerse,
-                excluding: session.progress.day
-            ),
-            onNoteChange: { session.setVerseNote($0, for: page) },
+            // This time through and every earlier one: what was written on these verses.
+            thread: model.verseNotes.thread(in: today.chapter.id, verses: page.firstVerse...page.lastVerse),
+            authorName: model.noteAuthorName,
+            onPost: { verse, text in Task { await model.postNote(text, verse: verse, in: today.chapter.id) } },
+            onEdit: { note, text in Task { await model.editNote(note, text: text) } },
+            onDelete: { note in Task { await model.deleteNote(note) } },
             onToggleMark: { session.toggleMark(page) },
             onShare: { sharePage = page },
             onListen: { model.audio.toggleSpeaking(page.verses, reference: reference) },
             onSelectAmbient: { sound in model.updatePreferences { $0.ambientSound = sound } },
-            onToggleTypeface: { model.updatePreferences { $0.typeface = $0.typeface == .serif ? .sans : .serif } },
+            onToggleTypeface: { model.updatePreferences { $0.typeface = $0.typeface.next } },
             onCycleVersesPerCard: {
                 let range = ReadingPreferences.versesPerCardRange
                 model.updatePreferences { $0.versesPerCard = $0.versesPerCard >= range.upperBound ? range.lowerBound : $0.versesPerCard + 1 }

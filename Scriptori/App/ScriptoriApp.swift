@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 #if canImport(FirebaseCore)
 import FirebaseCore
 #endif
@@ -18,6 +19,22 @@ struct ScriptoriApp: App {
         }
         #endif
         _model = State(initialValue: AppModel())
+        Self.useJourneyTypefaceInBars()
+    }
+
+    /// The navigation and tab bars are UIKit's, out of reach of SwiftUI's `fontDesign`: set them
+    /// in the same serif as the rest of the app.
+    private static func useJourneyTypefaceInBars() {
+        func serif(_ style: UIFont.TextStyle, bold: Bool) -> UIFont {
+            var descriptor = UIFont.preferredFont(forTextStyle: style).fontDescriptor
+            descriptor = descriptor.withDesign(.serif) ?? descriptor
+            if bold { descriptor = descriptor.withSymbolicTraits(.traitBold) ?? descriptor }
+            return UIFont(descriptor: descriptor, size: 0)
+        }
+        let bar = UINavigationBar.appearance()
+        bar.largeTitleTextAttributes = [.font: serif(.largeTitle, bold: true)]
+        bar.titleTextAttributes = [.font: serif(.headline, bold: true)]
+        UITabBarItem.appearance().setTitleTextAttributes([.font: serif(.caption2, bold: false)], for: .normal)
     }
 
     var body: some Scene {

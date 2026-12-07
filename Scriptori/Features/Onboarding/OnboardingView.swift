@@ -15,7 +15,11 @@ struct OnboardingView: View {
     @State private var step: Step = .welcome
     @State private var answers = OnboardingAnswers()
     @State private var versesPerCard = 2
-    @State private var translation = BibleTranslation.default
+    /// `nil` until the reader picks one: then the default for where they are (no KJV in the UK).
+    @State private var pickedTranslation: BibleTranslation?
+    private var translation: BibleTranslation {
+        pickedTranslation.map { TranslationLicensing.resolve($0, kjvRestricted: model.isKJVRestricted) } ?? model.defaultTranslation
+    }
     @State private var remindersEnabled = true
     @State private var reminderTime = Calendar.current.date(bySettingHour: 8, minute: 0, second: 0, of: .now) ?? .now
     @State private var isFinishing = false
@@ -262,7 +266,7 @@ struct OnboardingView: View {
                     Text("You can switch any time from the top of the feed or in Settings.")
                         .opacity(0.75)
                 }
-                TranslationOptionList(selection: translation, foreground: palette.foreground) { translation = $0 }
+                TranslationOptionList(selection: translation, foreground: palette.foreground) { pickedTranslation = $0 }
             }
             .padding(24)
         }

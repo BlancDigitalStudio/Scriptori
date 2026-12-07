@@ -3,8 +3,35 @@ import SwiftUI
 
 struct RootView: View {
     @Environment(AppModel.self) private var model
+    /// The welcome slideshow, once per install (see `WelcomeGate`).
+    @State private var showsWelcome = WelcomeGate.isDue && !ProcessInfo.processInfo.arguments.contains("-demo")
 
     var body: some View {
+        ZStack {
+            if showsWelcome {
+                WelcomeView { withAnimation(.easeInOut(duration: 0.4)) { showsWelcome = false } }
+                    .transition(.opacity)
+                    .zIndex(1)
+            } else {
+                phaseView
+            }
+        }
+        .animation(.easeInOut(duration: 0.4), value: model.phase)
+        .environment(\.appTheme, model.theme)
+        .tint(model.theme.tint)
+        // Every screen reads in the Journey tab's typeface (New York, the system serif); the
+        // verses themselves follow the reader's choice under Aa.
+        .fontDesign(.serif)
+        .preferredColorScheme(model.appearance.colorScheme)
+        .alert("Something went wrong", isPresented: Binding(get: { model.errorMessage != nil }, set: { if !$0 { model.errorMessage = nil } })) {
+            Button("OK", role: .cancel) {}
+        } message: {
+            Text(model.errorMessage ?? "")
+        }
+    }
+
+    @ViewBuilder
+    private var phaseView: some View {
         ZStack {
             switch model.phase {
             case .launching:
@@ -22,15 +49,6 @@ struct RootView: View {
             case .main:
                 MainTabView()
             }
-        }
-        .animation(.easeInOut(duration: 0.4), value: model.phase)
-        .environment(\.appTheme, model.theme)
-        .tint(model.theme.tint)
-        .preferredColorScheme(model.appearance.colorScheme)
-        .alert("Something went wrong", isPresented: Binding(get: { model.errorMessage != nil }, set: { if !$0 { model.errorMessage = nil } })) {
-            Button("OK", role: .cancel) {}
-        } message: {
-            Text(model.errorMessage ?? "")
         }
     }
 }
@@ -62,11 +80,8 @@ struct MainTabView: View {
             ScriptoriFeedView()
                 .tabItem { Label("Today", systemImage: "leaf") }
                 .tag(AppModel.Tab.today)
-            ChaptersView()
-                .tabItem { Label("Chapters", systemImage: "book.pages") }
-                .tag(AppModel.Tab.chapters)
             JourneyView()
-                .tabItem { Label("My Journey", systemImage: "map") }
+                .tabItem { Label("Journey", systemImage: "map") }
                 .tag(AppModel.Tab.journey)
             FootprintView()
                 .tabItem { Label("Progress", systemImage: "chart.bar.xaxis") }

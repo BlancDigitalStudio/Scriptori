@@ -105,4 +105,30 @@ struct VerseNoteTests {
         #expect(decoded.verseNotes == [3: "Hope"])
         #expect(decoded.hasStarted)
     }
+
+    @Test func aCardTakesManyNotesThatCanBeEditedAndDeleted() throws {
+        let session = ChapterSession(chapter: makeChapter(), day: day, versesPerCard: 2)
+        let page = try #require(session.pages.first)
+        let first = try #require(session.postNote("First", verse: page.firstVerse))
+        session.postNote("Second", verse: page.firstVerse)
+        #expect(session.postNote("   ", verse: page.firstVerse) == nil)
+        #expect(session.postedNotes(on: page).map(\.text) == ["First", "Second"])
+
+        session.editPostedNote(id: first.id, text: "First, edited")
+        #expect(session.postedNotes(on: page).first?.text == "First, edited")
+        #expect(session.postedNotes(on: page).first?.editedAt != nil)
+
+        session.deletePostedNote(id: first.id)
+        #expect(session.postedNotes(on: page).map(\.text) == ["Second"])
+
+        let decoded = try JSONDecoder().decode(ChapterProgress.self, from: JSONEncoder().encode(session.progress))
+        #expect(decoded.postedNotes.map(\.text) == ["Second"])
+        #expect(decoded.hasStarted)
+    }
+
+    @Test func progressSavedBeforePostedNotesStillDecodes() throws {
+        let json = #"{"chapterID":"TST.1","day":"\#(day)","anchorVerse":0,"furthestVerse":0,"reachedReflection":false}"#
+        let decoded = try JSONDecoder().decode(ChapterProgress.self, from: Data(json.utf8))
+        #expect(decoded.postedNotes.isEmpty)
+    }
 }

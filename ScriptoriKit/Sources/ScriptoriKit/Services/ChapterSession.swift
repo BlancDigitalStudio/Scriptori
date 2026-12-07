@@ -60,6 +60,9 @@ public struct ChapterProgress: Codable, Hashable, Sendable {
     /// Notes written under verse cards, keyed by the card's first verse when it was written.
     /// Keyed by verse rather than by card, so they stay put when cards are regrouped.
     public var verseNotes: [Int: String]
+    /// Notes posted under verse cards, any number on the same verse, oldest first. Every note
+    /// written now goes here; `verseNotes` holds the one-per-verse notes of earlier versions.
+    public var postedNotes: [PostedNote]
     /// When the reader last moved, marked a verse or wrote a note. Decides which copy wins
     /// when two devices hold different progress; `nil` for progress saved before it existed.
     public var updatedAt: Date?
@@ -75,9 +78,11 @@ public struct ChapterProgress: Codable, Hashable, Sendable {
         markedVerses: [Int] = [],
         notes: [Int: String] = [:],
         verseNotes: [Int: String] = [:],
+        postedNotes: [PostedNote] = [],
         updatedAt: Date? = nil
     ) {
         self.chapterID = chapterID
+        self.postedNotes = postedNotes
         self.day = day
         self.anchorVerse = anchorVerse
         self.stop = stop
@@ -103,6 +108,7 @@ public struct ChapterProgress: Codable, Hashable, Sendable {
             markedVerses: try container.decodeIfPresent([Int].self, forKey: .markedVerses) ?? [],
             notes: try container.decodeIfPresent([Int: String].self, forKey: .notes) ?? [:],
             verseNotes: try container.decodeIfPresent([Int: String].self, forKey: .verseNotes) ?? [:],
+            postedNotes: (try? container.decodeIfPresent([PostedNote].self, forKey: .postedNotes)) ?? [],
             updatedAt: try container.decodeIfPresent(Date.self, forKey: .updatedAt)
         )
     }
@@ -112,7 +118,7 @@ public struct ChapterProgress: Codable, Hashable, Sendable {
     /// Whether the reader has done anything in the chapter that is worth coming back to.
     public var hasStarted: Bool {
         anchorVerse > 0 || stop == .themes || stop == .mainIdeas || furthestVerse > 0 || reachedReflection || !markedVerses.isEmpty
-            || !orderedNotes.isEmpty || !orderedVerseNotes.isEmpty
+            || !orderedNotes.isEmpty || !orderedVerseNotes.isEmpty || !postedNotes.isEmpty
     }
 
     /// The same position, marks and notes, dated `day`, so finishing counts for that day.
@@ -128,6 +134,7 @@ public struct ChapterProgress: Codable, Hashable, Sendable {
             markedVerses: markedVerses,
             notes: notes,
             verseNotes: verseNotes,
+            postedNotes: postedNotes,
             updatedAt: updatedAt
         )
     }
@@ -366,6 +373,62 @@ public final class ChapterSession {
     public func otherVerseNotes(on page: VersePage) -> [(verse: Int, text: String)] {
         let key = verseNoteKey(for: page)
         return progress.orderedVerseNotes.filter { $0.verse != key && page.firstVerse...page.lastVerse ~= $0.verse }
+    }
+
+    /// Notes posted on this card's verses in this reading, oldest first.
+    public func postedNotes(on page: VersePage) -> [PostedNote] {
+        progress.postedNotes.filter { page.firstVerse...page.lastVerse ~= $0.verse }
+    }
+
+    /// Posts a new note on `verse`; blank text posts nothing. Returns the note posted.
+    @discardableResult
+    public func postNote(_ text: String, verse: Int, at date: Date = .now) -> PostedNote? {
+        let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty else { return nil }
+        let note = PostedNote(verse: verse, text: trimmed, writtenAt: date)
+        progress.postedNotes.append(note)
+        progressChanged()
+        return note
+    }
+
+    /// Puts `note` in this reading's notes (replacing the one with its ID), for a note posted
+    /// elsewhere that belongs here too.
+    public func upsertPostedNote(_ note: PostedNote) {
+        if let index = progress.postedNotes.firstIndex(where: { $0.id == note.id }) {
+            guard progress.postedNotes[index] != note else { return }
+            progress.postedNotes[index] = note
+        } else {
+            progress.postedNotes.append(note)
+        }
+        progressChanged()
+    }
+
+    /// Changes a posted note's text; blank text deletes it.
+    public func editPostedNote(id: UUID, text: String, at date: Date = .now) {
+        guard let index = progress.postedNotes.firstIndex(where: { $0.id == id }) else { return }
+        let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        if trimmed.isEmpty {
+            progress.postedNotes.remove(at: index)
+        } else {
+            guard progress.postedNotes[index].text != trimmed else { return }
+            progress.postedNotes[index].text = trimmed
+            progress.postedNotes[index].editedAt = date
+        }
+        progressChanged()
+    }
+
+    public func deletePostedNote(id: UUID) {
+        guard progress.postedNotes.contains(where: { $0.id == id }) else { return }
+        progress.postedNotes.removeAll { $0.id == id }
+        progressChanged()
+    }
+
+    /// Changes or (with blank text) removes the one-per-verse note kept on `verse`.
+    public func setVerseNote(_ text: String, verse: Int) {
+        let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard (progress.verseNotes[verse] ?? "") != (trimmed.isEmpty ? "" : trimmed) else { return }
+        progress.verseNotes[verse] = trimmed.isEmpty ? nil : trimmed
+        progressChanged()
     }
 
     /// Saves the note under a verse card; blank text removes it.

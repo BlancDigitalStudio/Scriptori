@@ -15,7 +15,7 @@ struct ChapterReaderView: View {
     @AppStorage("scriptori.rereadVersesPerCard") private var versesPerCard = 0
     @State private var focusedID: String?
 
-    private var typeface: Typeface { model.profile?.preferences.typeface ?? .serif }
+    private var typeface: Typeface { model.profile?.preferences.typeface ?? .default }
     /// Verses of this chapter saved with the bookmark, marked the same way as on the Today cards.
     private var savedVerses: Set<Int> { model.bookmarks.verses(in: chapterID) }
 
@@ -70,12 +70,13 @@ struct ChapterReaderView: View {
 
     private func typefaceButton(palette: Palette) -> some View {
         Button {
-            model.updatePreferences { $0.typeface = $0.typeface == .serif ? .sans : .serif }
+            model.updatePreferences { $0.typeface = $0.typeface.next }
         } label: {
-            Text("Aa").font(.system(size: 17, weight: .semibold, design: typeface == .serif ? .default : .serif))
+            Text("Aa").font(Typography.verse(17, typeface.next).weight(.semibold)).fontDesign(typeface.next.design)
         }
         .foregroundStyle(palette.foreground)
-        .accessibilityLabel("Switch to \(typeface == .serif ? "sans-serif" : "serif") font")
+        .sensoryFeedback(.selection, trigger: typeface)
+        .accessibilityLabel("Font: \(typeface.label). Switch to \(typeface.next.label)")
     }
 
     /// Steps through 1, 2 and 3 verses a card, then the whole chapter on one page.
@@ -141,18 +142,8 @@ struct ChapterReaderView: View {
 
     private func allVerses(_ chapter: BibleChapter, palette: Palette) -> some View {
         ScrollView {
+            // Straight into the verses: the chapter is named in the bar above.
             VStack(alignment: .leading, spacing: 18) {
-                VStack(alignment: .leading, spacing: 6) {
-                    Text(chapter.reference)
-                        .font(Typography.display(34))
-                    if let title = chapter.title {
-                        Text(title)
-                            .font(.subheadline)
-                            .foregroundStyle(palette.secondaryForeground)
-                    }
-                }
-                .padding(.bottom, 8)
-
                 let saved = savedVerses
                 ForEach(chapter.verses) { verse in
                     HStack(alignment: .firstTextBaseline, spacing: 10) {
@@ -162,6 +153,7 @@ struct ChapterReaderView: View {
                             .frame(width: 24, alignment: .trailing)
                         Text(verse.text)
                             .font(Typography.verse(20, typeface))
+                            .fontDesign(typeface.design)
                             .lineSpacing(6)
                             .frame(maxWidth: .infinity, alignment: .leading)
                         if saved.contains(verse.number) {

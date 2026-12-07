@@ -1,7 +1,7 @@
 import ScriptoriKit
 import SwiftUI
 
-/// Where a row in My Journey leads.
+/// Where a row in Journey leads.
 enum JourneyRoute: Hashable {
     /// A book's chapters.
     case book(String)
@@ -108,7 +108,7 @@ enum JourneyDate {
     }
 }
 
-/// The big serif title at the top of each My Journey page, its line underneath, and a rule.
+/// The big serif title at the top of each Journey page, its line underneath, and a rule.
 struct JourneyHeading: View {
     @Environment(\.appTheme) private var theme
     let title: String
@@ -144,8 +144,9 @@ struct JourneyDivider: View {
     }
 }
 
-/// The My Journey tab: every book of the Bible. Books with a chapter begun come first, most
-/// recently started first; the rest follow faded, in the Bible's order.
+/// The Journey tab: every book of the Bible. Books with a chapter begun come first, most
+/// recently started first; the rest follow in the Bible's order. A book is faded until one
+/// of its chapters has a bookmark, a note or a reflection.
 struct JourneyView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.appTheme) private var theme
@@ -153,15 +154,19 @@ struct JourneyView: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                let started = model.journeyStartedBookIDs(activity: model.journeyActivity)
+                let activity = model.journeyActivity
+                let started = model.journeyStartedBookIDs(activity: activity)
                 let startedSet = Set(started)
                 let rest = model.books.map(\.id).filter { !startedSet.contains($0) }
+                // A book is shown in full only once one of its chapters holds a reflection, a
+                // note or a saved verse.
+                let marked = Set(activity.keys.compactMap { ChapterID.parse($0)?.bookID })
                 VStack(alignment: .leading, spacing: 0) {
-                    JourneyHeading(title: "My Journey", subtitle: "A life in the Word.", italicSubtitle: true)
+                    JourneyHeading(title: "Journey", subtitle: "A life in the Word.", italicSubtitle: true)
                     LazyVStack(alignment: .leading, spacing: 0) {
                         ForEach(Array((started + rest).enumerated()), id: \.element) { index, bookID in
                             NavigationLink(value: JourneyRoute.book(bookID)) {
-                                row(index: index, bookID: bookID, isStarted: startedSet.contains(bookID))
+                                row(index: index, bookID: bookID, hasMarks: marked.contains(bookID))
                             }
                             .buttonStyle(.plain)
                             JourneyDivider()
@@ -172,7 +177,7 @@ struct JourneyView: View {
                 .padding(.bottom, 24)
             }
             .themedBackground(theme)
-            .navigationTitle("My Journey")
+            .navigationTitle("Journey")
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(for: JourneyRoute.self) { route in
                 switch route {
@@ -185,7 +190,7 @@ struct JourneyView: View {
         }
     }
 
-    private func row(index: Int, bookID: String, isStarted: Bool) -> some View {
+    private func row(index: Int, bookID: String, hasMarks: Bool) -> some View {
         let name = model.book(id: bookID)?.name ?? bookID
         return HStack(alignment: .firstTextBaseline, spacing: 16) {
             Text(JourneyNumber.padded(index + 1))
@@ -194,13 +199,13 @@ struct JourneyView: View {
                 .frame(width: 24, alignment: .leading)
             Text(name)
                 .font(.system(size: 22, design: .serif))
-                .foregroundStyle(isStarted ? Color.primary : Color.primary.opacity(0.3))
+                .foregroundStyle(hasMarks ? Color.primary : Color.primary.opacity(0.3))
             Spacer()
         }
         .padding(.vertical, 12)
         .contentShape(.rect)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(isStarted ? name : "\(name), not started")
+        .accessibilityLabel(hasMarks ? name : "\(name), nothing saved yet")
     }
 }
 
@@ -267,9 +272,10 @@ struct JourneyBookView: View {
                             .foregroundStyle(.secondary)
                     }
                     HStack(spacing: 10) {
-                        if activity.hasBookmarks { Image(systemName: AppModel.StudySection.bookmarks.symbol) }
-                        if activity.hasNotes { Image(systemName: AppModel.StudySection.notes.symbol) }
+                        // Always in this order: reflection, notes, bookmark.
                         if activity.hasReflection { Image(systemName: AppModel.StudySection.journal.symbol) }
+                        if activity.hasNotes { Image(systemName: AppModel.StudySection.notes.symbol) }
+                        if activity.hasBookmarks { Image(systemName: AppModel.StudySection.bookmarks.symbol) }
                     }
                     .font(.caption)
                     .foregroundStyle(theme.tint)
@@ -292,9 +298,9 @@ struct JourneyBookView: View {
         guard let activity else { return "Chapter \(number), nothing saved" }
         var parts = ["Chapter \(number)"]
         if let date = activity.lastActive { parts.append(JourneyDate.text(date)) }
-        if activity.hasBookmarks { parts.append(countLabel(activity.savedVerses, "saved verse")) }
-        if activity.hasNotes { parts.append(countLabel(activity.notes, "note")) }
         if activity.hasReflection { parts.append(countLabel(activity.reflections, "reflection")) }
+        if activity.hasNotes { parts.append(countLabel(activity.notes, "note")) }
+        if activity.hasBookmarks { parts.append(countLabel(activity.savedVerses, "saved verse")) }
         return parts.joined(separator: ", ")
     }
 }
