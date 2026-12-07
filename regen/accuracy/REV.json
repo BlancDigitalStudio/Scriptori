@@ -1,0 +1,30 @@
+{
+ "1": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Cites v3 but discusses vv.5-6 (love then washing); v3 is the blessing on readers. It also duplicates keyTakeaways[2], and 'rescue grows out of affection not duty' is not stated."
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'lampstands' is modern wording (KJV 'candlesticks'); 'Exiled' is not stated, KJV says only that John was on Patmos 'for the word of God'."
+   }
+  ],
+  "contentHash": "02383648990b"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "559ef9770873"
+ },
+ "3": {
+  "status": "ok",
+  "contentHash": "8c19917283e9"
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "d81b2f401af0"
+ }
+}

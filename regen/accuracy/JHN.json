@@ -35,5 +35,39 @@
    }
   ],
   "contentHash": "c00a283caec0"
+ },
+ "5": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "'pick up his mat' and 'disabled' are modern-translation wording (NIV/ESV); KJV has 'take up thy bed' and 'impotent'/'infirmity'."
+   }
+  ],
+  "contentHash": "ca2b6822cf94"
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "cc56075c6ff9"
+ },
+ "7": {
+  "status": "ok",
+  "contentHash": "cd3fb83cdabf"
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "212296ae1a53"
+ },
+ "9": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Turns one descriptive event (Jesus finding the expelled man, v35) into a general promise that whenever people are pushed out for honesty about Jesus 'he goes looking for them'; the text makes no such general promise."
+   }
+  ],
+  "contentHash": "06a15085f802"
  }
 }

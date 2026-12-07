@@ -68,5 +68,58 @@
  "8": {
   "status": "ok",
   "contentHash": "3bc321a3bcd0"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "dfc8aaf891a9"
+ },
+ "10": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'shrink back' is NIV wording; KJV has 'draw back' (10:38-39)."
+   }
+  ],
+  "contentHash": "76b6ad665197"
+ },
+ "11": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "'confident assurance' echoes modern translations (NIV/ESV); KJV 11:1 says 'substance of things hoped for, evidence of things not seen'."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Calls Rahab and Samson 'flawed'; ch. 11 only commends their faith (and Rahab is called a harlot) and says nothing about Samson's flaws or that the list is 'not a gallery of perfect heroes'."
+   }
+  ],
+  "contentHash": "c0b0cf79014c"
+ },
+ "12": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "'throw off what hinders' is NIV wording; KJV says 'lay aside every weight, and the sin which doth so easily beset us'."
+   }
+  ],
+  "contentHash": "b1b150d497fc"
+ },
+ "13": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "'Freedom from the love of money' is NIV wording; KJV 13:5 says 'conversation be without covetousness'."
+   }
+  ],
+  "contentHash": "7c257d7a1219"
  }
 }

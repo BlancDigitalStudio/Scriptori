@@ -244,5 +244,44 @@
  "33": {
   "status": "ok",
   "contentHash": "9e3c2a9756d9"
+ },
+ "34": {
+  "status": "ok",
+  "contentHash": "7bfe3eb68869"
+ },
+ "35": {
+  "status": "ok",
+  "contentHash": "5ceda999cd6a"
+ },
+ "36": {
+  "status": "ok",
+  "contentHash": "6d2880a18327"
+ },
+ "37": {
+  "status": "ok",
+  "contentHash": "2f75a3a0eb34"
+ },
+ "38": {
+  "status": "ok",
+  "contentHash": "1fd86f063823"
+ },
+ "39": {
+  "status": "ok",
+  "contentHash": "35d48586fccc"
+ },
+ "40": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "Says eight stone tables stood inside the north gate. KJV 40:39-42 has eight tables in total (two and two in the porch, two and two outside, v41), and only four of them are of hewn stone (v42)."
+   }
+  ],
+  "contentHash": "42f089bed13f"
+ },
+ "41": {
+  "status": "ok",
+  "contentHash": "a4cfcd78915a"
  }
 }

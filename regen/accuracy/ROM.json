@@ -30,5 +30,49 @@
  "8": {
   "status": "ok",
   "contentHash": "b747b6dc2239"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "dc0388bff53f"
+ },
+ "10": {
+  "status": "ok",
+  "contentHash": "71934d2d9eb9"
+ },
+ "11": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'until the full number of Gentiles comes in' is NIV-style wording; KJV v25 says 'the fulness of the Gentiles be come in'."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "'beyond tracing out' is borrowed from modern translations (NIV); KJV v33 says 'past finding out'."
+   }
+  ],
+  "contentHash": "67cdd00d54e1"
+ },
+ "12": {
+  "status": "ok",
+  "contentHash": "d2f75459659c"
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "327809f36e5b"
+ },
+ "14": {
+  "status": "ok",
+  "contentHash": "12bcebb3f24e"
+ },
+ "15": {
+  "status": "ok",
+  "contentHash": "cce66877c83d"
+ },
+ "16": {
+  "status": "ok",
+  "contentHash": "4f7c03f84377"
  }
 }
