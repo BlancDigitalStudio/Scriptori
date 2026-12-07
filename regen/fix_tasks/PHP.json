@@ -1,0 +1,107 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-11"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Writing from imprisonment, Paul reports that his chains have actually advanced the gospel, and he rejoices that Christ is being preached even by some with poor motives.",
+    "Torn between dying to be with Christ and living to serve the church, Paul expects to remain, and he urges the Philippians to stand united and unafraid even in suffering."
+   ],
+   "keyTakeaways": [
+    "Spiritual growth is a project God himself started and has committed to completing, which offers hope to believers who feel unfinished or stuck.",
+    "Paul wants love to grow alongside knowledge and wise judgment, because love without discernment can be well-meaning yet misguided.",
+    "Setbacks are not always what they seem; Paul's imprisonment opened doors for the message and emboldened other believers to speak.",
+    "Paul cared more that Christ was proclaimed than about his own reputation, modeling a freedom from rivalry that is rare in any kind of ministry.",
+    "For someone whose life is centered on Christ, death is not the worst outcome, which frees that person to live and serve with courage."
+   ],
+   "themes": [
+    {
+     "title": "God's Faithfulness",
+     "summary": "Paul is sure that the One who started a good work in the Philippians will keep at it until the day Jesus Christ returns."
+    },
+    {
+     "title": "Life and Death",
+     "summary": "For Paul, living means Christ himself, and dying would only bring him something better."
+    },
+    {
+     "title": "Gospel Advance",
+     "summary": "Paul wants his readers to know that what happened to him, including imprisonment, has served to push the gospel forward."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-4"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Christ is the supreme example: though equal with God, he lowered himself to become a servant and die on a cross, and God therefore raised him to the highest place.",
+    "Paul calls believers to live out their salvation without grumbling as lights in a twisted world, and he commends Timothy and Epaphroditus as faithful, selfless coworkers."
+   ],
+   "keyTakeaways": [
+    "Humility is not thinking poorly of oneself but actively paying attention to what others need, which is the practical cure for selfish rivalry.",
+    "Jesus did not cling to his status but chose to serve, showing that true greatness in God's eyes is measured by self-giving rather than self-promotion.",
+    "Believers are responsible to work out their faith with seriousness, yet they do so knowing that God is the one moving both their desires and their actions.",
+    "Complaining and quarreling dim the witness of God's people, while quiet, blameless living stands out sharply in a dishonest culture.",
+    "Epaphroditus nearly died serving others, and Paul asks the church to honor such people, reminding us to value those who quietly risk much for Christ's work."
+   ],
+   "themes": [
+    {
+     "title": "Humility",
+     "summary": "Christ set aside the privileges of his status, took a servant's place as a human being, and lowered himself all the way to death on a cross."
+    },
+    {
+     "title": "Christ Exalted",
+     "summary": "God has raised Jesus to the highest rank, so that one day all beings will kneel at his name and openly declare that he is Lord."
+    },
+    {
+     "title": "Shining Witness",
+     "summary": "Paul wants believers to be blameless children of God whose lives glow like lamps against the dark backdrop of a dishonest, distorted society."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "20, 21",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul warns against those who insist on circumcision and lists his own impressive Jewish credentials, only to declare them worthless compared with knowing Christ.",
+    "Paul admits he has not yet arrived spiritually but forgets what lies behind and strains forward toward the goal of God's heavenly calling in Christ.",
+    "With tears Paul contrasts those who live for earthly appetites with believers whose citizenship is in heaven, who await Christ to transform their weak bodies."
+   ],
+   "keyTakeaways": [
+    "Religious achievements, heritage and moral record can become sources of misplaced confidence; Paul found that none of them could compare with simply knowing Christ.",
+    "Right standing with God is received through faith rather than built from personal performance, which takes the pressure off proving oneself.",
+    "Mature faith is honest about its incompleteness; even Paul saw himself as still running, refusing to dwell on either past failures or past successes.",
+    "Knowing that their true home is with God helps believers loosen their grip on earthly things and look forward to a future transformation."
+   ],
+   "themes": [
+    {
+     "title": "Knowing Christ",
+     "summary": "Paul writes off everything he once prized as loss, even as trash fit for the dump, because knowing Christ Jesus as his Lord is worth far more."
+    },
+    {
+     "title": "Perseverance",
+     "summary": "Paul keeps straining toward the finish line, chasing the reward that God's call from above in Christ Jesus offers."
+    }
+   ]
+  }
+ }
+}

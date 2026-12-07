@@ -1,49 +1,6 @@
 {
  "1": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "The book promises a blessing to those who hear it and put it into practice, so it is meant to shape faithful living, not just satisfy curiosity.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "promises a blessing to those who"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The Lord identifies himself as the Alpha and the Omega, the one who is, who was, and who is coming, the Almighty.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the alpha and the omega the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The risen Christ says he was dead but now lives forever and holds the keys of death and the grave.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the keys of death and"
-     ],
-     "OriginalGuide": [
-      "holds the keys of death and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Faithful Witness"
   ],
@@ -54,46 +11,8 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Christ commends the church in Ephesus for hard work and testing false apostles, but warns that they have abandoned the love they had at first and must repent.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "they have abandoned the love they had at first"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Tolerating teaching that leads people into sin is treated as a serious problem, showing that real love for people includes care about truth.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "tolerating teaching that leads people into"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Christ holds it against the Ephesian church that they have walked away from the love they had at the beginning.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   }
-  ],
-  "themeTitlesSameAsOriginal": [
-   "First Love"
-  ],
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -105,31 +24,22 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Sardis has a reputation for being alive but is spiritually dead, and is urged to wake up and strengthen what remains, though a few there have stayed undefiled.",
+    "text": "Sardis has a reputation for being alive but is spiritually dead, so it is told to wake up, strengthen what remains, and repent, while a few faithful members are promised white garments.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "wake up strengthen what remains and"
+     ],
      "EverydayScripture": [
       "a reputation for being alive but"
      ],
      "OriginalGuide": [
-      "to wake up and strengthen what remains",
-      "a reputation for being alive"
+      "a reputation for being alive",
+      "is told to wake up",
+      "strengthen what remains and"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Laodicea, proud of its wealth, is called lukewarm and spiritually blind and poor, yet Christ lovingly rebukes them and offers to come in and share a meal with anyone who opens to him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "share a meal with anyone who opens"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
@@ -158,28 +68,34 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Four living creatures covered with eyes praise God's holiness without pause, and the elders lay down their crowns, declaring that God deserves glory because he created all things.",
+    "text": "Four winged creatures covered in eyes never stop declaring God's holiness, and the elders respond by falling down, laying their crowns before the throne, and praising the Creator as worthy.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "their crowns before the throne and"
+     ],
      "OriginalGuide": [
-      "the elders lay down their crowns",
-      "because he created all things"
+      "laying their crowns before the throne"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The elders say the Lord deserves glory and power because he made everything, and everything exists by his will.",
+    "text": "The elders cast their crowns before the throne and declare that the Lord deserves glory, honor and power, because everything exists through his creating will.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "their crowns before the throne and"
+     ],
      "OriginalGuide": [
-      "and power because he"
+      "their crowns before the throne",
+      "glory honor and power because"
      ]
     },
-    "maxSeqSimToOriginal": 0.51,
+    "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
    }
   ],
@@ -195,15 +111,10 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "John sees a sealed scroll in God's right hand and weeps because no one in all creation is found worthy to open it.",
+    "text": "John sees a sealed scroll in the hand of the one on the throne and weeps bitterly because no one anywhere is found able to open it.",
     "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "is found worthy to open",
-      "weeps because no one"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    },
    {
@@ -226,34 +137,33 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Myriads of angels loudly declare that the slain Lamb deserves power, wealth, wisdom, strength, honor, glory, and blessing.",
+    "text": "A great host of angels announces that the slain Lamb deserves power, riches, wisdom, strength, honor, glory and blessing, grounding his worth in having been put to death.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "power wealth wisdom strength honor glory and"
+      "wisdom strength honor glory and"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The new song praises the Lamb because his blood bought people for God out of every tribe, language, people, and nation.",
+    "text": "Through his blood the Lamb purchased people for God out of every tribe, language, nation and people, and made them a kingdom of priests who will reign.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "his blood bought people for god",
-      "every tribe language people and nation"
+      "his blood the lamb purchased people"
      ]
     },
-    "maxSeqSimToOriginal": 0.57,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Every creature in heaven, on earth, under the earth, and in the sea gives praise to the one on the throne and to the Lamb.",
+    "text": "Every creature in heaven, on earth, under the earth and in the sea joins in giving blessing and honor to the one on the throne and to the Lamb.",
     "risk": "elevated",
     "matches": {
      "NIV": [
@@ -263,16 +173,17 @@
       "on the throne and to the lamb"
      ],
      "OriginalGuide": [
-      "every creature in heaven on earth under the earth and in the",
-      "creature in heaven on earth under the earth and in the sea"
+      "creature in heaven on earth under the earth and in the sea",
+      "every creature in heaven on earth under the earth and in the"
      ]
     },
-    "maxSeqSimToOriginal": 0.73,
+    "maxSeqSimToOriginal": 0.67,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Redemption"
+   "Redemption",
+   "Universal Praise"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -285,7 +196,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "As the Lamb opens the first four seals, four riders on white, red, black, and pale horses go out, bringing conquest, bloodshed, scarcity, and death.",
+    "text": "As the Lamb opens the first four seals, four horses appear in turn, bringing conquest, bloodshed, scarce food at steep prices, and death that claims a quarter of the earth.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
@@ -297,40 +208,37 @@
       "the first four seals"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "At the fifth seal, souls of those killed for God's word cry out asking how long until justice comes, and they are given white robes and told to wait a little longer.",
-    "risk": "elevated",
+    "text": "When the fifth seal opens, John sees the souls of those killed for God's word beneath the altar, calling out for justice; they receive white robes and are told to wait a little longer.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "told to wait a little longer"
      ],
-     "EverydayScripture": [
-      "cry out asking how long until"
-     ],
      "OriginalGuide": [
-      "are given white robes and told to wait",
-      "and told to wait a little longer"
+      "told to wait a little longer"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The sixth seal brings cosmic upheaval, and people of every rank hide in caves, begging the rocks to shield them from the wrath of the one on the throne and the Lamb.",
+    "text": "The sixth seal brings an earthquake and darkened sun and moon, and people of every rank hide in caves, begging to be shielded from the one on the throne and the Lamb's anger.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "the sixth seal brings cosmic upheaval and people of"
+      "from the one on the throne and the lambs",
+      "the sixth seal brings"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    },
    {
@@ -348,35 +256,6 @@
     },
     "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "People beg the mountains to fall on them and hide them from the one on the throne and from the Lamb's wrath.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "fall on them and hide them from the one on the throne",
-      "on them and hide them from the one on the throne and",
-      "to fall on them and hide them from the one on the",
-      "people beg the mountains"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.93,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The slain cry out to the holy and true Lord, asking how long before he judges and avenges their blood.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "and avenges their blood"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.7,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -391,82 +270,87 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Before harm is released on earth, four angels hold back the winds while another angel places God's seal on the foreheads of his servants.",
+    "text": "Four angels hold back the winds of destruction while another angel carrying God's seal commands that the land, sea, and trees not be harmed until God's servants are marked on their foreheads.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "seal on the foreheads of"
-     ],
      "OriginalGuide": [
-      "four angels hold back the winds while"
+      "four angels hold back the winds",
+      "until gods servants are"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "John hears the number of those sealed: 144,000, twelve thousand from each of the tribes of Israel.",
+    "text": "John hears the number of the sealed, one hundred forty-four thousand, listed as twelve thousand from each of twelve tribes of Israel.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "twelve thousand from each of the"
+      "twelve thousand from each of"
      ]
     },
-    "maxSeqSimToOriginal": 0.21,
+    "maxSeqSimToOriginal": 0.19,
     "kjvQuote": []
    },
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Salvation is celebrated as belonging to God and the Lamb, not to human achievement, which keeps worship focused on the one who rescues.",
+    "text": "The multitude's cry gives credit for rescue entirely to God and the Lamb, a reminder that salvation is something received and celebrated, never something earned or achieved by us.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "to god and the lamb"
      ],
      "OriginalGuide": [
-      "to god and the lamb not to"
+      "entirely to god and the lamb"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "John sees an uncountable crowd from every nation and language standing before the throne and the Lamb in white robes.",
+    "text": "A crowd no one could count, from every nation and tongue, stands before the throne in white robes holding palms and cries out that salvation belongs to God and the Lamb.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "and language standing before the throne and"
+      "no one could count from every nation",
+      "to god and the lamb"
      ],
      "OriginalGuide": [
-      "crowd from every nation"
+      "to god and the lamb",
+      "count from every nation"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The Lamb will shepherd them and guide them to springs of living water, and God will dry all the tears from their eyes.",
+    "text": "The Lamb at the center of the throne will shepherd the white-robed crowd to springs of living water, and God himself will wipe every tear from their eyes.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "them to springs of living water and god will"
+      "the lamb at the center of the throne will",
+      "to springs of living water and god",
+      "will wipe every tear from their eyes",
+      "and god himself will"
      ],
      "EverydayScripture": [
-      "them to springs of living water and"
+      "to springs of living water and",
+      "every tear from their eyes",
+      "and god himself will"
      ],
      "OriginalGuide": [
-      "them to springs of living water and god will",
-      "the lamb will shepherd them"
+      "will wipe every tear from their eyes",
+      "to springs of living water and god"
      ]
     },
-    "maxSeqSimToOriginal": 0.77,
+    "maxSeqSimToOriginal": 0.72,
     "kjvQuote": []
    }
   ],
@@ -482,36 +366,35 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "When the Lamb opens the seventh seal, heaven falls silent for about half an hour, and seven angels standing before God receive seven trumpets.",
+    "text": "When the seventh seal is opened, heaven falls quiet for about half an hour, and seven angels who stand before God are handed seven trumpets.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
+      "seven angels who stand before god",
       "for about half an hour"
-     ],
-     "EverydayScripture": [
-      "when the lamb opens the seventh"
      ]
     },
-    "maxSeqSimToOriginal": 0.25,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "An angel offers incense with the prayers of God's people on the golden altar, then hurls fire from the altar to the earth, bringing thunder, lightning, and an earthquake.",
-    "risk": "needs_review",
+    "text": "Another angel at the golden altar offers incense together with the prayers of God's people, then fills his censer with altar fire and hurls it to earth, causing thunder, lightning, and an earthquake.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
+      "incense together with the prayers of",
       "lightning and an earthquake"
      ],
      "EverydayScripture": [
-      "thunder lightning and an earthquake"
+      "earth causing thunder lightning and an earthquake"
      ],
      "OriginalGuide": [
-      "with the prayers of gods people"
+      "incense together with the prayers of gods people"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
@@ -539,21 +422,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The smoke of the incense rises up before God from the angel's hand, together with the prayers of his people.",
-    "risk": "elevated",
+    "text": "Incense given to an angel at the golden altar is offered with the prayers of all the saints, and its smoke rises from his hand before God.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "up before god from the angels hand",
-      "together with the prayers of",
-      "the smoke of the incense"
-     ],
-     "OriginalGuide": [
-      "before god from the angels hand",
-      "together with the prayers of",
-      "the smoke of the incense"
+      "with the prayers of all the saints"
      ]
     },
-    "maxSeqSimToOriginal": 0.62,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    }
   ],
@@ -571,19 +447,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "At the fifth trumpet, the abyss is opened and smoke releases terrifying locust-like creatures that torment for five months only those lacking God's seal.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "locust like creatures that torment"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "text": "At the sixth trumpet, four angels bound at the Euphrates are released, and an enormous army of fearsome horses and riders kills a third of humanity.",
     "risk": "needs_review",
@@ -598,31 +461,30 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Those who survived the plagues still did not repent of worshiping demons and idols of gold, silver, bronze, stone, and wood.",
+    "text": "People who survive the plagues still refuse to repent of idols of gold, silver, bronze, stone and wood, or of their murders, sorceries, immorality and thefts.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "worshiping demons and idols of gold silver bronze stone and wood",
-      "plagues still did not repent of"
+      "idols of gold silver bronze stone and wood"
      ],
-     "OriginalGuide": [
-      "worshiping demons and idols"
+     "EverydayScripture": [
+      "still refuse to repent"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.25,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "In those days people will look for death and long to die, but death will run away from them.",
+    "text": "During the locusts' five months, people long for death but cannot find it, since it keeps slipping away from them.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "long to die but death will"
+     "EverydayScripture": [
+      "people long for death but"
      ]
     },
-    "maxSeqSimToOriginal": 0.51,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    }
   ],
@@ -638,69 +500,79 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "A mighty angel wrapped in a cloud and crowned with a rainbow stands on sea and land holding a small open scroll, and seven thunders speak, but John is told not to write their words.",
+    "text": "A mighty angel robed in a cloud, with a rainbow over his head and fiery legs, stands on sea and land holding a small open scroll, and his cry is answered by seven thunders.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "robed in a cloud with a rainbow"
+     ],
      "OriginalGuide": [
       "a small open scroll and"
      ]
     },
-    "maxSeqSimToOriginal": 0.51,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The angel swears by the eternal Creator that there will be no more delay, and that at the seventh trumpet God's mystery announced to the prophets will be completed.",
+    "text": "The angel raises his hand and swears by the eternal Creator that there will be no more delay, and that at the seventh trumpet God's hidden purpose, announced to the prophets, will be completed.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.55,
+    "matches": {
+     "EverydayScripture": [
+      "the angel raises his"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "John is told to eat the little scroll, which tastes sweet as honey but turns bitter inside, and he is commissioned to prophesy again about many peoples and kings.",
-    "risk": "needs_review",
+    "text": "John is told to take the little scroll and eat it, finds it sweet in his mouth but bitter in his stomach, and is told he must prophesy again about many peoples and kings.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "prophesy again about many peoples"
+      "must prophesy again about many peoples"
      ],
      "EverydayScripture": [
       "john is told to"
      ],
      "OriginalGuide": [
-      "prophesy again about many peoples",
+      "is told he must prophesy again about many peoples",
       "john is told to"
      ]
     },
-    "maxSeqSimToOriginal": 0.51,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    },
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Some things John heard were deliberately kept hidden, reminding us that God has not revealed everything and that humility fits the study of prophecy.",
-    "risk": "needs_review",
+    "text": "John is forbidden to record what the seven thunders said, a reminder that God has not disclosed everything and that some things are rightly left in his keeping.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "that god has not revealed everything"
+      "what the seven thunders said a reminder that god has not"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.6,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "When the seventh angel sounds, the mystery of God will be finished, just as he announced to his prophets.",
-    "risk": "elevated",
+    "text": "The angel swears by the everlasting Creator that when the seventh trumpet begins, the mystery God announced to his servants the prophets will be completed.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the mystery of god will be"
+      "announced to his servants the prophets"
+     ],
+     "OriginalGuide": [
+      "announced to his servants the prophets"
      ]
     },
-    "maxSeqSimToOriginal": 0.65,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    }
   ],
@@ -745,63 +617,43 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "At the seventh trumpet, loud voices proclaim that the world's kingdom now belongs to the Lord and his Christ, and the elders worship God for beginning his reign and judgment.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "trumpet loud voices proclaim"
-     ],
-     "OriginalGuide": [
-      "that the worlds kingdom now belongs to the lord and his"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "When the seventh trumpet sounds, heaven announces that the world's kingdom has become the kingdom of the Lord and his Christ forever.",
-    "risk": "elevated",
+    "text": "Loud voices announce that the kingdoms of the world have become those of the Lord and his Christ, who will reign forever, having taken up his great power.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "has become the kingdom of"
-     ],
-     "EverydayScripture": [
-      "has become the kingdom of"
-     ],
      "OriginalGuide": [
-      "has become the kingdom of",
-      "that the worlds kingdom"
+      "who will reign forever"
      ]
     },
-    "maxSeqSimToOriginal": 0.71,
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "After three and a half days, God's breath of life entered the witnesses, and they stood up while onlookers were terrified.",
+    "text": "After lying dead for three and a half days, the two witnesses are made to stand by the breath of life from God and are called up to heaven while their enemies watch.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "three and a half days"
+      "for three and a half days",
+      "breath of life from god"
      ],
      "EverydayScripture": [
-      "after three and a half days"
+      "three and a half days"
      ],
      "OriginalGuide": [
-      "after three and a half days"
+      "the breath of life from god",
+      "three and a half days the"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Faithful Witness"
+   "Faithful Witness",
+   "Vindication"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -814,69 +666,60 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "John sees a sign in heaven: a woman clothed with the sun giving birth, and a great red dragon waiting to devour her son, who is instead taken up to God's throne.",
-    "risk": "elevated",
+    "text": "John sees a woman clothed with the sun giving birth while a huge red dragon waits to devour the child, who is taken up to God while she flees to a place prepared in the wilderness.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "in heaven a woman clothed with the sun"
-     ],
-     "EverydayScripture": [
-      "waiting to devour her"
+      "a woman clothed with the sun"
      ]
     },
-    "maxSeqSimToOriginal": 0.19,
-    "kjvQuote": [
-     "in heaven a woman clothed with the sun"
-    ]
+    "maxSeqSimToOriginal": 0.32,
+    "kjvQuote": []
    },
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "Believers overcome not by their own strength but through the Lamb's blood and their faithful testimony, even when it costs them their lives.",
-    "risk": "elevated",
+    "text": "The accuser is overcome by the Lamb's blood and by believers' testimony, even at the cost of their lives, which shows that victory here comes through faithful witness and not through force.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "testimony even when it costs them their lives",
-      "the lambs blood and their"
+      "by the lambs blood and"
      ]
     },
-    "maxSeqSimToOriginal": 0.73,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "War breaks out in heaven as Michael and his angels fight the dragon and his angels, who lose their place there.",
+    "text": "War breaks out in heaven when Michael and his angels fight the dragon, who loses his place and is hurled to earth along with his angels.",
     "risk": "elevated",
     "matches": {
-     "NIV": [
-      "the dragon and his angels"
-     ],
      "OriginalGuide": [
-      "breaks out in heaven as michael and his angels fight the dragon",
-      "war breaks out in heaven as michael and his angels fight the",
-      "out in heaven as michael and his angels fight the dragon and",
-      "the dragon and his angels"
+      "michael and his angels fight the dragon who",
+      "war breaks out in heaven"
      ]
     },
-    "maxSeqSimToOriginal": 0.76,
+    "maxSeqSimToOriginal": 0.64,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Believers conquered the accuser through the Lamb's blood and their testimony, not clinging to life even to death.",
+    "text": "The accuser who charged believers before God day and night is defeated through the Lamb's blood and their testimony, and they did not cling to their lives even when facing death.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "the lambs blood and their testimony not"
+      "the lambs blood and their testimony"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Spiritual Conflict"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -888,21 +731,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "A beast with seven heads and ten horns rises from the sea, receives the dragon's authority, recovers from a fatal wound, and draws the world's worship while blaspheming God.",
+    "text": "A seven-headed beast rises from the sea, receiving power from the dragon, recovering from a deadly head wound, and gaining worldwide awe while blaspheming God and warring against the saints for forty-two months.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "with seven heads and ten horns"
-     ],
      "EverydayScripture": [
-      "beast with seven heads and ten horns",
-      "rises from the sea"
-     ],
-     "OriginalGuide": [
-      "from the sea receives the dragons authority"
+      "beast rises from the sea"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
@@ -921,15 +757,15 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "People worshiped the dragon and the beast, asking who could compare with the beast or fight against it.",
-    "risk": "elevated",
+    "text": "People worship the dragon who gave the beast his authority, and then the beast, asking who could match him or fight him, and the second beast drives the earth to do the same.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "the dragon and the beast asking who could",
-      "the beast or fight against it"
+      "the beast asking who could",
+      "people worship the dragon"
      ]
     },
-    "maxSeqSimToOriginal": 0.86,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -963,15 +799,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "One like a son of man reaps the earth's harvest with a sickle, and an angel gathers grapes into the winepress of God's wrath.",
+    "text": "John sees a figure like the Son of man on a white cloud with a sickle, and angels reap the earth's harvest and gather the ripe grapes into the winepress of God's wrath.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "one like a son of man",
       "winepress of gods wrath"
+     ],
+     "EverydayScripture": [
+      "on a white cloud with a"
      ]
     },
-    "maxSeqSimToOriginal": 0.17,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    },
    {
@@ -993,76 +831,72 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "Those who die in the Lord are called blessed, and their labor is not lost, which gives hope to believers facing death or exhaustion.",
-    "risk": "elevated",
+    "text": "A heavenly voice calls those who die in the Lord blessed because they now rest from their labors and their works follow them, which gives comfort to believers who suffer or grieve.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "who die in the lord"
      ],
      "EverydayScripture": [
-      "those who die in the lord are"
+      "those who die in the lord"
      ],
      "OriginalGuide": [
-      "those who die in the lord are called blessed"
+      "those who die in the lord"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "An angel loudly urges everyone to fear God and give him glory, worshiping the one who made heaven, earth, sea, and springs.",
+    "text": "An angel flying in mid-heaven carries the everlasting gospel to every nation and tells people to fear God and honor the Creator of heaven, earth, sea and springs, because his judgment hour has come.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "fear god and give him glory"
-     ],
-     "EverydayScripture": [
-      "fear god and give him glory"
+     "OriginalGuide": [
+      "people to fear god and"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "A voice from heaven calls those who die in the Lord blessed, for they rest from their labors and their deeds go with them.",
+    "text": "A voice from heaven tells John to write that those who die in the Lord are blessed, resting from their labors, with their deeds following them.",
     "risk": "elevated",
     "matches": {
      "NIV": [
       "who die in the lord"
      ],
      "EverydayScripture": [
-      "those who die in the lord"
+      "that those who die in the lord are blessed"
      ],
      "OriginalGuide": [
-      "blessed for they rest from their",
-      "those who die in the lord"
+      "those who die in the lord are"
      ]
     },
-    "maxSeqSimToOriginal": 0.73,
+    "maxSeqSimToOriginal": 0.57,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The one seated on the cloud swings his sickle over the earth, and the earth is harvested.",
-    "risk": "elevated",
+    "text": "The earth is reaped like a ripe harvest, and its grapes are thrown into the great winepress of God's wrath, trodden outside the city until blood flows deep.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "his sickle over the earth and the earth",
-      "seated on the cloud"
+      "into the great winepress of gods wrath"
+     ],
+     "EverydayScripture": [
+      "grapes are thrown into the"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Final Harvest"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -1074,19 +908,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Those who conquered the beast stand beside a sea of glass mixed with fire, singing the song of Moses and the Lamb that praises God's just and true ways.",
-    "risk": "needs_review",
+    "text": "Those who won victory over the beast stand beside a glassy sea holding harps and sing the songs of Moses and of the Lamb, praising God's great works and righteous ways.",
+    "risk": "elevated",
     "matches": {
-     "NIV": [
-      "a sea of glass mixed with fire"
-     ],
      "OriginalGuide": [
-      "the song of moses and the lamb",
-      "gods just and true ways",
-      "the beast stand beside a"
+      "over the beast stand beside a glassy sea",
+      "of moses and of the lamb"
      ]
     },
-    "maxSeqSimToOriginal": 0.58,
+    "maxSeqSimToOriginal": 0.68,
     "kjvQuote": []
    },
    {
@@ -1106,39 +936,27 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "The hope that all nations will come and worship God appears right beside scenes of judgment, showing his purpose reaches far beyond punishment.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "all nations will come and worship"
-     ],
-     "OriginalGuide": [
-      "all nations will come and worship"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "The conquerors sing the song of Moses and of the Lamb, praising the Lord's great works and his just and true ways.",
+    "text": "Standing on a sea of glass mixed with fire, those who conquered the beast sing the song of Moses and the Lamb, calling God's works great and his ways just.",
     "risk": "elevated",
     "matches": {
+     "NIV": [
+      "a sea of glass mixed with fire"
+     ],
      "OriginalGuide": [
-      "sing the song of moses and of the lamb"
+      "the beast sing the song of moses and",
+      "sing the song of moses and the lamb"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Everyone should fear and glorify the Lord, for he alone is holy, and every nation will come to worship him.",
-    "risk": "elevated",
+    "text": "The singers ask who would not fear and glorify the Lord, since he alone is holy and his judgments, once revealed, will draw all nations to worship.",
+    "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
       "alone is holy and"
@@ -1147,7 +965,7 @@
       "he alone is holy and"
      ]
     },
-    "maxSeqSimToOriginal": 0.6,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
@@ -1161,63 +979,50 @@
  "16": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The Euphrates dries up, demonic spirits gather kings to Armageddon, Christ warns that he comes like a thief, and the seventh bowl brings a massive earthquake and Babylon's judgment.",
+    "field": "themes.summary",
+    "index": 0,
+    "text": "The angel of the waters and a voice from the altar call God's judgments true and just, since those who shed the blood of saints and prophets have been given blood to drink.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "he comes like a thief and"
+      "those who shed the blood of"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "A voice from the altar affirms that the Lord God Almighty's judgments are true and just.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "affirms that the lord god almightys judgments are true and just"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.76,
-    "kjvQuote": []
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": [
+     "shed the blood of saints and prophets"
+    ]
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Scorched by intense heat, people cursed the name of God who controlled these plagues and refused to repent and honor him.",
-    "risk": "elevated",
+    "text": "Scorched by heat, plunged into darkness and pelted with huge hail, people curse the God who controls these plagues and still refuse to repent or give him glory.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "cursed the name of god who",
-      "refused to repent and"
+     "EverydayScripture": [
+      "still refuse to repent"
      ],
      "OriginalGuide": [
-      "the name of god who",
-      "by intense heat people"
+      "god who controls these plagues"
      ]
     },
-    "maxSeqSimToOriginal": 0.71,
+    "maxSeqSimToOriginal": 0.57,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Christ says he comes like a thief and blesses the one who stays awake and keeps his clothes on, avoiding shame.",
+    "text": "The Lord says he comes like a thief and blesses the person who stays awake and keeps their clothes on, so as not to walk about exposed and ashamed.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "who stays awake and keeps his clothes"
+      "who stays awake and keeps"
      ],
      "OriginalGuide": [
       "says he comes like a thief and blesses"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.65,
     "kjvQuote": []
    }
   ],
@@ -1243,8 +1048,8 @@
      ],
      "OriginalGuide": [
       "drunk with the blood of",
-      "an angel shows john a",
-      "the blood of jesus witnesses"
+      "the blood of jesus witnesses",
+      "an angel shows john a"
      ]
     },
     "maxSeqSimToOriginal": 0.59,
@@ -1528,8 +1333,8 @@
       "was thrown into the lake of burning sulfur"
      ],
      "OriginalGuide": [
-      "the beast and false prophet",
-      "thrown into the lake of"
+      "thrown into the lake of",
+      "the beast and false prophet"
      ]
     },
     "maxSeqSimToOriginal": 0.6,
@@ -1545,8 +1350,8 @@
       "great and small standing before"
      ],
      "OriginalGuide": [
-      "great and small standing before",
       "and the book of life",
+      "great and small standing before",
       "john sees the dead"
      ]
     },
@@ -1780,8 +1585,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the spirit and the bride",
-      "and the bright morning star"
+      "and the bright morning star",
+      "the spirit and the bride"
      ],
      "OriginalGuide": [
       "the spirit and the bride invite",

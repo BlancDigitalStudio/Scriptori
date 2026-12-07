@@ -1,0 +1,79 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "17dc5f31738c"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "71cd0074eff4"
+ },
+ "3": {
+  "status": "ok",
+  "contentHash": "e8f846cd0a66"
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "c81580369f84"
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "71eee7e6a08c"
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "43ca095d5fec"
+ },
+ "7": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Claims 'the text notes no one sought the LORD before the attack'; ch. 7:2-4 only says the spies advised sending 2-3 thousand men and nothing is said about whether they inquired of the LORD. This is an unsupported claim presented as something the text notes."
+   }
+  ],
+  "contentHash": "e0ff7c9c78e0"
+ },
+ "8": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Says Israel could keep 'the plunder Achan had stolen at Jericho'. Achan took devoted (accursed) items from Jericho that were forbidden; at Ai (8:2, 27) the LORD permitted the spoil and cattle of Ai. These are different things, so the 'irony' misstates the sequence."
+   }
+  ],
+  "contentHash": "4b1da0c50d05"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "abac6faebe0d"
+ },
+ "10": {
+  "status": "ok",
+  "contentHash": "4a5088d48c7c"
+ },
+ "11": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "States the purpose of burning the chariots as keeping Israel from trusting in that power; 11:6, 9 only record the LORD's command to hough the horses and burn the chariots and Joshua's obedience. No reason is given, so the stated motive is unsupported."
+   }
+  ],
+  "contentHash": "7171cd4a5b3d"
+ },
+ "12": {
+  "status": "ok",
+  "contentHash": "4172044a1a51"
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "96af4c5d0347"
+ },
+ "14": {
+  "status": "ok",
+  "contentHash": "2c07cb8ea0af"
+ }
+}

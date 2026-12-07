@@ -1,52 +1,10 @@
 {
- "3": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "16-27"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Ezekiel eats the scroll, which tastes sweet as honey, and is told that Israel, unlike foreign nations, will refuse to listen, so God makes his forehead hard as flint.",
-    "The Spirit carries Ezekiel to the exiles at Tel-abib, where he sits among them stunned for seven days after hearing the rushing sound of God's glory."
-   ],
-   "keyTakeaways": [
-    "The scroll Ezekiel ate was full of mourning, yet it tasted sweet; taking in God's word can be good for us even when its content is heavy.",
-    "God says foreigners who did not share Israel's language would have listened, a sobering reminder that familiarity with God's word can make people harder to reach, not easier.",
-    "Before speaking, Ezekiel sat silently with the exiles for a week; sharing people's situation and grief can be part of faithful ministry.",
-    "The watchman image shows that people who know of danger carry real responsibility to warn others, though each person still answers for their own response.",
-    "Ezekiel's enforced silence meant that whenever he did speak, it would be clearly God's word, showing that restraint can give weight to what is finally said."
-   ],
-   "themes": [
-    {
-     "title": "Responsibility",
-     "summary": "God makes Ezekiel a watchman for Israel who must pass on God's warnings, or answer for the blood of those left unwarned."
-    },
-    {
-     "title": "God's Word",
-     "summary": "Ezekiel eats the scroll God gives him, and it fills his stomach and tastes as sweet as honey in his mouth."
-    },
-    {
-     "title": "Hard Hearts",
-     "summary": "God says the house of Israel will not listen to Ezekiel because they refuse to listen to God himself, being stubborn and hard-hearted."
-    }
-   ]
-  }
- },
  "10": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 2,
     "refs": "4, 18-19"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "2, 6-7",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -66,44 +24,12 @@
      "summary": "The glory of the LORD lifts off the temple threshold and, as the cherubim rise, stops at the east gate, leaving the house behind."
     },
     {
+     "title": "Judgment",
+     "summary": "A cherub reaches into the fire among the cherubim and hands burning coals to the linen-clothed man, who carries them out to be scattered over Jerusalem."
+    },
+    {
      "title": "God's Majesty",
      "summary": null
-    }
-   ]
-  }
- },
- "11": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-13"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God answers those in Jerusalem who scorned the exiles: he has been a small sanctuary for the scattered and will gather them, return the land, and give them a new heart and spirit.",
-    "The glory of the LORD rises from the city and stops on the mountain to the east, and Ezekiel is carried back to the exiles in Babylonia to tell them everything."
-   ],
-   "keyTakeaways": [
-    "The leaders saw themselves as the choice meat safe in the pot, but God exposed their false confidence; feeling secure is not the same as being right with God.",
-    "Ezekiel wept when Pelatiah died even though he had just announced judgment, showing that warning people and caring for them can go together.",
-    "Those in Jerusalem looked down on the exiles as far from God, yet God promised to be a sanctuary to them; distance from a holy place does not mean distance from God.",
-    "God promised to replace a heart of stone with a heart of flesh, showing that real change comes as a gift from God working inside people, not only from outward reform.",
-    "God knows the thoughts that rise in people's minds, so no private scheme or rationalization is hidden from him."
-   ],
-   "themes": [
-    {
-     "title": "False Confidence",
-     "summary": null
-    },
-    {
-     "title": "Inner Renewal",
-     "summary": "God promises that the gathered exiles will have the stony heart removed and a soft heart and new spirit given, so they can follow his laws."
-    },
-    {
-     "title": "God's Presence",
-     "summary": "Though God scattered the exiles among other countries, he says he will be a little sanctuary for them there."
     }
    ]
   }
@@ -142,290 +68,8 @@
    ]
   }
  },
- "20": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "9, 14, 17, 22"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "When Israel's elders come to consult God, he refuses to be consulted and instead has Ezekiel recount their nation's long history of rebellion from Egypt through the wilderness.",
-    "God says their ancestors kept up idol worship in the promised land, the present generation does the same, and their plan to become like the nations serving wood and stone will fail.",
-    "God promises to gather his scattered people, judge them face to face, purge rebels, and accept their worship on his holy mountain; then Ezekiel prophesies a consuming fire against the southern forest."
-   ],
-   "keyTakeaways": [
-    "God gave his laws as a path to life and the Sabbath as a sign of belonging to him; his commands were meant to bless and to mark a relationship.",
-    "Each generation was urged not to copy the idols of their parents, yet repeated the same pattern; breaking family patterns requires deliberate turning to God.",
-    "Wanting to blend in by worshiping like everyone else is rejected; God refuses to let his people simply become like the nations around them.",
-    "Restoration leads to a clear-eyed look at past wrongs, not pride; God's undeserved kindness helps people see their own failures honestly."
-   ],
-   "themes": [
-    {
-     "title": "Divine Patience",
-     "summary": "Each time wrath was deserved, God held it back so that his name would not be disgraced among the nations who had watched him rescue Israel."
-    },
-    {
-     "title": "Rebellion",
-     "summary": "In the wilderness Israel rebelled, rejected God's laws that give life, and badly profaned his Sabbaths."
-    },
-    {
-     "title": "Restoration",
-     "summary": "On his holy mountain in Israel, God says the whole house of Israel will serve him and he will accept their offerings."
-    }
-   ]
-  }
- },
- "23": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "35, 30",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "In a story of two sisters, Samaria and Jerusalem, both belong to God yet chase foreign lovers; Samaria's passion for Assyria ends with Assyria turning on her and killing her.",
-    "Oholibah sees her sister's fate yet becomes even more unfaithful, pursuing Assyria, Babylon and Egypt, so God says he will turn those same nations against her and make her drink her sister's cup.",
-    "God summarizes both sisters' crimes, idolatry, child sacrifice and defiling his sanctuary and Sabbaths on the same day, and announces judgment so that such unfaithfulness will end."
-   ],
-   "keyTakeaways": [
-    "Jerusalem watched Samaria fall for the same sins and still went further; seeing someone else's consequences does not automatically make us wiser.",
-    "The sisters were drawn by appearances, impressive uniforms, horses and painted images, a picture of how glamour and power can pull hearts away from God.",
-    "The nations they courted became the instruments of their downfall, showing that what we trust in place of God can turn against us.",
-    "Coming to worship on the same day as committing great evil was itself an offense; God is not honored by religious activity that ignores how we live."
-   ],
-   "themes": [
-    {
-     "title": "Unfaithfulness",
-     "summary": "Oholibah saw what happened to her sister yet became more corrupt than Oholah in her unfaithful pursuit of lovers."
-    },
-    {
-     "title": "Misplaced Trust",
-     "summary": null
-    }
-   ]
-  }
- },
- "29": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Egypt is judged for being a broken reed that failed Israel when leaned upon; it will lie desolate for forty years and then be restored only as a lowly kingdom.",
-    "In a later oracle, the LORD gives Egypt to Nebuchadrezzar as wages for his long, unrewarded siege of Tyre, and promises renewed strength for Israel and an opened mouth for Ezekiel."
-   ],
-   "keyTakeaways": [
-    "Pharaoh's claim that he made the river himself captures a common human illusion, that we are the source of what we have rather than receivers of it.",
-    "Egypt is likened to a reed that splinters when leaned on, a vivid warning against putting ultimate trust in powerful allies instead of in God.",
-    "Even judgment on Egypt includes a measure of mercy, as the LORD promises to gather the scattered Egyptians again after forty years.",
-    "The LORD can use even a pagan king's ambitions to accomplish his purposes, while still holding that king and his nation accountable in their own turn."
-   ],
-   "themes": [
-    {
-     "title": "Arrogance",
-     "summary": "Pharaoh, pictured as a great monster lying in his rivers, claims the Nile belongs to him because he made it for himself."
-    },
-    {
-     "title": "False Security",
-     "summary": "Egypt was a reed staff for Israel; when they gripped it, it snapped and tore their shoulder."
-    },
-    {
-     "title": "God's Sovereignty",
-     "summary": "The LORD hands the land of Egypt to Nebuchadrezzar as payment for his army's work, saying they had worked for him."
-    }
-   ]
-  }
- },
- "34": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "16, 11-15",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The LORD condemns Israel's leaders, pictured as shepherds who fed themselves on the flock, neglected the sick and lost, ruled harshly, and let the sheep scatter to wild animals.",
-    "The LORD himself promises to search for his scattered sheep, bring them home to good pasture, care for the injured and weak, and judge between the bullying and the vulnerable in the flock.",
-    "He promises one shepherd, his servant David, over them and a covenant of peace bringing safety, rain, harvest and freedom, so they will know he is their God and they are his people."
-   ],
-   "keyTakeaways": [
-    "Leadership in God's eyes is measured by care for the weak, sick and lost, not by what a leader can take from the people under them.",
-    "When people are scattered and no one comes looking, God himself takes up the search; the chapter shows a God who personally pursues the lost.",
-    "Abuse within a community matters to God too; he judges strong members who push others aside and spoil what is meant for everyone.",
-    "God's care is tender toward the broken but firm toward oppressors, binding up the injured while bringing justice to the fat and strong.",
-    "The goal of the promised restoration is relationship: God dwelling with a people who know they belong to him and he to them."
-   ],
-   "themes": [
-    {
-     "title": "Leadership",
-     "summary": "Israel's shepherds ate the fat and wore the wool but failed to strengthen the weak, heal the sick or search for the lost."
-    },
-    {
-     "title": "Peace",
-     "summary": "God promises a covenant of peace that clears out dangerous animals and brings timely rain, so the flock can sleep safely in the wild and in the woods."
-    }
-   ]
-  }
- },
- "35": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 6",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "10, 11",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Ezekiel prophesies against Mount Seir, the land of Edom, announcing that the LORD will make its cities a lasting wasteland.",
-    "Edom is judged for its long-standing hatred toward Israel and for shedding Israelite blood at the very moment of their disaster.",
-    "Edom planned to seize Israel and Judah's land and mocked its desolation, but the LORD heard every boast and will make Edom desolate in return."
-   ],
-   "keyTakeaways": [
-    "Hatred nursed over generations can turn into violence when an opportunity appears, and God treats that as a grave evil rather than an understandable grudge.",
-    "Edom forgot that the LORD was present in the land it hoped to grab; ignoring God does not remove him from the situation.",
-    "Mocking words spoken against others are heard by God as words against him, a sobering reminder that our speech is never unnoticed."
-   ],
-   "themes": [
-    {
-     "title": "Retribution",
-     "summary": "Because Edom rejoiced when Israel's inheritance became desolate, the LORD says Mount Seir and all Edom will be made desolate too."
-    }
-   ]
-  }
- },
- "36": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "26, 27",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Speaking to the mountains of Israel, mocked and seized by surrounding nations, the LORD promises they will again bear fruit, be farmed and be filled with people.",
-    "Israel had defiled the land and dishonored God's name among the nations, so he will restore them not because they deserve it but to show the holiness of his name.",
-    "The LORD promises to cleanse his people, give them a new heart and his own Spirit, and rebuild the ruined land until it looks like the garden of Eden."
-   ],
-   "keyTakeaways": [
-    "How God's people live affects how others see God; Israel's behavior in exile caused his name to be dishonored among the nations.",
-    "Restoration here is pure grace, rooted in God's concern for his own name rather than in Israel earning it, which leaves no room for pride.",
-    "Lasting change comes from within: God promises to replace a hard, unresponsive heart with a living one and to put his Spirit inside his people.",
-    "Grace does not make sin seem small; receiving God's goodness actually leads Israel to see their past ways more honestly and feel real shame over them.",
-    "God invites his people to ask him for what he has already promised, showing that his plans and their prayers work together."
-   ],
-   "themes": [
-    {
-     "title": "God's Holy Name",
-     "summary": "The LORD tells Israel he will act not for their sake but for his holy name, which they had dishonored among the nations."
-    },
-    {
-     "title": "Rebuilding",
-     "summary": "Cities that lay in ruins and fields that stood empty are to be inhabited and farmed again, until observers compare the land to Eden and the nations see God's work."
-    }
-   ]
-  }
- },
- "41": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "22"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The guide measures the main hall of the temple and then the innermost room, twenty cubits square, which he identifies as the most holy place.",
-    "The temple is surrounded by three stories of side rooms, a separate building to the west, and open space, all measured with precise thickness and length.",
-    "Inside, the walls and doors are paneled with wood and carved with cherubim and palm trees, and a wooden altar stands as the table before the LORD."
-   ],
-   "keyTakeaways": [
-    "Ezekiel's guide enters the most holy place and simply names it, a quiet reminder that some spaces are set apart because God himself is present there.",
-    "The ever-widening side chambers show a building designed with care and purpose, suggesting that God's dwelling is planned down to the details.",
-    "Carvings of cherubim and palm trees run through the walls and doors, giving the house an atmosphere of life and heavenly attendants, as though worship space was meant to be beautiful and not merely functional."
-   ],
-   "themes": [
-    {
-     "title": "Holiness",
-     "summary": "The guide steps inside, measures the inner room as a twenty-cubit square and names it the most holy place."
-    },
-    {
-     "title": "Beauty",
-     "summary": "The walls were carved with cherubim and palm trees alternating, each cherub having a human face and a young lion's face."
-    },
-    {
-     "title": "Presence",
-     "summary": "A wooden structure three cubits high is identified as the table that stands before the LORD, tying the temple's furnishings to his nearness."
-    }
-   ]
-  }
- },
- "42": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "15-20"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "13, 14",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Ezekiel's guide leads him into the outer court and shows him three-story blocks of chambers on the north and south sides, describing their walkways, doors and dimensions.",
-    "The guide explains that these are holy rooms where priests eat the most holy portions of the offerings and change out of the garments they wear while serving."
-   ],
-   "keyTakeaways": [
-    "Even dining rooms and changing rooms are planned in this vision, a reminder that serving a holy God touches ordinary routines, not only the dramatic moments of worship.",
-    "The priests leave their service clothes inside before meeting the people, picturing a clear line between what is set apart for God and everyday life.",
-    "The careful, repeated measuring shows a God of order whose dwelling is not improvised, offering exiles a concrete picture of a restored and well-ordered worship."
-   ],
-   "themes": [
-    {
-     "title": "Separation",
-     "summary": "The square wall measured five hundred reeds on every side exists to divide the sanctuary from ordinary, unholy ground."
-    },
-    {
-     "title": "Priestly Service",
-     "summary": null
-    }
-   ]
-  }
- },
  "43": {
   "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "10-11"
-   },
    {
     "field": "themes",
     "index": 0,
@@ -442,6 +86,7 @@
    "keyTakeaways": [
     "The glory that Ezekiel earlier saw leaving Jerusalem now comes back, showing that judgment was not God's final word to his people.",
     "God's desire is to dwell among his people permanently, but his presence and their persistent idolatry cannot share the same space.",
+    "Being shown the temple's plan was meant to start with shame over past sin; learning God's design begins with honest embarrassment about how far the people had drifted from it.",
     "Kings had built their own walls right against God's, treating his holiness as a neighbor to be crowded; reverence requires giving God his rightful distance and place.",
     "The altar must be cleansed before it can be used, a picture that approaching God depends on cleansing he himself provides and then accepts."
    ],
@@ -463,27 +108,11 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-3"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "4-14"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "15, 16",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "23, 24",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "After the glory fills the house again, God rebukes Israel for letting uncommitted foreigners handle sanctuary duties, and he demotes the Levites who served idols to gate and sacrifice work.",
     "The faithful priests descended from Zadok will serve at the altar, with rules for dress, marriage, mourning and teaching, and with the Lord himself as their inheritance."
    ],
    "keyTakeaways": [
@@ -495,6 +124,14 @@
    ],
    "themes": [
     {
+     "title": "Faithfulness",
+     "summary": "Zadok's priestly descendants, who guarded the sanctuary while Israel drifted, are rewarded with the privilege of approaching God, standing before him and coming near his table."
+    },
+    {
+     "title": "Teaching",
+     "summary": "Priests must instruct the people in telling holy from ordinary and clean from unclean, judge disputes by God's standards, and see that his festivals and Sabbaths are kept."
+    },
+    {
      "title": "God as Inheritance",
      "summary": "The priests get no property in Israel, because the Lord himself is their inheritance and possession."
     }
@@ -504,24 +141,14 @@
  "45": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-8"
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
     "refs": "7-8"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "20, 18-19",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "In the new land division a holy strip is set aside for the sanctuary and priests, with areas for the Levites, the city, and the prince on both sides, so rulers stop taking from the people.",
     "The Lord orders Israel's rulers to stop violence and seizure, to do justice, and to use honest scales and standard measures in all dealings.",
     "The people bring set offerings to the prince, who supplies sacrifices for the feasts, purifies the sanctuary each new year, and leads Passover and the autumn feast."
    ],
@@ -539,109 +166,10 @@
     {
      "title": "Honesty",
      "summary": "The Lord requires accurate scales and a standard ephah and bath so that no one is cheated."
-    }
-   ]
-  }
- },
- "46": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "13, 14-15",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The inner east gate opens on Sabbaths and new moons so the prince can worship at its threshold while the people bow at its entrance, with offerings set for each occasion.",
-    "At festivals worshipers leave by the gate opposite the one they entered, the prince moves with the people, and a lamb is offered every morning without fail.",
-    "Rules protect family land from being taken by the prince, and Ezekiel is shown the kitchens where priests and temple workers cook the sacrifices."
-   ],
-   "keyTakeaways": [
-    "The prince worships alongside the people rather than above them, a picture of leadership that stays humble before God.",
-    "A daily morning offering shows that relationship with God is meant to be steady and regular, not only kept for special occasions.",
-    "Offerings for the lambs are given as the worshiper is able, suggesting God weighs gifts in light of what a person actually has.",
-    "God protects ordinary families from losing their land to the powerful, showing that his concern for justice reaches property and inheritance."
-   ],
-   "themes": [
-    {
-     "title": "Protection",
-     "summary": "The prince may not seize the people's inheritance or drive them off their land, so that families are not scattered."
     },
     {
-     "title": "Community",
-     "summary": null
-    }
-   ]
-  }
- },
- "47": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "refs": "22-23"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Water flows out from under the temple threshold and grows from ankle-deep to knee-deep to waist-deep until it becomes a river too deep to cross.",
-    "The river flows to the Dead Sea and heals it, bringing abundant fish, while trees along its banks bear fresh fruit every month and leaves that heal.",
-    "The Lord sets the borders of the land for the twelve tribes and commands that foreigners living among them receive an inheritance as if native-born."
-   ],
-   "keyTakeaways": [
-    "Life in this vision flows from God's house outward, and wherever the river goes things come alive, suggesting that renewal begins with God, not human effort.",
-    "The water deepens the farther it goes, a picture of God's blessing increasing beyond what a person can wade through or control.",
-    "Even the lifeless salt sea becomes full of fish, showing that no place is too dead for God to restore.",
-    "Some marshes are left salty, a detail reminding readers that the vision is not simplistic; healing comes where the river actually reaches."
-   ],
-   "themes": [
-    {
-     "title": "Renewal",
-     "summary": "Wherever the river flows, living creatures thrive and the salty sea waters are made healthy."
-    },
-    {
-     "title": "Healing",
-     "summary": "Trees beside the river produce new fruit monthly, with fruit for food and leaves for healing, because their water comes from the sanctuary."
-    },
-    {
-     "title": "Inclusion",
-     "summary": "Strangers living in Israel who raise families there are to receive land among the tribes, just like native Israelites."
-    }
-   ]
-  }
- },
- "48": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "29, 1-7, 23-28",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The land is divided into east-to-west strips for the tribes, with seven tribes in the north from Dan to Judah and five in the south from Benjamin to Gad.",
-    "At the center lies a holy portion with the sanctuary and land for priests and Levites, alongside land for the city and for the prince.",
-    "The city has twelve gates named after the tribes, three on each side, and its new name is 'The LORD is there.'"
-   ],
-   "keyTakeaways": [
-    "Every tribe receives a place, showing God's intention that none of his people are forgotten when he restores them.",
-    "The sanctuary sits in the middle of the land, a picture of a life and community arranged around God's presence.",
-    "Land devoted to the Lord may not be sold or traded, because what is holy is not merely a commodity.",
-    "Workers for the city come from all the tribes, suggesting that God's city belongs to and is served by the whole people together.",
-    "The book that opened with exile ends with a city named for God's presence, showing that his final aim is to dwell with his people."
-   ],
-   "themes": [
-    {
-     "title": "God's Presence",
-     "summary": "The city's name from that day on is 'The LORD is there,' marking its identity by God's dwelling."
-    },
-    {
-     "title": "Holiness",
-     "summary": "The Levites' portion cannot be sold, traded or transferred, because the land's firstfruits are holy to the Lord."
+     "title": "Atonement",
+     "summary": "In the first and seventh months, blood from a sin offering is put on the temple's doorposts, altar corners and gate posts to reconcile the house, including for those who erred unknowingly."
     }
    ]
   }

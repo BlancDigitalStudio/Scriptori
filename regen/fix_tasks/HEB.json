@@ -1,44 +1,6 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 1",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The letter opens by contrasting the many partial ways God spoke through the prophets with his final, full message delivered through his Son.",
-    "The Son is described as heir of everything, the one through whom the universe was made, the exact likeness of God's being, who cleansed sins and then took his seat at God's right hand.",
-    "A chain of Old Testament quotations shows the Son ranks far above angels: angels worship and serve, while the Son reigns on an everlasting throne as unchanging Creator."
-   ],
-   "keyTakeaways": [
-    "Jesus is not one voice among many religious teachers; Hebrews presents him as God's clearest and final word, so knowing him is the surest way to know what God is like.",
-    "The same Son who holds the universe together also dealt personally with human sin, which means the one with ultimate power is also the one who makes us clean.",
-    "Everything around us, even the sky and earth, wears out like old clothing, but Christ stays the same, offering a stable anchor when life feels temporary and shifting.",
-    "Angels are pictured as servants sent to help those who will inherit salvation, a reminder that heaven's attention is turned toward the good of God's people."
-   ],
-   "themes": [
-    {
-     "title": "Christ's Supremacy",
-     "summary": "The Son mirrors the brightness of God's glory, sustains all things by his word, and sits enthroned after removing sins."
-    },
-    {
-     "title": "Unchanging Lord",
-     "summary": "Though the earth and heavens will grow old and be folded away like a garment, the Lord remains and his years never run out."
-    }
-   ]
-  }
- },
  "2": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "5-9"
-   },
    {
     "field": "keyTakeaways",
     "index": 0,
@@ -48,6 +10,7 @@
   "keep": {
    "mainIdeas": [
     "Readers are warned not to drift away from the message of salvation, since it was first spoken by the Lord, passed on by eyewitnesses, and confirmed by God through miracles and gifts of the Spirit.",
+    "Quoting a psalm about humanity's place in creation, the writer admits everything is not yet under human rule, yet points to Jesus, honored after suffering death for everyone.",
     "Jesus fully shared human flesh and suffering so he could break the devil's hold through death, free people from fear of dying, and serve as a merciful high priest who helps the tempted."
    ],
    "keyTakeaways": [
@@ -72,46 +35,8 @@
    ]
   }
  },
- "3": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "6, 2, 5",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Readers are urged to fix their minds on Jesus, who was faithful like Moses, but as a Son over God's household rather than a servant within it, and so deserves greater honor.",
-    "Quoting Psalm 95, the writer recalls how Israel hardened their hearts in the wilderness for forty years and were barred from entering God's rest.",
-    "Believers are told to watch for unbelieving hearts and to encourage each other daily, because the wilderness generation failed to enter precisely because they would not trust God."
-   ],
-   "keyTakeaways": [
-    "Moses was honored as faithful, yet Jesus is shown as the builder and Son of the house, inviting us to give him a place no other leader or hero can hold.",
-    "Sin is described as deceitful, slowly hardening a heart in ways we may not notice, which is why honest self-examination matters for followers of Jesus.",
-    "Daily encouragement from other believers is presented as a real safeguard for faith, showing that perseverance is meant to be a shared effort, not a solo project.",
-    "The Israelites saw God's works for forty years and still did not trust him, a sobering reminder that experiences alone do not produce lasting faith."
-   ],
-   "themes": [
-    {
-     "title": "Hardened Hearts",
-     "summary": "The Holy Spirit's warning is that when people hear God's voice today, they must not harden their hearts as Israel did in the wilderness."
-    },
-    {
-     "title": "Mutual Encouragement",
-     "summary": "While it is still called today, believers should urge each other on every day so sin's deception does not harden anyone."
-    }
-   ]
-  }
- },
  "4": {
   "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "9-10"
-   },
    {
     "field": "themes",
     "index": 1,
@@ -133,6 +58,7 @@
    ],
    "keyTakeaways": [
     "Hearing truth is not the same as receiving it; a message brings benefit only when it is joined with genuine trust in the God who speaks it.",
+    "The rest on offer is likened to God ceasing from his own work, so entering it means trusting what God has done instead of straining to earn standing with him.",
     "Scripture is described as living and active, able to sort out our real motives, so reading it can be uncomfortable as well as healing.",
     "Nothing about us is hidden from God, yet the same chapter invites us to approach him boldly, holding together honesty about ourselves with confidence in his grace.",
     "Jesus felt the pull of temptation as we do without giving in, so he sympathizes with our weakness instead of looking down on it."
@@ -147,11 +73,6 @@
  },
  "5": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-4"
-   },
    {
     "field": "mainIdeas",
     "index": 1,
@@ -172,6 +93,7 @@
   ],
   "keep": {
    "mainIdeas": [
+    "The writer explains how a human high priest works: chosen from among people, he offers gifts and sacrifices, deals gently with the ignorant because of his own weakness, and must be called by God.",
     "The writer pauses to rebuke the readers for being slow to learn, still needing basic teaching like infants on milk when they should be mature enough for solid food."
    ],
    "keyTakeaways": [
@@ -188,61 +110,12 @@
    ]
   }
  },
- "6": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "19, 18, 20",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The writer urges readers to move beyond foundational teachings like repentance, faith, washings, laying on of hands, resurrection, and judgment toward maturity.",
-    "A severe warning describes people who have experienced God's gifts and then fall away, comparing them to land that soaks up rain yet produces only thorns.",
-    "The writer expresses confidence in the readers' love and service, then grounds their hope in God's promise to Abraham, sealed with an oath, and in Jesus who has entered God's presence ahead of them."
-   ],
-   "keyTakeaways": [
-    "Basic truths matter, but faith is meant to grow beyond the starting line; staying at the beginning forever is not the goal of the Christian life.",
-    "The warning about falling away is meant to be taken seriously, and Christians have long discussed how to understand it, but its plain aim is to keep readers from treating Christ lightly.",
-    "God notices acts of love done for his people and does not forget them, an encouragement for anyone whose quiet service seems to go unseen.",
-    "Inheriting God's promises takes both faith and patience, as Abraham's long wait shows, so delay is not proof that God has failed.",
-    "Hope in Christ is pictured as an anchor that holds firm, rooted not in our feelings but in God's own promise and oath, which cannot lie."
-   ],
-   "themes": [
-    {
-     "title": "Perseverance",
-     "summary": "Readers should show the same eagerness right to the end, imitating those who receive the promises through faith and patience."
-    },
-    {
-     "title": "God's Promise",
-     "summary": "Having no one greater to swear by, God swore by himself when he promised Abraham blessing and many descendants."
-    }
-   ]
-  }
- },
  "7": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-10"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "11-22"
-   },
    {
     "field": "keyTakeaways",
     "index": 1,
     "refs": "25"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "26-27"
    },
    {
     "field": "themes",
@@ -259,11 +132,14 @@
   ],
   "keep": {
    "mainIdeas": [
+    "The writer introduces Melchizedek, king of Salem and priest of the most high God, who blessed Abraham and received a tenth from him, showing that his priesthood outranks that of Levi's descendants.",
+    "Since the Levitical priesthood could not bring completeness, a different priest from Judah arose, appointed with an oath and by the power of an endless life, which changes the law and brings a better hope.",
     "Unlike many priests who died and had to offer sacrifices daily, Jesus lives forever to intercede, and he offered himself once as a holy, sinless high priest."
    ],
    "keyTakeaways": [
     "The law could reveal sin and point the way, but it could not make people complete before God; Hebrews presents Jesus as the better hope that brings us near.",
     "Human leaders, even religious ones, are limited by weakness and death, but Christ's priesthood does not pass to anyone else and never ends.",
+    "The fitting high priest is described as holy and set apart from sinners, with no need to offer for himself first, so his single self-offering is enough where daily repeated sacrifices were not.",
     "Old Testament figures like Melchizedek can serve as pictures that help us understand Christ, reading earlier Scripture in light of what God later revealed."
    ],
    "themes": [
@@ -280,11 +156,6 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "3-5"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "11"
    }
   ],
   "keep": {
@@ -295,6 +166,7 @@
    "keyTakeaways": [
     "Religious buildings and rituals can point to God, but Hebrews treats them as shadows; the reality they pictured is found in Christ himself.",
     "God's plan was never only outward rules; he promised to write his ways on people's inner lives, changing what they love and not just how they act.",
+    "Under the new covenant, knowing God is no longer reserved for teachers and experts; the promise is that people at every level, from least to greatest, will know him personally.",
     "When God forgives under this covenant, he chooses not to keep remembering the sins, which offers real relief to people haunted by their past."
    ],
    "themes": [
@@ -319,12 +191,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "23-28"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "14, 9",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -345,120 +211,12 @@
      "summary": "Christ entered the holy place once with his own blood, not that of goats and calves, obtaining a redemption that lasts forever."
     },
     {
+     "title": "Cleansed Conscience",
+     "summary": "Gifts and sacrifices could never perfect the worshipper's conscience, but the blood of Christ, offered through the eternal Spirit without spot, purges dead works so people can serve the living God."
+    },
+    {
      "title": "Christ's Return",
      "summary": "Having been offered once to carry many people's sins, Christ will come again, not to deal with sin, but to save those awaiting him."
-    }
-   ]
-  }
- },
- "10": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "26-39"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "36, 32-35, 39",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Animal sacrifices, repeated yearly, could never remove sin; quoting Psalm 40, the writer shows Christ came to do God's will and made believers holy through his one bodily offering.",
-    "Because Jesus opened a new and living way into God's presence, believers are urged to draw near, hold firmly to their hope, spur one another to love, and keep meeting together."
-   ],
-   "keyTakeaways": [
-    "Christ's single offering is described as complete; believers do not need to keep paying for their sins, because he sat down after finishing the work.",
-    "Faith in Christ invites people to come close to God with confidence, not to stand at a nervous distance hoping they have done enough.",
-    "Gathering with other believers is presented as a way to encourage one another, not a mere habit, which matters all the more as the day of the Lord draws near.",
-    "The warning against willfully trampling on the Son is meant to sober anyone treating grace casually; interpreters differ on its exact scope, but its seriousness is unmistakable.",
-    "Remembering how God sustained us through past hardships can strengthen us to keep going, since endurance is needed to receive what God promised."
-   ],
-   "themes": [
-    {
-     "title": "Finished Work",
-     "summary": "After offering a single sacrifice for sins that lasts forever, Christ sat down at God's right hand."
-    },
-    {
-     "title": "Christian Community",
-     "summary": "Believers should think about how to stir each other toward love and good deeds, not giving up on meeting together."
-    }
-   ]
-  }
- },
- "11": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "13, 9-10, 16",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Faith is defined as confident assurance about what is hoped for and unseen, and it is shown at work from creation through Abel, Enoch, and Noah.",
-    "Abraham, Sarah, Isaac, Jacob, and Joseph trusted God's promises, living as foreigners who longed for a better, heavenly homeland and even died still believing.",
-    "Moses, Israel at the Red Sea and Jericho, Rahab, and many others acted in faith; some won great victories while others suffered torture and death, all awaiting something better."
-   ],
-   "keyTakeaways": [
-    "Faith is not pretending; it is confidence in God about realities we cannot yet see, grounded in who he is and what he has promised.",
-    "Coming to God starts with trusting that he exists and that he responds to people who sincerely seek him, which makes honest searching worthwhile.",
-    "Many in this list died without receiving what was promised, showing that faithfulness is not measured by getting quick results in this life.",
-    "The chapter includes flawed and unlikely people, like Rahab and Samson, reminding us that God's people are not a gallery of perfect heroes.",
-    "Faith sometimes leads to rescue and sometimes to suffering; both outcomes appear side by side here, so hardship does not mean someone lacked faith."
-   ],
-   "themes": [
-    {
-     "title": "Faith",
-     "summary": "Faith is the solid ground of what people hope for and the proof of realities they cannot see."
-    },
-    {
-     "title": "Costly Obedience",
-     "summary": "Moses preferred suffering alongside God's people to enjoying the brief pleasures of sin in Egypt."
-    }
-   ]
-  }
- },
- "12": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "5-17"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "11, 6, 10",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "28, 27",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Surrounded by witnesses of faith, believers are urged to throw off what hinders them and run with endurance, keeping their eyes on Jesus, who endured the cross.",
-    "Believers have come not to the terrifying Mount Sinai but to the heavenly Jerusalem and Jesus, so they must not refuse God's voice but worship him with reverence in an unshakable kingdom."
-   ],
-   "keyTakeaways": [
-    "The Christian life is pictured as a long-distance race, which means patience and steady endurance matter more than short bursts of enthusiasm.",
-    "When we grow weary, considering how Jesus endured hostility for a joy beyond the cross can renew strength to keep going.",
-    "Not every hardship is punishment; Hebrews invites believers to see some struggles as training from a Father who wants them to share his holiness.",
-    "Bitterness is pictured as a root that can spread and poison many, so unresolved resentment is a community concern, not just a private one.",
-    "God's grace does not make him casual; the chapter ends by calling for reverent worship because he is a consuming fire."
-   ],
-   "themes": [
-    {
-     "title": "Endurance",
-     "summary": "With so many witnesses around them, believers should shed every burden and clinging sin and run their race with patience."
     }
    ]
   }
@@ -480,12 +238,6 @@
     "index": 0,
     "refs": "5, 6",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "15, 16",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -503,6 +255,10 @@
     {
      "title": "Christ's Constancy",
      "summary": "Jesus Christ remains the same in the past, today, and for all time to come."
+    },
+    {
+     "title": "Sacrificial Praise",
+     "summary": "Through Jesus, believers keep offering God the fruit of their lips in thanks, and doing good and sharing with others are also sacrifices that please him."
     }
    ]
   }

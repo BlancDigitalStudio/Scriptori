@@ -83,24 +83,9 @@
     },
     "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The community closes by pleading that the LORD bring them back to himself so they can return, and that their days be made new like before.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "bring them back to himself"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Restoration"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",

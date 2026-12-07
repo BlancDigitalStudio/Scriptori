@@ -385,3 +385,15 @@
 
 ## Fix-round notes (Luke, Matthew, minor prophets — round 3)
 - MAT 16 rock/keys neutral; MAT 24 "will be saved" no view; ZEC 12, 14 descriptive; LUK 17 "within you" not used; MIC 6 avoids stock phrasing.
+
+## Romans, 1-2 Corinthians
+- ROM 1:26-27, 1CO 6:9-10 (same-sex behaviour) summarized plainly within lists — check tone.
+- ROM 2:7, 13 not works-salvation. ROM 3:22 "faith of Jesus Christ" kept general. ROM 5 inherited-sin views kept to text.
+- ROM 6 baptism imagery only. ROM 7:14-25 believer vs pre-conversion left open. ROM 8:28-30, 9:11-23 predestination — no view.
+- ROM 11:26 Israel's future, 20-22 warning open. ROM 13 unjust rulers not addressed. ROM 14 not mapped to modern issues. ROM 16 Phebe/Junia no office conclusions.
+- 1CO 2:9 in context = wisdom revealed now. 1CO 3:13-15 kept to text; 16-17 temple = community. 1CO 5:5 debated.
+- 1CO 7 no universal formula; "present distress" debated. 1CO 9:27 "castaway" general. 1CO 10:16-17, 11 Lord's Supper no position.
+- 1CO 11 head coverings/headship/angels unsettled. 1CO 12-14 cessation, tongues, women's silence (14:34-35) unsettled; 13:10 "perfect" open.
+- 1CO 15:29 obscure; no end-time scheme. 1CO 16:2 proportional giving, not reward promise.
+- 2CO 2 offender/letter unidentified. 2CO 4:4 god of this world = Satan. 2CO 5 intermediate state kept to text.
+- 2CO 6:14 kept general. 2CO 8-9 giving voluntary, not financial-gain promise. 2CO 10:3-5 arguments, not power technique. 2CO 12 thorn unidentified.

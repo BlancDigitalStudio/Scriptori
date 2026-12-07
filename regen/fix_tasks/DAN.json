@@ -1,41 +1,4 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "17-21"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "8, 12-13",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Nebuchadnezzar of Babylon besieges Jerusalem, carries off temple vessels, and selects gifted young men from Judah's royal and noble families to be retrained for service in his palace.",
-    "Daniel resolves not to defile himself with the king's rich food and wine, wins the official's goodwill, and proposes a ten-day trial of vegetables and water that leaves him and his friends looking healthier."
-   ],
-   "keyTakeaways": [
-    "The defeat of Jerusalem is described as the Lord handing the king over, a reminder that even national disaster does not slip outside God's rule.",
-    "Daniel's faithfulness began as a quiet decision in his heart before it ever became a public stand, which suggests that convictions are usually settled long before they are tested.",
-    "Daniel's request was respectful and creative rather than defiant, offering the official a fair test; holding firm convictions does not require being harsh toward those in authority.",
-    "The wisdom and favor these young exiles enjoyed are credited to God, not just to their talent, showing that their success in a foreign court rested on his gift."
-   ],
-   "themes": [
-    {
-     "title": "God's Sovereignty",
-     "summary": "Jerusalem's king and some of the temple vessels fall into Nebuchadnezzar's hands because the Lord gives them over to him."
-    },
-    {
-     "title": "Wisdom",
-     "summary": "God grants the four young men learning and skill, and Daniel in particular grasps visions, so the king rates them ten times above all his magicians."
-    }
-   ]
-  }
- },
  "2": {
   "replace": [
    {
@@ -70,39 +33,6 @@
    ]
   }
  },
- "3": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "18, 16-17",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Nebuchadnezzar sets up a huge gold statue and orders all officials and peoples to bow to it when the music plays, on pain of being thrown into a blazing furnace.",
-    "Shadrach, Meshach and Abed-nego are reported for refusing, and they tell the furious king their God can rescue them, but they will not worship his image either way.",
-    "Thrown bound into an overheated furnace, the three walk free and unharmed with a fourth figure, and the king praises their God and promotes them."
-   ],
-   "keyTakeaways": [
-    "The three men trusted God's power without demanding a guaranteed outcome; their loyalty did not depend on being rescued.",
-    "Pressure to conform often comes wrapped in spectacle and crowd behavior, yet faithfulness may mean standing apart when everyone else bows.",
-    "God did not keep his servants out of the furnace but was present with them in it, showing that deliverance can come through trouble rather than around it.",
-    "The king's challenge about which god could rescue them is answered in front of the whole court, as the fire fails to even scorch their hair or clothes."
-   ],
-   "themes": [
-    {
-     "title": "God's Presence",
-     "summary": "The astonished king sees four men walking loose and unhurt in the middle of the fire, the fourth looking like a divine being."
-    },
-    {
-     "title": "Idolatry",
-     "summary": "A herald orders every people and language to fall down and worship Nebuchadnezzar's gold image as soon as the music sounds."
-    }
-   ]
-  }
- },
  "4": {
   "replace": [
    {
@@ -133,39 +63,6 @@
     {
      "title": "Restoration",
      "summary": "When the king lifts his eyes to heaven, his understanding returns and he blesses and honors the one who lives forever."
-    }
-   ]
-  }
- },
- "6": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "22, 23, 27",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Daniel rises to high office under Darius, and jealous officials, unable to find any fault in his work, trick the king into signing a decree banning prayer to anyone but him for thirty days.",
-    "Daniel keeps praying three times a day toward Jerusalem as usual, is reported, and a grieving Darius is forced by his own law to have him thrown to the lions.",
-    "After a sleepless night, Darius finds Daniel unharmed because God shut the lions' mouths, punishes the accusers, and orders his realm to revere Daniel's living God."
-   ],
-   "keyTakeaways": [
-    "Daniel's enemies could find no corruption or carelessness in his public work, showing that a life of faith includes being trustworthy and competent on the job.",
-    "Daniel did not change his habit of prayer to avoid trouble or to make a show; he simply kept doing what he had always done, which reveals how deep a steady routine of prayer can run.",
-    "Darius learned that power can trap the powerful, since his own flattering decree bound him to harm a man he respected.",
-    "Daniel's steady, blameless life ended up as a witness, with a foreign king publicly declaring that the God of Daniel is living, rescues, and rules a kingdom that will not fall."
-   ],
-   "themes": [
-    {
-     "title": "Faithful Prayer",
-     "summary": "Knowing the decree is signed, Daniel goes home and kneels three times a day at his open windows facing Jerusalem, praying and giving thanks as before."
-    },
-    {
-     "title": "Integrity",
-     "summary": "Daniel's rivals search for grounds to accuse him but find no error or fault, because he is faithful in his duties."
     }
    ]
   }

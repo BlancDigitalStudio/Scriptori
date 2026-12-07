@@ -17,3 +17,7 @@ Do not flag style preferences. Be concrete in `problem` (what is wrong and what 
 Record results in groups: `python3 regen/scripts/save_accuracy.py <OSIS> <<'JSON'
 {"1": {"status": "ok"}, "2": {"status": "issues", "issues": [{"field": "mainIdeas", "index": 1, "problem": "..."}]}}
 JSON` (field is mainIdeas, keyTakeaways or themes).
+
+Note: a theme whose summary prints as "None" is intentionally empty (the app schema stores null there).
+Do NOT report missing theme descriptions. Check counts and numbers carefully against the KJV before
+reporting (e.g. add up lists yourself).

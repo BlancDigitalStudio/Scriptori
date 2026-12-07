@@ -1,0 +1,12 @@
+# Resolving accuracy issues (Phase 4 corrective action)
+
+Read regen/INSTRUCTIONS.md first (all writing rules apply). For each book you are given:
+1. `python3 regen/scripts/accfix.py list <OSIS>` shows each open issue, the reviewer's complaint and the current item.
+2. Read the KJV chapter (`python3 regen/scripts/kjv.py <OSIS> <ch>`) and decide: is the complaint correct?
+   - Correct: rewrite the item so it is accurate (fresh wording, same field; keep theme summary null if it is null).
+   - Mistaken (reviewers can miscount or misread): reject with a short note citing the verses.
+3. Save: `python3 regen/scripts/accfix.py save <OSIS> <<'JSON'
+{"7": [{"field": "keyTakeaways", "index": 1, "action": "rewrite", "text": "...", "refs": "2-5", "note": "removed unsupported claim"}],
+ "3": [{"field": "mainIdeas", "index": 0, "action": "reject", "note": "vv5-8: 4 + 9 = 13 sons"}]}
+JSON`
+Do not open study_guide/, other translations, regen/screening/ or regen/history/.

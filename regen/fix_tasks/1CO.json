@@ -1,0 +1,495 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "18-31"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "10, 12-13",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul greets the church in Corinth and thanks God for the grace and gifts they have received, assuring them that the faithful God will keep them steady until Christ returns.",
+    "Having heard from Chloe's household about rival factions lining up behind Paul, Apollos, Cephas or Christ, Paul appeals for unity and reminds them that only Christ was crucified for them."
+   ],
+   "keyTakeaways": [
+    "Paul opens a letter full of correction with genuine thanks, a reminder that seeing God's work in people can come before addressing their problems.",
+    "Our confidence about finishing well rests on God's faithfulness, not our own consistency.",
+    "Turning church leaders into team captains splits what Christ has made one; no leader can take the place of the one who was crucified.",
+    "God often works through what the world dismisses as weak or unimpressive, which removes any ground for spiritual pride and points all credit to him."
+   ],
+   "themes": [
+    {
+     "title": "The Cross",
+     "summary": "The message about the cross sounds like nonsense to those perishing, but to those being saved it is God's power."
+    },
+    {
+     "title": "Boasting in God",
+     "summary": "Since Christ has become wisdom, righteousness, holiness and redemption for believers, anyone who boasts should boast in the Lord."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-5"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "6-9"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "10-16"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 1",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "10, 11-12",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [],
+   "keyTakeaways": [
+    "Effective ministry does not depend on impressive speaking or confidence; Paul served while openly afraid, and God still worked.",
+    "Faith built on clever arguments alone is fragile; Paul wanted people's trust anchored in what God himself had done.",
+    "Spiritual truth is not simply a matter of intelligence; understanding the things of God is a gift the Spirit gives.",
+    "The powerful people who executed Jesus thought they understood what they were doing, but they missed God's plan entirely."
+   ],
+   "themes": [
+    {
+     "title": "God's Power",
+     "summary": "Paul's preaching came with the Spirit's power rather than persuasive human eloquence, so that faith would rest on God."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 1, 3",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "11, 10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul says the Corinthians are still spiritually immature, as shown by their jealousy and quarrels over which leader they follow.",
+    "Paul and Apollos are only servants, one planting and one watering, while God makes things grow; everyone must build carefully on the one foundation, Jesus Christ, because each person's work will be tested.",
+    "The church is God's holy temple where his Spirit lives, so no one should fool themselves with worldly wisdom or brag about human leaders, since all things belong to them and they belong to Christ."
+   ],
+   "keyTakeaways": [
+    "Spiritual maturity is shown less by how much we know and more by whether rivalry and jealousy still run our relationships.",
+    "Ministry is teamwork under God; different people play different roles, but only God brings real growth.",
+    "The quality of what we build with our lives matters, and one day it will be shown for what it really is.",
+    "Damaging a church community is serious because God treats his gathered people as his holy dwelling place.",
+    "Choosing favorite leaders shrinks our view; Paul says every gift God provides, and even life and death, belong to believers in Christ."
+   ],
+   "themes": [
+    {
+     "title": "God Gives Growth",
+     "summary": "Paul planted, Apollos watered, but it was God who caused the growth."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-5"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Using irony, Paul contrasts the Corinthians' self-satisfied pride with the hunger, mistreatment and humiliation that he and the other apostles endure for Christ.",
+    "As their spiritual father, Paul urges them to imitate him, sends Timothy to remind them of his ways, and warns the arrogant that he will come to test their real power."
+   ],
+   "keyTakeaways": [
+    "Faithfulness, not popularity or impressiveness, is what God looks for in those he entrusts with his work.",
+    "Even a clear conscience does not make us our own final judge; the Lord sees motives we may not, so verdicts on others should wait for him.",
+    "Everything we have was received, which makes bragging as though we produced it ourselves quite strange.",
+    "Following Jesus may lead to being looked down on; Paul answered insult with blessing and abuse with patience.",
+    "Real spiritual life shows up in power and changed lives, not just in confident talk."
+   ],
+   "themes": [
+    {
+     "title": "Stewardship",
+     "summary": "What is required of those entrusted with God's affairs is that they prove faithful."
+    },
+    {
+     "title": "Received Grace",
+     "summary": "Paul asks what the Corinthians have that was not given to them, and why they boast as if it were not a gift."
+    },
+    {
+     "title": "Humble Service",
+     "summary": "When insulted the apostles bless, when persecuted they endure, and when slandered they answer gently."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "5"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul is shocked that a man in the church is sleeping with his father's wife while the congregation is proud instead of grieving, and he tells them to remove the man from their fellowship.",
+    "Using the image of yeast spreading through dough and Christ as the Passover lamb, Paul urges them to clear out the old corruption and live with sincerity and truth.",
+    "Paul clarifies that his earlier instruction about not associating with immoral people applies to those who claim to be believers, not to outsiders, whom God will judge."
+   ],
+   "keyTakeaways": [
+    "A community can become so proud of its openness that it stops grieving over real harm happening in its midst.",
+    "Small tolerated wrongs rarely stay small; like yeast, they work their way through a whole community.",
+    "Believers are not told to withdraw from the world or to police outsiders, but to take seriously how those inside the church live."
+   ],
+   "themes": [
+    {
+     "title": "Spreading Sin",
+     "summary": "Paul reminds the proud Corinthians that just a bit of yeast works through the entire batch of dough."
+    },
+    {
+     "title": "Christ Our Passover",
+     "summary": "Believers should remove the old yeast and become fresh dough, because Christ, the Passover lamb, has been sacrificed."
+    },
+    {
+     "title": "Church Discipline",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "6": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "12-20"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul rebukes believers for suing one another before pagan courts, saying it would be better to suffer wrong than to cheat and drag fellow believers into such disputes.",
+    "He warns that people who persist in wrongdoing will not inherit God's kingdom, then reminds the Corinthians that some of them once lived that way but have been washed, made holy and declared right."
+   ],
+   "keyTakeaways": [
+    "Winning an argument against a brother or sister can mean losing something more important; Paul suggests accepting loss rather than harming the church's witness.",
+    "No one is defined forever by their past; the gospel changes people from what they were into those washed and set apart by God.",
+    "Just because something is allowed does not mean it is helpful, and freedom can quietly turn into a new kind of slavery.",
+    "Faith is not merely spiritual or private; what we do with our bodies matters to God, who intends to raise them.",
+    "We belong to God because we were bought at a cost, which gives our bodies dignity and our choices weight."
+   ],
+   "themes": [
+    {
+     "title": "Transformation",
+     "summary": "Some of the Corinthians had lived in those sins, yet they were washed, set apart and made right in Jesus' name and by God's Spirit."
+    },
+    {
+     "title": "Christian Freedom",
+     "summary": "Paul agrees that all things may be permitted, but not all are beneficial, and he refuses to be mastered by anything."
+    },
+    {
+     "title": "Body as Temple",
+     "summary": "A believer's body is a temple where the Holy Spirit lives, and so they no longer belong to themselves."
+    }
+   ]
+  }
+ },
+ "8": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-3"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "4-6"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 2-3",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "6, 4",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Yet not everyone has this understanding, so those with freedom must not let their eating wound a weaker believer's conscience, and Paul would give up meat entirely before causing a brother to fall."
+   ],
+   "keyTakeaways": [
+    "Being right is not the same as being loving; knowledge that puffs us up can do damage that love would avoid.",
+    "What matters most is not how much we know about God but whether we love him and are known by him.",
+    "Our freedom is not just about us; how we use it can help or harm someone whose conscience is more fragile.",
+    "Wounding a fellow believer's conscience is treated as sinning against Christ himself, which shows how closely he identifies with his people."
+   ],
+   "themes": [
+    {
+     "title": "Self-Limitation",
+     "summary": "If eating meat would make a brother stumble, Paul says he would never eat meat again."
+    }
+   ]
+  }
+ },
+ "9": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-14"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "14, 13, 7",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Even so, Paul has chosen not to use that right, preaching free of charge and becoming a servant to all kinds of people, Jews, Gentiles and the weak, so that he might win some.",
+    "Comparing the Christian life to athletes in training, Paul says he runs with purpose and disciplines his body so that he will not be disqualified after preaching to others."
+   ],
+   "keyTakeaways": [
+    "It is fair for those who serve in gospel ministry to be supported, and churches should recognize that.",
+    "Sometimes love means setting aside a legitimate right because insisting on it would get in the way of someone hearing about Christ.",
+    "Paul adapted his approach to different people without abandoning his loyalty to Christ; flexibility served the message, not his comfort.",
+    "Paul did not see himself as above the danger of drifting; even a seasoned leader needs self-discipline and focus.",
+    "If athletes give up so much for a prize that fades, followers of Jesus have far more reason to pursue a reward that lasts."
+   ],
+   "themes": [
+    {
+     "title": "Servanthood",
+     "summary": "Although free from everyone, Paul made himself everyone's servant so that he might win more people."
+    },
+    {
+     "title": "Self-Discipline",
+     "summary": "Paul trains his body and keeps it under control so that, having preached to others, he will not end up disqualified."
+    }
+   ]
+  }
+ },
+ "11": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "11, 12",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "26, 24-25",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul urges the Corinthians to imitate him as he imitates Christ, then addresses how men and women should present themselves, particularly regarding head coverings, when praying or prophesying.",
+    "Paul rebukes the church because their gatherings for the Lord's Supper are marked by divisions, with some eating their fill or getting drunk while poorer members go hungry and are shamed.",
+    "Paul passes on Jesus' words from the night he was betrayed about the bread and cup, and he calls believers to examine themselves and wait for one another when they gather."
+   ],
+   "keyTakeaways": [
+    "Good spiritual leadership points beyond itself; Paul invited imitation only to the extent that he was following Christ.",
+    "Even while discussing differences between men and women, Paul stresses that in the Lord they depend on each other and everything comes from God.",
+    "How a church treats its poorest members at the table is a spiritual matter, not just a social one.",
+    "Sharing the bread and cup is a way of remembering Jesus and announcing his death until he returns.",
+    "Honest self-examination is better than careless participation; God's correction of his people aims to keep them from condemnation."
+   ],
+   "themes": [
+    {
+     "title": "Imitation",
+     "summary": "Paul asks the Corinthians to follow his example in the same way that he follows Christ's."
+    }
+   ]
+  }
+ },
+ "13": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-3"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "8-13"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul then describes what love looks like in practice: it waits patiently, acts kindly, refuses jealousy and pride, seeks others' good, keeps no grudges, delights in truth and keeps on enduring."
+   ],
+   "keyTakeaways": [
+    "It is possible to be gifted, knowledgeable, generous and even self-sacrificing while missing the point entirely if love is absent.",
+    "Love in this chapter is less a feeling than a pattern of behavior, shown in how we treat people when they are slow, irritating or successful.",
+    "Our current grasp of God is real but incomplete, which calls for humility; the full picture is still ahead.",
+    "Faith and hope matter deeply, yet love outranks them, perhaps because it is the one that carries on into God's future."
+   ],
+   "themes": [
+    {
+     "title": "Love's Priority",
+     "summary": "Without love, Paul says, speaking every language of humans or angels would be nothing more than the hollow racket of brass."
+    },
+    {
+     "title": "Love in Action",
+     "summary": "Love is willing to wait and is generous in kindness; it does not envy, brag or swell with pride."
+    },
+    {
+     "title": "Future Knowledge",
+     "summary": "For now believers have only a hazy, indirect picture of God, but one day they will see him in person and know him as fully as he knows them."
+    }
+   ]
+  }
+ },
+ "14": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "20-25"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "12, 3-5, 26",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "19, 15",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "33, 40",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul encourages the Corinthians to pursue love and spiritual gifts, especially prophecy, because understandable speech strengthens the church, while uninterpreted tongues benefit only the speaker.",
+    "Paul gives practical guidelines for orderly worship, including limits on how many speak in tongues or prophesy, the need for interpretation, instructions about women speaking, and a call for decency and order."
+   ],
+   "keyTakeaways": [
+    "Paul's measure for anything done in worship is whether it builds up the people who are there.",
+    "God values both heart and mind; Paul wanted to pray and sing with his spirit and with his understanding.",
+    "A few clear words that help others learn can matter more than a flood of impressive but unintelligible speech.",
+    "Worship gatherings should be considerate of visitors and outsiders, helping them encounter God rather than confusing them.",
+    "Order in worship reflects God's own character, because he brings peace rather than chaos."
+   ],
+   "themes": []
+  }
+ },
+ "15": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "20, 4, 22",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul restates the core gospel he received and passed on: Christ died for sins, was buried, rose on the third day, and appeared to Peter, the Twelve, over five hundred others, James and finally Paul.",
+    "Answering some who denied any resurrection of the dead, Paul argues that without it Christ is not raised and faith is empty, but Christ has indeed risen as the first of many, and death will finally be defeated.",
+    "Using the picture of a seed, Paul explains that the resurrection body will be imperishable and glorious, and that at the last trumpet believers will be changed as death is swallowed up in victory through Christ."
+   ],
+   "keyTakeaways": [
+    "The Christian message rests on events, not just ideas: a real death, a real burial, a real resurrection and real witnesses who could be asked.",
+    "Grace does not make a person passive; Paul worked hard, yet he credited all of it to God's grace at work in him.",
+    "Paul is unusually honest that if Christ did not rise, Christian faith would be pointless and believers would be pitiable.",
+    "Christian hope is not escape from the body but the promise of a renewed, glorious body that cannot decay.",
+    "Because death will not have the final word, the work believers do for the Lord now has lasting meaning and is never wasted."
+   ],
+   "themes": [
+    {
+     "title": "Grace",
+     "summary": "Paul says he is what he is only by God's grace, and that grace working in him did not go to waste."
+    },
+    {
+     "title": "Victory over Death",
+     "summary": "Paul taunts death, asking where its victory and sting have gone, and thanks God for giving victory through Jesus Christ."
+    }
+   ]
+  }
+ },
+ "16": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-4"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "He shares his travel plans to visit after Macedonia, explains he is staying in Ephesus where a door for work is open despite opposition, and asks them to welcome Timothy and notes Apollos's plans.",
+    "Paul closes with charges to stay alert, stand firm and do everything in love, commends Stephanas's household and others who served, and sends greetings in his own handwriting."
+   ],
+   "keyTakeaways": [
+    "Paul's approach to giving was regular, planned and proportional to what each person had, rather than pressured on the spot.",
+    "Handling money with accountability, by sending trusted, approved people, protects both the gift and the church's integrity.",
+    "An open opportunity and real opposition can exist side by side; difficulty is not always a sign to quit.",
+    "Courage and love belong together; Paul calls for strength and firmness while insisting that everything be done in love.",
+    "People who quietly devote themselves to serving others deserve recognition and respect from the church."
+   ],
+   "themes": [
+    {
+     "title": "Generosity",
+     "summary": "On the first day of each week, every believer should set aside a portion in keeping with what they have earned for the Jerusalem collection."
+    },
+    {
+     "title": "Steadfastness",
+     "summary": "Paul urges the believers to stay alert, stand firm in the faith, act with courage and be strong."
+    },
+    {
+     "title": "Recognizing Service",
+     "summary": "The household of Stephanas devoted themselves to serving God's people, and Paul asks the church to honor such workers."
+    }
+   ]
+  }
+ }
+}

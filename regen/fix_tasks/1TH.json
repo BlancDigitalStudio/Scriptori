@@ -1,0 +1,166 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-4"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "refs": "3"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "9, 10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The gospel reached Thessalonica with the Holy Spirit's power, and the believers welcomed it with joy despite heavy suffering, becoming an example to churches across Macedonia and Achaia.",
+    "People everywhere were talking about how the Thessalonians abandoned idols to serve the living God and now wait for his Son, raised from the dead, who rescues from coming wrath."
+   ],
+   "keyTakeaways": [
+    "Joy and hardship can exist together; the Thessalonians embraced the message while suffering and still experienced joy the Holy Spirit gave.",
+    "A changed community can speak louder than a sermon; news of the Thessalonians' faith spread so widely that Paul had nothing to add.",
+    "Turning to God involves both turning away from false gods and turning toward active service and hopeful waiting for Jesus."
+   ],
+   "themes": [
+    {
+     "title": "Living Faith",
+     "summary": "Paul constantly remembers the Thessalonians' faith at work, love that toils, and hope in Jesus that holds steady under pressure."
+    },
+    {
+     "title": "Spirit's Power",
+     "summary": "Paul recalls that the gospel came to them not as mere talk but with power, the Holy Spirit, and deep conviction."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "6-10"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "11-13"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 6-7",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "12, 13",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Unable to bear the uncertainty any longer, Paul sent Timothy from Athens to strengthen the Thessalonians so their troubles would not shake their faith."
+   ],
+   "keyTakeaways": [
+    "Hardship is not a sign that faith has failed; Paul had warned the believers in advance that trouble would come with following Christ.",
+    "Leaders and mentors are deeply affected by how those they care for are doing; the steadiness of others can bring real life and comfort.",
+    "Even strong faith has room to grow, and Paul longed to help supply what was still missing in the Thessalonians' faith.",
+    "Growing love for one another and for everyone is connected to being ready for Christ's return with hearts made strong and holy."
+   ],
+   "themes": [
+    {
+     "title": "Suffering",
+     "summary": "Paul reminds them that troubles should not unsettle them, since believers are destined to face such hardship."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "14"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "16, 17",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul urges believers to keep growing in pleasing God, explaining that God's will is their holiness, including avoiding sexual immorality and not wronging one another.",
+    "Commending their love for fellow believers, Paul encourages them to love even more and to live quiet, responsible lives that earn outsiders' respect.",
+    "Paul comforts grieving believers that those who have died in Christ will rise when the Lord returns, and the living and the dead will be together with the Lord forever."
+   ],
+   "keyTakeaways": [
+    "Sexual ethics are treated as part of honoring God and others, since sexual wrongdoing harms other people and disregards the Holy Spirit God gives.",
+    "An ordinary, steady life of honest work and minding one's own business can be a powerful witness to people outside the church.",
+    "Christians still grieve when loved ones die, but their grief is shaped by hope, unlike sorrow that has no hope beyond death.",
+    "Truths about the future are meant to be shared as comfort in community, not merely debated; Paul tells believers to encourage one another with them."
+   ],
+   "themes": [
+    {
+     "title": "Holiness",
+     "summary": "Paul states plainly that God's will for believers is that they be made holy and stay away from sexual immorality."
+    },
+    {
+     "title": "Hope in Grief",
+     "summary": "Paul does not want believers to be uninformed about those who have died, so that they will not mourn like people who have no hope."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-11"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "12-15"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 4-6",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "A string of short commands calls believers to constant joy, prayer and thanksgiving, to test everything, and to trust the faithful God who will make them holy."
+   ],
+   "keyTakeaways": [
+    "Not knowing the exact timing of Christ's return is not a cause for anxiety but a reason to live alert and clear-headed every day.",
+    "God's intention for believers is rescue through Jesus, not punishment, which gives them a settled confidence about the future.",
+    "Different people need different care: some need a warning, others encouragement, others practical help, and everyone needs patience.",
+    "Thankfulness in every circumstance does not mean pretending hard things are good, but trusting that God is present and at work in all of them.",
+    "Spiritual openness and careful discernment belong together; believers should not stifle the Spirit, yet they should examine everything and hold onto what is good."
+   ],
+   "themes": [
+    {
+     "title": "Gratitude",
+     "summary": "Paul says giving thanks in every situation is what God wants from those who belong to Christ Jesus."
+    },
+    {
+     "title": "Sanctification",
+     "summary": "Paul prays that the God of peace would make believers holy through and through and keep their spirit, soul and body blameless until Christ comes."
+    }
+   ]
+  }
+ }
+}

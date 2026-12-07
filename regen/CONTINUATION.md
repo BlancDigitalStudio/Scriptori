@@ -12,7 +12,7 @@ Pipeline per book:
 3. Fix: `python3 regen/scripts/make_fix_tasks.py <OSIS...>` then an agent follows regen/FIX_INSTRUCTIONS.md.
    Repeat 2-3 until make_fix_tasks reports 0 items (max ~3 rounds; then mark leftovers human_review in
    review_decisions.json).
-4. Accuracy review: agent follows regen/ACCURACY_INSTRUCTIONS.md (saves to accuracy/); fix any issues.
+4. Accuracy review: agent follows regen/ACCURACY_INSTRUCTIONS.md (`scripts/acc_todo.py` lists chapters needing review; saves to accuracy/ with a content hash). Resolve issues with an agent following regen/ACCFIX_INSTRUCTIONS.md (`scripts/accfix.py`), then rescreen.
 5. `python3 regen/scripts/finalize.py --merge` writes the three fields into study_guide/ and validates.
 
 restricted dir layout: niv/<OSIS>.txt (pdftotext of the NIV PDF split by book title lines after the TOC),

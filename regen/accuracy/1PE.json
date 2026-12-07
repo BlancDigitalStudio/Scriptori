@@ -1,0 +1,36 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "ae22913cb8ec"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "ed3ec8c21aaa"
+ },
+ "3": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Claims false accusations 'tend to collapse on their own'; 3:16 only says that good conduct is so that slanderers may be ashamed, not a general rule that accusations fail."
+   }
+  ],
+  "contentHash": "d2b6942f2a36"
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "60843982693a"
+ },
+ "5": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Says 'God promises to restore, strengthen and establish' after hardship; 5:10 is Peter's prayer/confident declaration about the God of all grace, not an unconditional promise to every sufferer, and mainIdeas[2] likewise states it as assurance."
+   }
+  ],
+  "contentHash": "ffa0f5c0d1da"
+ }
+}

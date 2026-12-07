@@ -1,0 +1,65 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "43f9c920b72a"
+ },
+ "2": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Says Judah is listed first among the tribes; ch.2 lists Reuben, Simeon, Levi first (vv.1-2) and Judah is only the first tribe given detailed treatment."
+   }
+  ],
+  "contentHash": "6ac8cd2b2f22"
+ },
+ "3": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "Says thirteen sons were born in Jerusalem; the text (v.8) totals them as 'nine' after the four sons of Bath-shua, so the count is not as stated."
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "Claims the list traces 'every generation that sat on David's throne'; vv.10-16 skip several kings (e.g. Athaliah, Jehoahaz) and omit some names, so 'every' is unsupported."
+   }
+  ],
+  "contentHash": "6295970a4124"
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "bf24748ab267"
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "a0044f71ea1e"
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "337c4109731f"
+ },
+ "7": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "Says the fighting-men counts for both Issachar and Benjamin were taken in David's time; only Issachar's figure (v.2) is dated to David's days. Benjamin's numbers (vv.7-11) carry no date."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Asserts the Jehoshua of v.27 is Joshua who led Israel and that he came from Ephraim's grieving household; the chapter does not identify him, and he is about ten generations after Ephraim's mourning. Same identification in mainIdeas[2]."
+   }
+  ],
+  "contentHash": "efd68dcd62af"
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "d16357c16db6"
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "15-23"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "13-14"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "16-18"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul and Timothy thank God for the Colossians' faith, love and hope, which they learned from Epaphras, and pray that they would grow in knowledge, endurance and gratitude.",
+    "Paul describes his own suffering and labor for the church, as he proclaims the long-hidden mystery now revealed: Christ living within believers, including the Gentiles, as their hope of glory."
+   ],
+   "keyTakeaways": [
+    "Paul prays for knowledge of God's will not as an end in itself but so believers can live in a way that pleases the Lord and bears good fruit.",
+    "God's strength is given not only for dramatic victories but for patient endurance, the kind of quiet perseverance that can still be marked by joy.",
+    "Those who were once estranged from God in their thoughts and actions can now stand before him holy and blameless because of Christ's death."
+   ],
+   "themes": [
+    {
+     "title": "Supremacy of Christ",
+     "summary": "Paul says the Son existed before anything else and is the one who keeps the whole universe from coming apart."
+    },
+    {
+     "title": "Deliverance",
+     "summary": "The Father has freed believers from the authority of darkness and relocated them into the kingdom ruled by his dear Son."
+    },
+    {
+     "title": "Indwelling Christ",
+     "summary": "The secret God kept hidden for ages is now revealed to the Gentiles too: Christ dwelling in them, their hope of future glory."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-7"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "13-14"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul warns against empty human philosophies, insisting that the full nature of God lives in Christ bodily, and that Christ forgave believers and triumphed over hostile powers through the cross.",
+    "Believers should not let anyone judge them over food, festivals or Sabbaths, or impose rules and angel worship, since such regulations look wise but cannot restrain sinful desires."
+   ],
+   "keyTakeaways": [
+    "The Christian life continues the way it began: having received Christ, believers keep living in him, growing deeper roots and overflowing with gratitude.",
+    "Ideas can be impressive and persuasive yet still lead people away from Christ, so believers should test teachings by whether they are grounded in him.",
+    "Strict self-denial and long lists of prohibitions can look very spiritual, yet Paul says they have no real power to change the heart."
+   ],
+   "themes": [
+    {
+     "title": "Fullness in Christ",
+     "summary": "Paul declares that the entire being of God lives in Christ in bodily form, and believers are made complete in him."
+    },
+    {
+     "title": "Victory of Cross",
+     "summary": "God wiped out the written record of charges against believers and nailed it to Christ's cross, publicly defeating the hostile powers."
+    },
+    {
+     "title": "Freedom from Legalism",
+     "summary": "Paul says rules about food, drink, festivals and Sabbaths were like a shadow cast ahead of time, while the solid thing that cast it is Christ himself."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 2",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Since believers have been raised with Christ, Paul tells them to fix their minds on heavenly things and to put to death sexual immorality, greed, anger and lying.",
+    "As God's beloved people, believers are to clothe themselves with compassion, humility, patience and forgiveness, letting love, Christ's peace and his word shape their life together.",
+    "Paul gives instructions for first-century household relationships, addressing wives and husbands, children and fathers, and slaves, urging all to act as people serving the Lord."
+   ],
+   "keyTakeaways": [
+    "A believer's true life is securely held with Christ in God, which means identity does not ultimately rest on circumstances, achievements or other people's opinions.",
+    "Greed is placed alongside idolatry, a reminder that what we crave most can quietly take God's place in our hearts.",
+    "In the new humanity Christ creates, ethnic, religious and social labels lose their power to rank people, because Christ is everything and lives in all believers.",
+    "Love is pictured as the garment that holds all the other virtues together, and Christ's forgiveness sets the standard for how believers forgive.",
+    "Every word and action, even ordinary work, can be done in Jesus' name and with thanks, turning daily life into an offering to God."
+   ],
+   "themes": [
+    {
+     "title": "New Identity",
+     "summary": "Having taken off the old self like worn clothing, believers have put on a new self that keeps being renewed to resemble its Creator."
+    },
+    {
+     "title": "Wholehearted Work",
+     "summary": "Paul tells believers to put their whole selves into any task, since the Lord, not any human boss, is the one they are really serving."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-4"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "7-18"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Believers should act wisely toward outsiders, make good use of their time, and speak graciously so they know how to answer each person."
+   ],
+   "keyTakeaways": [
+    "Those with authority over others are accountable to a higher Master, so fairness and justice are not optional for believers who hold power.",
+    "Even while imprisoned, Paul asked not for release but for opportunities to share Christ clearly, showing where his priorities lay.",
+    "Conversations with people outside the faith matter; gracious, thoughtful speech can open doors that arguments and harshness would close.",
+    "Epaphras labored in prayer for his home church, a reminder that persistent intercession is real and valuable work in God's kingdom.",
+    "Mark, once a source of tension, is now commended, and Onesimus is called a faithful brother, showing how people can be restored and welcomed in Christ's community."
+   ],
+   "themes": [
+    {
+     "title": "Prayer",
+     "summary": "Paul urges believers to keep at prayer steadily, staying awake and attentive while they pray and mixing in thanks to God."
+    },
+    {
+     "title": "Gracious Speech",
+     "summary": "Paul wants believers' words to be consistently kind and to carry a salty flavor that makes them worth hearing, so they can answer each person well."
+    },
+    {
+     "title": "Faithful Ministry",
+     "summary": "Paul sends a message to Archippus to pay attention to the ministry he received in the Lord and to complete it."
+    }
+   ]
+  }
+ }
+}

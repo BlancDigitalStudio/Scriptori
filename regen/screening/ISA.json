@@ -52,11 +52,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The filth of Zion's women and the bloodshed of Jerusalem get washed out by a cleansing process the LORD carries out through judgment and fire.",
+    "text": "Verse 4 explains that the Lord scrubs away the filth of Zion's women and the bloodshed within Jerusalem, using a spirit of judgment and burning as the cleansing agent.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "a spirit of judgment and"
+     ],
      "OriginalGuide": [
-      "the filth of zions women and"
+      "away the filth of zions women and"
      ]
     },
     "maxSeqSimToOriginal": 0.53,
@@ -192,20 +195,18 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "A small group from Jacob will come back to the mighty God, because the destruction decreed for the land is thorough yet still just.",
+    "text": "Verse 21 says a surviving remnant of Jacob will come back to the mighty God, so that even sweeping judgment leaves a small group who turn to him.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "come back to the mighty god"
      ]
     },
-    "maxSeqSimToOriginal": 0.51,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Remnant"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -226,14 +227,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The song then widens into a call for everyone to give thanks, tell the nations what God has done, and shout for joy because the Holy One lives among his people.",
+    "text": "The song closes by calling Zion's people to spread news of God's great deeds among all nations, singing and shouting because the Holy One of Israel lives among them.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "the holy one of israel"
+     ],
      "OriginalGuide": [
-      "the nations what god has done"
+      "holy one of israel lives among them"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    },
    {
@@ -390,19 +394,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "In a surprising ending, the once-feared and battered nation will bring an offering to the LORD at Mount Zion, the place where his name dwells.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "an offering to the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "Before harvest, when the blossom becomes a ripening grape, God will cut away the shoots with pruning knives.",
@@ -504,14 +495,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Tyre will drop out of sight for seventy years, then return to trade like a woman seeking customers, though its profits will finally be set apart for the LORD.",
+    "text": "After seventy years of obscurity Tyre will go back to trading and bargaining with the nations, but her profits will end up set apart for the LORD and used to feed and clothe his people.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "be set apart for the lord"
+      "set apart for the lord"
      ]
     },
-    "maxSeqSimToOriginal": 0.27,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    }
   ],
@@ -635,22 +626,6 @@
  },
  "31": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Isaiah warns those who travel to Egypt for horses and chariots, since the Egyptians are mere mortals and both the helpers and the helped will collapse when the LORD acts.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "isaiah warns those who"
-     ],
-     "OriginalGuide": [
-      "the egyptians are mere mortals and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
    {
     "field": "mainIdeas",
     "index": 2,
@@ -833,14 +808,15 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Isaiah announces that all the royal treasures will eventually go to Babylon along with some of Hezekiah's own descendants, and the king accepts this, glad that peace will last during his lifetime.",
+    "text": "Isaiah announces that Babylon will one day carry off the palace treasures and some of Hezekiah's own descendants, and the king accepts the message, relieved that his lifetime will stay peaceful.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "some of hezekiahs own descendants"
+      "some of hezekiahs own descendants",
+      "will one day carry off"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    },
    {
@@ -964,17 +940,17 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The LORD takes the servant by the hand, making him a covenant for the people and a light for non-Israelites, freeing prisoners and giving sight to the blind.",
+    "text": "God takes his servant by the hand and sends him as a covenant for the people and a light for the nations, giving sight to the blind and freeing prisoners from darkness.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "a covenant for the people and a light for"
+      "a covenant for the people and a light for the"
      ],
      "EverydayScripture": [
       "sight to the blind"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    }
   ],
@@ -1050,29 +1026,21 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "The LORD calls Cyrus by name and equips him for Israel's sake, even though Cyrus has never known him.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "for israels sake even though cyrus",
-      "calls cyrus by name and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.63,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
-    "text": "The LORD invites every far corner of the earth to turn to him for rescue, and swears that every knee will bow and tongue pledge loyalty.",
+    "text": "Everyone at the ends of the earth is invited to turn toward God for rescue, and he vows that every knee will bow and every tongue pledge loyalty to him alone.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "at the ends of the earth"
+     ],
+     "EverydayScripture": [
+      "the ends of the earth"
+     ],
      "OriginalGuide": [
-      "of the earth to turn to him"
+      "the ends of the earth"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    }
   ],
@@ -1124,14 +1092,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "God holds back his anger and keeps Israel from being cut off, not because it deserves mercy but to protect his own reputation, after testing it in the furnace of hardship.",
+    "text": "God explains that he holds back his anger and spares Israel from being wiped out for the sake of his own name, using hardship to test them while refusing to let his reputation be dishonored.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "god holds back his anger"
+      "for the sake of his own name",
+      "holds back his anger"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    },
    {
@@ -1163,41 +1132,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The LORD widens the servant's job beyond restoring Israel to bringing light to the nations, promising freedom for prisoners, food and water on the road, and a joyful return from far away.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "light to the nations"
-     ],
-     "EverydayScripture": [
-      "light to the nations"
-     ],
-     "OriginalGuide": [
-      "beyond restoring israel to bringing light to the nations"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "God says it is too small a job for his servant only to restore Israel's tribes, so he will also be a light and salvation reaching to the ends of the earth.",
+    "text": "The LORD widens the servant's task from restoring Israel to bringing light to the whole world, promising that despised and imprisoned people will be freed, fed and led home from distant lands while creation celebrates.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "says it is too small a",
-      "to the ends of the earth"
-     ],
-     "EverydayScripture": [
-      "the ends of the earth"
-     ],
      "OriginalGuide": [
-      "the ends of the earth",
-      "is too small a"
+      "restoring israel to bringing light to the"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    },
    {
@@ -1384,20 +1326,6 @@
  "56": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "The LORD tells his people to practice fairness and honor the Sabbath, since his rescue is about to arrive and those who hold to these ways are fortunate.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "his rescue is about to arrive",
-      "tells his people to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Foreigners who join themselves to the LORD are brought to his holy mountain, and his house is called a house of prayer for all peoples.",
@@ -1411,19 +1339,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God commands his people to keep what is right and do justice because his rescue is near, and he calls blessed those who hold to it.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "because his rescue is"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
@@ -1466,42 +1381,10 @@
   ]
  },
  "58": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The chapter ends by calling Israel to treat the Sabbath as a delight rather than a day for personal business, promising joy in the LORD and a rich inheritance.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "joy in the lord and"
-     ],
-     "OriginalGuide": [
-      "the sabbath as a delight rather than",
-      "joy in the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The fast God prefers is breaking the chains of injustice, freeing the oppressed, and sharing bread with the hungry and homeless.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the chains of injustice"
-     ],
-     "OriginalGuide": [
-      "is breaking the chains of injustice"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
-   }
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Justice"
   ],
-  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -1668,34 +1551,18 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The people long for God to split the sky and come down in earthshaking power, as he once did, and say that no one has ever seen a God who acts for those who wait.",
+    "text": "The prayer begins with a plea for God to tear open the sky and come down so powerfully that mountains shake and nations tremble, recalling his past awesome deeds and his unmatched care for those who wait.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "the people long for god to",
-      "no one has ever seen"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The prayer begs God to tear open the heavens and descend, making mountains melt and the nations shake as fire makes water boil.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "god to tear open the heavens and"
+      "for god to tear open the"
      ]
     },
     "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Divine Presence"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",

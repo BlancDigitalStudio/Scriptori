@@ -61,19 +61,6 @@
  "3": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "After the week of silence, God appoints Ezekiel as a watchman who must warn both the wicked and the righteous, then meets him again on the plain and confines him to his house, mute until God chooses to speak through him.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "god appoints ezekiel as a watchman"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.15,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 3,
     "text": "The watchman image shows that people who know of danger carry real responsibility to warn others, though each person still answers for their own response.",
@@ -273,41 +260,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Step by step the glory of the LORD leaves the threshold, rests above the cherubim and moves with them to the east gate of the temple, a sign that God is withdrawing.",
+    "text": "God's glory leaves in stages: it first rises to the temple threshold, filling the building with cloud and brightness, then lifts above the cherubim and moves to the east gate as the creatures rise.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "to the east gate of the",
-      "the glory of the lord",
       "above the cherubim and"
      ],
-     "EverydayScripture": [
-      "the glory of the lord"
-     ],
      "OriginalGuide": [
-      "the glory of the lord leaves"
+      "glory leaves in stages"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The man dressed in linen is handed burning coals from between the cherubim and goes out to scatter them over the city.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "scatter them over the city"
-     ],
-     "EverydayScripture": [
-      "dressed in linen is"
-     ],
-     "OriginalGuide": [
-      "scatter them over the city"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.67,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    }
   ],
@@ -320,19 +283,6 @@
  },
  "11": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "At the temple's east gate Ezekiel sees twenty-five leaders who plot harm and treat Jerusalem as a safe cooking pot; he prophesies against them, Pelatiah dies, and Ezekiel cries out for the survivors.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "ezekiel sees twenty five leaders"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   },
    {
     "field": "mainIdeas",
     "index": 2,
@@ -418,17 +368,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Elders who have set up idols in their hearts and then come to consult the prophet are told that God himself will answer them, and not as they hope.",
-    "risk": "elevated",
+    "text": "God says the elders who keep idols in their hearts and set their guilt before their eyes are poor candidates for guidance, and that he will answer them himself.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "have set up idols in their hearts and"
+      "idols in their hearts and"
      ],
      "OriginalGuide": [
-      "have set up idols in their hearts"
+      "idols in their hearts"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    }
   ],
@@ -546,19 +496,6 @@
  "20": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Again and again God held back from finishing Israel off for the sake of his own name, so his patience rests on his character, not on anything the people earned.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "again and again god held back"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "On his holy mountain in Israel, God says the whole house of Israel will serve him and he will accept their offerings.",
@@ -621,10 +558,10 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Because Jerusalem has forgotten God and shoved him behind her back, she must carry the consequences of her pursuit of foreign nations and their idols.",
+    "text": "Verse 35 gives the reason for the sentence: because Jerusalem has forgotten God and shoved him behind her back, she must carry the weight of her own unfaithful conduct.",
     "risk": "needs_review",
     "matches": {},
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -647,8 +584,8 @@
       "the siege of jerusalem"
      ],
      "EverydayScripture": [
-      "the siege of jerusalem god",
-      "god gives ezekiel a parable"
+      "god gives ezekiel a parable",
+      "the siege of jerusalem god"
      ],
      "OriginalGuide": [
       "the siege of jerusalem"
@@ -797,20 +734,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "God turns against Pharaoh, pictured as a great river monster who boasts that the Nile is his own, and says he will haul him out with hooks and leave him abandoned in the open for wild animals.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "great river monster who boasts that",
-      "pictured as a great"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "text": "Egypt is judged for being a broken reed that failed Israel when leaned upon; it will lie desolate for forty years and then be restored only as a lowly kingdom.",
     "risk": "needs_review",
@@ -914,24 +837,7 @@
   ]
  },
  "34": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God vows to seek the lost sheep himself, bring the scattered ones home, bandage the injured and strengthen the weak after the leaders neglected them.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the injured and strengthen the weak"
-     ],
-     "OriginalGuide": [
-      "and strengthen the weak"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.62,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Divine Care"
   ],
@@ -951,32 +857,6 @@
     "matches": {
      "OriginalGuide": [
       "ezekiel prophesies against mount seir"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Mount Seir's long-standing hatred, shown by handing Israelites over to the sword in their disaster, will be answered by bloodshed that pursues it.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "israelites over to the sword"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Seir claimed that both Israel and Judah would become its property even though the LORD was there, so God will treat it according to its own anger and envy.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "even though the lord was there"
      ]
     },
     "maxSeqSimToOriginal": 0.33,
@@ -1019,19 +899,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "God pledges to swap his people's stony heart for a living one and to place his own Spirit within them so they will follow his laws.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "place his own spirit within"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
@@ -1143,21 +1010,7 @@
   ]
  },
  "41": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "A plain wooden piece of furniture is described as standing before the LORD, a reminder that what makes a thing sacred is the presence it is set before, not costly material.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "described as standing before the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Holiness"
   ],
@@ -1180,35 +1033,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Finally the whole temple area is measured as a square five hundred reeds on each side, enclosed by a wall that separates the holy from the common.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the holy from the common"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The north and south chambers are called holy rooms because the priests eat the most holy offerings and store them there.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "eat the most holy offerings"
-     ],
-     "OriginalGuide": [
-      "priests eat the most holy offerings"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],
@@ -1237,32 +1061,16 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "The design of the house is meant to make the people ashamed of their sins first; honest shame is pictured as a doorway to restored worship.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "ashamed of their sins"
-     ],
-     "OriginalGuide": [
-      "meant to make the people ashamed of"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "The Lord's glory enters the house through the east gate and fills the whole temple while Ezekiel stands in the inner court.",
+    "text": "The glory that once left now comes back through the east gate and fills the house, signaling that God is again taking up residence among his people.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "through the east gate and fills the"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    },
    {
@@ -1294,53 +1102,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The east gate is to remain shut because the Lord entered through it, though the prince may sit in its porch area to eat before the Lord.",
+    "text": "Ezekiel is shown the outer east gate, which stays closed because the LORD entered through it, with only the prince allowed to sit in its porch and eat before the LORD.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "gate is to remain shut"
+     "EverydayScripture": [
+      "ezekiel is shown the"
      ],
      "OriginalGuide": [
-      "shut because the lord entered through it"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The Lord rebukes Israel for letting outsiders who did not belong to him serve in his sanctuary, and he demotes Levites who led people into idolatry to lesser duties.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "levites who led people into idolatry"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The sons of Zadok, who guarded the sanctuary when Israel strayed, are allowed to come near and offer to the Lord.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the sons of zadok who"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.59,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Priests are charged to teach the people the difference between holy and common, clean and unclean, and to judge disputes by God's standards.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the difference between holy and common"
+      "because the lord entered through it"
      ]
     },
     "maxSeqSimToOriginal": 0.45,
@@ -1371,19 +1140,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "A holy strip of land is set apart for the Lord, holding the sanctuary and housing for priests and Levites, with land beside it for the city and for the prince.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "land is set apart for the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "text": "The Lord orders Israel's rulers to stop violence and seizure, to do justice, and to use honest scales and standard measures in all dealings.",
     "risk": "needs_review",
@@ -1398,27 +1154,14 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Giving the prince his own land is meant to stop rulers from grabbing what belongs to others, showing that structures can guard against the temptations of power.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "giving the prince his own land is meant to stop rulers from"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.59,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "On the seventh day of the first month the house is cleansed for anyone who goes wrong unknowingly or naively.",
+    "text": "Giving the prince his own allotment works as a built-in check on power: a leader with his own provision has no excuse to take what belongs to everyone else.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "on the seventh day of the"
+     "OriginalGuide": [
+      "giving the prince his own"
      ]
     },
-    "maxSeqSimToOriginal": 0.2,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    }
   ],
@@ -1438,22 +1181,6 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Every morning a year-old lamb without blemish is to be offered as a continual burnt offering to the Lord.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "burnt offering to the lord"
-     ],
-     "OriginalGuide": [
-      "every morning a year old lamb without"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.72,
     "kjvQuote": []
    }
   ],
@@ -1477,19 +1204,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "Foreigners who settle among Israel are given equal inheritance, revealing God's welcome to outsiders who join his people.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "foreigners who settle among israel are"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    }
   ],
@@ -1534,19 +1248,6 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The Lord declares this the land to be divided by lot among Israel's tribes as their portions.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the land to be divided"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    }
   ],

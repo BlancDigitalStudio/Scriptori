@@ -16,18 +16,11 @@
     },
     "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "After speaking in fragments through the prophets, God has now spoken in these last days through his own Son.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.52,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Divine Revelation"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -53,22 +46,9 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Using Psalm 8, the writer explains that humanity was meant to rule creation, and that Jesus, made lower than angels for a time, is now crowned after tasting death for everyone.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "crowned after tasting death for everyone"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Faith is rarely lost in one dramatic moment; more often it slowly drifts, so paying close attention to what we have heard is a real and ongoing responsibility.",
+    "text": "Paying close attention to what we have heard matters, because good news can quietly slide out of our lives, and ignoring something so great carries real cost.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
@@ -79,7 +59,7 @@
       "attention to what we have heard"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    },
    {
@@ -115,8 +95,8 @@
       "as a son over gods"
      ],
      "OriginalGuide": [
-      "readers are urged to",
-      "son over gods household"
+      "son over gods household",
+      "readers are urged to"
      ]
     },
     "maxSeqSimToOriginal": 0.31,
@@ -125,22 +105,18 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Moses served faithfully in God's house as a servant, but Christ is faithful as the Son over that house, which is his people.",
-    "risk": "elevated",
+    "text": "Moses served faithfully as a servant inside God's house, while Christ is faithful as a Son over the house, and believers belong to it if they keep their hope firm.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "but christ is faithful as"
-     ],
-     "OriginalGuide": [
-      "as the son over that house"
+      "christ is faithful as a son over"
      ]
     },
-    "maxSeqSimToOriginal": 0.6,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Faithfulness",
    "Mutual Encouragement"
   ],
   "sources": [
@@ -152,46 +128,32 @@
  "4": {
   "flags": [
    {
-    "field": "keyTakeaways",
+    "field": "themes.summary",
     "index": 1,
-    "text": "The rest God offers is pictured as ceasing from our own works the way God rested on the seventh day, which challenges the habit of trying to earn standing with him.",
+    "text": "God's word is alive and sharper than a two-edged sword, cutting through to the thoughts and intentions of the heart so that nothing in a creature stays hidden from him.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "god rested on the seventh day"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.21,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God's word is alive and sharper than a two-edged sword, cutting deep enough to judge the heart's thoughts and intentions.",
-    "risk": "needs_review",
-    "matches": {
+      "the thoughts and intentions of the heart"
+     ],
      "OriginalGuide": [
       "gods word is alive and"
      ]
     },
-    "maxSeqSimToOriginal": 0.59,
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "With a sympathetic high priest, believers may approach the throne of grace boldly to receive mercy and timely help.",
-    "risk": "elevated",
+    "text": "Because a great high priest has passed into the heavens and knows human weakness firsthand, believers may approach the throne of grace expecting mercy and help when they need it.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "approach the throne of grace"
-     ],
-     "OriginalGuide": [
-      "boldly to receive mercy and timely help",
-      "a sympathetic high priest believers"
      ]
     },
-    "maxSeqSimToOriginal": 0.81,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -206,32 +168,18 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "A high priest is chosen from among people, appointed by God rather than self-appointed, and can deal gently with others because he shares their weakness.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "high priest is chosen from among",
-      "by god rather than"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
-    "text": "Christ did not promote himself to the priesthood; God named him a priest forever like Melchizedek, and through anguished prayers and suffering he learned obedience and became the source of eternal salvation.",
-    "risk": "needs_review",
+    "text": "Christ did not promote himself to priesthood but was appointed by God, and after praying through tears and learning obedience through suffering, he became the source of eternal salvation for those who obey him.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "became the source of eternal salvation"
+      "he became the source of eternal salvation for"
      ],
-     "OriginalGuide": [
-      "anguished prayers and suffering"
+     "EverydayScripture": [
+      "but was appointed by god"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    },
    {
@@ -263,31 +211,27 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Although he was the Son, Jesus learned what obedience means through the things he suffered.",
-    "risk": "elevated",
+    "text": "Though he was a Son, Jesus offered prayers with strong crying and tears and learned obedience through what he suffered, and so became the source of eternal salvation.",
+    "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "son jesus learned what obedience means through the"
+     "NIV": [
+      "became the source of eternal salvation"
      ]
     },
-    "maxSeqSimToOriginal": 0.69,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Solid food is for the mature, whose trained senses can tell good from evil through constant practice.",
-    "risk": "elevated",
+    "text": "Solid food belongs to the full-grown, whose senses have been trained by practice to tell good from evil, while those still living on milk remain like babies in the word.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "solid food is for the mature"
-     ],
      "OriginalGuide": [
-      "solid food is for the mature",
-      "tell good from evil"
+      "to tell good from evil"
      ]
     },
-    "maxSeqSimToOriginal": 0.63,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    }
   ],
@@ -312,24 +256,10 @@
     },
     "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Believers hold their hope like a firm and secure anchor for the soul, reaching behind the curtain where Jesus has gone.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "a firm and secure anchor for the soul"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Perseverance",
-   "Anchored Hope"
+   "Perseverance"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -342,83 +272,51 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Melchizedek, king of Salem and priest of the Most High, blessed Abraham and received a tenth from him, showing he was greater than Abraham and his descendant Levi.",
+    "text": "The writer introduces Melchizedek, king of Salem and priest of the most high God, who blessed Abraham and received a tenth from him, showing that his priesthood outranks that of Levi's descendants.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "king of salem and priest of"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Since perfection never came through the Levitical priests, God promised a different priest like Melchizedek, from Judah, whose priesthood rests on an indestructible life and a sworn oath.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "priesthood rests on an indestructible life and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
+    "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": [
+     "priest of the most high god who"
+    ]
    },
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Jesus is able to save completely those who come to God through him, because he is always alive to speak on their behalf.",
-    "risk": "elevated",
+    "text": "Hebrews says Jesus lives always to plead for those who come to God through him, so a person's standing before God rests on his unending work rather than on their own record.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "to save completely those who come to god through him because he",
-      "able to save completely those who come to god through him because",
-      "is able to save completely those who come to god through him"
+      "those who come to god through him"
      ],
      "OriginalGuide": [
-      "those who come to god through him because he"
+      "those who come to god through him"
      ]
     },
-    "maxSeqSimToOriginal": 0.62,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Jesus did not need to offer sacrifices for his own sins; he gave himself once, and that single offering is presented as enough.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to offer sacrifices for his own sins",
-      "not need to offer sacrifices"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.24,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Because Jesus lives forever, his priesthood is permanent, and he saves completely those who come to God through him.",
+    "text": "Because Jesus continues forever and holds an unchangeable priesthood, he is able to save completely those who approach God through him, always living to make intercession for them.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "completely those who come to god through him",
-      "because jesus lives forever"
-     ],
-     "OriginalGuide": [
-      "those who come to god through him",
-      "because jesus lives forever"
+      "he is able to save completely those who"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "God's oath made Jesus the guarantee of a better covenant than the one served by Levi's priests.",
+    "text": "Unlike earlier priests, Jesus was made priest with a sworn promise that the Lord will not retract, and that oath makes him the guarantee of a better covenant.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -428,13 +326,11 @@
       "of a better covenant"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Better Covenant"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -446,18 +342,19 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Earthly priests served in a tabernacle that was only a copy and shadow of heavenly realities, built according to the pattern God showed Moses on the mountain.",
+    "text": "Since every priest must have something to offer, the writer explains that earthly priests serve in a copy and shadow of the heavenly pattern shown to Moses on the mountain.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "a copy and shadow of",
-      "that was only a copy"
+      "have something to offer"
      ],
      "OriginalGuide": [
-      "was only a copy and shadow"
+      "earthly priests serve in a",
+      "a copy and shadow"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    },
    {
@@ -471,19 +368,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Knowing God is promised to everyone in the new covenant, from the least to the greatest, so relationship with him is not reserved for experts or elites.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "everyone in the new covenant from"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    },
    {
@@ -531,33 +415,19 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Christ appeared once at the climax of history to remove sin by sacrificing himself, and he will appear a second time to bring salvation to those waiting for him.",
+    "text": "Heavenly things needed better sacrifices than earthly copies, so Christ appeared once in God's presence, put away sin by offering himself, and will appear again to bring salvation to those waiting.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "and he will appear a second time",
       "to bring salvation to those"
      ],
      "OriginalGuide": [
-      "at the climax of history to remove sin by",
-      "to bring salvation to those waiting for him",
-      "will appear a second time"
+      "will appear again to bring salvation to those",
+      "to bring salvation to those waiting",
+      "sin by offering himself"
      ]
     },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Christ's blood, offered spotless through the eternal Spirit, cleanses the conscience from dead works so people can serve the living God.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "can serve the living god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
@@ -574,7 +444,9 @@
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Cleansed Conscience"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -597,20 +469,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "A stern warning about deliberately rejecting the Son is followed by a reminder of the readers' past endurance under persecution and a call to keep their confidence and live by faith.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "is followed by a reminder of",
-      "and a call to keep"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "Believers should think about how to stir each other toward love and good deeds, not giving up on meeting together.",
@@ -625,20 +483,9 @@
     },
     "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Readers need patient endurance so that, having done God's will, they will receive what he promised.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Endurance"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -659,17 +506,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The patriarchs admitted they were strangers and travelers on earth, longing for a better, heavenly country.",
+    "text": "The patriarchs died without receiving the promises, living as strangers and pilgrims on earth because they were looking ahead to a better country and a city God prepared.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "longing for a better"
-     ],
      "OriginalGuide": [
-      "on earth longing for a"
+      "country and a city god"
      ]
     },
-    "maxSeqSimToOriginal": 0.53,
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    }
   ],
@@ -699,19 +543,6 @@
    },
    {
     "field": "mainIdeas",
-    "index": 1,
-    "text": "Hardship is reframed as the loving discipline of a Father, painful at the time but producing holiness and peace, so readers should strengthen weak limbs and pursue peace and holiness.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "painful at the time but producing"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "Believers have come not to the terrifying Mount Sinai but to the heavenly Jerusalem and Jesus, so they must not refuse God's voice but worship him with reverence in an unshakable kingdom.",
     "risk": "needs_review",
@@ -725,33 +556,18 @@
    },
    {
     "field": "themes.summary",
-    "index": 1,
-    "text": "Discipline feels painful at the moment, yet later it produces a peaceful harvest of righteousness in those trained by it.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "discipline feels painful at the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.63,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
-    "text": "Since believers are receiving a kingdom that cannot be shaken, they should be thankful and worship God with reverence and awe.",
+    "text": "Since believers are receiving a kingdom that cannot be shaken, they are called to serve God acceptably with reverence, while created things that can be shaken are removed.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "are receiving a kingdom that cannot be shaken",
-      "with reverence and awe"
+      "are receiving a kingdom that cannot be shaken"
      ],
      "OriginalGuide": [
-      "be thankful and worship god with reverence and awe",
       "are receiving a kingdom that"
      ]
     },
-    "maxSeqSimToOriginal": 0.79,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
@@ -769,18 +585,18 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Readers are told to remember faithful leaders, reject strange teachings, and follow Jesus outside the camp, bearing his disgrace and offering praise and good deeds as sacrifices.",
-    "risk": "elevated",
+    "text": "Readers are told to remember their leaders and imitate their faith, avoid strange teachings, follow Jesus outside the camp where he suffered, offer praise and generosity, and respect those who watch over them.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "outside the camp bearing"
+      "and imitate their faith"
      ],
      "OriginalGuide": [
-      "readers are told to remember faithful leaders",
-      "and follow jesus outside the camp"
+      "follow jesus outside the camp",
+      "readers are told to remember"
      ]
     },
-    "maxSeqSimToOriginal": 0.65,
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    },
    {
@@ -799,43 +615,35 @@
    {
     "field": "keyTakeaways",
     "index": 4,
-    "text": "Following Jesus may mean sharing his rejection outside the comfortable center of society, while looking ahead to a lasting city still to come.",
-    "risk": "elevated",
+    "text": "Jesus suffered outside the city gate, so following him can mean accepting disgrace and giving up the comfort of belonging, because believers' lasting home is something still to come.",
+    "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "following jesus may mean sharing his"
+     "NIV": [
+      "suffered outside the city gate"
      ]
     },
-    "maxSeqSimToOriginal": 0.62,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Believers should be free from the love of money and satisfied with what they have, because God promised never to leave them.",
+    "text": "A life free from the love of money rests on being satisfied with what one has, because God has said he will never leave or forsake his people.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "free from the love of money and"
+      "free from the love of money",
+      "because god has said"
      ],
      "EverydayScripture": [
-      "the love of money and"
+      "will never leave or forsake his people",
+      "the love of money"
      ],
      "OriginalGuide": [
-      "from the love of money",
-      "promised never to leave"
+      "from the love of money"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Through Jesus, believers continually offer God praise as a sacrifice, the thankful words of lips that honor his name.",
-    "risk": "elevated",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.67,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],
