@@ -294,3 +294,20 @@
 - MRK 11:23-24 not a blank-cheque guarantee; v26 textual. MRK 12 tenants parable one point.
 - MRK 13: temple vs return, "this generation" debated; no timeline. MRK 14 Lord's Supper kept to text.
 - MRK 15:28 textual. MRK 16:9-20 absent from some early manuscripts; no practice from 17-18; one theme uses 15, 20.
+
+## Matthew 13-28
+- MAT 13: only Jesus-explained parables interpreted; "brethren" (v55) undefined.
+- MAT 15: reply to Canaanite woman presented honestly, motive not claimed.
+- MAT 16:18-19 rock/keys and v28 debated. MAT 17:21, 23:14 textual.
+- MAT 18:15-17 not prescribing a discipline form. MAT 19 divorce/eunuch saying not settling cases.
+- MAT 20 vineyard: owner's generosity only. MAT 21 fig tree modest; v22 in context.
+- MAT 22 wedding garment, Ps 110 question uninterpreted.
+- MAT 23 woes aimed at specific leaders — not generalized to Jewish people.
+- MAT 24-25: no end-times scheme; "this generation", "least of these" open.
+- MAT 26 bread/cup meaning not settled. MAT 27:25 deliberately unused (antisemitic misuse); 52-53, 46 not speculated.
+- MAT 28:19 baptism form not addressed.
+
+## Fix-round notes (Psalms 76-150)
+- PSA 87:4 glosses Rahab as Egypt — confirm.
+- PSA 128, 144:15 blessings in context, not promises.
+- PSA 98, 149 theme titles narrow ("Musical Praise", "Celebration"). PSA 137 theme "Weeping".
