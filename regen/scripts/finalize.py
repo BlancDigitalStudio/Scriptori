@@ -44,6 +44,9 @@ for bk in progress["books"]:
                     s = "similarity_reviewed"
                     if human: issues[f"{b}.{c}"].append(f"{len(human)} item(s) escalated for human copyright review")
                     a = acc.get(c)
+                    chg = gen[c]
+                    cur = hashlib.sha1(json.dumps([chg["mainIdeas"], chg["keyTakeaways"], chg["themes"]], sort_keys=True).encode()).hexdigest()[:12]
+                    if a and a.get("contentHash") != cur: a = None  # content changed since review: needs re-review
                     if a and a["status"] == "ok": s = "biblically_reviewed"
                     elif a: issues[f"{b}.{c}"].append("accuracy issues unresolved"); s = "needs_review"
         status[f"{b}.{c}"] = s
