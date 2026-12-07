@@ -87,21 +87,7 @@
   ]
  },
  "6": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "In his hometown Jesus is dismissed as the carpenter they know and accomplishes little, then sends the twelve out in pairs with authority over unclean spirits and minimal supplies.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "sends the twelve out in pairs"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Provision"
   ],
@@ -163,23 +149,6 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Anyone who wants to follow Jesus must set aside self and carry a cross, because gaining the whole world is worthless if the soul is lost.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "wants to follow jesus"
-     ],
-     "OriginalGuide": [
-      "anyone who wants to follow",
-      "gaining the whole world"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -226,8 +195,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "to enter gods kingdom",
-      "through a needles eye"
+      "through a needles eye",
+      "to enter gods kingdom"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -338,8 +307,8 @@
       "the passover meal jesus foretells"
      ],
      "OriginalGuide": [
-      "blood of the covenant",
-      "the passover meal jesus"
+      "the passover meal jesus",
+      "blood of the covenant"
      ]
     },
     "maxSeqSimToOriginal": 0.42,
@@ -373,16 +342,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Darkness covers the land, Jesus cries out and dies, the temple curtain splits, a centurion names him God's Son, and Joseph of Arimathea buries him while women watch.",
+    "text": "Midday darkness covers the land, Jesus cries out and dies, the temple curtain tears, a centurion names him God's Son, and Joseph of Arimathea buries him in a rock tomb as women observe.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "cries out and dies",
-      "and joseph of arimathea",
-      "joseph of arimathea buries"
+      "joseph of arimathea buries",
+      "the temple curtain tears",
+      "and joseph of arimathea"
      ]
     },
-    "maxSeqSimToOriginal": 0.54,
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    },
    {

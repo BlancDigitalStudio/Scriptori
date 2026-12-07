@@ -2,36 +2,16 @@
  "1": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Paul's brush with death taught him that running out of personal resources can be a gift, because it moves a person away from self-reliance and toward the God who raises the dead.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "god who raises the dead"
-     ],
-     "OriginalGuide": [
-      "the god who raises the dead"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "Paul calls God the Father of compassion who meets believers in every trouble so that they can then offer the same help to others in distress.",
+    "text": "God is the source of encouragement in every trouble, and the relief Paul has received from him equips him to console others who go through hardship, since Christ's sufferings and his consolation both overflow.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the father of compassion"
-     ],
-     "OriginalGuide": [
-      "in every trouble so that",
-      "the father of compassion"
+     "EverydayScripture": [
+      "god is the source of"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    },
    {
@@ -52,9 +32,7 @@
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Comfort"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -75,19 +53,6 @@
     },
     "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Since the offender has endured enough rebuke from the majority, Paul asks the church to forgive him, comfort him and show him love before sorrow overwhelms him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "asks the church to forgive"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -101,19 +66,6 @@
  },
  "3": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Paul says he needs no recommendation letters, because the transformed Corinthians themselves are the proof of his work, a letter from Christ written by the Spirit on human hearts.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "written by the spirit on human hearts"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.54,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 2,
@@ -201,21 +153,7 @@
   ]
  },
  "6": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Paul lists the hardships, virtues and paradoxes that mark his service, then appeals warmly for the Corinthians to open their hearts to him as he has opened his to them.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "for the corinthians to open their hearts to him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Holiness"
   ],
@@ -230,30 +168,20 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul opens by urging the Corinthians to clean away anything that defiles body or spirit and to pursue holiness out of reverence for God, while asking them to make room for him in their affections.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "holiness out of reverence for god"
-     ],
-     "OriginalGuide": [
-      "to make room for him in their"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Given God's promises, Paul calls believers to wash away whatever stains body or spirit and to bring holiness to completion out of reverence for God.",
+    "text": "Paul, pointing to God's promises, urges the Corinthians to clean up their lives out of reverence for God, and asks them to make room for him and his team, who have wronged nobody.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "out of reverence for god"
+     ],
+     "EverydayScripture": [
+      "urges the corinthians to"
+     ],
+     "OriginalGuide": [
+      "to make room for him"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    }
   ],
@@ -318,8 +246,8 @@
       "god for his indescribable gift"
      ],
      "EverydayScripture": [
-      "paul explains that the",
-      "believers in jerusalem and"
+      "believers in jerusalem and",
+      "paul explains that the"
      ],
      "OriginalGuide": [
       "meet the needs of"
@@ -382,22 +310,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Christ was put to death in weakness yet lives by God's power, and those united with him share that pattern, being weak in him while living by divine strength.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "lives by gods power"
-     ],
-     "OriginalGuide": [
-      "in weakness yet lives by gods power and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    },
    {

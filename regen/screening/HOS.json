@@ -15,22 +15,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "A promise follows the harsh names: Israel's people will become countless, those once called not-my-people will be named children of the living God, and Judah and Israel will unite under one leader.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "called not my people"
-     ],
-     "OriginalGuide": [
-      "called not my people will be named children of the living god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "God names the third child Lo-ammi, declaring that Israel is not his people and he will not be their God.",
@@ -42,18 +26,20 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Where the verdict not-my-people was spoken, the sand-like multitude of Israel will instead be called sons of the living God and gathered under one head.",
+    "text": "Where Israel was once told it did not belong to God, the very same place will see them numbered like sand and called children of the living God.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "be called sons of the living god"
+     "OriginalGuide": [
+      "called children of the living god"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Restoration"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -87,22 +73,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "The LORD tells Hosea to love a woman who is loved by another and is an adulteress, as a picture of his own love for Israel despite its devotion to other gods.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "is loved by another and is an adulteress"
-     ],
-     "OriginalGuide": [
-      "tells hosea to love"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "Israel too will spend a long stretch without king, prince, sacrifice or sacred objects, and afterward will turn back to seek the LORD and David their king, approaching him in reverence.",
     "risk": "elevated",
@@ -117,35 +87,18 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Hosea is told to love an adulteress who belongs to another, matching the way the LORD still loves Israel while its people chase other gods and wine cakes.",
+    "text": "Hosea is told to love a woman who is adulterous and loved by someone else, which mirrors how the LORD loves an Israel that chases other gods.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "hosea is told to love"
+      "hosea is told to love a woman"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "After many days without king, sacrifice or idols, Israel will come back to seek the LORD and David their king, trembling at his goodness in later days.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "to seek the lord and david their king",
-      "and david their king trembling",
-      "without king sacrifice or idols"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Return"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -204,22 +157,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The LORD says he will go back to his place until they own up to their offence, when distress will make them look for him early.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "will go back to"
-     ],
-     "OriginalGuide": [
-      "says he will go back to his"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -304,23 +241,23 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Israel is urged to break up its fallow ground while it is time to seek the LORD, until he comes and sends righteousness down like rain.",
-    "risk": "elevated",
+    "text": "The call to work up the unplowed ground and sow righteousness describes real change as urgent effort, because now is the time to seek the LORD until he sends righteousness down like rain.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "it is time to seek the lord until he comes and"
+      "time to seek the lord until he"
      ],
      "OriginalGuide": [
-      "it is time to seek the lord until he"
+      "time to seek the lord until he"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": [
-     "it is time to seek the lord"
-    ]
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Repentance"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -344,41 +281,19 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "The LORD called his son out of Egypt, taught Ephraim to walk and led them with cords of kindness, yet they did not see that he was their healer.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "led them with cords of"
-     ],
-     "EverydayScripture": [
-      "called his son out of egypt"
-     ],
-     "OriginalGuide": [
-      "led them with cords of"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
-    "text": "When the LORD roars like a lion, his children will come trembling like birds from Egypt and Assyria, and he will settle them in their homes.",
+    "text": "The scattered will hurry back, trembling like birds from Egypt and Assyria, and the LORD promises to settle them in their own houses again.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "will come trembling like birds from egypt",
-      "will settle them in their homes",
-      "his children will come trembling"
+      "trembling like birds from egypt"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Parental Love",
    "Compassion"
   ],
   "sources": [

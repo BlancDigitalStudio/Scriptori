@@ -1,113 +1,4 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "9-11"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "10, 11",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God tells the prophet Hosea to marry Gomer, a woman associated with unfaithfulness, as a living picture of how Israel has abandoned the Lord.",
-    "Hosea's next children are named Jezreel, signaling judgment on Jehu's dynasty, and Lo-ruhamah, meaning no mercy for Israel, though Judah will be rescued by the LORD himself, not by weapons or horses."
-   ],
-   "keyTakeaways": [
-    "Hosea's own family life became the message, showing that God's grief over unfaithfulness is personal and relational, not merely a matter of broken rules.",
-    "The children's names are painful, yet they make clear that turning away from God carries real consequences for a whole people.",
-    "Judah's coming rescue is said to be the LORD's own work, with no bow, sword or cavalry involved, a reminder that real security rests on God and not military strength.",
-    "God's final word reverses the harsh names, showing that judgment is not the end of the story for those he chooses to restore."
-   ],
-   "themes": [
-    {
-     "title": "Unfaithfulness",
-     "summary": "God tells Hosea to take a wife and raise children with a woman marked by unfaithfulness, since the whole land has abandoned the LORD."
-    },
-    {
-     "title": "Broken Covenant",
-     "summary": "God names the third child Lo-ammi, declaring that Israel is not his people and he will not be their God."
-    }
-   ]
-  }
- },
- "3": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "1",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "5, 4",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Hosea buys her back with silver and barley and asks her to wait many days in faithfulness, with him committing himself to her as well.",
-    "Israel too will spend a long stretch without king, prince, sacrifice or sacred objects, and afterward will turn back to seek the LORD and David their king, approaching him in reverence."
-   ],
-   "keyTakeaways": [
-    "Hosea was asked to love someone who had betrayed him, a vivid picture of how God's love keeps pursuing people who have wandered from him.",
-    "Restoration involved a costly price and a period of waiting, suggesting that renewed relationships take both sacrifice and time to rebuild trust.",
-    "The goal of Israel's season of loss is a return marked by reverent awe at God's goodness, showing that discipline aims at renewed relationship."
-   ],
-   "themes": [
-    {
-     "title": "Redeeming Love",
-     "summary": "Hosea pays fifteen silver pieces and a measure and a half of barley to bring the woman back to himself."
-    }
-   ]
-  }
- },
- "5": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "15",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God calls the priests, the people and the royal house to account, saying they have been a trap to others and that their unfaithfulness is fully known to him.",
-    "Alarms sound in Benjamin as judgment approaches, and both Ephraim and Judah are told that God's discipline will eat away at them like a moth and rot.",
-    "Ephraim and Judah turn to Assyria in their sickness, but no human king can heal them, so the LORD becomes a lion who tears and then withdraws until they admit guilt and seek him."
-   ],
-   "keyTakeaways": [
-    "Their deeds kept them from returning to God; patterns of behavior can harden into barriers that make turning back harder.",
-    "Bringing flocks and herds to seek God was useless while their hearts stayed unfaithful, showing that outward religious effort cannot replace honest repentance.",
-    "Looking to a powerful nation for healing failed, a warning against trusting human solutions to problems that are spiritual at their core.",
-    "Nothing about Ephraim was hidden from God, which is unsettling for the unfaithful but also means God sees clearly what needs to be healed.",
-    "God's withdrawal is purposeful, waiting for his people to acknowledge their wrong and look for him in their distress."
-   ],
-   "themes": [
-    {
-     "title": "Misplaced Trust",
-     "summary": "Seeing their sickness and wound, Ephraim turns to the king of Assyria, who is unable to heal or cure them."
-    },
-    {
-     "title": "Hindered Repentance",
-     "summary": "Their actions do not allow them to return to God, because a spirit of unfaithfulness fills them and they do not know the Lord."
-    }
-   ]
-  }
- },
  "10": {
   "replace": [
    {
@@ -146,12 +37,6 @@
   "replace": [
    {
     "field": "themes",
-    "index": 0,
-    "refs": "1, 3-4",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
     "index": 2,
     "refs": "11, 10",
     "summary": "sentence"
@@ -170,6 +55,10 @@
     "Judgment is not God's last word to Israel; he plans to call scattered people back from Egypt and Assyria and settle them in their homes again."
    ],
    "themes": [
+    {
+     "title": "Fatherly Love",
+     "summary": "God recalls Israel's earliest days as a child he loved, whom he brought out of Egypt, taught to walk and cared for with gentle ties of kindness."
+    },
     {
      "title": "Compassion",
      "summary": "The Lord asks how he could give up Ephraim or treat him like Admah and Zeboim, as his heart turns within him."

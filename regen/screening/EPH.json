@@ -29,19 +29,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "text": "Paul explains that this rescue is a gift received through trust, not a reward for effort, and that it produces people shaped by God to carry out the good deeds he prepared ahead of time.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "is a gift received through"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "Gentiles who were once outsiders to Israel's covenants have been brought near through Christ's death, which tore down the hostility between Jews and Gentiles and built them into one holy dwelling for God.",
     "risk": "needs_review",
@@ -72,25 +59,25 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Former outsiders are now full fellow citizens and members of God's family, a building resting on the apostles and prophets with Christ as the cornerstone and God's Spirit living inside.",
+    "text": "Gentiles are no longer outsiders but fellow citizens and members of God's family, joined into a growing sanctuary resting on the apostles and prophets with Jesus as the cornerstone.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the apostles and prophets with christ",
+      "the apostles and prophets with",
       "and members of gods"
      ],
      "OriginalGuide": [
-      "fellow citizens and members of gods"
+      "fellow citizens and members of gods",
+      "are no longer outsiders"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
    "Grace",
-   "Reconciliation",
-   "Belonging"
+   "Reconciliation"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -118,21 +105,7 @@
   ]
  },
  "4": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Christ has given each believer a share of grace and has provided leaders to equip everyone for service, so that the church grows steady, truthful and healthy as each part does its work.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "as each part does its work"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Unity"
   ],

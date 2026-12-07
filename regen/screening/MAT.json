@@ -430,17 +430,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "On the mountain Jesus' face glows like the sun and his clothes turn bright white while Moses and Elijah talk with him before three disciples.",
+    "text": "On the mountain, Jesus' face blazes like the sun and his clothing turns brilliant white while Moses and Elijah talk with him, unveiling a majesty normally hidden from Peter, James and John.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "like the sun and his clothes"
+      "like the sun and his"
      ],
      "OriginalGuide": [
-      "like the sun and his clothes"
+      "like the sun and his"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    },
    {
@@ -598,8 +598,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the end of the age",
-      "on the mount of olives"
+      "on the mount of olives",
+      "the end of the age"
      ],
      "EverydayScripture": [
       "the mount of olives when",
@@ -759,24 +759,10 @@
     },
     "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The risen Jesus sends his followers to make learners of every nation, baptizing and teaching them, and promises to stay with them until the age ends.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "jesus sends his followers to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Resurrection",
-   "Mission"
+   "Resurrection"
   ],
   "sources": [
    "NIV PDF (book text)",

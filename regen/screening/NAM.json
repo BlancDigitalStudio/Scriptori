@@ -90,22 +90,6 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "Nineveh is called the city of blood, full of lies and loot, with whips cracking, chariots clattering and bodies piled so high that people trip on them.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the city of blood full of lies"
-     ],
-     "OriginalGuide": [
-      "the city of blood full of lies and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
     "text": "Assyria's wound cannot be healed, and everyone who hears the news claps, because all had suffered its constant cruelty.",
     "risk": "needs_review",

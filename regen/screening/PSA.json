@@ -38,8 +38,8 @@
       "the lord laughs at"
      ],
      "OriginalGuide": [
-      "installed his king on zion",
-      "his king on zion and"
+      "his king on zion and",
+      "installed his king on zion"
      ]
     },
     "maxSeqSimToOriginal": 0.39,
@@ -2591,8 +2591,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "music to the lord",
-      "shout for joy and"
+      "shout for joy and",
+      "music to the lord"
      ],
      "OriginalGuide": [
       "to shout for joy"
@@ -2758,7 +2758,24 @@
   ]
  },
  "104": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Marveling at the sea and all creatures who depend on God for food and breath, the psalmist vows lifelong praise and asks that sinners be consumed from the earth and the wicked be gone.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "from the earth and the wicked be"
+     ],
+     "OriginalGuide": [
+      "depend on god for"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Creation"
   ],
@@ -3004,8 +3021,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the presence of the lord",
-      "the lord the god of"
+      "the lord the god of",
+      "the presence of the lord"
      ],
      "EverydayScripture": [
       "the presence of the lord"
@@ -3034,8 +3051,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "blessing and the living",
       "israel the priests and",
+      "blessing and the living",
       "and receive his blessing"
      ]
     },
@@ -3065,21 +3082,7 @@
   ]
  },
  "117": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The reason given is that God's love toward his people is powerful, overwhelming their need.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "love toward his people is"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Steadfast Love",
    "Faithfulness"

@@ -53,19 +53,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "text": "Drawing on a string of Scripture passages, Paul concludes that Jews and Gentiles alike are under sin's power, so the law's role is to silence every excuse.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "that jews and gentiles alike are"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "Paul announces that God now makes people right with himself as a free gift through faith in Jesus, whose death deals with sin and shows God is both just and the one who justifies.",
     "risk": "needs_review",
@@ -183,19 +170,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Speaking in the first person, Paul describes a painful tug-of-war in which his mind agrees with God's law while sin at work in his body keeps pulling him the other way, ending in a cry for rescue.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "in a cry for rescue"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.21,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "The law and each commandment are holy, right and good, even though sin misuses them.",
@@ -228,26 +202,6 @@
     },
     "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "No force, whether death, spiritual powers, distance in space or anything else in all creation, has the ability to pry believers away from the love of God in Christ.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "from the love of god",
-      "anything else in all creation"
-     ],
-     "EverydayScripture": [
-      "from the love of god"
-     ],
-     "OriginalGuide": [
-      "anything else in all creation"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -264,14 +218,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "To show that God's word has not failed, Paul argues that the true family of Abraham follows the line of promise, citing Isaac, Jacob and Pharaoh as evidence that God's choices rest on his own mercy.",
+    "text": "Paul shows that God's word has not failed, because real belonging to Israel follows his promise, as the stories of Isaac, Jacob and Pharaoh illustrate, and it depends on his mercy rather than human effort.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "gods word has not failed"
+      "gods word has not failed because",
+      "mercy rather than human effort"
      ]
     },
-    "maxSeqSimToOriginal": 0.28,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    },
    {
@@ -359,8 +314,8 @@
       "remnant chosen by grace"
      ],
      "OriginalGuide": [
-      "god has not rejected",
-      "remnant chosen by grace"
+      "remnant chosen by grace",
+      "god has not rejected"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -415,19 +370,6 @@
  },
  "13": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul closes the chapter with an urgent reminder that the present era is ending, so believers should leave behind drunken, reckless and quarrelsome habits and live in a way that suits daylight.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "live in a way that"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -484,15 +426,15 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "by the holy spirit",
-      "eating and drinking but"
+      "eating and drinking but",
+      "by the holy spirit"
      ],
      "EverydayScripture": [
       "by the holy spirit"
      ],
      "OriginalGuide": [
-      "about righteousness peace and joy",
-      "not about eating and drinking"
+      "not about eating and drinking",
+      "about righteousness peace and joy"
      ]
     },
     "maxSeqSimToOriginal": 0.44,
@@ -546,23 +488,23 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The letter ends by giving glory through Jesus to the only wise God, whose long-hidden plan has now been disclosed to every nation.",
+    "text": "Paul ends the letter by directing all glory to the only wise God, who strengthens believers through the gospel, a plan long hidden and now made known to every nation.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "to the only wise god"
      ],
      "OriginalGuide": [
-      "the letter ends by giving glory",
-      "to the only wise god"
+      "glory to the only wise god who"
      ]
     },
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.57,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Discernment"
+   "Discernment",
+   "Praise"
   ],
   "sources": [
    "NIV PDF (book text)",

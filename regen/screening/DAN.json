@@ -200,8 +200,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the prince of the host",
-      "against the prince of princes"
+      "against the prince of princes",
+      "the prince of the host"
      ],
      "OriginalGuide": [
       "against the prince of princes"
@@ -251,24 +251,18 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The messenger explains that the prince of Persia resisted him for twenty-one days, that Michael came to help, and that he must return to fight and then face the prince of Greece.",
-    "risk": "elevated",
+    "text": "An unseen power tied to the Persian kingdom blocked the messenger for twenty-one days until Michael, a chief prince, came alongside, and further struggle with Persia and Greece lies ahead.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the prince of greece"
-     ],
      "OriginalGuide": [
-      "the messenger explains that the prince of persia",
-      "him for twenty one days"
+      "for twenty one days until michael"
      ]
     },
-    "maxSeqSimToOriginal": 0.65,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Unseen Conflict"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -277,20 +271,6 @@
  },
  "11": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "A king who exalts himself above every god, honors a foreign deity with gold and spreads his rule for profit, is attacked from south and north, and still meets his end with no one to help him.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "his end with no one to help him",
-      "a king who exalts himself above every god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.6,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 2,
@@ -341,22 +321,6 @@
  },
  "12": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Michael will rise during a time of unmatched distress, those listed in the book are rescued, sleepers in the dust wake to opposite fates, and Daniel is told to seal up the words.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "daniel is told to"
-     ],
-     "OriginalGuide": [
-      "and daniel is told to seal"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
    {
     "field": "mainIdeas",
     "index": 1,

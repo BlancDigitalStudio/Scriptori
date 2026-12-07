@@ -4,21 +4,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul opens by thanking God for the Philippians' partnership in the gospel, expressing confidence that God will finish what he started in them, and praying that their love will grow in discernment.",
-    "risk": "elevated",
+    "text": "Paul greets the church at Philippi with warm thanks for their partnership in the gospel, assures them God will finish what he began among them, and prays for their love to deepen with discernment.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "partnership in the gospel"
      ],
      "EverydayScripture": [
-      "confidence that god will finish what he started in"
-     ],
-     "OriginalGuide": [
-      "that their love will grow in discernment",
-      "god for the philippians partnership"
+      "god will finish what he"
      ]
     },
-    "maxSeqSimToOriginal": 0.58,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    }
   ],

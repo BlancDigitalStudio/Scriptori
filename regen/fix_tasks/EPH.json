@@ -2,11 +2,6 @@
  "2": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "8-10"
-   },
-   {
     "field": "themes",
     "index": 2,
     "refs": "19, 20-22",
@@ -16,6 +11,7 @@
   "keep": {
    "mainIdeas": [
     "Paul describes people without Christ as spiritually lifeless, following the world's patterns and their own cravings, until God in his rich mercy brought them to life with Christ.",
+    "Paul stresses that salvation is God's gift received by trust rather than earned, which leaves no room for pride, and that believers were made new so that they would do the good deeds God prepared in advance.",
     "Gentiles who were once outsiders to Israel's covenants have been brought near through Christ's death, which tore down the hostility between Jews and Gentiles and built them into one holy dwelling for God."
    ],
    "keyTakeaways": [
@@ -33,42 +29,6 @@
     {
      "title": "Reconciliation",
      "summary": "Christ is himself the peace between Jews and Gentiles, having pulled down the barrier that separated the two groups and kept them at odds."
-    }
-   ]
-  }
- },
- "4": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "7-16"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul urges believers to live up to their calling with humility, patience and love, working hard to preserve the unity that comes from one Lord, one faith and one God.",
-    "Paul calls believers to strip off their old self-centered way of living and put on a new self, replacing lying, rage, theft and harmful talk with honesty, generosity, kindness and forgiveness."
-   ],
-   "keyTakeaways": [
-    "Unity among believers is something the Spirit has already created, but it still takes real effort, patience and putting up with one another to keep it intact.",
-    "Church leaders are not meant to do all the ministry themselves; their task is to prepare ordinary believers for the work of serving and building others up.",
-    "Spiritual maturity shows itself in stability, being less easily swept along by every clever new idea, and in the ability to tell the truth in a loving way.",
-    "Anger itself is not automatically sin, but letting it smolder overnight gives the devil an opening, so conflicts are best addressed promptly.",
-    "Believers forgive others not because the offense was small but because God in Christ has already forgiven them, making his mercy the pattern for their own."
-   ],
-   "themes": [
-    {
-     "title": "Unity",
-     "summary": "Paul grounds the call to unity in a list of shared realities: one body and Spirit, one Lord, faith and baptism, and one God and Father."
-    },
-    {
-     "title": "Growing Maturity",
-     "summary": "Instead of being pushed about by each passing teaching like children, believers should speak truth with love and grow up into Christ, their head."
-    },
-    {
-     "title": "Forgiveness",
-     "summary": "Paul asks believers to show gentle, tender-hearted goodness and to release one another's wrongs, following the way God pardoned them because of Christ."
     }
    ]
   }

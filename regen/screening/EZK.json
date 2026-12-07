@@ -273,8 +273,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the glory of the lord",
-      "to the exiles in babylonia"
+      "to the exiles in babylonia",
+      "the glory of the lord"
      ],
      "EverydayScripture": [
       "the glory of the lord"
@@ -1030,21 +1030,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The glory of the LORD enters the temple through the east gate and fills the house, matching the vision Ezekiel saw earlier, so that he falls on his face.",
+    "text": "After the vision, the LORD's glory enters the east gate and fills the whole house, showing that his presence returns to dwell with his people.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the glory of the lord"
-     ],
-     "EverydayScripture": [
-      "the glory of the lord",
-      "falls on his face"
-     ],
      "OriginalGuide": [
-      "through the east gate and fills the"
+      "the east gate and fills the"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    },
    {

@@ -4,18 +4,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul opens by insisting his apostleship comes from Jesus Christ and God the Father rather than any human source, and he sums up the gospel as Christ giving himself to rescue people from the present evil age.",
-    "risk": "elevated",
+    "text": "Paul opens by stressing that his apostleship comes from Jesus and the Father rather than any human body, and he describes Christ's death as a rescue from the present evil age.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "jesus christ and god the father",
       "from the present evil age"
      ],
      "OriginalGuide": [
-      "to rescue people from the present evil age"
+      "from the present evil age"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    },
    {

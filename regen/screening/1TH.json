@@ -4,17 +4,9 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul, Silas and Timothy greet the Thessalonian church and say they thank God constantly for these believers, whose faith, love and hope are evident in how they act.",
+    "text": "Paul, with Silvanus and Timothy, opens by thanking God for the Thessalonians, whose active faith, labor of love and endurance in hope showed that God had chosen them.",
     "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "paul silas and timothy"
-     ],
-     "OriginalGuide": [
-      "faith love and hope are",
-      "paul silas and timothy"
-     ]
-    },
+    "matches": {},
     "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    },
@@ -83,36 +75,16 @@
  "3": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul prays that God would clear the way for a visit, increase the believers' love for each other and everyone else, and make their hearts steady and blameless when Jesus returns.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "for each other and",
-      "clear the way for"
-     ],
-     "EverydayScripture": [
-      "paul prays that god"
-     ],
-     "OriginalGuide": [
-      "love for each other and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
-    "text": "Paul prays that love will keep growing among the believers so that their hearts are firm and without fault in God's sight when the Lord Jesus appears with his people.",
+    "text": "Paul asks the Lord to make the Thessalonians' love for one another and for everyone increase and overflow, so that their hearts are firmly established in holiness at Christ's coming.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "paul prays that love will"
+     "EverydayScripture": [
+      "love for one another and"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -143,22 +115,21 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The Lord himself will come down from heaven with a shout and a trumpet, and believers who have died will rise first, followed by those still living.",
-    "risk": "elevated",
+    "text": "The Lord himself will come down with a shout and trumpet, the dead in Christ will rise first, and then living believers join them to be with the Lord for good.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the lord himself will come down from heaven with a"
-     ],
-     "OriginalGuide": [
-      "believers who have died"
+      "the dead in christ will rise first",
+      "the lord himself will come down"
      ]
     },
-    "maxSeqSimToOriginal": 0.27,
+    "maxSeqSimToOriginal": 0.2,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Holiness"
+   "Holiness",
+   "Resurrection Hope"
   ],
   "sources": [
    "NIV PDF (book text)",

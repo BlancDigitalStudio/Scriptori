@@ -333,15 +333,18 @@
   "contentHash": "0ce12a8d627e"
  },
  "75": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "87043b91a9bf",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Says God will judge 'at his chosen time'. KJV v2 reads 'When I shall receive the congregation I will judge uprightly'; no appointed time is stated (the same assumption recurs in keyTakeaways[1], 'his timing for justice')."
+    "action": "rewrite",
+    "note": "v2 names no appointed time; removed 'chosen time'",
+    "at": "2026-12-07T06:51:32.178684+00:00"
    }
-  ],
-  "contentHash": "3252008c5e9f"
+  ]
  },
  "76": {
   "status": "ok",
@@ -633,20 +636,25 @@
   "contentHash": "3c42c412bcff"
  },
  "139": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "c293d905115b",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Says the psalmist merely 'rejects the wicked'. KJV vv.19-22 is an imprecation: 'Surely thou wilt slay the wicked, O God', 'depart from me, ye bloody men', 'I hate them with perfect hatred: I count them mine enemies'. The movement from wonder to imprecation to self-examination is flattened."
+    "action": "rewrite",
+    "note": "vv19-22 imprecation named before vv23-24",
+    "at": "2026-12-07T06:51:32.178684+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Describes vv.19-22 as 'disgust at those who despise God' that turns into self-examination. The text is a prayer that God slay the wicked and an explicit declaration of 'perfect hatred', not mere disgust; the takeaway should name the imprecation honestly (and not present the hatred as a model) before noting the turn to vv.23-24."
+    "action": "rewrite",
+    "note": "imprecation and 'perfect hatred' stated descriptively, not as a model",
+    "at": "2026-12-07T06:51:32.178684+00:00"
    }
-  ],
-  "contentHash": "d7669be945f8"
+  ]
  },
  "140": {
   "status": "ok",
@@ -685,15 +693,18 @@
   "contentHash": "6040455ac620"
  },
  "149": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "d261b9a11926",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Asserts as settled that in vv.6-9 'justice remains his own decision rather than personal revenge'. The psalm itself pictures the saints with a twoedged sword in hand to 'execute vengeance upon the heathen' and bind kings; whether this is literal, future or figurative is disputed, and the takeaway presents one resolution as fact while smoothing over the imprecatory/violent movement. It should say the text depicts the faithful executing the written judgment and not offer reassurance the psalm does not state."
+    "action": "rewrite",
+    "note": "describes vv6-9 without settling how literally it applies; removed unstated reassurance",
+    "at": "2026-12-07T06:51:32.178684+00:00"
    }
-  ],
-  "contentHash": "0be8009b52e1"
+  ]
  },
  "150": {
   "status": "ok",

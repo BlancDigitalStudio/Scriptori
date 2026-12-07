@@ -2,11 +2,6 @@
  "1": {
   "replace": [
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "9-10"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "4, 3, 5",
@@ -22,6 +17,7 @@
    "keyTakeaways": [
     "Comfort received from God is not meant to stop with us; our own experiences of being comforted can equip us to support others.",
     "Even mature believers sometimes reach the end of their strength; Paul admits he despaired of life itself.",
+    "Paul reads his brush with death as a lesson: hitting the limit of his own resources taught him to rest everything on the God who is able to raise the dead.",
     "Prayer for others is real participation in their lives and leads many people to thank God together.",
     "Leaders are meant to work alongside people for their joy, not to control their faith."
    ],
@@ -37,122 +33,12 @@
    ]
   }
  },
- "2": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7, 8, 10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul explains that he avoided another painful visit and instead wrote a letter with many tears, not to hurt the Corinthians but to show how much he loved them.",
-    "Since the church has already disciplined the man who caused grief, Paul urges them to forgive, comfort and reaffirm their love for him so he is not overwhelmed and Satan gains no advantage.",
-    "Paul recounts his restlessness at Troas when Titus was missing, then thanks God for leading him in triumph and spreading the fragrance of Christ through him wherever he goes."
-   ],
-   "keyTakeaways": [
-    "Hard words can come from deep love; Paul's tears show that confronting someone can be an act of care.",
-    "Discipline in a church should have an end point; once it has done its work, forgiveness and warm restoration should follow.",
-    "Refusing to forgive can open the door to the enemy's schemes, making a community vulnerable in ways it may not notice.",
-    "The same message about Christ can be life to some and offensive to others; Paul knew no one is adequate for such a task in their own strength."
-   ],
-   "themes": [
-    {
-     "title": "Spiritual Warfare",
-     "summary": "Forgiving one another keeps Satan from outwitting believers, since they are aware of his schemes."
-    },
-    {
-     "title": "Fragrance of Christ",
-     "summary": "Paul thanks God for leading him in Christ's victory parade and spreading the scent of knowing Christ everywhere."
-    }
-   ]
-  }
- },
- "3": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-6"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul compares the old arrangement at Sinai, which was glorious yet temporary and ended in condemnation, with the Spirit-given arrangement whose splendor is far greater and which stays.",
-    "Paul contrasts Moses covering his face with the openness of believers, observing that a veil still lies over many minds, though turning to the Lord lifts it and brings freedom."
-   ],
-   "keyTakeaways": [
-    "The best evidence of genuine ministry is not credentials but changed lives that anyone can read.",
-    "Ability to serve others does not come from our own talent or résumé; Paul insists any competence for ministry is supplied by God, which keeps leaders humble and dependent.",
-    "Rules on their own can only condemn, but the Spirit brings life and real freedom.",
-    "Becoming more like Christ is a slow process fueled by looking steadily at the Lord, and the Spirit, not sheer willpower, is the one who does the changing."
-   ],
-   "themes": [
-    {
-     "title": "Living Testimony",
-     "summary": "Paul needs no letters of introduction because the Corinthian believers themselves, inscribed by the Spirit on their hearts, are a message everyone can read."
-    },
-    {
-     "title": "New Covenant",
-     "summary": "The arrangement carried out by the Spirit offers life, whereas the written code engraved on stone could only expose guilt, and so the new one outshines the old."
-    },
-    {
-     "title": "Transformation",
-     "summary": "With unveiled faces gazing at the Lord's glory, believers are being remade into his image with ever-increasing glory by the Spirit."
-    }
-   ]
-  }
- },
- "6": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "3-13"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul, working alongside God, urges the Corinthians not to let the grace they received go to waste, since the time God has chosen to help is now.",
-    "Paul warns believers against binding themselves to unbelievers in ways that compromise loyalty to God, because the church is his living temple and he promises to be a Father to those who separate themselves."
-   ],
-   "keyTakeaways": [
-    "God's grace calls for a response today; delaying or treating it lightly misses the opportunity he is offering now.",
-    "Integrity in ministry is proven less by success than by patience, kindness and sincere love under pressure.",
-    "Following Christ can hold sorrow and joy, lack and richness, all at once without one cancelling the other.",
-    "Paul opened his heart wide to the Corinthians and asked them to do the same, showing that healthy relationships call for openness on both sides.",
-    "Because God lives among his people, their partnerships and loyalties matter; some alliances pull against faithfulness to him."
-   ],
-   "themes": [
-    {
-     "title": "Day of Salvation",
-     "summary": "Quoting God's promise, Paul announces that this present moment is the favorable time and the day God saves."
-    },
-    {
-     "title": "Paradox of Ministry",
-     "summary": "Paul's team seems sad yet keeps rejoicing, poor yet enriches many, owning nothing yet having everything."
-    },
-    {
-     "title": "Holiness",
-     "summary": "Believers should not be yoked with unbelievers, since right and wrong, light and darkness, have nothing in common."
-    }
-   ]
-  }
- },
  "7": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-4"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -168,45 +54,16 @@
    ],
    "themes": [
     {
+     "title": "Purity",
+     "summary": "Because of the promises God has made, Paul calls his readers to wash away everything that stains body and spirit and to carry holy living through to completion out of reverence."
+    },
+    {
      "title": "Encouragement",
      "summary": "God, who lifts up the downcast, refreshed Paul through Titus's arrival and through the news Titus brought of the Corinthians' concern for him."
     },
     {
      "title": "Repentance",
      "summary": "Grief that reflects God's own view leads to a turnaround that brings rescue and leaves no regret, whereas worldly sorrow ends in death."
-    }
-   ]
-  }
- },
- "13": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "4, 9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Announcing his third visit, Paul warns that he will deal firmly with those who have kept on sinning, since Christ, though crucified in weakness, lives by God's power.",
-    "Paul challenges the Corinthians to test whether they are truly living in the faith, expressing hope they will pass, and prays that they do right regardless of how Paul himself appears.",
-    "Paul ends the letter with parting encouragements to restore their unity and live peaceably, a note that God of love and peace will be with them, and a blessing involving Father, Son and Spirit."
-   ],
-   "keyTakeaways": [
-    "Christ's crucifixion in weakness and resurrection in power is a pattern for how God works through weak people.",
-    "Before evaluating others, believers are invited to honestly examine their own faith and whether Christ is living in them.",
-    "A good leader cares more about people doing right than about looking successful himself.",
-    "Paul's closing blessing names the Father, the Son and the Holy Spirit together, each giving something to the church."
-   ],
-   "themes": [
-    {
-     "title": "Self-Examination",
-     "summary": "Instead of demanding proof from Paul, the Corinthians are told to check whether they themselves are in the faith, since Jesus Christ is present in them unless they fail the test."
-    },
-    {
-     "title": "Peace",
-     "summary": "Paul's farewell calls for restoration, shared mind and a peaceful life together, promising that the God of love and peace will be among them."
     }
    ]
   }

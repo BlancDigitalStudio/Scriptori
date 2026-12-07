@@ -61,8 +61,8 @@
     "matches": {
      "NIV": [
       "of the lord of all the earth",
-      "the ark of the lord",
-      "that the living god is"
+      "that the living god is",
+      "the ark of the lord"
      ],
      "OriginalGuide": [
       "that the living god is"
@@ -521,23 +521,7 @@
   ]
  },
  "18": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Before the remaining land was divided, the whole community gathered at Shiloh and set up the tabernacle there, putting the place of worship in view as the next stage of settlement began.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "gathered at shiloh and set up the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.19,
-    "kjvQuote": [
-     "at shiloh and set up the tabernacle"
-    ]
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -595,23 +579,6 @@
  "21": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "The Levites received no single territory but forty-eight towns spread through the other tribes' land, because the LORD had commanded through Moses that Israel provide homes for them.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the lord had commanded through moses",
-      "the levites received no"
-     ],
-     "OriginalGuide": [
-      "the levites received no"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "As He had sworn to their ancestors, the LORD gave Israel peace on every border, with no enemy able to hold out against them.",
@@ -643,8 +610,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "devoted to the lord",
-      "east of the jordan"
+      "east of the jordan",
+      "devoted to the lord"
      ],
      "EverydayScripture": [
       "reuben gad and half of manasseh",

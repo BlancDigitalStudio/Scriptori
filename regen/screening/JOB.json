@@ -694,15 +694,6 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "Elihu becomes angry at Job for defending himself rather than God, and at the friends for condemning Job without an answer.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 1,
     "text": "Elihu argues that understanding comes from the breath of the Almighty within a person, so gray hair does not guarantee insight or sound judgment.",
     "risk": "elevated",
@@ -718,7 +709,9 @@
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Anger"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",

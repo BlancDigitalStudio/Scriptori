@@ -1,33 +1,6 @@
 {
  "1": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The prophet asks how long he must call for help while seeing wrongdoing, strife and a justice system that never delivers.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "asks how long he must"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Habakkuk is puzzled because the LORD's eyes are too pure to watch evil, yet he seems silent as the wicked swallow people more upright than themselves.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "eyes are too pure to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.19,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

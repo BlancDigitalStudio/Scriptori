@@ -17,15 +17,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Paul portrays Christ as the visible likeness of the unseen God, the creator and sustainer of everything, the head of the church, and the one through whom all things are brought into peace with God.",
+    "text": "Paul presents Christ as the visible likeness of the unseen God, the maker and sustainer of everything, and the one whose cross brings peace and reconciles even former enemies, provided they hold firmly to the hope.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "of the unseen god the",
-      "the head of the church"
+      "of the unseen god the"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
    }
   ],
@@ -49,8 +48,8 @@
      ],
      "OriginalGuide": [
       "look wise but cannot",
-      "not let anyone judge",
-      "let anyone judge them"
+      "let anyone judge them",
+      "not let anyone judge"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -88,18 +87,18 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Because believers have been raised with Christ, who is seated at God's right hand, they are told to direct their desires and thinking toward what is above instead of what is on earth.",
+    "text": "Since believers have been raised with Christ, who sits at God's right hand, Paul tells them to aim their desires at the realm above rather than at earthly concerns.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "have been raised with christ"
      ],
      "OriginalGuide": [
-      "is seated at gods right hand",
-      "have been raised with christ"
+      "have been raised with christ",
+      "at gods right hand"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
@@ -111,21 +110,7 @@
   ]
  },
  "4": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul closes by introducing Tychicus and Onesimus as messengers, sending greetings from his coworkers, praising Epaphras's prayers, asking that the letter be shared with Laodicea, and urging Archippus to complete his task.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "that the letter be shared with laodicea"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Prayer"
   ],
