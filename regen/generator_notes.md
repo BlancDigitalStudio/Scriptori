@@ -412,3 +412,7 @@
 ## Psalms redo (76 items regenerated from KJV after the process incident)
 - PSA 49:15 "grave's grip" — afterlife vs early death debated. PSA 58:10-11, 137 violence described plainly, not modelled.
 - PSA 53 "Universal Sin" kept away from Rom 3 phrasing. PSA 129:4 cords interpretation.
+
+## Fix-round notes (Pauline epistles)
+- 1CO 11, EPH 5 neutral on application. 1CO 14 neutral on cessation. 1CO 5 discipline aim per text. ROM 9 election not elaborated.
+- 1TH 4 "Christ's Return" summary close to vv16-17 description, no scheme.

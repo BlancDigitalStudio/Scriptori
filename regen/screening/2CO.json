@@ -2,68 +2,36 @@
  "1": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Paul praises God as the Father of mercies who comforts his people in every trouble, so they in turn can comfort others with the comfort they have received.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "comforts his people in",
-      "in every trouble so",
-      "can comfort others with"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.6,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Paul describes a crushing ordeal in Asia that made him expect to die, which taught him to rely on God who raises the dead, and he thanks the Corinthians for their prayers.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "on god who raises the dead"
-     ],
-     "OriginalGuide": [
-      "on god who raises the dead"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "Situations beyond our control can teach us to stop leaning on ourselves and to trust the God who brings the dead to life.",
+    "text": "Paul's brush with death taught him that running out of personal resources can be a gift, because it moves a person away from self-reliance and toward the God who raises the dead.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The Father of mercies comforts believers in all their hardships so they can comfort anyone else who is struggling.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Paul felt sentenced to death so that he would stop trusting himself and trust God who raises the dead.",
-    "risk": "elevated",
     "matches": {
      "NIV": [
       "god who raises the dead"
      ],
      "OriginalGuide": [
-      "god who raises the dead"
+      "the god who raises the dead"
      ]
     },
-    "maxSeqSimToOriginal": 0.61,
+    "maxSeqSimToOriginal": 0.32,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Paul calls God the Father of compassion who meets believers in every trouble so that they can then offer the same help to others in distress.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the father of compassion"
+     ],
+     "OriginalGuide": [
+      "in every trouble so that",
+      "the father of compassion"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    },
    {
@@ -76,8 +44,8 @@
       "yes in christ and"
      ],
      "OriginalGuide": [
-      "finds its yes in christ",
-      "say amen to gods glory"
+      "say amen to gods glory",
+      "finds its yes in christ"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
@@ -111,14 +79,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Paul asks the church to forgive and comfort the offender so that excessive grief does not overwhelm him.",
+    "text": "Since the offender has endured enough rebuke from the majority, Paul asks the church to forgive him, comfort him and show him love before sorrow overwhelms him.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "asks the church to forgive and comfort"
+      "asks the church to forgive"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    }
   ],
@@ -136,62 +104,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul says he needs no letters of recommendation, because the Corinthian believers themselves are a letter from Christ written by the Spirit on human hearts.",
+    "text": "Paul says he needs no recommendation letters, because the transformed Corinthians themselves are the proof of his work, a letter from Christ written by the Spirit on human hearts.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "are a letter from christ"
-     ],
      "OriginalGuide": [
       "written by the spirit on human hearts"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Comparing the old covenant, carved on stone and shining on Moses' face with a fading glory, to the new covenant of the Spirit, Paul says the new carries far greater and lasting glory.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "comparing the old covenant"
-     ],
-     "OriginalGuide": [
-      "the new covenant of the spirit"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Unlike Moses who veiled his face, believers speak openly; when people turn to the Lord the veil is removed, and the Spirit gradually transforms them into the Lord's likeness.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to the lord the veil is"
-     ],
-     "EverydayScripture": [
-      "the veil is removed"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Adequacy for God's work comes from God, not from our own talent or confidence.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "comes from god not from"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    },
    {
@@ -205,50 +125,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Spiritual change is often gradual; as believers keep looking at the Lord's glory, the Spirit steadily reshapes them to resemble him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "at the lords glory the spirit"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The Corinthians are like a letter from Christ, written by the Spirit of the living God on hearts rather than in ink on stone.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the spirit of the living god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God made Paul a competent servant of a new covenant based on the Spirit, since the written code kills while the Spirit gives life.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "of a new covenant",
-      "the spirit gives life"
-     ],
-     "OriginalGuide": [
-      "of a new covenant",
-      "the spirit gives life"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.6,
     "kjvQuote": []
    }
   ],
@@ -266,25 +142,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Because God gave him this ministry in mercy, Paul refuses to lose heart or use deception, and he explains that the gospel is hidden only to those whose minds are blinded by the god of this age.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the god of this age"
-     ],
-     "EverydayScripture": [
-      "to lose heart or"
-     ],
-     "OriginalGuide": [
-      "are blinded by the god of this age"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "text": "The treasure of the gospel is carried in fragile human containers, so that the power is clearly God's; Paul is pressed and struck down yet never crushed or destroyed.",
     "risk": "needs_review",
@@ -294,32 +151,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul does not give up, because although his outer self is wearing out, his inner self is renewed daily, and present troubles are producing an eternal glory unseen for now.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "paul does not give up because"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Paul says this treasure is held in breakable pottery so it is plain that the surpassing power belongs to God, not to people.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "that the surpassing power belongs to god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    }
   ],
@@ -333,52 +164,16 @@
  "5": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Driven by Christ's love, who died for all, Paul declares that anyone in Christ is a new creation and that God has given believers the message of reconciliation as Christ's ambassadors.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the message of reconciliation",
-      "is a new creation"
-     ],
-     "EverydayScripture": [
-      "is a new creation"
-     ],
-     "OriginalGuide": [
-      "anyone in christ is a new creation and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "Christ's love is a driving force that redirects life away from self and toward the one who died and rose.",
+    "text": "Because Christ gave his life for everyone, those who receive that gift are freed from the habit of living to please themselves, and their purpose shifts toward the one who died and rose.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "the one who died and rose"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Anyone united with Christ is a brand-new creation; the old has gone and what is new has arrived.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "new creation the old has gone"
-     ],
-     "EverydayScripture": [
-      "new creation the old has gone and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    },
    {
@@ -392,15 +187,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "God made the sinless Christ to be sin on our behalf so that in him we might share God's righteousness.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    }
   ],
@@ -418,52 +204,16 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Paul urges the Corinthians not to receive God's grace in vain, because now is the time of God's favor and the day of salvation.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "not to receive gods grace in vain",
-      "now is the time of gods favor"
-     ],
-     "EverydayScripture": [
-      "and the day of salvation",
-      "paul urges the corinthians"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
-    "text": "Paul commends his ministry through the hardships he has endured and the godly qualities shown in them, living in paradoxes like being sorrowful yet always rejoicing, poor yet making many rich.",
+    "text": "Paul lists the hardships, virtues and paradoxes that mark his service, then appeals warmly for the Corinthians to open their hearts to him as he has opened his to them.",
     "risk": "elevated",
     "matches": {
-     "NIV": [
-      "sorrowful yet always rejoicing poor yet making many rich"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul warns believers not to be bound together with unbelievers in ways that compromise them, since they are the temple of the living God, who promises to be their Father.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "are the temple of the living god"
-     ],
      "OriginalGuide": [
-      "the temple of the living god"
+      "for the corinthians to open their hearts to him"
      ]
     },
-    "maxSeqSimToOriginal": 0.25,
-    "kjvQuote": [
-     "are the temple of the living god"
-    ]
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -480,74 +230,37 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul calls believers to cleanse themselves and pursue holiness in reverence for God, and asks the Corinthians to make room for him in their hearts since he has wronged no one.",
-    "risk": "elevated",
+    "text": "Paul opens by urging the Corinthians to clean away anything that defiles body or spirit and to pursue holiness out of reverence for God, while asking them to make room for him in their affections.",
+    "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "believers to cleanse themselves"
+     "NIV": [
+      "holiness out of reverence for god"
      ],
      "OriginalGuide": [
-      "asks the corinthians to make room for him in their hearts",
-      "and asks the corinthians to make room for him"
+      "to make room for him in their"
      ]
     },
-    "maxSeqSimToOriginal": 0.67,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Genuine repentance shows itself in concrete change, earnestness and a desire to make things right.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "earnestness and a desire to make things right"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Since believers hold these promises, they should purify themselves from everything that defiles body and spirit, completing holiness out of reverence for God.",
+    "text": "Given God's promises, Paul calls believers to wash away whatever stains body or spirit and to bring holiness to completion out of reverence for God.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "holiness out of reverence for god"
+      "out of reverence for god"
      ]
     },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God, who comforts those who are downcast, encouraged Paul through Titus's arrival.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "god who comforts those who are"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Sorrow that comes from God produces a repentance leading to salvation that leaves no regret, while the world's sorrow produces death.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "sorrow that comes from god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Encouragement",
+   "Repentance"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -570,15 +283,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "God values a willing heart and measures a gift by what someone has, not by what they lack.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.59,
     "kjvQuote": []
    }
   ],
@@ -614,8 +318,8 @@
       "god for his indescribable gift"
      ],
      "EverydayScripture": [
-      "believers in jerusalem and",
-      "paul explains that the"
+      "paul explains that the",
+      "believers in jerusalem and"
      ],
      "OriginalGuide": [
       "meet the needs of"
@@ -623,28 +327,10 @@
     },
     "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Each person should give what they have decided in their heart, not reluctantly or under pressure, because God loves a joyful giver.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "not reluctantly or under"
-     ],
-     "EverydayScripture": [
-      "heart not reluctantly or under"
-     ],
-     "OriginalGuide": [
-      "or under pressure because god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
+   "Willing Giving",
    "Thanksgiving"
   ],
   "sources": [
@@ -654,24 +340,7 @@
   ]
  },
  "10": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The authority the Lord gave Paul was meant for building the church up, not for tearing it down.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the authority the lord gave"
-     ],
-     "OriginalGuide": [
-      "the authority the lord gave"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.6,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -680,43 +349,7 @@
   ]
  },
  "11": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Paul explains why he preached to them free of charge and exposes his rivals as false apostles, noting that even Satan disguises himself as an angel of light.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "as an angel of light"
-     ],
-     "EverydayScripture": [
-      "that even satan disguises himself as"
-     ],
-     "OriginalGuide": [
-      "as an angel of light"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Paul is not surprised by false apostles, since Satan himself masquerades as an angel of light.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "satan himself masquerades as an angel of light"
-     ],
-     "OriginalGuide": [
-      "masquerades as an angel of light"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -725,47 +358,7 @@
   ]
  },
  "12": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The Lord told Paul that his grace was all Paul needed, because divine power reaches its full strength in weakness.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "paul that his grace"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "To keep Paul from becoming conceited over his revelations, he was given a thorn in the flesh, a messenger of Satan to torment him.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "flesh a messenger of satan to torment"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.18,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Paul says he will gladly spend everything, even himself, for the Corinthians, though the more he loves them the less they seem to love him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "paul says he will gladly spend everything"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -777,86 +370,50 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "text": "Paul urges the Corinthians to test themselves to see whether they are truly in the faith, and prays they will do what is right whatever others think of him.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "paul urges the corinthians to"
-     ],
-     "OriginalGuide": [
-      "test themselves to see whether they are"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.52,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
-    "text": "Paul closes by urging them to mature, be encouraged, agree and live in peace, and blesses them with the grace of Christ, the love of God and the fellowship of the Holy Spirit.",
+    "text": "Paul ends the letter with parting encouragements to restore their unity and live peaceably, a note that God of love and peace will be with them, and a blessing involving Father, Son and Spirit.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "the love of god and the fellowship of the holy spirit"
-     ],
-     "EverydayScripture": [
-      "of the holy spirit"
+      "god of love and peace will be with"
      ],
      "OriginalGuide": [
-      "agree and live in peace and"
+      "god of love and peace will be with them"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Paul tells the Corinthians to test themselves to see if they are in the faith and to recognize that Jesus Christ is in them.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "test themselves to see"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.78,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Christ was crucified in weakness but now lives by God's power, and those weak in him will live with him by that same power.",
-    "risk": "needs_review",
+    "text": "Christ was put to death in weakness yet lives by God's power, and those united with him share that pattern, being weak in him while living by divine strength.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
       "lives by gods power"
      ],
-     "EverydayScripture": [
-      "christ was crucified in weakness"
-     ],
      "OriginalGuide": [
-      "christ was crucified in weakness",
-      "lives by gods power and"
+      "in weakness yet lives by gods power and"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Paul's farewell calls them to restoration, encouragement, unity and peace, promising that the God of love and peace will be with them.",
+    "text": "Paul's farewell calls for restoration, shared mind and a peaceful life together, promising that the God of love and peace will be among them.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "the god of love and peace will be with"
+      "the god of love and peace will be"
      ],
      "OriginalGuide": [
-      "the god of love and peace will be with them"
+      "the god of love and peace will be"
      ]
     },
-    "maxSeqSimToOriginal": 0.61,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],

@@ -2,16 +2,6 @@
  "1": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-7"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "8-11"
-   },
-   {
     "field": "keyTakeaways",
     "index": 2,
     "refs": "9-10"
@@ -21,16 +11,12 @@
     "index": 0,
     "refs": "4, 3, 5",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "9, 8, 10",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "After greeting the Corinthians, Paul praises God as the source of every comfort and explains that the relief he receives in hardship is meant to overflow to others who suffer.",
+    "Paul tells about a crushing ordeal in Asia that brought him close to death, and he credits God's rescue and the Corinthians' prayers for bringing him through.",
     "Defending himself against charges of being unreliable for changing his travel plans, Paul points to God's faithfulness in Christ, in whom all God's promises are confirmed, and says he stayed away to spare them."
    ],
    "keyTakeaways": [
@@ -40,6 +26,10 @@
     "Leaders are meant to work alongside people for their joy, not to control their faith."
    ],
    "themes": [
+    {
+     "title": "Reliance on God",
+     "summary": "Facing what felt like a death sentence in Asia stripped Paul of any trust in himself and pushed him to depend on the God who brings the dead back to life."
+    },
     {
      "title": "God's Promises",
      "summary": "Every one of God's promises finds its yes in Christ, and through him believers say amen to God's glory."
@@ -86,136 +76,31 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-6"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "7-11"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "12-18"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "5-6"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "18"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 2",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "6, 8-9",
-    "summary": "sentence"
    }
   ],
   "keep": {
-   "mainIdeas": [],
+   "mainIdeas": [
+    "Paul compares the old arrangement at Sinai, which was glorious yet temporary and ended in condemnation, with the Spirit-given arrangement whose splendor is far greater and which stays.",
+    "Paul contrasts Moses covering his face with the openness of believers, observing that a veil still lies over many minds, though turning to the Lord lifts it and brings freedom."
+   ],
    "keyTakeaways": [
     "The best evidence of genuine ministry is not credentials but changed lives that anyone can read.",
-    "Rules on their own can only condemn, but the Spirit brings life and real freedom."
+    "Ability to serve others does not come from our own talent or résumé; Paul insists any competence for ministry is supplied by God, which keeps leaders humble and dependent.",
+    "Rules on their own can only condemn, but the Spirit brings life and real freedom.",
+    "Becoming more like Christ is a slow process fueled by looking steadily at the Lord, and the Spirit, not sheer willpower, is the one who does the changing."
    ],
    "themes": [
+    {
+     "title": "Living Testimony",
+     "summary": "Paul needs no letters of introduction because the Corinthian believers themselves, inscribed by the Spirit on their hearts, are a message everyone can read."
+    },
+    {
+     "title": "New Covenant",
+     "summary": "The arrangement carried out by the Spirit offers life, whereas the written code engraved on stone could only expose guilt, and so the new one outshines the old."
+    },
     {
      "title": "Transformation",
      "summary": "With unveiled faces gazing at the Lord's glory, believers are being remade into his image with ever-increasing glory by the Spirit."
-    }
-   ]
-  }
- },
- "4": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-6"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "16-18"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7, 8-9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The treasure of the gospel is carried in fragile human containers, so that the power is clearly God's; Paul is pressed and struck down yet never crushed or destroyed."
-   ],
-   "keyTakeaways": [
-    "Honest ministry does not need manipulation or tricks; it simply sets out the truth before God and people's consciences.",
-    "The focus of Christian witness is Jesus as Lord, with messengers seeing themselves as servants rather than the main attraction.",
-    "Human weakness does not disqualify someone from carrying God's message; it actually makes clear where the power comes from.",
-    "Faith does not deny hardship; Paul names real pressure and confusion while insisting they do not have the final say.",
-    "Fixing our attention on what is unseen and eternal can change how heavy present troubles feel."
-   ],
-   "themes": [
-    {
-     "title": "Light of Christ",
-     "summary": "The God who called light out of darkness has shone in believers' hearts, revealing his glory in the face of Jesus Christ."
-    },
-    {
-     "title": "Eternal Perspective",
-     "summary": "Believers fix their eyes on what cannot be seen, because visible things are temporary but the unseen lasts forever."
-    }
-   ]
-  }
- },
- "5": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "14-21"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "14-15"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "17, 16",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "21, 14-15",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul contrasts the present body, a tent that groans and wears out, with an eternal home from God, and says the Spirit is God's guarantee of that future life.",
-    "Believers live by faith, preferring to be at home with the Lord, and they aim to please him because everyone will appear before Christ's judgment seat."
-   ],
-   "keyTakeaways": [
-    "Longing for something better is not a lack of faith; Paul openly groans under the weight of mortal life while trusting God's promise.",
-    "Living by faith means trusting what God has said even when we cannot yet see the outcome.",
-    "Knowing we will give an account to Christ is meant to shape how we live now, motivating us to please him.",
-    "In Christ, a person's past does not have the final say; God makes them part of his new creation."
-   ],
-   "themes": [
-    {
-     "title": "Reconciliation",
-     "summary": "God was in Christ bringing the world back to himself, not counting people's sins against them, and he entrusted this message to believers."
     }
    ]
   }
@@ -224,22 +109,15 @@
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-2"
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "refs": "3-13"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "14-18"
    }
   ],
   "keep": {
-   "mainIdeas": [],
+   "mainIdeas": [
+    "Paul, working alongside God, urges the Corinthians not to let the grace they received go to waste, since the time God has chosen to help is now.",
+    "Paul warns believers against binding themselves to unbelievers in ways that compromise loyalty to God, because the church is his living temple and he promises to be a Father to those who separate themselves."
+   ],
    "keyTakeaways": [
     "God's grace calls for a response today; delaying or treating it lightly misses the opportunity he is offering now.",
     "Integrity in ministry is proven less by success than by patience, kindness and sincere love under pressure.",
@@ -271,26 +149,9 @@
     "refs": "1-4"
    },
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "11"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "1",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "6, 7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "10, 9, 11",
     "summary": "sentence"
    }
   ],
@@ -302,223 +163,35 @@
    "keyTakeaways": [
     "Even courageous people have seasons of conflict outside and fear inside, and God often comforts them through other people.",
     "Not all sorrow is the same: grief that turns us toward God brings healing, while grief that only regrets leads nowhere good.",
+    "A change of heart often shows up as energy, such as eagerness to put things right and concern for justice, and Paul notices and affirms these signs in the Corinthians.",
     "Confronting people honestly and later expressing confidence in them can strengthen a relationship rather than end it."
    ],
-   "themes": []
-  }
- },
- "8": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "12"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul tells the Corinthians about the Macedonian churches, who despite severe trials and deep poverty gave joyfully and beyond their means, first giving themselves to the Lord.",
-    "Pointing to Jesus, who was rich yet became poor for their sake, Paul encourages the Corinthians to finish the gift they had eagerly started, giving according to what they have so that needs are balanced.",
-    "Paul explains that Titus and two trusted brothers chosen by the churches will handle the gift, so that everything is done honorably before both the Lord and people."
-   ],
-   "keyTakeaways": [
-    "Generosity is not limited to the well-off; the Macedonians gave richly out of hardship and poverty.",
-    "Real generosity starts with giving ourselves to the Lord before giving our money.",
-    "Christian giving aims at fairness, where one group's surplus meets another's need, knowing roles may someday reverse.",
-    "Handling shared money with transparency and accountability is part of honoring God in public life."
-   ],
    "themes": [
     {
-     "title": "Grace of Giving",
-     "summary": "Though in severe hardship and extreme poverty, the Macedonian churches overflowed with joy and generous giving."
+     "title": "Encouragement",
+     "summary": "God, who lifts up the downcast, refreshed Paul through Titus's arrival and through the news Titus brought of the Corinthians' concern for him."
     },
     {
-     "title": "Christ's Example",
-     "summary": "Jesus was rich, yet for the Corinthians' sake he became poor, so that through his poverty they might become rich."
-    },
-    {
-     "title": "Integrity",
-     "summary": "Paul takes care to do what is honorable not only in the Lord's sight but also in the eyes of people."
+     "title": "Repentance",
+     "summary": "Grief that reflects God's own view leads to a turnaround that brings rescue and leaves no regret, whereas worldly sorrow ends in death."
     }
    ]
-  }
- },
- "9": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7, 5",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul tells the Corinthians that he has sent brothers ahead so their promised gift will be ready, since he has boasted to the Macedonians about their eagerness.",
-    "Using the image of sowing and reaping, Paul encourages them to give freely and cheerfully as they decide in their hearts, trusting God to supply what they need for every good work.",
-    "Paul explains that the gift will meet the needs of believers in Jerusalem and lead to many thanksgivings, prayers and praise to God, and he thanks God for his indescribable gift."
-   ],
-   "keyTakeaways": [
-    "God cares about the attitude behind a gift; he delights in giving that is willing and glad rather than reluctant or forced.",
-    "God's provision is pictured as supplying enough for life and more for doing good, not as a reward to hoard.",
-    "A generous act goes further than meeting a need; it causes others to thank and praise God.",
-    "Giving creates bonds; those who receive pray for and long for those who gave.",
-    "All human generosity points back to God's own gift, which is greater than words can express."
-   ],
-   "themes": [
-    {
-     "title": "God's Provision",
-     "summary": "God is able to make every grace overflow so that, having enough in everything, believers can overflow in good works."
-    },
-    {
-     "title": "Thanksgiving",
-     "summary": "Paul ends by thanking God for his gift that is beyond description."
-    }
-   ]
-  }
- },
- "10": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8, 10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Appealing by Christ's gentleness, Paul answers critics who call him timid in person but bold in letters, and says he fights with spiritual weapons that tear down arguments raised against knowing God.",
-    "Paul insists his authority from the Lord is for building the Corinthians up, not tearing them down, and that he will act in person just as firmly as he writes.",
-    "Refusing to compare himself with self-promoting rivals, Paul stays within the field God assigned him, hoping to preach beyond Corinth, and says only the Lord's approval truly counts."
-   ],
-   "keyTakeaways": [
-    "Spiritual battles are not won with the same tools the world uses, like pressure or manipulation, but with God's power and truth.",
-    "Following Christ involves the mind; part of discipleship is bringing our thoughts under his leadership.",
-    "Measuring ourselves by comparing with others is a trap that Paul calls unwise.",
-    "Recognition that matters comes from the Lord, not from our own self-promotion."
-   ],
-   "themes": [
-    {
-     "title": "Spiritual Warfare",
-     "summary": "The weapons Paul uses are not worldly but carry God's power to demolish strongholds."
-    },
-    {
-     "title": "Comparison",
-     "summary": null
-    }
-   ]
-  }
- },
- "11": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "7-15"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "14, 13, 15",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul confesses a godly jealousy for the Corinthians, fearing that, like Eve deceived by the serpent, they are being led away from sincere devotion to Christ by those preaching a different Jesus.",
-    "Reluctantly playing the fool, Paul lists his credentials, not achievements but beatings, imprisonments, shipwrecks, dangers, hunger and daily concern for the churches, ending with his humiliating escape from Damascus."
-   ],
-   "keyTakeaways": [
-    "Spiritual deception often comes subtly, drawing people away from a simple, sincere devotion to Christ.",
-    "Evil does not always look evil; it can come dressed as something bright and good, so discernment is necessary.",
-    "Paul's résumé is a list of sufferings, which turns upside down the usual idea of what makes a leader impressive.",
-    "Behind the dramatic dangers, Paul carried a constant, quieter weight: caring for the churches and feeling others' weakness as his own.",
-    "Paul chose to boast about his weaknesses, even an undignified escape in a basket, rather than his strengths."
-   ],
-   "themes": [
-    {
-     "title": "Devotion to Christ",
-     "summary": "Paul fears the Corinthians' minds could be led astray from pure devotion to Christ, as the serpent deceived Eve."
-    },
-    {
-     "title": "Suffering for Christ",
-     "summary": "Paul recounts being whipped, beaten with rods, stoned once and shipwrecked three times, even spending a night and day adrift at sea."
-    }
-   ]
-  }
- },
- "12": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "9, 8",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7, 5-6",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "15, 14",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul tells of a man in Christ, generally understood to be himself, caught up to paradise fourteen years earlier, but he refuses to boast in such visions.",
-    "To keep him from pride, Paul was given a thorn in the flesh; when he begged three times for its removal, the Lord answered that his grace was enough and his power works best in weakness.",
-    "Paul defends his ministry among them, says he seeks them rather than their money, and fears that on his coming visit he will find quarreling and unrepented immorality."
-   ],
-   "keyTakeaways": [
-    "Extraordinary spiritual experiences are not the measure of a believer; Paul preferred to be judged by what people could see in his life.",
-    "God does not always remove what we ask him to take away, but he gives grace that is enough to carry us.",
-    "Weakness can become the very place where Christ's power is most clearly seen.",
-    "Real love for people seeks their good, not their resources, and keeps giving even when it is not returned.",
-    "Paul's warnings about sin and division came from grief, not superiority; he feared mourning over those who had not repented."
-   ],
-   "themes": []
   }
  },
  "13": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "5-10"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "11-14"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 6",
-    "summary": "sentence"
-   },
-   {
     "field": "themes",
     "index": 1,
     "refs": "4, 9",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "11, 14",
     "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "Announcing his third visit, Paul warns that he will deal firmly with those who have kept on sinning, since Christ, though crucified in weakness, lives by God's power."
+    "Announcing his third visit, Paul warns that he will deal firmly with those who have kept on sinning, since Christ, though crucified in weakness, lives by God's power.",
+    "Paul challenges the Corinthians to test whether they are truly living in the faith, expressing hope they will pass, and prays that they do right regardless of how Paul himself appears.",
+    "Paul ends the letter with parting encouragements to restore their unity and live peaceably, a note that God of love and peace will be with them, and a blessing involving Father, Son and Spirit."
    ],
    "keyTakeaways": [
     "Christ's crucifixion in weakness and resurrection in power is a pattern for how God works through weak people.",
@@ -526,7 +199,16 @@
     "A good leader cares more about people doing right than about looking successful himself.",
     "Paul's closing blessing names the Father, the Son and the Holy Spirit together, each giving something to the church."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "Self-Examination",
+     "summary": "Instead of demanding proof from Paul, the Corinthians are told to check whether they themselves are in the faith, since Jesus Christ is present in them unless they fail the test."
+    },
+    {
+     "title": "Peace",
+     "summary": "Paul's farewell calls for restoration, shared mind and a peaceful life together, promising that the God of love and peace will be among them."
+    }
+   ]
   }
  }
 }

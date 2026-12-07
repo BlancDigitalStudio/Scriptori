@@ -4,32 +4,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "God has revealed his long-hidden plan to bring everything in heaven and earth together under Christ, and believers are marked with the Holy Spirit as a down payment on their inheritance.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "christ and believers are marked with the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul prays that the Ephesians would understand their hope, their worth to God, and the same power that raised Jesus from the dead and seated him above every authority as head of the church.",
+    "text": "Paul describes God's secret plan, now disclosed, to eventually unite everything in heaven and on earth under Christ, with Jewish and Gentile believers alike receiving the Spirit as a pledge of their inheritance.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "from the dead and seated him"
-     ],
-     "EverydayScripture": [
-      "paul prays that the"
+      "in heaven and on earth"
      ],
      "OriginalGuide": [
-      "the same power that raised",
-      "him above every authority",
-      "paul prays that the"
+      "in heaven and on earth under christ"
      ]
     },
     "maxSeqSimToOriginal": 0.38,
@@ -48,14 +30,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Salvation is a gift received through faith rather than earned by effort, and those rescued are God's handiwork, newly made in Christ for the good deeds he planned for them.",
+    "text": "Paul explains that this rescue is a gift received through trust, not a reward for effort, and that it produces people shaped by God to carry out the good deeds he prepared ahead of time.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "salvation is a gift received through faith"
+      "is a gift received through"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    },
    {
@@ -90,24 +72,25 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Former outsiders now share citizenship with God's people and belong to his family, which is built on the apostles and prophets with Christ as cornerstone.",
+    "text": "Former outsiders are now full fellow citizens and members of God's family, a building resting on the apostles and prophets with Christ as the cornerstone and God's Spirit living inside.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "the apostles and prophets with christ",
-      "with gods people and"
+      "and members of gods"
      ],
      "OriginalGuide": [
-      "with gods people and"
+      "fellow citizens and members of gods"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
    "Grace",
-   "Reconciliation"
+   "Reconciliation",
+   "Belonging"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -125,19 +108,6 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The once-hidden mystery is that Gentiles are co-heirs, members of the same body, and fellow sharers in God's promise in Christ.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "hidden mystery is that gentiles"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -152,14 +122,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The ascended Christ gave the church apostles, prophets, evangelists, pastors and teachers to equip every believer for service so the whole body grows to maturity in truth and love.",
+    "text": "Christ has given each believer a share of grace and has provided leaders to equip everyone for service, so that the church grows steady, truthful and healthy as each part does its work.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "for service so the whole body grows"
+     "NIV": [
+      "as each part does its work"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    }
   ],
@@ -173,51 +143,7 @@
   ]
  },
  "5": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul addresses wives and husbands, calling wives to respect and yield to their husbands and husbands to love their wives sacrificially, as Christ loved and gave himself for the church.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "to love their wives sacrificially"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Being filled with the Spirit shows up in very ordinary ways: singing together, thanking God in everything, and putting others ahead of oneself.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "being filled with the spirit shows up in"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Husbands are to love their wives the way Christ loved the church and handed himself over for her sake.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "christ loved the church and"
-     ],
-     "OriginalGuide": [
-      "love their wives the way christ loved the church and",
-      "husbands are to love their wives"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.76,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Imitating God",
    "Wise Living"
@@ -229,27 +155,7 @@
   ]
  },
  "6": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul urges believers to be strong in the Lord and put on God's full armor to stand against spiritual evil, praying constantly, including for his own bold witness as a prisoner.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "be strong in the lord and"
-     ],
-     "EverydayScripture": [
-      "to be strong in the lord and"
-     ],
-     "OriginalGuide": [
-      "to stand against spiritual evil"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.25,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

@@ -1,86 +1,10 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "25, 23",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul introduces himself to the believers in Rome as an apostle set apart for the good news about Jesus, the descendant of David shown to be God's Son by rising from the dead.",
-    "Paul tells the Roman church he prays for them constantly, has long wanted to visit, and is eager to share the gospel there because it is God's saving power for everyone who trusts.",
-    "Paul then explains that God's anger is directed at people who push away the truth about him that creation makes plain, trade worship of God for idols, and are handed over to spiraling corruption."
-   ],
-   "keyTakeaways": [
-    "The message about Jesus is not a set of good ideas to be embarrassed about but God's own power at work to rescue anyone who believes, whatever their background.",
-    "Paul expected encouragement to flow both ways when he visited; even an apostle saw himself as someone who would be strengthened by the faith of ordinary believers.",
-    "The world around us is not silent about God; its order and power point to a Maker, which means no one can honestly claim there was nothing to notice.",
-    "Ingratitude is treated as a root problem: when people stop thanking God, their thinking goes dark, and they end up worshiping things God created instead of God himself.",
-    "One of the most sobering forms of judgment is God letting people have what they insist on, so that sin itself becomes the consequence of turning away from him."
-   ],
-   "themes": [
-    {
-     "title": "Gospel Power",
-     "summary": "Paul refuses to feel ashamed of the good news, because through it God rescues every believer, Jew first and Greek as well."
-    },
-    {
-     "title": "General Revelation",
-     "summary": "Since the world began, God's unseen strength and divine nature have been on display in the things he made, leaving people without an excuse."
-    }
-   ]
-  }
- },
- "2": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God judges every person fairly according to what they have done, without favoritism, whether they had the written law of Moses or only the law written on their conscience.",
-    "Paul confronts Jewish listeners who rely on having the law and circumcision while breaking that law, insisting that true belonging to God is a matter of the heart."
-   ],
-   "keyTakeaways": [
-    "It is easy to see sin clearly in others and miss it in ourselves; pointing a finger does not exempt anyone from the same standard.",
-    "When God holds back judgment, it is kindness with a purpose: it gives room to turn around, and treating it lightly hardens the heart.",
-    "God shows no favoritism; privilege, heritage and religious knowledge do not buy a lighter standard before him.",
-    "Teaching others what is right while living differently can bring God's name into disrepute among people watching from outside.",
-    "Outward religious marks matter little if the heart has not been changed; the approval that counts comes from God rather than from people."
-   ],
-   "themes": [
-    {
-     "title": "God's Kindness",
-     "summary": "Paul warns against looking down on God's rich patience, since his goodness is meant to draw people toward repentance."
-    },
-    {
-     "title": "Impartial Judgment",
-     "summary": "God does not play favorites, so Jew and Gentile alike will answer to him for good or evil done."
-    },
-    {
-     "title": "Heart Change",
-     "summary": "Real circumcision is an inward work of the Spirit on the heart, and it earns praise from God rather than from people."
-    }
-   ]
-  }
- },
  "3": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 1,
     "refs": "9-20"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "24, 28",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -101,111 +25,12 @@
      "summary": "Paul says everyone has sinned and missed the mark of God's glory, so in this there is no difference between people."
     },
     {
+     "title": "Justification",
+     "summary": "Being declared right before God is a free gift received through trust in what Christ accomplished, and it comes with no condition of keeping the law's requirements."
+    },
+    {
      "title": "Divine Justice",
      "summary": "By presenting Christ's sacrifice, God shows he remains just while also declaring right the person who trusts Jesus."
-    }
-   ]
-  }
- },
- "4": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 22",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul points to Abraham, who was counted righteous because he trusted God, and to David's words about the happiness of being forgiven, to show that righteousness is credited, not earned.",
-    "Abraham was declared righteous before he was circumcised, so he stands as father to all who believe, both circumcised and uncircumcised, and the promise rests on faith rather than law.",
-    "Though he and Sarah were far too old for children, Abraham kept trusting that God could do what he promised, and Paul says the same credit comes to those who believe in the risen Jesus."
-   ],
-   "keyTakeaways": [
-    "A wage is something owed, but God's acceptance is a gift; Paul's point is that God welcomes people who come with empty hands and trust him.",
-    "Forgiveness is described as true happiness: the relief of having wrongs covered and not counted against us.",
-    "Abraham's story shows that faith, not ancestry or ritual, is what unites God's family across ethnic lines.",
-    "Faith does not pretend hard facts are not there; Abraham looked honestly at his aging body and still chose to trust God's promise.",
-    "Jesus' death and resurrection belong together in our salvation: he was handed over because of our wrongs and raised to secure our standing with God."
-   ],
-   "themes": [
-    {
-     "title": "God's Promises",
-     "summary": "The promise is grounded in faith so that it rests on grace and stands secure for all of Abraham's spiritual descendants."
-    },
-    {
-     "title": "Persevering Faith",
-     "summary": "Abraham did not waver at God's promise through doubt but grew stronger in trust while honoring God."
-    }
-   ]
-  }
- },
- "5": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8, 6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Because believers have been declared right with God through faith, they now have peace with him, a secure place in his grace, and a hope that even hardship strengthens.",
-    "Paul shows how deep God's love goes: Christ died for people who were weak, ungodly and even hostile to God, and that reconciliation guarantees their future rescue.",
-    "Comparing Adam and Christ, Paul explains that one man's disobedience brought sin and death to all, while one man's obedience brings grace, righteousness and life that far outweigh the damage."
-   ],
-   "keyTakeaways": [
-    "Peace with God is not a mood that comes and goes; it is a settled relationship that Christ has secured, which believers can stand on even on bad days.",
-    "Hard seasons are not wasted; Paul traces a path from trouble to endurance, to tested character, to a hope that will not leave us embarrassed.",
-    "God did not wait for people to clean up before loving them; Christ died for them while they were still in the wrong.",
-    "Paul reasons from the greater to the lesser: if God made peace with his enemies at such cost, he will surely finish rescuing those he has already reconciled.",
-    "However large sin grows, God's grace is larger still; the story that began with Adam's failure does not get the last word."
-   ],
-   "themes": [
-    {
-     "title": "Peace with God",
-     "summary": "Having been declared right through faith, believers now live at peace with God because of what Jesus Christ has done."
-    },
-    {
-     "title": "Abounding Grace",
-     "summary": "The law made wrongdoing more visible, yet wherever sin piled up, God's grace overflowed even further."
-    }
-   ]
-  }
- },
- "6": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "15-23"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul rejects the idea that believers should keep sinning so grace can increase, explaining that through baptism they share in Christ's death and are raised to a new kind of life.",
-    "Since sin is no longer their master, believers are urged to stop offering their bodies to wrongdoing and instead offer themselves to God as people brought back from death."
-   ],
-   "keyTakeaways": [
-    "Grace is not permission to stay the same; being united with Christ changes who a believer is and where their loyalties belong.",
-    "Part of growing in faith is learning to see ourselves the way God does: finished with the old life and truly alive toward him.",
-    "Everyone serves something; the real question is not whether we will be devoted but to what, and where that devotion ultimately leads.",
-    "Sin pays out exactly what it has earned, but eternal life is never earned at all; it comes as God's gift through Jesus."
-   ],
-   "themes": [
-    {
-     "title": "New Life",
-     "summary": "Buried with Christ through baptism into his death, believers are meant to walk in a fresh life, just as he was raised by the Father's glory."
-    },
-    {
-     "title": "Freedom from Sin",
-     "summary": "Sin will not be in charge of believers, because they live under grace rather than under the law."
-    },
-    {
-     "title": "Eternal Life",
-     "summary": "Death is what sin pays its workers, while life without end is God's free gift through Christ Jesus."
     }
    ]
   }
@@ -216,12 +41,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "14-25"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "15, 19",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -237,6 +56,10 @@
    ],
    "themes": [
     {
+     "title": "Inner Conflict",
+     "summary": "Paul admits the gap between intention and action: the good he wants to carry out goes undone, while the wrong he dislikes keeps happening."
+    },
+    {
      "title": "Goodness of Law",
      "summary": "The law and each commandment are holy, right and good, even though sin misuses them."
     },
@@ -250,16 +73,6 @@
  "8": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-11"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "26-27"
-   },
-   {
     "field": "themes",
     "index": 2,
     "refs": "38-39, 35",
@@ -268,6 +81,7 @@
   ],
   "keep": {
    "mainIdeas": [
+    "Paul opens by explaining that Christ has dealt with sin's penalty, and that the Spirit now lives in his people, replacing a self-focused outlook with life and peace.",
     "The Spirit leads believers as God's adopted children and heirs with Christ, and he helps them in weakness while they and all creation wait for future glory.",
     "Paul closes with confidence that God is working out his purpose for those who love him and that no power or hardship can cut them off from his love in Christ."
    ],
@@ -275,6 +89,7 @@
     "For someone who belongs to Jesus, the verdict is already settled; guilt and shame no longer get to pronounce the final word.",
     "Believers relate to God not as nervous servants but as children who can call him Father, and the Spirit himself confirms that bond.",
     "Suffering is real and creation itself aches, but Paul measures present pain against a coming glory so great that the two hardly compare.",
+    "Prayer does not depend on having the right words; when believers run out of language, the Spirit steps in, and God, who sees the heart, understands the request.",
     "Paul does not promise a life free of danger or loss; he promises that none of those things can pull believers away from God's love in Jesus."
    ],
    "themes": [
@@ -324,92 +139,12 @@
    ]
   }
  },
- "10": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "5-13"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "9, 10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul prays for Israel's salvation, noting that their zeal for God is real but misinformed, since they tried to build their own righteousness instead of accepting God's.",
-    "People cannot believe what they have not heard, so messengers must be sent; yet Israel has heard and largely refused, while Gentiles who were not looking have found God."
-   ],
-   "keyTakeaways": [
-    "Sincerity alone is not enough; deep religious passion can still head in the wrong direction if it is not shaped by the truth about God.",
-    "God has not hidden salvation in some unreachable place; the message about Jesus has been brought close enough to believe and speak.",
-    "Faith involves both the heart and the mouth: inward trust that Jesus rose and outward acknowledgment that he is Lord.",
-    "The invitation is wide open; the same Lord is generous to everyone who calls on him, with no ethnic advantage or disadvantage.",
-    "Every believer stands at the end of a chain of people who were sent and who spoke; sharing the message matters because hearing comes before faith."
-   ],
-   "themes": [
-    {
-     "title": "Universal Invitation",
-     "summary": "Since Jew and Greek share one Lord who gives richly, everyone who calls on the Lord's name will be rescued."
-    },
-    {
-     "title": "Evangelism",
-     "summary": "Paul asks how people can call on someone they have never heard about, unless preachers are sent to tell them."
-    }
-   ]
-  }
- },
- "11": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "11-24"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul insists God has not rejected his people, pointing to himself and to a faithful remnant chosen by grace, as in Elijah's day when seven thousand stayed loyal.",
-    "Paul reveals that Israel's partial hardening will last until the full number of Gentiles comes in, then bursts into praise for God's unsearchable wisdom."
-   ],
-   "keyTakeaways": [
-    "Even when faithfulness seems to have vanished, God still keeps people for himself; Elijah was not as alone as he felt.",
-    "Grace that has to be earned stops being grace; the two cannot be mixed without changing what grace is.",
-    "Believers who came into God's family from outside have no reason for pride; they are supported by a root they did not plant.",
-    "God is both kind and severe, and both sides of his character should be taken seriously rather than picking only the one we prefer.",
-    "When Paul reaches the limits of explanation, he does not end in frustration but in worship, acknowledging that God's ways are beyond tracing out."
-   ],
-   "themes": [
-    {
-     "title": "Remnant",
-     "summary": "Just as in Elijah's time, there is now a remnant of Israel set apart by God's gracious choice."
-    },
-    {
-     "title": "Humility",
-     "summary": "Gentile believers are told not to brag over the broken-off branches, since the root holds them up, not the other way round."
-    },
-    {
-     "title": "God's Wisdom",
-     "summary": "Paul marvels at how deep God's riches, wisdom and knowledge run, and how impossible his decisions and paths are to trace."
-    }
-   ]
-  }
- },
  "13": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 2,
     "refs": "11-14"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "12, 11, 13",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -431,103 +166,16 @@
     {
      "title": "Love Fulfills Law",
      "summary": "Love never harms a neighbor, which is why love completes everything the law requires."
-    }
-   ]
-  }
- },
- "14": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "7-12"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "13-23"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul tells the church to welcome believers with weaker consciences, and he forbids both sides of disputes over food and special days from despising or judging each other."
-   ],
-   "keyTakeaways": [
-    "Christians can disagree on secondary matters and still fully accept one another, because God has already welcomed both people.",
-    "Before judging someone else's practice, remember that they answer to the Lord, and he is able to hold them up.",
-    "Our lives are not our own private projects; in living and in dying we belong to the Lord.",
-    "Being right about a freedom is not the only question; love also asks how my choice will affect a brother or sister for whom Christ died.",
-    "Acting against your own conscience is spiritually harmful, so it matters that our choices come from genuine faith."
-   ],
-   "themes": [
-    {
-     "title": "Acceptance",
-     "summary": "The church should welcome the believer whose faith is weak, without turning that welcome into arguments over opinions."
     },
     {
-     "title": "Accountability",
-     "summary": "Each person will one day explain their own life to God, which is why we should stop judging one another."
-    },
-    {
-     "title": "Kingdom Priorities",
-     "summary": "God's kingdom is not about eating and drinking but about righteousness, peace and joy given by the Holy Spirit."
-    }
-   ]
-  }
- },
- "15": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-7"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "8-13"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul explains his mission to the Gentiles, his plan to deliver a gift from Macedonia and Achaia to Jerusalem's poor believers, and his hope to visit Rome on his way to Spain."
-   ],
-   "keyTakeaways": [
-    "Strength in faith is meant to carry others, not to prove a point; Jesus himself set aside his own comfort for our good.",
-    "The Old Testament was written to instruct us, and its encouragement helps us hold on to hope while we endure.",
-    "Unity in a church is not uniformity; it is people who differ welcoming each other the same way Christ welcomed them.",
-    "Paul gives Christ the credit for his ministry, speaking only of what Christ had accomplished through him.",
-    "Even a leader like Paul asked others to pray with him through danger and uncertainty, showing that prayer is shared work."
-   ],
-   "themes": [
-    {
-     "title": "Bearing Burdens",
-     "summary": "Believers who are strong should help carry the weaknesses of those who are not, rather than living to please themselves."
-    },
-    {
-     "title": "Hope",
-     "summary": "Paul prays that the God who gives hope will fill believers with joy and peace as they trust, so their hope overflows by the Spirit's power."
-    },
-    {
-     "title": "Generosity",
-     "summary": "Believers in Macedonia and Achaia gladly gathered a gift for the poor among God's people in Jerusalem."
+     "title": "Alertness",
+     "summary": "Because the long night of this age is nearly over and daybreak is close, Paul calls believers to wake from drowsiness and take up the gear belonging to light."
     }
    ]
   }
  },
  "16": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "17-20"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 4",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -538,6 +186,7 @@
   "keep": {
    "mainIdeas": [
     "Paul commends Phebe, a servant of the church at Cenchrea who had helped many, and sends greetings to a long list of men and women in Rome, including Priscilla and Aquila.",
+    "Paul warns the Romans to watch out for people who stir up divisions and teach against what they were taught, because such talkers serve their own appetites and charm the unsuspecting.",
     "Greetings come from Paul's companions, including Timothy and Tertius who wrote the letter down, and Paul ends by praising the God who can make them firm through the gospel."
    ],
    "keyTakeaways": [
@@ -548,6 +197,10 @@
     "The final victory over Satan belongs to the God of peace, who will crush him under his people's feet."
    ],
    "themes": [
+    {
+     "title": "Sacrificial Service",
+     "summary": "Priscilla and Aquila risked their own lives for Paul, and the thanks owed to them came not just from him but from all the Gentile churches."
+    },
     {
      "title": "Discernment",
      "summary": "Believers should mark and avoid those who stir up divisions and obstacles contrary to the teaching they received."

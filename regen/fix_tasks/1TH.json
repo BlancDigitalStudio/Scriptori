@@ -5,17 +5,6 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-4"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "3"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "9, 10",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -24,6 +13,7 @@
     "People everywhere were talking about how the Thessalonians abandoned idols to serve the living God and now wait for his Son, raised from the dead, who rescues from coming wrath."
    ],
    "keyTakeaways": [
+    "Real faith, love and hope are visible in conduct: they show up as effort, hard labor and staying power, not merely as inner feelings or things said.",
     "Joy and hardship can exist together; the Thessalonians embraced the message while suffering and still experienced joy the Holy Spirit gave.",
     "A changed community can speak louder than a sermon; news of the Thessalonians' faith spread so widely that Paul had nothing to add.",
     "Turning to God involves both turning away from false gods and turning toward active service and hopeful waiting for Jesus."
@@ -32,6 +22,10 @@
     {
      "title": "Living Faith",
      "summary": "Paul constantly remembers the Thessalonians' faith at work, love that toils, and hope in Jesus that holds steady under pressure."
+    },
+    {
+     "title": "Conversion",
+     "summary": "Locals reported that the Thessalonians had turned from idols to serve the true and living God while looking forward to his Son coming from heaven, the one who rescues from the coming anger."
     },
     {
      "title": "Spirit's Power",
@@ -44,19 +38,8 @@
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "refs": "6-10"
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "refs": "11-13"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 6-7",
-    "summary": "sentence"
    },
    {
     "field": "themes",
@@ -67,7 +50,8 @@
   ],
   "keep": {
    "mainIdeas": [
-    "Unable to bear the uncertainty any longer, Paul sent Timothy from Athens to strengthen the Thessalonians so their troubles would not shake their faith."
+    "Unable to bear the uncertainty any longer, Paul sent Timothy from Athens to strengthen the Thessalonians so their troubles would not shake their faith.",
+    "When Timothy returned with encouraging news about the Thessalonians' steady faith and love, Paul felt relief and thanked God, and he kept praying for a chance to see them and strengthen their faith."
    ],
    "keyTakeaways": [
     "Hardship is not a sign that faith has failed; Paul had warned the believers in advance that trouble would come with following Christ.",
@@ -77,6 +61,10 @@
    ],
    "themes": [
     {
+     "title": "Encouragement",
+     "summary": "Paul sent Timothy to steady and reassure the new believers, and Timothy's good report about their faith in turn lifted Paul's own spirits during his troubles."
+    },
+    {
      "title": "Suffering",
      "summary": "Paul reminds them that troubles should not unsettle them, since believers are destined to face such hardship."
     }
@@ -85,11 +73,6 @@
  },
  "4": {
   "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "14"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -107,6 +90,7 @@
     "Sexual ethics are treated as part of honoring God and others, since sexual wrongdoing harms other people and disregards the Holy Spirit God gives.",
     "An ordinary, steady life of honest work and minding one's own business can be a powerful witness to people outside the church.",
     "Christians still grieve when loved ones die, but their grief is shaped by hope, unlike sorrow that has no hope beyond death.",
+    "Hope about those who have died is anchored in what happened to Jesus: since he went through death and came back, believers who have died are not lost but remain in God's care.",
     "Truths about the future are meant to be shared as comfort in community, not merely debated; Paul tells believers to encourage one another with them."
    ],
    "themes": [
@@ -117,48 +101,6 @@
     {
      "title": "Hope in Grief",
      "summary": "Paul does not want believers to be uninformed about those who have died, so that they will not mourn like people who have no hope."
-    }
-   ]
-  }
- },
- "5": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-11"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "12-15"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 4-6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "A string of short commands calls believers to constant joy, prayer and thanksgiving, to test everything, and to trust the faithful God who will make them holy."
-   ],
-   "keyTakeaways": [
-    "Not knowing the exact timing of Christ's return is not a cause for anxiety but a reason to live alert and clear-headed every day.",
-    "God's intention for believers is rescue through Jesus, not punishment, which gives them a settled confidence about the future.",
-    "Different people need different care: some need a warning, others encouragement, others practical help, and everyone needs patience.",
-    "Thankfulness in every circumstance does not mean pretending hard things are good, but trusting that God is present and at work in all of them.",
-    "Spiritual openness and careful discernment belong together; believers should not stifle the Spirit, yet they should examine everything and hold onto what is good."
-   ],
-   "themes": [
-    {
-     "title": "Gratitude",
-     "summary": "Paul says giving thanks in every situation is what God wants from those who belong to Christ Jesus."
-    },
-    {
-     "title": "Sanctification",
-     "summary": "Paul prays that the God of peace would make believers holy through and through and keep their spirit, soul and body blameless until Christ comes."
     }
    ]
   }

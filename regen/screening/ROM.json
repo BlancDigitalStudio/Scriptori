@@ -29,22 +29,6 @@
     },
     "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "People swapped the truth about God for a falsehood, giving their worship and service to created things rather than to the Creator.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "created things rather than"
-     ],
-     "OriginalGuide": [
-      "the truth about god for a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -55,25 +39,7 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Paul turns to the person who condemns others' sins while doing the same things, warning that God's patience is meant to lead to repentance, not to a feeling of safety.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "is meant to lead to repentance not"
-     ],
-     "OriginalGuide": [
-      "while doing the same things",
-      "is meant to lead"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Impartial Judgment"
   ],
@@ -88,17 +54,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Drawing on a string of Old Testament passages, Paul concludes that Jews and Gentiles alike are under the power of sin and that the law exposes guilt rather than removing it.",
+    "text": "Drawing on a string of Scripture passages, Paul concludes that Jews and Gentiles alike are under sin's power, so the law's role is to silence every excuse.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "that jews and gentiles alike are"
-     ],
-     "OriginalGuide": [
-      "alike are under the power of sin"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    },
    {
@@ -130,19 +93,6 @@
     },
     "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Believers are declared right with God freely, by his grace, through the rescue that Christ Jesus accomplished.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "freely by his grace through the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -168,15 +118,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Scripture says Abraham trusted God, and that trust was counted to his account as righteousness.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    }
   ],
@@ -204,19 +145,6 @@
    },
    {
     "field": "themes.summary",
-    "index": 1,
-    "text": "God proves his love in this: Christ gave his life for people while they were still sinners.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "for people while they were still sinners"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
     "text": "The law made wrongdoing more visible, yet wherever sin piled up, God's grace overflowed even further.",
     "risk": "needs_review",
@@ -233,24 +161,7 @@
   ]
  },
  "6": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Using the picture of slavery, Paul contrasts serving sin, which ends in shame and death, with serving God, which leads to holiness and the free gift of eternal life.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "leads to holiness and the"
-     ],
-     "EverydayScripture": [
-      "the free gift of eternal life"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "New Life"
   ],
@@ -274,24 +185,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Paul describes an intense inner struggle of wanting to do good but doing what he hates, ending with a cry for rescue and thanks to God through Jesus.",
+    "text": "Speaking in the first person, Paul describes a painful tug-of-war in which his mind agrees with God's law while sin at work in his body keeps pulling him the other way, ending in a cry for rescue.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "a cry for rescue and thanks",
-      "doing what he hates"
+      "in a cry for rescue"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Paul confesses that he does not do the good he wants, and instead ends up doing the very wrong he hates.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.21,
     "kjvQuote": []
    },
    {
@@ -304,7 +205,9 @@
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Inner Conflict"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -313,36 +216,6 @@
  },
  "8": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "People who belong to Christ Jesus are no longer under God's sentence, because the Spirit has freed them and God dealt with sin through sending his Son.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "are no longer under"
-     ],
-     "OriginalGuide": [
-      "god dealt with sin through",
-      "who belong to christ jesus"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.64,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "When we do not know what to pray, we are not left alone; the Spirit carries our prayers to God with longings deeper than words.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "do not know what to pray"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -359,14 +232,21 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Paul is convinced that not death or life, angels or rulers, present or future can tear believers away from God's love in Christ Jesus.",
+    "text": "No force, whether death, spiritual powers, distance in space or anything else in all creation, has the ability to pry believers away from the love of God in Christ.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "from the love of god",
+      "anything else in all creation"
+     ],
+     "EverydayScripture": [
+      "from the love of god"
+     ],
      "OriginalGuide": [
-      "from gods love in christ jesus"
+      "anything else in all creation"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -384,15 +264,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "He argues that God's word has not failed, because God's promise has always worked through his own choosing and mercy, as seen with Isaac, Jacob and Esau, and Pharaoh.",
+    "text": "To show that God's word has not failed, Paul argues that the true family of Abraham follows the line of promise, citing Isaac, Jacob and Pharaoh as evidence that God's choices rest on his own mercy.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "gods word has not failed because",
-      "he argues that gods"
+      "gods word has not failed"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    },
    {
@@ -420,19 +299,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "text": "Righteousness by faith is near and accessible: anyone, Jew or Greek, who openly declares Jesus as Lord and believes God raised him will be saved.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "lord and believes god raised him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "People cannot believe what they have not heard, so messengers must be sent; yet Israel has heard and largely refused, while Gentiles who were not looking have found God.",
     "risk": "needs_review",
@@ -447,17 +313,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Whoever says aloud that Jesus is Lord and trusts in the heart that God raised him from death will be saved.",
-    "risk": "needs_review",
+    "text": "Being saved involves openly declaring Jesus as Lord with the mouth and trusting in the heart that God raised him from the dead.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "heart that god raised him from"
+      "heart that god raised him from the dead"
      ],
      "OriginalGuide": [
-      "that jesus is lord and"
+      "god raised him from the dead"
      ]
     },
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    },
    {
@@ -493,24 +359,11 @@
       "remnant chosen by grace"
      ],
      "OriginalGuide": [
-      "remnant chosen by grace",
-      "god has not rejected"
+      "god has not rejected",
+      "remnant chosen by grace"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Israel's stumbling opened the way for Gentiles, and Paul warns Gentile believers, pictured as wild branches grafted into an olive tree, not to boast but to keep trusting.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "israels stumbling opened the way for gentiles"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    },
    {
@@ -565,18 +418,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Since the day of full salvation is drawing near, believers should wake up, drop the habits of darkness, and clothe themselves with the Lord Jesus Christ.",
+    "text": "Paul closes the chapter with an urgent reminder that the present era is ending, so believers should leave behind drunken, reckless and quarrelsome habits and live in a way that suits daylight.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "with the lord jesus christ"
-     ],
-     "OriginalGuide": [
-      "darkness and clothe themselves with",
-      "believers should wake up"
+     "EverydayScripture": [
+      "live in a way that"
      ]
     },
-    "maxSeqSimToOriginal": 0.59,
+    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
    },
    {
@@ -591,24 +440,6 @@
     },
     "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The night is nearly over and daylight is close, so believers should throw off dark deeds and wear the armor of light.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the night is nearly over",
-      "the armor of light"
-     ],
-     "OriginalGuide": [
-      "the night is nearly over and",
-      "the armor of light"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -620,32 +451,6 @@
  },
  "14": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Every believer lives and dies for the Lord and will give an account to God, so no one should act as a judge over another person's servant.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "the lord and will give an account to god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Those with freedom should avoid putting stumbling blocks before others, since God's kingdom is about righteousness, peace and joy, not food and drink.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "gods kingdom is about righteousness peace and joy"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 2,
@@ -679,8 +484,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "eating and drinking but",
-      "by the holy spirit"
+      "by the holy spirit",
+      "eating and drinking but"
      ],
      "EverydayScripture": [
       "by the holy spirit"
@@ -704,32 +509,6 @@
  "15": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Following Christ's example of not pleasing himself, the strong should bear with the weak and believers should accept one another so they can praise God together.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "should bear with the weak and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Christ came to confirm God's promises to Israel and so that Gentiles would glorify God for his mercy, as several Old Testament passages foretold.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "glorify god for his mercy as"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.21,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 3,
     "text": "Paul gives Christ the credit for his ministry, speaking only of what Christ had accomplished through him.",
@@ -749,35 +528,6 @@
  "16": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "He warns the church to watch out for people who cause division and lead naive believers astray with smooth talk, urging them to be wise about good and innocent about evil.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "good and innocent about"
-     ],
-     "OriginalGuide": [
-      "wise about good and innocent about evil"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Paul asks the church to greet Priscilla and Aquila, coworkers who risked their necks to save his life.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "paul asks the church to greet priscilla and aquila"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.61,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "Believers should mark and avoid those who stir up divisions and obstacles contrary to the teaching they received.",
@@ -796,24 +546,22 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Paul closes by giving glory forever through Jesus Christ to the only wise God, who has now made his long-hidden mystery known to all nations.",
+    "text": "The letter ends by giving glory through Jesus to the only wise God, whose long-hidden plan has now been disclosed to every nation.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "glory forever through jesus christ",
       "to the only wise god"
      ],
      "OriginalGuide": [
-      "to the only wise god who",
-      "by giving glory forever"
+      "the letter ends by giving glory",
+      "to the only wise god"
      ]
     },
-    "maxSeqSimToOriginal": 0.58,
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Partnership",
    "Discernment"
   ],
   "sources": [

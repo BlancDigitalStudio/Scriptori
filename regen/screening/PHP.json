@@ -4,19 +4,21 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul thanks God for the Philippians' partnership in spreading the gospel, voices confidence that God will finish what he began in them, and prays their love will grow in insight.",
+    "text": "Paul opens by thanking God for the Philippians' partnership in the gospel, expressing confidence that God will finish what he started in them, and praying that their love will grow in discernment.",
     "risk": "elevated",
     "matches": {
+     "NIV": [
+      "partnership in the gospel"
+     ],
      "EverydayScripture": [
-      "confidence that god will finish what he"
+      "confidence that god will finish what he started in"
      ],
      "OriginalGuide": [
-      "paul thanks god for the philippians partnership",
-      "their love will grow in",
-      "in spreading the gospel"
+      "that their love will grow in discernment",
+      "god for the philippians partnership"
      ]
     },
-    "maxSeqSimToOriginal": 0.61,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
@@ -29,26 +31,6 @@
  },
  "2": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Paul urges the Philippians toward unity and humility, asking each to treat others as more important than themselves and to look after the interests of others, not just their own.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the interests of others"
-     ],
-     "EverydayScripture": [
-      "paul urges the philippians",
-      "the interests of others"
-     ],
-     "OriginalGuide": [
-      "treat others as more important than"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   },
    {
     "field": "mainIdeas",
     "index": 1,
@@ -86,24 +68,7 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The true home country of believers is heaven, and they watch for their rescuer, the Lord Jesus Christ, to arrive from there.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "of believers is heaven and"
-     ],
-     "OriginalGuide": [
-      "the lord jesus christ to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Perseverance",
    "Heavenly Citizenship"
