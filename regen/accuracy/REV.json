@@ -26,5 +26,153 @@
  "4": {
   "status": "ok",
   "contentHash": "d81b2f401af0"
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "14a6dc8d8754"
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "dfc475e42e0a"
+ },
+ "7": {
+  "status": "ok",
+  "contentHash": "bbfc2e2089f8"
+ },
+ "8": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'eagle-like messenger' is borrowed from modern translations (ESV/NIV 'eagle'); KJV says 'an angel flying through the midst of heaven'."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Claims the one-third limit means 'room for people to turn back'; ch. 8 says nothing of repentance or purpose of the limit."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Says the judgments reflect 'human rebellion and its consequences'; ch. 8 gives no cause for the trumpet judgments, so this is unsupported."
+   }
+  ],
+  "contentHash": "e74bedc98503"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "5a35cb4fe216"
+ },
+ "10": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "'no more delay' is modern-translation wording (NIV/ESV); KJV 10:6 says 'that there should be time no longer'. Same in themes[1] ('the waiting is over'), which also states a settled timing reading."
+   }
+  ],
+  "contentHash": "6b8b005d57dc"
+ },
+ "11": {
+  "status": "ok",
+  "contentHash": "7d17333d7cda"
+ },
+ "12": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'her other children' is modern wording (ESV 'rest of her offspring'); KJV says 'the remnant of her seed', and the chapter does not identify them."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Leaps from the vision of the accuser cast down (12:10) to a promise that believers need not live under condemnation; the chapter does not say this."
+   }
+  ],
+  "contentHash": "d63a0ba24456"
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "316bb5380c35"
+ },
+ "14": {
+  "status": "ok",
+  "contentHash": "bf957d56eb02"
+ },
+ "15": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Reads v4 as 'a larger movement toward universal praise'; the verse says all nations shall come and worship, but ch. 15 does not say how, and the phrase leans on a disputed (universalist) reading of nations and judgment."
+   }
+  ],
+  "contentHash": "556045041675"
+ },
+ "16": {
+  "status": "ok",
+  "contentHash": "ec4959130fa1"
+ },
+ "17": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "States as fact that the beast is 'a symbol of corrupt power'; the text only says the woman is the great city (v18) and gives no such explanation of the beast here, and Babylon/beast identifications are disputed."
+   }
+  ],
+  "contentHash": "97fd25cc8008"
+ },
+ "18": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Treats Babylon as 'a corrupt system' and 'a culture' as settled; ch. 18 describes a great city in a vision and does not say what it stands for."
+   }
+  ],
+  "contentHash": "06251cde26f3"
+ },
+ "19": {
+  "status": "ok",
+  "contentHash": "a26a1b510334"
+ },
+ "20": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'Hades' is modern-translation wording; KJV 20:13-14 has 'death and hell'."
+   }
+  ],
+  "contentHash": "d7cb4d269548"
+ },
+ "21": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "States as fact that the tribes' and apostles' names picture 'one people of God from both old and new covenants'; the chapter only lists the names on gates and foundations and gives no such explanation (disputed interpretation)."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "'The Bible's story does not end with souls escaping the world' is an added claim not made in ch. 21 and contrasts against an unnamed view."
+   }
+  ],
+  "contentHash": "b1eff8178f45"
+ },
+ "22": {
+  "status": "ok",
+  "contentHash": "94af66cb61eb"
  }
 }

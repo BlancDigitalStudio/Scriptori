@@ -62,5 +62,24 @@
     "at": "2026-12-07T12:11:51.204606+00:00"
    }
   ]
+ },
+ "6": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "Says Stephen was 'full of grace and power'; KJV v8 says 'full of faith and power' ('grace and power' is modern-translation wording)."
+   }
+  ],
+  "contentHash": "e22e8e345d73"
+ },
+ "7": {
+  "status": "ok",
+  "contentHash": "1012bc82be07"
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "7fa47fd922bd"
  }
 }

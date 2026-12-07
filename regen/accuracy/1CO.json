@@ -14,5 +14,79 @@
  "4": {
   "status": "ok",
   "contentHash": "616b37b7eacd"
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "807c4fe92513"
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "3a0eef3f2188"
+ },
+ "7": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Says singleness and marriage are not presented as a higher and lower path, but Paul says 'it is good for them if they abide even as I' (v8), the one who does not give in marriage 'doeth better' (v38), and the widow is 'happier if she so abide' (v40), though marrying is no sin (v28)."
+   }
+  ],
+  "contentHash": "ea1c77f75ae7"
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "c2218ca4dcd0"
+ },
+ "9": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'disqualified' is modern-translation wording (NIV/ESV); KJV v27 says 'castaway'."
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "'disqualified' is modern-translation wording (NIV/ESV); KJV v27 says 'castaway'."
+   }
+  ],
+  "contentHash": "8ee1924f0e09"
+ },
+ "10": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "'the culmination of the ages' is NIV wording; KJV v11 says 'the ends of the world are come'."
+   }
+  ],
+  "contentHash": "5b5d9ae5d59d"
+ },
+ "11": {
+  "status": "ok",
+  "contentHash": "541910d0e81c"
+ },
+ "12": {
+  "status": "ok",
+  "contentHash": "ca335548a852"
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "7b394a391617"
+ },
+ "14": {
+  "status": "ok",
+  "contentHash": "82e18b2614a8"
+ },
+ "15": {
+  "status": "ok",
+  "contentHash": "40c6db222814"
+ },
+ "16": {
+  "status": "ok",
+  "contentHash": "8713f18d0cd9"
  }
 }

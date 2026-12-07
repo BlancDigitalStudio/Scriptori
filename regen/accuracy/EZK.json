@@ -1,19 +1,24 @@
 {
  "1": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1b326a2d9080",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'Chebar canal' is modern-translation wording; the KJV says 'the river of Chebar'."
+    "action": "rewrite",
+    "note": "v1, 3: 'river of Chebar', 'land of the Chaldeans'",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'crystal-like expanse' borrows modern 'expanse'; KJV says 'firmament' (the colour of the terrible crystal). 'falls facedown' is also modern wording; KJV: 'fell upon my face'."
+    "action": "rewrite",
+    "note": "v22 'firmament', v28 'fell upon my face'",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    }
-  ],
-  "contentHash": "82039d204ee1"
+  ]
  },
  "2": {
   "status": "ok",
@@ -44,98 +49,124 @@
   "contentHash": "b1d97501822a"
  },
  "9": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "cca89df3a4da",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'writing kit' is modern paraphrase; KJV says 'a writer's inkhorn'."
+    "action": "rewrite",
+    "note": "v2 'writer's inkhorn'",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    }
-  ],
-  "contentHash": "0ebf59f8da76"
+  ]
  },
  "10": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f3213c9535c8",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Claims God 'leaves reluctantly after long patience' and that the loss is 'earned'; the chapter states nothing about God's reluctance or patience, only the staged departure of the glory. Unsupported inference."
+    "action": "rewrite",
+    "note": "removed unsupported claims about God's reluctance and patience",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    }
-  ],
-  "contentHash": "db03e79c3289"
+  ]
  },
  "11": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ddc168e71cd5",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Says Ezekiel 'wept'; the KJV says he fell on his face and cried with a loud voice asking if God would make a full end of the remnant. Weeping is not in the text."
+    "action": "rewrite",
+    "note": "v13: fell on his face and cried with a loud voice; 'wept' removed",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'Babylonia' is not KJV wording; KJV says 'Chaldea' (v.24)."
+    "action": "rewrite",
+    "note": "v24 'Chaldea'",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    }
-  ],
-  "contentHash": "9613e3c94751"
+  ]
  },
  "12": {
   "status": "ok",
   "contentHash": "42b4ab672bbf"
  },
  "13": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "94b01b413653",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'whitewash' is modern-translation wording (also in keyTakeaways[1] and themes[1]); KJV says 'untempered morter' daubed on the wall."
+    "action": "rewrite",
+    "note": "v10-15 'untempered morter' daubed on the wall",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'charms and veils' is borrowed from modern versions; KJV says 'pillows to all armholes' and 'kerchiefs upon the head' (also themes[2] 'veils')."
+    "action": "rewrite",
+    "note": "v18-21 'pillows to all armholes', 'kerchiefs'",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'stand in the breach' is modern phrasing; KJV: 'ye have not gone up into the gaps, neither made up the hedge'."
+    "action": "rewrite",
+    "note": "v5 'gone up into the gaps, neither made up the hedge'",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    }
-  ],
-  "contentHash": "c83ff62111a2"
+  ]
  },
  "14": {
   "status": "ok",
   "contentHash": "3add13f9cbc1"
  },
  "15": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "2dd35d3faeb5",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Says a vine exists to bear fruit and that God's people find purpose in fruitfulness; the chapter never mentions fruit, only that vine wood is useless for work and is fuel. Imports an idea the text does not make."
+    "action": "rewrite",
+    "note": "removed the fruit idea, which the chapter does not mention",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Asserts Jerusalem had 'already been scorched by earlier disasters' yet 'did not change course'; the chapter says no such thing (v.7 speaks of going out from one fire into another). Unsupported historical claim."
+    "action": "rewrite",
+    "note": "removed unsupported historical claim; grounded in vv5, 7",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    }
-  ],
-  "contentHash": "c77c62afa13d"
+  ]
  },
  "16": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "958f4b247b45",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'Babylon' is not KJV wording; v.29 says 'Chaldea'."
+    "action": "rewrite",
+    "note": "v29 'Chaldea'",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    }
-  ],
-  "contentHash": "3ae1fdf9f1d6"
+  ]
  },
  "17": {
   "status": "ok",
@@ -146,68 +177,85 @@
   "contentHash": "40f0a87809d9"
  },
  "19": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "bb8af7de746f",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'caged' is borrowed from modern versions; KJV says the lion was put 'in ward in chains' and brought 'into holds'."
+    "action": "rewrite",
+    "note": "v9 'in ward in chains', 'into holds'",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    }
-  ],
-  "contentHash": "e8a4b7bb2d46"
+  ]
  },
  "20": {
   "status": "ok",
   "contentHash": "09117c2f5213"
  },
  "21": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "8c732fe1ca31",
+  "resolutions": [
    {
     "field": "themes",
     "index": 2,
-    "problem": "'crown and turban' borrows modern wording; KJV v.26 says 'Remove the diadem, and take off the crown'."
+    "action": "rewrite",
+    "note": "v26 'diadem' and 'crown'",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    }
-  ],
-  "contentHash": "5a8b076c1c2a"
+  ]
  },
  "22": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "9893d9e9d94f",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'stand in the breach' is modern phrasing; KJV v.30: 'make up the hedge, and stand in the gap' (themes[2] 'rebuild the broken wall' likewise)."
+    "action": "rewrite",
+    "note": "v30 'make up the hedge, and stand in the gap'",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "'immigrants' (and 'foreigner' in themes[0]) is not KJV wording; KJV says 'the stranger'."
+    "action": "rewrite",
+    "note": "vv7, 29 'the stranger'",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    }
-  ],
-  "contentHash": "7e41ab07909d"
+  ]
  },
  "23": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ee81e09b3e5e",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Names spelled 'Oholibah'/'Oholah' (also in themes[0]) follow modern translations; KJV spells them Aholibah and Aholah."
+    "action": "rewrite",
+    "note": "KJV spelling Aholibah (v4, 11)",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    }
-  ],
-  "contentHash": "3f1a201fcbc0"
+  ]
  },
  "24": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "3c7183d8031c",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'corrosion' (also themes[0]) is modern wording; KJV speaks of the pot's 'scum' and 'filthiness'."
+    "action": "rewrite",
+    "note": "vv6, 11-12 'scum', 'filthiness'",
+    "at": "2026-12-07T12:12:29.820857+00:00"
    }
-  ],
-  "contentHash": "0e01fa887cf4"
+  ]
  },
  "25": {
   "status": "ok",
@@ -283,5 +331,45 @@
  "41": {
   "status": "ok",
   "contentHash": "a4cfcd78915a"
+ },
+ "42": {
+  "status": "ok",
+  "contentHash": "09b9c71d4263"
+ },
+ "43": {
+  "status": "ok",
+  "contentHash": "28e591326e5a"
+ },
+ "44": {
+  "status": "ok",
+  "contentHash": "a36adf76ad8c"
+ },
+ "45": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "Makes the prince the one who purifies the sanctuary each new year. In KJV 45:18-20 the cleansing with a bullock's blood is done by Ezekiel and the priest (v19, 'the priest shall take of the blood'), not the prince. The prince's duties (v17, 22-25) are supplying offerings for the feasts, new moons and sabbaths."
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "Says the blood was applied 'in the first and seventh months'. KJV 45:18-20 has the cleansing on the first day of the first month and again on 'the seventh day of the month' (the same month), not in the seventh month. The seventh month (v25) is only the feast of seven days, with no blood-on-doorposts ritual."
+   }
+  ],
+  "contentHash": "c410f4aa482d"
+ },
+ "46": {
+  "status": "ok",
+  "contentHash": "f90a9ae4a2b3"
+ },
+ "47": {
+  "status": "ok",
+  "contentHash": "ef5b0f4cc092"
+ },
+ "48": {
+  "status": "ok",
+  "contentHash": "e3e818d3293b"
  }
 }

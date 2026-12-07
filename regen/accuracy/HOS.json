@@ -4,62 +4,78 @@
   "contentHash": "3b4de7c1c2bc"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "424e147268cd",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "'steadfast love' is modern-translation wording (ESV/NASB-style); KJV has 'lovingkindness, and in mercies' (v19)."
+    "action": "rewrite",
+    "note": "v19 'lovingkindness, and in mercies'",
+    "at": "2026-12-07T12:12:41.628354+00:00"
    },
    {
     "field": "themes",
     "index": 1,
-    "problem": "'speak kindly to her heart' / 'speaks tenderly' is borrowed modern wording; KJV v14 says 'speak comfortably unto her'."
+    "action": "rewrite",
+    "note": "v14 'speak comfortably unto her'",
+    "at": "2026-12-07T12:12:41.628354+00:00"
    }
-  ],
-  "contentHash": "27193da886a3"
+  ]
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "2521095631e0",
+  "resolutions": [
    {
     "field": "themes",
     "index": 1,
-    "problem": "Theme title 'Steadfast Love' is modern-translation vocabulary not used in the KJV (which has 'love' in v1)."
+    "action": "rewrite",
+    "note": "replaced modern-translation title",
+    "at": "2026-12-07T12:12:41.628354+00:00"
    }
-  ],
-  "contentHash": "f7614f29baf5"
+  ]
  },
  "4": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1e459ccd06a0",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "'loyal kindness' is modern-translation wording (ESV 'steadfast love'/NASB 'faithfulness'); KJV v1 says 'truth, nor mercy, nor knowledge of God'."
+    "action": "rewrite",
+    "note": "v1 'truth, nor mercy, nor knowledge of God'",
+    "at": "2026-12-07T12:12:41.628354+00:00"
    }
-  ],
-  "contentHash": "4f90a776cdb5"
+  ]
  },
  "5": {
   "status": "ok",
   "contentHash": "a740b166f82c"
  },
  "6": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "4377f8567f94",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'loyal love' is borrowed modern wording; KJV v6 says 'mercy, and not sacrifice'."
+    "action": "rewrite",
+    "note": "v6 'mercy, and not sacrifice'",
+    "at": "2026-12-07T12:12:41.628354+00:00"
    },
    {
     "field": "themes",
     "index": 2,
-    "problem": "'steady loyalty' is borrowed modern wording for KJV 'mercy' (v6)."
+    "action": "rewrite",
+    "note": "v6 'mercy'",
+    "at": "2026-12-07T12:12:41.628354+00:00"
    }
-  ],
-  "contentHash": "88d5f8067a6f"
+  ]
  },
  "7": {
   "status": "ok",
@@ -90,14 +106,17 @@
   "contentHash": "0a51e8db1f07"
  },
  "14": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f20f4f5ead14",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'cedars of Lebanon' is not in the KJV; v5-6 say Israel shall 'cast forth his roots as Lebanon' and the lily, olive tree - cedar is borrowed from modern translations."
+    "action": "rewrite",
+    "note": "vv5-7: lily, roots as Lebanon, olive, corn, vine; no cedars",
+    "at": "2026-12-07T12:12:41.628354+00:00"
    }
-  ],
-  "contentHash": "d93d83f612ed"
+  ]
  }
 }

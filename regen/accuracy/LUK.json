@@ -4,15 +4,18 @@
   "contentHash": "42337a3ede84"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "c78859fa9973",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Says Jesus called the temple 'his Father's house'. The KJV of Luke 2:49 reads 'I must be about my Father's business'; 'house' is wording borrowed from modern translations, not the KJV."
+    "action": "rewrite",
+    "note": "v49 'about my Father's business'",
+    "at": "2026-12-07T12:12:52.385197+00:00"
    }
-  ],
-  "contentHash": "6b8b1f03950b"
+  ]
  },
  "3": {
   "status": "ok",
@@ -47,25 +50,31 @@
   "contentHash": "f7e8bd7dbad6"
  },
  "11": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "90024edf81b8",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Draws a general lesson that an emptied life must be 'filled with what is good' from the unclean-spirit saying (Luke 11:24-26). Jesus gives no such application; the saying only says the spirit returns with seven worse spirits to a house found swept and garnished, so the moral is imposed. The related mainIdeas[1] phrase 'warns against an empty, unguarded life' makes the same unsupported move."
+    "action": "rewrite",
+    "note": "tied the lesson to Jesus' own framing in v23 rather than an imposed moral",
+    "at": "2026-12-07T12:12:52.385197+00:00"
    }
-  ],
-  "contentHash": "68182a786603"
+  ]
  },
  "12": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "105fa2a1235b",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Says worry cannot add 'a single hour to life'. KJV Luke 12:25 says 'add to his stature one cubit'; 'hour' is wording borrowed from modern translations, not the KJV."
+    "action": "rewrite",
+    "note": "v25 'add to his stature one cubit'",
+    "at": "2026-12-07T12:12:52.385197+00:00"
    }
-  ],
-  "contentHash": "41b4ef318c54"
+  ]
  }
 }

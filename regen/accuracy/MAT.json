@@ -4,31 +4,39 @@
   "contentHash": "8fc180b3cf2e"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "4bd6124b505c",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'Bethlehem's young boys' - KJV v16 says Herod slew 'all the children' in Bethlehem and its coasts from two years old and under; 'boys' is borrowed from modern translations."
+    "action": "rewrite",
+    "note": "v16 'all the children ... from two years old and under'",
+    "at": "2026-12-07T12:13:07.331711+00:00"
    }
-  ],
-  "contentHash": "86b737cf0dcf"
+  ]
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "455c5a5d6d81",
+  "resolutions": [
    {
     "field": "themes",
     "index": 1,
-    "problem": "'winnowing fork' and 'barn' are modern-translation wording; KJV v12 has 'fan' and 'garner'."
+    "action": "rewrite",
+    "note": "v12 'fan', 'garner'",
+    "at": "2026-12-07T12:13:07.331711+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "'sandals' is borrowed modern wording; KJV v11 says 'shoes I am not worthy to bear'."
+    "action": "rewrite",
+    "note": "v11 'shoes I am not worthy to bear'",
+    "at": "2026-12-07T12:13:07.331711+00:00"
    }
-  ],
-  "contentHash": "ab5da3becab7"
+  ]
  },
  "4": {
   "status": "ok",
@@ -39,48 +47,60 @@
   "contentHash": "63771d784178"
  },
  "6": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "4b009dcb7454",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "'Worry cannot add a single moment to life' follows modern translations; KJV v27 says taking thought cannot 'add one cubit unto his stature'."
+    "action": "rewrite",
+    "note": "v27 'add one cubit unto his stature'",
+    "at": "2026-12-07T12:13:07.331711+00:00"
    }
-  ],
-  "contentHash": "10a8ecc4bc5f"
+  ]
  },
  "7": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "cb5784ed6111",
+  "resolutions": [
    {
     "field": "themes",
     "index": 0,
-    "problem": "'speck' is borrowed from modern translations; KJV vv3-5 uses 'mote'."
+    "action": "rewrite",
+    "note": "vv3-5 'mote' and 'beam'",
+    "at": "2026-12-07T12:13:07.331711+00:00"
    }
-  ],
-  "contentHash": "54cd812f1cfa"
+  ]
  },
  "8": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5790c9d87bbb",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Calls the centurion a 'Roman officer'; the chapter only says 'centurion' and gives no nationality - unsupported addition."
+    "action": "rewrite",
+    "note": "v5 'centurion'; nationality not stated",
+    "at": "2026-12-07T12:13:07.331711+00:00"
    }
-  ],
-  "contentHash": "a46d1e68ef85"
+  ]
  },
  "9": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ffecffeb7db4",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'wineskins' is borrowed modern wording; KJV v17 says 'new wine into old bottles' (and 'a piece of new cloth' for the patch)."
+    "action": "rewrite",
+    "note": "vv16-17 'new cloth', 'old bottles'",
+    "at": "2026-12-07T12:13:07.331711+00:00"
    }
-  ],
-  "contentHash": "16855eaabc14"
+  ]
  },
  "10": {
   "status": "ok",
@@ -91,19 +111,176 @@
   "contentHash": "d2870c0c288a"
  },
  "12": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "128443d35d29",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "'snuffing a smoldering wick' is modern-translation wording; KJV v20 says 'smoking flax shall he not quench'."
+    "action": "rewrite",
+    "note": "v20 'smoking flax shall he not quench'",
+    "at": "2026-12-07T12:13:07.331711+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Turns the unclean-spirit saying (vv43-45) into a general rule about filling the empty space with God; the text itself applies it only to 'this wicked generation' (v45), so the general principle is not stated by the chapter."
+    "action": "rewrite",
+    "note": "applied as the text does, to 'this wicked generation' (v45)",
+    "at": "2026-12-07T12:13:07.331711+00:00"
+   }
+  ]
+ },
+ "13": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "Uses 'yeast' for the KJV 'leaven' (wording borrowed from modern translations); also softens vv.11-15 where Jesus says the mysteries are given to the disciples and not to the others, rather than that parables simply 'open the kingdom to those willing to hear'."
    }
   ],
-  "contentHash": "360e9403d3e1"
+  "contentHash": "008ef0dd622c"
+ },
+ "14": {
+  "status": "ok",
+  "contentHash": "b8922a83a3b4"
+ },
+ "15": {
+  "status": "ok",
+  "contentHash": "8c5be8c6eb2c"
+ },
+ "16": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "'yeast' for the KJV 'leaven' is modern-translation wording; v.12 explains it as the doctrine of the Pharisees and Sadducees."
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "States as settled that Jesus names Peter 'the rock for his church'; v.18 ('thou art Peter, and upon this rock I will build my church') is disputed (Peter, his confession, or Christ) and should not be asserted as one reading."
+   }
+  ],
+  "contentHash": "5cd0a5475fb7"
+ },
+ "17": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "Calls the payment the 'temple tax'; the KJV text only says 'tribute' and 'they that received tribute money' and never says temple. Also 'as the Son he is free' is stated more narrowly than the text (v.26 'the children are free')."
+   }
+  ],
+  "contentHash": "4f7c20284763"
+ },
+ "18": {
+  "status": "ok",
+  "contentHash": "f16460be9b27"
+ },
+ "19": {
+  "status": "ok",
+  "contentHash": "f4de4e26710d"
+ },
+ "20": {
+  "status": "ok",
+  "contentHash": "1433194d1432"
+ },
+ "21": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Gives the fig tree an allegorical meaning (appearance without substance/hypocrisy) that the chapter does not state; Jesus uses the withered tree to teach faith and prayer (vv.20-22)."
+   }
+  ],
+  "contentHash": "110b38337f68"
+ },
+ "22": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "'people bear God's [image]' is not in the passage; Jesus only says render to Caesar the things that are Caesar's and to God the things that are God's (v.21)."
+   }
+  ],
+  "contentHash": "d594207e4289"
+ },
+ "23": {
+  "status": "ok",
+  "contentHash": "ce31ece7ad36"
+ },
+ "24": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "'end of the age' replaces KJV 'end of the world' (v.3), modern-translation wording."
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "'a time of great distress' echoes modern translations; KJV says 'great tribulation' (v.21)."
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "'lawlessness' for KJV 'iniquity' (v.12) is borrowed from modern translations."
+   }
+  ],
+  "contentHash": "7a9ba92dae94"
+ },
+ "25": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "'bridesmaids' is modern wording; KJV says 'virgins' (vv.1-11)."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Turns the third servant's complaint into a lesson about 'a distorted view of God', allegorizing the master as God; the text only says he feared, hid the talent, and was called wicked and slothful."
+   }
+  ],
+  "contentHash": "47d68685a969"
+ },
+ "26": {
+  "status": "ok",
+  "contentHash": "1d667f7a63ae"
+ },
+ "27": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Calls Joseph a 'secret disciple' who 'risked' asking; Matthew 27 says only that he was a rich man of Arimathaea who was Jesus' disciple (v.57), nothing about secrecy or risk."
+   }
+  ],
+  "contentHash": "3bfda5f0f636"
+ },
+ "28": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'until the age ends' and 'make followers' echo modern translations; KJV has 'unto the end of the world' and 'teach all nations' (vv.19-20)."
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "'immersing' asserts a mode of baptism (disputed) not in the KJV 'baptizing'; also 'until the age ends' and 'make followers' are modern-translation wording."
+   }
+  ],
+  "contentHash": "b4b5b083f790"
  }
 }

@@ -1,0 +1,67 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "7ceed883e846"
+ },
+ "2": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "'victory parade' reads as modern-translation wording (NLT/NIV 'triumphal procession'); KJV v14 says 'causeth us to triumph in Christ', and v15 'a sweet savour'."
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'leading him in triumph' follows NIV/ESV wording rather than the KJV 'always causeth us to triumph in Christ'."
+   }
+  ],
+  "contentHash": "d7c5bdaad980"
+ },
+ "3": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "'unveiled faces' and 'ever-increasing glory' are NIV wording; KJV v18 says 'with open face ... changed into the same image from glory to glory'."
+   }
+  ],
+  "contentHash": "805fbbdac611"
+ },
+ "4": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "'clay jars' echoes modern translations (NIV 'jars of clay'/ESV); KJV v7 says 'earthen vessels'."
+   }
+  ],
+  "contentHash": "c077094ec831"
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "e927c01998e2"
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "43327ad5f6ea"
+ },
+ "7": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "'concern for justice' is NIV-style rendering ('readiness to see justice done'); KJV v11 lists 'clearing of yourselves', 'indignation', 'fear', 'vehement desire', 'zeal', 'revenge'."
+   }
+  ],
+  "contentHash": "945bc0ec7c43"
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "eaa75d9bae48"
+ }
+}

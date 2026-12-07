@@ -1,0 +1,29 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "f178a3a4a96f"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "dc404392971f"
+ },
+ "3": {
+  "status": "ok",
+  "contentHash": "ebdaaea43ccf"
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "6120e2bb0ac7"
+ },
+ "5": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "'make believers holy through and through' is modern-translation wording (not KJV 'sanctify you wholly'), and 'keep their spirit, soul and body blameless' presents the 'whole spirit and soul and body' phrase as a settled threefold view of human nature; the KJV simply prays that the God of peace sanctify them wholly and preserve them blameless unto Christ's coming."
+   }
+  ],
+  "contentHash": "37b9a2bde5dc"
+ }
+}
