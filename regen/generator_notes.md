@@ -286,3 +286,11 @@
 - ISA 53 theme "Intercession" (11-12) tied modestly to NT reading.
 - ISA 25, 65-66 imagery phrased as prophetic vision, no scheme.
 - JER 18 "Repentance" theme: God "repenting" (7-11) read plainly — debated.
+
+## Mark
+- MRK 4:11-12 descriptive. MRK 7:27 "dogs" reply covered briefly.
+- MRK 9: v1 debated; "and fasting" (v29), vv44/46 textual; 43-48 hyperbole, not self-harm.
+- MRK 10: divorce teaching pastorally sensitive; "hundredfold" not wealth promise ("with persecutions").
+- MRK 11:23-24 not a blank-cheque guarantee; v26 textual. MRK 12 tenants parable one point.
+- MRK 13: temple vs return, "this generation" debated; no timeline. MRK 14 Lord's Supper kept to text.
+- MRK 15:28 textual. MRK 16:9-20 absent from some early manuscripts; no practice from 17-18; one theme uses 15, 20.

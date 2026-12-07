@@ -4664,5 +4664,83 @@
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
+ },
+ "MRK.2": {
+  "themes.summary:0:16bf9fe497": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  }
+ },
+ "MRK.3": {
+  "mainIdeas:0:8b81f0c82c": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  }
+ },
+ "MRK.4": {
+  "keyTakeaways:1:78275a7954": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  }
+ },
+ "MRK.8": {
+  "mainIdeas:1:3f03edae01": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:2:9a57fd61ed": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  }
+ },
+ "MRK.9": {
+  "themes.summary:2:79a1bc7b1d": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  }
+ },
+ "MRK.12": {
+  "keyTakeaways:4:f9e40e980c": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  }
+ },
+ "MRK.13": {
+  "mainIdeas:0:481a8714a9": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:0:837877163c": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  }
+ },
+ "MRK.14": {
+  "mainIdeas:1:b7170447af": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:3:c8fb272915": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  }
+ },
+ "MRK.16": {
+  "mainIdeas:2:a34c09d2c9": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  }
  }
 }
