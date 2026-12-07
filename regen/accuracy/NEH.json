@@ -1,0 +1,52 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "b6b42ee77633"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "49541107cdf3"
+ },
+ "3": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "Range 20-32 is said to include Tekoa's nobles refusing to help, but that is verse 5 (in the first section); verses 20-32 only mention the Tekoites repairing a second section (v27)."
+   }
+  ],
+  "contentHash": "657232a489da"
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "b22def325368"
+ },
+ "5": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Claims the wall project 'nearly stalled' because of the exploitation; the chapter never says work stopped or was threatened, only that there was a great outcry over debt, mortgages and enslaved children."
+   }
+  ],
+  "contentHash": "0148ca0ac481"
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "54223c8bd8e2"
+ },
+ "7": {
+  "status": "ok",
+  "contentHash": "f7b262fb2e5a"
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "a54c2831c70c"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "a722d3314c66"
+ }
+}

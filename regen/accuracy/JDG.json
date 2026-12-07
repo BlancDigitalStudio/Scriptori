@@ -1,0 +1,40 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "086e2a0254f5"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "baaa2361a49f"
+ },
+ "3": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Calls Ehud 'from a small tribe' and Shamgar 'a farmer'; chapter 3 says only that Ehud was a left-handed Benjamite and that Shamgar killed 600 Philistines with an ox goad. Benjamin's smallness and Shamgar's occupation are not stated."
+   }
+  ],
+  "contentHash": "9baa2776150a"
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "60aab45322c1"
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "c5ac061c740e"
+ },
+ "6": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Says Gideon called himself the 'youngest son'; the text has him say his family is poor in Manasseh and he is 'the least in my father's house', not that he is the youngest."
+   }
+  ],
+  "contentHash": "0d4d7ab61fb8"
+ }
+}
