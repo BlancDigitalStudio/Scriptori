@@ -1,20 +1,6 @@
 {
  "1": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Paul prays that the name of the Lord Jesus would be honored in the believers, and they in him, by God's grace.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the name of the lord jesus"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.19,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Divine Justice"
   ],
@@ -50,21 +36,7 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The church should not treat the disobedient person as an enemy but should warn him the way you would a brother.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "person as an enemy but"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

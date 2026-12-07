@@ -1,37 +1,4 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 3-4, 10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul reminds Timothy why he left him in Ephesus: to stop certain people from spreading different teaching and endless speculation that breeds arguments instead of faith and love.",
-    "Paul explains that God's law is good when used rightly, exposing wrongdoing that clashes with the healthy teaching of the gospel entrusted to him.",
-    "Paul recalls how Jesus showed mercy to him, a former persecutor, as an example of patience for future believers, and charges Timothy to fight well with faith and a clean conscience."
-   ],
-   "keyTakeaways": [
-    "The goal of Christian teaching is love coming from a clean heart, an honest conscience and real faith; teaching that only stirs debate has missed the point.",
-    "No one is too far gone for Jesus; Paul calls himself the worst of sinners and still became a living display of Christ's patience.",
-    "Remembering what grace has done for you can turn naturally into worship of the eternal, unseen and only wise God.",
-    "Faith needs the companion of a good conscience; ignoring conscience can wreck a person's faith like a ship breaking apart."
-   ],
-   "themes": [
-    {
-     "title": "Mercy to Sinners",
-     "summary": "Paul calls it a trustworthy saying that Christ Jesus entered the world to rescue sinners, and he counts himself the foremost."
-    },
-    {
-     "title": "Good Conscience",
-     "summary": "Paul urges Timothy to keep faith and a clean conscience, warning that some who discarded theirs wrecked their faith."
-    }
-   ]
-  }
- },
  "2": {
   "replace": [
    {
@@ -72,12 +39,6 @@
   "replace": [
    {
     "field": "themes",
-    "index": 0,
-    "refs": "2, 3-7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
     "index": 2,
     "refs": "16, 15",
     "summary": "sentence"
@@ -97,6 +58,10 @@
    ],
    "themes": [
     {
+     "title": "Leadership",
+     "summary": "An overseer must be above criticism and steady in habits, with a household managed well and a good name outside the church, since a proud newcomer risks falling into the devil's trap."
+    },
+    {
      "title": "Faithful Service",
      "summary": "Deacons who serve well earn a good standing and gain great confidence in the faith that rests in Christ Jesus."
     }
@@ -105,12 +70,6 @@
  },
  "4": {
   "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 3, 5",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -133,6 +92,10 @@
    ],
    "themes": [
     {
+     "title": "Gratitude",
+     "summary": "Marriage and foods that deceptive teachers forbid are creations of God, fit to be accepted with thankfulness and made holy through his word and prayer."
+    },
+    {
      "title": "Spiritual Training",
      "summary": "Physical training helps somewhat, Paul says, but godliness is useful in every way, holding promise for now and the future."
     }
@@ -143,20 +106,8 @@
   "replace": [
    {
     "field": "themes",
-    "index": 0,
-    "refs": "8, 4, 16",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
     "index": 1,
     "refs": "5, 3, 9-10",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "21, 19-20",
     "summary": "sentence"
    }
   ],
@@ -173,16 +124,20 @@
     "People who work hard teaching and leading deserve fair support and honor, just as a working animal or laborer deserves to be fed and paid.",
     "Fairness protects everyone: accusations need evidence, and leaders should not play favorites or rush to endorse people they barely know."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "Family Duty",
+     "summary": "Anyone who fails to provide for relatives, especially those in his own household, has in practice denied the faith, which is why children and grandchildren should repay their parents first."
+    },
+    {
+     "title": "Impartiality",
+     "summary": "Timothy is solemnly charged to apply these rules without favorites, and to hear charges against an elder only with two or three witnesses, correcting open sin publicly."
+    }
+   ]
   }
  },
  "6": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "11-21"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -193,7 +148,8 @@
   "keep": {
    "mainIdeas": [
     "Paul tells believers who were slaves in that society to respect their masters so God's name is not dishonored, and warns against conceited teachers who argue endlessly and treat godliness as a way to make money.",
-    "He explains that true wealth is godliness joined with being satisfied, warning that the craving for riches traps people and leads them away from faith."
+    "He explains that true wealth is godliness joined with being satisfied, warning that the craving for riches traps people and leads them away from faith.",
+    "Timothy is told to run from money-hunger and pursue righteousness and faith, to keep fighting for eternal life until Christ appears, to urge the wealthy toward trust in God and generosity, and to guard what he was given."
    ],
    "keyTakeaways": [
     "Using religion as a path to profit is a warning sign; Paul links that mindset with pride, quarrels and a corrupted grasp of the truth.",

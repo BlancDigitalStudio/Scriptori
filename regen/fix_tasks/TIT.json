@@ -1,48 +1,6 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "10-16"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7, 6, 8-9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul greets Titus, describing his mission as serving the faith and knowledge of God's people, grounded in the hope of eternal life promised by a God who never lies.",
-    "Paul reminds Titus he left him in Crete to organize the churches and appoint elders who are blameless in family and character and able to teach and refute error."
-   ],
-   "keyTakeaways": [
-    "Christian hope rests on the character of God himself, who cannot lie and whose promise of eternal life goes back before time.",
-    "Church leaders are described as stewards of God's household, which means they manage something that belongs to him, not to themselves.",
-    "Knowing sound teaching well equips a person both to encourage others and to answer those who push back against the truth.",
-    "What we claim about God is tested by how we live; a confession of faith that our deeds contradict rings hollow."
-   ],
-   "themes": [
-    {
-     "title": "God's Truthfulness",
-     "summary": "Paul writes in hope of eternal life, which the God who cannot lie promised before the ages began."
-    },
-    {
-     "title": "Integrity",
-     "summary": "Some people say they know God, yet their actions deny him, showing them unfit for any good work."
-    }
-   ]
-  }
- },
  "2": {
   "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "refs": "14"
-   },
    {
     "field": "themes",
     "index": 1,
@@ -60,7 +18,8 @@
     "Mentoring across generations is built into healthy church life, with older believers helping younger ones learn how to live well.",
     "Leaders teach most powerfully by example; Titus was to show in his own conduct the integrity he taught.",
     "Ordinary faithfulness in daily roles can make the message about God look beautiful to those watching.",
-    "Grace does not just forgive; it actively trains people to say no to what is wrong and live with self-control and devotion now."
+    "Grace does not just forgive; it actively trains people to say no to what is wrong and live with self-control and devotion now.",
+    "Christ's self-giving was aimed at more than escape from wrongdoing; it forms a people who belong to him, and an eagerness for good deeds is meant to be their recognizable trait."
    ],
    "themes": [
     {
@@ -70,42 +29,6 @@
     {
      "title": "Redemption",
      "summary": "Christ gave himself to set his people free from all lawlessness and purify a people of his own who are eager to do good."
-    }
-   ]
-  }
- },
- "3": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "5, 4, 6-7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "8, 14",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul tells Titus to remind believers to respect authorities, be ready to do good, and treat everyone with gentleness, remembering their own former lives.",
-    "Paul explains that God saved them out of his kindness and mercy, not their good deeds, renewing them by the Holy Spirit so they become heirs of eternal life.",
-    "Paul urges Titus to avoid pointless arguments, warn and then reject a divisive person, and help fellow workers on their way, closing with travel plans and greetings."
-   ],
-   "keyTakeaways": [
-    "Remembering who we used to be keeps us humble and gentle toward people who do not yet know God.",
-    "Salvation is a gift of mercy, not a reward for good behavior, and it brings genuine inner renewal through the Spirit.",
-    "Grace and good works are not rivals; those saved by grace are meant to devote themselves to doing good.",
-    "Some debates waste energy and divide people; wisdom can recognize when a discussion has become useless.",
-    "A person who keeps stirring division after repeated warnings may need to be set aside for the health of the community."
-   ],
-   "themes": [
-    {
-     "title": "Gentleness",
-     "summary": "Believers are to slander no one, avoid fighting, and show real gentleness and humility toward everyone."
     }
    ]
   }

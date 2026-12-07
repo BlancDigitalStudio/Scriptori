@@ -23,24 +23,7 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Peter and John meet a man lame since birth begging at the temple gate; Peter heals him in Jesus's name, and the man enters the temple walking and praising God.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "begging at the temple gate"
-     ],
-     "OriginalGuide": [
-      "peter and john meet a man"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Healing"
   ],
@@ -95,14 +78,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "A complaint arises that Greek-speaking widows are overlooked in daily food distribution, so the apostles have the community choose seven respected, Spirit-filled men to oversee it, and they are prayed over.",
-    "risk": "needs_review",
+    "text": "As the church grows, Greek-speaking believers complain that their widows are overlooked in daily food distribution, so the apostles have the community pick seven respected, Spirit-filled men to oversee it while they stay devoted to prayer and teaching.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "widows are overlooked in daily"
+      "greek speaking believers complain that their widows are overlooked in daily"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -206,22 +189,6 @@
     },
     "maxSeqSimToOriginal": 0.15,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "While Peter is still speaking, the Holy Spirit falls on the Gentile listeners, and the Jewish believers with him are astonished that this gift was poured out on outsiders too.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "speaking the holy spirit falls"
-     ],
-     "OriginalGuide": [
-      "still speaking the holy spirit"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -272,26 +239,6 @@
  },
  "13": {
   "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Paul announces that through Jesus forgiveness of sins is proclaimed, and everyone who believes is declared righteous from things the law of Moses could not clear them of.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "forgiveness of sins is proclaimed",
-      "everyone who believes is"
-     ],
-     "EverydayScripture": [
-      "everyone who believes is"
-     ],
-     "OriginalGuide": [
-      "the law of moses could not"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -378,14 +325,18 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Some teachers from Judea insist that Gentile converts must be circumcised, so Paul and Barnabas travel to Jerusalem, report what God has done, and meet resistance from believing Pharisees.",
+    "text": "Visitors from Judea insist that non-Jewish believers must be circumcised to be saved, so after sharp debate in Antioch, Paul and Barnabas travel to Jerusalem, where church leaders meet to settle the dispute.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "paul and barnabas travel to"
+      "paul and barnabas travel to",
+      "in antioch paul and barnabas"
+     ],
+     "OriginalGuide": [
+      "believers must be circumcised"
      ]
     },
-    "maxSeqSimToOriginal": 0.23,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    },
    {
@@ -400,14 +351,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Peter argues that God showed he accepts Gentiles by giving them the Holy Ghost and purifying their hearts by faith, so Jews and Gentiles alike are saved by the Lord Jesus's grace.",
+    "text": "Peter holds that Jews and Gentiles alike are saved by the generosity of the Lord Jesus, a conclusion backed by God giving Gentiles the Spirit and cleansing their hearts through trust.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "jews and gentiles alike are saved"
+      "that jews and gentiles alike are saved"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    },
    {
@@ -459,34 +410,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "In Thessalonica Paul reasons from the Scriptures that the Messiah had to suffer and rise; some believe, but envious opponents start a riot and the missionaries leave by night.",
+    "text": "In Thessalonica Paul spends three Sabbaths showing from Scripture that the Messiah had to suffer and rise, winning some believers, until jealous opponents stir up a mob and accuse the group of serving a rival king to Caesar.",
     "risk": "elevated",
     "matches": {
      "NIV": [
       "had to suffer and rise"
      ],
      "OriginalGuide": [
-      "from the scriptures that the messiah had to suffer and rise"
+      "that the messiah had to suffer and rise"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Paul spent three sabbaths explaining from the scriptures why Christ had to suffer and rise, and the Berean listeners received it eagerly while examining the scriptures each day.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "christ had to suffer and rise"
-     ],
-     "OriginalGuide": [
-      "had to suffer and rise",
-      "paul spent three sabbaths"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    },
    {
@@ -697,17 +631,17 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "When Paul talks about righteousness, self-control and the judgment to come, Felix grows frightened yet puts him off until a convenient moment, after already postponing the hearing.",
-    "risk": "elevated",
+    "text": "Felix already knows something of the Way and trembles when Paul speaks of righteousness, self-control and judgment, yet he dismisses Paul until some more convenient time arrives.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "righteousness self control and the judgment to come felix"
+      "righteousness self control and"
      ],
      "OriginalGuide": [
-      "about righteousness self control and"
+      "righteousness self control and judgment"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],

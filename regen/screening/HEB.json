@@ -112,37 +112,19 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 1,
-    "text": "The word of God works like a sharp double-edged sword, reaching soul and spirit and exposing the thoughts and intentions of the heart before the one we answer to.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "the thoughts and intentions of the heart"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
-    "text": "Because the great high priest Jesus has passed into the heavens and understands our weakness, we are invited to approach the throne of grace expecting mercy and help.",
+    "text": "Because Jesus has passed into heaven as high priest and knows weakness from experience, believers can approach the throne of grace expecting mercy and help when they need it.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "approach the throne of grace"
-     ],
-     "OriginalGuide": [
-      "are invited to approach"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Grace"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -154,14 +136,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Christ did not appoint himself either: God named him priest like Melchizedek, and after praying through anguish and learning obedience by suffering, he became the source of eternal salvation for those who obey.",
+    "text": "Christ was named a priest in the line of Melchizedek by the one who called him Son, and after praying through tears and suffering, he became the source of eternal salvation for those who obey him.",
     "risk": "elevated",
     "matches": {
      "NIV": [
       "he became the source of eternal salvation for"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
    },
    {
@@ -189,43 +171,10 @@
     },
     "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Though he was God's Son, Jesus offered prayers with loud cries and tears and learned obedience through what he endured, which led to salvation for his followers.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "with loud cries and tears"
-     ],
-     "OriginalGuide": [
-      "though he was gods son jesus"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Solid food is for the grown-up, whose trained senses can tell good from evil, while those still needing milk have not yet become skilled with the teaching.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "solid food is for the"
-     ],
-     "OriginalGuide": [
-      "solid food is for the",
-      "tell good from evil"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Maturity"
+   "Obedience"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -274,41 +223,11 @@
     "kjvQuote": [
      "priest of the most high god who"
     ]
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Since Jesus continues forever with an unchangeable priesthood grounded in an endless life, he can save completely those who come to God through him, always interceding.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "save completely those who come to god through him"
-     ],
-     "OriginalGuide": [
-      "those who come to god through him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Unlike the Levitical priests, Jesus became priest with a sworn oath from God, which makes him the guarantor of a better covenant.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "of a better covenant"
-     ],
-     "OriginalGuide": [
-      "him the guarantor of a better covenant"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Better Covenant"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -375,18 +294,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Earthly things had to be purified with blood, but the heavenly reality needed a better sacrifice, so Christ appeared once to remove sin and will come again to bring salvation to those waiting.",
-    "risk": "needs_review",
+    "text": "Because earthly sanctuaries were only copies of heavenly realities, Christ went into heaven itself to stand before God for us, offering himself a single time rather than repeatedly, and he will appear again to bring salvation.",
+    "risk": "elevated",
     "matches": {
-     "NIV": [
-      "to bring salvation to those"
-     ],
      "OriginalGuide": [
-      "again to bring salvation to those",
-      "to bring salvation to those waiting"
+      "and he will appear again to bring salvation"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    },
    {
@@ -544,14 +459,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Readers are told to remember their former leaders, stay anchored in Jesus and not in strange teachings, go out to him bearing disgrace, offer praise and generosity, and respect current leaders.",
+    "text": "Readers are told to remember their leaders and copy their faith, to stay anchored in grace rather than food rules, to follow Jesus outside the camp, and to offer praise and good deeds while respecting those who watch over them.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "readers are told to remember"
+      "readers are told to remember",
+      "follow jesus outside the camp"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    },
    {
@@ -568,36 +484,22 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "Jesus suffered outside the city gate, so following him may mean accepting rejection or insecurity now, because believers look for a lasting home that is still ahead.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "suffered outside the city gate"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "A life free from the love of money rests on having enough, because God himself has promised never to leave or forsake us, so the Lord is our helper and fear loses its hold.",
+    "text": "Freedom from the love of money goes hand in hand with being satisfied with what one has, because the Lord's pledge never to desert his people lets them call him helper and fear no human.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "free from the love of money"
+      "from the love of money"
      ],
      "EverydayScripture": [
       "the love of money"
      ],
      "OriginalGuide": [
-      "from the love of money",
-      "has promised never to leave"
+      "freedom from the love of money"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],

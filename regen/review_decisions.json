@@ -6453,6 +6453,30 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:0:055266f708": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "paul and barnabas travel to",
+     "in antioch paul and barnabas"
+    ],
+    "OriginalGuide": [
+     "believers must be circumcised"
+    ]
+   }
+  },
+  "themes.summary:0:2efe1e4712": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "that jews and gentiles alike are saved"
+    ]
+   }
   }
  },
  "ACT.16": {
@@ -6596,6 +6620,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "mainIdeas:0:695efca8f4": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "had to suffer and rise"
+    ],
+    "OriginalGuide": [
+     "that the messiah had to suffer and rise"
+    ]
+   }
   }
  },
  "ACT.18": {
@@ -6653,6 +6690,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:ecdb6c723c": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "he became the source of eternal salvation for"
+    ]
+   }
   }
  },
  "HEB.6": {
@@ -6684,6 +6731,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:2:eee57ed99e": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "and he will appear again to bring salvation"
+    ]
+   }
   }
  },
  "HEB.10": {
@@ -6732,6 +6789,33 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:414b3ccf82": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "readers are told to remember",
+     "follow jesus outside the camp"
+    ]
+   }
+  },
+  "themes.summary:0:f7df0aba84": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "from the love of money"
+    ],
+    "EverydayScripture": [
+     "the love of money"
+    ],
+    "OriginalGuide": [
+     "freedom from the love of money"
+    ]
+   }
   }
  },
  "REV.3": {
@@ -6756,6 +6840,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:1:f82a338f93": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "every tribe and language and"
+    ]
+   }
   }
  },
  "REV.6": {
@@ -6763,6 +6857,17 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:ffd33aa6ed": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "are given white robes and told to wait",
+     "the fifth seal reveals"
+    ]
+   }
   }
  },
  "REV.8": {
@@ -6780,6 +6885,27 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "mainIdeas:0:a2ed68c1fe": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "seven angels who stand before god",
+     "for about half an hour"
+    ]
+   }
+  },
+  "mainIdeas:1:1cf8950c45": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "the prayers of gods people"
+    ]
+   }
   }
  },
  "REV.9": {
@@ -6804,6 +6930,24 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:2:69a949188c": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "for three and a half days",
+     "breath of life from god"
+    ],
+    "EverydayScripture": [
+     "three and a half days"
+    ],
+    "OriginalGuide": [
+     "the breath of life from god",
+     "three and a half days the"
+    ]
+   }
   }
  },
  "REV.13": {
@@ -6881,6 +7025,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:2:ff3b99020e": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "REV.21": {
@@ -6893,6 +7042,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:1:53e8af3a46": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "REV.22": {
@@ -7531,6 +7685,30 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "mainIdeas:0:5f4d4c67a0": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "a small open scroll and"
+    ]
+   }
+  },
+  "mainIdeas:2:4a11bf61ea": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "must prophesy again about many peoples nations languages and kings"
+    ],
+    "OriginalGuide": [
+     "is told he must prophesy again about many peoples nations languages and",
+     "told he must prophesy again about many peoples nations languages and kings"
+    ]
+   }
   }
  },
  "REV.12": {
@@ -7538,6 +7716,29 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:0:d127daaa3f": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "who leads the whole world astray"
+    ],
+    "OriginalGuide": [
+     "michael and his angels fight the dragon and"
+    ]
+   }
+  },
+  "themes.summary:1:b539cd2994": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "even to the point of death"
+    ]
+   }
   }
  },
  "ROM.1": {
@@ -7758,6 +7959,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:0:0bf07ee87d": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "1TI.6": {
@@ -7824,6 +8030,16 @@
      "twelve thousand from each of"
     ]
    }
+  },
+  "themes.summary:1:170bb26a36": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:2:92ecc88d3b": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "PSA.42": {
@@ -8119,6 +8335,64 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "REV.16": {
+  "themes.summary:2:c9af71c47b": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "he comes like a thief and"
+    ]
+   }
+  }
+ },
+ "REV.20": {
+  "mainIdeas:0:e466666718": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "HEB.4": {
+  "themes.summary:2:93ae82d825": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "approach the throne of grace"
+    ]
+   }
+  }
+ },
+ "ACT.6": {
+  "mainIdeas:0:5e3144ef5b": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "greek speaking believers complain that their widows are overlooked in daily"
+    ]
+   }
+  }
+ },
+ "ACT.24": {
+  "themes.summary:2:b773f53442": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "righteousness self control and"
+    ],
+    "OriginalGuide": [
+     "righteousness self control and judgment"
+    ]
+   }
   }
  }
 }

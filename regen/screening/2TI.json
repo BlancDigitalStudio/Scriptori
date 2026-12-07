@@ -4,31 +4,37 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Writing from prison, Paul tells Timothy he prays for him constantly, longs to see him, and remembers the sincere faith passed down from his grandmother Lois and mother Eunice.",
-    "risk": "needs_review",
+    "text": "Paul writes to Timothy as a dear son in the faith, assuring him of constant prayer and a longing to see him, and recalling the sincere trust that first lived in his grandmother Lois and mother Eunice.",
+    "risk": "elevated",
     "matches": {
+     "EverydayScripture": [
+      "paul writes to timothy"
+     ],
      "OriginalGuide": [
-      "his grandmother lois and mother eunice"
+      "first lived in his grandmother lois and mother eunice"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Paul urges Timothy to rekindle God's gift in him and not be ashamed of the gospel or of Paul's chains, because God saved them by grace and Jesus has defeated death.",
+    "text": "Paul urges Timothy to rekindle his God-given gift, to accept suffering for the gospel without embarrassment, and to guard the true teaching he received, resting on Christ's ability to keep what Paul has entrusted to him.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "suffering for the gospel"
+     ],
      "EverydayScripture": [
-      "be ashamed of the gospel or",
       "paul urges timothy to"
      ],
      "OriginalGuide": [
-      "urges timothy to rekindle"
+      "suffering for the gospel without",
+      "urges timothy to rekindle his"
      ]
     },
-    "maxSeqSimToOriginal": 0.34,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    },
    {
@@ -59,61 +65,44 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul tells Timothy to be strong in grace, pass the teaching on to reliable people, and endure hardship like a focused soldier, a rule-keeping athlete and a hardworking farmer.",
+    "text": "Paul calls Timothy to draw strength from Christ's grace, to hand on what he learned to reliable people who will teach others, and to accept hardship with the focus of a soldier, athlete and farmer.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "paul tells timothy to"
-     ],
      "OriginalGuide": [
-      "to reliable people and endure hardship",
-      "on to reliable people"
+      "to reliable people who will teach others",
+      "soldier athlete and farmer"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul urges Timothy to handle God's word accurately, avoid pointless quarrels and youthful desires, and gently correct opponents in hope God will lead them to repentance.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "paul urges timothy to"
-     ],
-     "OriginalGuide": [
-      "god will lead them to repentance",
-      "avoid pointless quarrels and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Faith is meant to be handed on; healthy discipleship means investing in trustworthy people who can teach others in turn.",
+    "text": "Faith is meant to be passed along in a chain: what Timothy received from Paul was to go to trustworthy people able to teach still others, so every believer is a link between generations.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "teach others in turn"
+      "is meant to be passed"
      ]
     },
-    "maxSeqSimToOriginal": 0.59,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Timothy should work hard to stand approved before God as an unashamed worker who handles the word of truth correctly.",
+    "text": "Timothy must labor to be a worker with nothing to blush about, handling the message of truth accurately and steering clear of empty chatter and word-fights that wreck those who listen.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "handles the word of truth"
+     "EverydayScripture": [
+      "the message of truth"
+     ],
+     "OriginalGuide": [
+      "a worker with nothing to"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    }
   ],
@@ -148,17 +137,18 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Paul says that everyone who wants to live a godly life in Christ Jesus will face persecution.",
-    "risk": "elevated",
+    "text": "Paul points to the trouble he met in Antioch, Iconium and Lystra, from all of which the Lord rescued him, and says anyone set on a godly life in Christ should expect similar hostility.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "everyone who wants to live a godly life in christ jesus will"
+      "in antioch iconium and lystra",
+      "a godly life in christ"
      ],
      "OriginalGuide": [
-      "who wants to live a godly life in christ"
+      "a godly life in christ should expect"
      ]
     },
-    "maxSeqSimToOriginal": 0.61,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    }
   ],
@@ -202,31 +192,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Near the end of his life, Paul says he has struggled faithfully, completed his race and guarded the faith.",
+    "text": "Facing the end of his life, Paul looks back at a struggle fought and a race completed, and ahead to a reward from the righteous judge shared by all who eagerly await Christ.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "near the end of his life paul"
-     ],
-     "OriginalGuide": [
-      "paul says he has"
+      "the end of his life paul"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "When everyone deserted Paul at his first defense, the Lord stood beside him and gave him strength to proclaim the message.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "the lord stood beside him and gave him strength",
-      "when everyone deserted paul"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.76,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    }
   ],

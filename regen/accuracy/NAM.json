@@ -1,0 +1,27 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "b0035c839b9f"
+ },
+ "2": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "Says God plans to 'restore the honor of Jacob'; KJV v2 reads 'the LORD hath turned away the excellency of Jacob, as the excellency of Israel' - restoration is a modern-translation reading (ESV 'restoring the majesty'), not what the KJV says."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Builds on the restoration-of-Jacob's-dignity reading of v2, which the KJV does not state ('turned away the excellency of Jacob')."
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "Theme 'Restoration' states the Lord is 'bringing back Jacob's splendor', which is not what KJV v2 says ('turned away the excellency of Jacob')."
+   }
+  ],
+  "contentHash": "8822c73c1bc8"
+ }
+}

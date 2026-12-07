@@ -401,8 +401,8 @@
     "matches": {
      "NIV": [
       "the shoots with pruning knives",
-      "harvest when the blossom",
-      "becomes a ripening grape"
+      "becomes a ripening grape",
+      "harvest when the blossom"
      ],
      "OriginalGuide": [
       "before harvest when the blossom"
@@ -930,8 +930,8 @@
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "to be a covenant for the people and a light for the",
-      "be a covenant for the people and a light for the gentiles"
+      "be a covenant for the people and a light for the gentiles",
+      "to be a covenant for the people and a light for the"
      ],
      "OriginalGuide": [
       "a light for the gentiles opening blind eyes and freeing"
@@ -1492,10 +1492,10 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Even if Abraham and Israel disown them, the people insist that the LORD is their Father and Redeemer, whose name has always been theirs.",
-    "risk": "needs_review",
+    "text": "Even if Abraham and Israel would not recognize them, the people hold on to the LORD as their Father and Redeemer, whose name reaches back forever.",
+    "risk": "elevated",
     "matches": {},
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.62,
     "kjvQuote": []
    }
   ],
