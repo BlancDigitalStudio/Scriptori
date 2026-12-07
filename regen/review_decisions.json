@@ -4803,6 +4803,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:0:04132b028f": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "to the people of israel"
+    ],
+    "EverydayScripture": [
+     "to the people of israel"
+    ]
+   }
   }
  },
  "HAG.1": {
@@ -8821,6 +8834,21 @@
    "matches": {
     "NIV": [
      "on the island of patmos"
+    ]
+   }
+  }
+ },
+ "LUK.11": {
+  "themes.summary:1:81e9a54243": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "the outside of the cup and dish"
+    ],
+    "OriginalGuide": [
+     "the outside of the cup and dish"
     ]
    }
   }

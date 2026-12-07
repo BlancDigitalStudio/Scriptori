@@ -79,21 +79,14 @@
  "11": {
   "status": "ok",
   "issues": [],
-  "contentHash": "ddc168e71cd5",
+  "contentHash": "66ad05d9437b",
   "resolutions": [
    {
-    "field": "keyTakeaways",
+    "field": "mainIdeas",
     "index": 1,
     "action": "rewrite",
-    "note": "v13: fell on his face and cried with a loud voice; 'wept' removed",
-    "at": "2026-12-07T12:12:29.820857+00:00"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "action": "rewrite",
-    "note": "v24 'Chaldea'",
-    "at": "2026-12-07T12:12:29.820857+00:00"
+    "note": "tense fixed per v16",
+    "at": "2026-12-07T12:23:19.882359+00:00"
    }
   ]
  },
@@ -369,14 +362,21 @@
  "40": {
   "status": "ok",
   "issues": [],
-  "contentHash": "adc999742f09",
+  "contentHash": "3294a75190a4",
   "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "limited to vv1-4",
+    "at": "2026-12-07T12:23:19.882359+00:00"
+   },
    {
     "field": "themes",
     "index": 2,
     "action": "rewrite",
-    "note": "v41 eight tables in all; v42 four of hewn stone",
-    "at": "2026-12-07T12:14:01.937558+00:00"
+    "note": "stone only for four tables, v42",
+    "at": "2026-12-07T12:23:19.882359+00:00"
    }
   ]
  },

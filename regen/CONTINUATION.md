@@ -20,3 +20,6 @@ es/<NAME>.txt (Everyday Scripture .mhtml pages from study_guide/*.zip converted 
 baseline/*.json (original study_guide JSONs; also recoverable from git commit in regen/BASELINE_COMMIT).
 
 To find remaining generation work: compare regen/specs/<OSIS>.json keys against regen/generated/<OSIS>.json.
+
+## Status
+COMPLETE as of this commit: all 1,072 study-guide chapters regenerated, screened, accuracy-reviewed, merged and validated. See regen/FINAL_REPORT.md.

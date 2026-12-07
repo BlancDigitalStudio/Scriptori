@@ -76,17 +76,7 @@
  },
  "8": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "5790c9d87bbb",
-  "resolutions": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "action": "rewrite",
-    "note": "v5 'centurion'; nationality not stated",
-    "at": "2026-12-07T12:13:07.331711+00:00"
-   }
-  ]
+  "contentHash": "abe520f022e6"
  },
  "9": {
   "status": "ok",
@@ -234,31 +224,7 @@
  },
  "24": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "ae144a111666",
-  "resolutions": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "action": "rewrite",
-    "note": "v3 'end of the world'",
-    "at": "2026-12-07T12:14:51.164580+00:00"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "action": "rewrite",
-    "note": "v21 'great tribulation'",
-    "at": "2026-12-07T12:14:51.164580+00:00"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "action": "rewrite",
-    "note": "v12 'iniquity'",
-    "at": "2026-12-07T12:14:51.164580+00:00"
-   }
-  ]
+  "contentHash": "001807e3b047"
  },
  "25": {
   "status": "ok",

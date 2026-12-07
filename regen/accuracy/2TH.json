@@ -6,14 +6,21 @@
  "2": {
   "status": "ok",
   "issues": [],
-  "contentHash": "2cbd35bc78f4",
+  "contentHash": "80155797ac0c",
   "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
     "action": "rewrite",
-    "note": "kept KJV terms; no end-times identification",
-    "at": "2026-12-07T12:14:07.178545+00:00"
+    "note": "uses text's own terms",
+    "at": "2026-12-07T12:23:19.804137+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed borrowed 'rebellion'",
+    "at": "2026-12-07T12:23:19.804137+00:00"
    }
   ]
  },

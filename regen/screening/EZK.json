@@ -548,8 +548,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "tin iron and lead left",
-      "israel has become dross to"
+      "israel has become dross to",
+      "tin iron and lead left"
      ]
     },
     "maxSeqSimToOriginal": 0.24,
@@ -594,8 +594,8 @@
       "the siege of jerusalem"
      ],
      "EverydayScripture": [
-      "the siege of jerusalem god",
-      "god gives ezekiel a parable"
+      "god gives ezekiel a parable",
+      "the siege of jerusalem god"
      ],
      "OriginalGuide": [
       "the siege of jerusalem"
@@ -993,6 +993,22 @@
      ]
     },
     "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Ezekiel received this vision while still in captivity, years after the city was struck; God shows him a detailed, orderly structure to describe to the people of Israel.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to the people of israel"
+     ],
+     "EverydayScripture": [
+      "to the people of israel"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.19,
     "kjvQuote": []
    },
    {

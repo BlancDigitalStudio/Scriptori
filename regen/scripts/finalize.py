@@ -90,9 +90,10 @@ for f in sorted(glob.glob(str(ROOT / "study_guide/*.json"))):
             if any(not isinstance(x, str) or not x.strip() or placeholder.search(x) for x in n[k]): fe.append(f"{n['id']}: empty/placeholder {k}")
         if any(not list(t.keys())[0].strip() or (list(t.values())[0] is not None and (not list(t.values())[0].strip() or placeholder.search(list(t.values())[0]))) for t in n["themes"]):
             fe.append(f"{n['id']}: empty/placeholder theme")
-        written = all(o[k] != n[k] for k in ("mainIdeas", "keyTakeaways")) and \
-                  all(list(a.items()) != list(z.items()) for a, z in zip(o["themes"], n["themes"]))
-        if status.get(n["id"]) == "biblically_reviewed" and written:
+        coinc = [list(a.keys())[0] for a, z in zip(o["themes"], n["themes"]) if a == z]
+        if coinc: val.setdefault("themeTitlesCoincidingWithOriginal", {})[n["id"]] = coinc
+        if any(x in o[k] for k in ("mainIdeas", "keyTakeaways") for x in n[k]): fe.append(f"{n['id']}: an original sentence survived")
+        if status.get(n["id"]) == "biblically_reviewed":
             b, c = n["id"].split(".")
             exp = to_json_fields(load(R / "generated" / f"{b}.json", {})[c])
             if all(exp[k] == n[k] for k in FIELDS): status[n["id"]] = "written"

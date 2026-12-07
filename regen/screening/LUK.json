@@ -68,8 +68,8 @@
     "matches": {
      "OriginalGuide": [
       "good news for the poor",
-      "but the crowd turns",
-      "promise of good news"
+      "promise of good news",
+      "but the crowd turns"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -193,7 +193,24 @@
   ]
  },
  "11": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Jesus accuses the Pharisees of washing the outside of the cup and dish while the inside holds ravening and wickedness, and likens them to hidden graves people walk over unaware.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the outside of the cup and dish"
+     ],
+     "OriginalGuide": [
+      "the outside of the cup and dish"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Prayer"
   ],

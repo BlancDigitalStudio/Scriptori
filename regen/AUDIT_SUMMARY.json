@@ -6,15 +6,14 @@
   "themes": 3216,
   "initialFlags": 2985,
   "initialElevated": 804,
-  "regenSim": 3079,
-  "rewriteAcc": 61,
-  "risk_low": 947,
-  "clearedFlags": 1092,
-  "humanFlags": 107,
-  "accResolutions": 63,
-  "accRejected": 2,
-  "risk_needs_review": 121,
-  "risk_elevated": 4
+  "regenSim": 3143,
+  "rewriteAcc": 265,
+  "risk_low": 956,
+  "clearedFlags": 1093,
+  "humanFlags": 130,
+  "accResolutions": 215,
+  "accRejected": 1,
+  "risk_needs_review": 116
  },
  "humanReviewCopyright": [
   [
@@ -43,6 +42,10 @@
   ],
   [
    "JOS.22",
+   1
+  ],
+  [
+   "JDG.3",
    1
   ],
   [
@@ -99,6 +102,10 @@
   ],
   [
    "EZR.2",
+   1
+  ],
+  [
+   "EZR.3",
    1
   ],
   [
@@ -222,6 +229,10 @@
    1
   ],
   [
+   "EZK.40",
+   1
+  ],
+  [
    "EZK.43",
    1
   ],
@@ -243,6 +254,14 @@
   ],
   [
    "HOS.3",
+   1
+  ],
+  [
+   "HOS.6",
+   1
+  ],
+  [
+   "HOS.10",
    1
   ],
   [
@@ -302,6 +321,10 @@
    2
   ],
   [
+   "MAT.8",
+   1
+  ],
+  [
    "MAT.9",
    2
   ],
@@ -315,6 +338,14 @@
   ],
   [
    "MRK.15",
+   1
+  ],
+  [
+   "LUK.11",
+   1
+  ],
+  [
+   "JHN.11",
    1
   ],
   [
@@ -342,7 +373,35 @@
    1
   ],
   [
+   "ACT.18",
+   1
+  ],
+  [
    "ACT.24",
+   1
+  ],
+  [
+   "ROM.9",
+   1
+  ],
+  [
+   "2CO.3",
+   1
+  ],
+  [
+   "EPH.2",
+   1
+  ],
+  [
+   "PHP.1",
+   1
+  ],
+  [
+   "1TI.5",
+   1
+  ],
+  [
+   "1TI.6",
    1
   ],
   [
@@ -363,6 +422,10 @@
   ],
   [
    "1PE.4",
+   1
+  ],
+  [
+   "REV.1",
    1
   ],
   [
@@ -396,42 +459,27 @@
   [
    "REV.16",
    1
+  ],
+  [
+   "REV.17",
+   1
+  ],
+  [
+   "REV.19",
+   1
+  ],
+  [
+   "REV.20",
+   1
+  ],
+  [
+   "REV.21",
+   1
+  ],
+  [
+   "REV.22",
+   3
   ]
  ],
- "accuracyOpen": [
-  "EZK.1",
-  "EZK.9",
-  "EZK.10",
-  "EZK.11",
-  "EZK.13",
-  "EZK.15",
-  "EZK.16",
-  "EZK.19",
-  "EZK.21",
-  "EZK.22",
-  "EZK.23",
-  "EZK.24",
-  "HOS.2",
-  "HOS.3",
-  "HOS.4",
-  "HOS.6",
-  "HOS.14",
-  "NAM.2",
-  "MAT.2",
-  "MAT.3",
-  "MAT.6",
-  "MAT.7",
-  "MAT.8",
-  "MAT.9",
-  "MAT.12",
-  "MRK.5",
-  "MRK.9",
-  "MRK.11",
-  "MRK.15",
-  "LUK.2",
-  "LUK.11",
-  "LUK.12",
-  "HEB.1",
-  "HEB.2"
- ]
+ "accuracyOpen": []
 }

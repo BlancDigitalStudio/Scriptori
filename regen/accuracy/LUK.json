@@ -52,21 +52,14 @@
  "11": {
   "status": "ok",
   "issues": [],
-  "contentHash": "6a372ac651a2",
+  "contentHash": "7d0f650c887d",
   "resolutions": [
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "action": "rewrite",
-    "note": "tied the lesson to Jesus' own framing in v23 rather than an imposed moral",
-    "at": "2026-12-07T12:12:52.385197+00:00"
-   },
-   {
-    "field": "mainIdeas",
+    "field": "themes",
     "index": 1,
     "action": "rewrite",
-    "note": "described v24-26 from KJV text",
-    "at": "2026-12-07T12:18:12.071949+00:00"
+    "note": "closer to v39 wording and fresh",
+    "at": "2026-12-07T12:23:19.913009+00:00"
    }
   ]
  },
@@ -204,24 +197,7 @@
  },
  "23": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "5a3e9b5d6d23",
-  "resolutions": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "action": "rewrite",
-    "note": "kept to what vv18-25, 41 state; no atonement theory asserted",
-    "at": "2026-12-07T12:14:25.110344+00:00"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "action": "rewrite",
-    "note": "removed doctrinal conclusion not stated in vv40-43",
-    "at": "2026-12-07T12:14:25.110344+00:00"
-   }
-  ]
+  "contentHash": "f3cfe021da34"
  },
  "24": {
   "status": "ok",

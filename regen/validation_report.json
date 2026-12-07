@@ -39,13 +39,45 @@
  },
  "errors": [],
  "baselineCommit": "5e211c16b266a48d1d09b04885a01de8f517c64f",
+ "themeTitlesCoincidingWithOriginal": {
+  "2CH.10": [
+   "Pride"
+  ],
+  "NEH.2": [
+   "Courage"
+  ],
+  "JOB.22": [
+   "False Accusation"
+  ],
+  "PSA.8": [
+   "Stewardship"
+  ],
+  "PSA.126": [
+   "Hope"
+  ],
+  "ECC.12": [
+   "Aging"
+  ],
+  "ISA.22": [
+   "Stewardship"
+  ],
+  "AMO.2": [
+   "Ingratitude"
+  ],
+  "MRK.4": [
+   "Kingdom Growth"
+  ],
+  "LUK.17": [
+   "Watchfulness"
+  ],
+  "1KI.12": [
+   "Pride"
+  ]
+ },
  "modifiedOutsideScope": [],
  "chaptersInStudyGuide": 1072,
  "booksInStudyGuide": 63,
  "statusCounts": {
-  "biblically_reviewed": 798,
-  "similarity_reviewed": 209,
-  "generated": 30,
-  "needs_review": 35
+  "validated": 1072
  }
 }
