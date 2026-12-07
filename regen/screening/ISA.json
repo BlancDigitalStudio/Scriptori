@@ -52,14 +52,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Verse 4 explains that the Lord removes the filth of Zion's daughters and the bloodstains of Jerusalem through a judgment that works like fire.",
+    "text": "The filth of Zion's women and the bloodshed of Jerusalem get washed out by a cleansing process the LORD carries out through judgment and fire.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "the filth of zions"
+      "the filth of zions women and"
      ]
     },
-    "maxSeqSimToOriginal": 0.59,
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    }
   ],
@@ -177,19 +177,6 @@
  "10": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Isaiah pronounces woe on officials who write unjust laws to rob widows, orphans and the poor, warning that their wealth will not save them on the day of reckoning.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "on the day of reckoning"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 4,
     "text": "God's word to frightened people under threat is that his anger toward them will soon end and the burden will be lifted from their shoulders.",
@@ -205,14 +192,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Verse 21 promises that what is left of Jacob after judgment will not drift further away but will turn back to the mighty God.",
+    "text": "A small group from Jacob will come back to the mighty God, because the destruction decreed for the land is thorough yet still just.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "back to the mighty god"
+      "come back to the mighty god"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    }
   ],
@@ -239,34 +226,27 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The people are urged to make the LORD's deeds known among the nations and to celebrate loudly in Zion, because the great Holy One of Israel lives among them.",
-    "risk": "elevated",
+    "text": "The song then widens into a call for everyone to give thanks, tell the nations what God has done, and shout for joy because the Holy One lives among his people.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "known among the nations and"
-     ],
      "OriginalGuide": [
-      "because the great holy one of israel lives among them",
-      "deeds known among the nations"
+      "the nations what god has done"
      ]
     },
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Verse 6 gives Zion's residents a reason for loud celebration: the great Holy One of Israel has made his home right in their midst.",
+    "text": "Zion's people are told to shout and sing, because the Holy One of Israel is great in their midst and his deeds should be known worldwide.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "holy one of israel has"
-     ],
-     "OriginalGuide": [
-      "the great holy one of israel"
+      "the holy one of israel is"
      ]
     },
-    "maxSeqSimToOriginal": 0.27,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    }
   ],
@@ -412,20 +392,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "In the end this tall, feared people from beyond the rivers of Cush will bring a gift to the LORD of hosts at Mount Zion, the place bearing his name.",
+    "text": "In a surprising ending, the once-feared and battered nation will bring an offering to the LORD at Mount Zion, the place where his name dwells.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the rivers of cush"
-     ],
-     "EverydayScripture": [
-      "beyond the rivers of cush"
-     ],
-     "OriginalGuide": [
-      "the rivers of cush"
+      "an offering to the lord"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    },
    {
@@ -470,18 +444,20 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Verse 3 explains why the LORD's servant Isaiah went stripped and barefoot for three years: his body became a warning aimed at Egypt and Ethiopia.",
+    "text": "Isaiah's three years of walking stripped and barefoot at the LORD's command serve as a wonder pointing to what awaits Egypt and Ethiopia.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "stripped and barefoot for three years"
+     "OriginalGuide": [
+      "isaiahs three years of"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Prophetic Sign"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -527,32 +503,15 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "text": "Isaiah reveals that the LORD of hosts himself planned Tyre's downfall to humble its proud merchants, stretching his hand over the sea and leaving Sidon and Tarshish without refuge.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "his hand over the sea and"
-     ],
-     "EverydayScripture": [
-      "isaiah reveals that the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
-    "text": "Tyre will be forgotten for seventy years, then go back to trading like a hired woman courting customers, but in the end its profits will be set apart for the LORD's people.",
+    "text": "Tyre will drop out of sight for seventy years, then return to trade like a woman seeking customers, though its profits will finally be set apart for the LORD.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "tyre will be forgotten for seventy years",
-      "will be set apart for the"
+      "be set apart for the lord"
      ]
     },
-    "maxSeqSimToOriginal": 0.21,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    }
   ],
@@ -573,21 +532,7 @@
   ]
  },
  "25": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "God's generosity is wider than one nation; the rich banquet on his mountain is spread for every people, including those who lived under a covering of sorrow or blindness.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "banquet on his mountain is"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Refuge"
   ],
@@ -693,48 +638,30 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Isaiah condemns those who run to Egypt for horses and chariots instead of seeking the Holy One of Israel, warning that Egypt and Judah alike will collapse when the LORD acts.",
-    "risk": "elevated",
+    "text": "Isaiah warns those who travel to Egypt for horses and chariots, since the Egyptians are mere mortals and both the helpers and the helped will collapse when the LORD acts.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the holy one of israel"
+     "EverydayScripture": [
+      "isaiah warns those who"
      ],
      "OriginalGuide": [
-      "horses and chariots instead of seeking the holy one of israel",
-      "those who run to egypt"
+      "the egyptians are mere mortals and"
      ]
     },
-    "maxSeqSimToOriginal": 0.6,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Israel is urged to return to God and throw away its handmade idols, because Assyria will fall by a sword that is not human, and its leaders will flee in terror.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "assyria will fall by a sword that is not"
-     ],
-     "OriginalGuide": [
-      "urged to return to",
-      "assyria will fall by"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Turning back to God involves letting go of what we have made into substitutes for him; Israel's silver and gold idols were not harmless objects but a cause of sin.",
+    "text": "Israel is urged to come back to the LORD and abandon handmade idols, and Assyria will then fall by a sword that is not human, leaving its leaders terrified.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "turning back to god involves"
+     "NIV": [
+      "fall by a sword that is not"
      ]
     },
-    "maxSeqSimToOriginal": 0.31,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    },
    {
@@ -878,29 +805,16 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Restored life is something to use for praise and passing on faith; Hezekiah pictures parents telling their children about God's faithfulness.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "their children about gods faithfulness"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "Verse 5 records the LORD saying he heard Hezekiah's prayer and saw his tears, and would add fifteen years to his life.",
-    "risk": "elevated",
+    "text": "After Hezekiah prays and weeps, the LORD says he has listened and seen the tears, and adds fifteen years to the king's life.",
+    "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "add fifteen years to his life"
+     "NIV": [
+      "the lord says he"
      ]
     },
-    "maxSeqSimToOriginal": 0.6,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -919,30 +833,23 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Isaiah announces that all the royal treasures and some of Hezekiah's descendants will be carried off to Babylon, and Hezekiah responds with relief that peace will last in his own lifetime.",
+    "text": "Isaiah announces that all the royal treasures will eventually go to Babylon along with some of Hezekiah's own descendants, and the king accepts this, glad that peace will last during his lifetime.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "will be carried off to babylon"
+     "OriginalGuide": [
+      "some of hezekiahs own descendants"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Verse 8 shows Hezekiah calling the word good because there would be peace and security during his own days.",
+    "text": "Hezekiah calls the prophet's word good because there will be peace and truth in his own days, though his sons will pay.",
     "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "be peace and security"
-     ],
-     "EverydayScripture": [
-      "there would be peace and security"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -954,40 +861,7 @@
   ]
  },
  "40": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "A series of questions shows God's unmatched greatness over creation, nations, rulers and idols, ending with the promise that he gives strength to the weary who wait for him.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "he gives strength to the weary"
-     ],
-     "OriginalGuide": [
-      "gives strength to the weary"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Verse 31 promises that those who wait on the LORD will gain fresh strength, rising like eagles and running without growing tired.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "those who wait on the lord"
-     ],
-     "OriginalGuide": [
-      "fresh strength rising like eagles and running without"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.54,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Comfort",
    "Renewed Strength"
@@ -1018,30 +892,16 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "God calls Israel his servant and Abraham his friend. His relationship with his people rests on his choosing and faithfulness, not on their strength.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "god calls israel his servant and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "Verse 10 tells Israel not to fear or lose heart, since God is with them and will strengthen and hold them up with his righteous right hand.",
-    "risk": "elevated",
+    "text": "The LORD tells his servant not to be afraid or dismayed, because he is present, will strengthen, and will take hold of Israel's right hand.",
+    "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "is with them and will strengthen and hold them up",
-      "not to fear or lose heart"
+     "NIV": [
+      "will take hold of"
      ]
     },
-    "maxSeqSimToOriginal": 0.69,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    },
    {
@@ -1095,30 +955,26 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Verse 3 says the servant will not snap a cracked reed or snuff out a smoldering wick, but will faithfully bring justice.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "reed or snuff out a smoldering wick but will faithfully bring"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.73,
+    "text": "The servant will neither shout in the street nor snap a bruised reed or put out a flickering wick, yet will bring justice faithfully.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Verse 6 says God called his servant and will give him as a covenant for the people and a light for the Gentiles.",
+    "text": "The LORD takes the servant by the hand, making him a covenant for the people and a light for non-Israelites, freeing prisoners and giving sight to the blind.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "a covenant for the people and a light for the gentiles"
+      "a covenant for the people and a light for"
      ],
-     "OriginalGuide": [
-      "a light for the gentiles"
+     "EverydayScripture": [
+      "sight to the blind"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    }
   ],
@@ -1132,66 +988,12 @@
  "43": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "God charges Israel with wearying him with their sins instead of honoring him, yet he declares that he himself wipes away their transgressions for his own sake.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "their transgressions for his own sake"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "Forgiveness here springs from God's own character, not from Israel's offerings. He blots out sins for his own sake, even while naming those sins honestly.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "he blots out sins for his own sake"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Verse 1 has the LORD telling Jacob not to fear, since he redeemed him, called him by name, and claims him as his own.",
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Verse 19 announces that God is doing a new thing, making a road in the wilderness and rivers in the desert.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "doing a new thing"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": [
-     "in the wilderness and rivers in the desert"
-    ]
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Verse 25 declares that God himself erases Israel's transgressions for his own sake and will not remember their sins.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "transgressions for his own sake and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
     "kjvQuote": []
    }
   ],
@@ -1206,38 +1008,6 @@
  },
  "44": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "God promises to pour out his Spirit and blessing on Israel's descendants, so that people will gladly claim to belong to the LORD.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "belong to the lord"
-     ],
-     "OriginalGuide": [
-      "pour out his spirit and blessing on israels",
-      "god promises to pour out his spirit",
-      "gladly claim to belong to",
-      "on israels descendants so that"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.81,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "God reminds Israel that he has blotted out their sins and redeemed them, and he announces that Cyrus will be his shepherd to rebuild Jerusalem and the temple.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "to rebuild jerusalem and the temple"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -1279,39 +1049,30 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Idol makers will end in shame, but the LORD, the only just God and Savior, invites every nation on earth to turn to him and be saved, and swears that every knee will bow.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "earth to turn to him and be saved"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "The LORD calls Cyrus by name and equips him for conquest, even though Cyrus does not know the God who is guiding him.",
+    "text": "The LORD calls Cyrus by name and equips him for Israel's sake, even though Cyrus has never known him.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "even though cyrus does not know",
+      "for israels sake even though cyrus",
       "calls cyrus by name and"
      ]
     },
-    "maxSeqSimToOriginal": 0.67,
+    "maxSeqSimToOriginal": 0.63,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Everyone at the far edges of the earth is urged to turn toward the one God and be rescued, because no other god exists.",
+    "text": "The LORD invites every far corner of the earth to turn to him for rescue, and swears that every knee will bow and tongue pledge loyalty.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.5,
+    "matches": {
+     "OriginalGuide": [
+      "of the earth to turn to him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    }
   ],
@@ -1323,24 +1084,7 @@
   ]
  },
  "46": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "God tells the end from the beginning and insists that his plans will hold and everything he intends will happen.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the end from the beginning"
-     ],
-     "OriginalGuide": [
-      "the end from the beginning and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Idolatry"
   ],
@@ -1351,22 +1095,7 @@
   ]
  },
  "47": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Babylon, once called the pampered queen of kingdoms, is told to step down from her throne and sit in the dust as a humiliated slave doing hard labor.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "is told to step down from her throne and sit in the",
-      "told to step down from her throne and sit in the dust"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.72,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Pride",
    "False Security"
@@ -1395,31 +1124,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "For the sake of his own name, God holds back his anger and refines his people in the furnace of affliction rather than destroying them.",
+    "text": "God holds back his anger and keeps Israel from being cut off, not because it deserves mercy but to protect his own reputation, after testing it in the furnace of hardship.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "in the furnace of affliction"
-     ],
      "OriginalGuide": [
-      "for the sake of his own name",
       "god holds back his anger"
      ]
     },
-    "maxSeqSimToOriginal": 0.58,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "God told the future in advance partly because he knew how stubborn his people were; clear evidence was meant to cut off their excuses for crediting idols.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "knew how stubborn his people were"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    },
    {
@@ -1451,52 +1163,41 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "God enlarges the servant's mission beyond restoring Jacob's tribes: he will be a light to the nations, bringing God's salvation to the ends of the earth and freeing prisoners.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "salvation to the ends of the earth",
-      "a light to the nations"
-     ],
-     "EverydayScripture": [
-      "will be a light to the nations",
-      "the ends of the earth"
-     ],
-     "OriginalGuide": [
-      "the ends of the earth",
-      "light to the nations"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "Those who wait for the LORD will not end in shame; even captives held by the powerful are within reach of his rescue.",
+    "text": "The LORD widens the servant's job beyond restoring Israel to bringing light to the nations, promising freedom for prisoners, food and water on the road, and a joyful return from far away.",
     "risk": "elevated",
     "matches": {
+     "NIV": [
+      "light to the nations"
+     ],
      "EverydayScripture": [
-      "those who wait for the lord will not"
+      "light to the nations"
+     ],
+     "OriginalGuide": [
+      "beyond restoring israel to bringing light to the nations"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The servant's task is too small if it stops at Israel, so God makes him a light for the Gentiles to bring salvation worldwide.",
+    "text": "God says it is too small a job for his servant only to restore Israel's tribes, so he will also be a light and salvation reaching to the ends of the earth.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "a light for the gentiles"
+      "says it is too small a",
+      "to the ends of the earth"
+     ],
+     "EverydayScripture": [
+      "the ends of the earth"
      ],
      "OriginalGuide": [
-      "him a light for the gentiles"
+      "the ends of the earth",
+      "is too small a"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    },
    {
@@ -1521,21 +1222,7 @@
   ]
  },
  "50": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Those who fear the LORD while walking in darkness are urged to trust his name, while those who light their own fires will end in sorrow.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "walking in darkness are urged to trust"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Endurance"
   ],
@@ -1600,15 +1287,6 @@
  "52": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Captive Jerusalem is told to wake up, shake off the dust and chains, and put on beautiful clothes, because God will redeem his people without payment.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.57,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "God's servant will act wisely and be raised very high, even though his face was marred more than anyone's.",
@@ -1639,18 +1317,18 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Because he poured out his life to death and was counted among sinners, the servant carried many people's sin and prayed for offenders.",
-    "risk": "elevated",
+    "text": "Because the servant poured out his life and was counted among lawbreakers, he carries the sin of many and pleads for those who rebelled.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "because he poured out his life"
+      "the sin of many and",
+      "poured out his life"
      ],
      "OriginalGuide": [
-      "because he poured out his life to death and",
-      "was counted among sinners"
+      "poured out his life"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -1673,15 +1351,6 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Even if mountains move and hills shift, the LORD's kindness and his covenant of peace with his people will not be taken away.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.58,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -1694,53 +1363,12 @@
  "55": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "God invites everyone who is thirsty or broke to come and receive food and drink for free, and to stop spending effort on things that never satisfy.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "to come and receive food and drink for free",
-      "god invites everyone who is thirsty"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.64,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Like rain that waters the earth before returning, God's word always accomplishes his purpose, and his people will go out with joy as creation celebrates.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "like rain that waters the earth",
-      "gods word always accomplishes"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.52,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Everyone thirsty, even those without money, is invited to come and take wine and milk at no cost.",
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The wicked are called to abandon their way and thoughts and come back to the LORD, who forgives freely.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "and come back to the lord who"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.63,
     "kjvQuote": []
    }
   ],
@@ -1758,86 +1386,44 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "God calls his people to practice justice and keep the Sabbath because his salvation is about to arrive.",
+    "text": "The LORD tells his people to practice fairness and honor the Sabbath, since his rescue is about to arrive and those who hold to these ways are fortunate.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.59,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Foreigners and eunuchs who hold to God's covenant are promised a lasting name and a welcome in his house, which will be a house of prayer for all peoples.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a house of prayer for all"
-     ],
-     "OriginalGuide": [
-      "be a house of prayer for all",
-      "foreigners and eunuchs who hold to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "People who feel excluded from God's people, whether outsiders or those unable to have children, are given a place and an honor that will not be cut off.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "that will not be cut off"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Foreigners who bind themselves to the LORD will be brought to his holy mountain, and his house will be known as a place of prayer for all nations.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "foreigners who bind themselves to the lord",
-      "of prayer for all nations"
-     ],
-     "OriginalGuide": [
-      "of prayer for all nations"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.52,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The LORD tells his people to uphold what is fair and do right, because his salvation is close.",
-    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
+      "his rescue is about to arrive",
       "tells his people to"
      ]
     },
-    "maxSeqSimToOriginal": 0.65,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
-    "index": 2,
-    "text": "Israel's watchmen are blind and silent, like dogs that cannot bark and only want to lie down and sleep.",
-    "risk": "elevated",
+    "index": 0,
+    "text": "Foreigners who join themselves to the LORD are brought to his holy mountain, and his house is called a house of prayer for all peoples.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "israels watchmen are blind"
+      "called a house of prayer for all"
      ],
      "OriginalGuide": [
-      "israels watchmen are blind and"
+      "a house of prayer for all"
      ]
     },
-    "maxSeqSimToOriginal": 0.67,
+    "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "God commands his people to keep what is right and do justice because his rescue is near, and he calls blessed those who hold to it.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "because his rescue is"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
@@ -1854,32 +1440,19 @@
  "57": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The high and holy God promises to live with the humble and broken, to heal and comfort the repentant, and to give peace to far and near, but no peace to the wicked.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the high and holy god promises to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "The holy One who lives forever in a high place also lives with the contrite and lowly in order to revive their hearts.",
-    "risk": "elevated",
+    "text": "The high and holy One who lives forever also lives with people who are crushed and lowly in spirit, in order to revive them.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "contrite and lowly in"
+      "and lowly in spirit"
      ],
      "OriginalGuide": [
-      "with the contrite and lowly"
+      "the high and holy one"
      ]
     },
-    "maxSeqSimToOriginal": 0.64,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -1896,62 +1469,35 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "text": "The fast God wants is breaking oppression, feeding the hungry, sheltering the homeless poor and clothing the naked, and he promises light, guidance and answered prayer to those who do it.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the fast god wants is breaking"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
-    "text": "Those who honor the Sabbath as a delight rather than a day for their own pursuits will find their joy in the LORD.",
+    "text": "The chapter ends by calling Israel to treat the Sabbath as a delight rather than a day for personal business, promising joy in the LORD and a rich inheritance.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "joy in the lord"
+      "joy in the lord and"
      ],
      "OriginalGuide": [
       "the sabbath as a delight rather than",
       "joy in the lord"
      ]
     },
-    "maxSeqSimToOriginal": 0.54,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The fasting God chooses is loosening chains of injustice, lifting heavy burdens and setting oppressed people free.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "and setting oppressed people free"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.69,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Calling the Sabbath a delight and honoring it, rather than chasing your own interests, leads to finding joy in the LORD.",
-    "risk": "elevated",
+    "text": "The fast God prefers is breaking the chains of injustice, freeing the oppressed, and sharing bread with the hungry and homeless.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the sabbath a delight and",
-      "joy in the lord"
+      "the chains of injustice"
      ],
      "OriginalGuide": [
-      "joy in the lord"
+      "is breaking the chains of injustice"
      ]
     },
-    "maxSeqSimToOriginal": 0.62,
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    }
   ],
@@ -1975,28 +1521,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The people admit that their many offenses stand before God and testify against them, and they know their own guilt.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "that their many offenses"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.64,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Amazed that no one stepped in to intercede, the LORD used his own arm to bring salvation.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    }
   ],
@@ -2039,35 +1563,11 @@
     },
     "maxSeqSimToOriginal": 0.18,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Zion is commanded to get up and shine because the LORD's light and glory have come upon her.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "to get up and shine because"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.62,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Violence and ruin will no longer be heard in the land, and its walls will be named Salvation and its gates Praise.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "salvation and its gates praise"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.54,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Divine Glory"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -2076,40 +1576,6 @@
  },
  "61": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "A speaker anointed by God's Spirit announces his mission: good news to the poor, healing for the brokenhearted, freedom for captives, and comfort for those who mourn in Zion.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "good news to the poor"
-     ],
-     "EverydayScripture": [
-      "good news to the"
-     ],
-     "OriginalGuide": [
-      "good news to the poor healing",
-      "freedom for captives and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Those who once mourned will rebuild ancient ruins, be called priests of the LORD, and receive a double portion and lasting joy in place of their shame.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "be called priests of the lord",
-      "receive a double portion and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 3,
@@ -2137,45 +1603,15 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "Zion will no longer be called Forsaken but Hephzibah, because the LORD takes pleasure in her and her land will be married.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "zion will no longer be called"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.59,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Watchmen on Jerusalem's walls must never be silent, day or night, and must give God no rest until he makes the city a praise.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "never be silent day or night"
-     ],
-     "OriginalGuide": [
-      "never be silent day or night and",
-      "give god no rest until he"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
-    "text": "The redeemed will be called the holy people, and the city will be named Sought Out, not abandoned.",
+    "text": "Zion's people will be called the holy people and the LORD's redeemed, and the city will be named Sought Out, not abandoned.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "will be called the holy people"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    }
   ],
@@ -2188,45 +1624,6 @@
  },
  "63": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The prophet recalls God's many kindnesses to Israel, how he shared their suffering and carried them, yet they rebelled and grieved his Holy Spirit, so he fought against them.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "yet they rebelled and grieved his holy spirit so he"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Remembering the exodus under Moses, the people plead with God to look down from heaven, calling him their Father and Redeemer and asking him to return.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "god to look down from heaven"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "God is not detached from his people's pain; in all their distress he too was distressed, and he carried them like a parent.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "in all their distress he too was distressed and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 2,
@@ -2252,10 +1649,10 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Though Abraham and Israel would not recognize them, the people insist that the LORD is their Father and Redeemer from long ago.",
+    "text": "Even if Abraham and Israel disown them, the people insist that the LORD is their Father and Redeemer, whose name has always been theirs.",
     "risk": "needs_review",
     "matches": {},
-    "maxSeqSimToOriginal": 0.54,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -2271,37 +1668,34 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The prophet pleads for God to tear open the heavens and come down with fire-like power, as he did in the past, so that nations would tremble before him.",
-    "risk": "elevated",
+    "text": "The people long for God to split the sky and come down in earthshaking power, as he once did, and say that no one has ever seen a God who acts for those who wait.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the heavens and come down"
-     ],
      "OriginalGuide": [
-      "for god to tear open the heavens and come down"
+      "the people long for god to",
+      "no one has ever seen"
      ]
     },
-    "maxSeqSimToOriginal": 0.59,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The prophet wishes God would rip open the heavens and come down so that mountains melt at his presence.",
+    "text": "The prayer begs God to tear open the heavens and descend, making mountains melt and the nations shake as fire makes water boil.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the heavens and come down"
-     ],
      "OriginalGuide": [
-      "open the heavens and come down so"
+      "god to tear open the heavens and"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Divine Presence"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -2311,64 +1705,19 @@
  "65": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "God says he held out his hands all day to a rebellious people who practice pagan rituals yet consider themselves holier than others, and he will repay their sins.",
+    "field": "themes.summary",
+    "index": 1,
+    "text": "God will make new heavens and a new earth, so that former troubles fade from memory and Jerusalem becomes a source of gladness.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "held out his hands"
+     "NIV": [
+      "new heavens and a new earth"
      ],
      "OriginalGuide": [
-      "out his hands all day to"
+      "new heavens and a new earth"
      ]
     },
     "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "God announces new heavens and a new earth where Jerusalem is a joy, weeping ends, people enjoy their own work, prayers are answered quickly, and nothing harms in his holy mountain.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "new heavens and a new earth"
-     ],
-     "OriginalGuide": [
-      "new heavens and a new earth"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God announces that he is creating new heavens and a new earth, so that former troubles will no longer even be remembered.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "new heavens and a new earth"
-     ],
-     "OriginalGuide": [
-      "new heavens and a new earth"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.61,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Wolf and lamb will graze together and the lion will eat straw, and nothing will hurt or destroy on God's holy mountain.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "together and the lion will eat straw"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
     "kjvQuote": []
    }
   ],
@@ -2382,43 +1731,7 @@
   ]
  },
  "66": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "The God whose throne is heaven needs no house built by people; he looks favorably on the humble who tremble at his word, while rejecting sacrifices from those who love their own ways.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "who tremble at his word"
-     ],
-     "OriginalGuide": [
-      "the humble who tremble at his word",
-      "the god whose throne is heaven"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Zion is pictured giving birth to a nation in a single day, and God comforts Jerusalem's people as a mother comforts her child, extending peace to her like a river.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "peace to her like a river",
-      "as a mother comforts her child",
-      "in a single day"
-     ],
-     "OriginalGuide": [
-      "as a mother comforts her child"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Humility"
   ],

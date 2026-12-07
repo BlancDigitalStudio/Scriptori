@@ -20,41 +20,39 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Two visions, an almond branch and a boiling pot tipped from the north, show that God will carry out his word and send invaders, so Jeremiah must stand firm.",
+    "text": "Two visions, an almond branch and a boiling pot tilting from the north, show that God is watching over his word and will bring invaders against Judah for its idolatry.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "a boiling pot tilting"
+     ],
+     "EverydayScripture": [
+      "a boiling pot tilting"
+     ],
      "OriginalGuide": [
       "an almond branch and a boiling pot"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "God tells Jeremiah that he knew him and set him apart as a prophet to the nations even before shaping him in the womb.",
+    "text": "Before Jeremiah's birth, God already knew him and set him apart as a prophet to the nations, so his youth is no reason to refuse.",
     "risk": "elevated",
     "matches": {
      "NIV": [
       "as a prophet to the nations"
      ],
      "EverydayScripture": [
-      "a prophet to the nations",
-      "god tells jeremiah that he"
+      "a prophet to the nations"
      ],
      "OriginalGuide": [
-      "he knew him and set him apart as a prophet to the",
-      "knew him and set him apart as a prophet to the nations",
-      "and set him apart as a prophet to the nations even before",
-      "tells jeremiah that he knew him and set him apart as a",
-      "god tells jeremiah that he knew him and set him apart as",
-      "that he knew him and set him apart as a prophet to",
-      "him and set him apart as a prophet to the nations even",
-      "jeremiah that he knew him and set him apart as a prophet"
+      "knew him and set him apart as a prophet to the nations"
      ]
     },
-    "maxSeqSimToOriginal": 0.83,
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    },
    {
@@ -67,7 +65,9 @@
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Calling"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -92,14 +92,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Israel's double wrong is spelled out: they walked away from the Lord, their spring of living water, and dug cisterns that crack and leak.",
+    "text": "Judah left the spring of living water and carved its own leaky tanks, and those idols it trusts cannot rescue it when trouble comes.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "spring of living water and"
+      "the spring of living water and"
      ],
      "OriginalGuide": [
-      "spring of living water"
+      "the spring of living water"
      ]
     },
     "maxSeqSimToOriginal": 0.35,
@@ -161,8 +161,8 @@
       "the people of judah and"
      ],
      "EverydayScripture": [
-      "the people of judah and",
-      "tells the people of judah"
+      "tells the people of judah",
+      "the people of judah and"
      ]
     },
     "maxSeqSimToOriginal": 0.2,
@@ -244,19 +244,6 @@
    },
    {
     "field": "themes.summary",
-    "index": 1,
-    "text": "Looking back to the exodus, the Lord says his central instruction was to listen to his voice, so that he would be their God and they his people.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "so that he would be their god and they his people"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
     "text": "God's promise to let Judah stay in the land depended on not oppressing the foreigner, the orphan and the widow or shedding innocent blood.",
     "risk": "needs_review",
@@ -312,20 +299,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Real grounds for boasting, the Lord says, lie in understanding him as the one who practices kindness, justice and righteousness in the earth.",
+    "text": "Wisdom, strength and riches are poor things to boast about; the one worth boasting about is understanding the LORD, who practices loyal love, justice and right.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "kindness justice and righteousness"
-     ],
      "EverydayScripture": [
-      "justice and righteousness in the earth"
+      "the lord who practices"
      ],
      "OriginalGuide": [
-      "kindness justice and righteousness"
+      "wisdom strength and riches are poor"
      ]
     },
-    "maxSeqSimToOriginal": 0.37,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    }
   ],
@@ -343,14 +327,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "In sharp contrast, the LORD is praised as the living and true God and eternal King, who made the world and commands the rain, lightning and wind.",
+    "text": "In contrast, the LORD is the living God and everlasting King, who made the earth and sky by his wisdom and commands the weather, while idols will vanish.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "god and eternal king who made the"
+      "king who made the earth"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
@@ -445,14 +429,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "God answers Jeremiah's bitter complaint by calling him to turn back and speak only what is worthy, promising to make him a bronze wall and rescue him from ruthless enemies.",
+    "text": "God answers Jeremiah's complaint by calling him to return and speak what is valuable, promising to make him a sturdy wall that enemies cannot break and to rescue him.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "promising to make him a bronze wall"
+      "promising to make him a"
      ]
     },
-    "maxSeqSimToOriginal": 0.57,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    }
   ],
@@ -481,14 +465,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "A day is coming when people will swear by the LORD who led Israel home from the north and other lands, outshining the memory of Egypt.",
-    "risk": "needs_review",
+    "text": "A day is coming when people will swear by the LORD who brought Israel back from northern lands, more than by the one who led them from Egypt.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "people will swear by the lord who"
+      "people will swear by the lord who brought israel"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
@@ -517,14 +501,14 @@
    {
     "field": "keyTakeaways",
     "index": 4,
-    "text": "Setting aside a holy day was a concrete test of whether Judah trusted God more than its own trade and labor; how we treat rest can reveal what we rely on.",
+    "text": "Honoring the Sabbath was treated as a test of whether Judah would listen at all; a stubborn refusal over what looks like a small habit pointed to a deeper unwillingness to obey.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "a concrete test of whether judah"
+      "test of whether judah would"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    },
    {
@@ -556,24 +540,7 @@
   ]
  },
  "18": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God explains that if a nation he has warned of ruin abandons its evil, he will change course and not bring the disaster he had planned.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "and not bring the disaster he"
-     ],
-     "OriginalGuide": [
-      "the disaster he had planned"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -622,17 +589,10 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Pashur, the priest overseeing the temple, has Jeremiah struck and clamped in the stocks at the upper Benjamin gate near the LORD's house.",
+    "text": "The temple official Pashur has Jeremiah beaten and left in the stocks at the Benjamin gate, hoping to silence the message.",
     "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "in the stocks at the upper"
-     ],
-     "OriginalGuide": [
-      "in the stocks at the upper"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    },
    {
@@ -708,19 +668,6 @@
  "23": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "God promises to raise up a just King from David's line who will bring safety to Judah and Israel, and a homecoming so great it eclipses the exodus.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "god promises to raise up a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
     "text": "Leadership is a trust from God, and those who neglect or scatter the people in their care answer to him for it.",
@@ -783,22 +730,7 @@
   ]
  },
  "25": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "God can use even a pagan ruler like Nebuchadrezzar to carry out his purposes, yet that ruler is still held accountable for his own wrongs when the time comes.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "god can use even a",
-      "to carry out his purposes"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.52,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -916,12 +848,12 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "israel and judah back",
-      "back to the land"
+      "back to the land",
+      "israel and judah back"
      ],
      "EverydayScripture": [
-      "god tells jeremiah to",
-      "back to the land"
+      "back to the land",
+      "god tells jeremiah to"
      ],
      "OriginalGuide": [
       "god tells jeremiah to write"
@@ -1035,30 +967,14 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "A few officials urged the king not to destroy the scroll and were ignored; speaking up for what is right is worth doing even when it does not change the outcome.",
-    "risk": "needs_review",
+    "text": "A few officials urged the king not to burn the scroll. Speaking up for what is right matters even when the powerful will not listen, and it is remembered in the text.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "urged the king not to"
+      "urged the king not to burn the scroll"
      ]
     },
     "maxSeqSimToOriginal": 0.18,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "As each few columns of the scroll are read, the king slices them off with a knife and feeds them to the hearth fire until nothing is left, and no one in the room shows any fear.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "columns of the scroll"
-     ],
-     "OriginalGuide": [
-      "them off with a knife and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    },
    {
@@ -1157,8 +1073,8 @@
       "ask jeremiah to pray for"
      ],
      "OriginalGuide": [
-      "to obey whatever god",
-      "ask jeremiah to pray"
+      "ask jeremiah to pray",
+      "to obey whatever god"
      ]
     },
     "maxSeqSimToOriginal": 0.4,
@@ -1257,14 +1173,15 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "With disaster about to fall on everyone, Baruch is warned against pursuing great things for himself and is promised his life as a prize of survival.",
+    "text": "Baruch is told not to chase great things for himself, because disaster is coming on everyone, though his own life will be kept safe as a prize wherever he goes.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "great things for himself and"
+      "because disaster is coming on",
+      "great things for himself"
      ]
     },
-    "maxSeqSimToOriginal": 0.31,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    }
   ],

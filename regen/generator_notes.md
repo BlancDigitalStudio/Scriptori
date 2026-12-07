@@ -281,3 +281,8 @@
 - PSA 58 (v10 feet in blood) described only as rejoicing at judgment.
 - PSA 46/47 theme titles "Peace"/"Nations United" — could be reworded.
 - PSA 49:15 phrased modestly.
+
+## Fix-round notes (Isaiah, Jeremiah, Lamentations — round 2)
+- ISA 53 theme "Intercession" (11-12) tied modestly to NT reading.
+- ISA 25, 65-66 imagery phrased as prophetic vision, no scheme.
+- JER 18 "Repentance" theme: God "repenting" (7-11) read plainly — debated.

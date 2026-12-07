@@ -87,11 +87,11 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The survivors admit that only the LORD can bring them back to himself, and they ask him to make their days like the old ones again.",
+    "text": "The community closes by pleading that the LORD bring them back to himself so they can return, and that their days be made new like before.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "bring them back to himself and"
+      "bring them back to himself"
      ]
     },
     "maxSeqSimToOriginal": 0.43,

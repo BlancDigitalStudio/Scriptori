@@ -34,11 +34,6 @@
  "10": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-4"
-   },
-   {
     "field": "themes",
     "index": 2,
     "refs": "21, 20, 22",
@@ -47,6 +42,7 @@
   ],
   "keep": {
    "mainIdeas": [
+    "Isaiah opens with a warning to officials who write oppressive rulings that push the poor and widows aside, asking where they will run when God's reckoning arrives.",
     "God uses Assyria as his rod to punish a godless nation, but the arrogant Assyrian king credits his own strength, so God will burn away his glory like a forest fire.",
     "A remnant of Israel will return to trust the mighty God, so Zion need not fear Assyria; though its army advances town by town toward Jerusalem, the LORD will cut it down like a forest."
    ],
@@ -75,12 +71,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "4-6"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "6, 4-5",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -101,6 +91,10 @@
     {
      "title": "Salvation",
      "summary": "God himself is called the speaker's salvation, so he chooses to trust without fear, finding in the LORD both strength and a song."
+    },
+    {
+     "title": "Proclamation",
+     "summary": "Zion's people are told to shout and sing, because the Holy One of Israel is great in their midst and his deeds should be known worldwide."
     }
    ]
   }
@@ -139,45 +133,8 @@
    ]
   }
  },
- "20": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 2",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "When Assyria's general captured the Philistine city of Ashdod, God told Isaiah to remove his sackcloth and sandals and walk stripped and barefoot.",
-    "For three years Isaiah's appearance served as a living warning that Assyria would march Egyptian and Cushite prisoners away in the same humiliating condition.",
-    "Those along the coast who had pinned their hopes on Egypt and Cush would be left ashamed and asking how they could possibly escape."
-   ],
-   "keyTakeaways": [
-    "Obedience can be costly and embarrassing; Isaiah accepted years of public humiliation so that God's message could be seen, not just heard.",
-    "Trusting powerful allies instead of God sets people up for disappointment; the nations everyone admired turned out to be unable to save even themselves.",
-    "God sometimes communicates through vivid actions, making his warnings hard to ignore or forget."
-   ],
-   "themes": [
-    {
-     "title": "Shame",
-     "summary": "Verse 4 spells out what the sign meant, as Assyria's king would march off Egypt's and Ethiopia's people, young and old, exposed and barefoot, to Egypt's disgrace."
-    },
-    {
-     "title": "Misplaced Trust",
-     "summary": "People of the coastland will realize that the nations they ran to for help against Assyria offer no way out."
-    }
-   ]
-  }
- },
  "23": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "8-14"
-   },
    {
     "field": "mainIdeas",
     "index": 2,
@@ -186,7 +143,8 @@
   ],
   "keep": {
    "mainIdeas": [
-    "Isaiah tells the sailors of Tarshish to wail because Tyre, the wealthy trading hub fed by Egypt's grain, has been destroyed."
+    "Isaiah tells the sailors of Tarshish to wail because Tyre, the wealthy trading hub fed by Egypt's grain, has been destroyed.",
+    "Isaiah asks who planned this against a city of princely merchants, answers that the LORD of hosts did it to humble human pride, and notes that even Babylon's land was ruined."
    ],
    "keyTakeaways": [
     "Economic power can look permanent, but Tyre's merchants who acted like royalty discover that wealth does not secure a city's future.",
@@ -210,68 +168,24 @@
    ]
   }
  },
- "25": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "6-7"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Isaiah praises the LORD for his faithful long-planned purposes, for bringing down a fortified enemy city, and for being shelter for the poor in their storms.",
-    "On his mountain the LORD of hosts will host a lavish banquet for all peoples, remove the shroud hanging over the nations, end death's power and comfort every grieving face.",
-    "God's people will rejoice that their waiting has been rewarded with his rescue, while proud Moab is brought down to the dust."
-   ],
-   "keyTakeaways": [
-    "God's faithfulness is not improvised; his plans were made long ago and carried out with reliability.",
-    "The poor and needy have a protector who stands between them and the blast of ruthless people, like shade in scorching heat.",
-    "Death and sorrow are not permanent features of God's world; this hope is later taken up by Paul when writing about the resurrection.",
-    "Waiting on God is portrayed as worthwhile; those who waited are the ones who celebrate when his salvation arrives."
-   ],
-   "themes": [
-    {
-     "title": "Refuge",
-     "summary": "Verse 4 praises the LORD as the strength of the poor and needy, a shelter for them when ruthless people hit them like a storm battering a wall."
-    },
-    {
-     "title": "Victory over Death",
-     "summary": "Verse 8 looks ahead to a time when death is defeated for good, the Lord GOD personally deals with every tear, and his people's disgrace is lifted."
-    },
-    {
-     "title": "Rewarded Waiting",
-     "summary": "People will say that this is the God they waited for, and they will be glad and celebrate his salvation."
-    }
-   ]
-  }
- },
  "31": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-3"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "6-9"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "6-7"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "The LORD pictures himself as an unafraid lion over its prey and as birds hovering over a nest, coming to defend and rescue Jerusalem."
+    "The LORD pictures himself as an unafraid lion over its prey and as birds hovering over a nest, coming to defend and rescue Jerusalem.",
+    "Israel is urged to come back to the LORD and abandon handmade idols, and Assyria will then fall by a sword that is not human, leaving its leaders terrified."
    ],
    "keyTakeaways": [
     "It is easy to trust what looks impressive and countable, like large armies, while neglecting to seek God at all.",
     "Human power, however strong, is flesh and not spirit; leaning on it in place of God ends with both helper and helped collapsing.",
-    "God's protection is pictured as both fierce and tender, like a lion that refuses to be scared off and like birds sheltering their young."
+    "God's protection is pictured as both fierce and tender, like a lion that refuses to be scared off and like birds sheltering their young.",
+    "Repentance is practical as well as emotional; people were expected to actually get rid of the idols that had held their loyalty, which they themselves had made."
    ],
    "themes": [
     {
@@ -289,55 +203,12 @@
    ]
   }
  },
- "38": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "19-20"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 2-3",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Isaiah tells a gravely ill Hezekiah that he will die, but after the king prays and weeps, God promises him fifteen more years and the city's protection from Assyria.",
-    "As a sign, God makes the shadow on the stairway of Ahaz move back ten steps, and Isaiah prescribes a fig poultice for the king's boil.",
-    "Hezekiah writes a poem recalling his despair at facing death and his gratitude that God rescued him, forgave his sins and gave him life to praise God."
-   ],
-   "keyTakeaways": [
-    "God's answer to Hezekiah mentions both his prayer and his tears. Honest grief poured out to God is heard, not dismissed.",
-    "A miraculous sign and an ordinary remedy of figs appear in the same story, suggesting that God's healing can work through both the extraordinary and the everyday.",
-    "Hezekiah's poem does not skip the fear and bitterness he felt. Thanksgiving is often richer when it remembers how dark things really were."
-   ],
-   "themes": [
-    {
-     "title": "Mortality",
-     "summary": "Verse 12 compares Hezekiah's life to a shepherd's tent taken down and cloth cut off a weaver's loom."
-    },
-    {
-     "title": "Forgiveness",
-     "summary": "Verse 17 says that in love God pulled Hezekiah back from the pit and threw all his sins behind his back."
-    }
-   ]
-  }
- },
  "39": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 2,
     "refs": "5-8"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "8",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -359,94 +230,16 @@
     {
      "title": "Consequences",
      "summary": "Verse 6 warns that everything stored in Hezekiah's house by him and his fathers would be taken to Babylon."
-    }
-   ]
-  }
- },
- "40": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "12-31"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "31, 28-30",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God tells his messengers to speak tenderly to Jerusalem, announcing that her hard service is over and her sin is forgiven, and a voice calls for a road to be prepared for the LORD.",
-    "Human life fades like grass, but God's word lasts forever, and Zion is told to announce boldly that God is coming with power and will care for his people like a shepherd."
-   ],
-   "keyTakeaways": [
-    "The chapter opens with comfort after judgment. God's discipline is not his final word to his people; he speaks pardon and tenderness when the hard season is complete.",
-    "The New Testament applies the voice in the wilderness to John the Baptist, who prepared people for Jesus. Preparing for God often means removing what blocks the way.",
-    "The same God who measures the oceans in his hand gathers lambs close and leads mothers gently. His great power and his gentle care belong together.",
-    "Idols must be built and nailed down so they won't fall over. By contrast, the living God is beyond comparison and needs no one to prop him up or advise him.",
-    "When people feel overlooked by God, the answer is not a quick fix but a bigger view of him: the tireless Creator who renews the strength of those who wait on him."
-   ],
-   "themes": [
-    {
-     "title": "Comfort",
-     "summary": "Verse 2 tells the messengers to speak kindly to Jerusalem, declaring her battle finished and her wrongdoing pardoned."
     },
     {
-     "title": "Enduring Word",
-     "summary": "Verse 8 contrasts grass that dries up and flowers that fade with the word of our God, which stands forever."
-    }
-   ]
-  }
- },
- "41": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "8-9"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "10, 13",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God calls the distant nations into a courtroom and claims that he is the one raising up a conqueror from the east, while frightened peoples rush to build more idols.",
-    "Israel, chosen as God's servant and descended from Abraham his friend, is told not to fear, because God will hold its hand, help it and humble its enemies.",
-    "God promises water for the thirsty poor and trees in the desert, then challenges the idols to predict the future, declaring them empty and worthless."
-   ],
-   "keyTakeaways": [
-    "Faced with a rising conqueror, the nations encourage each other to make sturdier idols. Fear can push people to build more of the very things that cannot help them.",
-    "Israel is called a worm, small and weak, yet God promises to be its helper and redeemer. Being honest about weakness is no barrier to God's help.",
-    "God pays special attention to the poor and needy whose tongues are dry with thirst, showing that his care reaches those with nothing to offer.",
-    "The challenge to idols turns on knowing the past and the future. Only the God who holds history from beginning to end can be trusted with it."
-   ],
-   "themes": [
-    {
-     "title": "Chosen People",
-     "summary": "Verse 8 names Israel as God's servant, Jacob as the one he chose, and Abraham's offspring as descendants of his friend."
-    },
-    {
-     "title": "Futility of Idols",
-     "summary": "Verse 29 declares the idols empty, their works nothing, and their metal images only wind and confusion."
+     "title": "Complacency",
+     "summary": "Hezekiah calls the prophet's word good because there will be peace and truth in his own days, though his sons will pay."
     }
    ]
   }
  },
  "42": {
   "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 1-2",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 1,
@@ -469,103 +262,18 @@
    ],
    "themes": [
     {
+     "title": "Gentleness",
+     "summary": "The servant will neither shout in the street nor snap a bruised reed or put out a flickering wick, yet will bring justice faithfully."
+    },
+    {
      "title": "Spiritual Blindness",
      "summary": "Verse 19 asks who is as blind as God's own servant and as deaf as the messenger he sent."
     }
    ]
   }
  },
- "43": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "22-28"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "refs": "24-25"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "19, 18, 20",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "25, 24",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God, who created and redeemed Israel, tells his people not to fear because he will be with them through flood and fire and will gather them from every direction.",
-    "In a courtroom scene, Israel is called as God's witness that he alone is God and Savior, and he announces he will bring down Babylon and do a new thing."
-   ],
-   "keyTakeaways": [
-    "God speaks to Israel as their maker and redeemer, calling them by name. Their worth comes from belonging to him, not from their record.",
-    "The promise is not that waters and fire will never come, but that God will be present in them. His people are not spared every trial, but they are not abandoned in it.",
-    "Israel's role as witness means its history is evidence of who God is. A life shaped by God's rescue can point others to him.",
-    "God tells his people not to stay fixed on the past, because he is opening a new way. Remembering God's past work should create hope, not nostalgia."
-   ],
-   "themes": [
-    {
-     "title": "Belonging",
-     "summary": "Verse 1 has the LORD telling Jacob not to fear, since he redeemed him, called him by name, and claims him as his own."
-    }
-   ]
-  }
- },
- "44": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "21-28"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Declaring that he is the first and the last, God mocks idol-makers who cut a tree, burn half for cooking and warmth, and bow down to the rest as a god."
-   ],
-   "keyTakeaways": [
-    "God's promise to pour water on dry ground is matched by a promise of his Spirit on future generations. Spiritual renewal is pictured as a gift, not an achievement.",
-    "The idol-maker works until he is hungry and faint, yet his god cannot help him. Things we create cannot carry the weight of our deepest needs.",
-    "The man who cooks with half a log and prays to the other half never stops to notice the absurdity. Self-deception can blind people to the obvious.",
-    "God tells his people he has already redeemed them and then calls them to return. His grace comes first and invites a response.",
-    "God names a foreign king as the one who will carry out his plan, showing that he can work through rulers who do not yet know him."
-   ],
-   "themes": [
-    {
-     "title": "Spirit Outpoured",
-     "summary": "Verse 3 promises water for the thirsty and dry ground, and God's Spirit and blessing poured on Israel's children."
-    },
-    {
-     "title": "Idolatry",
-     "summary": "Verse 17 describes the leftover wood carved into a god, to which the worker bows and prays for rescue."
-    },
-    {
-     "title": "Redemption",
-     "summary": "Verse 22 says God has swept away Israel's sins like a thick cloud and calls them to come back because he has redeemed them."
-    }
-   ]
-  }
- },
  "45": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "14-25"
-   },
    {
     "field": "themes",
     "index": 0,
@@ -582,7 +290,8 @@
   "keep": {
    "mainIdeas": [
     "The LORD names Cyrus, a foreign king who does not know him, as the one he has chosen to conquer nations and free Israel, so that the whole world will learn there is no other God.",
-    "Through the picture of clay arguing with the potter, the LORD warns anyone who quarrels with their Maker about how he chooses to work, since he made the earth and everything on it."
+    "Through the picture of clay arguing with the potter, the LORD warns anyone who quarrels with their Maker about how he chooses to work, since he made the earth and everything on it.",
+    "Nations that once ruled will acknowledge that God is with Israel, idol makers will be shamed, and the LORD invites the whole world to look to him and be saved."
    ],
    "keyTakeaways": [
     "God can use people who do not know him at all, even a pagan emperor, to carry out his purposes for his people; no ruler is outside his reach.",
@@ -599,85 +308,12 @@
    ]
   }
  },
- "46": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "10, 11",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Babylon's gods Bel and Nebo are pictured loaded onto tired animals as they are hauled into captivity, idols that cannot save even themselves.",
-    "In contrast, the LORD reminds Israel that he has carried them since birth and will keep carrying them into old age, unlike gold idols that people must carry.",
-    "God calls stubborn people to remember that he alone announces the future, will bring his chosen man from the east, and is bringing his salvation to Zion soon."
-   ],
-   "keyTakeaways": [
-    "Whatever we build our life around either carries us or must be carried by us; false gods become burdens, while the true God bears his people.",
-    "God's care does not expire with age; the promise to carry Israel to gray hair shows a faithfulness that lasts across an entire lifetime.",
-    "Money and craftsmanship can produce an impressive object of worship, but it cannot move, hear or rescue anyone in trouble.",
-    "Remembering what God has done in the past is a remedy for drifting; his track record supports trust in what he says about the future."
-   ],
-   "themes": [
-    {
-     "title": "God's Care",
-     "summary": "The LORD promises that from birth to white hair he will keep carrying and rescuing the people he made."
-    },
-    {
-     "title": "Idolatry",
-     "summary": "People hire a goldsmith to turn their gold into a god, then must lift it on their shoulders because it cannot move or answer."
-    }
-   ]
-  }
- },
- "47": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God explains that he handed his people to Babylon in anger, but Babylon showed them no mercy, crushed even the elderly, and arrogantly assumed it would reign forever.",
-    "Sudden disaster will strike Babylon, and its sorcerers, astrologers and trading partners will be like stubble in a fire, unable to save anyone."
-   ],
-   "keyTakeaways": [
-    "Being used as an instrument of discipline does not excuse cruelty; Babylon was still judged for showing no mercy to the people God handed over.",
-    "Saying 'I am, and there is no one else' is a claim that belongs only to God; when a nation or person talks that way, pride has taken over.",
-    "Thinking no one sees our wrongdoing is a dangerous illusion; Babylon's confidence in secrecy and cleverness actually led it astray.",
-    "Occult practices and star-reading cannot rescue anyone from God's judgment; they leave people exhausted and alone when trouble comes."
-   ],
-   "themes": [
-    {
-     "title": "Pride",
-     "summary": "Babylon told itself it would be a queen forever and never stopped to consider how its story might end."
-    },
-    {
-     "title": "Divine Justice",
-     "summary": "Though God gave his people into Babylon's power, Babylon showed no compassion and loaded a heavy yoke on the old."
-    },
-    {
-     "title": "False Security",
-     "summary": "The astrologers and monthly forecasters are challenged to stand up and save Babylon, yet they will burn like stubble."
-    }
-   ]
-  }
- },
  "48": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 1,
     "refs": "9-11"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "3-8"
    }
   ],
   "keep": {
@@ -687,6 +323,7 @@
    ],
    "keyTakeaways": [
     "It is possible to call on God's name and identify with his city while living without truth; religious labels are not the same as faithfulness.",
+    "God told Israel the future in advance because he knew their stubborn streak, wanting no excuse to credit idols. Clear evidence of his work is a kindness to doubters.",
     "God's patience with stubborn people rests on his own name and character, not on their worthiness, which is why mercy is possible at all.",
     "Hardship can be a refining process; God describes choosing his people in the furnace of affliction, not abandoning them to it.",
     "Disobedience costs real peace; God's longing that Israel had listened shows that his commands were meant to lead to flourishing, not to burden."
@@ -715,11 +352,6 @@
     "refs": "6-13"
    },
    {
-    "field": "keyTakeaways",
-    "index": 4,
-    "refs": "23-25"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "6, 8-9",
@@ -735,7 +367,8 @@
     "Feeling that your faithful effort has accomplished nothing is not the final verdict; the servant leaves the judgment of his work in God's hands.",
     "God's plans are often larger than his people imagine; what looked like a mission to one nation becomes light for the whole world, a verse the New Testament applies to the spread of the gospel.",
     "God's compassion is described as deeper than a nursing mother's love, so even those who feel abandoned are told they remain on his mind.",
-    "Desolation is not the end of Zion's story; God pictures a ruined, childless city so crowded with returning people that it needs more room."
+    "Desolation is not the end of Zion's story; God pictures a ruined, childless city so crowded with returning people that it needs more room.",
+    "What looks impossible, like rescuing captives from a powerful captor, is no obstacle for God; those who wait for him are not left embarrassed."
    ],
    "themes": [
     {
@@ -749,185 +382,6 @@
    ]
   }
  },
- "50": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "10-11"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God tells Israel that their exile was caused by their own sins, not by any divorce or debt on his part, and that his power to rescue has not weakened.",
-    "A servant whom God teaches every morning speaks of offering his back to beatings and his face to spitting, yet stays resolute because the Lord God helps and vindicates him."
-   ],
-   "keyTakeaways": [
-    "When people feel cut off from God, it is worth asking honestly whether the distance came from him or from their own choices, as Israel is asked here.",
-    "Being able to encourage weary people begins with listening; the servant is awakened each morning to hear before he speaks.",
-    "Confidence that God will vindicate us can give courage to endure unjust shame without running away or retaliating.",
-    "Faithful people can walk in darkness without light; the answer offered is not a self-made fire but leaning on God's name."
-   ],
-   "themes": [
-    {
-     "title": "Encouragement",
-     "summary": "The Lord God gives his servant an instructed tongue so he knows how to speak a timely word to someone worn out."
-    },
-    {
-     "title": "Endurance",
-     "summary": "The servant lets attackers strike his back and pull his beard, not hiding from insult and spit, because God will help him."
-    },
-    {
-     "title": "Trust",
-     "summary": "Whoever honors the LORD yet walks in darkness with no light should rely on God's name and lean on him."
-    }
-   ]
-  }
- },
- "52": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-6"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "A messenger runs over the mountains announcing peace and declaring that Zion's God reigns, while watchmen sing and the whole world sees God's salvation.",
-    "God introduces his servant, who will be highly exalted even though his appearance is disfigured beyond recognition, leaving kings speechless."
-   ],
-   "keyTakeaways": [
-    "Israel sold itself through sin for nothing, and God says he will buy it back without money; redemption is his initiative, not a transaction people can afford.",
-    "Good news has the power to make even dusty, ordinary feet beautiful; the apostle Paul applies this picture to those who carry the message of Christ.",
-    "Leaving a place of captivity calls for a clean life as well as a new location, especially for those who carry what belongs to God.",
-    "God's chosen servant is both deeply disfigured and highly lifted up, a startling combination that prepares readers for the suffering described next."
-   ],
-   "themes": [
-    {
-     "title": "Good News",
-     "summary": "The feet of the messenger crossing the mountains are lovely because he announces peace, salvation and God's reign to Zion."
-    },
-    {
-     "title": "Holiness",
-     "summary": "Those carrying the LORD's vessels must leave Babylon and keep themselves clean, touching nothing unclean."
-    },
-    {
-     "title": "Exaltation",
-     "summary": "God's servant will act wisely and be raised very high, even though his face was marred more than anyone's."
-    }
-   ]
-  }
- },
- "53": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "12, 11",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The servant grows up unimpressive and unwanted, a man familiar with grief whom people despised and turned away from, assuming God was punishing him.",
-    "In fact he was crushed for the wrongs of others; while everyone wandered like lost sheep, the LORD laid their guilt on him, and he went silently like a lamb to slaughter.",
-    "His death is described as an offering for sin that pleased the LORD's purpose, after which the servant sees life beyond it, makes many righteous, and intercedes for wrongdoers."
-   ],
-   "keyTakeaways": [
-    "Appearances can be badly misleading; people looked at the suffering servant and concluded God was against him, when he was actually carrying their own sorrows.",
-    "The chapter treats sin as both universal and personal: every person has turned to their own way, and the cost of that wandering is real.",
-    "Peace with God here comes through substitution, one innocent person bearing punishment for the guilty; the New Testament reads this passage as describing Jesus' death.",
-    "The servant's silence before oppressors shows strength under injustice rather than weakness; Peter later points to this as a pattern for Christians who suffer unfairly.",
-    "Suffering is not the end of the servant's story; after pouring out his life he sees offspring, is rewarded, and keeps praying for those who wronged him."
-   ],
-   "themes": [
-    {
-     "title": "Substitution",
-     "summary": "The servant was pierced for others' rebellion and crushed for their guilt, and his wounds bring them healing and peace."
-    },
-    {
-     "title": "Rejection",
-     "summary": "He was looked down on and turned away by people, a man of sorrow whom others refused even to look at."
-    }
-   ]
-  }
- },
- "54": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "10, 8-9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Zion, pictured as a childless and abandoned woman, is told to sing and enlarge her tent because she will have more children than she can imagine.",
-    "Her Maker calls himself her husband and promises that his brief anger will give way to everlasting kindness and a covenant of peace as firm as his promise after Noah's flood.",
-    "God promises to rebuild the storm-tossed city with precious stones, teach her children, and protect her so that no weapon formed against her will succeed."
-   ],
-   "keyTakeaways": [
-    "Shame from the past does not have to define the future; God promises Zion that the disgrace of her youth and widowhood will be forgotten.",
-    "God describes his relationship with his people in deeply personal terms, as a husband who calls back a rejected wife, not as a distant ruler.",
-    "Even when God's anger was real, it is called brief compared to his compassion, which is portrayed as lasting forever.",
-    "God's commitment is compared to the oath he made after the flood; his covenant love is meant to be more stable than mountains and hills."
-   ],
-   "themes": [
-    {
-     "title": "Renewal",
-     "summary": "The barren woman who never gave birth is told to sing because her abandoned household will outnumber the married one."
-    },
-    {
-     "title": "Protection",
-     "summary": "Any weapon made to attack God's servants will fail, and every accusing voice against them will be proven wrong."
-    }
-   ]
-  }
- },
- "55": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "10-13"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7, 6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "People are urged to seek the LORD while he can be found and to turn from wickedness, because he pardons generously and his thoughts are far above human thinking."
-   ],
-   "keyTakeaways": [
-    "What God offers cannot be purchased; the invitation is aimed precisely at those who have nothing to pay with.",
-    "Much human effort goes into things that leave us empty; the chapter asks honestly why we keep paying for what does not nourish.",
-    "There is an urgency to responding to God; the call to seek him while he is near suggests that opportunities to turn should not be put off.",
-    "God's mercy is larger than we expect because his ways are not like ours; people tend to limit forgiveness, while he pardons abundantly.",
-    "God's word is never wasted; like rain that makes seeds grow, it does what he sends it to do, even when results are not immediately visible."
-   ],
-   "themes": [
-    {
-     "title": "Grace",
-     "summary": "Everyone thirsty, even those without money, is invited to come and take wine and milk at no cost."
-    },
-    {
-     "title": "God's Word",
-     "summary": "Just as rain and snow water the ground before returning, the word from God's mouth does not come back empty but fulfills his purpose."
-    }
-   ]
-  }
- },
  "56": {
   "replace": [
    {
@@ -936,91 +390,37 @@
     "refs": "1-2"
    },
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "3-8"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "3-5"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7, 3, 6",
-    "summary": "sentence"
-   },
-   {
     "field": "themes",
     "index": 1,
     "refs": "1, 2",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "10, 11",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "Foreigners and eunuchs who commit to the LORD need not fear exclusion; he promises them a place, a lasting name and welcome at a house of prayer for everyone.",
     "Israel's leaders are condemned as blind watchmen and greedy, lazy dogs who look out only for themselves and spend their time drinking."
    ],
    "keyTakeaways": [
+    "Outsiders and people the community might write off as having no future are specifically named and reassured; God's welcome is wider than social labels or family status.",
     "God's house was always meant to welcome all nations; Jesus later quoted this verse when confronting misuse of the temple.",
     "Waiting for God's salvation is not a reason for passivity; it is the very reason given for doing justice now.",
     "Leaders who are supposed to warn and guard others can become self-serving and complacent, assuming tomorrow will always be as easy as today."
    ],
-   "themes": []
-  }
- },
- "57": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "14-21"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "15, 18",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Righteous people die and no one notices, though they are being spared from coming evil and entering peace.",
-    "God exposes his people's idolatry in vivid terms of adultery, including worship under green trees and even child sacrifice, and says their deeds and idols will not save them."
-   ],
-   "keyTakeaways": [
-    "The loss of good people can pass unnoticed by a distracted society, yet God sees them and grants them rest.",
-    "Idolatry is portrayed as unfaithfulness in a relationship, not merely a religious mistake; turning to other gods is like betraying a spouse.",
-    "People can wear themselves out chasing false hopes while refusing to admit they are hopeless; exhaustion alone does not lead to turning back.",
-    "The God who lives in eternity also chooses to dwell with those who are crushed and humble in spirit, reviving them instead of pushing them away.",
-    "God's anger is not endless; he sees stubborn ways yet still promises healing, guidance and comfort to those who mourn."
-   ],
    "themes": [
     {
-     "title": "Idolatry",
-     "summary": "The people burn with lust for idols under every leafy tree and kill their children in the ravines beneath rocky ledges."
+     "title": "Inclusion",
+     "summary": "Foreigners who join themselves to the LORD are brought to his holy mountain, and his house is called a house of prayer for all peoples."
     },
     {
-     "title": "Restlessness",
-     "summary": "The wicked are like a churning sea that can never settle, constantly throwing up mud and filth."
+     "title": "Failed Leadership",
+     "summary": "The watchmen are sightless and silent like dogs that cannot bark, and the shepherds are insatiable, each chasing his own profit."
     }
    ]
   }
  },
  "58": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "6-12"
-   },
    {
     "field": "mainIdeas",
     "index": 2,
@@ -1031,17 +431,12 @@
     "index": 0,
     "refs": "6, 7",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "13, 14",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "God tells the prophet to announce Israel's sins loudly, because the people appear eager for God and fast regularly while exploiting workers and fighting."
+    "God tells the prophet to announce Israel's sins loudly, because the people appear eager for God and fast regularly while exploiting workers and fighting.",
+    "The kind of fast God wants is freeing the oppressed, feeding the hungry and sheltering the homeless, and then his people would shine, be answered, and rebuild ruined places."
    ],
    "keyTakeaways": [
     "Religious enthusiasm can coexist with cruelty; the people loved approaching God while mistreating those who worked for them.",
@@ -1054,199 +449,10 @@
     {
      "title": "Compassion",
      "summary": "Spending yourself on the hungry and meeting the needs of the afflicted will make your light rise in the darkness."
-    }
-   ]
-  }
- },
- "59": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "12, 13",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "16, 17, 20",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God is fully able to save and hear, but the people's sins of violence, lying and injustice have built a wall between them and him.",
-    "The people confess that they grope in darkness like the blind because their sins testify against them, and truth has collapsed in the public square.",
-    "Seeing no one to intervene, the LORD himself puts on righteousness and salvation like armor, repays his enemies, and promises a Redeemer to those in Jacob who turn from sin."
-   ],
-   "keyTakeaways": [
-    "When God seems silent, the problem is not his weakness or deafness; this chapter names sin as what creates the distance.",
-    "Evil schemes are like spider webs that cannot be worn as clothing; what is woven from wrongdoing offers no real covering.",
-    "Honest confession, naming our sins plainly as the people do here, is a key step toward restoration.",
-    "In a society where truth stumbles in the streets, the person who refuses to join in evil may become a target.",
-    "When no human could fix the problem, God acted himself; rescue ultimately depends on his initiative, a theme Paul draws on in Romans."
-   ],
-   "themes": [
-    {
-     "title": "Separation",
-     "summary": "Their wrongdoing has divided the people from their God, and their sins have hidden his face so he does not listen."
-    }
-   ]
-  }
- },
- "60": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "18, 17",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Zion is told to rise and shine because God's glory has dawned on her, while darkness covers the earth and nations come to her light.",
-    "Exiled children return and the wealth of nations, from camels of Midian to ships of Tarshish, streams into Zion to honor the LORD and beautify his house.",
-    "God promises Zion peace instead of violence, walls named Salvation and gates named Praise, and himself as her never-setting light."
-   ],
-   "keyTakeaways": [
-    "The light Zion shines with is not her own; it is God's glory rising on her, a reminder that his people reflect rather than generate it.",
-    "God turns places of shame and abandonment into sources of joy for generations; his mercy follows even after his anger.",
-    "The picture of gates that never close suggests a community open to the world, receiving the nations rather than shutting them out.",
-    "God's ultimate gift is himself; the vision ends with the LORD as everlasting light and the end of mourning, not just with restored wealth."
-   ],
-   "themes": [
-    {
-     "title": "Everlasting Light",
-     "summary": "Neither sun nor moon will be needed, because the LORD himself will be his people's light forever and their mourning will end."
-    }
-   ]
-  }
- },
- "61": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-3"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "4-9"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The speaker rejoices that God has dressed him in salvation and righteousness like a bride or groom, and God will make righteousness sprout before all nations like a garden."
-   ],
-   "keyTakeaways": [
-    "In Luke's Gospel, Jesus reads the opening of this chapter in the synagogue and says it is being fulfilled, presenting his mission in these terms.",
-    "God's good news is aimed at the hurting: the brokenhearted, prisoners and mourners are named first, not the successful or comfortable.",
-    "God exchanges ashes for beauty and heaviness for praise; restoration here includes inner renewal, not just changed circumstances.",
-    "God loves justice and hates robbery dressed up as worship; offerings cannot cover for dishonest gain.",
-    "Righteousness is pictured as something God grows and gives, like clothing he puts on his people, rather than something they produce alone."
-   ],
-   "themes": [
-    {
-     "title": "Good News",
-     "summary": "The Spirit of the Lord rests on the anointed speaker, sending him to bring good tidings to the humble and bind up broken hearts."
     },
     {
-     "title": "Transformation",
-     "summary": "Mourners in Zion receive beauty in place of ashes, oil of joy instead of grief, and praise in place of a heavy spirit."
-    },
-    {
-     "title": "Joy",
-     "summary": "The speaker's soul rejoices in God, who has dressed him in salvation and wrapped him in righteousness like a wedding outfit."
-    }
-   ]
-  }
- },
- "62": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 5",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "6, 7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "12, 2",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The speaker refuses to stay silent until Jerusalem's righteousness shines out, and God promises her a new name and a place as a crown in his hand.",
-    "Instead of being called Forsaken and Desolate, Zion will be called God's delight and married, and God will rejoice over her like a groom over his bride.",
-    "Watchmen are told to give God no rest until Jerusalem is established, while God swears that enemies will no longer seize her harvest and announces that her salvation is coming."
-   ],
-   "keyTakeaways": [
-    "God gives new names to people once labeled by abandonment; how he sees them can replace the labels others gave.",
-    "God's joy over his people is pictured as the delight of a groom on his wedding day, a strikingly warm and personal image.",
-    "Persistent prayer is welcomed; watchmen are told not to stay quiet and to keep reminding the LORD of his promise.",
-    "The chapter's ending calls Zion 'sought out,' suggesting that God's people are not merely tolerated but actively pursued by him."
-   ],
-   "themes": []
-  }
- },
- "63": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "7-10"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "11-19"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "9"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "16, 19",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "A warrior arrives from Edom with blood-stained clothes, revealed as the LORD who has trampled the nations alone like grapes in a winepress in his day of vengeance."
-   ],
-   "keyTakeaways": [
-    "Scripture does not hide God's wrath against evil; the winepress image is disturbing on purpose, showing that his judgment is real and that he acts when no one else will.",
-    "Rebellion grieves God's Holy Spirit; the relationship is personal enough that disobedience is described as causing sorrow, not just breaking rules.",
-    "Recalling God's past faithfulness can turn into prayer when the present feels empty, as the people ask where the God of Moses has gone.",
-    "Even when ancestors and heritage cannot help, the people cling to God as their Father and Redeemer; that relationship is their final appeal."
-   ],
-   "themes": [
-    {
-     "title": "Divine Judgment",
-     "summary": "The LORD says he trod the winepress by himself with no one helping, trampling the peoples so their blood stained his clothing."
-    },
-    {
-     "title": "God's Compassion",
-     "summary": "In all Israel's affliction God was afflicted too, and in love and pity he rescued and carried them through the old days."
+     "title": "Sabbath Rest",
+     "summary": "If people stop pursuing their own business on the holy day and treat it as a delight, they will find joy in the LORD."
     }
    ]
   }
@@ -1284,90 +490,6 @@
     {
      "title": "Dependence",
      "summary": "Calling the LORD their Father, the people describe themselves as clay shaped entirely by the potter's hand."
-    }
-   ]
-  }
- },
- "65": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-7"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "17-25"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "17, 18-19",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "25, 24",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Like keeping grapes that still hold juice, God will spare a remnant of faithful servants, who will eat and rejoice while those who abandoned him go hungry and ashamed."
-   ],
-   "keyTakeaways": [
-    "God is portrayed as persistently reaching out to people who keep ignoring him; his patience is real, even though it is not endless.",
-    "Religious pride that says 'keep away, I am holier than you' is described as smoke in God's nose, deeply offensive to him.",
-    "Even in judgment God distinguishes between people; like a cluster with good juice left in it, he refuses to destroy the faithful along with the rebellious.",
-    "The hoped-for future includes ordinary goods made secure: building a house and living in it, planting and eating, raising children without dread.",
-    "The vision ends with a world where violence is undone, even among animals, showing that God's restoration reaches all of creation."
-   ],
-   "themes": [
-    {
-     "title": "God's Patience",
-     "summary": "All day long God stretched out his hands toward a stubborn people who followed their own ideas."
-    }
-   ]
-  }
- },
- "66": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-6"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "7-14"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God comes in fire to judge, gathers all nations to see his glory, sends messengers to distant lands, and closes with worship from all people and a grim picture of the rebels' fate."
-   ],
-   "keyTakeaways": [
-    "God is not impressed by buildings or rituals; what draws his attention is a humble, broken spirit that takes his word seriously.",
-    "Worship offered by people who cling to their own ways is treated as offensive, no matter how correct the ritual looks.",
-    "Those mocked or excluded by their own relatives for their loyalty to God are promised that he will appear for their joy.",
-    "God's comfort is described in tender maternal terms; he holds and consoles his people like a mother with a child on her knees.",
-    "The book ends with both hope and warning: all nations will come to worship, yet rebellion against God has lasting consequences, words Jesus later used about final judgment."
-   ],
-   "themes": [
-    {
-     "title": "Humility",
-     "summary": "Heaven is God's throne and earth his footstool, yet he pays attention to the poor and contrite person who trembles at his word."
-    },
-    {
-     "title": "Comfort",
-     "summary": null
-    },
-    {
-     "title": "Worldwide Worship",
-     "summary": "God will send survivors to far-off nations who never heard of him, and they will declare his glory among the Gentiles."
     }
    ]
   }
