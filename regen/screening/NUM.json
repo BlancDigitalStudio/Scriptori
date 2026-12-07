@@ -252,21 +252,6 @@
  "8": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Aaron is told how to set up the seven lamps so their light falls toward the front of the lampstand, which had been hammered out of gold following the design God showed Moses.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "toward the front of the",
-      "set up the seven lamps",
-      "front of the lampstand"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.25,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 1,
     "text": "All Israel laid hands on the Levites, showing the Levites served on behalf of the whole people. Ministry is done for and with the community, not apart from it.",
@@ -289,19 +274,6 @@
  },
  "9": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Men made unclean by a dead body ask Moses why they must miss the Passover, and God sets a second date a month later for anyone unclean or traveling, while warning those who simply skip it.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "made unclean by a dead body"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -372,17 +344,21 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "When the cloud lifts, Miriam has a skin disease; Aaron pleads, Moses prays for her, and God has her stay outside the camp seven days while the whole people waits for her before moving on.",
+    "text": "Miriam is struck with a skin disease as the cloud lifts, Aaron pleads for her, Moses prays for her healing, and she is confined outside the camp for a week while Israel waits.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "stay outside the camp seven days"
+      "confined outside the camp for"
+     ],
+     "EverydayScripture": [
+      "outside the camp for"
      ],
      "OriginalGuide": [
-      "moses prays for her"
+      "miriam is struck with a skin disease",
+      "moses prays for her healing and"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    },
    {
@@ -414,8 +390,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the descendants of anak",
-      "descendants of anak there"
+      "descendants of anak there",
+      "the descendants of anak"
      ],
      "OriginalGuide": [
       "felt as small as grasshoppers",
@@ -573,22 +549,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "God has Aaron's budded staff kept in front of the ark as a lasting warning to rebels, and the frightened people cry out that anyone who approaches the tabernacle is doomed.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "in front of the ark"
-     ],
-     "OriginalGuide": [
-      "the ark as a lasting"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 2,
     "text": "The sign was given so the grumbling would stop and the people would not die. Even God's warnings are acts of mercy meant to spare people.",
@@ -647,37 +607,6 @@
  },
  "19": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Anyone who touches a corpse, a bone or a grave, or enters a tent where someone has died, stays unclean seven days and must be sprinkled with the ash water on the third and seventh days.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "on the third and seventh days",
-      "bone or a grave or",
-      "anyone who touches a"
-     ],
-     "OriginalGuide": [
-      "on the third and seventh days"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The heifer's ashes were stored in a clean place outside the camp as a ready supply, later mixed with running water to cleanse anyone defiled by death.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "clean place outside the camp"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -948,8 +877,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "day of the seventh month",
-      "on the tenth day of"
+      "on the tenth day of",
+      "day of the seventh month"
      ],
      "OriginalGuide": [
       "day of the seventh month"
@@ -1008,14 +937,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Even after a battle the LORD had ordered, soldiers who had killed or touched the dead stayed outside the camp seven days and cleansed themselves, their captives and their belongings.",
+    "text": "Returning soldiers must remain outside camp for a week and be cleansed on the third and seventh days, and captured goods are put through fire or water depending on the material.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "outside the camp seven days"
+      "on the third and seventh days and"
      ]
     },
-    "maxSeqSimToOriginal": 0.2,
+    "maxSeqSimToOriginal": 0.22,
     "kjvQuote": []
    }
   ],

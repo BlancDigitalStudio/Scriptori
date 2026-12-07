@@ -12,19 +12,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Knowing the LORD is about to take Elijah, Elisha refuses three times to stay behind as they travel from Gilgal to Bethel, Jericho and the Jordan, which Elijah crosses by striking it with his cloak.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "to bethel jericho and the jordan"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "text": "Elisha asks for a double share of Elijah's spirit, sees Elijah taken up in a whirlwind with fiery chariot and horses, and parts the Jordan with Elijah's cloak.",
     "risk": "needs_review",
@@ -33,8 +20,8 @@
       "elisha asks for a double"
      ],
      "OriginalGuide": [
-      "taken up in a whirlwind",
-      "the jordan with elijahs cloak"
+      "the jordan with elijahs cloak",
+      "taken up in a whirlwind"
      ]
     },
     "maxSeqSimToOriginal": 0.35,
@@ -43,14 +30,10 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "At Bethel, Jericho and the Jordan, Elisha answers each invitation to stop with an oath that he will stay at Elijah's side to the end.",
+    "text": "Three times Elijah tells Elisha to stay behind, and three times Elisha vows by the LORD's life that he will not leave his master.",
     "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "bethel jericho and the jordan"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.23,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.59,
     "kjvQuote": []
    }
   ],
@@ -218,19 +201,6 @@
     },
     "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Elisha weeps because he foresees Hazael burning Israel's fortresses and brutally killing its young men, children and pregnant women.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "its young men children and pregnant women"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.68,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -275,22 +245,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.18,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The writer's verdict on Jehu is that he never set his whole heart on the LORD's law, keeping the golden calves at Bethel and Dan.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the golden calves at bethel and dan"
-     ],
-     "OriginalGuide": [
-      "keeping the golden calves at bethel and dan"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    }
   ],
@@ -370,19 +324,6 @@
    },
    {
     "field": "themes.summary",
-    "index": 1,
-    "text": "Elisha is angry that King Joash struck the ground only three times, since more strikes would have meant Syria's complete defeat.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "struck the ground only three times"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
     "text": "The LORD holds back from destroying Israel because of his covenant with Abraham, Isaac and Jacob, and Joash regains the lost cities.",
     "risk": "elevated",
@@ -442,26 +383,10 @@
   ]
  },
  "16": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Instead of turning to the LORD, Ahaz calls himself the Assyrian king's servant and son and buys his help with temple silver and gold.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "instead of turning to"
-     ],
-     "OriginalGuide": [
-      "himself the assyrian kings servant and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
-   "Compromise"
+   "Compromise",
+   "Misplaced Trust"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -502,28 +427,10 @@
   ]
  },
  "19": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Overnight the angel of the LORD strikes down 185,000 in the Assyrian camp, and Sennacherib withdraws to Nineveh, just as God had pledged to guard Jerusalem.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the angel of the lord",
-      "in the assyrian camp"
-     ],
-     "OriginalGuide": [
-      "the angel of the lord",
-      "in the assyrian camp and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
-   "Prayer"
+   "Prayer",
+   "Deliverance"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -557,24 +464,7 @@
   ]
  },
  "21": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Beyond leading Judah into idolatry, Manasseh is charged with spilling so much innocent blood that Jerusalem was full of it from end to end.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "so much innocent blood that"
-     ],
-     "OriginalGuide": [
-      "so much innocent blood that jerusalem was"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -584,25 +474,6 @@
  },
  "22": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "During the repairs the high priest Hilkiah finds the book of the law; when Shaphan reads it to Josiah, the king tears his clothes and sends officials to ask the LORD about Judah's danger.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the book of the law"
-     ],
-     "EverydayScripture": [
-      "finds the book of the law"
-     ],
-     "OriginalGuide": [
-      "hilkiah finds the book of the law"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -625,17 +496,15 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Through Huldah the LORD says that because Josiah's heart was soft and he wept in humility, he will be buried in peace before Jerusalem's disaster arrives.",
+    "text": "Because Josiah's heart was soft and he lowered himself on hearing the warnings, God promises he will die peacefully and be spared from seeing the coming disaster.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "will be buried in peace"
-     ],
      "OriginalGuide": [
-      "that because josiahs heart was"
+      "be spared from seeing the",
+      "because josiahs heart was"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    }
   ],
@@ -653,18 +522,17 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Josiah did not keep the rediscovered book to himself. He gathered everyone from the least to the greatest to hear it, a reminder that God's word belongs to the whole community.",
+    "text": "Josiah did not merely read the covenant privately; he assembled everyone from the least to the greatest, read it publicly, and personally pledged wholehearted obedience, setting an example that invited the whole nation to follow.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "from the least to the greatest"
      ],
      "OriginalGuide": [
-      "everyone from the least to the greatest",
-      "gods word belongs to"
+      "everyone from the least to the greatest"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    },
    {
@@ -723,14 +591,18 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "In the thirty-seventh year of exile, Evil-merodach frees Jehoiachin from prison, honors him above other captive kings, and feeds him at his table for life.",
+    "text": "In the thirty-seventh year of exile, Babylon's new king frees Jehoiachin, honors him above other captive kings, replaces his prison clothes and gives him a daily allowance for life.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "in the thirty seventh year of"
+      "in the thirty seventh year of",
+      "his prison clothes and"
+     ],
+     "OriginalGuide": [
+      "his prison clothes and"
      ]
     },
-    "maxSeqSimToOriginal": 0.21,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    }
   ],

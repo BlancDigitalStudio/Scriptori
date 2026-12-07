@@ -234,21 +234,7 @@
   ]
  },
  "13": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Verse 12 admits that a long-postponed hope wears down the heart, while a longing finally met is like a tree of life that revives the whole person.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "is like a tree of life"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.52,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Companionship"
   ],
@@ -353,25 +339,7 @@
   ]
  },
  "17": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Opening sayings prefer a dry crust eaten in peace to a house full of feasting and quarrels, note that a wise servant can outrank a shameful son, and show the LORD testing hearts.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a house full of feasting"
-     ],
-     "OriginalGuide": [
-      "a dry crust eaten in peace",
-      "a house full of feasting and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Loyal Friendship"
   ],
@@ -581,19 +549,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Verse 1 warns against boasting about tomorrow because one day can bring what nobody foresaw, and verse 2 leaves any praise to come from a stranger.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "warns against boasting about tomorrow"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    }
   ],

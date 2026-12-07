@@ -1,54 +1,6 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "5-7"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 3",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Micah, from Moresheth, speaks in the days of Judah's kings Jotham, Ahaz and Hezekiah, calling the whole earth to hear as the LORD comes down and mountains melt beneath him.",
-    "Micah grieves openly because the incurable wound has reached Judah's gates, and he lists town after town that will mourn as disaster and exile come."
-   ],
-   "keyTakeaways": [
-    "The God who makes mountains melt like wax is not a distant idea. Micah presents his holiness as overwhelming, which is why sin is taken so seriously.",
-    "Sin in a nation often starts at its center. Micah identifies the capital cities, the seats of power and worship, as the source of the people's wrongdoing.",
-    "A true prophet does not deliver judgment coldly. Micah wails and goes barefoot in grief over the coming disaster to his own people.",
-    "Disaster can reach places people assumed were safe. Those who waited anxiously for good found that trouble had come right to Jerusalem's gate."
-   ],
-   "themes": [
-    {
-     "title": "Idolatry",
-     "summary": "All of Samaria's carved images will be shattered and its temple earnings burned, because they were gathered as a prostitute's pay."
-    },
-    {
-     "title": "Lament",
-     "summary": "Micah says he will weep and wail and walk barefoot and stripped, howling like jackals and mourning like owls."
-    }
-   ]
-  }
- },
  "2": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "12-13"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 1",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -59,7 +11,8 @@
   "keep": {
    "mainIdeas": [
     "Woe is announced on people who lie awake plotting how to seize others' fields and houses and then carry out their schemes simply because they have the power.",
-    "People tell Micah to stop prophesying, preferring a preacher who promises wine and beer, while they rob travelers and drive women and children from their homes."
+    "People tell Micah to stop prophesying, preferring a preacher who promises wine and beer, while they rob travelers and drive women and children from their homes.",
+    "Even so, God pledges to gather the remnant of Jacob like sheep into a fold, with a breaker opening the way and the LORD himself leading as their king."
    ],
    "keyTakeaways": [
     "Wrongdoing often begins in private planning long before it becomes action. Micah condemns schemes hatched at night and carried out in daylight.",
@@ -68,6 +21,10 @@
     "Even amid harsh judgment, God's plan includes gathering and leading his people. He is described as a shepherd-king who goes before them."
    ],
    "themes": [
+    {
+     "title": "Covetousness",
+     "summary": "People who covet fields and houses simply seize them, crushing a man together with his family and his inherited land because they have the power to do it."
+    },
     {
      "title": "False Prophecy",
      "summary": "A liar who promises to preach about wine and strong drink would be exactly the kind of prophet these people want."
@@ -118,18 +75,6 @@
     "field": "keyTakeaways",
     "index": 3,
     "refs": "5"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 4",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "2, 1, 5",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -146,8 +91,125 @@
    ],
    "themes": [
     {
+     "title": "Peace",
+     "summary": "God will arbitrate among many peoples and correct powerful nations far away, so weapons become farm tools, war training ends, and each person rests unafraid under vine and fig tree."
+    },
+    {
+     "title": "God's Instruction",
+     "summary": "Many nations will stream to the LORD's mountain, asking to be taught his ways and walk his paths, because his word goes out from Zion."
+    },
+    {
      "title": "Redemption",
      "summary": "Daughter Zion will go to Babylon, and there the LORD will rescue and redeem her from her enemies' hand."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "3-6"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Though Jerusalem is under siege and Israel's ruler is humiliated, a future ruler will come from small Bethlehem Ephrathah, one whose origins reach back to ancient days.",
+    "The surviving remnant of Jacob will be like refreshing dew and like a strong lion among nations, while God removes Israel's horses, fortresses, sorcery and idols."
+   ],
+   "keyTakeaways": [
+    "God often works through what seems small and overlooked; the promised ruler comes from a town considered insignificant among Judah's clans.",
+    "The coming ruler leads like a shepherd, caring for the flock in God's strength rather than his own, which reshapes what true leadership looks like.",
+    "God removes the things his people lean on instead of him, including weapons, fortresses, fortune-telling and idols, so they will stop worshiping what their hands have made.",
+    "Matthew's Gospel later points to this Bethlehem promise when describing where Jesus was born, connecting the hope of Micah to the Christmas story."
+   ],
+   "themes": [
+    {
+     "title": "Messianic Hope",
+     "summary": "From little Bethlehem Ephrathah will come a ruler for Israel whose beginnings are from long ago."
+    },
+    {
+     "title": "Peace",
+     "summary": "This ruler will himself be their peace when Assyria invades their land and marches into their fortresses."
+    },
+    {
+     "title": "Purification",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "6": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "6-7"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "8, 6-7",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The Lord brings a case against Israel before the mountains, asking how he has wearied them and recalling how he rescued them from Egypt and protected them from Balaam's curse.",
+    "Someone asks what offering would please God, from calves to rivers of oil to a firstborn child, and Micah answers that God wants justice, loving kindness and humble walking with him.",
+    "God condemns the city's cheating scales, violence and lies, warning that they will eat without being filled and plant without harvesting because they follow Omri and Ahab."
+   ],
+   "keyTakeaways": [
+    "God invites his people to state any complaint against him, then points to his record of rescue; his faithfulness can stand up to scrutiny.",
+    "What God wants is not hidden: fair actions toward others, a heart that treasures kindness, and a humble daily walk with him.",
+    "Cheating in business and lying in everyday speech are spiritual problems, not just economic ones, because God sees and judges them.",
+    "Remembering what God has done in the past helps people recognize his righteousness in the present."
+   ],
+   "themes": [
+    {
+     "title": "Covenant Lawsuit",
+     "summary": null
+    },
+    {
+     "title": "Dishonesty",
+     "summary": "The Lord asks whether he can call anyone pure who uses rigged scales and a bag of false weights."
+    }
+   ]
+  }
+ },
+ "7": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "7-13"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Micah mourns like someone finding no fruit after harvest, because honest people have vanished, leaders take bribes, and even family members cannot be trusted.",
+    "The prophet prays for God to shepherd his flock again, and the book ends by praising the God who pardons sin, delights in mercy and keeps his promises to Abraham and Jacob."
+   ],
+   "keyTakeaways": [
+    "When trust breaks down everywhere, even at home, a person can still look to the Lord and wait for him to hear.",
+    "Falling is not the end for someone who belongs to God; darkness can be endured because the Lord himself is light.",
+    "Accepting God's discipline for real sin can go hand in hand with hope that he will eventually plead your case and restore you.",
+    "God's anger does not last forever because he takes pleasure in showing mercy; forgiveness flows from who he is.",
+    "God deals with sin completely, picturing it as hurled into the ocean depths, and he stays faithful to promises made long ago."
+   ],
+   "themes": [
+    {
+     "title": "Hope",
+     "summary": "Micah resolves to look to the Lord and wait for the God who saves him, confident that God will listen."
+    },
+    {
+     "title": "Forgiveness",
+     "summary": "No god compares to the Lord, who pardons sin, overlooks his people's wrongs, and delights in showing mercy."
+    },
+    {
+     "title": "Corruption",
+     "summary": "Rulers and judges ask for bribes and powerful people voice their evil desires, working together to do wrong."
     }
    ]
   }

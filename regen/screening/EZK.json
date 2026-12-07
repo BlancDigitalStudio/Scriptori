@@ -1,18 +1,6 @@
 {
  "1": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Ezekiel, a priest living among the Jewish exiles by the river Chebar in Babylon, sees the heavens open and receives visions from God in the fifth year of King Jehoiachin's captivity.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": [
-     "the fifth year of king jehoiachins captivity"
-    ]
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -75,14 +63,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "God appoints Ezekiel as a watchman responsible to warn the wicked and the righteous, then confines him to his house and makes him silent except when God gives him words.",
+    "text": "After the week of silence, God appoints Ezekiel as a watchman who must warn both the wicked and the righteous, then meets him again on the plain and confines him to his house, mute until God chooses to speak through him.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
       "god appoints ezekiel as a watchman"
      ]
     },
-    "maxSeqSimToOriginal": 0.25,
+    "maxSeqSimToOriginal": 0.15,
     "kjvQuote": []
    },
    {
@@ -143,17 +131,15 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Ezekiel draws Jerusalem on a tile and builds siege works around it as a sign to the house of Israel.",
+    "text": "Ezekiel draws Jerusalem on a clay tile, builds siege works around it and sets an iron pan as a wall, acting out the coming attack as a sign for Israel.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "a sign to the house of israel"
+     "OriginalGuide": [
+      "an iron pan as a wall"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": [
-     "a sign to the house of israel"
-    ]
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -191,22 +177,6 @@
     },
     "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "God says a third of Jerusalem will die by plague and famine, a third by the sword, and a third will be scattered to the winds.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "will be scattered to the winds"
-     ],
-     "OriginalGuide": [
-      "a third by the sword"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -217,21 +187,7 @@
   ]
  },
  "6": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "The repeated refrain that they will know that he is the LORD shows that God's ultimate aim in judgment is that people recognize who he truly is.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "know that he is the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Idolatry"
   ],
@@ -260,23 +216,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Silver and gold cannot rescue anyone, the temple will be plundered by foreigners, and leaders, priests and elders will have no answers when disaster comes.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "temple will be plundered"
-     ],
-     "OriginalGuide": [
-      "silver and gold cannot rescue anyone",
-      "priests and elders will have no"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
     "text": "There comes a point when long-delayed consequences arrive; God's patience is real, but this chapter shows it is not the same as endless postponement.",
@@ -294,110 +233,11 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "Ezekiel tells the land of Israel that the end has come on all four corners of the land.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "four corners of the land"
-     ],
-     "OriginalGuide": [
-      "that the end has come"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 1,
-    "text": "The people will throw their silver and gold into the streets because riches cannot save them on the day of the LORD's wrath.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "will throw their silver"
-     ],
-     "OriginalGuide": [
-      "save them on the day of the lords wrath",
-      "people will throw their silver"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.68,
-    "kjvQuote": []
-   }
-  ],
-  "themeTitlesSameAsOriginal": [
-   "False Security"
-  ],
-  "sources": [
-   "NIV PDF (book text)",
-   "Everyday Scripture page",
-   "Original study guide"
-  ]
- },
- "8": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Through a hole in the wall he finds seventy elders secretly burning incense before pictures of creatures and idols, claiming the LORD does not see them.",
+    "text": "Silver and gold thrown into the streets cannot rescue anyone on the day of wrath, because the jewelry was turned into idols and became a stumbling block.",
     "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a hole in the wall",
-      "the lord does not see"
-     ],
-     "OriginalGuide": [
-      "the lord does not see them"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "He then sees women weeping for Tammuz and about twenty-five men turning their backs on the temple to worship the sun, and God declares he will act in judgment.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "men turning their backs on the temple to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "God asks Ezekiel whether he has seen what Israel's elders do in the dark, each in his room of images, saying the LORD does not see them.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the lord does not see"
-     ],
-     "OriginalGuide": [
-      "saying the lord does not see them",
-      "in the dark each"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.73,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "In the inner court about twenty-five men stand with their backs to the LORD's temple, bowing toward the sun in the east.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the sun in the east"
-     ],
-     "OriginalGuide": [
-      "inner court about twenty five men"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -408,77 +248,17 @@
    "Original study guide"
   ]
  },
+ "8": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
  "9": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The man in linen marks the foreheads of those who grieve over the city's abominations, and the others are sent to strike down everyone without a mark, beginning at the sanctuary.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the foreheads of those who grieve"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Ezekiel falls on his face and pleads for Israel's remnant, but God answers that the land is full of bloodshed and injustice, and the man in linen reports his work complete.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the land is full of bloodshed and"
-     ],
-     "EverydayScripture": [
-      "ezekiel falls on his face"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Judgment begins at the sanctuary and with the elders, a reminder that those closest to holy things bear the heaviest responsibility.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "those closest to holy things",
-      "judgment begins at the sanctuary"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.67,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "As the killing goes on, Ezekiel falls facedown and asks the Lord GOD whether he will destroy all who remain of Israel.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "god whether he will destroy",
-      "ezekiel falls facedown and asks"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.63,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "God answers that Israel and Judah's iniquity is very great, the land full of blood and the city full of injustice.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.19,
-    "kjvQuote": [
-     "full of blood and the city full of"
-    ]
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Intercession"
   ],
@@ -492,25 +272,8 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "God tells the man dressed in linen to take burning coals from between the cherubim and scatter them over Jerusalem, and a cherub hands him the fire.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the cherubim and scatter them over"
-     ],
-     "OriginalGuide": [
-      "the cherubim and scatter them over",
-      "god tells the man"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.68,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
-    "text": "The glory of the LORD leaves the temple threshold, rests above the cherubim, and moves with them to the east gate of the LORD's house.",
+    "text": "Step by step the glory of the LORD leaves the threshold, rests above the cherubim and moves with them to the east gate of the temple, a sign that God is withdrawing.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -522,83 +285,33 @@
       "the glory of the lord"
      ],
      "OriginalGuide": [
-      "the glory of the lord leaves",
-      "leaves the temple threshold"
+      "the glory of the lord leaves"
      ]
     },
-    "maxSeqSimToOriginal": 0.54,
-    "kjvQuote": [
-     "the east gate of the lords house"
-    ]
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "The fire scattered over the city comes from God's own presence, a sobering picture that judgment flows from his holiness rather than from mere anger.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the city comes from gods own"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "God's glory departs in stages, pausing at the threshold and then the gate, which suggests a reluctance to leave and leaves time for people to notice.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "in stages pausing at the threshold and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The glory of the LORD leaves the temple threshold and stands over the cherubim, which rise and stop at the east gate.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the glory of the lord"
-     ],
-     "EverydayScripture": [
-      "the glory of the lord"
-     ],
-     "OriginalGuide": [
-      "the glory of the lord leaves",
-      "leaves the temple threshold and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.53,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The man in linen is told to fill his hands with burning coals from between the cherubim and scatter them over the city.",
+    "text": "The man dressed in linen is handed burning coals from between the cherubim and goes out to scatter them over the city.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "the cherubim and scatter them over the city",
-      "hands with burning coals from"
+      "scatter them over the city"
+     ],
+     "EverydayScripture": [
+      "dressed in linen is"
      ],
      "OriginalGuide": [
-      "to fill his hands with burning coals from",
-      "the cherubim and scatter them over the city"
+      "scatter them over the city"
      ]
     },
-    "maxSeqSimToOriginal": 0.87,
+    "maxSeqSimToOriginal": 0.67,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Departing Glory"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -610,17 +323,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "At the temple's east gate Ezekiel sees twenty-five leaders giving evil advice and claiming safety inside Jerusalem, and he prophesies that they will fall by the sword; Pelatiah dies as he speaks.",
+    "text": "At the temple's east gate Ezekiel sees twenty-five leaders who plot harm and treat Jerusalem as a safe cooking pot; he prophesies against them, Pelatiah dies, and Ezekiel cries out for the survivors.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "they will fall by the sword"
-     ],
      "EverydayScripture": [
       "ezekiel sees twenty five leaders"
      ]
     },
-    "maxSeqSimToOriginal": 0.16,
+    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
    },
    {
@@ -630,23 +340,14 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the glory of the lord",
-      "to the exiles in babylonia"
+      "to the exiles in babylonia",
+      "the glory of the lord"
      ],
      "EverydayScripture": [
       "the glory of the lord"
      ]
     },
     "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God promises to take the stony heart out of his people and give them one heart, a new spirit and a heart of flesh.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    },
    {
@@ -667,21 +368,7 @@
   ]
  },
  "12": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Ezekiel lives among a rebellious people who have eyes to see and ears to hear but neither see nor hear.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "see and ears to hear but"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.16,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -691,32 +378,6 @@
  },
  "13": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "These prophets promise peace when there is none, like workers whitewashing a flimsy wall that God will knock down with storm, hail and wind.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "whitewashing a flimsy wall"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "God condemns foolish prophets who follow their own spirit and claim visions when they have seen nothing.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "foolish prophets who follow their own spirit and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -755,52 +416,19 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "God declares that if he judges a sinful land with famine, beasts, sword or plague, even Noah, Daniel and Job could save only themselves, not their children.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "could save only themselves"
-     ],
-     "OriginalGuide": [
-      "even noah daniel and job could save only themselves"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "God tells Ezekiel that the elders sitting before him have set up idols in their hearts and placed stumbling blocks before their faces.",
+    "text": "Elders who have set up idols in their hearts and then come to consult the prophet are told that God himself will answer them, and not as they hope.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "have set up idols in their hearts and",
-      "stumbling blocks before their faces"
-     ],
-     "EverydayScripture": [
-      "god tells ezekiel that"
+      "have set up idols in their hearts and"
      ],
      "OriginalGuide": [
       "have set up idols in their hearts"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Even if Noah, Daniel and Job lived in the land, their righteousness would save only their own lives.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "even if noah daniel and job"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    }
   ],
@@ -812,32 +440,7 @@
   ]
  },
  "15": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "As vine wood is given to the fire for fuel, so God will give over the inhabitants of Jerusalem.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": [
-     "given to the fire for fuel so"
-    ]
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "God will make the land desolate because the people have acted unfaithfully toward him.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "will make the land desolate because"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -906,46 +509,6 @@
  "18": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "God rejects the popular proverb that children suffer for their parents' sins, declaring that every life belongs to him and the person who sins is the one who will die.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "who sins is the one who will die"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Through three generations, a righteous father, a violent son and a grandson who turns away from that wrongdoing, God shows that each person is judged by their own conduct.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "is judged by their own conduct"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "A wicked person who turns from sin will live and a righteous person who turns to evil will die, so God calls Israel to repent, take a new heart, and live.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "turns from sin will live and",
-      "a wicked person who"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 1,
     "text": "The righteous man's description joins worship with feeding the hungry, clothing the poor and lending fairly, showing that faithfulness to God reaches everyday treatment of others.",
@@ -956,36 +519,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "God takes no delight in anyone's death and genuinely wants people to turn and live; his warnings are an invitation, not eagerness to punish.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "people to turn and live",
-      "in anyones death and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "God asks whether he finds any pleasure in the death of the wicked, rather than in their turning from their ways to live.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "any pleasure in the death of the wicked"
-     ],
-     "EverydayScripture": [
-      "pleasure in the death of"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    }
   ],
@@ -1000,37 +533,7 @@
   ]
  },
  "19": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The mother is then pictured as a once-fruitful vine with strong ruling branches, uprooted in fury, burned, and replanted in a dry wilderness with no scepter left.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "a once fruitful vine with strong"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Ezekiel is told to take up a funeral song for the princes of Israel.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "ezekiel is told to"
-     ],
-     "OriginalGuide": [
-      "a funeral song for the princes of israel"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.74,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Lament"
   ],
@@ -1045,28 +548,14 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Again and again God held back from destroying Israel for the sake of his name, showing that his mercy rests on his own character rather than on their record.",
+    "text": "Again and again God held back from finishing Israel off for the sake of his own name, so his patience rests on his character, not on anything the people earned.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "again and again god held back",
-      "for the sake of his name"
+      "again and again god held back"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "God says he acted for the sake of his name so it would not be dishonored before the nations who watched him lead Israel out of Egypt.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "for the sake of his name"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    },
    {
@@ -1085,6 +574,7 @@
    }
   ],
   "themeTitlesSameAsOriginal": [
+   "Divine Patience",
    "Rebellion"
   ],
   "sources": [
@@ -1105,44 +595,17 @@
  "22": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Prophets, priests, officials and ordinary people have all become corrupt, and God searched for someone to stand in the gap for the land but found no one.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "god searched for someone to stand in the gap",
-      "prophets priests officials and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "God says Israel has become dross to him, like brass, tin, iron and lead left in the furnace.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "israel has become dross to",
-      "tin iron and lead left"
+      "tin iron and lead left",
+      "israel has become dross to"
      ]
     },
     "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "God searched for a man to rebuild the wall and stand in the gap for the land so he would not destroy it, but found none.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the wall and stand"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    }
   ],
@@ -1156,33 +619,12 @@
  "23": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "In an allegory, two sisters named Oholah and Oholibah, standing for Samaria and Jerusalem, belong to God but are unfaithful from youth in Egypt, and Oholah chases Assyria and is destroyed by it.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "two sisters named oholah and oholibah"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
-    "text": "Because Jerusalem forgot God and threw him behind her back, she must bear the consequences of her unfaithfulness.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "must bear the consequences of"
-     ],
-     "OriginalGuide": [
-      "because jerusalem forgot god and",
-      "the consequences of her unfaithfulness"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.78,
+    "text": "Because Jerusalem has forgotten God and shoved him behind her back, she must carry the consequences of her pursuit of foreign nations and their idols.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    }
   ],
@@ -1213,32 +655,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "God told Ezekiel to write down the exact day the siege began, showing that his word engages with real dates and real history.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "ezekiel to write down the exact"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Ezekiel spoke to the people in the morning, his wife died that evening, and the next morning he did as God commanded.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "spoke to the people in the morning"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
     "kjvQuote": []
    }
   ],
@@ -1282,15 +698,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The LORD says he will bring Nebuchadrezzar, king of Babylon, from the north with horses and chariots against Tyre.",
-    "risk": "elevated",
+    "text": "God declares himself against Tyre and brings Nebuchadrezzar of Babylon from the north with horses, chariots and a vast army, like waves breaking on a shore.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "king of babylon from the north with",
-      "horses and chariots against tyre"
+      "of babylon from the north with"
      ]
     },
-    "maxSeqSimToOriginal": 0.72,
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    },
    {
@@ -1315,39 +730,10 @@
   ]
  },
  "27": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Tyre's boast of perfect beauty shows how success can quietly become self-worship; admiring our own achievements can blind us to how fragile they are.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "beauty shows how success can"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Tyre's goods went out over the seas, satisfying many peoples and making the kings of the earth rich.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the kings of the earth"
-     ],
-     "OriginalGuide": [
-      "and making the kings of the earth"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.69,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Pride",
+   "Commerce",
    "Lament"
   ],
   "sources": [
@@ -1392,19 +778,6 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "The prince of Tyre's heart swelled until he claimed to be a god seated on a divine throne in the seas, though he was only a man.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "to be a god seated on a divine throne"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
     "text": "After gathering Israel from the nations, the LORD says they will live securely in their land, building homes and planting vineyards.",
     "risk": "needs_review",
@@ -1425,15 +798,15 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Pharaoh is pictured as a great river monster claiming the Nile as his own creation, and the LORD vows to hook him out and leave him to die in the open wilderness.",
+    "text": "God turns against Pharaoh, pictured as a great river monster who boasts that the Nile is his own, and says he will haul him out with hooks and leave him abandoned in the open for wild animals.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "claiming the nile as his own",
-      "pharaoh is pictured as a great"
+      "great river monster who boasts that",
+      "pictured as a great"
      ]
     },
-    "maxSeqSimToOriginal": 0.53,
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    },
    {
@@ -1477,21 +850,7 @@
   ]
  },
  "31": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The cedar's fall shakes the nations and sends it down to the realm of the dead, and the chapter ends by applying the picture directly to Pharaoh and Egypt.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "down to the realm of the dead"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Mortality"
   ],
@@ -1504,9 +863,9 @@
  "32": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Repeatedly the nations in the grave are described as having spread terror in the land of the living, yet in death they all lie in shame together.",
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Elam and the northern princes lie among the uncircumcised slain, carrying their disgrace, though they once spread terror in the land of the living.",
     "risk": "elevated",
     "matches": {
      "NIV": [
@@ -1516,25 +875,7 @@
       "spread terror in the land of the living"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": [
-     "terror in the land of the living yet"
-    ]
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Elam and its multitude, once a terror in the land of the living, now lie uncircumcised in the pit and carry their shame.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "terror in the land of the living"
-     ],
-     "OriginalGuide": [
-      "terror in the land of the living"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": [
      "terror in the land of the living"
     ]
@@ -1551,22 +892,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "text": "To a discouraged people asking how they can live under their sins, the LORD declares he takes no pleasure in anyone's death and urges them to turn and live.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "takes no pleasure in"
-     ],
-     "OriginalGuide": [
-      "takes no pleasure in"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "News of Jerusalem's fall arrives and Ezekiel's speech is restored; he rebukes survivors claiming the land despite their sins and exiles who enjoy his words like a song but ignore them.",
     "risk": "needs_review",
@@ -1576,28 +901,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Past goodness is not a bank account that covers present wrongdoing, and past wickedness need not define a person who truly turns around.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "and past wickedness need not"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "To the exiles Ezekiel is like someone singing a love song beautifully with a fine instrument; they listen but do not act.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -1615,30 +918,23 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The LORD says he will seek the lost, bring back the strays, bandage the injured and strengthen the sick.",
-    "risk": "needs_review",
+    "text": "God vows to seek the lost sheep himself, bring the scattered ones home, bandage the injured and strengthen the weak after the leaders neglected them.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "the injured and strengthen the",
-      "bring back the strays"
+      "the injured and strengthen the weak"
+     ],
+     "OriginalGuide": [
+      "and strengthen the weak"
      ]
     },
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.62,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The LORD promises a covenant of peace that removes dangerous beasts so his people can live safely in the wilderness and sleep in the woods.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": [
-     "safely in the wilderness and sleep in the woods"
-    ]
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Divine Care"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -1663,33 +959,27 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Edom carried an ancient hostility and handed Israel over to the sword in the time of their calamity.",
+    "text": "Mount Seir's long-standing hatred, shown by handing Israelites over to the sword in their disaster, will be answered by bloodshed that pursues it.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the time of their calamity",
-      "an ancient hostility and"
-     ],
-     "OriginalGuide": [
-      "israel over to the sword in"
+      "israelites over to the sword"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": [
-     "the sword in the time of their calamity"
-    ]
+    "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Edom claimed that both nations and lands would become its own, even though the LORD was there.",
-    "risk": "elevated",
+    "text": "Seir claimed that both Israel and Judah would become its property even though the LORD was there, so God will treat it according to its own anger and envy.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "even though the lord was there"
      ]
     },
-    "maxSeqSimToOriginal": 0.61,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    }
   ],
@@ -1734,40 +1024,18 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The LORD promises to remove Israel's heart of stone and give them a heart of flesh, along with a new spirit inside.",
-    "risk": "elevated",
+    "text": "God pledges to swap his people's stony heart for a living one and to place his own Spirit within them so they will follow his laws.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "heart of stone and give them a heart of flesh"
-     ],
-     "EverydayScripture": [
-      "and give them a heart of flesh"
-     ],
      "OriginalGuide": [
-      "them a heart of flesh",
-      "heart of stone and"
+      "place his own spirit within"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "People will say the once desolate land has become like Eden, and its ruined cities are now fortified and lived in.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "are now fortified and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.7,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "New Heart"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -1779,58 +1047,20 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The LORD explains that the bones are the whole house of Israel, who feel dead and hopeless, and promises to open their graves, put his Spirit in them and bring them home.",
+    "text": "God explains that the bones stand for Israel, who say their hope is gone, and promises to open their graves, put his Spirit in them and bring them back to their own land.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "bones are the whole house of israel",
-      "the whole house of israel who"
+      "and bring them back"
      ],
-     "OriginalGuide": [
-      "and bring them home"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": [
-     "bones are the whole house of israel"
-    ]
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "God speaks directly to people who say their hope is gone, showing that despair is not the final word when he chooses to act.",
-    "risk": "needs_review",
-    "matches": {
+     "EverydayScripture": [
+      "god explains that the"
+     ],
      "OriginalGuide": [
       "who say their hope is gone"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "When Ezekiel prophesied to the wind, breath entered the dead bodies and they stood up alive as an enormous army.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The LORD will make Israel one nation in the land with one king, never again divided into two kingdoms.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "one nation in the land"
-     ],
-     "OriginalGuide": [
-      "with one king never again"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.69,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -1844,37 +1074,7 @@
   ]
  },
  "38": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Ezekiel prophesies against Gog of the land of Magog, a ruler of Meshech and Tubal, whom the LORD will lead out with a vast army of many nations against restored Israel.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "against gog of the land of magog"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.16,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Through his judgment on Gog the LORD will show his greatness and holiness, becoming known in the eyes of many nations.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "will show his greatness and",
-      "his greatness and holiness"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": [
-     "known in the eyes of many nations"
-    ]
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -1884,49 +1084,6 @@
  },
  "39": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Israel burns the invaders' weapons as fuel for seven years and spends seven months burying the dead in a valley named Hamon-gog to cleanse the land.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "burying the dead in"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Judgment is not God's final word to his people; after they bear their shame, he promises mercy and restoration for the whole house of Israel.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "for the whole house of israel",
-      "they bear their shame"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "The promise that God will no longer hide his face, because he has poured his Spirit on Israel, shows that his deepest aim is restored closeness.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "will no longer hide"
-     ],
-     "OriginalGuide": [
-      "god will no longer hide his face"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -1989,72 +1146,412 @@
   "flags": [
    {
     "field": "keyTakeaways",
-    "index": 2,
-    "text": "Carvings of cherubim and palm trees covering the walls evoke both heavenly guardians and flourishing life, pointing to beauty and life in God's presence.",
+    "index": 3,
+    "text": "A plain wooden piece of furniture is described as standing before the LORD, a reminder that what makes a thing sacred is the presence it is set before, not costly material.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "described as standing before the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.39,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Holiness"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "42": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Ezekiel's guide leads him into the outer court and shows him three-story blocks of chambers on the north and south sides, describing their walkways, doors and dimensions.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "cherubim and palm trees"
-     ],
-     "OriginalGuide": [
-      "cherubim and palm trees covering the walls"
+      "into the outer court and"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.17,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Finally the whole temple area is measured as a square five hundred reeds on each side, enclosed by a wall that separates the holy from the common.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the holy from the common"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "The north and south chambers are called holy rooms because the priests eat the most holy offerings and store them there.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "eat the most holy offerings"
+     ],
+     "OriginalGuide": [
+      "priests eat the most holy offerings"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.39,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Priestly Service"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "43": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Ezekiel receives the measurements of the altar and a seven-day ritual for purifying it, after which the priests' offerings will be accepted.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the measurements of the altar"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    },
    {
     "field": "keyTakeaways",
-    "index": 3,
-    "text": "The wooden table described as being before the LORD suggests a picture of fellowship, with God's people approaching him in his house.",
+    "index": 2,
+    "text": "The design of the house is meant to make the people ashamed of their sins first; honest shame is pictured as a doorway to restored worship.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "ashamed of their sins"
+     ],
      "OriginalGuide": [
-      "wooden table described as",
-      "before the lord suggests"
+      "meant to make the people ashamed of"
      ]
     },
-    "maxSeqSimToOriginal": 0.54,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "After measuring the inner room as twenty cubits long and wide, the guide tells Ezekiel that this is the most holy place.",
-    "risk": "elevated",
+    "text": "The Lord's glory enters the house through the east gate and fills the whole temple while Ezekiel stands in the inner court.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "this is the most holy place"
-     ],
      "OriginalGuide": [
-      "the guide tells ezekiel that this is the most holy place"
+      "through the east gate and fills the"
      ]
     },
-    "maxSeqSimToOriginal": 0.79,
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "If the people put their idolatry and their kings' corpses far away, the Lord says he will live among them forever.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "will live among them forever"
+     ],
+     "OriginalGuide": [
+      "he will live among"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "44": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "The east gate is to remain shut because the Lord entered through it, though the prince may sit in its porch area to eat before the Lord.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "gate is to remain shut"
+     ],
+     "OriginalGuide": [
+      "shut because the lord entered through it"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The Lord rebukes Israel for letting outsiders who did not belong to him serve in his sanctuary, and he demotes Levites who led people into idolatry to lesser duties.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "levites who led people into idolatry"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "The sons of Zadok, who guarded the sanctuary when Israel strayed, are allowed to come near and offer to the Lord.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the sons of zadok who"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.59,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Priests are charged to teach the people the difference between holy and common, clean and unclean, and to judge disputes by God's standards.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the difference between holy and common"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "A wooden altar three cubits high stood inside, and the guide calls it the table that is before the LORD.",
+    "text": "The priests get no property in Israel, because the Lord himself is their inheritance and possession.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the lord himself is their"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.42,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "45": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "A holy strip of land is set apart for the Lord, holding the sanctuary and housing for priests and Levites, with land beside it for the city and for the prince.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "land is set apart for the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The Lord orders Israel's rulers to stop violence and seizure, to do justice, and to use honest scales and standard measures in all dealings.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "honest scales and standard measures"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.4,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Giving the prince his own land is meant to stop rulers from grabbing what belongs to others, showing that structures can guard against the temptations of power.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "giving the prince his own land is meant to stop rulers from"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.59,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "On the seventh day of the first month the house is cleansed for anyone who goes wrong unknowingly or naively.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "on the seventh day of the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.2,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "46": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "The prince worships alongside the people rather than above them, a picture of leadership that stays humble before God.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Every morning a year-old lamb without blemish is to be offered as a continual burnt offering to the Lord.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "the table that is before the lord",
-      "a wooden altar three cubits high"
+      "burnt offering to the lord"
      ],
      "OriginalGuide": [
-      "the table that is before the lord"
+      "every morning a year old lamb without"
      ]
     },
-    "maxSeqSimToOriginal": 0.6,
-    "kjvQuote": [
-     "the table that is before the lord"
-    ]
+    "maxSeqSimToOriginal": 0.72,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "47": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The Lord sets the borders of the land for the twelve tribes and commands that foreigners living among them receive an inheritance as if native-born.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "receive an inheritance as if"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Foreigners who settle among Israel are given equal inheritance, revealing God's welcome to outsiders who join his people.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "foreigners who settle among israel are"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.41,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Holiness"
+   "Healing",
+   "Inclusion"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "48": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "The sanctuary sits in the middle of the land, a picture of a life and community arranged around God's presence.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Workers for the city come from all the tribes, suggesting that God's city belongs to and is served by the whole people together.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "come from all the tribes"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "The city's name from that day on is 'The LORD is there,' marking its identity by God's dwelling.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "The Lord declares this the land to be divided by lot among Israel's tribes as their portions.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the land to be divided"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.56,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Inheritance"
   ],
   "sources": [
    "NIV PDF (book text)",

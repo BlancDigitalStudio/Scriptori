@@ -2,20 +2,6 @@
  "1": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "The elder writes to a chosen lady and her children, whom he and other believers love because of the truth they share, greets them with grace, mercy and peace, and rejoices that some of her children are living by the truth.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "chosen lady and her children whom",
-      "because of the truth"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "John makes remaining in the doctrine of Christ the dividing line, since only those who stay within it can claim to have both the Father and the Son.",

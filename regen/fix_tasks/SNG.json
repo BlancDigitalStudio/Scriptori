@@ -1,67 +1,16 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-4"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "5-8"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "5, 6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The lovers then exchange admiring words, comparing each other to fine horses, jewels, fragrant myrrh and blossoms, and delighting in their shared green bed and cedar-beamed home."
-   ],
-   "keyTakeaways": [
-    "Scripture includes a whole book celebrating romantic love, which shows that desire and delight between lovers are part of the good world God made.",
-    "The woman speaks honestly about feeling looked down on for her appearance, yet she affirms her own beauty, a reminder that worth is not defined by others' disapproval.",
-    "Love grows through words of admiration and appreciation spoken openly to one another.",
-    "Longing to be near the one you love, and seeking them out, is presented as a natural and honest part of real affection."
-   ],
-   "themes": [
-    {
-     "title": "Desire",
-     "summary": null
-    },
-    {
-     "title": "Mutual Admiration",
-     "summary": "Verses 15-16 show the lovers each calling the other beautiful, with him praising her dove-like eyes."
-    }
-   ]
-  }
- },
  "2": {
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "refs": "7-13"
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "refs": "14-17"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "11-13",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "The woman compares herself to a simple meadow flower, and the two lovers praise each other as standing out like a lily among thorns and an apple tree among forest trees."
+    "The woman compares herself to a simple meadow flower, and the two lovers praise each other as standing out like a lily among thorns and an apple tree among forest trees.",
+    "The woman charges the city women not to rouse love too soon, then recalls her lover bounding over hills and calling her to come outside, since winter has ended and spring has arrived."
    ],
    "keyTakeaways": [
     "Love can make a person feel safe and protected, like resting in the shade of a tree on a hot day.",
@@ -76,54 +25,18 @@
      "summary": "Verse 7 charges the daughters of Jerusalem, by the gazelles and does, not to stir up love until it is ready."
     },
     {
+     "title": "Renewal",
+     "summary": "The man urges her to join him because the rainy winter is over, flowers and birdsong have returned, and figs and grape blossoms are fragrant."
+    },
+    {
      "title": "Belonging",
      "summary": "Verse 16 has the woman declaring that her beloved is hers and she is his, as he feeds among the lilies."
     }
    ]
   }
  },
- "3": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2-4",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "11, 6-10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "At night the woman searches her bed and the city streets for the one her soul loves, asks the watchmen about him, and finally finds him and holds him close.",
-    "She again charges the daughters of Jerusalem not to awaken love before its time.",
-    "A grand procession is described, with Solomon's carriage of fine wood, silver and gold, guarded by sixty warriors, as the king wears the crown from his wedding day."
-   ],
-   "keyTakeaways": [
-    "Love is pictured as worth pursuing; the woman does not passively wait but actively seeks the one she cherishes.",
-    "Repeating the charge to wait reinforces that strong desire still needs wisdom about timing.",
-    "Weddings are presented as occasions of public joy and celebration, honoring the gladness of commitment."
-   ],
-   "themes": [
-    {
-     "title": "Waiting",
-     "summary": "Verse 5 repeats the charge to the daughters of Jerusalem not to arouse love before it pleases."
-    }
-   ]
-  }
- },
  "5": {
   "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "6, 3-5",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 1,
@@ -145,6 +58,10 @@
    ],
    "themes": [
     {
+     "title": "Longing",
+     "summary": "The woman hesitates over leaving bed, and by the time she opens the door with myrrh dripping from her hands, her beloved has gone and does not answer her calls."
+    },
+    {
      "title": "Friendship",
      "summary": "Verse 16 has her calling him altogether lovely and saying he is both her beloved and her friend."
     }
@@ -154,30 +71,14 @@
  "6": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-3"
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
     "refs": "3"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "10, 4",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "The city women ask where her beloved went so they can help look, and she answers that he has gone to his garden, declaring that they belong to one another.",
     "The man praises her as beautiful as great cities and as awe-inspiring as an army with banners, saying that among many queens and women she is his one and only.",
     "The chapter closes with a visit to a nut garden to check on budding vines, a sudden rush of emotion, and a call for the Shulamite to return so others may look at her."
    ],
@@ -187,8 +88,16 @@
    ],
    "themes": [
     {
+     "title": "Mutual Belonging",
+     "summary": "The woman describes her bond by saying she is her beloved's and he is hers, as he grazes among the lilies."
+    },
+    {
      "title": "Exclusive Love",
      "summary": "Verses 8-9 contrast sixty queens, eighty concubines and countless maidens with his dove, who is his only one."
+    },
+    {
+     "title": "Beauty",
+     "summary": "The man calls her as lovely as the city of Tirzah and as majestic as Jerusalem, and the onlookers compare her to dawn, moon and sun, awe-inspiring like an army with banners."
     }
    ]
   }
@@ -223,41 +132,6 @@
     {
      "title": "Delight",
      "summary": "Verse 6 exclaims how lovely and pleasant the beloved is, a source of joy and delight."
-    }
-   ]
-  }
- },
- "8": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "6-7"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The woman wishes she could show her beloved affection openly without scorn, and once more charges the daughters of Jerusalem not to stir up love before its time.",
-    "The book closes with her brothers' plans for their young sister, her claim that she is her own vineyard to give, and a final call for her beloved to hurry to her."
-   ],
-   "keyTakeaways": [
-    "Committed love is meant to be sealed and lasting, marking the other person as belonging close to the heart.",
-    "Genuine love is fierce and enduring, more powerful than the forces that threaten to overwhelm it.",
-    "Love cannot be bought; trying to purchase it with all one's wealth would only be scorned.",
-    "The Song ends with longing still alive, suggesting that healthy love keeps desiring the presence of the beloved."
-   ],
-   "themes": [
-    {
-     "title": "Committed Love",
-     "summary": "Verse 6 asks the beloved to set her as a seal on his heart and arm, since love's strength matches death."
-    },
-    {
-     "title": "Enduring Love",
-     "summary": "Verse 7 says floods of water cannot quench or drown love."
-    },
-    {
-     "title": "Priceless Love",
-     "summary": "Verse 7 adds that anyone offering all his household wealth for love would be utterly despised."
     }
    ]
   }

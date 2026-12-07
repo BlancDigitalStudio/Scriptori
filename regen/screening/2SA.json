@@ -226,21 +226,7 @@
   ]
  },
  "12": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "David's brief admission of guilt against the LORD is met at once by Nathan's word that the sin is taken away and the death penalty lifted.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "against the lord is met at once"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -579,14 +565,14 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "Seeing the destroying angel, David asked that the punishment land on him and his family instead of the people. A good leader takes responsibility rather than letting others pay for his failures.",
+    "text": "Seeing the angel strike the people, David owns the guilt and asks that the penalty fall on him and his family, showing a leader who takes responsibility rather than deflecting it to those he governs.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "on him and his family instead"
+      "fall on him and his family"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    },
    {

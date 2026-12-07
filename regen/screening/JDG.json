@@ -55,21 +55,7 @@
   ]
  },
  "4": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The LORD throws Sisera's army into panic before Barak, and Sisera flees on foot to the tent of Jael, Heber's wife, who lets him rest and then kills him with a tent peg, beginning Jabin's downfall.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "on foot to the tent of jael"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -172,19 +158,6 @@
  "9": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "After three years God stirs hostility between Abimelech and Shechem; Abimelech crushes Gaal's revolt, razes Shechem, burns its tower, and dies at Thebez when a woman drops a millstone on his head.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "a woman drops a millstone on his head"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.2,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
     "text": "Abimelech's appeal to family ties and self-interest won him power, but power gained through violence and manipulation proved unstable and short-lived.",
@@ -270,7 +243,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Samson spots a Philistine woman in Timnah and insists his parents arrange the marriage despite their objections, though the narrator notes the LORD was using this to confront the Philistines who ruled Israel.",
+    "text": "Samson sees a Philistine woman in Timnah and insists his parents arrange the marriage despite their objection, though the narrator says God was using it to confront the Philistines who ruled Israel.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -281,7 +254,7 @@
       "to confront the philistines who ruled israel"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    }
   ],

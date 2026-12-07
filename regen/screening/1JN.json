@@ -8,8 +8,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "claiming fellowship with him while",
-      "in darkness is a lie"
+      "in darkness is a lie",
+      "claiming fellowship with him while"
      ]
     },
     "maxSeqSimToOriginal": 0.49,
@@ -67,19 +67,6 @@
  },
  "3": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "John marvels that the Father's love makes believers his children, explains that the world fails to recognize them, and says that when Christ appears they will be like him, a hope that moves them toward purity.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "love makes believers his children"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
    {
     "field": "mainIdeas",
     "index": 2,
@@ -163,22 +150,6 @@
     "kjvQuote": [
      "jesus is the christ is born of god"
     ]
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "John describes God's testimony about Jesus, who came by water and blood, with the Spirit as witness; that testimony is that eternal life is found in the Son, and John writes so believers can be sure they have it.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "who came by water and blood"
-     ],
-     "OriginalGuide": [
-      "eternal life is found in"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
    },
    {
     "field": "keyTakeaways",

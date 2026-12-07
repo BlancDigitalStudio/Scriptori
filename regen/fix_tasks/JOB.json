@@ -1,106 +1,4 @@
 {
- "2": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "13, 11-12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "In a second heavenly scene, God affirms that Job has kept his integrity, and Satan claims that bodily suffering will break him; God allows it but forbids taking his life.",
-    "Struck with painful sores from head to foot, Job sits in ashes; when his wife urges him to curse God and die, he refuses and accepts both good and hard things from God.",
-    "Eliphaz, Bildad and Zophar travel from their homes to comfort Job, weep aloud when they can barely recognize him, and sit beside him on the ground for seven days."
-   ],
-   "keyTakeaways": [
-    "Physical pain can wear down faith in ways loss of property does not. The book takes seriously how much the body affects the soul.",
-    "Job's wife speaks from her own devastation, since her children died too. Her words were wrong, but her grief helps explain why despair can sound so bitter.",
-    "Faith that only expects good things from God is fragile. Job's response shows a trust willing to keep God even when life turns painful.",
-    "The friends' best moment comes before they speak. Sitting with a hurting person in silent solidarity can be more comforting than any explanation."
-   ],
-   "themes": [
-    {
-     "title": "Perseverance",
-     "summary": "God tells Satan that Job still holds tightly to his integrity even after being attacked without any cause."
-    },
-    {
-     "title": "Accepting Hardship",
-     "summary": "Job asks his wife whether people should accept good from God's hand but refuse trouble, and he does not sin with his words."
-    }
-   ]
-  }
- },
- "3": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-10"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Job asks why he did not die at birth, imagining the grave as a place of quiet rest where kings, prisoners, slaves and the weary are all finally at peace.",
-    "Job wonders why life is given to people in misery who long for death, describing his constant groaning and the fear that has now come upon him."
-   ],
-   "keyTakeaways": [
-    "Job does not curse God, but he pours out raw anguish in his presence. Scripture makes room for lament that is honest, dark and unpolished.",
-    "Deep suffering can make rest seem possible only in death. Job's words show how pain distorts the view of life, and why sufferers need care, not quick answers.",
-    "Job feels hemmed in by God and unable to see his path. Confusion about why things happen is part of real faith, not proof of its absence.",
-    "The chapter ends without resolution. Some seasons have no tidy ending, and the book lets Job's question hang rather than rushing to fix it."
-   ],
-   "themes": [
-    {
-     "title": "Lament",
-     "summary": "Job wishes the day he was born would perish along with the night when a boy's conception was announced."
-    },
-    {
-     "title": "Despair",
-     "summary": "Job's question here is why light and life keep being handed to the bitter in soul, people so worn down that the grave looks to them like a prize."
-    },
-    {
-     "title": "Restlessness",
-     "summary": "Job closes by describing a life emptied of ease and quiet, where sighing comes before every meal and the very things he dreaded have now arrived."
-    }
-   ]
-  }
- },
- "6": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2-3",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Job replies that his grief outweighs the sand of the sea, which explains his rash words; he feels pierced by God's arrows and finds no taste left in life.",
-    "Job pleads for God to end his life, saying he would at least have the comfort of never having denied the Holy One's words, since he has no strength left to endure.",
-    "Job compares his friends to streams that dry up when travelers need them most, and he challenges them to show him exactly where he has done wrong."
-   ],
-   "keyTakeaways": [
-    "Job asks his friends to weigh his pain before judging his words. Listening to the depth of someone's suffering should come before correcting how they talk.",
-    "A friend in pain deserves loyal kindness. Job's words suggest that withholding compassion from the hurting is itself a failure of reverence for God.",
-    "Friends can disappoint like dry riverbeds in summer. Job's image captures the sharp hurt of expecting support and finding none.",
-    "Job is open to correction if it is specific and true. Honest words have real power, but vague accusations only add weight to a burden.",
-    "Even in despair, Job clings to the fact that he has not rejected God's words. Faith can be weak and battered yet still hold on."
-   ],
-   "themes": [
-    {
-     "title": "Loyal Friendship",
-     "summary": "Job says a suffering person should receive kindness from a friend, even one who is losing his reverence for the Almighty."
-    },
-    {
-     "title": "Disappointment",
-     "summary": "Job compares his friends to seasonal streams that vanish in the heat, leaving thirsty caravans confused and ashamed."
-    }
-   ]
-  }
- },
  "9": {
   "replace": [
    {
@@ -131,74 +29,6 @@
     {
      "title": "Mediator",
      "summary": "Job wishes for an umpire between himself and God who could rest a hand on both of them."
-    }
-   ]
-  }
- },
- "10": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 3",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Weary of life, Job asks God not to condemn him but to explain the charge against him, wondering why God would crush the work of his own hands.",
-    "Job recalls that God carefully formed him in the womb, clothing him with skin and bones and giving him life and kindness, yet now seems to be destroying him.",
-    "Job again asks why he was ever born and pleads for a little relief before he goes to the land of deep darkness."
-   ],
-   "keyTakeaways": [
-    "Job asks God to show him why. Wanting reasons is deeply human, and the Bible lets that question be voiced openly to God.",
-    "Job's description of being formed in the womb shows a belief that God personally shapes each human life with care.",
-    "Job's pain comes partly from knowing God's goodness before. When past kindness and present suffering clash, faith can feel confused.",
-    "Job is honest that he is full of confusion. Admitting we do not understand is better than pretending to have answers we lack."
-   ],
-   "themes": [
-    {
-     "title": "Human Creation",
-     "summary": "Job says God's hands shaped and formed him, wrapping him in skin and flesh and knitting him together with bones and sinews."
-    },
-    {
-     "title": "Confusion",
-     "summary": "Job says whether he is guilty or innocent he cannot lift his head, because he is filled with disgrace and confusion."
-    }
-   ]
-  }
- },
- "12": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "7-12"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Job sarcastically answers that his friends act as if wisdom will die with them, and complains that an upright man like him has become a laughingstock.",
-    "Job describes God's unstoppable power and wisdom, which can topple kings, silence counselors, and raise up or bring down whole nations."
-   ],
-   "keyTakeaways": [
-    "People at ease often look down on those who are struggling. Job's words expose how comfort can make us dismissive of others' pain.",
-    "Job points out that the wicked sometimes prosper. Honest faith admits that life does not always match neat moral patterns.",
-    "All creation testifies that every living thing's breath is in God's hand. Our lives are held by him whether we feel it or not.",
-    "Human leaders, judges and experts are not ultimate. God can overturn the wisest plans of the powerful, which humbles every kind of earthly authority."
-   ],
-   "themes": [
-    {
-     "title": "Creation's Witness",
-     "summary": "Job tells his friends to ask the animals, birds, earth and fish, since all of them can teach that the LORD's hand made them."
-    },
-    {
-     "title": "God's Sovereignty",
-     "summary": "Job says the life of every living creature and the breath of every human being rests in God's hand."
-    },
-    {
-     "title": "Divine Wisdom",
-     "summary": "Job credits God with all wisdom, strength, counsel and understanding, so that even the one who deceives and the one who is deceived remain under his rule."
     }
    ]
   }
@@ -236,210 +66,80 @@
    ]
   }
  },
- "14": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-6"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "14, 15",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Job contrasts humans with a cut-down tree that can sprout again, while a person dies and seems not to rise until the heavens are gone.",
-    "Job wonders aloud whether the dead might live again and longs for God to remember him, yet ends by feeling that God wears away human hope like water on stone."
-   ],
-   "keyTakeaways": [
-    "Job is honest that life is brief and troubled. Facing that reality, rather than ignoring it, can make us more thoughtful about how we live.",
-    "Job asks whether a person who dies will live again. Questions about death and what lies beyond are ancient and deeply human, and Scripture lets them be asked.",
-    "In the middle of despair, Job imagines God calling and longing for the work of his hands. Hope can flicker even in dark seasons.",
-    "Job swings between hope and hopelessness within one speech. Grief rarely moves in a straight line, and faith can wobble without being lost."
-   ],
-   "themes": [
-    {
-     "title": "Mortality",
-     "summary": "Job sees each person born of a woman as having a brief, burdened life, like a flower soon cut down and a shadow that never stays put."
-    },
-    {
-     "title": "Hope",
-     "summary": "Job notes that a tree cut down still has hope, because at the scent of water its stump can sprout again."
-    }
-   ]
-  }
- },
- "16": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "16-17",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Job calls his friends miserable comforters and says that if their places were switched, he would use his words to ease their pain rather than pile on.",
-    "Job describes feeling attacked by God like a wild animal and an archer, worn down, handed over to enemies and broken again and again.",
-    "Job begs the earth not to hide his blood, insists that his witness is in heaven, and longs for someone to plead his case with God as one friend speaks up for another before his short life ends."
-   ],
-   "keyTakeaways": [
-    "Job says words can strengthen and relieve grief. Those who try to help sufferers should ask whether their words actually comfort or only add to the load.",
-    "Job uses violent images to describe how God seems to him. The Bible records such feelings honestly without saying they are the full truth about God.",
-    "Even when Job feels attacked by God, he still looks to heaven for a witness. Faith sometimes means appealing to God against what God seems to be doing.",
-    "Job weeps toward God while his friends scorn him. When people fail us, our tears can still be directed to God."
-   ],
-   "themes": [
-    {
-     "title": "Poor Comfort",
-     "summary": null
-    },
-    {
-     "title": "Heavenly Witness",
-     "summary": "Job insists that even now his witness is in heaven and the one who vouches for him is on high."
-    }
-   ]
-  }
- },
- "17": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "6, 2",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Job says his spirit is broken and the grave is ready for him, and he asks God to provide a guarantee for him since no one else will.",
-    "Job laments that he has become a byword and object of scorn, yet affirms that the righteous will keep to their path and grow stronger.",
-    "Job feels his plans and hopes have been shattered, and wonders where his hope could possibly be if his only home is the grave."
-   ],
-   "keyTakeaways": [
-    "Job asks God himself to stand as his guarantor. When no human will vouch for us, we can still bring our case to God.",
-    "Even at his lowest, Job believes the righteous will hold on and grow stronger. Perseverance can be a conviction before it is a feeling.",
-    "Being turned into a public joke adds shame to suffering. Job's experience is a reminder to treat struggling people with dignity.",
-    "Job openly asks where his hope is. Admitting that hope feels lost is part of honest prayer, not the end of faith."
-   ],
-   "themes": [
-    {
-     "title": "Perseverance",
-     "summary": "Even while broken, Job voices a conviction that the righteous keep to their way and that people with clean hands gain strength rather than giving up."
-    },
-    {
-     "title": "Hopelessness",
-     "summary": null
-    }
-   ]
-  }
- },
- "18": {
+ "26": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "refs": "15-21"
+    "refs": "11-14"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "6"
    },
    {
     "field": "themes",
-    "index": 1,
-    "refs": "11, 14",
+    "index": 0,
+    "refs": "7, 8, 12",
     "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Bildad, offended that Job treats the friends like animals, tells Job that the world will not rearrange itself just because he is angry.",
-    "Bildad describes the wicked person's light going out and his steps caught in nets, snares and traps, with terror chasing him on every side."
-   ],
-   "keyTakeaways": [
-    "Bildad's speech hurts Job most when it mentions having no children left, which describes Job's actual loss. Careless theology can reopen the deepest wounds.",
-    "Wrongdoing really can trap people in their own schemes. That principle is true even though Bildad misapplies it to Job.",
-    "Feeling insulted makes Bildad harsher, not wiser. When our pride is hurt in a conversation, we can easily stop listening.",
-    "Bildad assumes visible ruin always reveals someone who does not know God. Judging a person's relationship with God by their circumstances is unreliable."
-   ],
-   "themes": [
-    {
-     "title": "Self-Destruction",
-     "summary": "Bildad pictures the wicked person walking into a net by his own feet, so that snares, traps and his own schemes bring him down."
-    },
-    {
-     "title": "Pride",
-     "summary": null
-    }
-   ]
-  }
- },
- "19": {
-  "replace": [
+   },
    {
     "field": "themes",
     "index": 2,
-    "refs": "25, 26-27",
+    "refs": "14",
     "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "Job protests that his friends have insulted him over and over, and insists it is God who has wronged him, blocking his path and treating him like an enemy.",
-    "Job describes being abandoned by relatives, friends, servants, his wife and even children, and pleads with his friends to have pity because God's hand has struck him.",
-    "Job wishes his words were carved in rock forever, then boldly declares that his redeemer lives and that he himself will one day see God."
+    "Job sarcastically answers Bildad, asking how his speech has actually helped someone weak, powerless and without wisdom.",
+    "Job describes God's power over the depths and the realm of the dead, the earth hung over emptiness, the clouds that hold water, and the boundary of the seas."
    ],
    "keyTakeaways": [
-    "Isolation multiplies suffering. Job's list of people who turned away shows how loneliness can hurt as deeply as physical pain.",
-    "Job's cry for pity is a plea every sufferer understands. Sometimes people simply need compassion, not another argument.",
-    "From his lowest point, Job voices one of his strongest statements of hope. Confidence in God can rise even when everything else has collapsed.",
-    "Job longs to see God with his own eyes, not secondhand. At its heart, faith reaches toward personal relationship with God, not just answers about him.",
-    "Job warns his friends that they too will face judgment. Those who judge others harshly should remember they also answer to God."
+    "Words about God that do not actually help a suffering person can be correct in theory and still fail as comfort, as Job tells Bildad.",
+    "In Job's view, what people see in creation is impressive yet only a small glimpse of God, which calls for humility in speaking about him.",
+    "Job and his friends agree that God is powerful; their real disagreement is about how that power relates to Job's suffering."
    ],
    "themes": [
     {
-     "title": "Isolation",
-     "summary": "Job blames God for driving his brothers and acquaintances away, so that relatives fail him, close friends forget him and the people he loved turn against him."
-    },
-    {
-     "title": "Plea for Pity",
+     "title": "Unhelpful Comfort",
      "summary": null
     }
    ]
   }
  },
- "21": {
+ "27": {
   "replace": [
    {
-    "field": "themes",
+    "field": "keyTakeaways",
     "index": 0,
-    "refs": "7, 8-13",
-    "summary": "sentence"
+    "refs": "4-6"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "Job asks his friends simply to listen closely, saying their attention would be real comfort, and explains that his complaint is aimed at God and makes him tremble when he thinks of it.",
-    "Job challenges the friends' theory by describing wicked people who live long, raise thriving families and herds, enjoy music and wealth and die quickly and peacefully, though they tell God to leave them alone.",
-    "Job points out that the wicked and the content often die alike and are honored at their burials, so the friends' answers are empty and false."
+    "Job swears by God, whom he feels has denied him justice, that he will never lie or give up his integrity by agreeing with his friends.",
+    "Job asks what hope a godless person has when God takes his life, and whether such a person truly delights in God or calls on him.",
+    "Job describes the end of the wicked oppressor: his children suffer, his wealth passes to the innocent, and terror sweeps him away like a storm."
    ],
    "keyTakeaways": [
-    "Listening can be a gift of comfort in itself. Job asks his friends simply to hear him, which is often what hurting people need most.",
-    "Job notices that wicked people sometimes thrive. Faith does not require pretending the world is fairer than it is.",
-    "Some people reject God because they see no profit in prayer. Treating God only as a means to benefits is a shallow view of him.",
-    "Job asks whether anyone can teach God knowledge. Even while challenging his friends, he acknowledges that God is the ultimate judge.",
-    "Explanations that ignore real evidence leave people uncomforted. Honest answers must deal with life as it actually is."
+    "Job can feel deeply wronged by God and still swear by God's life, showing that wrestling and faith can exist together.",
+    "Job points out that a person who only uses God for gain has no real hope and does not truly delight in him.",
+    "Wealth piled up by oppression is fragile, like a moth's house or a watchman's shelter, and can vanish overnight."
    ],
    "themes": [
     {
-     "title": "Rejecting God",
-     "summary": null
+     "title": "Integrity",
+     "summary": "Job declares he will hold firmly to his righteousness and never let go, keeping a clear conscience as long as he lives."
     },
     {
-     "title": "Empty Answers",
-     "summary": "Job asks how his friends can comfort him with nonsense when their answers are full of falsehood."
+     "title": "Honest Lament",
+     "summary": "Job swears by the living God, whom he says has taken away his justice and made his soul bitter."
+    },
+    {
+     "title": "Divine Justice",
+     "summary": "Job describes the rich oppressor going to bed wealthy and opening his eyes to find everything gone."
     }
    ]
   }
@@ -480,11 +180,6 @@
  "32": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   },
-   {
     "field": "themes",
     "index": 1,
     "refs": "8, 9",
@@ -493,6 +188,7 @@
   ],
   "keep": {
    "mainIdeas": [
+    "The three friends stop arguing because Job considers himself righteous, and the young Elihu, who had waited out of respect for their age, grows angry with Job for blaming God and with the friends for condemning him without an answer.",
     "Elihu explains that he held back out of respect for age but now believes understanding comes from God's breath, not simply from years.",
     "He says the friends failed to refute Job, and declares he is bursting with words and will speak without flattering anyone."
    ],
@@ -547,87 +243,12 @@
    ]
   }
  },
- "35": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 6-7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "10, 9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Elihu challenges Job's complaint that being righteous brings him no benefit, accusing him of implying that his own righteousness is greater than God's.",
-    "Pointing to the high heavens, Elihu argues that human sin or goodness cannot harm or enrich God, but it does affect other people.",
-    "Elihu says oppressed people cry out for relief yet do not seek their Maker, so their proud cries go unanswered, and he accuses Job of empty words."
-   ],
-   "keyTakeaways": [
-    "God does not need anything from us. Our goodness and our wrongdoing mainly affect the people around us, which makes how we treat others deeply important.",
-    "Crying out about pain is different from seeking God himself. Elihu notes that people can complain without ever asking where their Maker is.",
-    "God can give hope in the darkest seasons. Elihu's picture of songs in the night points to comfort that comes from God, not from circumstances."
-   ],
-   "themes": [
-    {
-     "title": "Trust",
-     "summary": "Elihu says that even though Job cannot see God, his case is before him, so Job should wait and trust in him."
-    }
-   ]
-  }
- },
- "36": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 6-7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "10, 8-9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Elihu claims to speak on God's behalf, saying that God is mighty yet does not despise anyone, upholds the rights of the poor and watches over the righteous.",
-    "He argues that God uses affliction to show people their sins and call them back, warning Job not to turn toward wrongdoing instead of accepting discipline.",
-    "Elihu urges Job to praise God's works, and he begins describing God's greatness in rain, clouds, light and thunder, saying God's years cannot be counted."
-   ],
-   "keyTakeaways": [
-    "Power and care are not opposites in God. Elihu stresses that the mighty God does not look down on anyone and gives justice to the afflicted.",
-    "Hard seasons can open our ears to things we would not otherwise hear. Elihu's idea that God speaks through hardship is one perspective worth considering humbly.",
-    "Money and strength cannot buy our way out before God. Elihu warns that neither riches nor power carry weight with him.",
-    "Elihu turns from arguing to marveling. Ordinary rain and clouds become reasons to praise a God whose greatness is beyond our full knowledge."
-   ],
-   "themes": [
-    {
-     "title": "God's Greatness",
-     "summary": "Elihu declares that God is great beyond our knowing and that the number of his years cannot be discovered."
-    }
-   ]
-  }
- },
  "38": {
   "replace": [
    {
     "field": "themes",
     "index": 0,
     "refs": "4, 5-7",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "41, 39-40",
     "summary": "sentence"
    }
   ],
@@ -648,112 +269,10 @@
     {
      "title": "God's Sovereignty",
      "summary": "God describes setting doors and bars for the sea, telling its proud waves exactly where they must stop."
-    }
-   ]
-  }
- },
- "40": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8, 2",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God asks whether someone who argues with the Almighty can correct him, and Job humbly answers that he is small and will put his hand over his mouth.",
-    "Speaking again from the whirlwind, God asks if Job would discredit his justice to prove himself right, and challenges him to humble the proud himself.",
-    "God then points to Behemoth, a massive creature he made just as he made Job, strong and calm, which only its Maker can master."
-   ],
-   "keyTakeaways": [
-    "Sometimes the wisest response to God is silence. Job does not grovel or argue further; he simply stops talking and listens.",
-    "Defending ourselves does not require accusing God. God gently exposes the danger of condemning him so that we can look right.",
-    "Only God can truly judge the proud and save people. If Job could do it himself, God says, he could rely on his own hand to rescue him.",
-    "Mighty creatures like Behemoth were made by the same God who made Job. Human beings share creation with powers we cannot control."
-   ],
-   "themes": [
-    {
-     "title": "Humility",
-     "summary": "Job admits he is of little account, wonders how he could answer, and puts his hand over his mouth."
     },
     {
-     "title": "Creation",
-     "summary": "God tells Job to look at Behemoth, a creature he made alongside Job, which eats grass like an ox."
-    }
-   ]
-  }
- },
- "41": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "1, 2-8",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God asks Job whether he could catch Leviathan with a hook, make it beg for mercy, tame it as a pet or sell it at market.",
-    "If no one dares to stir up Leviathan, God asks, who could stand against its Maker, to whom everything under heaven belongs?",
-    "God describes Leviathan's tight scales, fiery breath, unbreakable strength and fearlessness, calling it king over every proud creature."
-   ],
-   "keyTakeaways": [
-    "Some things in the world are beyond human control. Admitting that is not defeat but a realistic, humble view of our place.",
-    "If we tremble before a creature, we should be in awe of the One who made it. God's greatness exceeds anything in creation.",
-    "God owes no one anything, since all things already belong to him. Our relationship with him rests on his grace, not on a debt he must pay.",
-    "Human weapons and pride look small beside what God has made. Iron and bronze are like straw before Leviathan, much less before God."
-   ],
-   "themes": [
-    {
-     "title": "God's Ownership",
-     "summary": "God asks who has given him anything first that he must repay, since everything under the whole heaven is his."
-    },
-    {
-     "title": "Pride",
-     "summary": "Leviathan looks down on everything lofty and rules as king over all the proud creatures."
-    }
-   ]
-  }
- },
- "42": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "8-10"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "5, 2-3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "10, 12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Job confesses that God can do anything, admits he spoke about things too wonderful for him, and says he now sees God rather than only hearing about him.",
-    "God tells Eliphaz he is angry with the three friends for not speaking rightly about him as Job did, and has them offer sacrifices while Job prays for them.",
-    "After Job prays for his friends, the LORD restores him, giving double his former wealth, ten children and a long life of four generations."
-   ],
-   "keyTakeaways": [
-    "Encountering God changes more than information. Job moves from secondhand knowledge to personal sight, and that meeting brings him peace without full explanations.",
-    "Neat explanations about suffering can misrepresent God. The friends' confident theology earned God's anger, while Job's honest struggle was called right.",
-    "Community matters in recovery. Family and old friends finally come to eat with Job, comfort him and bring gifts.",
-    "Job's daughters receive an inheritance alongside their brothers, a notable act of honor that shows Job's generosity in his restored life."
-   ],
-   "themes": [
-    {
-     "title": "Truthful Speech",
-     "summary": "The LORD tells Eliphaz that he and his two friends angered him by not speaking what is right about him, as his servant Job had."
+     "title": "Provision",
+     "summary": "The LORD asks whether Job could hunt for lions in their dens, and who supplies the raven, whose hungry chicks cry out to God."
     }
    ]
   }

@@ -1,56 +1,10 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "14-15, 19-20"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "2-3"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Joel calls old and young alike to notice an unprecedented disaster: waves of locusts have stripped the land, and the story must be passed down to future generations.",
-    "Drunkards, farmers, vinedressers and priests are all told to mourn, because vines, grain, fruit trees and even the temple offerings have been cut off."
-   ],
-   "keyTakeaways": [
-    "A disaster touches everyone, from the person who only cares about wine to the priest at the altar, showing how quickly ordinary comforts and routines can vanish.",
-    "When joy dries up along with the crops, the right response is not denial or distraction but honest lament brought before God together with others.",
-    "Joel treats a natural catastrophe as a wake-up call pointing beyond itself to a greater day of reckoning, though he does not explain every detail of why it happened.",
-    "Even the groaning animals and burned pastures seem to cry out to God, and the prophet joins them, modeling prayer that names loss plainly instead of hiding it."
-   ],
-   "themes": [
-    {
-     "title": "Lament",
-     "summary": "Joel tells the people to grieve like a young bride in sackcloth mourning the husband she married in her youth."
-    },
-    {
-     "title": "Coming Judgment",
-     "summary": "The ruined harvest leads Joel to warn that the LORD's day is close and will arrive as destruction from the Almighty."
-    },
-    {
-     "title": "Corporate Repentance",
-     "summary": "The priests are told to declare a fast, call a sacred assembly, and bring the elders and all residents into God's house to cry to him."
-    }
-   ]
-  }
- },
  "2": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 2,
     "refs": "18-32"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "28, 29, 32",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -73,43 +27,10 @@
     {
      "title": "Restoration",
      "summary": "The LORD promises to give back the years devoured by the locust swarms he had sent like an army."
-    }
-   ]
-  }
- },
- "3": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-3"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 3, 12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Tyre, Sidon and Philistia are charged with looting God's treasures and selling Judeans to distant Greeks, and are told their own deeds will come back on them.",
-    "The nations are mockingly summoned to battle in the valley of decision, where God roars from Zion in judgment yet remains a refuge for his people, whose land will overflow with blessing."
-   ],
-   "keyTakeaways": [
-    "God notices when people are treated as cheap goods. Trading a boy for a prostitute or a girl for wine is named specifically, showing how seriously he takes human trafficking and exploitation.",
-    "Those who harm God's people are, in a sense, dealing with God himself. Injustice is never just a private matter between powerful and weak.",
-    "The same voice that shakes heaven and earth in judgment is a shelter and source of strength for those who belong to him; God's power is frightening and comforting at once.",
-    "Joel's vision ends not in destruction but in God dwelling with his people, with fresh water flowing from his house and the land made fruitful and holy."
-   ],
-   "themes": [
-    {
-     "title": "God as Refuge",
-     "summary": "When the LORD roars from Zion and the heavens and earth shake, he is still the hope and strength of Israel."
     },
     {
-     "title": "God's Presence",
-     "summary": "Joel pictures a spring flowing out from the LORD's house to water the valley of Shittim while the hills run with wine and milk."
+     "title": "Spirit's Outpouring",
+     "summary": "God says that afterward his Spirit will come on sons, daughters, old and young, even servants, so prophecy, dreams and visions reach every class of people."
     }
    ]
   }

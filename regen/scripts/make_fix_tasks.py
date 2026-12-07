@@ -33,7 +33,11 @@ for b in sys.argv[1:]:
     hp = R / "history" / f"{b}.jsonl"
     hist = [json.loads(l) for l in open(hp)] if hp.exists() else []
     regenerated_by_ch = {}
-    for e in hist: regenerated_by_ch.setdefault(e["chapter"].split(".")[1], set()).add((e["field"], e["index"]))
+    import collections
+    attempts = collections.Counter()
+    for e in hist:
+        regenerated_by_ch.setdefault(e["chapter"].split(".")[1], set()).add((e["field"], e["index"]))
+        attempts[(e["chapter"].split(".")[1], e["field"], e["index"])] += 1
     for c, v in scr.items():
         flags = []; regenerated = regenerated_by_ch.get(c, set())
         for f in v["flags"]:
@@ -41,7 +45,11 @@ for b in sys.argv[1:]:
             if key in decisions.get(f"{b}.{c}", {}): continue
             kw = set(re.findall(r"[a-z0-9]+", " ".join(json.load(open(KJV / f"{b}.json"))["chapters"][int(c) - 1]).lower().replace("'", "")))
             later = LATER or (f["field"].split(".")[0], f["index"]) in regenerated
-            if (needs_regen_later(f, kw) if later else needs_regen(f)): flags.append(f)
+            if (needs_regen_later(f, kw) if later else needs_regen(f)):
+                if attempts[(c, f["field"].split(".")[0], f["index"])] >= 3:
+                    decisions.setdefault(f"{b}.{c}", {})[key] = {"decision": "human_review", "by": "escalation rule",
+                        "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.", "matches": f["matches"]}
+                else: flags.append(f)
             else:
                 decisions.setdefault(f"{b}.{c}", {})[key] = {"decision": "cleared", "by": "triage rule",
                     "note": ("Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk." if later else "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk.")}

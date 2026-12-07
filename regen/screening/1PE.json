@@ -36,26 +36,7 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Believers who suffer for doing good need not panic; they should honor Christ as Lord, be ready to explain their hope with gentleness, and remember that Christ suffered once for sins and now reigns at God's right hand.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "at gods right hand"
-     ],
-     "OriginalGuide": [
-      "be ready to explain their hope",
-      "who suffer for doing good",
-      "hope with gentleness and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -68,18 +49,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Peter tells believers not to be shocked by painful trials, to count sharing Christ's sufferings as reason for joy, to feel no shame suffering as Christians, and to entrust themselves to their faithful Creator.",
+    "text": "Peter tells readers that trials are no surprise, that suffering as a Christian shares in Christ's path and brings no shame, and that sufferers should entrust themselves to their faithful Creator.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "themselves to their faithful creator"
      ],
      "OriginalGuide": [
-      "entrust themselves to their faithful creator",
-      "to entrust themselves to"
+      "entrust themselves to their faithful creator"
      ]
     },
-    "maxSeqSimToOriginal": 0.27,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    }
   ],

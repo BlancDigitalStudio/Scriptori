@@ -136,19 +136,17 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Lampstands of pure gold were made so their lamps could keep burning in front of the inner sanctuary in the prescribed way.",
+    "text": "Ten gold lampstands, five on each side, are set in the temple, and their lamps are to burn in front of the inner sanctuary in the prescribed way.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "in front of the inner sanctuary",
-      "lampstands of pure gold"
+      "to burn in front of the inner sanctuary"
      ],
      "OriginalGuide": [
-      "in front of the inner sanctuary",
-      "lampstands of pure gold were made"
+      "to burn in front of the inner sanctuary"
      ]
     },
-    "maxSeqSimToOriginal": 0.73,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    }
   ],
@@ -232,20 +230,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Solomon moves Pharaoh's daughter out of David's city into a separate house, reasoning that places where the ark of the LORD had come were holy.",
+    "text": "Solomon moves Pharaoh's daughter out of David's city because any place the ark has entered counts as holy, so she should not live there.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the ark of the lord"
-     ],
-     "EverydayScripture": [
-      "where the ark of the"
-     ],
      "OriginalGuide": [
       "pharaohs daughter out of davids"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
@@ -342,36 +334,6 @@
     },
     "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Shishak of Egypt hauls off the treasures of the LORD's house and the king's house, down to the gold shields Solomon had made.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the gold shields solomon had made",
-      "off the treasures of the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.21,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The final verdict on Rehoboam calls his reign evil and pins the cause on his failure to set his heart on seeking the LORD.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "set his heart on seeking the lord"
-     ],
-     "OriginalGuide": [
-      "on seeking the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -384,21 +346,7 @@
   ]
  },
  "13": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Abijah reminds Israel that the LORD granted the kingship to David and his descendants permanently through a covenant of salt.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to david and his descendants"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.25,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -415,8 +363,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the lord and keep his",
-      "judah to seek the lord"
+      "judah to seek the lord",
+      "the lord and keep his"
      ]
     },
     "maxSeqSimToOriginal": 0.31,
@@ -534,32 +482,6 @@
  },
  "19": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Jehoshaphat travels in person from Beersheba to the hill country of Ephraim to turn the people back to God, then appoints judges in each fortified city and charges them to fear the LORD.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "from beersheba to the hill country of ephraim"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "After being corrected, Jehoshaphat did more than feel bad; he went out among his own people to lead them back to God, turning a rebuke into renewed service.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "after being corrected jehoshaphat"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -744,19 +666,6 @@
  "26": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Grown proud, Uzziah enters the temple to burn incense; when the priests resist, he flares in anger, leprosy breaks out on his forehead, and he lives isolated until death while Jotham governs.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "enters the temple to burn incense"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "The priests tell Uzziah that burning incense belongs only to Aaron's consecrated descendants and order him out of the sanctuary.",
@@ -789,36 +698,9 @@
   ]
  },
  "28": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The named leaders of Ephraim take charge of the Judean captives, dress and feed them from the plunder, put the weak on donkeys and bring them to their relatives at Jericho.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "put the weak on donkeys and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "In his distress Ahaz sacrifices to the gods of Damascus, reasoning that they had helped Syria's kings, yet those gods only bring ruin on him and on all Israel.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "sacrifices to the gods of damascus"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.19,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
-   "Mercy"
+   "Compassion"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -844,8 +726,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "to atone for all israel",
-      "their blood on the altar"
+      "their blood on the altar",
+      "to atone for all israel"
      ]
     },
     "maxSeqSimToOriginal": 0.26,
@@ -921,14 +803,14 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "Hezekiah asked the people to provide for the priests and Levites so they could devote themselves to God's law; supporting those who teach and serve helps a community's faith stay healthy.",
-    "risk": "elevated",
+    "text": "Hezekiah ordered Jerusalem's residents to contribute the share belonging to priests and Levites so they could focus on God's law, showing that supporting ministers is tied to what they are freed to do.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the priests and levites so they could devote themselves to"
+      "priests and levites so they could"
      ]
     },
-    "maxSeqSimToOriginal": 0.34,
+    "maxSeqSimToOriginal": 0.2,
     "kjvQuote": []
    },
    {
@@ -985,55 +867,22 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "Amon copied his father's sins but not his father's repentance; a parent's turnaround cannot be inherited, and each person has to humble themselves before God personally.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "amon copied his fathers sins but not his"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "Held captive in Babylon, Manasseh bows low before the God of his ancestors and pleads with Him, the start of a turnaround that later clears the temple of idols.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "before the god of his ancestors"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Once the LORD has listened to Manasseh's plea and brought him home to Jerusalem and his throne, the king finally recognizes that the LORD alone is God.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "to jerusalem and his throne"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Under Manasseh's leadership Judah and Jerusalem drift further into evil than the nations the LORD had wiped out ahead of Israel, and they ignore His warnings.",
+    "text": "In distress Manasseh humbles himself and prays, returns to Jerusalem, removes foreign gods and the idol from the temple, repairs the altar and urges Judah to serve the LORD.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "evil than the nations the lord had"
+      "judah to serve the lord"
+     ],
+     "EverydayScripture": [
+      "removes foreign gods and"
+     ],
+     "OriginalGuide": [
+      "humbles himself and prays returns to jerusalem"
      ]
     },
-    "maxSeqSimToOriginal": 0.21,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
@@ -1060,17 +909,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Jeremiah composes laments for Josiah, and the male and female singers keep recalling him in mourning songs that become a lasting custom in Israel.",
-    "risk": "elevated",
+    "text": "After Josiah is wounded and dies in Jerusalem, all Judah grieves, Jeremiah composes a lament, and singers keep recalling him in songs that became a tradition.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "laments for josiah and"
-     ],
      "OriginalGuide": [
-      "laments for josiah and"
+      "him in songs that became a"
      ]
     },
-    "maxSeqSimToOriginal": 0.65,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],

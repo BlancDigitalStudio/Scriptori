@@ -1,135 +1,10 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "8"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7, 4-6, 9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The Preacher, a son of David who ruled in Jerusalem, opens with his central cry that everything is vanity, like a passing breath, and asks what people really gain from their labor.",
-    "He points to the endless cycles of generations, sun, wind and rivers to show a world that keeps moving without arriving, where nothing is truly new and little is remembered.",
-    "Recounting his own quest, he says he searched out everything by wisdom and found it a heavy task, concluding that greater knowledge brought him greater grief."
-   ],
-   "keyTakeaways": [
-    "Ecclesiastes is honest about how life can feel repetitive and unsatisfying, giving readers permission to name those feelings instead of pretending they are not there.",
-    "Much of what people chase is soon forgotten, which invites reflection on what kind of legacy and meaning actually last.",
-    "Knowledge alone does not guarantee happiness; understanding the world more deeply can also make its brokenness more painful to see."
-   ],
-   "themes": [
-    {
-     "title": "Transience",
-     "summary": "Verse 2 has the Preacher declaring that everything is vanity, a fleeting breath, repeating the word for emphasis."
-    },
-    {
-     "title": "Limits of Wisdom",
-     "summary": "Verse 18 observes that more wisdom brings more grief, and more knowledge brings more sorrow."
-    }
-   ]
-  }
- },
- "2": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "17-26"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "13-14, 16"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The Preacher tests pleasure, wine, great building projects, gardens, servants, treasure and music, holding nothing back, yet finds it all empty and unprofitable in the end.",
-    "Comparing wisdom with folly, he admits wisdom is far better, like light over darkness, but is troubled that the wise and the fool both die and are forgotten."
-   ],
-   "keyTakeaways": [
-    "Having everything we want does not satisfy the deepest longings of the heart; even unlimited pleasure and achievement left the Preacher feeling empty.",
-    "Working only to build up wealth can become a source of sleepless anxiety, especially when we realize we cannot control who will inherit it.",
-    "Ordinary pleasures like eating, drinking and finding satisfaction in work are presented as gifts from God, not as distractions to be despised.",
-    "The ability to truly enjoy what we have is itself something God gives, which suggests contentment depends on him rather than on possessions."
-   ],
-   "themes": [
-    {
-     "title": "Empty Pleasure",
-     "summary": "Verses 10-11 tell how the Preacher denied himself no pleasure, yet looking back on his works he found no lasting profit."
-    },
-    {
-     "title": "Gift of Enjoyment",
-     "summary": "Verse 24 says nothing is better than eating, drinking and finding good in one's work, and this comes from God's hand."
-    },
-    {
-     "title": "Mortality",
-     "summary": null
-    }
-   ]
-  }
- },
- "3": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "9-15"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "16-17"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "17, 16",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The Preacher lists paired opposites, from birth and death to war and peace, to show that every activity in human life has its appointed time under heaven.",
-    "Seeing injustice even in places of judgment, he trusts that God will judge, yet he also observes that humans and animals alike die and return to dust."
-   ],
-   "keyTakeaways": [
-    "Life moves through seasons of building and breaking, joy and grief, and recognizing this can help us accept the season we are in without assuming it will last forever.",
-    "People sense there is more to life than what they can see, yet they cannot fully figure out God's work; both longing and humility belong to being human.",
-    "What God does is lasting and complete, and that should lead people to stand in awe of him.",
-    "Enjoying good work and doing good in daily life is presented as a gift of God and a fitting response to life's uncertainty."
-   ],
-   "themes": [
-    {
-     "title": "Seasons",
-     "summary": "Verse 1 states that everything has its season and every purpose under heaven its own time."
-    },
-    {
-     "title": "Eternity",
-     "summary": "Verse 11 says God has made all things beautiful in their time and set a sense of the world beyond in human hearts."
-    }
-   ]
-  }
- },
  "4": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 1,
     "refs": "4-8"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2-3",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -146,6 +21,10 @@
    ],
    "themes": [
     {
+     "title": "Oppression",
+     "summary": "The Preacher sees oppressed people weeping with no one to console them while their oppressors hold power, and that sight makes him think the dead or unborn are better off."
+    },
+    {
      "title": "Companionship",
      "summary": "Verses 9-10 say two people are better off than one, since one can lift the other up after a fall."
     },
@@ -158,22 +37,6 @@
  },
  "5": {
   "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "4-5"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "15-16"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 1, 7",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -189,10 +52,16 @@
    ],
    "keyTakeaways": [
     "Approaching God calls for reverence and listening more than quick talk, because he is God and we are not.",
+    "Promises made to God are serious, and delaying them shows foolishness; it is better to make no vow than to make one and break it.",
     "Loving money creates an appetite that money itself cannot fill, and more possessions often bring more worry rather than more rest.",
+    "People arrive in the world with nothing and leave with nothing, so a lifetime of grasping for more is like chasing wind, which questions what wealth ultimately gives.",
     "Being able to enjoy what we have, including our work, is a gift from God that keeps life from being consumed by anxious reflection."
    ],
    "themes": [
+    {
+     "title": "Reverence",
+     "summary": "Entering God's house calls for listening more than offering, restraint in speech because God is in heaven and we are on earth, and recognition that endless talk and dreams amount to little."
+    },
     {
      "title": "Love of Money",
      "summary": "Verse 10 observes that anyone who loves silver will never be satisfied by silver or by more income."
@@ -203,11 +72,6 @@
  "6": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "7-12"
-   },
-   {
     "field": "themes",
     "index": 2,
     "refs": "12, 10-11",
@@ -217,7 +81,8 @@
   "keep": {
    "mainIdeas": [
     "The Preacher describes a common tragedy: someone receives wealth and honor from God but is not able to enjoy it, and a stranger ends up consuming it.",
-    "Even a person with a hundred children and a very long life is called worse off than a stillborn child if his soul never finds satisfaction in good."
+    "Even a person with a hundred children and a very long life is called worse off than a stillborn child if his soul never finds satisfaction in good.",
+    "Human labor feeds the mouth yet appetite is never full, neither wise nor poor gain a clear advantage, and nobody can say what is good for a short life or what follows it."
    ],
    "keyTakeaways": [
     "Having good things and being able to enjoy them are not the same; abundance alone does not bring contentment.",
@@ -237,58 +102,12 @@
    ]
   }
  },
- "7": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "10"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "2, 3-4",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "29",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The Preacher offers a series of 'better than' sayings, arguing that mourning, sorrow and wise rebuke can shape the heart more deeply than parties and empty laughter.",
-    "He values wisdom as protection and life, urges accepting both good and hard days from God, and wrestles with seeing righteous people die young while wicked people live long.",
-    "Searching for the reason behind things, he finds wisdom out of reach and concludes that God made humans upright, but they have gone after many schemes of their own."
-   ],
-   "keyTakeaways": [
-    "Facing grief and mortality honestly can make a person wiser, because it reminds us what really matters in life.",
-    "Both prosperity and hardship come within God's purposes; good days are for joy, and hard days are for careful reflection.",
-    "No one on earth does good without ever sinning, which should make us slow to judge and quick to remember our own faults.",
-    "The problem with humanity is not how God made us but the many crooked paths we have chosen for ourselves."
-   ],
-   "themes": [
-    {
-     "title": "Universal Sin",
-     "summary": "Verse 20 observes that there is no righteous person on earth who does good and never sins."
-    }
-   ]
-  }
- },
  "9": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-3"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 5",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -305,6 +124,10 @@
    ],
    "themes": [
     {
+     "title": "Hope",
+     "summary": "As long as someone is alive there is still hope, so even a lowly living dog beats a dead lion, since the dead are forgotten and receive no more reward."
+    },
+    {
      "title": "Wholehearted Work",
      "summary": "Verse 10 urges doing whatever your hand finds with all your strength, because there is no work in the grave."
     },
@@ -315,99 +138,18 @@
    ]
   }
  },
- "10": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-3"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "He observes upside-down situations under rulers, where fools are honored and princes walk while servants ride, and notes the risks built into everyday tasks that wisdom helps manage.",
-    "Contrasting gracious words with a fool's ruinous chatter, he describes good and bad leadership, warns against laziness, and advises caution even in private speech about the powerful."
-   ],
-   "keyTakeaways": [
-    "A reputation built over years can be damaged by a small act of foolishness, so consistency in little things matters.",
-    "Staying calm when someone in authority is angry with us can defuse serious conflict better than storming off.",
-    "Working smarter, like sharpening a dull axe, can save effort; wisdom helps us use our strength well.",
-    "Gracious speech wins favor, while a fool's endless talk ends up consuming the speaker.",
-    "Neglect slowly damages what we are responsible for, much like a roof that leaks when no one maintains it."
-   ],
-   "themes": [
-    {
-     "title": "Reputation",
-     "summary": "Verse 1 compares dead flies that make perfume smell foul to a little folly that outweighs wisdom and honor."
-    },
-    {
-     "title": "Practical Wisdom",
-     "summary": "Verse 10 notes that a blunt iron blade requires more strength, but wisdom helps a person succeed."
-    },
-    {
-     "title": "Diligence",
-     "summary": "Verse 18 says laziness makes the roof sag and idle hands let the house leak."
-    }
-   ]
-  }
- },
- "11": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "9-10"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The Preacher encourages generous, bold action, such as sending out one's bread and sharing with many, because no one knows what trouble may come.",
-    "He warns that waiting for perfect conditions means never sowing or reaping, since people cannot understand God's works any more than how a baby forms in the womb.",
-    "Turning to young people, he urges them to enjoy the light and their youth while remembering that dark days will come and that God will judge all their choices."
-   ],
-   "keyTakeaways": [
-    "Uncertainty about the future is a reason to be generous and to spread our efforts widely, not to hold back.",
-    "Endless waiting for ideal conditions can become a way of never acting at all; faithful work often happens amid unclear circumstances.",
-    "God's ways are as hidden from us as the growth of a child in the womb, which calls for humility and trust."
-   ],
-   "themes": [
-    {
-     "title": "Generosity",
-     "summary": "Verse 2 urges sharing a portion with seven or even eight people, since no one knows what disaster may come."
-    },
-    {
-     "title": "Faithful Effort",
-     "summary": "Verse 4 warns that someone who keeps watching the wind and clouds will never sow or reap."
-    },
-    {
-     "title": "Accountability",
-     "summary": "Verse 9 invites the young to rejoice in their youth while knowing God will bring them to judgment for it all."
-    }
-   ]
-  }
- },
  "12": {
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "refs": "6-8"
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "refs": "9-14"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "13, 14",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "The Preacher calls the young to remember their Creator early, before the hard years of old age arrive, which he describes through a series of fading and breaking images."
+    "The Preacher calls the young to remember their Creator early, before the hard years of old age arrive, which he describes through a series of fading and breaking images.",
+    "The Preacher pictures death as a cord snapping, a bowl smashed and a pulley collapsing, the body returning to dust and the spirit to God, and he repeats that everything under the sun is meaningless."
    ],
    "keyTakeaways": [
     "Turning toward God is not something to postpone until later in life; youth is a fitting time to remember who made us.",
@@ -423,6 +165,10 @@
     {
      "title": "Remembering God",
      "summary": "Verse 1 urges people to remember their Creator in their youth, before the troubled years come."
+    },
+    {
+     "title": "Final Accountability",
+     "summary": "The Preacher's closing verdict is that reverence for God and keeping his commands is what matters most, because he will judge each deed, including hidden ones, as good or evil."
     }
    ]
   }

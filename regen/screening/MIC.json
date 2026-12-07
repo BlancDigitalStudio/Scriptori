@@ -1,39 +1,6 @@
 {
  "1": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The reason is the sin of Samaria and Jerusalem, so God will turn Samaria into a heap of rubble and smash its idols, which were paid for like a prostitute's wages.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a heap of rubble"
-     ],
-     "EverydayScripture": [
-      "a heap of rubble"
-     ],
-     "OriginalGuide": [
-      "god will turn samaria into a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "When the LORD steps out from his place, the mountains melt beneath him and the valleys split like wax near fire.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the mountains melt beneath him and the valleys split"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Idolatry"
   ],
@@ -46,56 +13,22 @@
  "2": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "God promises to gather the remnant of Jacob like sheep into a fold, with one who breaks open the way going before them and the LORD at their head.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "one who breaks open the way",
-      "the lord at their head"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "They desire fields and seize them, want houses and take them, cheating a man of his home and inheritance.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a man of his home",
-      "fields and seize them"
-     ],
-     "OriginalGuide": [
-      "fields and seize them"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.54,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
-    "text": "God promises to gather the remnant of Israel together like sheep in a pen, a flock in its pasture.",
+    "text": "God pledges to bring the remnant of Israel together like sheep crowded in a pen, with their king and the LORD passing through the gate ahead of them.",
     "risk": "elevated",
     "matches": {
-     "NIV": [
-      "together like sheep in a pen",
-      "a flock in its pasture"
-     ],
      "OriginalGuide": [
-      "the remnant of israel together like sheep in a pen a",
-      "flock in its pasture"
+      "bring the remnant of israel together like sheep"
      ]
     },
-    "maxSeqSimToOriginal": 0.78,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Regathering"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -107,40 +40,34 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Because leaders judge for bribes, priests teach for pay and prophets predict for money while claiming God is with them, Zion will be plowed like a field.",
+    "text": "Leaders who twist justice, build Zion on bloodshed and take pay for judging, teaching and prophesying still insist God is among them, so Zion will be plowed like a field.",
     "risk": "elevated",
     "matches": {
      "NIV": [
       "zion will be plowed like a field"
      ],
      "OriginalGuide": [
-      "zion will be plowed like a field",
-      "priests teach for pay and prophets"
+      "so zion will be plowed like a field"
      ]
     },
-    "maxSeqSimToOriginal": 0.62,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The city's rulers judge for bribes, its priests teach for a fee, and its prophets tell fortunes for money.",
+    "text": "Judges take bribes, priests teach for pay and prophets foretell for money, so every office meant to serve the people has been put up for sale.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "prophets tell fortunes for money"
-     ],
      "OriginalGuide": [
-      "prophets tell fortunes for money"
+      "priests teach for pay and prophets"
      ]
     },
-    "maxSeqSimToOriginal": 0.57,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Corrupt Leadership"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -152,48 +79,128 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "Commitment to God is a choice made in a world of competing loyalties. While others follow their gods, Micah resolves to walk in the LORD's name forever.",
+    "text": "Commitment to the LORD is declared as a lasting choice even while other nations follow their own gods; in this vision faith is a settled decision, not a passing mood.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "to walk in the lords name"
+      "even while other nations follow their"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Nations will hammer their swords into plowshares and spears into pruning tools and will no longer train for war.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "their swords into plowshares and"
-     ],
-     "OriginalGuide": [
-      "nations will hammer their swords into"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Many nations will urge one another to climb the LORD's mountain so he can teach them his ways and they can walk in his paths.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "can walk in his paths"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.71,
+    "text": "Many nations will stream to the LORD's mountain, asking to be taught his ways and walk his paths, because his word goes out from Zion.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
    "Peace"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "5": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "After a time of labor pains, this ruler will shepherd his people in the Lord's strength, bringing security, greatness to the ends of the earth, and peace against Assyria.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to the ends of the earth"
+     ],
+     "EverydayScripture": [
+      "to the ends of the earth",
+      "will shepherd his people in the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.39,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "6": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "No amount of costly religious giving can replace a changed life; God is not bargained with through bigger offerings.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "no amount of costly"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "God has made clear what is good: acting justly, loving mercy and walking humbly with him.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.52,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "The Lord asks whether he can call anyone pure who uses rigged scales and a bag of false weights.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "a bag of false weights"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "7": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Micah chooses to watch and wait for God, confident that though he has fallen and sits in darkness, the Lord will be his light and bring him out.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "in darkness the lord will be"
+     ],
+     "OriginalGuide": [
+      "watch and wait for god confident that"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.4,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Forgiveness"
   ],
   "sources": [
    "NIV PDF (book text)",

@@ -324,19 +324,6 @@
  "12": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Even an ordinary meal could become an act of obedience. Draining the blood before eating was a small habit, repeated in every home, that kept Israel aware that life belongs to God.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "that life belongs to god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Israel is to bring sacrifices and offerings to the place God chooses to set his name, not to the hills where the nations served their gods.",
@@ -526,14 +513,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The chapter ends with a practical limit for long sieges: wood for ramps and siege works must come from trees that bear no food, while the orchards around the city are left standing.",
+    "text": "During a long siege Israel is told to spare the fruit-bearing trees that feed people, and to use only non-food trees for building the siege works.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "the chapter ends with a"
+     "OriginalGuide": [
+      "during a long siege israel"
      ]
     },
-    "maxSeqSimToOriginal": 0.14,
+    "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
    }
   ],
@@ -738,17 +725,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The plan for a public reading of the law every seventh year at the Feast of Tabernacles treated men, women, children and foreigners alike as learners, passing reverence for the LORD to the next generation.",
+    "text": "Every seventh year at the Feast of Tabernacles the whole assembly, including women, children and resident foreigners, gathers to hear the law read aloud so each new generation learns reverence.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "to the next generation"
-     ],
      "OriginalGuide": [
-      "men women children and foreigners"
+      "women children and resident foreigners"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    },
    {

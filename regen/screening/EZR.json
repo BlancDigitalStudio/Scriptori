@@ -30,17 +30,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The list continues with priests, Levites, singers, gatekeepers, temple servants and Solomon's servants' descendants, then notes families and priests who could not prove their ancestry and were kept from priestly duties for now.",
+    "text": "The list continues with the priests, Levites, singers, gatekeepers and temple servants, then names families whose ancestry could not be proven, leaving some priests barred from sacred food until a priest could consult the Urim and Thummim.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "priests levites singers gatekeepers temple servants"
-     ],
-     "OriginalGuide": [
-      "priests who could not prove their ancestry"
+      "priests levites singers gatekeepers and temple servants",
+      "the priests levites singers gatekeepers"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.15,
     "kjvQuote": []
    },
    {
@@ -75,8 +73,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "of the surrounding peoples",
-      "offerings despite fear of"
+      "offerings despite fear of",
+      "of the surrounding peoples"
      ]
     },
     "maxSeqSimToOriginal": 0.45,
@@ -97,22 +95,11 @@
     },
     "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Older priests, Levites and family heads who had seen the first temple wail aloud at the new foundation, and their crying merges with the celebration into one noise heard far away.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "levites and family heads who had seen the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Mixed Emotions"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -207,14 +194,16 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "At the Ahava river Ezra calls a fast so the travelers can humble themselves and ask God for a safe road for their families and goods, and God responds to their plea.",
-    "risk": "elevated",
+    "text": "At the Ahava river Ezra calls a fast so the travelers can humbly ask God for a safe route for the families and belongings, and God grants it.",
+    "risk": "needs_review",
     "matches": {},
-    "maxSeqSimToOriginal": 0.61,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Dependence"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",

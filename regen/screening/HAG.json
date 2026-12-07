@@ -3,19 +3,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "In the second year of King Darius, Haggai brings God's word to governor Zerubbabel and high priest Joshua because the returned exiles keep saying it is not yet time to rebuild the temple.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "in the second year of king darius"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.13,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "text": "God points out that the people live in finished, paneled homes while his house sits in ruins, and he links their poor harvests, thin wages and drought to this neglect.",
     "risk": "needs_review",
@@ -28,29 +15,16 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
+    "field": "themes.summary",
     "index": 0,
-    "text": "Saying 'not yet' can be a polite way of avoiding what God has asked; the people had time and resources for their own houses but kept postponing his.",
+    "text": "The people enjoy comfortable, paneled houses while God's house lies in ruins, and everyone hurries off to tend his own home.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "can be a polite way of"
+      "while gods house lies in ruins"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Haggai asks whether it is right for the people to live in paneled houses while the LORD's house is left in ruins.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "asks whether it is right for the people to live in"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.68,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],
@@ -66,56 +40,34 @@
  "2": {
   "flags": [
    {
-    "field": "keyTakeaways",
+    "field": "themes.summary",
     "index": 0,
-    "text": "Comparing present work with past glory can drain courage; God answers discouragement by calling his people to be strong and keep working because he is with them.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "people to be strong and keep working because he is with them"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Since all silver and gold belong to God, the people do not need to worry that their modest resources limit what he can do with his house.",
+    "text": "Zerubbabel, Joshua and all the people are told to take heart and work, backed by God's presence and by the promise made when they left Egypt.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "silver and gold belong to god"
+      "zerubbabel joshua and all the people"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "God tells Zerubbabel, Joshua and all the people of the land to be strong and work, because the LORD of hosts is with them.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "god tells zerubbabel joshua and all the people",
-      "to be strong and work"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.74,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "God declares that the glory of this later temple will surpass the first one, and that in this place he will give peace.",
+    "text": "After shaking heavens, earth and nations, God says this house will end up more glorious than the earlier one, and that he will give peace in this place.",
     "risk": "elevated",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.64,
+    "matches": {
+     "OriginalGuide": [
+      "one and that he will give peace in"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
+   "Courage",
    "Holiness"
   ],
   "sources": [

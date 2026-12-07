@@ -12,27 +12,8 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Seeing how vast Job's suffering is, Eliphaz, Bildad and Zophar choose silence and remain on the ground beside him for seven days and nights.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "him for seven days and"
-     ],
-     "OriginalGuide": [
-      "on the ground beside him for seven days and nights"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   }
-  ],
-  "themeTitlesSameAsOriginal": [
-   "Presence"
-  ],
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -44,20 +25,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Breaking his silence, Job curses the day of his birth, wishing that day and the night of his conception had been swallowed by darkness and removed from the calendar.",
-    "risk": "needs_review",
+    "text": "Job breaks a week of silence by wishing the day of his birth and the night of his conception could be wiped from the calendar, blotted out by darkness and gloom.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
       "the day of his birth"
      ],
-     "EverydayScripture": [
-      "job curses the day"
-     ],
      "OriginalGuide": [
-      "job curses the day of his birth"
+      "the day of his birth and the night"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    }
   ],
@@ -126,24 +104,11 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "friends to streams that",
-      "streams that dry up"
+      "streams that dry up",
+      "friends to streams that"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Job wishes his anguish could be placed on a scale, convinced it would outweigh the sand of the sea and explain why his words have been reckless.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "outweigh the sand of the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
     "kjvQuote": []
    }
   ],
@@ -208,22 +173,20 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Job points to the God who alone spreads out the skies, rules the waves of the sea and set Arcturus, Orion and the Pleiades in place, with wonders too many to count.",
-    "risk": "needs_review",
+    "text": "Job describes God as the one who alone stretched out the sky, walks over the sea's waves, set the constellations, and performs marvels too many and too deep for anyone to grasp.",
+    "risk": "elevated",
     "matches": {
-     "NIV": [
-      "the waves of the sea"
-     ],
      "OriginalGuide": [
-      "who alone spreads out the skies",
-      "the waves of the sea"
+      "job describes god as the one who alone"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Divine Power"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -243,22 +206,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Job asks God not to simply condemn him but to name the charge, questioning why God would crush what his own hands made while the schemes of the wicked seem to succeed.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the schemes of the wicked"
-     ],
-     "OriginalGuide": [
-      "god not to simply"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    }
   ],
@@ -284,23 +231,6 @@
  },
  "12": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Job says the animals, birds, fish and earth already teach that the LORD's hand holds every life, and that the ear should test words as carefully as the tongue tastes food.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "as the tongue tastes food"
-     ],
-     "OriginalGuide": [
-      "animals birds fish and",
-      "the tongue tastes food"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -346,14 +276,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Job asks his friends whether they plan to tell lies on God's behalf and play favorites for him, warning that God will rebuke them for that kind of defense.",
+    "text": "Job asks his friends whether dishonest arguments in God's defense are acceptable, and warns that God will rebuke them for favoritism and for treating the matter as casually as one person fooling another.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "job asks his friends whether they"
+      "job asks his friends whether"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    }
   ],
@@ -365,37 +295,7 @@
   ]
  },
  "14": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Job reflects that human life is short and full of trouble, fading like a cut flower or a passing shadow, and he asks God to look away so a person can rest through his limited days.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "human life is short and full of trouble"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Job raises the question of whether the dead can live again and imagines waiting out his hard service until God calls and yearns again for the work of his hands.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the work of his hands"
-     ],
-     "OriginalGuide": [
-      "whether the dead can live again and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Mortality"
   ],
@@ -415,21 +315,7 @@
   ]
  },
  "16": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Job's face is red from weeping and darkness hangs on his eyelids, yet he maintains that his hands have done no violence and his prayer is sincere.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "jobs face is red from weeping and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Heavenly Witness"
   ],
@@ -449,19 +335,6 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Job feels hemmed in by mockers and says God has made him a byword among the people, an object of open contempt.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "says god has made him a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -473,19 +346,6 @@
  },
  "18": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Bildad ends by claiming the wicked man's home is strewn with sulfur, his memory vanishes, he leaves no descendants, and people everywhere are appalled at his fate.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "are appalled at his fate"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 3,
@@ -509,19 +369,6 @@
     "kjvQuote": [
      "into a net by his own feet"
     ]
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "According to Bildad, terrors close in on the wicked from every side until his security is torn from his tent and he is marched off to the king of terrors.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "marched off to the king of terrors"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -551,19 +398,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "At his lowest, Job voices certainty that his redeemer is alive and will finally stand on the earth, and that Job himself, with his own eyes, will see God.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "that his redeemer is alive and will finally stand on the earth"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
@@ -600,21 +434,7 @@
   ]
  },
  "21": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Job asks why wicked people grow old and powerful, seeing their children settled around them, their herds multiplying and their homes untouched by fear.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "job asks why wicked people"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -711,10 +531,164 @@
    "Original study guide"
   ]
  },
+ "26": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Job describes God's power over the depths and the realm of the dead, the earth hung over emptiness, the clouds that hold water, and the boundary of the seas.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the realm of the dead"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Job says the heavens tremble and the sea is stilled at God's command, yet all this is only the edge of his ways, a faint whisper of his full power.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "a faint whisper of his full power"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Nothing is hidden from God, not even the realm of the dead; his knowledge reaches places no human can see.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "even the realm of the dead"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Job says God spreads the northern sky over empty space and suspends the earth on nothing.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "over empty space and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.69,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "After listing God's wonders, Job says these are only the fringes of his ways, a whisper compared with his thunderous power.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "job says these are only the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.39,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "27": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Job refuses to confess sins he did not commit just to end the argument; honesty before God matters more than appearing humble.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "job refuses to confess sins he did not commit"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Job declares he will hold firmly to his righteousness and never let go, keeping a clear conscience as long as he lives.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "righteousness and never let go"
+     ],
+     "OriginalGuide": [
+      "as long as he lives"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Integrity"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
  "28": {
   "flags": [],
   "themeTitlesSameAsOriginal": [
    "Reverence"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "29": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Job longs for the past months when God watched over him, his lamp lit Job's path, God's friendship rested on his home, and his children were around him.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "when god watched over"
+     ],
+     "OriginalGuide": [
+      "when god watched over him",
+      "job longs for the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Job says he helped the blind see their way and the lame get around, acting like a father to the poor.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Compassion"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -727,17 +701,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Job has become a mocking song and a byword for the very outcasts he describes, who keep their distance from him yet do not hesitate to spit in his face.",
-    "risk": "elevated",
+    "text": "Job says those he once looked down on now sing mocking songs about him, keep their distance, and even spit in his face.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "do not hesitate to spit in"
-     ],
      "OriginalGuide": [
-      "do not hesitate to spit in his face"
+      "him keep their distance and"
      ]
     },
-    "maxSeqSimToOriginal": 0.51,
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    },
    {
@@ -755,7 +726,6 @@
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Humiliation",
    "Lament"
   ],
   "sources": [
@@ -790,22 +760,6 @@
  "32": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "When the three friends stop answering Job, young Elihu, who had waited out of respect for their age, grows angry at Job for justifying himself rather than God and at the friends for condemning him without an answer.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "job for justifying himself rather than god"
-     ],
-     "OriginalGuide": [
-      "the three friends stop answering job"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Elihu becomes angry at Job for defending himself rather than God, and at the friends for condemning Job without an answer.",
@@ -817,7 +771,7 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Elihu argues that understanding comes from the breath of the Almighty within a person, so being old or prominent does not guarantee sound judgment.",
+    "text": "Elihu argues that understanding comes from the breath of the Almighty within a person, not automatically from seniority, since neither the prominent nor the elderly are always discerning.",
     "risk": "elevated",
     "matches": {
      "NIV": [
@@ -827,7 +781,7 @@
       "understanding comes from the breath of the almighty"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    }
   ],
@@ -868,20 +822,15 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Elihu says God does not favor princes or value the rich above the poor, since all are the work of his hands.",
+    "text": "Elihu says God shows no partiality to princes or the wealthy over the poor, since he made them all, and powerful people can be removed suddenly at night.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the work of his hands"
-     ],
-     "OriginalGuide": [
-      "are the work of his hands"
+      "shows no partiality to princes"
      ]
     },
-    "maxSeqSimToOriginal": 0.54,
-    "kjvQuote": [
-     "all are the work of his hands"
-    ]
+    "maxSeqSimToOriginal": 0.18,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -894,37 +843,7 @@
   ]
  },
  "35": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Elihu tells Job to look up at the heavens and clouds far above him, then asks how sin or righteousness could affect God.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "look up at the heavens and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Elihu says oppressed people cry out, yet no one asks where God their Maker is, the one who gives songs in the night.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "who gives songs in the night"
-     ],
-     "OriginalGuide": [
-      "who gives songs in the night"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -945,35 +864,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Elihu says God is mighty and yet despises no one, being strong in both power and understanding.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "yet despises no one"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.52,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Elihu claims God opens people's ears to correction and commands them to turn back from wrongdoing.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to correction and commands them to"
-     ],
-     "OriginalGuide": [
-      "to correction and commands them to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -1012,28 +902,18 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "God asks Job where he was when the earth's foundations were set, challenging him to answer if he truly understands.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "god asks job where he was when the earths"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.77,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "God asks who supplies food for the raven when its hungry young cry out to God and wander.",
+    "text": "The LORD asks Job where he stood when the earth's foundation was set, who measured it and laid its cornerstone while the morning stars sang and heavenly beings cheered.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "young cry out to god and wander",
-      "food for the raven when its"
+      "while the morning stars sang"
+     ],
+     "OriginalGuide": [
+      "when the earths foundation was",
+      "asks job where he"
      ]
     },
-    "maxSeqSimToOriginal": 0.27,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],
@@ -1102,19 +982,6 @@
     },
     "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God asks Job whether he will set aside God's judgment and condemn him just to be declared righteous.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "god asks job whether he"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.61,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -1128,23 +995,6 @@
  },
  "41": {
   "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God asks whether Job could pull Leviathan out with a fishhook or tie down its tongue with a rope.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "with a fishhook or tie down",
-      "tongue with a rope"
-     ],
-     "OriginalGuide": [
-      "god asks whether job"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -1192,50 +1042,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Forgiveness and prayer for those who hurt us are part of healing. Job's restoration comes as he prays for the very friends who wounded him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "prays for the very friends who"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Job says he had heard about God with his ears, but now he has seen him with his own eyes.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "but now he has seen him with his own eyes",
-      "job says he had"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.87,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "When Job prayed for his friends, the LORD reversed his losses and gave him twice as much as before.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "and gave him twice as much as",
-      "prayed for his friends the lord"
-     ],
-     "OriginalGuide": [
-      "prayed for his friends the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],

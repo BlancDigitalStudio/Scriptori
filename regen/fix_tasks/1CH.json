@@ -1,39 +1,4 @@
 {
- "2": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-8"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Through Hezron and Ram the line runs to Boaz, Jesse and finally David, the seventh son, along with his sisters and their famous warrior sons.",
-    "The rest of the chapter traces other branches of Hezron's family through Jerahmeel and Caleb, linking them to towns such as Bethlehem and Kirjath-jearim."
-   ],
-   "keyTakeaways": [
-    "Judah's line is listed first among the tribes even though it includes wrongdoing and failure. God's purposes moved forward through flawed families, not polished ones.",
-    "David appears as the youngest of seven brothers. The detail quietly reminds readers that God often chooses people others would overlook.",
-    "An Egyptian servant named Jarha married into Sheshan's family and carried on its line for many generations. Outsiders became part of Judah's story in ordinary, family ways.",
-    "Several men in Jerahmeel's line are noted as dying childless, and Sheshan had only daughters. The record still names them, a reminder that a life matters to God even when no heir follows."
-   ],
-   "themes": [
-    {
-     "title": "Accountability",
-     "summary": "Er, Judah's firstborn, did evil before the LORD and was put to death, showing God does not overlook wrongdoing even in the chosen tribe."
-    },
-    {
-     "title": "Royal Lineage",
-     "summary": "The family line runs from Ram through Nahshon, Boaz, Obed and Jesse to David, carefully placing him among Judah's leaders."
-    },
-    {
-     "title": "Family Roots",
-     "summary": null
-    }
-   ]
-  }
- },
  "3": {
   "replace": [
    {
@@ -69,46 +34,8 @@
    ]
   }
  },
- "10": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "12, 11",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Israel was routed by the Philistines on Mount Gilboa, where Saul's three sons died and the wounded Saul took his own life to avoid being abused by the enemy.",
-    "The Philistines stripped Saul's body and displayed his armor and head in their temples, but brave men of Jabesh-gilead recovered the bodies, buried them and fasted seven days.",
-    "The chronicler explains that Saul died because he broke faith with the LORD, ignored his word and consulted a medium, so the LORD gave the kingdom to David son of Jesse."
-   ],
-   "keyTakeaways": [
-    "Saul's end is told without glamour: defeat, wounds, despair and a scattered people. Turning away from God can leave a leader with nowhere to turn in the hour of crisis.",
-    "The text names Saul's core failure as not seeking the LORD. What a person turns to for guidance when afraid reveals where real trust lies.",
-    "The men of Jabesh-gilead risked themselves to give Saul and his sons a decent burial. Honoring the dead and showing loyalty can be acts of courage and kindness.",
-    "Even through a tragic defeat, the chapter says the LORD turned the kingdom to David. Human failure does not stop God from carrying out his purposes."
-   ],
-   "themes": [
-    {
-     "title": "Seeking God",
-     "summary": "Saul consulted a medium and did not ask the LORD for guidance, which the text gives as a reason for his death."
-    },
-    {
-     "title": "Disobedience",
-     "summary": "Saul died for his unfaithfulness against the LORD, specifically for failing to keep the word the LORD had given."
-    }
-   ]
-  }
- },
  "12": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "23-40"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -119,7 +46,8 @@
   "keep": {
    "mainIdeas": [
     "While David hid from Saul at Ziklag and in the wilderness stronghold, skilled warriors from Benjamin, Gad, Judah and Manasseh came over to support him.",
-    "When David questioned some newcomers, Amasai, moved by the Spirit, pledged their loyalty and declared peace because David's God was helping him."
+    "When David questioned some newcomers, Amasai, moved by the Spirit, pledged their loyalty and declared peace because David's God was helping him.",
+    "The chapter then counts the armed men from each tribe who came to Hebron to transfer Saul's kingdom to David, noting Issachar's insight and Zebulun's loyalty, and a three-day feast prepared by their neighbors."
    ],
    "keyTakeaways": [
     "Support for David grew day by day while he was still an outlaw. Faithful commitment often begins before success is visible.",
@@ -140,48 +68,8 @@
    ]
   }
  },
- "13": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The ark was carried on a new cart with joyful music, but when the oxen stumbled Uzza reached out to steady it, and the LORD struck him dead.",
-    "Now afraid, David decides not to take the ark into his own city and leaves it at the house of Obed-edom the Gittite, where it stays three months and his family is blessed."
-   ],
-   "keyTakeaways": [
-    "Enthusiasm and good intentions were present, yet something went badly wrong. Sincere worship still needs to respect how God has said he is to be approached.",
-    "Uzza's death is a sobering reminder that God's holiness is real and not to be handled casually. Scripture does not soften this hard moment.",
-    "David moved from celebration to anger to fear in a single day. Honest emotional responses to God's actions appear in Scripture without being hidden.",
-    "The same ark that brought death to Uzza brought blessing to Obed-edom's household. God's presence is both awe-inspiring and good to those who receive it rightly."
-   ],
-   "themes": [
-    {
-     "title": "God's Holiness",
-     "summary": "At Chidon's threshing floor Uzza grabs the ark when the oxen stumble and dies there, a stark sign that the ark was not to be handled lightly."
-    },
-    {
-     "title": "Fear of God",
-     "summary": "Shaken that day, David wondered aloud how he could ever bring God's ark home to himself."
-    },
-    {
-     "title": "Blessing",
-     "summary": "For the three months the ark stays in Obed-edom's house, the LORD brings good to his household and everything belonging to him."
-    }
-   ]
-  }
- },
  "15": {
   "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "22"
-   },
    {
     "field": "themes",
     "index": 0,
@@ -204,6 +92,7 @@
    "keyTakeaways": [
     "David learned from his mistake and searched out what God had commanded. Owning past failures and correcting course is a sign of humility, not weakness.",
     "The priests and Levites set themselves apart before carrying the ark. Preparing our hearts matters when we come before God.",
+    "Chenaniah led the music because he was skilled at it, which shows that worship was prepared with competence as well as heart, and that training is a way to serve.",
     "The text says God helped the Levites who carried the ark. Even obedient service depends on God's help to succeed.",
     "Michal's contempt for David's joyful worship shows that wholehearted devotion can be misunderstood, even by those closest to us."
    ],
@@ -211,108 +100,6 @@
     {
      "title": "Contempt",
      "summary": "From her window Michal, Saul's daughter, watches King David leaping and celebrating as the ark enters his city, and privately looks down on him."
-    }
-   ]
-  }
- },
- "17": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "11, 12-14",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "David wanted to build a permanent house for the ark, and Nathan first approved, but that night God told Nathan that David was not the one to build it.",
-    "God reminded David he had taken him from the sheep pens, then promised to give Israel a secure place and to build David a lasting house through a son who would build God's temple.",
-    "David sat before the LORD in humble amazement, praised God as unique, celebrated his redemption of Israel and asked him to confirm his promise forever."
-   ],
-   "keyTakeaways": [
-    "Even a godly prophet spoke too quickly before hearing from God. Good intentions and spiritual leaders still need to wait for God's direction.",
-    "David offered to build God a house, but God answered by promising to build David a house. God's generosity outruns our best plans for him.",
-    "God reminded David of his humble start following sheep. Remembering where we came from keeps us grateful for what God has done.",
-    "David's response was not pride but wonder, asking who he was to receive such kindness. Real encounters with God's goodness tend to produce humility.",
-    "God promised a son of David whose throne would last forever. The New Testament later presents Jesus as the one in whom this promise to David finds its fullest meaning."
-   ],
-   "themes": [
-    {
-     "title": "Humble Wonder",
-     "summary": "Sitting before the LORD, David marvels that a man of his ordinary family has been brought this far, and that God has spoken about his household's distant future."
-    },
-    {
-     "title": "God's Uniqueness",
-     "summary": "David confessed that no one compares to the LORD and that no God exists besides him, as Israel had always heard."
-    }
-   ]
-  }
- },
- "18": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "14",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "David defeated the Philistines, Moab, Hadarezer of Zobah and the Syrians of Damascus, placing garrisons and receiving tribute as the LORD kept him safe wherever he went.",
-    "King Tou of Hamath sent gifts to congratulate David, and David dedicated these, along with plunder from many nations, to the LORD.",
-    "David ruled all Israel with justice and fairness, supported by named officials such as Joab, Zadok, Abimelech and Benaiah."
-   ],
-   "keyTakeaways": [
-    "Twice the chapter says the LORD preserved David wherever he went. His expanding kingdom is credited to God's protection rather than military genius alone.",
-    "David did not keep the wealth of his victories for himself but set the gold, silver and bronze apart for the LORD. Success becomes healthier when its fruits are handed back to God.",
-    "The bronze David gathered was later used by Solomon for the temple. Faithful work done in one generation can serve God's plans in the next.",
-    "Military success is only part of David's portrait; the chapter also notes that he governed his people fairly. Power is measured not just by what it wins but by how justly it rules."
-   ],
-   "themes": [
-    {
-     "title": "God's Protection",
-     "summary": "After David placed garrisons in Syria and received tribute, the text notes the LORD kept him safe wherever he went."
-    },
-    {
-     "title": "Dedication",
-     "summary": "David sets apart King Tou's gifts of gold, silver and bronze for the LORD, along with the precious metal taken from Edom, Moab, Ammon, the Philistines and Amalek."
-    }
-   ]
-  }
- },
- "19": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "5"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "David sent messengers to comfort Hanun, the new Ammonite king, after his father's death, but Hanun's advisers called them spies and he humiliated them.",
-    "Realizing they had offended David, the Ammonites hired Syrian chariots and troops, and Joab and Abishai faced them on two fronts, encouraging each other to be brave.",
-    "The Syrians regrouped with reinforcements, but David led all Israel to defeat them, and Hadarezer's servants made peace and stopped helping Ammon."
-   ],
-   "keyTakeaways": [
-    "David's kindness was met with suspicion and insult. Good intentions can be misread, and listening to cynical advisers can turn a friendly gesture into conflict.",
-    "Joab and Abishai agreed to help whichever brother was struggling. Facing pressure together, with a plan to support one another, is wiser than standing alone.",
-    "Joab urged courage but left the outcome to the LORD. Doing our part bravely while trusting God with results is a healthy balance."
-   ],
-   "themes": [
-    {
-     "title": "Kindness",
-     "summary": "David decided to show kindness to Hanun because Nahash had been kind to him, and sent men to comfort him."
-    },
-    {
-     "title": "Courage",
-     "summary": "Joab rallies Abishai to fight bravely for Israel's people and for the towns that belong to God, while leaving the final result in the LORD's hands."
-    },
-    {
-     "title": "Suspicion",
-     "summary": "Ammon's princes persuaded Hanun that David's comforters were really spies sent to search out and overthrow the land."
     }
    ]
   }
@@ -347,108 +134,6 @@
     {
      "title": "Judgment",
      "summary": "Joab ravaged Ammon's land and besieged and destroyed Rabbah, and its king's gold crown was placed on David's head."
-    }
-   ]
-  }
- },
- "22": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "6-10"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "David declared Ornan's site the place for the LORD's house and began gathering workers, stone, iron, bronze and cedar in huge quantities because Solomon was young.",
-    "David charged Solomon to obey God's law, be strong and get to work, and told Israel's leaders to help him and devote themselves to seeking the LORD."
-   ],
-   "keyTakeaways": [
-    "David could not build the temple, but he prepared generously so his son could. We can serve God's purposes even in work we will not see completed.",
-    "God's reason for choosing Solomon was tied to peace rather than war. The kind of house God wanted called for a builder whose reign reflected rest.",
-    "David prayed that God would give Solomon wisdom and understanding to keep the law. Ability to build mattered less than a heart that followed God.",
-    "Before telling the leaders to build, David told them to set their hearts on seeking God. Projects for God flow best from devotion to God."
-   ],
-   "themes": [
-    {
-     "title": "Preparation",
-     "summary": "Knowing Solomon was young and the LORD's house had to be magnificent, David stockpiled materials before he died."
-    },
-    {
-     "title": "Peace",
-     "summary": "God promised David a son who would be a man of rest, named Solomon, under whom Israel would have peace and quiet."
-    },
-    {
-     "title": "Courage",
-     "summary": "David urged Solomon to keep the LORD's laws given through Moses and to be strong and brave without fear or discouragement."
-    }
-   ]
-  }
- },
- "23": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "30, 31",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "When old, David made Solomon king and counted the Levites, assigning thirty-eight thousand men to temple work, administration and judging, gatekeeping and music.",
-    "David organized the Levites into divisions by their clans of Gershon, Kohath and Merari, noting that Aaron's line was set apart for the most holy duties.",
-    "Since God had given Israel rest and the tabernacle no longer needed carrying, the Levites were assigned to help the priests with offerings, purification, bread and daily praise."
-   ],
-   "keyTakeaways": [
-    "David prepared the next generation's worship before his death. Passing on faith well includes practical planning, not just good wishes.",
-    "Moses, Israel's great leader, is listed simply as a man of God whose sons served among the Levites. Even the greatest leaders' families take ordinary places of service.",
-    "When circumstances changed, David adapted the Levites' roles instead of clinging to old tasks. Faithful service can take new forms as God's people move into new seasons.",
-    "Thanking God was scheduled into the start and end of every day for the Levites. Gratitude grows deeper when it becomes a regular rhythm rather than something saved for special occasions."
-   ],
-   "themes": [
-    {
-     "title": "Holiness",
-     "summary": "Aaron and his sons were set apart permanently to consecrate the most holy things, burn incense, serve the LORD and bless in his name."
-    },
-    {
-     "title": "Rest",
-     "summary": "David said the LORD had given his people rest and a lasting home in Jerusalem, so the Levites no longer needed to carry the tabernacle."
-    }
-   ]
-  }
- },
- "28": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "5, 4, 6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "David gathered Israel's leaders and explained that God had forbidden him to build the temple because he was a warrior, but had chosen Solomon to build it and sit on the throne.",
-    "David urged Israel to keep God's commands and charged Solomon to know God and serve him wholeheartedly, since the LORD searches every heart.",
-    "David handed Solomon detailed plans for the temple, its furnishings and its service, which he said God had made clear to him, and encouraged him to be strong and finish the work."
-   ],
-   "keyTakeaways": [
-    "David openly shared that God had said no to his dream, yet he still supported the plan with his whole heart. Accepting God's no gracefully can free us to help others succeed.",
-    "Solomon's kingdom was promised stability on the condition that he kept doing God's commands. Faithfulness to God is an ongoing response, not a one-time event.",
-    "David told Solomon to know God personally, not just to know about him. Serving God starts with a relationship marked by a whole and willing heart.",
-    "Since the LORD understands every thought and motive, outward performance alone cannot satisfy him. What happens inside matters deeply to God.",
-    "David surrounded Solomon with priests, Levites, skilled workers and leaders. God's work is rarely done alone; it needs a willing community."
-   ],
-   "themes": [
-    {
-     "title": "Wholehearted Devotion",
-     "summary": "David told Solomon to know his father's God and serve him with a complete heart and willing mind, because the LORD searches all hearts."
-    },
-    {
-     "title": "Encouragement",
-     "summary": "David urges Solomon to press on boldly with the temple, assuring him that the LORD will stay beside him until every part of the work is finished."
     }
    ]
   }

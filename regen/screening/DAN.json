@@ -4,28 +4,23 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Daniel resolves not to defile himself with the king's food and wine, and proposes a ten-day test of vegetables and water that leaves him and his friends healthier than the rest.",
+    "text": "Daniel resolves not to defile himself with the king's rich food and wine, wins the official's goodwill, and proposes a ten-day trial of vegetables and water that leaves him and his friends looking healthier.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "not to defile himself with the",
-      "food and wine and"
+      "not to defile himself with the"
      ],
      "EverydayScripture": [
       "of vegetables and water"
-     ],
-     "OriginalGuide": [
-      "with the kings food and wine and",
-      "a ten day test"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "God gives the four young men exceptional knowledge and wisdom, and the king finds them ten times better than all his magicians and astrologers.",
+    "text": "God gives the four young men learning and skill, with Daniel also understanding visions and dreams, so the king finds them ten times better than all his advisers, and Daniel serves for decades.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -35,46 +30,32 @@
       "the four young men"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Daniel settles within himself that he will not make himself unclean with the royal food and wine, and asks permission to avoid it.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "with the royal food and wine and"
-     ],
-     "OriginalGuide": [
-      "make himself unclean with the",
-      "permission to avoid it",
-      "food and wine and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.67,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The four young men receive knowledge and skill in every kind of learning from God, and Daniel also gains insight into visions and dreams.",
+    "text": "Daniel quietly resolves not to defile himself with the king's food and wine, then offers a ten-day comparison of vegetables and water.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "every kind of learning"
+      "not to defile himself with the"
+     ],
+     "EverydayScripture": [
+      "of vegetables and water"
      ],
      "OriginalGuide": [
-      "insight into visions and dreams",
-      "the four young men"
+      "with the kings food and wine"
      ]
     },
-    "maxSeqSimToOriginal": 0.59,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Conviction"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -98,51 +79,21 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "Daniel tells the king that no wise man could explain the secret, but there is a God in heaven who reveals secrets about what will come.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "but there is a god in heaven who reveals"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.18,
-    "kjvQuote": [
-     "but there is a god in heaven"
-    ]
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "In the time of those kings, the God of heaven will establish a kingdom that will never be destroyed or handed to another people.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "in the time of those kings the god of heaven will",
-      "a kingdom that will never be destroyed"
-     ],
-     "OriginalGuide": [
-      "a kingdom that will never be destroyed"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
-    "text": "Daniel tells Hananiah, Mishael and Azariah about the crisis so they can ask the God of heaven for mercy about the secret.",
-    "risk": "elevated",
+    "text": "Daniel tells his three friends about the crisis and asks them to seek mercy from the God of heaven about the secret so they will not die.",
+    "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "the god of heaven for mercy about the"
+     "NIV": [
+      "mercy from the god of heaven"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Prayer"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -167,15 +118,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The three men tell the king that even if their God does not rescue them, they still will not serve his gods or bow to the gold statue.",
-    "risk": "elevated",
+    "text": "The three men tell the king their God is able to rescue them from the furnace, but even if he does not, they will still refuse the golden image.",
+    "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "furnace but even if he does not"
+     ],
      "OriginalGuide": [
-      "the three men tell the king that even if",
-      "god does not rescue them they still will not"
+      "the three men tell the king"
      ]
     },
-    "maxSeqSimToOriginal": 0.85,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
@@ -203,25 +156,15 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "Walking on his palace roof, Nebuchadnezzar boasts that he built great Babylon by his own might and for his own glory.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 1,
-    "text": "The messenger's decree is issued so that the living will know the Most High rules over human kingdoms and gives them to whomever he chooses.",
+    "text": "The decree is issued so that the living will recognize that the Most High governs human kingdoms and gives them to whomever he chooses.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "kingdoms and gives them to whomever he chooses",
-      "will know the most high rules"
+      "kingdoms and gives them to whomever he chooses"
      ]
     },
-    "maxSeqSimToOriginal": 0.72,
+    "maxSeqSimToOriginal": 0.65,
     "kjvQuote": []
    }
   ],
@@ -235,27 +178,7 @@
   ]
  },
  "5": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Daniel interprets the words as God ending Belshazzar's reign and handing his kingdom to the Medes and Persians, and that very night Belshazzar is killed.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to the medes and persians"
-     ],
-     "EverydayScripture": [
-      "that very night belshazzar is killed"
-     ],
-     "OriginalGuide": [
-      "to the medes and persians"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -266,30 +189,20 @@
  "6": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Daniel came out unhurt because he trusted his God, and the rescue led a foreign king to proclaim that this God lives and his kingdom will not be destroyed.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "his kingdom will not be destroyed"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.18,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
-    "text": "Daniel tells the king that God sent his angel to close the lions' mouths, because he was found innocent before God.",
+    "text": "Daniel reports that God sent his angel to shut the lions' mouths, and he is lifted from the den unhurt because he had trusted his God.",
     "risk": "elevated",
     "matches": {
+     "NIV": [
+      "lifted from the den",
+      "because he had trusted"
+     ],
      "OriginalGuide": [
-      "daniel tells the king that god sent his angel to",
-      "because he was found innocent"
+      "that god sent his angel to shut the lions mouths and"
      ]
     },
-    "maxSeqSimToOriginal": 0.78,
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],
@@ -306,51 +219,35 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Daniel dreams of four strange beasts rising from a churning sea, the last one terrifying, with ten horns and a boastful little horn that uproots three others.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "beasts rising from a churning sea"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
-    "text": "Daniel sees the Ancient of Days seated in fiery judgment, the beast destroyed, and one like a son of man given an everlasting kingdom over all peoples.",
+    "text": "The vision shifts to a heavenly courtroom where the Ancient of Days sits on a fiery throne, the books are opened, the boastful beast is destroyed, and one like a son of man receives lasting rule.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "one like a son of man"
      ],
-     "EverydayScripture": [
-      "the ancient of days seated"
-     ],
      "OriginalGuide": [
-      "one like a son of man"
+      "one like a son of man receives"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "One like a son of man comes with the clouds and receives authority and a kingdom that will never pass away or be destroyed.",
-    "risk": "elevated",
+    "text": "One like a son of man is brought before the Ancient of Days and given a rule over all peoples that no later power will end.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "one like a son of man",
-      "a kingdom that will never"
+      "the ancient of days and"
      ],
      "OriginalGuide": [
       "one like a son of man"
      ]
     },
-    "maxSeqSimToOriginal": 0.62,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
@@ -368,14 +265,17 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The little horn exalts itself against heaven's host and its Prince, stops the daily sacrifice and tramples the sanctuary, until a set number of evenings and mornings pass.",
+    "text": "The little horn grows until it attacks the heavenly host, ends the daily sacrifice and throws down the sanctuary; when a holy one asks how long, the answer is a set period of 2,300 evenings and mornings.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "2 300 evenings and mornings"
+     ],
      "OriginalGuide": [
-      "set number of evenings and mornings"
+      "2 300 evenings and mornings"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    },
    {
@@ -394,30 +294,26 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The little horn magnifies itself up to the commander of heaven's host, takes away the daily sacrifice and throws down the sanctuary.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The fierce king who rises against the Prince of princes will be shattered, but not by any human hand.",
+    "text": "The little horn exalts itself even against the prince of the host, and the explanation adds that it will stand up against the Prince of princes.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "against the prince of princes"
+      "against the prince of princes",
+      "the prince of the host"
      ],
      "OriginalGuide": [
       "against the prince of princes"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": [
+     "stand up against the prince of princes"
+    ]
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Arrogance"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -425,21 +321,7 @@
   ]
  },
  "9": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Daniel admits that Israel has sinned, done wrong and rebelled by turning away from God's commands and laws.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "away from gods commands"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.65,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Confession"
   ],
@@ -454,45 +336,31 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "In the third year of Cyrus, after three weeks of mourning and fasting, Daniel sees a dazzling man in linen by the Tigris and collapses, while his companions flee in terror.",
+    "text": "After three weeks of mourning and fasting, Daniel sees a dazzling man dressed in linen by the Tigris; his companions flee in terror and he is left alone, drained of strength.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the third year of cyrus"
+      "man dressed in linen"
      ],
      "OriginalGuide": [
       "three weeks of mourning and fasting"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "A hand lifts Daniel and the messenger explains that his prayer was heard from the first day, but he was delayed by the prince of Persia until Michael came to help.",
+    "text": "A hand lifts Daniel up, and the messenger says Daniel's prayer was heard from the first day but he was held back twenty-one days until Michael helped, and now he has come to explain Daniel's people's future.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "heard from the first day",
-      "until michael came to help",
-      "the messenger explains that"
+      "twenty one days until michael"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Speechless and weak, Daniel is touched and strengthened again, and the messenger prepares to reveal what is written in the book of truth before returning to fight.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "what is written in the book of truth"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.18,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    },
    {
@@ -511,36 +379,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The prince of the kingdom of Persia resisted the messenger for twenty-one days until Michael, one of the chief princes, came to help.",
+    "text": "The messenger says the prince of Persia resisted him for twenty-one days until Michael came to help, and that the struggle will carry on with Michael as his only ally.",
     "risk": "elevated",
     "matches": {
-     "NIV": [
-      "michael one of the chief princes came to help"
-     ],
-     "EverydayScripture": [
-      "michael one of the chief"
-     ],
      "OriginalGuide": [
-      "for twenty one days until michael"
+      "him for twenty one days until michael came to help"
      ]
     },
-    "maxSeqSimToOriginal": 0.6,
-    "kjvQuote": [
-     "michael one of the chief princes came to help",
-     "the prince of the kingdom of persia"
-    ]
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "One who looks like a man touches Daniel again, tells him to have peace and be strong, and Daniel is strengthened.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "be strong and daniel is strengthened"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.64,
     "kjvQuote": []
    }
   ],
@@ -556,20 +402,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "A king who exalts himself above every god speaks against the God of gods and conquers widely, but he will come to his end with no one to help him.",
+    "text": "The vision closes with a king who exalts himself above every god and honors a foreign god of fortresses, then a last clash between south and north, ending with him pitching his tents and meeting his end with no helper.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "he will come to his end",
-      "the god of gods and",
-      "against the god of gods"
+      "himself above every god and"
      ],
      "OriginalGuide": [
-      "come to his end with no one to help him",
       "a king who exalts himself above every god"
      ]
     },
-    "maxSeqSimToOriginal": 0.76,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    },
    {
@@ -588,29 +431,28 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Some of the wise will stumble so that they may be tested, cleansed and made pure until the appointed time of the end.",
-    "risk": "elevated",
+    "text": "Some of the wise are cut down during the persecution, which serves to test and purify them until the appointed time of the end.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "some of the wise will stumble so that they may be",
-      "the appointed time of the end"
+      "the appointed time of the end",
+      "some of the wise"
      ]
     },
-    "maxSeqSimToOriginal": 0.27,
+    "maxSeqSimToOriginal": 0.21,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The king does whatever he wants, lifts himself above every god and speaks shocking things against the God of gods.",
+    "text": "The king magnifies himself above every god and ignores the God of his fathers, yet he reaches his end with nobody to help him.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "things against the god of gods",
       "himself above every god and"
      ]
     },
-    "maxSeqSimToOriginal": 0.25,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -626,67 +468,53 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The messenger says Michael will arise during an unmatched time of distress, when those written in the book will be rescued and many who sleep in the dust will awake.",
+    "text": "Michael arises during an unparalleled time of trouble, those written in the book are delivered, many who sleep in the dust awake to differing fates, and Daniel is told to seal the book.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "written in the book will be",
       "who sleep in the dust"
      ],
+     "EverydayScripture": [
+      "daniel is told to"
+     ],
      "OriginalGuide": [
-      "written in the book will be",
-      "who sleep in the dust"
+      "and daniel is told to seal the",
+      "who sleep in the dust",
+      "an unparalleled time of"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "When asked how long until the end, the man in linen swears it will be a time, times and half a time, but Daniel does not understand and is told the words are sealed.",
+    "text": "Two figures ask the man in linen how long, he swears by the One who lives forever that it will be a time, times and half a time, and Daniel, not understanding, is told the words stay sealed while many are purified.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "a time times and half a time"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.25,
     "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Daniel offers a clear Old Testament hope that the dead will rise, some to everlasting life and some to shame, showing that death does not end a person's accountability or God's care.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "some to everlasting life and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": [
-     "some to everlasting life and some to shame"
-    ]
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Many who sleep in the dust of the earth will wake up, some to life that lasts forever and some to lasting shame.",
+    "text": "Many who sleep in the dust will wake, some to lasting life and others to disgrace and contempt that does not end.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "who sleep in the dust of the earth will"
+      "who sleep in the dust"
      ],
      "OriginalGuide": [
-      "sleep in the dust of the earth will wake up some to",
-      "who sleep in the dust of the earth will wake up some"
+      "who sleep in the dust",
+      "life and others to"
      ]
     },
-    "maxSeqSimToOriginal": 0.74,
-    "kjvQuote": [
-     "sleep in the dust of the earth"
-    ]
+    "maxSeqSimToOriginal": 0.67,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [

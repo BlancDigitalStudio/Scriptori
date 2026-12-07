@@ -5,22 +5,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "11-17"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "9-10"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "4-5, 12"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "16, 14",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -30,7 +14,9 @@
    ],
    "keyTakeaways": [
     "Running from God's call often means moving 'down' step by step: down to Joppa, down into the ship, down into sleep. Disobedience can quietly lead us further away.",
+    "Jonah's confession that he worships the Creator of sea and land rings hollow beside his actions. Claiming faith while running from God's direction leaves even outsiders alarmed at the contradiction.",
     "The pagan sailors show more compassion and reverence than the prophet, rowing hard to save him and praying not to shed innocent blood. God can be at work in unexpected people.",
+    "Jonah's disobedience dragged innocent people into danger, so running from God is never a private matter. His offer to take the blame is the first sign that he owns his responsibility.",
     "Even Jonah's flight cannot outrun God's purposes. The storm and the fish are signs that God is pursuing his runaway prophet rather than abandoning him."
    ],
    "themes": [
@@ -41,6 +27,10 @@
     {
      "title": "God's Sovereignty",
      "summary": "The LORD hurled a powerful wind onto the sea, stirring up a storm so fierce the ship nearly broke apart."
+    },
+    {
+     "title": "Reverence",
+     "summary": "Once the sea went still, the sailors were overwhelmed with awe of the LORD, offering a sacrifice and making vows after first praying not to be guilty of innocent blood."
     }
    ]
   }
@@ -82,45 +72,6 @@
    ]
   }
  },
- "3": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "10"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2-3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "10, 5-8",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "God speaks to Jonah a second time, and this time he goes to vast Nineveh and announces that in forty days the city will be overthrown.",
-    "The people of Nineveh believe God and fast; the king leaves his throne, sits in ashes and orders everyone, even animals, to fast, pray and abandon violence."
-   ],
-   "keyTakeaways": [
-    "God gives second chances to his servants. After Jonah's failure, the same call comes again, showing God had not given up on him.",
-    "Repentance in Nineveh went beyond rituals like sackcloth and fasting; the king specifically called people to turn from violence, showing real change involves how we treat others.",
-    "The king's 'who knows?' shows humility. The Ninevites did not presume on mercy but threw themselves on God's compassion anyway.",
-    "God's warnings can be invitations. Nineveh's announced judgment was set aside when the people changed, revealing his deep desire to show mercy even to Israel's enemies."
-   ],
-   "themes": [
-    {
-     "title": "Humility",
-     "summary": null
-    }
-   ]
-  }
- },
  "4": {
   "replace": [
    {
@@ -132,12 +83,6 @@
     "field": "themes",
     "index": 0,
     "refs": "11, 10",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "2, 1, 3",
     "summary": "sentence"
    }
   ],
@@ -154,6 +99,10 @@
     "The book ends with God's question unanswered, which presses readers to consider their own response to mercy shown to others."
    ],
    "themes": [
+    {
+     "title": "Resentment",
+     "summary": "Jonah admits he fled because he knew God to be gracious and ready to forgive, and he was so furious at Nineveh's reprieve that he asked to die."
+    },
     {
      "title": "Misplaced Priorities",
      "summary": "The LORD notes that Jonah felt pity for a plant that sprang up in one night and died the next, though he never tended it."

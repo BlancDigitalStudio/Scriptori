@@ -2,11 +2,6 @@
  "2": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-8"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "2, 4, 6",
@@ -15,6 +10,7 @@
   ],
   "keep": {
    "mainIdeas": [
+    "As God prepares to take Elijah up in a whirlwind, the two prophets travel from Gilgal through Bethel and Jericho to the Jordan, and Elijah parts the river with his rolled-up cloak.",
     "Elisha asks for a double share of Elijah's spirit, sees Elijah taken up in a whirlwind with fiery chariot and horses, and parts the Jordan with Elijah's cloak.",
     "Elisha's ministry begins: a fruitless search confirms Elijah is gone, Jericho's bad water is healed, and a crowd of youths who mock him at Bethel meets judgment."
    ],
@@ -37,215 +33,8 @@
    ]
   }
  },
- "8": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "12, 11",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The Shunammite woman follows Elisha's advice to escape a seven-year famine, then returns and, while Gehazi is telling the king her story, has her house and land restored.",
-    "In Damascus, Elisha weeps as he tells Hazael he will become Syria's king and bring terrible suffering on Israel, and Hazael promptly smothers the sick Ben-hadad and takes the throne.",
-    "In Judah, Jehoram and then his son Ahaziah follow the evil ways of Ahab's family through marriage ties, yet the LORD preserves Judah for David's sake."
-   ],
-   "keyTakeaways": [
-    "Taking God's warnings seriously can protect a household. The woman acted on Elisha's word about the coming famine and moved her family to safety.",
-    "God's timing can line up details no one could arrange. The woman arrived to plead her case at the exact moment the king was hearing about her son.",
-    "Knowing the future suffering of God's people moved the prophet to tears. Faithful service includes grief over evil, not cold detachment.",
-    "People can be shocked at the evil they are capable of, yet still choose it. Hazael protested the prophecy and then murdered his king the next day.",
-    "Close relationships shape the direction of a life. Judah's kings were drawn into Ahab's ways through marriage, showing how influence works both ways."
-   ],
-   "themes": [
-    {
-     "title": "Providence",
-     "summary": "Just as Gehazi tells the king how Elisha raised a dead boy, the boy's mother arrives to appeal for her house and land."
-    },
-    {
-     "title": "Covenant Faithfulness",
-     "summary": "Though Jehoram did evil, the LORD would not destroy Judah because of his promise to give David a lasting lamp."
-    }
-   ]
-  }
- },
- "10": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "31, 29",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jehu pressures Samaria's leaders into killing Ahab's seventy sons, then wipes out the rest of Ahab's family, officials and priests, along with relatives of Judah's King Ahaziah.",
-    "Pretending to be a devoted Baal worshiper, Jehu gathers all of Baal's prophets and priests into Baal's temple, has them killed, and turns the shrine into a latrine.",
-    "Although the LORD promises Jehu's line four generations on the throne, Jehu keeps Jeroboam's golden calves, and Hazael of Syria begins taking Israel's territory."
-   ],
-   "keyTakeaways": [
-    "Zeal for God can coexist with a divided heart. Jehu bragged about his zeal yet never walked in God's law with his whole heart.",
-    "Removing one obvious idol is not the same as full devotion. Jehu destroyed Baal worship but kept the calf shrines that served his political interests.",
-    "God's word about judgment does not fall to the ground. What the LORD announced through Elijah concerning Ahab's house came to pass.",
-    "Partial obedience has consequences for a nation. In the same days that Jehu clung to Jeroboam's sins, the LORD began to reduce Israel's land."
-   ],
-   "themes": [
-    {
-     "title": "Judgment on Idolatry",
-     "summary": "Jehu's men tear down Baal's image and temple and turn the building into a latrine, wiping out Baal worship from Israel."
-    },
-    {
-     "title": "Fulfilled Prophecy",
-     "summary": "Jehu tells the people that nothing the LORD said through Elijah about Ahab's family will fail to happen."
-    }
-   ]
-  }
- },
- "13": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "19, 18",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jehoahaz of Israel continues Jeroboam's sins and suffers under Syria, yet when he pleads with the LORD, God sees the oppression and sends relief.",
-    "Jehoash becomes king, and the dying Elisha has him shoot an arrow and strike the ground, then rebukes him for stopping at three strikes, limiting his victories over Syria.",
-    "After Elisha is buried, a corpse thrown into his tomb comes back to life, and the LORD, remembering his covenant with Abraham, Isaac and Jacob, lets Jehoash win back Israel's towns in three battles."
-   ],
-   "keyTakeaways": [
-    "God listens even to flawed people who cry out to him. Jehoahaz did evil, yet the LORD heard his plea because he saw Israel's suffering.",
-    "Relief from trouble does not always lead to change. Israel was rescued from Syria and still held on to the same idolatry.",
-    "Half-hearted response can limit what we experience. The king's three tired strikes on the ground revealed a lack of eager faith in God's promised victory.",
-    "God's mercy is rooted in his own faithfulness, not in his people's performance. He spared Israel because of his promises to their ancestors.",
-    "God's power is not limited by a prophet's death. The life-giving miracle at Elisha's tomb pointed to the LORD who had worked through him."
-   ],
-   "themes": [
-    {
-     "title": "Answered Prayer",
-     "summary": "Jehoahaz pleads with the LORD, and the LORD listens because he sees how harshly Syria is oppressing Israel."
-    },
-    {
-     "title": "Covenant Mercy",
-     "summary": "The LORD holds back from destroying Israel because of his covenant with Abraham, Isaac and Jacob, and Joash regains the lost cities."
-    }
-   ]
-  }
- },
- "16": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "7, 8-9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Ahaz becomes king of Judah and abandons David's example, following Israel's kings, offering his son in fire, and sacrificing at pagan shrines.",
-    "When Syria and Israel attack Jerusalem, Ahaz declares himself Assyria's servant and pays its king with temple and palace silver and gold, and Assyria conquers Damascus.",
-    "After visiting Damascus, Ahaz has a copy of a foreign altar built, moves the LORD's bronze altar aside, and strips and rearranges temple furnishings to please Assyria."
-   ],
-   "keyTakeaways": [
-    "Imitating the culture around us can lead to unthinkable places. Ahaz adopted the practices of nations God had driven out, even sacrificing his own son.",
-    "Seeking rescue from human powers instead of God can cost our identity. Ahaz called himself Assyria's servant and son, and paid with what was set apart for God.",
-    "Worship can be quietly reshaped by admiration for worldly power. A foreign design took center place while the LORD's altar was pushed to the side.",
-    "Spiritual leaders must sometimes resist those in power. Urijah the priest simply did whatever the king commanded, helping corrupt the temple's worship."
-   ],
-   "themes": [
-    {
-     "title": "Compromise",
-     "summary": null
-    },
-    {
-     "title": "Corrupted Worship",
-     "summary": "Ahaz pushes the LORD's bronze altar off to the north side and orders Urijah to offer the daily sacrifices on his new Damascus-style altar."
-    }
-   ]
-  }
- },
- "19": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "35, 34, 36",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Hezekiah puts on sackcloth, goes to the temple, and asks Isaiah to pray; Isaiah replies that the LORD says not to fear, for the Assyrian king will return home and die.",
-    "When Sennacherib sends a threatening letter, Hezekiah spreads it before the LORD and prays that God would save Judah so all nations will know he alone is God.",
-    "Through Isaiah the LORD condemns Assyria's arrogance and promises to defend Jerusalem; that night his angel strikes the Assyrian camp, and Sennacherib later dies at his sons' hands."
-   ],
-   "keyTakeaways": [
-    "When threats overwhelm us, we can bring them directly to God. Hezekiah literally laid the enemy's letter open before the LORD and prayed.",
-    "Prayer can aim beyond personal relief. Hezekiah asked for rescue so that every kingdom would recognize the LORD as the only true God.",
-    "Mocking God is never a small thing. Sennacherib thought he was only insulting a rival nation, but the LORD treated his boasting as an attack on himself and answered it.",
-    "Proud powers that seem unstoppable are still under God's control. He says he planned long ago what Assyria thought it achieved on its own.",
-    "God can bring new growth after devastation. He promised that a surviving remnant of Judah would again put down roots and bear fruit."
-   ],
-   "themes": [
-    {
-     "title": "Prayer",
-     "summary": "Hezekiah takes Sennacherib's letter up to the LORD's house and spreads it out before the LORD."
-    },
-    {
-     "title": "God's Sovereignty",
-     "summary": "The LORD tells Sennacherib that he will put a hook in his nose and a bridle in his mouth and send him back the way he came."
-    }
-   ]
-  }
- },
- "21": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "16",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Manasseh reigns fifty-five years in Judah, rebuilding pagan shrines, putting idol altars in the LORD's temple, sacrificing his son, and practicing sorcery.",
-    "Through the prophets the LORD announces that because Manasseh led Judah into worse evil than the Amorites, Jerusalem will face the same judgment as Samaria.",
-    "Manasseh's son Amon follows his father's idolatry for two years until his officials assassinate him, and the people make Josiah king."
-   ],
-   "keyTakeaways": [
-    "One generation's reforms can be undone by the next. Manasseh quickly rebuilt everything his father Hezekiah had torn down.",
-    "Leaders influence people for good or ill. Manasseh did not just sin himself; he led Judah into evil worse than the nations before them.",
-    "God's patience has limits. After generations of provocation since the exodus, the LORD announced a judgment so severe it would shock anyone who heard.",
-    "Idolatry and injustice often go together. Manasseh's false worship was accompanied by shedding a flood of innocent blood in Jerusalem.",
-    "Children often walk in the paths they see. Amon copied his father's idolatry and abandoned the LORD of his ancestors."
-   ],
-   "themes": [
-    {
-     "title": "Desecration",
-     "summary": "Manasseh sets up a carved Asherah image and pagan altars inside the very temple the LORD had chosen as the place for his name."
-    },
-    {
-     "title": "Divine Judgment",
-     "summary": "The LORD says he will wipe Jerusalem like a dish, turning it upside down, measuring it with the line used on Samaria."
-    }
-   ]
-  }
- },
  "22": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "8-13"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -256,6 +45,7 @@
   "keep": {
    "mainIdeas": [
     "Josiah becomes king at eight and follows the LORD fully; in his eighteenth year he sends his secretary Shaphan to arrange payment for temple repairs.",
+    "The high priest Hilkiah finds a law book in the temple and a secretary reads it to the king, who tears his clothes in distress and sends officials to ask the LORD about its warnings.",
     "The prophetess Huldah confirms that disaster will come on Jerusalem for its idolatry, but because Josiah humbled himself, he will die before seeing it."
    ],
    "keyTakeaways": [

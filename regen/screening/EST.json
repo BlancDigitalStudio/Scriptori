@@ -163,22 +163,10 @@
   ]
  },
  "8": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Esther falls at the king's feet in tears, begging him to cancel the scheme of Haman the Agagite, because she cannot stand by while her kindred are destroyed.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "at the kings feet in tears begging him to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   }
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Advocacy"
   ],
-  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -186,24 +174,7 @@
   ]
  },
  "9": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The thirteenth of Adar, when the Jews' enemies expected to overpower them, ends instead with the Jews gaining the upper hand over those who hated them.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the upper hand over those who hated them"
-     ],
-     "OriginalGuide": [
-      "the upper hand over those who hated them"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Remembrance"
   ],

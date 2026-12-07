@@ -39,17 +39,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Eliashib the high priest and his fellow priests set the pace by rebuilding and consecrating the Sheep Gate, with the men of Jericho working right beside them.",
-    "risk": "elevated",
+    "text": "The work begins with the high priest and his fellow priests, who build the Sheep Gate and dedicate it with its doors, while Jericho's men take the section beside them.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "the high priest and his fellow priests"
      ],
      "OriginalGuide": [
-      "eliashib the high priest and his fellow priests"
+      "the high priest and his fellow priests"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    }
   ],
@@ -83,31 +83,9 @@
     },
     "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Nehemiah presses the nobles to give back the fields, vineyards, olive groves and houses that very day along with the interest they charged, and they agree under oath before the priests.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "fields vineyards olive groves and houses"
-     ],
-     "EverydayScripture": [
-      "to give back the"
-     ],
-     "OriginalGuide": [
-      "fields vineyards olive groves and houses",
-      "along with the interest they"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.59,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Restitution"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -144,19 +122,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Nehemiah realizes Shemaiah's warning did not come from God; Tobiah and Sanballat had paid him to frighten Nehemiah into sinning so they could smear his name.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "tobiah and sanballat had paid him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    }
   ],
@@ -220,19 +185,6 @@
     },
     "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Jeshua and the other Levites read from God's law clearly and explain its meaning, so the crowd standing in place can actually grasp what is being read.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "levites read from gods law"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -284,18 +236,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Since the leaders already live in Jerusalem, the rest of the people draw lots to send one of every ten households there, and the community honors those who volunteer to live in the city.",
+    "text": "Leaders settle in Jerusalem while lots select one family in ten from the rest to move there, and the people thank those who volunteered to live in the holy city.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the rest of the people",
-      "live in jerusalem the"
+      "who volunteered to live in"
      ],
      "OriginalGuide": [
-      "those who volunteer to live"
+      "leaders settle in jerusalem"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    },
    {

@@ -311,3 +311,34 @@
 - PSA 87:4 glosses Rahab as Egypt — confirm.
 - PSA 128, 144:15 blessings in context, not promises.
 - PSA 98, 149 theme titles narrow ("Musical Praise", "Celebration"). PSA 137 theme "Weeping".
+
+## Fix-round notes (history books, Job, wisdom — later rounds)
+- Job replacements attribute speech to speakers; JOB 21 theme "Unpunished Wickedness".
+- 1CH 2-3 genealogy items descriptive only.
+- JDG 14, ECC 2, SNG 1-8: wording looser than verse; Song speaker attributions are interpretive.
+- 2KI 13 arrow-striking read as limited persistence (interpretive). 1PE 3-4 passages described generally.
+
+## Fix-round notes (Ezekiel, Daniel, Hosea)
+- DAN 10 prince of Persia/Michael described only. DAN 7, 8, 11, 12, EZK 38-39 visions, no scheme; DAN 12 "time, times" not timed.
+- EZK 38 "distant future" paraphrases "after many days/latter years".
+
+## John
+- JHN 3:5 water and Spirit; 16-21 choice vs response — unsettled.
+- JHN 5:3b-4, 7:53-8:11 textual; noted gently. JHN 8:44 not to label any ethnic group.
+- JHN 6:37,44,65; 6:51-58; 10:26-29; 12:37-40; 15:6; 17 — predestination/sacrament/security debates left open.
+- JHN 13 foot washing as example of service, not rite position. JHN 14:6 stated plainly; 14:28 debated.
+- JHN 15:7, 16:23-24 not blank-cheque prayer promises.
+- JHN 18-19 "the Jews" = particular leaders/crowds; no collective blame. JHN 20:23 no position. JHN 21:18-19 indirect.
+
+## Fix-round notes (minor prophets, Matthew 1-12)
+- ZEC 12 pierced one described neutrally, Gospel link not stated. ZEC 6 Branch — no Christological claim.
+- MAT 1 takeaway[0]: Tamar, Rahab, Ruth, Uriah's wife as "complicated stories" — check wording.
+- MIC 4, ZEC 14 future statements descriptive.
+
+## Luke
+- LUK 3 genealogy differs from Matthew; no harmonization asserted.
+- LUK 6:38, 18:29-30 not prosperity promises. LUK 7:47 love as response (debated).
+- LUK 9:27, 12:10, 17:21, 22:36-38 left uninterpreted/open. LUK 10:19 to the seventy, not personal guarantee.
+- LUK 12:35-48, 17:22-37, 21:5-36 no timeline; "this generation" debated.
+- LUK 14:26 "hate" = priority. LUK 16 manager's foresight; rich man/Lazarus not an afterlife map; v18 brief.
+- LUK 19:27 parable detail. LUK 22:19-20 no sacramental position. LUK 23:43 paradise not used to settle intermediate state.

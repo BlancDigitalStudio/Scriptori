@@ -11,19 +11,6 @@
  "2": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "After naming Israel's twelve sons, the record turns to Judah's family, noting Er's death for his evil, the twins born to Tamar, and Achar, who brought trouble on Israel.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "achar who brought trouble on israel"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
     "text": "Judah's line is listed first among the tribes even though it includes wrongdoing and failure. God's purposes moved forward through flawed families, not polished ones.",
@@ -62,18 +49,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "David's sons are listed by where they were born: six in Hebron, where he ruled seven and a half years, and more in Jerusalem, including Solomon, along with their sister Tamar.",
-    "risk": "needs_review",
+    "text": "The chapter lists David's sons by their mothers, grouping those born in Hebron during his seven-and-a-half-year reign there and those born in Jerusalem, including Solomon, and mentions their sister Tamar.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "seven and a half",
-      "in hebron where he"
+      "seven and a half"
      ],
      "OriginalGuide": [
-      "seven and a half years"
+      "born in hebron during his seven and a half"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    },
    {
@@ -260,22 +246,6 @@
     },
     "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The fighting men of Jabesh-gilead retrieve the bodies of Saul and his sons, bury the bones under the oak at Jabesh, and fast for seven days.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the bodies of saul and his sons"
-     ],
-     "OriginalGuide": [
-      "the bodies of saul and his sons"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -325,20 +295,6 @@
  "12": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Tens of thousands of armed men from every tribe arrive at Hebron with one purpose, to make David king, and spend three days feasting on food sent from as far as Issachar and Naphtali.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "from as far as issachar",
-      "to make david king and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "Fighting men came to Hebron with whole hearts to crown David over all Israel, and the rest of the nation shared that single purpose.",
@@ -350,17 +306,17 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Neighboring tribes load donkeys, camels, mules and oxen with figs, raisins, wine, oil and livestock for the Hebron feast, because Israel was glad.",
+    "text": "After three days at Hebron, neighbors from Issachar, Zebulun and Naphtali bring loads of bread, figs, raisins, wine, oil and cattle on donkeys, camels, mules and oxen.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "donkeys camels mules and oxen"
+      "on donkeys camels mules and oxen"
      ],
      "OriginalGuide": [
-      "donkeys camels mules and oxen"
+      "on donkeys camels mules and oxen"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -375,20 +331,6 @@
  },
  "13": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "David consults Israel's leaders and the whole assembly about bringing back the ark of God, neglected in Saul's day, and everyone agrees, so people gather from across the land.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "david consults israels leaders and",
-      "bringing back the ark"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
    {
     "field": "mainIdeas",
     "index": 2,
@@ -459,56 +401,29 @@
  "15": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Chenaniah was put in charge of the singing because he understood music well. Matching people's abilities to the tasks they are given is part of serving God thoughtfully.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "in charge of the singing",
-      "put in charge of the"
-     ],
-     "OriginalGuide": [
-      "the singing because he"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.18,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "This time the Levites lift the ark on poles across their shoulders as Moses had directed, correcting the careless method that ended in disaster before.",
+    "text": "David explains that the first attempt failed because they did not follow the proper order, so this time only Levites carry the ark on poles, as Moses had directed.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "their shoulders as moses had"
-     ],
      "OriginalGuide": [
-      "the ark on poles across their shoulders"
+      "the ark on poles as moses"
      ]
     },
-    "maxSeqSimToOriginal": 0.59,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The whole nation escorts the ark of the covenant to Jerusalem with shouting, horn blasts, trumpets, cymbals, harps and lyres filling the air.",
+    "text": "Singers and instrumentalists are appointed, and all Israel escorts the covenant chest up to Jerusalem with shouting, trumpets, cymbals, harps and lyres.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the ark of the covenant"
-     ],
      "EverydayScripture": [
-      "the ark of the covenant to jerusalem",
       "trumpets cymbals harps and lyres"
-     ],
-     "OriginalGuide": [
-      "the ark of the covenant"
      ]
     },
-    "maxSeqSimToOriginal": 0.28,
+    "maxSeqSimToOriginal": 0.19,
     "kjvQuote": []
    }
   ],
@@ -544,19 +459,6 @@
     },
     "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Nathan relays God's pledge to raise up one of David's own sons after his death, who will build God's house and whose throne God will secure without end.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "raise up one of davids own sons"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -571,14 +473,10 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The account of David's wars closes by describing his rule over all Israel as one of fair decisions and right dealing for every one of his people.",
+    "text": "Alongside his military conquests, the chapter notes that David governed all Israel by giving fair rulings and doing what was right for his people.",
     "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "for every one of his people"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.53,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    }
   ],
@@ -594,19 +492,6 @@
  },
  "19": {
   "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "David cared about his envoys' shame, not only the insult to his crown. Letting them wait at Jericho until their beards grew back shows a leader protecting the dignity of people who were wronged.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "at jericho until their beards grew back"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 2,
@@ -636,15 +521,17 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "David takes the Ammonite king's heavy jeweled gold crown and much plunder from Rabbah, and the people of Rabbah and Ammon's other towns are dealt with harshly using saws, iron tools and axes.",
+    "text": "David takes the Ammonite king's heavy gold crown, studded with jewels, plus great plunder from Rabbah, and its people are put to forced labor with saws, iron picks and axes, as in other Ammonite cities.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "iron picks and axes"
+     ],
      "OriginalGuide": [
-      "the people of rabbah and",
-      "the ammonite kings heavy"
+      "the ammonite kings heavy gold crown"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    },
    {
@@ -712,19 +599,6 @@
  "22": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "David tells Solomon that God barred him from building the temple because of the blood he had shed in many wars, and promised instead a son of peace who would build it and whose throne would last.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "david tells solomon that god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "David urged Solomon to keep the LORD's laws given through Moses and to be strong and brave without fear or discouragement.",
@@ -748,21 +622,7 @@
   ]
  },
  "23": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Part of the Levites' job was to take their place each morning and again each evening to thank the LORD, and to assist with offerings on sabbaths, new moons and feasts.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "each evening to thank"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -921,22 +781,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "David explains that from among his many sons the LORD singled out Solomon to sit on the throne of the LORD's kingdom and to build his house and courts.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "solomon to sit on the throne of the"
-     ],
-     "OriginalGuide": [
-      "solomon to sit on the throne of the lords kingdom"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
     "kjvQuote": []
    }
   ],

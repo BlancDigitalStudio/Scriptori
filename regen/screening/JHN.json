@@ -1,0 +1,1133 @@
+{
+ "1": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Incarnation"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "At a wedding in Cana, when the wine runs out, Jesus has servants fill six large stone jars with water that becomes excellent wine, his first sign revealing his glory.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the wine runs out"
+     ],
+     "OriginalGuide": [
+      "at a wedding in cana"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 16 has Jesus ordering the dove sellers out and refusing to let his Father's house become a place of trade.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Jesus explains that, like the bronze serpent Moses raised, the Son of Man must be lifted up, because God loved the world and sent his Son to save rather than condemn it.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the son of man must be lifted up"
+     ],
+     "EverydayScripture": [
+      "the son of man must be lifted up"
+     ],
+     "OriginalGuide": [
+      "sent his son to save rather than condemn"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.42,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "In verse 3 Jesus tells Nicodemus that a person needs to be born anew before they can even see the kingdom of God.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "see the kingdom of god"
+     ],
+     "EverydayScripture": [
+      "see the kingdom of god"
+     ],
+     "OriginalGuide": [
+      "see the kingdom of god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "In verse 30 John the Baptist says that Jesus' importance must keep growing while his own shrinks.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "john the baptist says that"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.22,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "New Birth"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "4": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "A person with a messy past can become a powerful witness; the woman's simple invitation to come and see brought her whole town to meet Jesus.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 23 says a time has arrived when genuine worshippers will honor the Father in spirit and truth, the kind of worshippers he is seeking.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the father in spirit and truth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 50 shows the official taking Jesus at his word that his son would live and setting off home before seeing any proof.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "before seeing any proof"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Living Water"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "5": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "At the pool of Bethesda, Jesus heals a man who had been disabled for thirty-eight years, telling him to pick up his mat and walk, which happens on the Sabbath.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "up his mat and walk"
+     ],
+     "OriginalGuide": [
+      "jesus heals a man"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Religious leaders object to Sabbath work and seek to kill Jesus when he calls God his Father, and he answers that he acts in perfect unity with the Father, sharing his power to give life and to judge.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "to give life and to judge"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.28,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Jesus noticed a man who had been waiting for decades with no one to help him, a sign that he sees the people everyone else steps past.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Jesus said the one who hears his word and trusts the Father who sent him already has eternal life and has crossed over from death to life.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "has crossed over from death to life",
+      "the father who sent him"
+     ],
+     "EverydayScripture": [
+      "the father who sent him"
+     ],
+     "OriginalGuide": [
+      "crossed over from death to life"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "In verse 24 Jesus says that whoever hears his word and believes the Sender possesses everlasting life and has moved from death into life.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Healing"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "6": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "In Capernaum Jesus calls himself the bread of life who came from heaven and must give his flesh for the world; many followers leave over this hard teaching, but Peter says they have nowhere else to go.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "calls himself the bread of life",
+      "jesus calls himself the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.28,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "In verse 35 Jesus calls himself the bread that gives life, so that whoever comes to him will not go hungry or thirsty again.",
+    "risk": "elevated",
+    "matches": {
+     "EverydayScripture": [
+      "jesus calls himself the",
+      "calls himself the bread"
+     ],
+     "OriginalGuide": [
+      "whoever comes to him will",
+      "go hungry or thirsty again"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.64,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Provision"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "7": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Teaching in the temple, Jesus says his message comes from the One who sent him and challenges leaders who want him dead for healing on the Sabbath, while people debate whether he could be the Christ.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "teaching in the temple"
+     ],
+     "EverydayScripture": [
+      "for healing on the sabbath"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.15,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "On the feast's final day Jesus invites the thirsty to come to him for rivers of living water, meaning the Spirit, and the officers sent to arrest him return amazed at how he speaks.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "jesus invites the thirsty to come to him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.56,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Even Jesus' own brothers did not believe in him at this point, which can encourage anyone whose family does not yet share or understand their faith.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "own brothers did not believe in him"
+     ],
+     "OriginalGuide": [
+      "even jesus own brothers did not believe in him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.57,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verses 38-39 explain that the streams of living water flowing from believers refer to the Spirit, who had not yet been given.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "streams of living water"
+     ],
+     "OriginalGuide": [
+      "of living water flowing from"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Division"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "8": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Religious leaders drag before Jesus a woman caught in adultery to trap him, but he invites anyone without sin to throw the first stone; they leave one by one, and he sends her away uncondemned, telling her to stop sinning.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "a woman caught in adultery"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.13,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Jesus declares himself the light of the world and insists that his testimony is true because the Father who sent him stands with him, warning his opponents they will die in their sins if they do not believe.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the father who sent him",
+      "the light of the world",
+      "that his testimony is true"
+     ],
+     "EverydayScripture": [
+      "the father who sent him",
+      "the light of the world"
+     ],
+     "OriginalGuide": [
+      "himself the light of the world and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Freedom"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "9": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "When the disciples ask whose sin caused a man's lifelong blindness, Jesus says neither his nor his parents', but that God's work might be displayed, and he heals him with mud and a wash in the pool of Siloam.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "wash in the pool of siloam"
+     ],
+     "OriginalGuide": [
+      "in the pool of siloam"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Jesus finds the man after his expulsion, reveals himself as the Son of God, and receives his worship, while warning that those who claim to see clearly are the truly blind.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the son of god and"
+     ],
+     "EverydayScripture": [
+      "reveals himself as the son of god",
+      "that those who claim to see",
+      "as the son of god and",
+      "jesus finds the man"
+     ],
+     "OriginalGuide": [
+      "those who claim to see"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 25 shows the healed man admitting what he does not know, yet holding firmly to the one fact he does: he was blind and now sees.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "he was blind and now"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Spiritual Blindness"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "10": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Using a picture from sheep farming, Jesus calls himself the door to the sheepfold and the good shepherd who knows his sheep by name and leads them out, in contrast to thieves and strangers.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "sheep by name and leads them out"
+     ],
+     "EverydayScripture": [
+      "jesus calls himself the"
+     ],
+     "OriginalGuide": [
+      "and the good shepherd who knows his sheep"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Jesus says the good shepherd willingly lays down his life for the sheep and takes it up again, unlike a hired hand who runs from danger, and he mentions other sheep he will bring into one flock.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "lays down his life for the sheep"
+     ],
+     "OriginalGuide": [
+      "lays down his life for the sheep"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Those who belong to Jesus are held securely in both his hand and the Father's, a deep comfort for anyone anxious about holding on by their own strength.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "those who belong to jesus are"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.42,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "In verse 11 Jesus calls himself the good shepherd, the kind who gives up his life to protect the sheep.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "jesus calls himself the good shepherd"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "11": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Jesus tells grieving Martha that he himself is the resurrection and the life, weeps with Mary and the mourners, and then calls Lazarus out of the tomb alive.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the resurrection and the life"
+     ],
+     "EverydayScripture": [
+      "the resurrection and the life"
+     ],
+     "OriginalGuide": [
+      "is the resurrection and the life"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "A delay in God's answer does not mean a lack of love; John stresses that Jesus loved this family, even as he waited before coming to them.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "does not mean a lack of love",
+      "jesus loved this family",
+      "a delay in gods"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.68,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Jesus offers more than a future hope; he presents himself as the source of resurrection life, so that trusting him reaches beyond death itself.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "himself as the source of"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.32,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "In verse 25 Jesus tells Martha that he is himself resurrection and life, so that one who trusts him will live even after dying.",
+    "risk": "elevated",
+    "matches": {
+     "EverydayScripture": [
+      "jesus tells martha that"
+     ],
+     "OriginalGuide": [
+      "him will live even after dying",
+      "jesus tells martha that he is"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.67,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verses 50-52 show Caiaphas unknowingly predicting that Jesus would die on behalf of the nation and gather God's scattered children.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "gather gods scattered children"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.54,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "12": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "At a dinner in Bethany, Mary pours expensive perfume on Jesus' feet and wipes them with her hair; Judas complains, but Jesus defends her act as preparation for his burial.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "perfume on jesus feet and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 3 describes Mary anointing Jesus' feet with a pound of costly perfume and drying them with her hair until its fragrance filled the house.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Devotion"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "13": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Jesus gives his disciples a new command to love one another as he has loved them, and he predicts that Peter, despite his bold promises, will deny him three times before the rooster crows.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "before the rooster crows"
+     ],
+     "EverydayScripture": [
+      "three times before the rooster crows"
+     ],
+     "OriginalGuide": [
+      "command to love one another"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 14 has Jesus reasoning that since he, their Lord and teacher, washed their feet, they should do the same for each other.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "their lord and teacher"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Betrayal"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "14": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "In answer to Thomas and Philip, Jesus says he is the only path to the Father and that anyone who has seen him has seen the Father, because the two dwell in each other.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "anyone who has seen"
+     ],
+     "OriginalGuide": [
+      "has seen the father because the",
+      "anyone who has seen"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "In verses 1-2 Jesus urges his disciples not to let their hearts be shaken, since his Father's house has plenty of room and he is preparing it for them.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "his disciples not to let their hearts be"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 6 has Jesus answering Thomas that he himself is the road, the truth and the life, and the only way anyone reaches the Father.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the truth and the life"
+     ],
+     "EverydayScripture": [
+      "the truth and the life and"
+     ],
+     "OriginalGuide": [
+      "the truth and the life"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 26 promises that the Father will send the Holy Spirit in Jesus' name to teach the disciples and remind them of all Jesus said.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the father will send the holy spirit",
+      "to teach the disciples"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "15": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Abiding"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "16": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Jesus explains that the Spirit will expose the world's wrong thinking about sin, righteousness and judgment, and will guide the disciples into truth while bringing glory to Jesus.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "about sin righteousness and judgment and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 13 says that the Spirit of truth will lead the disciples into all truth, speaking only what he hears.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "only what he hears"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "In verse 33 Jesus says that though the disciples will face hardship in the world, they can take heart because he has conquered it.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "they can take heart because he has"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "17": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Looking toward heaven, Jesus prays for the Father to glorify him now that his hour has come, defining eternal life as knowing the only true God and Jesus Christ whom he sent.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the only true god and jesus christ whom"
+     ],
+     "OriginalGuide": [
+      "as knowing the only true god and jesus christ whom he sent"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.58,
+    "kjvQuote": [
+     "the only true god and jesus christ whom"
+    ]
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Jesus prays for his disciples who must stay in a hostile world, asking the Father to protect them from the evil one and set them apart through his word of truth.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "protect them from the evil one"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Eternal life is described here not mainly as endless time but as a relationship of truly knowing God and the Son he sent.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Jesus did not ask that his followers be removed from the world's difficulties but that they be guarded within them, which shapes realistic expectations for faith.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "that his followers be removed from the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 3 defines eternal life as knowing the one true God and Jesus Christ, the one he sent.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "true god and jesus christ"
+     ],
+     "OriginalGuide": [
+      "true god and jesus christ"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.71,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "In verse 15 Jesus asks the Father not to take the disciples out of the world but to shield them from the evil one.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "jesus asks the father not to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.68,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 21 records Jesus praying that all believers would be one, just as he and the Father are in each other, so the world would believe.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.54,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Unity"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "18": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Before the Roman governor Pilate, Jesus says his kingdom does not come from this world and that he came to testify to the truth; Pilate finds no fault, yet the crowd demands Barabbas instead.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to testify to the truth"
+     ],
+     "EverydayScripture": [
+      "the roman governor pilate",
+      "truth pilate finds no"
+     ],
+     "OriginalGuide": [
+      "he came to testify to the truth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "In verse 37 Jesus tells Pilate that he was born and came into the world to testify to the truth, and those who belong to the truth listen to him.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "came into the world to testify to the truth"
+     ],
+     "OriginalGuide": [
+      "born and came into the world to testify to the truth and",
+      "he was born and came into the world to testify to the",
+      "was born and came into the world to testify to the truth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.75,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Denial",
+   "Truth"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "19": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Jesus carries his cross to Golgotha and is crucified between two others under a sign calling him King of the Jews, while soldiers gamble for his clothes and he entrusts his mother to the beloved disciple.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "entrusts his mother to the beloved disciple"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "20": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Early on the first day of the week, Mary Magdalene finds the stone moved from the tomb; Peter and the beloved disciple run there, see the grave clothes lying in place, and the beloved disciple believes.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "on the first day of the week"
+     ],
+     "OriginalGuide": [
+      "mary magdalene finds the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.23,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Jesus appears to the frightened disciples behind locked doors, gives them peace and the Spirit and sends them out; a week later doubting Thomas sees his wounds and confesses him as Lord and God.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "jesus appears to the"
+     ],
+     "OriginalGuide": [
+      "disciples behind locked doors",
+      "jesus appears to the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "In verse 29 Jesus tells Thomas that he believed because he saw, and pronounces a blessing on those who believe without seeing.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "those who believe without seeing"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 21 has Jesus greeting the disciples with peace and sending them out just as the Father had sent him.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "sending them out just as the father"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.7,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Resurrection",
+   "Mission"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "21": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "After a fruitless night of fishing on the Sea of Tiberias, the disciples follow a stranger's advice and haul in a huge catch; recognizing Jesus, Peter jumps into the water, and Jesus serves them breakfast on the shore.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "jesus peter jumps into the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.12,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Three times Jesus asks Peter whether he loves him, and three times entrusts him with caring for his sheep, then hints at the kind of death by which Peter will honor God.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the kind of death by which peter"
+     ],
+     "EverydayScripture": [
+      "he loves him and three times",
+      "three times jesus asks peter"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Love for Jesus is meant to show itself in caring for others, as Jesus tied Peter's devotion directly to feeding and tending his sheep.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.52,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Restoration"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

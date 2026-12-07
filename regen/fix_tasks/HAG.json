@@ -2,16 +2,6 @@
  "1": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-2"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "2, 4"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "4, 2, 9",
@@ -20,10 +10,12 @@
   ],
   "keep": {
    "mainIdeas": [
+    "In the sixth month of Darius's second year, Haggai tells the governor and the high priest that the people are putting off rebuilding the temple, claiming the time has not come.",
     "God points out that the people live in finished, paneled homes while his house sits in ruins, and he links their poor harvests, thin wages and drought to this neglect.",
     "The leaders and the remnant obey and show reverence; God assures them he is with them, stirs up their spirits, and within weeks they begin working on the temple."
    ],
    "keyTakeaways": [
+    "Delay often hides behind respectable-sounding timing. The people's 'not yet' came while they were settled in finished homes, which exposed a problem of priorities rather than of the calendar.",
     "Twice God tells the people to think carefully about their ways, inviting honest reflection on why steady effort kept producing so little satisfaction.",
     "When people respond with obedience and reverence, God answers with a simple, strengthening promise of his presence rather than a lecture about their past delay.",
     "The renewed energy to build came as God stirred the hearts of leaders and ordinary people alike, showing that willing service is itself a work of God."
@@ -36,50 +28,6 @@
     {
      "title": "God's Presence",
      "summary": "Speaking as the LORD's messenger, Haggai tells the obedient people that God is with them."
-    }
-   ]
-  }
- },
- "2": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "3-4"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "8-9"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 5",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "9, 6-7",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "About a month into the work, God encourages the builders who feel the new temple looks like nothing beside Solomon's, promising his Spirit remains with them and that he will fill this house with greater glory and peace.",
-    "Through questions to the priests about holy meat and contact with a corpse, Haggai shows that holiness does not spread by touch but uncleanness does, so the people's offerings had been unclean.",
-    "God promises Zerubbabel that he will shake the heavens and overthrow the power of the nations, and that he has chosen Zerubbabel and will make him like a signet ring."
-   ],
-   "keyTakeaways": [
-    "God's commitment to his people rests on the covenant he made when he brought them out of Egypt, so their fear is answered by his faithfulness, not their strength.",
-    "Being near holy things does not make a person holy; the illustration warns that religious activity cannot cover a heart and life that remain unclean.",
-    "God marks the day the foundation was laid as a turning point, promising blessing before the crops were even visible, which asks the people to trust his word over appearances."
-   ],
-   "themes": [
-    {
-     "title": "Holiness",
-     "summary": "Haggai applies the priests' ruling about uncleanness to the nation, saying their work and offerings are unclean before God."
     }
    ]
   }
