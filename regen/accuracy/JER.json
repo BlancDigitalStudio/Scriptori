@@ -160,15 +160,18 @@
   "contentHash": "99f5a767d152"
  },
  "41": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "090894e0a46e",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "States Ishmael's violence was 'born of jealousy and political ambition'; ch. 41 gives no motive (ch. 40 only says the Ammonite king Baalis sent him). Motive is asserted as fact without textual support."
+    "action": "rewrite",
+    "note": "removed unstated motive (jealousy/ambition)",
+    "at": "2026-12-07T06:51:16.461492+00:00"
    }
-  ],
-  "contentHash": "74b58c5a0562"
+  ]
  },
  "42": {
   "status": "ok",
@@ -183,15 +186,18 @@
   "contentHash": "6df2abc00891"
  },
  "45": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "716d841d0335",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Says God 'was grieving the loss of what he had planted and built'; v4 only says God will break down what he built and pluck up what he planted. Grief is not stated in the chapter, and the theme 'God's Grief' (themes[2]) rests on the same unsupported reading."
+    "action": "rewrite",
+    "note": "removed unstated grief; v4 says God breaks down and plucks up",
+    "at": "2026-12-07T06:51:16.461492+00:00"
    }
-  ],
-  "contentHash": "288c619ebf55"
+  ]
  },
  "46": {
   "status": "ok",

@@ -84,15 +84,18 @@
   "contentHash": "138bcac6c148"
  },
  "22": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5ca7b7c6131b",
+  "resolutions": [
    {
     "field": "themes",
     "index": 1,
-    "problem": "Title 'Suffering Servant' is an Isaiah 53 category/figure label, not a concept drawn from this psalm; the summary only covers v18 (garments divided, lots cast), which is narrower than the title implies and imports an Isaiah framing the chapter does not use. A concept such as 'Righteous Suffering' fits the psalm."
+    "action": "rewrite",
+    "note": "replaced Isaiah category title with a concept from the psalm",
+    "at": "2026-12-07T06:51:16.493425+00:00"
    }
-  ],
-  "contentHash": "22a792b4fb0f"
+  ]
  },
  "23": {
   "status": "ok",
@@ -171,15 +174,18 @@
   "contentHash": "0ef2a9cc0288"
  },
  "42": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "0cbedecf3ab1",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Says he remembers 'leading crowds to worship'. KJV v4 says 'I had gone with the multitude, I went with them to the house of God'; he accompanied the crowd, not led it."
+    "action": "rewrite",
+    "note": "v4: he went with the multitude, did not lead it",
+    "at": "2026-12-07T06:51:16.493425+00:00"
    }
-  ],
-  "contentHash": "993e4a9971a0"
+  ]
  },
  "43": {
   "status": "ok",
@@ -246,20 +252,25 @@
   "contentHash": "3b8c4dca1a9f"
  },
  "59": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "problem": "Says he asks that enemies be 'humbled rather than simply wiped out', citing vv11-13. v13 explicitly prays 'Consume them in wrath, consume them, that they may not be'. Only v11 says 'slay them not' (scatter them, so my people do not forget); the passage mixes scattering with a plea for destruction and the content softens the imprecation."
-   },
+  "status": "ok",
+  "issues": [],
+  "contentHash": "9e287601bd4a",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Summarizes vv6-15 as asking God to 'humble them publicly', omitting the psalm's actual imprecation (v12-13: take them in their pride, 'consume them in wrath... that they may not be', and v15 wander hungry); this understates the harshness of the prayer."
+    "action": "rewrite",
+    "note": "includes the imprecations of vv11-15",
+    "at": "2026-12-07T06:51:16.493425+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v13 consume them restored alongside v11",
+    "at": "2026-12-07T06:51:16.493425+00:00"
    }
-  ],
-  "contentHash": "df7c2ae4b752"
+  ]
  },
  "60": {
   "status": "ok",
@@ -381,15 +392,18 @@
   "contentHash": "541f7c9c1882"
  },
  "88": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b5e98425b260",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Says the psalm ends with 'darkness has become his closest companion'. KJV v18 reads 'Lover and friend hast thou put far from me, and mine acquaintance into darkness' - his acquaintances are consigned to darkness; darkness is not called his companion (the theme on loneliness has it right)."
+    "action": "rewrite",
+    "note": "v18: acquaintances put into darkness",
+    "at": "2026-12-07T06:51:16.493425+00:00"
    }
-  ],
-  "contentHash": "3493cb7b5897"
+  ]
  },
  "89": {
   "status": "ok",
@@ -452,20 +466,25 @@
   "contentHash": "f84aa6e26689"
  },
  "104": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "184395915366",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Says the psalmist 'prays that sin would disappear from the earth'. KJV v35 is an imprecation against people: 'Let the sinners be consumed out of the earth, and let the wicked be no more.' Softening it to abstract 'sin' misrepresents the movement of the verse."
+    "action": "rewrite",
+    "note": "v35 imprecation against sinners stated honestly",
+    "at": "2026-12-07T06:51:16.493425+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "'Longing for a world free of the wickedness that spoils it' sanitizes v35, which asks that the sinners and wicked themselves be consumed from the earth; it should name the imprecation honestly."
+    "action": "rewrite",
+    "note": "v35 asks for removal of the wicked themselves",
+    "at": "2026-12-07T06:51:16.493425+00:00"
    }
-  ],
-  "contentHash": "8603a9618394"
+  ]
  },
  "105": {
   "status": "ok",
@@ -516,15 +535,18 @@
   "contentHash": "1922f4303852"
  },
  "117": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "d912b4803772",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Says God's love is 'powerful, overwhelming their need'. KJV v2 says only that 'his merciful kindness is great toward us' and the LORD's truth endures forever; nothing about overwhelming need or power (the 'great and powerful' wording in the Steadfast Love theme likewise adds 'powerful')."
+    "action": "rewrite",
+    "note": "removed 'powerful, overwhelming their need' not in v2",
+    "at": "2026-12-07T06:51:16.493425+00:00"
    }
-  ],
-  "contentHash": "603469aca827"
+  ]
  },
  "118": {
   "status": "ok",

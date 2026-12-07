@@ -52,15 +52,18 @@
   "contentHash": "ff28a07b6abc"
  },
  "14": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "7ef453ab5ac7",
+  "resolutions": [
    {
     "field": "themes",
     "index": 2,
-    "problem": "Title 'Resurrection Hope' presents Job's tentative question (v14) as resurrection hope, though v10-12 say man lies down and rises not till the heavens be no more; Job only wonders, and the resurrection doctrine is not stated in the chapter."
+    "action": "rewrite",
+    "note": "retitled; vv10-12 deny rising, v14 is a question, so no resurrection doctrine claimed",
+    "at": "2026-12-07T06:51:16.426388+00:00"
    }
-  ],
-  "contentHash": "7f8c92642f1e"
+  ]
  },
  "15": {
   "status": "ok",
@@ -131,15 +134,18 @@
   "contentHash": "4b0f9ab4db82"
  },
  "32": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "bd3c077a29dd",
+  "resolutions": [
    {
     "field": "themes",
     "index": 0,
-    "problem": "Title 'Righteous Anger' endorses Elihu's wrath, but the text only says his wrath was kindled (vv.2-3,5); it never calls it righteous, and Elihu's view is not affirmed by the book."
+    "action": "rewrite",
+    "note": "removed 'righteous'; text only says Elihu's wrath was kindled",
+    "at": "2026-12-07T06:51:16.426388+00:00"
    }
-  ],
-  "contentHash": "d222b865f4ae"
+  ]
  },
  "33": {
   "status": "ok",
@@ -150,15 +156,18 @@
   "contentHash": "b3ad0e395a9c"
  },
  "35": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "73569be107cc",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Elihu's claim (vv.6-8) that Job's sin or righteousness cannot affect God and only affects people is stated as unattributed fact; it is Elihu's argument, and the book's prologue (1:8, 2:3) shows God delighting in Job's integrity, so it should not be presented as settled teaching."
+    "action": "rewrite",
+    "note": "attributed to Elihu and no longer presented as settled teaching",
+    "at": "2026-12-07T06:51:16.426388+00:00"
    }
-  ],
-  "contentHash": "b5d26a55fa4b"
+  ]
  },
  "36": {
   "status": "ok",
@@ -169,15 +178,18 @@
   "contentHash": "a8e331c5e50f"
  },
  "38": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "281909cefade",
+  "resolutions": [
    {
     "field": "themes",
     "index": 2,
-    "problem": "Summary says God asks whether Job could 'hunt for lions in their dens'; vv.39-40 ask whether Job will hunt the prey FOR the lion and fill the young lions' appetite, i.e. God as provider for the lions, which is the point of the Provision theme."
+    "action": "rewrite",
+    "note": "vv39-40: hunting prey FOR the lions, not hunting lions",
+    "at": "2026-12-07T06:51:16.426388+00:00"
    }
-  ],
-  "contentHash": "db615926d3fb"
+  ]
  },
  "39": {
   "status": "ok",
@@ -192,14 +204,17 @@
   "contentHash": "d2a709cc856a"
  },
  "42": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "4cdf92406937",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Says the meeting with God 'brings him peace'; the text (vv.5-6) says Job sees God, abhors himself and repents in dust and ashes, and never mentions peace."
+    "action": "rewrite",
+    "note": "replaced unsupported 'peace' with vv5-6 repentance",
+    "at": "2026-12-07T06:51:16.426388+00:00"
    }
-  ],
-  "contentHash": "34f5bc8416d6"
+  ]
  }
 }

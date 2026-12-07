@@ -218,5 +218,91 @@
  "48": {
   "status": "ok",
   "contentHash": "7773191c8bbc"
+ },
+ "49": {
+  "status": "ok",
+  "contentHash": "af3b755b9eb7"
+ },
+ "50": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "Says those who kindle their own fires 'will end up in torment'; KJV v11 says only 'ye shall lie down in sorrow'. 'Torment' overstates the judgment beyond the text."
+   }
+  ],
+  "contentHash": "de8639870d02"
+ },
+ "51": {
+  "status": "ok",
+  "contentHash": "4a3cbae05389"
+ },
+ "52": {
+  "status": "ok",
+  "contentHash": "41dd91bb1af5"
+ },
+ "53": {
+  "status": "ok",
+  "contentHash": "06856f86413c"
+ },
+ "54": {
+  "status": "ok",
+  "contentHash": "d29fb65e0268"
+ },
+ "55": {
+  "status": "ok",
+  "contentHash": "2c27ce165726"
+ },
+ "56": {
+  "status": "ok",
+  "contentHash": "86c2a4c773af"
+ },
+ "57": {
+  "status": "ok",
+  "contentHash": "828b032ac31f"
+ },
+ "58": {
+  "status": "ok",
+  "contentHash": "c9ab71d8fdfb"
+ },
+ "59": {
+  "status": "ok",
+  "contentHash": "1ea7a056db80"
+ },
+ "60": {
+  "status": "ok",
+  "contentHash": "c14ec20e3974"
+ },
+ "61": {
+  "status": "ok",
+  "contentHash": "79c694ed1bc0"
+ },
+ "62": {
+  "status": "ok",
+  "contentHash": "690270e676e9"
+ },
+ "63": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "Fatherhood summary says the LORD is the one 'whose name has always been theirs'; v19 actually says of the enemies 'thou never barest rule over them; they were not called by thy name'. The theme misreads v19 (and v16 says God's name is from everlasting, not that it was always borne by Israel)."
+   }
+  ],
+  "contentHash": "67f74fb825b9"
+ },
+ "64": {
+  "status": "ok",
+  "contentHash": "5858592b587a"
+ },
+ "65": {
+  "status": "ok",
+  "contentHash": "54406836bbfc"
+ },
+ "66": {
+  "status": "ok",
+  "contentHash": "2b24ccacedf1"
  }
 }
