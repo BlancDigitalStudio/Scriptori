@@ -261,6 +261,77 @@
   ],
   "contentHash": "df7c2ae4b752"
  },
+ "60": {
+  "status": "ok",
+  "contentHash": "679e0a34fd44"
+ },
+ "61": {
+  "status": "ok",
+  "contentHash": "3a32bdadf188"
+ },
+ "62": {
+  "status": "ok",
+  "contentHash": "e5e114c5d5cc"
+ },
+ "63": {
+  "status": "ok",
+  "contentHash": "68901095dcd7"
+ },
+ "64": {
+  "status": "ok",
+  "contentHash": "a08104c2d6a3"
+ },
+ "65": {
+  "status": "ok",
+  "contentHash": "ff9ccae536fb"
+ },
+ "66": {
+  "status": "ok",
+  "contentHash": "534db37a084d"
+ },
+ "67": {
+  "status": "ok",
+  "contentHash": "44140fa50a41"
+ },
+ "68": {
+  "status": "ok",
+  "contentHash": "bc410c8272f3"
+ },
+ "69": {
+  "status": "ok",
+  "contentHash": "11484ec88bdc"
+ },
+ "70": {
+  "status": "ok",
+  "contentHash": "0a925f64e193"
+ },
+ "71": {
+  "status": "ok",
+  "contentHash": "c1475a288a99"
+ },
+ "72": {
+  "status": "ok",
+  "contentHash": "be3f6a7d3f2e"
+ },
+ "73": {
+  "status": "ok",
+  "contentHash": "393ec053fdd7"
+ },
+ "74": {
+  "status": "ok",
+  "contentHash": "0ce12a8d627e"
+ },
+ "75": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "Says God will judge 'at his chosen time'. KJV v2 reads 'When I shall receive the congregation I will judge uprightly'; no appointed time is stated (the same assumption recurs in keyTakeaways[1], 'his timing for justice')."
+   }
+  ],
+  "contentHash": "3252008c5e9f"
+ },
  "76": {
   "status": "ok",
   "contentHash": "596d283641e1"
@@ -462,5 +533,101 @@
  "119": {
   "status": "ok",
   "contentHash": "d4ea3d70d728"
+ },
+ "120": {
+  "status": "ok",
+  "contentHash": "ae7eaa6410d2"
+ },
+ "121": {
+  "status": "ok",
+  "contentHash": "ef6378c2ae20"
+ },
+ "122": {
+  "status": "ok",
+  "contentHash": "255e82f31c45"
+ },
+ "123": {
+  "status": "ok",
+  "contentHash": "e8636557f0b9"
+ },
+ "124": {
+  "status": "ok",
+  "contentHash": "dae7bd8aaaf6"
+ },
+ "125": {
+  "status": "ok",
+  "contentHash": "9ca6198fbee3"
+ },
+ "126": {
+  "status": "ok",
+  "contentHash": "3479df17c662"
+ },
+ "127": {
+  "status": "ok",
+  "contentHash": "605fcb9a9e27"
+ },
+ "128": {
+  "status": "ok",
+  "contentHash": "70f8cc87f0c3"
+ },
+ "129": {
+  "status": "ok",
+  "contentHash": "46898316577d"
+ },
+ "130": {
+  "status": "ok",
+  "contentHash": "89c5351ac8f5"
+ },
+ "131": {
+  "status": "ok",
+  "contentHash": "d83135e613fd"
+ },
+ "132": {
+  "status": "ok",
+  "contentHash": "4b7c808c0584"
+ },
+ "133": {
+  "status": "ok",
+  "contentHash": "92e9d18c8670"
+ },
+ "134": {
+  "status": "ok",
+  "contentHash": "7093994975b7"
+ },
+ "135": {
+  "status": "ok",
+  "contentHash": "be38a9ee57bf"
+ },
+ "136": {
+  "status": "ok",
+  "contentHash": "fd18e9a12b19"
+ },
+ "137": {
+  "status": "ok",
+  "contentHash": "1c1b8c38ba61"
+ },
+ "138": {
+  "status": "ok",
+  "contentHash": "3c42c412bcff"
+ },
+ "139": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "Says the psalmist merely 'rejects the wicked'. KJV vv.19-22 is an imprecation: 'Surely thou wilt slay the wicked, O God', 'depart from me, ye bloody men', 'I hate them with perfect hatred: I count them mine enemies'. The movement from wonder to imprecation to self-examination is flattened."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Describes vv.19-22 as 'disgust at those who despise God' that turns into self-examination. The text is a prayer that God slay the wicked and an explicit declaration of 'perfect hatred', not mere disgust; the takeaway should name the imprecation honestly (and not present the hatred as a model) before noting the turn to vv.23-24."
+   }
+  ],
+  "contentHash": "d7669be945f8"
+ },
+ "140": {
+  "status": "ok",
+  "contentHash": "d311f55ec163"
  }
 }
