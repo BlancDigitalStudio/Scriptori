@@ -366,3 +366,7 @@
 
 ## Process incident
 - A Psalms fix agent (round 3) reported writing 76 replacement items without reading the KJV text. Those items were treated as invalid and re-queued for independent regeneration from the KJV (regen/fix_tasks/PSA.json).
+
+## Fix-round notes (Acts)
+- ACT 2:38, 10:44-47, 19:2-6 Spirit/tongues summaries descriptive — spot-check.
+- ACT 13:46-48 "Inclusion" omits v48 phrase. ACT 15 Peter's argument only. ACT 21:4, 11 prophecy reported without judging Paul's decision.
