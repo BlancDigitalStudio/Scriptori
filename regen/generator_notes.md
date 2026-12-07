@@ -276,3 +276,8 @@
 - EZK 13:18-21 bands/veils uncertain. EZK 14:9 hard text; Daniel (v14) identity debated.
 - EZK 17 cedar shoot messianic reading not asserted. EZK 18 not used to settle eternal-security debates.
 - EZK 20:25-26 difficult. EZK 21:27 messianic reading unsettled; vv10, 13 obscure. EZK 24 nothing added about his wife.
+
+## Fix-round notes (Psalms 1-75)
+- PSA 58 (v10 feet in blood) described only as rejoicing at judgment.
+- PSA 46/47 theme titles "Peace"/"Nations United" — could be reworded.
+- PSA 49:15 phrased modestly.
