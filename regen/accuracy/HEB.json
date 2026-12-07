@@ -1,30 +1,38 @@
 {
  "1": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5a590ba3e7cb",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'exact likeness of God's being' borrows modern-translation wording (NIV 'exact representation of his being'); KJV has 'express image of his person'."
+    "action": "rewrite",
+    "note": "replaced modern-translation phrase with explanatory wording of 'express image of his person'",
+    "at": "2026-12-07T12:13:34.319599+00:00"
    }
-  ],
-  "contentHash": "4eaa0f8ca2c5"
+  ]
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "57a4ad92ef84",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "'Drifting... quiet and gradual' imports the NIV 'drift away' idea; KJV says 'let them slip' and the chapter does not describe how neglect happens."
+    "action": "rewrite",
+    "note": "removed unsupported claim about how neglect happens; follows 'let them slip' and v3",
+    "at": "2026-12-07T12:13:34.319599+00:00"
    },
    {
     "field": "themes",
     "index": 0,
-    "problem": "Theme title 'Spiritual Drift' and 'leaves no way of escape' borrow modern wording and state the apostasy warning (2:3 is a rhetorical question) as settled."
+    "action": "rewrite",
+    "note": "new title; v3 kept as the rhetorical question it is",
+    "at": "2026-12-07T12:13:34.319599+00:00"
    }
-  ],
-  "contentHash": "a98b3e2a89b3"
+  ]
  },
  "3": {
   "status": "ok",
@@ -39,31 +47,39 @@
   "contentHash": "b8c3c9563893"
  },
  "6": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ae551dcc0e3e",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'washings' is modern-translation wording (ESV/NASB); KJV has 'doctrine of baptisms'."
+    "action": "rewrite",
+    "note": "uses KJV term 'baptisms'",
+    "at": "2026-12-07T12:13:34.319599+00:00"
    }
-  ],
-  "contentHash": "ab804ee56430"
+  ]
  },
  "7": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "7628829cae88",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Says the law 'could reveal sin and point the way'; ch. 7 says only that the law made nothing perfect and was weak and unprofitable (7:18-19). Also 'complete/completeness' for 'perfection' is modern wording."
+    "action": "rewrite",
+    "note": "removed unsupported 'reveal sin' claim and modern 'complete' wording",
+    "at": "2026-12-07T12:13:34.319599+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'could not bring completeness' is modern-translation wording; KJV says perfection was not by the Levitical priesthood."
+    "action": "rewrite",
+    "note": "follows KJV 'perfection' in v11",
+    "at": "2026-12-07T12:13:34.319599+00:00"
    }
-  ],
-  "contentHash": "b9bd28577bab"
+  ]
  },
  "8": {
   "status": "ok",
@@ -74,52 +90,66 @@
   "contentHash": "dfc8aaf891a9"
  },
  "10": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "827656ccfdfc",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'shrink back' is NIV wording; KJV has 'draw back' (10:38-39)."
+    "action": "rewrite",
+    "note": "uses KJV 'draw back' (vv38-39)",
+    "at": "2026-12-07T12:13:34.319599+00:00"
    }
-  ],
-  "contentHash": "76b6ad665197"
+  ]
  },
  "11": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b47ca5c44fa5",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'confident assurance' echoes modern translations (NIV/ESV); KJV 11:1 says 'substance of things hoped for, evidence of things not seen'."
+    "action": "rewrite",
+    "note": "explanatory wording of KJV 'substance' and 'evidence'",
+    "at": "2026-12-07T12:13:34.319599+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Calls Rahab and Samson 'flawed'; ch. 11 only commends their faith (and Rahab is called a harlot) and says nothing about Samson's flaws or that the list is 'not a gallery of perfect heroes'."
+    "action": "rewrite",
+    "note": "removed unsupported claims about flaws",
+    "at": "2026-12-07T12:13:34.319599+00:00"
    }
-  ],
-  "contentHash": "c0b0cf79014c"
+  ]
  },
  "12": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e1b0b72d6319",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'throw off what hinders' is NIV wording; KJV says 'lay aside every weight, and the sin which doth so easily beset us'."
+    "action": "rewrite",
+    "note": "follows KJV 'lay aside every weight'",
+    "at": "2026-12-07T12:13:34.319599+00:00"
    }
-  ],
-  "contentHash": "b1b150d497fc"
+  ]
  },
  "13": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "6052e39cfbd8",
+  "resolutions": [
    {
     "field": "themes",
     "index": 0,
-    "problem": "'Freedom from the love of money' is NIV wording; KJV 13:5 says 'conversation be without covetousness'."
+    "action": "rewrite",
+    "note": "explanatory wording of 'conversation without covetousness'",
+    "at": "2026-12-07T12:13:34.319599+00:00"
    }
-  ],
-  "contentHash": "7c257d7a1219"
+  ]
  }
 }
