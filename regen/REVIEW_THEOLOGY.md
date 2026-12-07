@@ -1,0 +1,5628 @@
+# Theology review sheet
+
+Each note is a caution the writer recorded. Below each note is the chapter's CURRENT content.
+Check only: (1) is it faithful to what the chapter says? (2) is the tone respectful for a hurting reader?
+(3) does it avoid taking sides on the debated point? If all yes, tick it. If not, note the chapter and item.
+
+## Part A — sensitive topics (read every one)
+
+- [ ] JAS 5: anointing/healing (5:14-16) read differently across traditions; no practice prescribed, no healing promised.
+  - **James 5**
+    - Main idea: James warns wealthy oppressors that their hoarded riches are rotting and that the withheld wages of their field workers cry out to the Lord, who has heard.
+    - Main idea: Believers are urged to wait patiently for the Lord's coming like a farmer awaiting rain, not grumbling against each other and following the example of the prophets and Job.
+    - Main idea: The letter closes by calling believers to pray in every circumstance, call the elders for the sick, confess sins to one another, and lovingly bring back anyone who wanders from truth.
+    - Takeaway: God notices injustice even when the powerful seem untouchable. Cheating workers and living in selfish luxury are serious matters before him.
+    - Takeaway: Patience is not passive waiting; it means steadying your heart while trusting God's timing, much as a farmer trusts the rains will come.
+    - Takeaway: The story of Job reminds us that God's purposes in suffering end in compassion and mercy, even when the middle is long and painful.
+    - Takeaway: A believer's ordinary word should be reliable enough that no oath is needed to back it up. Steady, consistent honesty matters more to God than dramatic promises.
+    - Takeaway: Prayer belongs in every season, whether suffering, gladness or sickness. Elijah was an ordinary person with the same weaknesses we have, yet his prayers made a difference.
+    - Theme: Patience — Like a farmer who waits for the early and late rains to bring the valuable crop, believers should be patient until the Lord comes.
+    - Theme: Justice
+    - Theme: Prayer — James connects admitting faults to one another and praying for each other with healing, and stresses that a righteous person's earnest prayer has real effect.
+- [ ] 1PE 2: v8 (appointed to stumble) and servants (2:18-20) need care; slavery not presented as endorsed.
+  - **1 Peter 2**
+    - Main idea: Peter urges believers to shed malice and deceit, hunger for God's word, and come to Christ, the stone people rejected but God chose, as they are built into a spiritual house.
+    - Main idea: Once outsiders without mercy, believers now belong to God and exist to declare his praises, so as foreigners in this world they must resist fleshly desires and live honorably among unbelievers.
+    - Main idea: Believers are to respect human authorities and, when treated unjustly, endure patiently like Christ, who suffered without retaliating and carried our sins on the cross.
+    - Takeaway: Spiritual growth comes through a steady appetite for God's word, much like a baby grows by feeding, rather than through occasional bursts of effort.
+    - Takeaway: Every believer is part of something bigger, a living house built on Christ. Your faith is personal but never meant to be lived alone.
+    - Takeaway: Your identity in Christ is a gift of mercy. People who felt like outsiders are welcomed into God's family and given a purpose.
+    - Takeaway: Freedom in Christ is not a cover for doing wrong. Christians are free people who choose to serve God and respect others.
+    - Takeaway: When mistreated, Jesus did not threaten back but entrusted himself to God, who judges fairly. That gives us a way through injustice without bitterness.
+    - Theme: God's People — Peter applies titles once tied to Israel, a chosen generation and royal priesthood, to scattered believers so that their lives would broadcast the praises of the God who called them.
+    - Theme: Christ's Example — When insulted, Christ did not insult in return or threaten while suffering, but entrusted himself to the God who judges justly.
+    - Theme: Atonement — Peter points to the tree where Jesus took the weight of our sins on himself as the reason believers can leave sin behind and live rightly, with his stripes bringing their healing.
+- [ ] 1PE 3: wives/husbands (3:1-7) and spirits in prison/baptism (3:19-21) debated; cautious wording.
+  - **1 Peter 3**
+    - Main idea: Wives are encouraged to win unbelieving husbands through godly conduct and inner character rather than outward adornment, and husbands are told to honor their wives with understanding as fellow heirs of grace.
+    - Main idea: All believers are called to unity, compassion and humility, repaying insults with blessing and pursuing peace, since the Lord watches over the righteous and hears their prayers.
+    - Main idea: Peter prepares readers for undeserved suffering by telling them to keep Christ set apart in their hearts, answer questions about their hope gently, and remember that Christ himself suffered and is now exalted.
+    - Takeaway: Peter shifts attention from hairstyles, gold and clothing to the hidden person of the heart. A settled, unassuming character is what God values highly, and it never wears out.
+    - Takeaway: How a husband treats his wife matters to God so much that it affects his prayers. Marriage is a partnership of shared grace, not domination.
+    - Takeaway: Responding to insults with blessing breaks the cycle of revenge. Peter presents this as part of the calling of every believer.
+    - Takeaway: A clear conscience matters when believers are slandered. Peter hopes that their good conduct in Christ will leave false accusers ashamed, so a consistent life backs up the reason they give for their hope.
+    - Takeaway: Christ's death was the innocent suffering for the guilty to bring us to God. Since he now sits at God's right hand over every power, suffering believers follow a Lord who has already prevailed.
+    - Theme: Inner Beauty — Peter moves the idea of adornment away from braided hair and gold to the hidden person of the heart, whose meek and quiet spirit God counts as very costly.
+    - Theme: Blessing — Rather than trading evil for evil, believers are called to answer hostility with blessing, a calling that itself leads to inheriting a blessing.
+    - Theme: Ready Witness — Believers should honor Christ as Lord in their hearts and always be ready to give a reason for their hope, gently and respectfully.
+- [ ] 2PE 3: 3:10-13 renewal vs destruction views; no end-times scheme presented.
+  - **2 Peter 3**
+    - Main idea: Peter writes to stir their memory of the prophets and apostles, warning that mockers will come in the last days, sneering that Christ's promised return has not happened.
+    - Main idea: Peter explains that the Lord measures time differently and holds back judgment out of patience, wanting people to repent, yet the day of the Lord will still arrive unexpectedly, like a thief.
+    - Main idea: Since the present world will be dissolved, believers should live holy lives while awaiting new heavens and a new earth, read Paul's letters with care, guard against error and keep growing in grace.
+    - Takeaway: Mockery of faith is nothing new. Those who assume the world will always run as it has forget that God's word brought it into being and has already judged it once through the flood.
+    - Takeaway: What looks like delay on God's part is often mercy. He does not keep time the way we do, and his patience gives people room to turn back to him.
+    - Takeaway: Knowing how the story ends should shape how we live now. Future hope is meant to produce holiness, peace and diligence today.
+    - Takeaway: Even the apostles admitted some Scripture is hard to understand. Humility and steadiness protect us from twisting it to our own harm.
+    - Takeaway: The Christian life is ongoing growth in grace and in knowing Jesus, not a finish line reached at conversion.
+    - Theme: God's Patience — Peter explains that what scoffers call slowness in keeping the promise is really the Lord's longsuffering, holding the door open for repentance.
+    - Theme: New Creation — Beyond the fire that dissolves the present heavens, Peter says God's promise points to new heavens and a new earth where righteousness is at home.
+    - Theme: Maturity — Peter's final instruction is that believers keep increasing in grace and in knowing Jesus Christ, the best protection against being swept away by error.
+- [ ] 3JN: v2 is a customary wish, not a prosperity promise.
+- [ ] JDG 5: violent victory song; Meroz curse and praise of Jael set in wartime context.
+  - **Judges 5**
+    - Main idea: Deborah and Barak sing praise to the LORD for Israel's victory, recalling how he marched out from Seir with earth and sky shaking before him.
+    - Main idea: The song describes how dangerous life had become until Deborah arose, then honors the tribes who volunteered and questions those like Reuben, Dan and Asher who stayed home.
+    - Main idea: It retells the battle at the Kishon and Jael's killing of Sisera, then pictures Sisera's mother waiting in vain for his return before closing with a prayer and forty years of rest.
+    - Takeaway: Victory leads to song. Remembering and celebrating what God has done is part of a healthy faith, not an afterthought.
+    - Takeaway: Willing participation is praised repeatedly, while those who sat on the sidelines are called out. God's work invites people to show up, not merely to have good intentions.
+    - Takeaway: The song links Israel's choosing of new gods with war at their gates, showing that spiritual drift and social collapse often travel together.
+    - Takeaway: The song lingers on Sisera's mother, waiting and assuring herself he is busy dividing plunder. It is a sobering glimpse of how war's cruelty and its grief touch families on every side.
+    - Theme: Willing Service — Deborah's song opens by blessing the LORD because Israel's leaders took the lead and the people volunteered freely.
+    - Theme: Indifference — Reuben lingered among the sheep pens listening to the flocks, full of deep thoughts but never joining the fight.
+    - Theme: Praise — The song ends by asking that the LORD's enemies perish while those who love him shine like the rising sun in its strength.
+- [ ] JDG 15: Samson's escalating revenge narrated, not modelled.
+  - **Judges 15**
+    - Main idea: Finding his wife given to another man, Samson burns the Philistines' grain fields, vineyards and olive groves using three hundred foxes with torches tied to their tails.
+    - Main idea: The Philistines burn his wife and her father, Samson strikes back with great slaughter, and the men of Judah hand him over bound to the Philistines.
+    - Main idea: The Spirit breaks Samson's ropes and he kills a thousand men with a donkey's jawbone; then, nearly dying of thirst, he cries to God, who provides water.
+    - Takeaway: Each act of revenge provoked another, with innocent people caught in the middle. Retaliation rarely ends where the person seeking it expects.
+    - Takeaway: Judah was so used to Philistine rule that its men handed over their own deliverer. Long oppression can make people prefer peace with the enemy over freedom.
+    - Takeaway: Right after his greatest victory, Samson felt weak and helpless. Spiritual high points can be followed quickly by moments of real need.
+    - Takeaway: Samson's thirst drove him to pray, and God answered with water. This is one of the few times Samson is shown calling on the LORD.
+    - Theme: Revenge — Samson tells the Philistines that because of what they have done, he will take vengeance on them before he stops.
+    - Theme: Complacency
+    - Theme: Dependence — Desperately thirsty after the battle, Samson calls on the LORD, and God splits open a hollow place at Lehi so water flows out.
+- [ ] JDG 16: Samson's death/prayer mixed with revenge; narrated judgment, not a model.
+  - **Judges 16**
+    - Main idea: Samson visits a prostitute in Gaza, escapes an ambush at night by ripping out the city gate, and later falls in love with Delilah, whom Philistine rulers bribe to uncover his secret.
+    - Main idea: After three false answers, worn down by Delilah's daily pressure, Samson reveals his Nazirite vow; she has his hair cut, his strength leaves because the LORD has left him, and he is blinded and imprisoned.
+    - Main idea: At a Philistine feast honoring Dagon, Samson prays for strength one last time and pulls down the pillars, killing the rulers and thousands of people along with himself.
+    - Takeaway: Samson treated his gift as if it were his own and kept walking closer to danger, a warning about assuming past strength will always be there.
+    - Takeaway: Delilah repeatedly showed she would betray him, yet Samson kept returning. Ignoring obvious warning signs in a relationship can lead to devastating loss.
+    - Takeaway: Samson did not realize the LORD had left him. Drifting from God can happen so gradually that a person only notices once the consequences arrive.
+    - Takeaway: Even blind and humiliated, Samson called on the LORD and was heard; his hair growing back hints that failure was not the end of God's dealings with him.
+    - Theme: Temptation — Delilah kept pressing Samson with her words every day until his spirit was worn out almost to death.
+    - Theme: Consequences — Waking up shaved, Samson expects to shake free as usual, unaware the LORD has left him, and the Philistines gouge out his eyes and set him grinding grain in a Gaza prison.
+    - Theme: Prayer — Blind and mocked at Dagon's feast, Samson asks the Lord GOD to remember him and give him strength once more, and his final act kills more Philistines than his whole life had.
+- [ ] JDG 19: rape and murder — sensitive for survivors; text condemns; v2 meaning debated.
+  - **Judges 19**
+    - Main idea: A Levite from Ephraim travels to Bethlehem to bring back his concubine, who had left him, and her father keeps delaying their departure with days of hospitality.
+    - Main idea: Avoiding a foreign city, the Levite stops in Gibeah of Benjamin, where no one takes them in until an old man from Ephraim offers his home for the night.
+    - Main idea: Men of Gibeah surround the house; the Levite forces his concubine out to them, she is abused all night and found unresponsive at the door, and he cuts her body into twelve pieces sent throughout Israel.
+    - Takeaway: The Levite assumed an Israelite town would be safer than a foreign one, but Gibeah behaved worse than outsiders. Belonging to God's people on paper does not guarantee godly behavior.
+    - Takeaway: The men in the house protected themselves by sacrificing the most vulnerable person present. The chapter exposes this cowardice without excusing it.
+    - Takeaway: The Levite's cold words to the woman lying at the threshold reveal a heart hardened toward her suffering. Scripture records this so readers feel its horror, not to normalize it.
+    - Takeaway: The violence against this woman is not hidden or softened. The Bible names evil honestly, which can comfort those whose own suffering has been ignored.
+    - Takeaway: Israel's reaction, that nothing like this had happened since the exodus, shows how far the nation had fallen from the people God had rescued from Egypt.
+    - Theme: Hospitality — The old man welcomes the travelers, promises to meet all their needs, and urges them not to spend the night in the open square.
+    - Theme: Moral Collapse — Worthless men of Gibeah surround the old man's house, pounding on the door and demanding the visiting man be brought out to them.
+    - Theme: Injustice — Everyone who saw the pieces of the woman's body said nothing this evil had happened since Israel left Egypt and urged the nation to respond.
+- [ ] JOS 1: "prosperous/good success" (v8) = success in the mission, not wealth.
+  - **Joshua 1**
+    - Main idea: After Moses dies, the LORD speaks to his assistant Joshua, ordering him to lead Israel across the Jordan into a land stretching from the desert and Lebanon to the Euphrates and the Mediterranean.
+    - Main idea: The LORD assures Joshua of His lasting presence and repeatedly calls him to firm courage, tying his success to carefully keeping and constantly reflecting on the law Moses gave.
+    - Main idea: Joshua prepares the people to cross in three days and reminds the eastern tribes of their promise to fight alongside their brothers, and they pledge full loyalty to him.
+    - Takeaway: Leaders change, but God's purposes keep moving forward. The death of Moses did not end God's plan; it opened the next chapter with a new leader under the same God.
+    - Takeaway: Courage here is not a personality trait Joshua already had but a response to God's presence. The command to be brave rests on the promise that God will not abandon him.
+    - Takeaway: Success in Joshua's task was tied to knowing and living by God's word, talking about it and thinking on it constantly, rather than to clever strategy or raw strength.
+    - Takeaway: The eastern tribes already had their land, yet they were asked to keep fighting until everyone else had rest too. Real community means not settling in while others still struggle.
+    - Theme: Courage — The LORD grounds His repeated call for Joshua to stand firm and not panic in one fact: wherever Joshua goes, his God goes along.
+    - Theme: God's Word — The book of the law was meant to stay on Joshua's lips and in his thoughts day and night, because doing what it said was the route to a successful mission.
+    - Theme: God's Presence — God promises Joshua that no enemy will be able to resist him for life, since the same God who stood by Moses will never walk away from him.
+- [ ] JOS 6, 8, 10: destruction of cities is a hard text; presented as a specific judgment, not a model.
+  - **Joshua 6**
+    - Main idea: The LORD tells Joshua that Jericho is already handed over and gives an unusual plan: march around the city once a day for six days with priests, trumpets and the ark.
+    - Main idea: On the seventh day Israel circles the city seven times, the people shout at the trumpet blast, and the walls collapse so the army can go straight in.
+    - Main idea: Jericho is devoted to destruction and its valuables given to the LORD's treasury, while Rahab and her family are rescued as promised; Joshua curses anyone who rebuilds the city.
+    - Takeaway: The victory was announced before the first march. Israel's task was not to win the battle but to obey and trust that God had already given them the city.
+    - Takeaway: Silence for six days required patience and restraint. Obeying God sometimes means following instructions that make little sense to us and waiting for His timing.
+    - Takeaway: The ark at the center of the procession showed that the LORD Himself was the one going against Jericho; the whole event was about His presence, not military skill.
+    - Takeaway: Jericho's destruction is a sobering picture of judgment. The text presents it as a specific act devoted to the LORD, not as a pattern for how people should treat their enemies.
+    - Takeaway: In the middle of judgment, one household found safety because of a promise kept. Rahab's rescue shows that God's people keep their word and that mercy can reach outsiders.
+    - Theme: Obedient Faith — When the priests blew the trumpets and the people gave a great shout, Jericho's wall fell flat and Israel went straight in.
+    - Theme: Promise Keeping — Joshua sent the same two spies who had sworn the oath to bring Rahab and her relatives out, and her family went on living in Israel because she had sheltered the messengers.
+    - Theme: Divine Judgment — Joshua declares Jericho and everything in it devoted to the LORD, sparing only Rahab and those sheltering in her house.
+- [ ] 2SA 3, 5: curse on Joab's house and David's multiple wives described, not approved; 5:6-8 obscure.
+  - **2 Samuel 3**
+    - Main idea: The long struggle between Saul's family and David's slowly tilts toward David, and the chapter lists six sons born to David by different wives during his years in Hebron.
+    - Main idea: After Ish-bosheth accuses Abner over Saul's concubine, Abner angrily switches sides, returns Michal to David, and persuades Israel's elders and Benjamin to accept David as king.
+    - Main idea: Joab secretly lures Abner back and murders him to avenge Asahel; David publicly mourns Abner, curses Joab's family line, and admits the sons of Zeruiah are too hard for him to control.
+    - Takeaway: Abner knew all along that the LORD had promised the kingdom to David, yet he only acted on it when his pride was hurt; knowing God's will is not the same as honoring it.
+    - Takeaway: Phaltiel walking behind Michal and weeping is a reminder that political deals often carry hidden human costs for people with no say in them.
+    - Takeaway: Joab used a private conversation at the gate as cover for revenge; personal grudges disguised as loyalty can do enormous damage.
+    - Takeaway: David's open mourning and fasting convinced the people he had no part in Abner's death; integrity is often shown by how we respond to wrongs done in our name.
+    - Takeaway: Even an anointed king felt weak before violent men and left final justice to the LORD; leaders do not have to pretend to have full control.
+    - Theme: God's Purposes — Abner tells the elders that the LORD promised to rescue Israel from the Philistines through his servant David, so they should make David king.
+    - Theme: Revenge — Joab draws Abner aside in Hebron's gate and stabs him in the belly to pay him back for killing Asahel.
+    - Theme: Integrity — Because David fasts and grieves openly, all Israel recognizes that the king had not ordered Abner's death.
+- [ ] 2SA 6: Uzzah's death hard; Michal's childlessness not called a judgment.
+  - **2 Samuel 6**
+    - Main idea: David leads a joyful procession to bring the ark of God to Jerusalem on a new cart, but when the oxen stumble Uzzah grabs the ark and the LORD strikes him dead.
+    - Main idea: Angry and afraid, David leaves the ark with Obed-edom for three months, and after hearing how the LORD blesses that household he brings it to Jerusalem with sacrifices and celebration.
+    - Main idea: David dances with all his strength before the LORD, and when Saul's daughter Michal mocks him for undignified behavior, he answers that he worships before the LORD who chose him.
+    - Takeaway: Uzzah's death is unsettling, yet it shows that God's holiness is real and not to be handled casually, even by well-meaning people in an exciting moment.
+    - Takeaway: David's honest anger and fear are recorded without being hidden; it is possible to struggle with God's actions and still keep moving toward him.
+    - Takeaway: The second attempt was marked by careful worship and sacrifice, suggesting that joy and reverence belong together in approaching God.
+    - Takeaway: David's generosity in giving food to every man and woman shows worship spilling over into care for the whole community.
+    - Takeaway: Michal cared about how a king should look, while David cared about the LORD watching; worship can feel embarrassing to others when it is wholehearted.
+    - Theme: God's Holiness — When Uzzah reaches out and grabs the ark as the oxen stumble, the LORD's anger burns and he dies beside it.
+    - Theme: Blessing — The LORD blesses Obed-edom and his whole household during the three months the ark stays in his home.
+    - Theme: Wholehearted Worship — Wearing a simple linen ephod, David dances before the LORD with every bit of his strength, and later tells Michal his celebration was aimed at the LORD who chose him.
+- [ ] 2SA 12: v23 debated re: infants who die; v31 torture vs forced labour translation issue.
+  - **2 Samuel 12**
+    - Main idea: The LORD sends Nathan with a story of a rich man stealing a poor man's only lamb; David angrily condemns the man, and Nathan declares that David is that man.
+    - Main idea: David confesses his sin and is told the LORD has removed it so he will not die, but the child born to Bathsheba becomes ill; David fasts and pleads, then worships when the child dies.
+    - Main idea: Bathsheba gives birth to Solomon, whom the LORD loves and names Jedidiah through Nathan, and David joins Joab to capture the Ammonite city of Rabbah.
+    - Takeaway: David saw injustice clearly in someone else's story but not in his own life; we often judge others' faults more quickly than we notice our own.
+    - Takeaway: The LORD reminded David of all he had already given him, revealing that sin often grows out of ingratitude and grasping for more.
+    - Takeaway: David's confession is short and direct without excuses, and forgiveness comes right away; honesty before God opens the door to mercy.
+    - Takeaway: Forgiveness did not erase every consequence; the chapter holds together God's mercy and the lasting damage sin causes in families.
+    - Takeaway: David prays hard while there is hope and then accepts the outcome with worship; grief and trust can live side by side.
+    - Theme: Confrontation — After David's angry verdict on the rich man, Nathan tells him plainly that he is the man in the story.
+    - Theme: Forgiveness — After David admits he sinned against the LORD, Nathan answers at once that the sin is taken away and that David himself will not be put to death.
+    - Theme: Consequences of Sin — Nathan tells David that because he despised the LORD and took Uriah's wife, the sword will never leave his family.
+- [ ] 2SA 13: rape of Tamar — sensitive; Tamar blameless.
+  - **2 Samuel 13**
+    - Main idea: David's son Amnon becomes obsessed with his half-sister Tamar and, following his cousin Jonadab's scheme, pretends to be sick so she will be sent to him, then rapes her despite her pleas.
+    - Main idea: Amnon's desire turns to hatred and he throws Tamar out; she mourns in torn robes, Absalom takes her in, and David is furious but does nothing.
+    - Main idea: Two years later Absalom invites the king's sons to a sheep-shearing feast, has Amnon killed, and flees to Geshur, while David grieves and later longs for Absalom.
+    - Takeaway: Amnon called his feelings love, but his actions showed selfish lust that quickly became hatred; real love does not use or discard people.
+    - Takeaway: Tamar spoke clearly against the wrong being done to her; the text honors her voice and shows that the shame belonged to Amnon, not to her.
+    - Takeaway: Jonadab's clever advice made evil easier; friends who help us get what we want, rather than what is right, can lead us into ruin.
+    - Takeaway: David's anger without action left a deep injustice unaddressed; when leaders fail to act, wounds can grow into worse violence.
+    - Takeaway: Absalom's hidden hatred festered for two years before exploding; unresolved bitterness can quietly plan its own destructive revenge.
+    - Theme: Sexual Violence — Ignoring Tamar's protests, Amnon uses his greater strength to overpower and rape her.
+    - Theme: Injustice — David hears everything that happened and becomes very angry, but the account records no action from him.
+    - Theme: Revenge — Absalom orders his servants to wait until Amnon is merry with wine and then strike him down on his command.
+- [ ] 2SA 16, 19: Ziba vs Mephibosheth unresolved; Shimei curse "of the LORD" is David's reading.
+  - **2 Samuel 16**
+    - Main idea: Ziba meets the fleeing David with donkeys and supplies and claims Mephibosheth stayed in Jerusalem hoping to regain Saul's kingdom, so David hastily gives Ziba all Mephibosheth's property.
+    - Main idea: Shimei, a man from Saul's family, curses David and throws stones at him, but David stops Abishai from killing him, saying the LORD may have sent this and may repay him with good.
+    - Main idea: In Jerusalem, Hushai convinces Absalom of his loyalty, and on Ahithophel's advice Absalom publicly sleeps with his father's concubines on the palace roof to make the break with David final.
+    - Takeaway: David made a major decision about Mephibosheth based on one side of the story during a crisis; stress and gratitude can push us into hasty judgments.
+    - Takeaway: David chose not to answer insult with violence, leaving room for the LORD to see his distress; humility under unfair criticism can be a form of trust.
+    - Takeaway: When his own son was seeking his life, David saw Shimei's curses in perspective; deeper pain can change how we weigh smaller offenses.
+    - Takeaway: Ahithophel's advice was highly respected, yet it led Absalom into a shameful public act; impressive wisdom without godliness can still lead people badly astray.
+    - Takeaway: Absalom's act on the roof echoes Nathan's earlier warning to David, showing how the consequences of sin can unfold in painful and public ways.
+    - Theme: Humility — David tells Abishai to leave Shimei alone and hopes the LORD will notice his misery and repay him with good for the cursing.
+    - Theme: Hasty Judgment
+    - Theme: Human Counsel — In those days Ahithophel's advice was treated as though someone had asked God directly, both by David and by Absalom.
+- [ ] 2SA 17: Ahithophel's suicide handled carefully.
+  - **2 Samuel 17**
+    - Main idea: Ahithophel advises Absalom to strike David at once with twelve thousand men while he is tired, but Hushai persuades Absalom to wait and gather all Israel, because the LORD had planned to defeat Ahithophel's good advice.
+    - Main idea: Hushai sends word through the priests' sons, who hide in a well in Bahurim to escape Absalom's men, and David crosses the Jordan safely; Ahithophel, rejected, goes home and takes his own life.
+    - Main idea: Absalom crosses the Jordan with Amasa as commander, while at Mahanaim Shobi, Machir and Barzillai bring beds, food and supplies for David's tired and hungry people.
+    - Takeaway: Behind the scenes of human scheming, the LORD was at work answering David's earlier prayer; God's purposes can move quietly through ordinary decisions.
+    - Takeaway: Hushai's advice appealed to Absalom's pride by imagining him leading a huge army; flattery can make bad plans sound better than good ones.
+    - Takeaway: An unnamed woman in Bahurim risked her safety to hide David's messengers; small acts of courage by ordinary people can matter greatly.
+    - Takeaway: Ahithophel's sad end shows how a person whose identity rested on being right and respected could be crushed when that was taken away.
+    - Takeaway: Help for David came from unexpected people, including an Ammonite and the man who had sheltered Mephibosheth; generosity often arrives from surprising places in hard times.
+    - Theme: Pride
+    - Theme: God's Sovereignty — Absalom and Israel's men prefer Hushai's advice because the LORD had determined to defeat Ahithophel's sound counsel and bring disaster on Absalom.
+    - Theme: Generosity — Shobi, Machir and Barzillai bring food and supplies because they see that David's people are hungry, tired and thirsty in the wilderness.
+- [ ] 1SA 15: Amalekite destruction incl. children (v3) ethically difficult; God "repenting" (v11, 35) vs v29.
+  - **1 Samuel 15**
+    - Main idea: Samuel relays the LORD's order for Saul to wipe out Amalek completely; Saul warns the Kenites away and defeats the Amalekites, but keeps King Agag alive and holds back the best livestock.
+    - Main idea: God tells Samuel he regrets making Saul king, and when Samuel confronts him, Saul claims obedience and blames the people, but Samuel declares that obeying matters more than sacrifice.
+    - Main idea: Saul admits he feared the people, yet seems most concerned with his public honor; Samuel announces the kingdom is torn from him, executes Agag, and never visits Saul again.
+    - Takeaway: Partial obedience that keeps the parts we like is still disobedience. Saul followed the instructions only where it cost him nothing.
+    - Takeaway: Religious activity cannot cover for ignoring what God has said; God wants listening hearts more than impressive offerings.
+    - Takeaway: Shifting blame and polishing excuses make sin worse, not better. Saul repeatedly pointed to the people instead of owning his choices.
+    - Takeaway: Caring more about what people think than what God says is a dangerous trap, especially for leaders, as Saul's fear and request for honor show.
+    - Takeaway: Doing what is right can still bring sorrow; Samuel grieved for Saul and cried out all night even while delivering God's verdict.
+    - Theme: Obedience — Samuel asks whether the LORD prefers burnt offerings to obedience, declaring that listening to him is better than the finest sacrifice.
+    - Theme: False Repentance — Saul's confession comes wrapped in excuses and requests, as he blames his fear of the people and then asks Samuel to protect his standing before the elders.
+    - Theme: God's Constancy — Samuel calls the LORD the Strength of Israel, who does not lie or reverse himself the way a human does, so the kingdom torn from Saul will go to a better neighbor.
+- [ ] 1SA 31: Saul's suicide handled plainly and with care.
+  - **1 Samuel 31**
+    - Main idea: The Philistines overpower Israel at Mount Gilboa, killing Jonathan and two other sons of Saul, and Saul is badly wounded by archers.
+    - Main idea: When his armor-bearer refuses to kill him, Saul falls on his own sword, and his armor-bearer follows him in death; Israelites in nearby towns flee and the Philistines occupy them.
+    - Main idea: The Philistines behead Saul and display his body on the wall of Beth-shan, but the brave men of Jabesh-gilead recover the bodies, bury them, and fast seven days.
+    - Takeaway: Saul's story ends in tragedy, a sober reminder that a life that began with great promise can unravel through repeated disobedience.
+    - Takeaway: The consequences of a leader's choices often fall on others too; Saul's sons, including faithful Jonathan, died beside him.
+    - Takeaway: Kindness remembered can inspire courage; the people of Jabesh, whom Saul once rescued, risked their lives to honor him in death.
+    - Takeaway: Mourning honestly, even for flawed people, is a fitting response to loss, as the men of Jabesh showed by burying and fasting.
+    - Theme: Tragic End — Saul, three of his sons and his armor-bearer all die on one day at Gilboa, closing the reign of Israel's first king in disaster.
+    - Theme: Defeat — Seeing Israel's army flee and Saul and his sons dead, Israelites abandon their cities and the Philistines move in.
+    - Theme: Loyalty — The brave men of Jabesh-gilead travel overnight to take down the bodies from the wall at Beth-shan, burn them and bury the bones, then fast for a week.
+- [ ] 1KI 18: killing of Baal prophets (v40) narrative within covenant law, not a model.
+  - **1 Kings 18**
+    - Main idea: In the third year of drought, Elijah meets Obadiah, a God-fearing palace official who hid a hundred prophets from Jezebel, and sends him to bring Ahab.
+    - Main idea: On Mount Carmel, Elijah challenges the people to stop wavering and proposes a test of fire, and Baal's prophets cry and cut themselves all day with no answer.
+    - Main idea: Elijah rebuilds the LORD's altar, soaks it with water, and prays, God's fire consumes everything, the people confess the LORD as God, and heavy rain finally returns.
+    - Takeaway: Obadiah served in a wicked king's household yet quietly protected God's prophets at great risk. Faithfulness can be lived out even in hostile workplaces.
+    - Takeaway: Ahab blamed Elijah for Israel's trouble, but Elijah pointed to abandoning God's commands as the real cause. We often blame the messenger instead of facing the problem.
+    - Takeaway: Elijah's question exposes the danger of trying to keep a foot in two camps. Sooner or later a decision about who we will follow has to be made.
+    - Takeaway: Elijah's prayer was short and focused on God being known, not on his own reputation. Effective prayer centers on God's name and people's hearts.
+    - Takeaway: Elijah kept sending his servant to look for rain seven times. Persistent prayer can continue even when the first signs are small or slow.
+    - Theme: Commitment — Elijah confronts the crowd on Carmel for wavering between the LORD and Baal and proposes that whichever god answers by fire be acknowledged as the true God.
+    - Theme: True God — The LORD's fire burns up the offering, the wood, the stones, the dust and the water in the trench, and the people fall face down declaring the LORD is God.
+    - Theme: Prayer — Elijah's evening prayer asks that the people recognize the LORD and have their hearts turned back, and later he prays bent to the ground on Carmel until a small cloud rises from the sea.
+- [ ] 1PE 3: wives/husbands passage — wording stays close to the text.
+  - **1 Peter 3**
+    - Main idea: Wives are encouraged to win unbelieving husbands through godly conduct and inner character rather than outward adornment, and husbands are told to honor their wives with understanding as fellow heirs of grace.
+    - Main idea: All believers are called to unity, compassion and humility, repaying insults with blessing and pursuing peace, since the Lord watches over the righteous and hears their prayers.
+    - Main idea: Peter prepares readers for undeserved suffering by telling them to keep Christ set apart in their hearts, answer questions about their hope gently, and remember that Christ himself suffered and is now exalted.
+    - Takeaway: Peter shifts attention from hairstyles, gold and clothing to the hidden person of the heart. A settled, unassuming character is what God values highly, and it never wears out.
+    - Takeaway: How a husband treats his wife matters to God so much that it affects his prayers. Marriage is a partnership of shared grace, not domination.
+    - Takeaway: Responding to insults with blessing breaks the cycle of revenge. Peter presents this as part of the calling of every believer.
+    - Takeaway: A clear conscience matters when believers are slandered. Peter hopes that their good conduct in Christ will leave false accusers ashamed, so a consistent life backs up the reason they give for their hope.
+    - Takeaway: Christ's death was the innocent suffering for the guilty to bring us to God. Since he now sits at God's right hand over every power, suffering believers follow a Lord who has already prevailed.
+    - Theme: Inner Beauty — Peter moves the idea of adornment away from braided hair and gold to the hidden person of the heart, whose meek and quiet spirit God counts as very costly.
+    - Theme: Blessing — Rather than trading evil for evil, believers are called to answer hostility with blessing, a calling that itself leads to inheriting a blessing.
+    - Theme: Ready Witness — Believers should honor Christ as Lord in their hearts and always be ready to give a reason for their hope, gently and respectfully.
+- [ ] 2KI 1: fire on the soldiers (10-12) — God backing his word, not a model for revenge.
+  - **2 Kings 1**
+    - Main idea: After King Ahaziah of Israel is injured in a fall, he sends messengers to ask Baal-zebub, the god of the Philistine city Ekron, whether he will recover.
+    - Main idea: The angel of the LORD sends Elijah to intercept the messengers with a pointed question about why the king ignores Israel's God, and a verdict that Ahaziah will die.
+    - Main idea: Two companies of fifty soldiers who order Elijah down are destroyed by fire, but the humble third captain is spared, and Elijah delivers the sentence in person before Ahaziah dies.
+    - Takeaway: When life turns frightening, where we go for answers reveals who we actually trust. Ahaziah's crisis exposed that Israel's God was not his first thought.
+    - Takeaway: God's word cannot be bullied into silence. The king tried to summon and control the prophet with soldiers, but the message stayed exactly the same.
+    - Takeaway: Humility changes the outcome. The third captain did not issue orders but pleaded for mercy, and his life and his men's lives were spared.
+    - Takeaway: God reassured Elijah not to be afraid before sending him into the king's presence, showing that courage for hard assignments comes from God's direction and care.
+    - Theme: False Refuge — Elijah's challenge in verse 3 exposes how insulting it was for Israel's king to consult Ekron's god Baal-zebub as if Israel had no God to ask.
+    - Theme: Humble Appeal — The third captain of fifty kneels before Elijah and asks for his men's lives, a sharp contrast to the two captains who barked orders.
+    - Theme: Prophetic Authority — Ahaziah dies just as the LORD's word through Elijah had said, and Jehoram takes the throne because Ahaziah had no son.
+- [ ] 2KI 2:23-24: "little children" likely youths; bears passage handled carefully.
+  - **2 Kings 2**
+    - Main idea: As God prepares to take Elijah up in a whirlwind, the two prophets travel from Gilgal through Bethel and Jericho to the Jordan, and Elijah parts the river with his rolled-up cloak.
+    - Main idea: Elisha asks for a double share of Elijah's spirit, sees Elijah taken up in a whirlwind with fiery chariot and horses, and parts the Jordan with Elijah's cloak.
+    - Main idea: Elisha's ministry begins: a fruitless search confirms Elijah is gone, Jericho's bad water is healed, and a crowd of youths who mock him at Bethel meets judgment.
+    - Takeaway: Faithfulness often looks like simply staying. Elisha kept walking beside Elijah when he was invited to stop, and that persistence placed him where God's next work began.
+    - Takeaway: Leaders pass on, but God remains. Elisha's question about where Elijah's God was shows that the power was never in the prophet or the cloak but in the LORD.
+    - Takeaway: Grief and calling can arrive together. Elisha tore his clothes in sorrow and then, in the same hour, picked up the work that was now his.
+    - Takeaway: God's power brings healing to ordinary needs. A city's poisoned water supply and barren land were restored, giving life where there had been loss.
+    - Takeaway: The chapter closes with a troubling scene: youths jeer at Elisha, he curses them in the LORD's name, and two bears maul forty-two of them. The text gives no further explanation, which reminds readers that the prophet's role was not to be treated lightly.
+    - Theme: Loyalty — Told three times to stay behind at Bethel, Jericho and the Jordan, Elisha swore by the LORD's life and his master's that he would not leave Elijah.
+    - Theme: Passing Leadership — When Elisha strikes the Jordan with Elijah's fallen mantle and asks for Elijah's God, the river parts, showing the same LORD now works through him.
+    - Theme: Restoration — Elisha throws salt into Jericho's spring and announces that the LORD has healed the waters so they bring no more death or barrenness.
+- [ ] 2KI 9-10: Jehu's violence/deceit not a model; 10:30 praise vs 10:29, 31.
+  - **2 Kings 9**
+    - Main idea: Elisha sends a young prophet to secretly anoint the army commander Jehu as king of Israel and commission him to destroy Ahab's dynasty for Jezebel's murder of the prophets.
+    - Main idea: Jehu races to Jezreel, kills King Joram of Israel with an arrow on Naboth's land, and has King Ahaziah of Judah struck down as he flees.
+    - Main idea: Jezebel, painted and defiant, taunts Jehu from a window; her servants throw her down, and dogs consume her body, fulfilling Elijah's earlier prophecy.
+    - Takeaway: God sees the blood of the innocent even when years pass. The death of Naboth and the persecuted prophets were remembered and answered.
+    - Takeaway: There is no real peace while serious evil is left unaddressed. Jehu answered Joram's question about peace by naming Jezebel's idolatry and sorcery.
+    - Takeaway: God's word through his prophets proves true in the end, even when fulfillment is delayed. Jezebel's grim fate matched what Elijah had said.
+    - Takeaway: Being allied with wrongdoing can pull us into its consequences. Ahaziah of Judah died because he was close to Ahab's house at the moment of judgment.
+    - Theme: Divine Justice — Jehu orders Joram's body thrown onto Naboth's field, recalling the LORD's promise to repay Ahab there for Naboth's blood.
+    - Theme: Fulfilled Prophecy — When only Jezebel's skull, feet and hands are found, Jehu recognizes Elijah's word that dogs would eat her in Jezreel.
+    - Theme: Defiance — Jezebel paints her eyes, arranges her hair, and from the window taunts Jehu by comparing him to Zimri, who killed his master.
+- [ ] 2KI 16:3, 21:6: "pass through the fire" generally child sacrifice.
+  - **2 Kings 16**
+    - Main idea: Ahaz becomes king of Judah and abandons David's example, following Israel's kings, offering his son in fire, and sacrificing at pagan shrines.
+    - Main idea: When Syria and Israel attack Jerusalem, Ahaz declares himself Assyria's servant and pays its king with temple and palace silver and gold, and Assyria conquers Damascus.
+    - Main idea: After visiting Damascus, Ahaz has a copy of a foreign altar built, moves the LORD's bronze altar aside, and strips and rearranges temple furnishings to please Assyria.
+    - Takeaway: Imitating the culture around us can lead to unthinkable places. Ahaz adopted the practices of nations God had driven out, even sacrificing his own son.
+    - Takeaway: Seeking rescue from human powers instead of God can cost our identity. Ahaz called himself Assyria's servant and son, and paid with what was set apart for God.
+    - Takeaway: Worship can be quietly reshaped by admiration for worldly power. A foreign design took center place while the LORD's altar was pushed to the side.
+    - Takeaway: Spiritual leaders must sometimes resist those in power. Urijah the priest simply did whatever the king commanded, helping corrupt the temple's worship.
+    - Theme: Compromise
+    - Theme: Misplaced Trust — Ahaz calls himself Assyria's servant, pays for help with silver and gold taken from the temple and palace, and Assyria then conquers Damascus and kills Rezin.
+    - Theme: Corrupted Worship — Ahaz pushes the LORD's bronze altar off to the north side and orders Urijah to offer the daily sacrifices on his new Damascus-style altar.
+- [ ] NUM 12: identity of the Cushite wife left open.
+  - **Numbers 12**
+    - Main idea: Miriam and Aaron criticize Moses over his Cushite wife and question whether the LORD speaks only through him, while the text notes Moses was the humblest man on earth.
+    - Main idea: The LORD calls the three siblings to the tent and explains that he speaks to Moses directly and clearly, unlike other prophets, and asks why they were not afraid to criticize his servant.
+    - Main idea: Miriam is struck with a skin disease as the cloud lifts, Aaron pleads for her, Moses prays for her healing, and she is confined outside the camp for a week while Israel waits.
+    - Takeaway: Complaints about one issue can hide a deeper struggle. Miriam and Aaron raised Moses' marriage, but their real question was about status and influence.
+    - Takeaway: Moses did not defend himself. God noticed the criticism and dealt with it, showing that humble people can leave their defense to him.
+    - Takeaway: Speaking against someone God has appointed is treated as a serious matter. Careless words about others are heard by the LORD.
+    - Takeaway: Moses immediately prayed for the sister who had wronged him. Interceding for those who hurt us reflects a heart shaped by God.
+    - Takeaway: The whole nation waited a week rather than leave Miriam behind. Discipline was real, but it aimed at restoration, and the community made room for her return.
+    - Theme: Humility — The narrator breaks into the story to note that Moses had less self-importance than anyone on earth, which helps explain why he made no reply to his siblings.
+    - Theme: Revelation — The LORD spoke with Moses directly and plainly rather than through riddles, dreams or visions as with other prophets.
+    - Theme: Intercession — When Miriam became diseased, Moses called out and begged God to heal her right away.
+- [ ] NUM 25: Phinehas's act not a model for personal violence.
+  - **Numbers 25**
+    - Main idea: Camped at Shittim, Israelite men begin sleeping with Moabite women, who invite them to sacrifice to their gods, and Israel joins in worshiping Baal of Peor, provoking the LORD's anger.
+    - Main idea: As the people weep at the tabernacle, an Israelite leader brazenly brings a Midianite woman into his tent; Phinehas the priest kills them both, and a plague that killed 24,000 stops.
+    - Main idea: The LORD honors Phinehas by promising the priesthood to his family line for all time, then names Midian as Israel's enemy because its schemes, including Cozbi's part, drew Israel into the Peor disaster.
+    - Takeaway: Balaam's curses failed, but Israel was still harmed by its own choices. Outside threats can be less dangerous than compromise from within.
+    - Takeaway: Sexual sin and idolatry were tied together here. What begins as attraction or social invitation can lead the heart into worship of other gods.
+    - Takeaway: Zimri sinned openly while others were grieving before God. Public defiance of God in a time of repentance showed how deep the rebellion ran.
+    - Takeaway: The text presents Phinehas' zeal as turning away God's wrath. Within its setting, it shows how seriously God viewed this betrayal of the covenant.
+    - Theme: Idolatry — Israel attached itself to Baal of Peor, eating sacrifices and bowing down to Moabite gods, and the LORD's anger burned.
+    - Theme: Zeal — The LORD said Phinehas turned away his anger because Phinehas was jealous for God's honor among the people.
+    - Theme: Priestly Covenant — The LORD rewarded Phinehas with his covenant of peace, a pledge that the priesthood would remain with him and his family line permanently.
+- [ ] NUM 31: killing of Midianite boys/women deeply troubling; presented as judgment tied to Peor.
+  - **Numbers 31**
+    - Main idea: At the LORD's command, Moses sends twelve thousand men, a thousand from each tribe, with Phinehas the priest, to bring judgment on Midian; they kill its men, five kings and Balaam, and take captives and plunder.
+    - Main idea: Moses is angry that the women were spared, since they had led Israel into sin at Peor on Balaam's advice, and he orders the killing of the boys and the women who had been with men, followed by seven days of purification.
+    - Main idea: The plunder is counted and split between the soldiers and the rest of Israel, with set shares for the priest and the Levites, and the officers, finding no soldier missing, bring gold to the LORD.
+    - Takeaway: The campaign is framed as the LORD's response to what Midian did at Peor. Luring God's people into idolatry is treated as a grave wrong against him, not a minor social offense.
+    - Takeaway: Balaam, who once spoke God's blessings, died among Israel's enemies. Having said true words about God does not protect someone who later works against his people.
+    - Takeaway: The violence of this chapter is hard to read, and Scripture does not ask readers to treat it lightly. It belongs to a specific moment of judgment, not to a pattern for God's people today.
+    - Takeaway: The spoils were shared between those who fought and those who stayed, with a portion set aside for God. The whole community and its worship benefited, not only the warriors.
+    - Takeaway: When no soldier was lost, the officers responded with a gift to God. Recognizing his protection naturally leads to gratitude expressed in giving.
+    - Theme: Divine Judgment — Moses told the people to arm men to carry out the LORD's vengeance on Midian.
+    - Theme: Ritual Purity — Returning soldiers must remain outside camp for a week and be cleansed on the third and seventh days, and captured goods are put through fire or water depending on the material.
+    - Theme: Thanksgiving — When the count showed that not one soldier was missing, the officers gave gold jewelry to the LORD, and it was kept in the tabernacle as a reminder for Israel.
+- [ ] DEU 2, 3, 7, 20: destruction of Sihon/Og/Canaanite populations ethically hard; described, not commended.
+  - **Deuteronomy 2**
+    - Main idea: After long years circling Mount Seir, Israel is told to move north but not to fight Edom, Moab or Ammon, because God had already given those relatives their own lands.
+    - Main idea: The thirty-eight years between Kadesh-barnea and the brook Zered end with the death of the entire generation of fighting men, just as God had sworn.
+    - Main idea: When Sihon king of Heshbon refuses Israel's peaceful request to pass through, God hands him and his land over to Israel in battle at Jahaz.
+    - Takeaway: God sets boundaries for other nations too. He gave Esau, Moab and Ammon their lands, showing that his rule and generosity reach beyond Israel alone.
+    - Takeaway: Through forty hard years in the wilderness Israel lacked nothing. God's attention to their daily journey shows he notices the long, ordinary stretches of life, not just the dramatic moments.
+    - Takeaway: God's word of judgment at Kadesh came true over decades. Delay does not mean he has forgotten what he said, whether in warning or in promise.
+    - Takeaway: Israel offered peace and fair payment before any fighting, but Sihon chose war. The text presents his defeat as God's doing, not Israel's own strength.
+    - Theme: Faithful Provision — Moses points out that the LORD had watched over Israel's forty-year trek through the wilderness and blessed their work, which is why they could afford to pay Edom for food and water.
+    - Theme: Divine Boundaries — Israel had to leave Moab alone because the Lord himself had assigned Ar to Lot's descendants, so other peoples' borders also rested on God's gift.
+    - Theme: Judgment Fulfilled — Thirty-eight years passed from Kadesh-barnea to the brook Zered, until every fighting man of that generation had died as God had sworn.
+- [ ] DEU 7, 11, 28, 30: blessings/rain/restoration are covenant terms for Israel, not personal prosperity guarantees.
+  - **Deuteronomy 7**
+    - Main idea: Israel is commanded to destroy the seven nations of Canaan, avoid marrying them, and tear down their altars and idols so they will not be drawn into other gods.
+    - Main idea: Moses explains that God chose Israel as his own people not because they were many, for they were the smallest, but simply because he loved them and kept his oath.
+    - Main idea: If Israel obeys, God promises fruitfulness, health and victory, driving out the nations gradually, and Israel must burn idols without keeping their silver or gold.
+    - Takeaway: God's choice of Israel rested on his love and faithfulness, not their size or merit. Being loved by God is a gift that humbles rather than flatters.
+    - Takeaway: God's faithfulness is not fragile: his covenant kindness reaches across a thousand generations, yet he also personally confronts those who hate him. His love and his justice stand side by side.
+    - Takeaway: Close ties that pull the heart away from God were treated as a serious danger. What we bind ourselves to tends to shape what we worship.
+    - Takeaway: Fear of a stronger enemy is answered by memory: remembering what God did to Pharaoh was meant to steady Israel facing nations larger than themselves.
+    - Takeaway: God's timing can be gradual on purpose. Driving out the nations little by little protected Israel from wild animals overrunning an empty land.
+    - Theme: Gracious Choice — Israel's small numbers show that the Lord's choice of them sprang from his own love and his oath to their fathers, not from anything impressive about them.
+    - Theme: Covenant Faithfulness — Moses describes the Lord as utterly reliable, a God whose covenant loyalty toward people who love and obey him stretches across a thousand generations.
+    - Theme: Idolatry — Israel must burn the carved idols and not covet their silver or gold, since taking it would trap them in something God detests.
+- [ ] DEU 19: eye for eye limits judicial punishment; not personal revenge.
+  - **Deuteronomy 19**
+    - Main idea: Israel must set apart three cities of refuge, with more later, where someone who killed a neighbor accidentally can flee from the avenger of blood.
+    - Main idea: A deliberate murderer who runs to a refuge city must be handed back by the elders for justice, and no one may move a neighbor's ancient boundary marker.
+    - Main idea: Two or three witnesses are required to establish guilt, and a false witness must receive the very penalty he intended for the accused.
+    - Takeaway: God's law cares about the difference between accident and malice. The refuge cities kept an innocent person from being killed in the heat of anger.
+    - Takeaway: Mercy for the accidental killer did not mean shelter for the murderer. Justice and compassion were both protected.
+    - Takeaway: Lying about someone in court is treated as a serious attack. The liar was to suffer what he tried to bring on the other person.
+    - Takeaway: Even something as quiet as moving a boundary stone was a real injustice, because it stole a neighbor's inheritance.
+    - Theme: Refuge — A man chopping wood whose axe head flies off and kills his neighbor may run to one of the refuge cities and live.
+    - Theme: Innocent Blood
+    - Theme: Truthfulness — If a witness is shown to have lied against his brother, the judges must do to him what he planned to do to the other man.
+- [ ] DEU 21: captive wife, rebellious son hard texts; v23 cited in Gal 3:13.
+  - **Deuteronomy 21**
+    - Main idea: When an unsolved murder is found in a field, the elders of the nearest town must perform a ritual with a heifer and declare their innocence, asking God to forgive the land.
+    - Main idea: Laws restrict how a man treats a captive woman he marries, protect the firstborn son of an unloved wife, and address a persistently rebellious son.
+    - Main idea: The body of an executed criminal hung on a tree must be buried the same day, because one who is hanged is under God's curse.
+    - Takeaway: A community bears some responsibility for violence in its midst, even when the killer is unknown. Innocent blood could not simply be ignored.
+    - Takeaway: Within a harsh ancient practice, the law set limits: a captive woman was given time to grieve and could not be sold or treated as property afterward.
+    - Takeaway: A father's personal feelings could not override his son's rights. Favoritism in a family was not allowed to rob the firstborn of his inheritance.
+    - Takeaway: Parents did not hold the power of life and death on their own; even a rebellious son's case had to go before the town elders.
+    - Takeaway: Paul later points to the curse on one hanged on a tree to explain how Christ took a curse on our behalf, giving this law a deeper echo.
+    - Theme: Innocent Blood — By washing their hands over the heifer, the nearest town's elders testified they had no part in the killing and asked the LORD not to charge the death against Israel.
+    - Theme: Firstborn Rights — A man with two wives had to give the double share to his actual firstborn son, even when that son's mother was the wife he did not love.
+    - Theme: Curse — A body hanged on a tree must not stay there overnight, since one who is hanged is cursed by God and would defile the land.
+- [ ] DEU 22: sexual-conduct laws sensitive (25-27 protects victim); v5 application debated.
+  - **Deuteronomy 22**
+    - Main idea: Israelites must return lost animals and property to their neighbors, help lift fallen animals, spare a mother bird, and build a railing around a flat roof.
+    - Main idea: Several laws keep distinct categories apart, forbidding cross-dressing, mixed seed in vineyards, mixed plowing teams and mixed fabrics, and requiring tassels on clothing.
+    - Main idea: Laws on marriage and sexual sin cover false accusations against a bride, adultery, intercourse with an engaged woman, rape, and seduction of an unengaged woman.
+    - Takeaway: Loving a neighbor includes small, practical acts, like returning what they have lost. Looking the other way is not an option.
+    - Takeaway: Safety is a form of love. Building a railing on a roof showed responsibility for the lives of guests and neighbors.
+    - Takeaway: Even a mother bird was to be treated with restraint, suggesting that God cares how we use creation, not only whether we use it.
+    - Takeaway: A husband who slandered his wife was punished and lost the right to divorce her, showing that God takes damage to a person's reputation seriously.
+    - Takeaway: When a woman was assaulted in a field where no one could hear her cry, she was to be treated as fully innocent, like a murder victim.
+    - Theme: Neighborly Duty — Finding a neighbor's stray ox or sheep meant taking responsibility for it, even keeping it at home until the owner came looking, rather than acting as if it went unnoticed.
+    - Theme: Safety — A new house needed a protective wall around its flat roof, so the owner would not carry guilt for a death if someone fell from it.
+    - Theme: Protection of Victims — A betrothed woman attacked in the open country has done nothing deserving death, because she cried out and no one was there to rescue her.
+- [ ] DEU 24: divorce law discussed by Jesus (Matt 19, Mark 10); no settled position.
+  - **Deuteronomy 24**
+    - Main idea: A divorced woman who remarries may not later return to her first husband, and a newly married man is freed from war and duties for a year to bring his wife joy.
+    - Main idea: Laws forbid taking a millstone as collateral or kidnapping a fellow Israelite, and require respecting the dignity of borrowers and paying poor workers the same day.
+    - Main idea: Each person dies for his own sin only, justice must not be twisted for foreigners, orphans or widows, and leftover harvest is to be left for them.
+    - Takeaway: A new marriage deserved time and attention. Giving a husband a year at home to make his wife happy shows God values the health of marriages.
+    - Takeaway: Lenders were not allowed to strip a person of what they needed to live, like a millstone or a cloak for the night. Need limited what could be demanded.
+    - Takeaway: Letting a borrower bring out his own pledge, rather than barging into his home, protected his dignity even in debt.
+    - Takeaway: Paying workers promptly matters to God. Withholding a poor laborer's wages even overnight could cause real harm.
+    - Takeaway: Leaving some of the harvest behind was a built-in way to share. Remembering their own slavery was meant to move Israel to make room for others.
+    - Theme: Workers' Rights — A poor hired worker must be paid his wages before sundown that same day, since he is counting on them.
+    - Theme: Personal Responsibility — Parents are not to be executed for their children's crimes, nor children for their parents'; each dies for his own sin.
+    - Theme: Gleaning — A forgotten sheaf in the field must be left for the foreigner, the orphan and the widow rather than collected.
+- [ ] DEU 28: siege cannibalism graphic.
+  - **Deuteronomy 28**
+    - Main idea: If Israel faithfully obeys, God promises blessing in city and field, family, herds and harvests, victory over enemies, and a place of honor among the nations.
+    - Main idea: If Israel disobeys, matching curses will follow: disease, drought, defeat, losing homes and families to others, and eventually exile to a foreign nation.
+    - Main idea: Moses describes a ruthless foreign invader, a siege so desperate that parents eat their children, and scattering among the nations where Israel would find no rest.
+    - Takeaway: These promises and warnings belong to God's covenant with Israel in the land. They show his seriousness about faithfulness, not a formula for personal wealth.
+    - Takeaway: The failure named here is not only rule-breaking but a lack of gladness. Taking God's generous gifts for granted, with no grateful heart toward him, is treated as a serious matter, not a minor mood.
+    - Takeaway: The curses largely reverse the blessings, showing that turning from God undoes the very good he intended to give.
+    - Takeaway: The picture of fear by day and night, longing for morning and then for evening, captures how life without God's protection becomes restless and anxious.
+    - Takeaway: The horror of these warnings reveals how much is at stake when a people abandon God. Scripture does not soften the cost of covenant unfaithfulness.
+    - Theme: Blessing — If Israel obeys, the Lord will make them the head and not the tail, always on top and never at the bottom.
+    - Theme: Consequences — If Israel refuses to obey, every one of these curses will chase them down and catch up with them.
+    - Theme: Joyful Service — Because Israel did not serve God gladly and joyfully when they had plenty, they would end up serving enemies in hunger and want.
+- [ ] DEU 32: v8 textual variant; "devils" (v17) debated; vengeance imagery (41-42).
+  - **Deuteronomy 32**
+    - Main idea: In his song, Moses praises God as the faithful, just Rock and recalls how he found Israel in the wilderness and cared for them like an eagle over its young.
+    - Main idea: Grown fat and comfortable, Israel abandons the God who made them for new gods, so the Lord resolves to hide his face and bring severe judgment on them.
+    - Main idea: God declares that he alone kills and makes alive, promises to vindicate his servants and avenge their enemies, and then tells Moses to climb Mount Nebo to view the land and die.
+    - Takeaway: God's character is steady and trustworthy. Calling him the Rock pictures someone whose ways are fair, true and without wrong.
+    - Takeaway: God's tender care is described in vivid images: guarding Israel like the pupil of his eye and carrying them like an eagle spreading its wings.
+    - Takeaway: Abundance can lead people to forget the one who gave it. Israel grew fat, kicked and scorned the Rock who saved them.
+    - Takeaway: Vengeance belongs to God, not to us. He sees wrongs and will deal with them in his time.
+    - Takeaway: God's words are not empty or trivial. Moses calls them the people's very life, worth setting their whole hearts on.
+    - Theme: God's Reliability — Moses opens the song by calling God the Rock, an image of unshakable dependability, and declares that nothing he does is crooked or unfair, so Israel should proclaim his greatness.
+    - Theme: Ingratitude — Israel grew fat and rebellious, deserting the God who made them and treating the Rock of their salvation with contempt.
+    - Theme: Divine Sovereignty — God declares there is no other god beside him; he puts to death and gives life, wounds and heals, and none can escape his hand.
+- [ ] 1CH 4: Jabez prayer (9-10) kept descriptive; no prosperity promise.
+  - **1 Chronicles 4**
+    - Main idea: More of Judah's clans are listed, and in the middle the record pauses on Jabez, a man named for his mother's pain, who asked God for blessing and protection and was answered.
+    - Main idea: Further Judah families are noted along with their trades, including craftsmen, linen workers and potters who worked for the king, plus Mered's marriage to Bithiah, Pharaoh's daughter.
+    - Main idea: Simeon's tribe is traced with its towns, and the chapter tells how some Simeonites took pastureland near Gedor in Hezekiah's day and others struck the surviving Amalekites at mount Seir.
+    - Takeaway: Jabez began life with a name tied to sorrow, yet he turned to the God of Israel in prayer. A painful start does not have to define how someone relates to God.
+    - Takeaway: Jabez's prayer is reported, not offered as a formula. What stands out is that he took his hopes and fears to the God of Israel and found him willing to listen.
+    - Takeaway: Potters, linen workers and craftsmen earn a place in the record alongside princes. Ordinary skilled work is part of the life of God's people and is worth remembering.
+    - Takeaway: Simeon's smaller numbers are noted honestly next to Judah's growth. Not every family or tribe flourishes in the same way, and the record does not pretend otherwise.
+    - Theme: Answered Prayer — The genealogy pauses to tell how Jabez, named for his mother's sorrow, brought his hopes for land and safety from harm to Israel's God and was answered.
+    - Theme: Meaningful Work
+    - Theme: Inheritance — Simeonites seeking pasture found wide, quiet, good land near Gedor and settled there, describing how the tribe gained room for its flocks.
+- [ ] 1CH 10: Saul's suicide described; "all his house died" (v6) vs genealogies in ch 8-9.
+  - **1 Chronicles 10**
+    - Main idea: Israel was routed by the Philistines on Mount Gilboa, where Saul's three sons died and the wounded Saul took his own life to avoid being abused by the enemy.
+    - Main idea: The Philistines stripped Saul's body and displayed his armor and head in their temples, but brave men of Jabesh-gilead recovered the bodies, buried them and fasted seven days.
+    - Main idea: The chronicler explains that Saul died because he broke faith with the LORD, ignored his word and consulted a medium, so the LORD gave the kingdom to David son of Jesse.
+    - Takeaway: Saul's end is told without glamour: defeat, wounds, despair and a scattered people. Turning away from God can leave a leader with nowhere to turn in the hour of crisis.
+    - Takeaway: The text names Saul's core failure as not seeking the LORD. What a person turns to for guidance when afraid reveals where real trust lies.
+    - Takeaway: The men of Jabesh-gilead risked themselves to give Saul and his sons a decent burial. Honoring the dead and showing loyalty can be acts of courage and kindness.
+    - Takeaway: Even through a tragic defeat, the chapter says the LORD turned the kingdom to David. Human failure does not stop God from carrying out his purposes.
+    - Theme: Seeking God — Saul consulted a medium and did not ask the LORD for guidance, which the text gives as a reason for his death.
+    - Theme: Disobedience — Saul died for his unfaithfulness against the LORD, specifically for failing to keep the word the LORD had given.
+    - Theme: Honor — When Jabesh-gilead hears what happened to Saul, its bravest men retrieve the royal bodies, bury the bones beneath an oak and fast for seven days.
+- [ ] 1CH 22, 28: prosperity/"not fail thee" promises applied to Solomon, not retargeted.
+  - **1 Chronicles 22**
+    - Main idea: David declared Ornan's site the place for the LORD's house and began gathering workers, stone, iron, bronze and cedar in huge quantities because Solomon was young.
+    - Main idea: David tells Solomon he had hoped to build the temple himself but was refused because of the blood shed in war; Solomon, whose name suggests peace, would build it instead and be established as God's son.
+    - Main idea: David charged Solomon to obey God's law, be strong and get to work, and told Israel's leaders to help him and devote themselves to seeking the LORD.
+    - Takeaway: David could not build the temple, but he prepared generously so his son could. We can serve God's purposes even in work we will not see completed.
+    - Takeaway: God's reason for choosing Solomon was tied to peace rather than war. The kind of house God wanted called for a builder whose reign reflected rest.
+    - Takeaway: David prayed that God would give Solomon wisdom and understanding to keep the law. Ability to build mattered less than a heart that followed God.
+    - Takeaway: Before telling the leaders to build, David told them to set their hearts on seeking God. Projects for God flow best from devotion to God.
+    - Theme: Preparation — Knowing Solomon was young and the LORD's house had to be magnificent, David stockpiled materials before he died.
+    - Theme: Peace — God promised David a son who would be a man of rest, named Solomon, under whom Israel would have peace and quiet.
+    - Theme: Courage — David urged Solomon to keep the LORD's laws given through Moses and to be strong and brave without fear or discouragement.
+- [ ] PSA 129, 137 (7-9), 139 (19-22), 140 (9-11), 149 (6-9): imprecations/judgment presented as honest lament or historical setting, not license for revenge/violence.
+  - **Psalms 129**
+    - Main idea: Israel is invited to recall how often enemies have attacked it since its earliest days, yet those enemies never finally won.
+    - Main idea: The nation's suffering is pictured as plowmen cutting long furrows across its back, but the righteous LORD has cut the ropes of the wicked.
+    - Main idea: The psalmist prays that those who hate Zion will be put to shame and wither like rooftop grass that no one harvests or blesses.
+    - Takeaway: Looking back over a long history of pain can also reveal a history of survival, because God did not allow the oppressors the last word.
+    - Takeaway: Scripture does not hide how deeply suffering can wound; the image of plowed-up backs names the pain honestly before speaking of rescue.
+    - Takeaway: Deliverance here rests on God's righteousness: because he is just, he breaks the hold that cruel people have on others.
+    - Takeaway: The prayer against Zion's enemies brings anger to God rather than taking revenge, asking that hatred toward his people would come to nothing.
+    - Theme: Endurance — Though enemies have attacked Israel since its earliest days, they have never gained the final victory.
+    - Theme: Deliverance — Israel's survival is credited to the righteous LORD, who severs the cords of the wicked and so breaks the hold the oppressors had over his people.
+    - Theme: Divine Justice — Haters of Zion are compared to grass on a housetop that dries up before it grows and fills no harvester's hand.
+- [ ] 1CH 25 keyTakeaways[1]: whether Heman's daughters are among the musicians (v6) unclear; item says his "children".
+  - **1 Chronicles 25**
+    - Main idea: David and the army leaders set apart the families of Asaph, Heman and Jeduthun to lead worship with harps, lyres and cymbals, described as prophesying in song.
+    - Main idea: Heman, the king's seer, had fourteen sons and three daughters who served in music under their father, and in all 288 trained musicians served.
+    - Main idea: The musicians drew lots for twenty-four rotating groups of twelve, with young and old, teachers and students, treated alike.
+    - Takeaway: Music in the temple is connected with speaking God's word and giving thanks. Worship through song can carry real spiritual weight, not just set a mood.
+    - Takeaway: Heman's household of fourteen sons and three daughters is presented as God's gift, and his children made music in the temple under his guidance. A family can share in serving God together.
+    - Takeaway: The musicians were instructed and skilled. Preparation and practice are fitting ways to honor God with our gifts.
+    - Takeaway: Teacher and student, small and great, drew lots on the same terms. In worship, experience and status do not create a separate class of people before God.
+    - Theme: Prophetic Praise — Jeduthun directs his six sons as they prophesy with the harp, a ministry aimed at thanking and honoring the LORD, alongside Asaph's and Heman's families.
+    - Theme: Equality — The musicians cast lots for their duties, small and great alike, teacher and pupil together.
+    - Theme: Skill — Together with relatives trained in songs for the LORD, the skilled musicians numbered two hundred eighty-eight.
+- [ ] JOB 31: self-curse oaths are an ancient legal form.
+  - **Job 31**
+    - Main idea: Job lists possible sins, including lust, deceit and adultery, and calls down curses on himself if he has done any of them, inviting God to weigh him fairly.
+    - Main idea: He insists he treated servants as equals before their common Maker, fed the poor and orphans, clothed the needy, and refused to trust in wealth or worship the sun and moon.
+    - Main idea: Job denies gloating over enemies or hiding sin, welcomes strangers, then signs his defense and asks God to answer him, and his words end.
+    - Takeaway: Purity starts with what we choose to look at and dwell on. Job made a firm decision about his eyes long before any outward action.
+    - Takeaway: Every person, whether servant or master, was formed by the same God. That shared origin is a strong reason to treat people fairly in disputes.
+    - Takeaway: Faith that hoards is incomplete. Job connects loyalty to God with sharing food, clothing and shelter with orphans, widows and travelers.
+    - Takeaway: Trusting money can be a quiet form of idolatry. Job places making gold his confidence alongside worshiping heavenly bodies as a betrayal of God.
+    - Takeaway: Integrity includes the heart's hidden reactions. Job refused even to rejoice when someone who hated him suffered or to wish a curse on him.
+    - Theme: Purity — Job says he bound his eyes by a covenant not to gaze at a young woman, and he accepts judgment if his heart ever followed his eyes or he lurked at a neighbor's door.
+    - Theme: Human Dignity — Job asks whether the same God who formed him in the womb did not also form his servant there.
+    - Theme: Generosity — Job claims that the poor were warmed by the fleece of his sheep and blessed him for it.
+- [ ] EST 9: violence presented as recorded; self-defense and no plunder stressed.
+  - **Esther 9**
+    - Main idea: On the day the Jews' enemies hoped to destroy them, the situation is reversed; officials help the Jews, who defend themselves and defeat those who sought their harm.
+    - Main idea: At Esther's request a second day is granted in Shushan and Haman's sons are hanged, while across the provinces the Jews refrain from taking any plunder.
+    - Main idea: Mordecai and Esther send letters setting the fourteenth and fifteenth of Adar as yearly days of Purim, named for the lot Haman cast, and the Jews commit themselves and their descendants to keep them.
+    - Takeaway: The story stresses reversal: the day meant for the Jews' destruction became the day of their deliverance. Hopeless situations are not always final.
+    - Takeaway: The Jews repeatedly refuse to touch the spoil. Their fight was for survival, not for profit, which sets limits on what they were seeking.
+    - Takeaway: Remembering rescue matters. Purim was established so that every generation and family would recall how sorrow was turned into joy.
+    - Takeaway: Rest is part of how the story ends. Once the danger passes, the Jews stop, rest and feast together, a reminder that relief is meant to be received and marked rather than hurried past.
+    - Takeaway: This chapter records painful violence alongside deliverance. Readers can honestly acknowledge its hard parts without making them a model for personal revenge.
+    - Theme: Reversal — The thirteenth of Adar was the day enemies expected to overpower the Jews, and the later festival marks the month that sorrow and mourning flipped into celebration and gift-giving.
+    - Theme: Remembrance — These days of Purim were to be remembered and kept by every generation, family, province and city, never fading from their descendants.
+    - Theme: Generosity — Mordecai calls the Jews to mark the month that turned from mourning to joy with feasts, gifts to one another and gifts for the poor.
+- [ ] JER 48:47, 49:6, 39 no end-times applications. JER 51 battle axe identity debated; vengeance left to God.
+  - **Jeremiah 48**
+    - Main idea: Jeremiah announces the destruction of Moab town by town, saying its trust in its own works and wealth will fail and its god Chemosh will go into exile.
+    - Main idea: Moab has lived undisturbed like wine left on its sediment, but its comfort will be shaken, its strength broken and its pride exposed for mocking Israel and exalting itself against God.
+    - Main idea: God himself mourns over Moab as disaster closes in from every side, yet the chapter ends with a promise that he will restore Moab's fortunes in the latter days.
+    - Takeaway: Long seasons of ease can leave a people unchanged and complacent. Moab's undisturbed life became part of its problem.
+    - Takeaway: Trusting in achievements and riches offers no shelter when judgment comes; those very supports will be taken away.
+    - Takeaway: Gloating over someone else's downfall is serious in God's eyes. Moab's laughter at Israel's shame was counted against it.
+    - Takeaway: God's judgment is not cold. He speaks of his own heart wailing for Moab, and he holds out hope of restoration even after severe punishment.
+    - Theme: False Confidence — Because Moab leaned on its own achievements and treasures, it will be captured, and even its god Chemosh will be hauled off with his priests and princes.
+    - Theme: Complacency — Moab is compared to wine left undisturbed on its dregs, never poured from jar to jar, so its taste never changed.
+    - Theme: Divine Sorrow — God speaks of wailing over Moab and of his heart moaning like mournful flutes for the men of Kir-heres, because their gathered wealth has vanished.
+  - **Jeremiah 51**
+    - Main idea: God rouses the Medes and other nations against wealthy Babylon, urging captives to escape before its sudden fall, and insists that Israel and Judah have not been abandoned by him.
+    - Main idea: The Creator who made the world by his power and wisdom is contrasted with lifeless idols, and he promises to repay Babylon for the violence it did to Zion.
+    - Main idea: God's people are told to leave Babylon as its idols and walls fall, and Jeremiah sends a scroll with Seraiah to be read there, tied to a stone and sunk in the Euphrates.
+    - Takeaway: Even when Israel's land was full of sin, God says he had not forsaken them; his commitment to his people outlasted their failures.
+    - Takeaway: Idols are human-made and empty, while the true God made the earth and directs the skies. Trust belongs with the Creator, not with what we craft.
+    - Takeaway: The cry of victims is heard. Jerusalem's complaint about Babylon's violence is answered by God's promise to take up their case himself.
+    - Takeaway: No human power is ultimate. Babylon could build its walls toward heaven, but it still could not keep out God's judgment.
+    - Takeaway: In the middle of upheaval, God's people are told not to lose heart at rumors but to keep Jerusalem, and the LORD, in mind.
+    - Theme: Creator's Power — Before announcing Babylon's fall, the prophet points to the LORD as the one whose strength and skill formed the earth and the heavens, and whose voice stirs up storms and rain.
+    - Theme: Futility of Idols — Every metalworker is shamed by his carved image, because his cast idol is a lie with no breath in it.
+    - Theme: God's Vindication — God tells Jerusalem he will plead her case, take vengeance for her, and dry up Babylon's sea and springs.
+- [ ] LAM 4:10 cannibalism handled carefully; v20 anointed = Judah's king. LAM 5 unresolved ending kept.
+  - **Lamentations 4**
+    - Main idea: The poet contrasts Zion's former glory with its present ruin: precious people treated like cheap pottery, children begging for bread, and the once well-fed lying in garbage.
+    - Main idea: The LORD's anger has burned Zion to its foundations, something the world's kings never thought possible, and the poet links it to prophets and priests who spilled innocent blood.
+    - Main idea: The people describe their useless hope in a foreign ally and the capture of their king, then hear that Zion's punishment is complete while Edom's is coming.
+    - Takeaway: Famine and siege can break down even the most basic human bonds. The chapter's horror shows how deeply sin and war damage a whole society.
+    - Takeaway: Spiritual leaders carry heavy responsibility; the poet traces part of the city's fall to the sins of the very prophets and priests meant to guide it.
+    - Takeaway: Pinning hope on powerful allies can leave people staring at an empty horizon; the city kept watching for a nation that was never going to rescue it.
+    - Takeaway: Even at the bottom, the poem ends with word that Zion's punishment has an end, while those who gloated will be held accountable.
+    - Theme: Devastation
+    - Theme: Corrupt Leadership — Prophets and priests who caused the deaths of righteous people end up staggering through the streets like blind men, so stained that others refuse to touch them.
+    - Theme: End of Punishment — Daughter Zion is told her punishment is complete and she will not be exiled again, while Edom's sins will be exposed.
+  - **Lamentations 5**
+    - Main idea: The survivors ask the LORD to remember their disgrace, listing how their land and homes went to strangers, and how they must even pay for water and wood.
+    - Main idea: They describe abuse of women, executed princes, forced labor and the end of music and joy, and confess that their sin has brought them down.
+    - Main idea: The prayer turns to the LORD's eternal throne, asks why he seems to forget them, begs him to restore them, and ends with the painful fear that he has rejected them.
+    - Takeaway: Asking God to remember is a bold kind of prayer; it lays every detail of suffering before him instead of hiding it.
+    - Takeaway: The people both feel the weight of their ancestors' sins and admit their own; honest lament holds those truths together without excuses.
+    - Takeaway: When everything else has fallen, God's rule still stands. The poem anchors itself on the LORD's lasting throne before it asks its hardest questions.
+    - Takeaway: Real restoration has to start with God; the people ask him to turn them back to himself because they cannot fix themselves.
+    - Theme: Remembrance — The prayer opens by asking the LORD to take notice of the shame his people carry, then names the inheritance and houses that strangers now hold.
+    - Theme: God's Reign — The LORD remains forever, and his throne lasts from one generation to the next.
+    - Theme: Renewal — The closing verses ask God to bring the people back to himself and refresh their days as in the past, yet the book ends on the fear that he may have utterly rejected them.
+- [ ] ISA 53: Christ link as NT's reading (Acts 8, 1 Pet 2, Matt 8:17, Luke 22:37, John 12:38); Jewish reading = Israel noted; v5 not a physical-healing promise.
+  - **Isaiah 53**
+    - Main idea: The servant grows up unimpressive and unwanted, a man familiar with grief whom people despised and turned away from, assuming God was punishing him.
+    - Main idea: In fact he was crushed for the wrongs of others; while everyone wandered like lost sheep, the LORD laid their guilt on him, and he went silently like a lamb to slaughter.
+    - Main idea: His death is described as an offering for sin that pleased the LORD's purpose, after which the servant sees life beyond it, makes many righteous, and intercedes for wrongdoers.
+    - Takeaway: Appearances can be badly misleading; people looked at the suffering servant and concluded God was against him, when he was actually carrying their own sorrows.
+    - Takeaway: The chapter treats sin as both universal and personal: every person has turned to their own way, and the cost of that wandering is real.
+    - Takeaway: Peace with God here comes through substitution, one innocent person bearing punishment for the guilty; the New Testament reads this passage as describing Jesus' death.
+    - Takeaway: The servant's silence before oppressors shows strength under injustice rather than weakness; Peter later points to this as a pattern for Christians who suffer unfairly.
+    - Takeaway: Suffering is not the end of the servant's story; after pouring out his life he sees offspring, is rewarded, and keeps praying for those who wronged him.
+    - Theme: Substitution — The servant was pierced for others' rebellion and crushed for their guilt, and his wounds bring them healing and peace.
+    - Theme: Rejection — He was looked down on and turned away by people, a man of sorrow whom others refused even to look at.
+    - Theme: Intercession — Because the servant poured out his life and was counted among lawbreakers, he carries the sin of many and pleads for those who rebelled.
+- [ ] EZR 10 themes[0] "Hope": covers Shechaniah's proposal to send away foreign wives and children — needs careful look.
+  - **Ezra 10**
+    - Main idea: As Ezra weeps and prays before the temple, a large crowd gathers, and Shechaniah confesses the people's sin and proposes a covenant to send away the foreign wives and their children.
+    - Main idea: Ezra fasts in mourning, and a summons calls all returned exiles to Jerusalem within three days, where they sit trembling in heavy rain as Ezra calls them to confess and separate.
+    - Main idea: The assembly agrees but asks for an orderly process, so leaders examine each case over three months, and the chapter closes with a list of the men involved, including priests.
+    - Takeaway: Shechaniah saw hope even after admitting serious sin; confession in this chapter is not the end of the story but the doorway to change.
+    - Takeaway: Leaders sometimes need others to stand with them; Shechaniah's promise of support helped Ezra rise up and act.
+    - Takeaway: The people recognized that real change would take time and order, and asked for a careful process instead of a rushed mass decision.
+    - Takeaway: The chapter is painfully honest that sin's consequences reached families and children, reminding readers that unfaithfulness rarely harms only one person.
+    - Theme: Hope — Shechaniah from Elam's family owns the people's guilt in marrying foreign wives yet insists Israel still has hope, and he proposes a covenant to act on it by the law.
+    - Theme: Repentance — Ezra tells the gathered men to confess to the LORD God of their fathers and do what pleases him by separating from the peoples of the land.
+    - Theme: Accountability — Priests from Jeshua's family pledge to send away their wives and, admitting guilt, offer a ram as a guilt offering.
+- [ ] PSA 69: NT uses (v9 John 2:17/Rom 15:3; v21; vv22-23 Rom 11:9-10; v25 Acts 1:20); v5 confession; curses as honest prayer.
+  - **Psalms 69**
+    - Main idea: The psalm opens as an emergency cry, with the speaker feeling like he is drowning in deep water and mud, worn out from praying while a huge number of people hate him for no reason.
+    - Main idea: He admits his own failings to God, yet says much of his disgrace comes from devotion to God's house, which has made him a stranger to family and a joke to drunks.
+    - Main idea: After asking God to bring judgment on his persecutors, he turns to praise, saying grateful song pleases the LORD more than sacrifice and that God hears the poor and will rebuild Zion.
+    - Takeaway: Prayer can start with raw panic. The psalmist does not tidy up his feelings first; he tells God he is sinking and exhausted, and that honesty is itself an act of faith.
+    - Takeaway: Being mistreated does not make a person sinless. The psalmist holds both together: he is wronged by others and still needs to be honest with God about his own foolishness.
+    - Takeaway: Loyalty to God can cost relationships and reputation. Even the psalmist's fasting and grief were mocked, a reminder that faithfulness is not always admired.
+    - Takeaway: The psalmist's harsh prayers against his enemies are handed to God rather than carried out himself; Scripture lets anger be spoken honestly while leaving judgment in God's hands.
+    - Takeaway: A thankful heart matters more to God than an expensive offering. Gratitude from someone poor and hurting is something God values and the humble can take courage from.
+    - Theme: Overwhelming Distress — The psalmist pictures his trouble as water rising to his neck and mud with no footing beneath him, showing how crushing his distress feels.
+    - Theme: Zeal for God — His passion for God's house has consumed him, and the insults aimed at God have landed on him instead.
+    - Theme: Thanksgiving — Praising God's name in song and thanks is said to please the LORD more than offering a full-grown ox or bull.
+- [ ] PSA 94: vengeance left to God; v11 in 1 Cor 3:20. PSA 95:7-11 in Heb 3-4. PSA 100:3 textual alternative.
+  - **Psalms 94**
+    - Main idea: The psalmist calls on God, the judge of the earth to whom vengeance belongs, to act against proud people who crush God's people and murder widows, foreigners and orphans.
+    - Main idea: He rebukes those who think God does not notice, argues that the maker of ear and eye must hear and see, and calls blessed those whom God disciplines.
+    - Main idea: Recalling how God's mercy held him up when his foot was slipping and comforted his anxious thoughts, he trusts God to defend him and bring the wicked's evil back on them.
+    - Takeaway: Crying out for justice is right when the vulnerable are harmed. The psalm is moved especially by violence against widows, outsiders and fatherless children.
+    - Takeaway: Assuming God does not see is foolish. The Creator of eyes and ears is not blind or deaf to what people do.
+    - Takeaway: God's correction can be a blessing. Being taught and disciplined by him is described as a sign of his care, not his rejection.
+    - Takeaway: Anxiety is not a sign of failed faith; when the psalmist's thoughts multiplied, God's comfort brought him joy.
+    - Takeaway: Injustice can wear the clothing of law. The psalm warns that corrupt rulers can frame harm through legal decrees, and God has no partnership with them.
+    - Theme: Divine Justice — The psalmist calls on God, to whom vengeance belongs, to shine forth and repay the proud as judge of the earth.
+    - Theme: God's Knowledge — The one who planted the ear surely hears, and the one who formed the eye surely sees.
+    - Theme: Sustaining Mercy — When the psalmist said his foot was slipping, the LORD's mercy held him up.
+  - **Psalms 95**
+    - Main idea: The psalm opens with an invitation to joyful, thankful singing before the LORD, honored as a great King whose hands made and hold everything from ocean depths to mountain peaks.
+    - Main idea: It calls them to bow and kneel before the LORD their maker, since they are the people he shepherds and the sheep under his care.
+    - Main idea: The mood shifts to warning: today, if they hear God's voice, they must not harden their hearts like the wilderness generation who tested God and were barred from his rest.
+    - Takeaway: Worship has more than one posture. The psalm moves from loud, joyful singing to quiet kneeling, and both fit the God who made us.
+    - Takeaway: Belonging to God as his sheep is the reason for bowing before him; worship grows out of knowing whose we are.
+    - Takeaway: Responding to God has an urgency about it. The word 'today' warns against putting off listening until our hearts have grown hard.
+    - Takeaway: Seeing God's works does not guarantee trust. The wilderness generation watched him act for years and still went astray in their hearts.
+    - Theme: Adoration — Worshipers are invited to come in with thanksgiving and song, then to bow and kneel before the LORD who made them.
+    - Theme: Creation — The deep places and mountain heights belong to him, and his own hands made both the sea and the dry land.
+    - Theme: Hardened Hearts — If they hear God's voice today, they are told not to harden their hearts as Israel did in the wilderness.
+  - **Psalms 100**
+    - Main idea: Every land is invited to shout joyfully to the LORD, serve him gladly and come into his presence singing.
+    - Main idea: The psalm reminds worshipers that the LORD alone is God, that he made them rather than themselves, and that they are his people and the flock he tends.
+    - Main idea: Worshipers are then summoned into the temple courts with gratitude and praise, and the reason given is that God's goodness, love and faithfulness outlast every generation.
+    - Takeaway: Serving God is meant to be glad, not grudging. The psalm pairs service with joy and singing.
+    - Takeaway: Knowing we were made by God and belong to him reshapes identity; we are not self-made but cared for like sheep in his pasture.
+    - Takeaway: Thankfulness is the doorway into worship, and it rests on God's goodness, lasting mercy and faithfulness that does not run out across generations.
+    - Theme: Identity — Since the LORD himself is God and made us, we did not make ourselves; we belong to him like sheep in his pasture.
+    - Theme: Thanksgiving — Worshipers are invited to come through his gates with thanks and into his courts with praise.
+    - Theme: Goodness — The reason for thanks is that the LORD is good, his mercy never runs out and his truth lasts through all generations.
+- [ ] ECC: Preacher's identity debated; "vanity" = breath; despairing statements part of the search; death passages not used for afterlife doctrine; 5:6 angel/messenger; 7:16-17 debated; 7:26-28 not verdict on women; 8:2-5 practical; 10:19 observation; 11:1 readings vary; 12:2-6 interpretive.
+- [ ] EZK 5:10, 9, 16, 22, 23: graphic siege/judgment/sexual allegory handled with restraint; female imagery = city.
+  - **Ezekiel 5**
+    - Main idea: Ezekiel shaves his head and beard, divides the hair into thirds to burn, strike with a sword and scatter, and saves a few strands, some of which are later burned.
+    - Main idea: God explains that Jerusalem, placed among the nations, has rebelled against his laws even more than its neighbors and has defiled his sanctuary.
+    - Main idea: God announces severe judgment on the city through plague, famine, sword and scattering, making it a warning example to the surrounding nations.
+    - Takeaway: Jerusalem was placed at the center of the nations, so its failure was public; people who claim to know God are noticed, and their faithfulness or unfaithfulness is visible.
+    - Takeaway: Greater privilege brings greater accountability: Jerusalem is judged for falling below even the standards of nations that did not know God's law.
+    - Takeaway: Even in the image of total loss, a few hairs are tucked away, hinting that God's judgment leaves room for a remnant, though even that remnant is tested.
+    - Takeaway: The repeated phrase that the LORD has spoken stresses that these disasters are not random; God's warnings mean what they say.
+    - Theme: Divine Justice — The hair Ezekiel shaves is split in three to show that a third of Jerusalem dies by plague and famine, a third by the sword, and a third is scattered.
+    - Theme: Accountability — Jerusalem, set by God among the nations, turned his laws into wickedness more than the countries around her.
+    - Theme: Holiness — Because Jerusalem defiled God's sanctuary with detestable things, he declares he will not spare or pity the city.
+- [ ] EZK 20:25-26 difficult. EZK 21:27 messianic reading unsettled; vv10, 13 obscure. EZK 24 nothing added about his wife.
+  - **Ezekiel 20**
+    - Main idea: When Israel's elders come to consult God, he refuses to be consulted and instead has Ezekiel recount their nation's long history of rebellion from Egypt through the wilderness.
+    - Main idea: God says their ancestors kept up idol worship in the promised land, the present generation does the same, and their plan to become like the nations serving wood and stone will fail.
+    - Main idea: God promises to gather his scattered people, judge them face to face, purge rebels, and accept their worship on his holy mountain; then Ezekiel prophesies a consuming fire against the southern forest.
+    - Takeaway: God's repeated restraint is tied to his reputation among the watching nations, which suggests Israel's survival rested on his own character and purposes rather than on anything the people had earned.
+    - Takeaway: God gave his laws as a path to life and the Sabbath as a sign of belonging to him; his commands were meant to bless and to mark a relationship.
+    - Takeaway: Each generation was urged not to copy the idols of their parents, yet repeated the same pattern; breaking family patterns requires deliberate turning to God.
+    - Takeaway: Wanting to blend in by worshiping like everyone else is rejected; God refuses to let his people simply become like the nations around them.
+    - Takeaway: Restoration leads to a clear-eyed look at past wrongs, not pride; God's undeserved kindness helps people see their own failures honestly.
+    - Theme: Divine Patience — Each time wrath was deserved, God held it back so that his name would not be disgraced among the nations who had watched him rescue Israel.
+    - Theme: Rebellion — In the wilderness Israel rebelled, rejected God's laws that give life, and badly profaned his Sabbaths.
+    - Theme: Restoration — On his holy mountain in Israel, God says the whole house of Israel will serve him and he will accept their offerings.
+  - **Ezekiel 21**
+    - Main idea: God announces he has drawn his sword against Jerusalem and the land of Israel, and Ezekiel groans publicly so that people will ask why and hear the coming news.
+    - Main idea: In a song of the sharpened, polished sword, Ezekiel cries out and claps as the blade is handed to the killer and turned against God's people and their princes.
+    - Main idea: The king of Babylon uses divination at a fork in the road and is led toward Jerusalem; Israel's wicked prince loses his crown, and the Ammonites will also fall to the sword.
+    - Takeaway: Ezekiel was told to let his grief show openly; sometimes visible sorrow opens a door for people to ask questions they would otherwise ignore.
+    - Takeaway: Even a foreign king's pagan divination ends up serving God's purpose, showing that God can direct events through people who do not know him.
+    - Takeaway: The crown is removed and the high are brought low, a reminder that positions of power are held under God's authority and can be taken away.
+    - Takeaway: Judgment here is not limited to Israel; the Ammonites who mocked are also held accountable, so no nation stands outside God's justice.
+    - Theme: Divine Judgment — God tells the land of Israel he has drawn his sword from its sheath and it will not go back.
+    - Theme: God's Sovereignty — The king of Babylon stops where the road divides, consulting arrows, images and a liver, and the lot for Jerusalem falls at his right hand.
+    - Theme: Humbling the Proud — God commands that the diadem and crown be taken from the profane prince, because he raises up the low and brings down the high.
+  - **Ezekiel 24**
+    - Main idea: On the day Babylon's king begins the siege of Jerusalem, God gives Ezekiel a parable of a cooking pot filled with choice meat and set to boil.
+    - Main idea: The pot stands for the bloody city, whose scum will not come out, so God will set it empty on the coals until its filthiness melts and burns away, judging it by its own deeds.
+    - Main idea: God tells Ezekiel his wife will die and he must not publicly mourn; she dies that evening, and his silence becomes a sign of how Israel will react when the temple and their children are lost.
+    - Takeaway: Ezekiel is told to record the exact date because the siege begins that very day, anchoring the message in real history and showing God's knowledge of events far away.
+    - Takeaway: Jerusalem resisted every attempt at cleansing, and the chapter warns that repeatedly refusing correction can leave nothing but painful judgment.
+    - Takeaway: Ezekiel lost the one he loved and still obeyed, showing the real personal cost his calling carried; the text does not hide that such obedience was costly.
+    - Takeaway: The temple was the delight of the people's eyes, yet God would let it be profaned; even good and holy things cannot become substitutes for faithfulness to God.
+    - Theme: Divine Judgment — God pronounces woe on Jerusalem, the city of bloodshed, picturing it as a cooking pot whose filthy crust never comes out until the fire burns it away.
+    - Theme: Grief — Ezekiel's wife dies the evening after he preaches, and he is forbidden the usual public mourning, so his restrained sorrow becomes a picture for the people.
+    - Theme: Sign Acts — God tells the exiles that Ezekiel is a sign to them, and when it happens they will act as he did.
+- [ ] MRK 10: divorce teaching pastorally sensitive; "hundredfold" not wealth promise ("with persecutions").
+  - **Mark 10**
+    - Main idea: Questioned about divorce, Jesus points back to creation and God's design for marriage, then welcomes and blesses little children whom his disciples tried to turn away.
+    - Main idea: A rich man who has kept the commandments walks away sad when told to sell his possessions and follow Jesus, prompting teaching on wealth and on what God makes possible.
+    - Main idea: Heading to Jerusalem, Jesus foretells his death and rising, corrects James and John's request for top seats, and restores sight to blind Bartimaeus, who then follows him.
+    - Takeaway: Jesus took marriage seriously because he saw it as God's joining of two people, not merely a contract that can be dropped at will.
+    - Takeaway: Entering God's kingdom requires the openness and dependence of a child, receiving it as a gift rather than earning it by status.
+    - Takeaway: Jesus looked at the rich man and loved him before challenging him. His hard words about possessions came from love, aimed at what held the man back.
+    - Takeaway: Salvation is beyond human ability, but nothing is impossible for God. No one earns their way in, rich or poor.
+    - Takeaway: Jesus defined leadership as service and showed it by giving his own life as a ransom, the opposite of using power to dominate.
+    - Theme: Marriage — Jesus taught that since God joins a husband and wife together, people should not separate them.
+    - Theme: Wealth — Jesus pictured a camel squeezing through a needle's eye to show how hard it is for people holding great riches to enter God's kingdom.
+    - Theme: Sacrifice — Jesus described his own mission as serving rather than being served, ending with his life handed over as a ransom payment for many.
+- [ ] MAT 18:15-17 not prescribing a discipline form. MAT 19 divorce/eunuch saying not settling cases.
+  - **Matthew 18**
+    - Main idea: When the disciples ask who is greatest, Jesus places a child among them and teaches that humility like a child's is the way into the kingdom, warning sternly against causing little ones to stumble.
+    - Main idea: Jesus outlines how to approach a fellow believer who has sinned against you, privately at first and then with others, and promises his presence where two or three gather in his name.
+    - Main idea: Answering Peter's question about limits on forgiveness, Jesus tells of a servant forgiven a massive debt who then refused to forgive a small one, and was punished.
+    - Takeaway: In Jesus' kingdom, greatness is measured by humility and dependence, not status; the person who lowers themselves like a child stands tallest.
+    - Takeaway: Leading a vulnerable believer into sin is deadly serious to Jesus, and he uses vivid exaggeration to urge us to remove whatever drags us into sin.
+    - Takeaway: Like a shepherd who goes after one lost sheep, the Father does not want even one of these little ones to be lost.
+    - Takeaway: Conflict should be handled directly and privately first, with the goal of winning back a brother or sister rather than winning the argument.
+    - Takeaway: Those who know how much they have been forgiven are expected to forgive others from the heart; refusing to do so is a serious matter before God.
+    - Theme: Humility — Jesus sets a child among his disciples and says that only those who turn and become like such a child enter the kingdom, with the humble counted greatest there.
+    - Theme: Divine Care — A shepherd with a hundred sheep goes after the one that wandered and rejoices more over it, showing the Father does not want a single one of these little ones lost.
+    - Theme: Forgiveness — When Peter suggests forgiving seven times, Jesus answers that he must forgive seventy times seven, far beyond any count.
+  - **Matthew 19**
+    - Main idea: Pharisees test Jesus with a question about divorce, and he points back to creation, teaching that God joins husband and wife as one and that divorce was permitted only because of hard hearts.
+    - Main idea: Parents bring children for Jesus to bless with prayer and the disciples scold them, but Jesus tells them to let the children come, says the kingdom belongs to such people, and blesses them.
+    - Main idea: A rich young man asks how to gain eternal life, but leaves sad when told to sell his possessions and follow Jesus, who then teaches that salvation is possible only with God.
+    - Takeaway: Jesus treats marriage as more than a contract; he roots it in God's original design, where two people become one and God himself does the joining.
+    - Takeaway: The disciples saw children as an interruption, but Jesus made time for them; those the world overlooks have a welcome place with him.
+    - Takeaway: A person can keep many rules and still have one attachment that keeps them from following Jesus; for this man it was his wealth.
+    - Takeaway: Entering God's kingdom is not something anyone can achieve on their own, rich or poor; it is something only God can make possible.
+    - Takeaway: What is given up for Jesus' sake is not lost; he promises it will be repaid far beyond its cost, along with eternal life.
+    - Theme: Marriage — Since husband and wife are now one body, Jesus says no human should pull apart what God has united.
+    - Theme: Wealth's Grip — Hearing he must sell his possessions and follow Jesus, the young man walks away sad because he owns a great deal.
+    - Theme: God's Power — When the disciples wonder who can be saved, Jesus says it is impossible for people but everything is possible for God.
+- [ ] MAT 23 woes aimed at specific leaders — not generalized to Jewish people.
+  - **Matthew 23**
+    - Main idea: Jesus warns the crowds and disciples about the scribes and Pharisees, who teach but do not practice, load others with burdens, and seek titles and honor, while his followers are to serve one another.
+    - Main idea: In a series of woes, Jesus condemns these leaders for hypocrisy: twisting oaths, tithing herbs while neglecting justice and mercy, and cleaning the outside while remaining corrupt within.
+    - Main idea: Jesus ends with a cry over Jerusalem, a city that kills God's messengers though he longed to shelter it, and says its house will be left empty until it welcomes him.
+    - Takeaway: Doing good mainly to be seen and praised turns faith into a performance; Jesus warns his followers away from the hunger for titles and front seats.
+    - Takeaway: Among Jesus' followers there is one Master and one Father in heaven; the rest are siblings, and the greatest are those who serve.
+    - Takeaway: It is possible to be careful with small religious details while ignoring the heavier matters of justice, mercy and faithfulness that God cares about most.
+    - Takeaway: A clean image cannot hide inner greed and corruption for long; Jesus calls for cleaning the inside first, and the outside will follow.
+    - Takeaway: Jesus' harshest words come alongside deep sorrow; his longing to protect Jerusalem shows that his judgment is not cold or eager.
+    - Theme: Hypocrisy — Jesus compares the leaders to whitewashed tombs that look lovely outside but are filled with bones and decay inside.
+    - Theme: Justice and Mercy — Jesus says the leaders tithe even mint and cumin yet ignore the law's weightier demands of justice, mercy and faithfulness.
+    - Theme: Lament — Jesus grieves over Jerusalem, wishing to shelter her people the way a hen covers her chicks, yet their unwillingness leaves their house empty.
+- [ ] MAT 26 bread/cup meaning not settled. MAT 27:25 deliberately unused (antisemitic misuse); 52-53, 46 not speculated.
+  - **Matthew 26**
+    - Main idea: As Passover nears, the leaders plot to kill Jesus, a woman in Bethany anoints him with costly perfume for his burial, and Judas agrees to betray him for thirty silver coins.
+    - Main idea: At the Passover meal Jesus foretells his betrayal, gives his disciples bread and cup as his body and blood for forgiveness, and predicts that they will scatter and Peter will deny him.
+    - Main idea: Jesus prays in anguish at Gethsemane while his friends sleep, is arrested after Judas's kiss, condemned by the high priest's council, and denied three times by Peter.
+    - Takeaway: What looked like waste to the disciples was beautiful to Jesus; extravagant love for him is not foolish, even when others criticize it.
+    - Takeaway: Every disciple asked whether he could be the betrayer, a sobering reminder that no one should be too sure of their own strength.
+    - Takeaway: In Gethsemane Jesus was honest with the Father about his dread, yet surrendered to the Father's will; real prayer can hold both.
+    - Takeaway: Jesus refused violence when he was arrested, choosing to let Scripture be fulfilled rather than calling on the power he had available.
+    - Takeaway: Peter's bitter tears after his denials show that even loyal followers can fail badly; his story does not end in this chapter.
+    - Theme: New Covenant — Giving the cup, Jesus says it is his covenant blood, poured out for many so their sins can be forgiven.
+    - Theme: Surrender — Face down in Gethsemane, Jesus asks the Father to take this cup away if possible, but puts the Father's will above his own.
+    - Theme: Betrayal
+  - **Matthew 27**
+    - Main idea: The leaders hand Jesus over to Pilate, while a remorseful Judas throws back the silver and hangs himself; the priests use the money to buy a burial field for strangers.
+    - Main idea: Pilate finds no crime and tries to free Jesus, but the crowd, stirred up by the leaders, demands Barabbas instead, so Pilate washes his hands and has Jesus flogged and handed over.
+    - Main idea: Jesus is crucified, mocked, and cries out to God before dying; the temple curtain tears, a centurion confesses him as God's Son, and Joseph buries him in a sealed, guarded tomb.
+    - Takeaway: Judas felt deep regret, but turned to the priests, who brushed him off; remorse that has nowhere to go can become despair.
+    - Takeaway: Pilate knew Jesus was innocent yet gave in to pressure from the crowd; washing his hands did not erase his responsibility for the decision.
+    - Takeaway: The mockers said Jesus could not save himself, unaware that his staying on the cross was the very way he was saving others.
+    - Takeaway: Jesus' cry of being forsaken shows that he entered the darkest human experience of feeling abandoned, praying the words of a psalm even there.
+    - Takeaway: When most disciples had fled, the women who had followed from Galilee stayed to watch, and Joseph, a rich man from Arimathaea who was also a disciple, asked Pilate for the body and laid it in his own new tomb.
+    - Theme: Innocent Suffering — Pilate washes his hands before the crowd, declaring himself not guilty of this righteous man's blood, yet still lets the crucifixion go ahead.
+    - Theme: Mockery
+    - Theme: Faithful Witness
+- [ ] JHN 18-19 "the Jews" = particular leaders/crowds; no collective blame. JHN 20:23 no position. JHN 21:18-19 indirect.
+  - **John 18**
+    - Main idea: In a garden across the Kidron valley, Jesus steps forward to meet Judas and the arresting soldiers, who fall back when he identifies himself; he protects his disciples and tells Peter to put away his sword.
+    - Main idea: While Jesus is questioned and struck before the high priest's household, Peter, warming himself by a fire in the courtyard, three times denies being his disciple, and a rooster crows.
+    - Main idea: The leaders bring Jesus to Pilate but will not enter the judgment hall; Pilate hears that Jesus' kingdom is not of this world, finds no fault in him, and offers to release him, but the crowd demands Barabbas.
+    - Takeaway: Jesus was not captured helplessly; he went out to meet his captors, showed his authority, and still chose to drink the cup his Father had given him.
+    - Takeaway: Even under arrest Jesus thought first of his friends, asking that they be let go, which reflects the shepherd who protects his sheep.
+    - Takeaway: Peter's denials show how quickly bold loyalty can collapse under pressure, a sober reminder that our own strength is less reliable than we imagine.
+    - Takeaway: Jesus' kingdom does not advance by force; he said that if it were an earthly kingdom his followers would fight, which challenges every attempt to spread faith through violence.
+    - Takeaway: Pilate asked what truth is while Truth stood before him, a picture of how people can brush aside the most important question without waiting for an answer.
+    - Theme: Willing Surrender — Verse 11 has Jesus telling Peter to sheathe his sword, asking whether he should refuse the cup the Father has handed him.
+    - Theme: Denial — Verse 27 records Peter denying Jesus yet again and a rooster crowing at once, just as foretold.
+    - Theme: Truth — Jesus tells Pilate he was born to testify to the truth and that those who belong to it listen to him, while Pilate waves the matter off with a question and declares Jesus not guilty.
+  - **John 20**
+    - Main idea: Early on the first day of the week Mary Magdalene finds the stone moved and runs to tell Peter and the other disciple; they race to the tomb and see the grave clothes, and the other disciple believes, though they did not yet understand the scripture.
+    - Main idea: Weeping outside the tomb, Mary mistakes the risen Jesus for the gardener until he speaks her name, and he sends her to tell the disciples he is going up to his Father and theirs.
+    - Main idea: Jesus appears to the frightened disciples behind locked doors, gives them peace and the Spirit and sends them out; a week later doubting Thomas sees his wounds and confesses him as Lord and God.
+    - Takeaway: The first person to meet the risen Jesus was Mary Magdalene, still weeping at the tomb, and he sent her to tell his brothers; the news of his rising first reached the disciples through her.
+    - Takeaway: Jesus can be near even when grief keeps us from recognizing him; Mary's sorrow turned to recognition the moment he called her by name.
+    - Takeaway: Jesus met his fearful friends with peace rather than blame, even though they had abandoned him, and then entrusted them with his mission.
+    - Takeaway: Honest doubt was not rejected; Jesus met Thomas where he was and invited him to look and touch, leading him to a bold confession of faith.
+    - Takeaway: John says plainly why he wrote his book: so readers would believe Jesus is the Christ and Son of God and find life by trusting him.
+    - Theme: Resurrection — Verses 6-8 describe the linen clothes lying there and the head napkin rolled up in a separate place, and the other disciple seeing this and believing.
+    - Theme: Doubt and Faith — In verse 29 Jesus tells Thomas that he believed because he saw, and pronounces a blessing on those who believe without seeing.
+    - Theme: Mission — Jesus told his disciples that as the Father had sent him, so he was now sending them, and he breathed on them and gave the Holy Spirit.
+  - **John 21**
+    - Main idea: After a fruitless night of fishing on the Sea of Tiberias, the disciples follow a stranger's advice and haul in a huge catch; recognizing Jesus, Peter jumps into the water, and Jesus serves them breakfast on the shore.
+    - Main idea: After the meal Jesus questions Peter about his love three times and gives him the job of tending his flock, hints at the kind of death Peter will face, and then repeats the call to follow.
+    - Main idea: When Peter asks about the beloved disciple's future, Jesus tells him to focus on following, and the book closes by affirming this disciple's true testimony and the countless untold deeds of Jesus.
+    - Takeaway: The risen Jesus cared about his friends' ordinary needs, cooking fish and bread for tired fishermen, which shows his concern reaches into everyday life.
+    - Takeaway: Failure does not have to be the end of someone's story with Jesus; Peter, who had denied him three times, was given three chances to affirm his love and a renewed calling.
+    - Takeaway: Each time Peter said he loved Jesus, Jesus tied that love to feeding and tending people, which suggests devotion is meant to show itself in practical care for others.
+    - Takeaway: Comparing our path with someone else's is a distraction; Jesus redirected Peter's curiosity about another disciple back to his own call to follow.
+    - Theme: Provision
+    - Theme: Restoration — In verse 17 Jesus asks Peter a third time if he loves him, and the grieved Peter appeals to Jesus' knowledge of everything before being told to feed the sheep.
+    - Theme: Discipleship
+- [ ] MAT 1 takeaway[0]: Tamar, Rahab, Ruth, Uriah's wife as "complicated stories" — check wording.
+  - **Matthew 1**
+    - Main idea: Matthew opens with Jesus' family line, tracing him back through King David to Abraham and arranging the generations into three sets of fourteen.
+    - Main idea: Joseph learns that Mary, his promised bride, is pregnant, and as a righteous man he plans to end the engagement quietly rather than shame her in public.
+    - Main idea: An angel tells Joseph in a dream to take Mary as his wife because her child comes from the Holy Spirit, and Joseph obeys, naming the boy Jesus.
+    - Takeaway: The family tree includes Tamar, Rahab, Ruth and the wife of Uriah, so Jesus' own ancestry features people with complicated stories, suggesting God works through imperfect histories.
+    - Takeaway: Jesus does not appear out of nowhere; Matthew presents him as the one God's long story with Abraham and David was heading toward all along.
+    - Takeaway: Joseph shows that being upright and being kind can go together; he wanted to do the right thing without humiliating Mary.
+    - Takeaway: The name Jesus carries a mission: he came to rescue people from their sins, which is a deeper need than any political or material problem.
+    - Takeaway: Joseph's quiet obedience, acting promptly on what God told him even when it was hard to explain, is a large part of how this story moves forward.
+    - Theme: Salvation — The angel explains that Mary's son must be called Jesus because his purpose is to rescue his people from their sins.
+    - Theme: God With Us — Matthew links the birth to Isaiah's sign of a virgin bearing a son named Emmanuel, a name meaning God has come to be with us.
+    - Theme: God's Faithfulness — The opening line presents Jesus as son of David and of Abraham, and the three sets of fourteen generations portray a history moving purposefully toward Christ.
+- [ ] LUK 6:38, 18:29-30 not prosperity promises. LUK 7:47 love as response (debated).
+  - **Luke 6**
+    - Main idea: Jesus clashes with Pharisees over the Sabbath, defending his hungry disciples and healing a man's withered hand, which makes his opponents furious and start plotting.
+    - Main idea: After praying all night, Jesus chooses twelve apostles, then speaks to a large crowd, declaring blessing on the poor, hungry and grieving and warning the comfortable and admired.
+    - Main idea: Jesus teaches love for enemies, mercy without judging, honest self-examination, and the need to actually do what he says, illustrated by two houses built on different foundations.
+    - Takeaway: The Sabbath was meant for doing good and saving life; Jesus shows that rules followed in a way that blocks mercy have missed their own purpose.
+    - Takeaway: Before making a major decision about leadership, Jesus spent a whole night with God, a reminder that big choices deserve serious prayer.
+    - Takeaway: Jesus' kind of love goes beyond swapping favors; it reaches people who cannot repay or who even mean us harm, because that is how God treats the ungrateful.
+    - Takeaway: Before correcting someone else's small fault, we need to deal honestly with our own larger one; otherwise our help is blind and hypocritical.
+    - Takeaway: Calling Jesus Lord means little if we ignore what he says; real faith is like a deep foundation that keeps life standing when trouble floods in.
+    - Theme: Love for Enemies — Jesus' hearers are told to treat haters and cursers with goodness, blessing and prayer, because the Most High himself is kind even to ungrateful and wicked people.
+    - Theme: Mercy — Because the Father is merciful, followers are to refuse to judge or condemn and to pardon others, with the promise that they will be treated the same way.
+    - Theme: Obedience — Calling Jesus Lord while ignoring his words is pointless; the person who hears and acts is like a builder who dug deep and set the house on rock.
+  - **Luke 7**
+    - Main idea: A Roman centurion trusts Jesus to heal his servant from a distance with only a word, and Jesus also raises a widow's only son from the dead at Nain.
+    - Main idea: When the imprisoned John sends messengers asking if Jesus is the one expected, Jesus points to his works, then praises John and criticizes a generation that rejected both of them.
+    - Main idea: At a Pharisee's dinner, a woman known as a sinner weeps over Jesus' feet and anoints them, and Jesus uses a story of two debtors to explain her great love and forgives her.
+    - Takeaway: The centurion, a Gentile with power and money, felt unworthy for Jesus to enter his house, and Jesus praised his faith above any he had seen in Israel.
+    - Takeaway: Jesus is moved by a widow burying her only son, and he acts before she asks for anything, which shows that his care notices grief and loss without waiting for a request.
+    - Takeaway: Even John the Baptist had doubts while in prison, and Jesus answered him with evidence rather than scolding, so honest questions can be brought to him.
+    - Takeaway: Critics complained that John was too strict and Jesus too friendly with sinners; people determined to reject God can always find an excuse.
+    - Takeaway: In the story of two debtors, the one forgiven more loves more, so the woman's extravagant tenderness shows how deeply she knows she has been pardoned, while Simon's cold hospitality shows how little he recognizes his own need.
+    - Theme: Faith — The centurion's confidence that Jesus need only speak, like a commander giving orders, leaves Jesus amazed, and the servant is found well.
+    - Theme: Compassion — Seeing the widow of Nain walking behind her only son's body, Jesus is moved with pity and tells her to stop weeping.
+    - Theme: Forgiveness — Jesus tells of two debtors, one with a large debt and one with a small one, both cancelled, and applies it to a sinful woman whose great love shows how much she has been forgiven.
+- [ ] LUK 14:26 "hate" = priority. LUK 16 manager's foresight; rich man/Lazarus not an afterlife map; v18 brief.
+  - **Luke 14**
+    - Main idea: At a Sabbath meal in the home of a leading Pharisee, Jesus heals a man with dropsy, then tells guests to take the lowest seat and hosts to invite people who cannot pay them back.
+    - Main idea: Jesus tells of a man whose invited guests all make excuses to skip his great banquet, so he fills his house instead with the poor, the disabled and strangers from the roads.
+    - Main idea: Turning to the large crowds following him, Jesus warns that discipleship means putting him above family and even one's own life, and urges them to count the cost like a builder or a king.
+    - Takeaway: Scrambling for the best seat often ends in embarrassment; Jesus teaches that God lifts up those who humble themselves and brings down those who promote themselves.
+    - Takeaway: Jesus tells a host to invite people who cannot repay him instead of friends and wealthy neighbors, which separates kindness that expects something back from generosity that trusts God to settle accounts later.
+    - Takeaway: The excuses in the banquet story are ordinary things like land, oxen and marriage; good parts of life can still become reasons to refuse God's invitation.
+    - Takeaway: God wants his house full, and his invitation reaches out to the overlooked and the distant when the expected guests say no.
+    - Takeaway: Jesus did not hide the cost of following him; he wanted people to think it through honestly rather than start enthusiastically and quit halfway.
+    - Theme: Humility — Jesus advises a wedding guest to take the lowest seat so the host can invite him higher, because those who elevate themselves will be lowered and the lowly will be raised.
+    - Theme: Invitation — When the first guests make excuses, the angry host sends his servant to bring in the poor and disabled and then still more from the roads, because his house must be filled.
+    - Theme: Counting the Cost — Jesus asks who would build a tower without first sitting down to figure out whether he has enough to finish it.
+  - **Luke 16**
+    - Main idea: Jesus tells of a dishonest manager who, about to be fired, cuts his master's debtors' bills to win friends, and uses the story to teach about wise, faithful use of money.
+    - Main idea: Mocked by money-loving Pharisees, Jesus says God sees the heart and rejects what people admire, affirms that the law still stands, and gives a brief word on divorce and remarriage.
+    - Main idea: Jesus tells of a wealthy man who ignored a sick beggar named Lazarus at his gate; after death their positions are reversed, and Abraham says Scripture already gives enough warning.
+    - Takeaway: The point of the manager story is foresight: if worldly people plan cleverly for their future, followers of Jesus should use money with eternity in mind.
+    - Takeaway: How a person handles small amounts and other people's property reveals whether they can be trusted with greater and truer riches.
+    - Takeaway: Money competes for loyalty like a rival master; no one can give wholehearted devotion to both God and wealth.
+    - Takeaway: The rich man's failure was not mainly what he did but what he ignored; daily he passed a suffering man at his own gate and did nothing.
+    - Takeaway: Abraham's reply that Moses and the prophets are enough, and that even someone returning from the dead would not persuade people who ignore them, shows that dramatic signs cannot replace a willingness to listen to Scripture.
+    - Theme: Stewardship — Jesus says that someone trustworthy with very little will be trustworthy with much, and someone dishonest in little will be dishonest in much.
+    - Theme: Divided Loyalty — A servant cannot belong to two masters, so God and money compete for allegiance, and the money-loving Pharisees sneer at hearing this.
+    - Theme: Reversal — Abraham tells the rich man that he received good things in life while Lazarus received bad, but now Lazarus is comforted and he suffers.
+- [ ] ACT 3:19-21 no scheme. ACT 4 "obey God" not general licence. ACT 5 judgment for lying (v4); shadow healing described.
+  - **Acts 3**
+    - Main idea: At the temple's Beautiful Gate, a man lame since birth begs from Peter and John, and instead of money Peter orders him to stand in Jesus' name, so he walks into the temple praising God while onlookers are astonished.
+    - Main idea: When a crowd gathers, Peter insists the healing came not from their own power but from faith in Jesus, the one the people rejected and God raised.
+    - Main idea: Peter calls the people to repent so their sins can be wiped away, presenting Jesus as the prophet Moses foretold and the blessing promised to Abraham.
+    - Takeaway: The beggar asked for money and received far more. People often look to God for small fixes while he has something deeper in mind.
+    - Takeaway: Peter refuses credit for the miracle and points attention straight to Jesus. Honest ministry deflects praise away from the people God uses.
+    - Takeaway: Peter names the people's guilt plainly, yet acknowledges they acted in ignorance and holds out forgiveness. Truth and grace come together.
+    - Takeaway: Jesus is presented as the fulfillment of what Moses and all the prophets pointed toward, tying the new movement to Israel's long story.
+    - Theme: Healing — Peter takes the lame man by the right hand and lifts him, and right away strength comes into his feet and ankles.
+    - Theme: Faith — Peter explains that the name of Jesus, through faith that comes from him, has made the man whom everyone knows completely whole.
+    - Theme: Forgiveness — Peter calls the crowd to repent and turn back so that their sins can be erased and refreshing can come from the Lord.
+  - **Acts 4**
+    - Main idea: Temple leaders arrest Peter and John for preaching the resurrection, yet the number of believing men grows to about five thousand.
+    - Main idea: Before the council, Peter declares that the lame man was healed by the name of Jesus, the only source of salvation, and the apostles refuse to stop speaking about him.
+    - Main idea: Released, the believers pray for boldness, are filled with the Spirit, and share their goods so that no one is in need, as Barnabas does by selling a field.
+    - Takeaway: The council noticed that ordinary, untrained men spoke with surprising boldness, and traced it to their time with Jesus. Being with him shapes people more than credentials do.
+    - Takeaway: When told to stay silent, Peter and John asked the leaders to judge whether obeying people over God could be right. Some convictions cannot be bargained away.
+    - Takeaway: Facing threats, the believers did not ask for safety but for courage to keep speaking. Their prayer began by remembering that God made everything and rules over history.
+    - Takeaway: Hostile rulers who opposed Jesus ended up carrying out what God had already planned. Human opposition does not escape God's purposes.
+    - Takeaway: Because the believers were united in heart and soul, nobody among them went without. Barnabas, whose new name meant son of consolation, sold land and brought the money to the apostles.
+    - Theme: Salvation — Peter tells the rulers that the healed man stands whole because of Jesus of Nazareth, and that no other name among people carries salvation.
+    - Theme: Boldness — After the threats, the believers ask for courage rather than safety, and once they pray the meeting place shakes and they proclaim God's message fearlessly.
+    - Theme: Generosity — The believers were united in heart and soul, and none treated their possessions as only their own, but held everything in common.
+  - **Acts 5**
+    - Main idea: Ananias and Sapphira sell land but secretly keep part of the money while pretending to give it all; each falls dead after lying, and fear grips the church.
+    - Main idea: Many are healed through the apostles and believers multiply, so the high priest and the Sadducees, full of indignation, throw them in prison, but an angel opens the doors at night and sends them back to teach in the temple.
+    - Main idea: Before the council, the apostles say they must obey God rather than people; Gamaliel urges caution, and after a beating they leave rejoicing and keep preaching Jesus.
+    - Takeaway: Ananias was not punished for keeping money, which Peter said was his to keep, but for lying to God. Pretending to be more devoted than we are is serious.
+    - Takeaway: The holiness of God is not a background idea in this chapter. A growing, joyful church was also a community that took God seriously and felt healthy fear.
+    - Takeaway: Gamaliel, a respected Pharisee and not a follower of Jesus, warns the council that if this work came from God they could not stop it and might end up fighting God; the chapter closes with the apostles still preaching.
+    - Takeaway: The apostles considered it an honor to be disgraced for Jesus's name. Suffering for what is right can be met with a joy that does not depend on circumstances.
+    - Takeaway: Peter speaks of Jesus as exalted by God to give Israel both repentance and forgiveness. Even turning back to God is presented as something he grants.
+    - Theme: Honesty — Peter confronts Ananias for staging a gift as if it were complete, pointing out that the land and its price were his to control, so the lie was the offense.
+    - Theme: Obedience to God — Peter and the apostles reply to the high priest that they must obey God over human authorities.
+    - Theme: Joy in Suffering — Leaving the council after being beaten, the apostles rejoiced that they had been considered worthy to bear shame for Jesus's name.
+- [ ] ACT 11, 21:9 prophecy debates open. ACT 12 prayer doesn't guarantee rescue. ACT 13:48 predestination open; Gentile turn not rejection of Jews (also 28).
+  - **Acts 11**
+    - Main idea: Jewish believers in Jerusalem criticize Peter for eating with Gentiles, but after he recounts his vision and the Spirit's coming on Cornelius's household, they praise God.
+    - Main idea: Believers scattered by persecution begin telling Greeks in Antioch about Jesus; many believe, and Barnabas, then Saul, come to teach them, and the disciples are first called Christians there.
+    - Main idea: When the prophet Agabus predicts a widespread famine, the Antioch believers each give what they can and send relief to the believers in Judea through Barnabas and Saul.
+    - Takeaway: Peter answered criticism by patiently telling what happened rather than getting defensive. Calm, honest explanation can turn a dispute into worship.
+    - Takeaway: Peter realized that resisting what God had clearly done would mean standing in God's way. Openness to God sometimes means letting go of long-held boundaries.
+    - Takeaway: Barnabas saw evidence of God's grace in a new kind of church and was glad instead of suspicious. Recognizing God at work in unfamiliar places is a spiritual skill.
+    - Takeaway: A brand-new church in Antioch, where Grecians as well as Jews had come to faith, sent relief to believers far away in Judea; care for fellow believers crossed both distance and background.
+    - Takeaway: The Antioch believers gave according to their ability, not by a set amount. Giving is shaped by what each person can do.
+    - Theme: Inclusion
+    - Theme: Repentance — Hearing Peter's account, the Jerusalem believers fell silent and praised God for granting the Gentiles repentance that leads to life.
+    - Theme: Encouragement — Seeing God's grace at Antioch, Barnabas rejoiced and urged everyone to hold on to the Lord with wholehearted resolve.
+  - **Acts 12**
+    - Main idea: King Herod begins attacking the church by executing the apostle James, then arrests Peter during Passover and sets a heavy guard over him while the church prays.
+    - Main idea: An angel wakes Peter in prison, his chains fall off, and he walks free to the house of Mary, where the praying believers can hardly believe it is really him.
+    - Main idea: Herod accepts the crowd's praise as a god and is struck down for not giving glory to God, while God's word keeps spreading.
+    - Takeaway: James died and Peter was spared. Acts does not explain why, and faithful people today still face outcomes that do not follow a neat pattern.
+    - Takeaway: The church was praying hard for Peter yet struggled to believe their prayer had been answered when he knocked. God can be gracious even to doubting, praying people.
+    - Takeaway: Herod's sudden end shows how seriously God treats people who take glory that belongs to him. Pride in power is dangerous.
+    - Takeaway: Rulers rose and fell, but the message about Jesus kept growing. Political power could not stop God's word.
+    - Theme: Prayer — With Peter held under heavy guard, the church kept up earnest prayer for him, and afterward many were gathered at Mary's house praying.
+    - Theme: Deliverance — An angel appeared, light filled the cell, he struck Peter's side to wake him, and the chains fell off his hands.
+    - Theme: Pride — Herod was struck down by an angel because he did not give God the glory when the people hailed him as a god.
+  - **Acts 13**
+    - Main idea: The Spirit directs the Antioch church to send out Barnabas and Saul, who preach on Cyprus, where the sorcerer Elymas is blinded and the governor Sergius Paulus believes.
+    - Main idea: In the synagogue at Pisidian Antioch, Paul traces Israel's story from Egypt to David and proclaims Jesus, raised from the dead, as the promised Savior offering forgiveness.
+    - Main idea: Many Gentiles welcome the message, but jealous opponents stir up persecution; Paul and Barnabas turn to the Gentiles, shake off the dust and move on, leaving joyful disciples behind.
+    - Takeaway: The first planned mission began in a setting of worship, fasting and prayer. The church's outward work grew out of time spent seeking God together.
+    - Takeaway: The Antioch leaders came from varied backgrounds, including someone raised with Herod. God draws very different people into shared leadership.
+    - Takeaway: Paul presents Jesus as the fulfillment of promises God made to Israel's ancestors. The gospel is the climax of a long story, not a new invention.
+    - Takeaway: Paul says the forgiveness on offer through Jesus reaches further than the law of Moses could, so hearers are urged to rely on him rather than on their own record.
+    - Takeaway: Envy can turn people against good news simply because others are drawn to it. Rejection did not end the mission; it pushed it toward new people.
+    - Theme: Calling — As the leaders worshipped and fasted, the Holy Ghost told them to set Barnabas and Saul apart for the work he had called them to.
+    - Theme: Forgiveness — Paul announces that pardon for sins comes through Jesus, and that everyone who trusts him is cleared of guilt that Moses' law was never able to remove.
+    - Theme: Inclusion — When local leaders reject the message, Paul and Barnabas turn to the Gentiles, citing the Lord's charge to be a light bringing salvation to the ends of the earth.
+- [ ] ACT 16 household baptisms — infant-baptism debate open. ACT 17:26 not pressed; pagan poets not a theology of religions.
+  - **Acts 16**
+    - Main idea: Paul adds Timothy to his team, and after the Spirit blocks their plans in Asia and Bithynia, a vision of a man from Macedonia calls them across to Europe.
+    - Main idea: In Philippi, Paul and his companions meet Lydia and others at a riverside place of prayer, and the Lord opens Lydia's heart, so she and her household are baptized and offer hospitality.
+    - Main idea: After Paul frees a slave girl from a spirit that earned money for her owners, he and Silas are beaten and jailed; an earthquake opens the prison and the jailer and his household come to faith.
+    - Takeaway: Closed doors were part of how God guided Paul. A blocked plan is not always a failure; it can redirect a person toward something they had not considered.
+    - Takeaway: Lydia listened, but it was the Lord who opened her heart. Faith is a response to God's work, not only to persuasive words.
+    - Takeaway: The girl's owners cared more about lost profits than about her freedom. Exploiting vulnerable people for money stands opposed to the good news.
+    - Takeaway: Battered and chained in the inner cell, Paul and Silas prayed and sang at midnight while other prisoners listened. Worship in pain can be a witness to those watching.
+    - Takeaway: Paul insisted that the magistrates publicly acknowledge their unjust treatment. Seeking fair treatment can be consistent with following Jesus.
+    - Theme: Guidance — The Spirit closes off Asia and Bithynia, then a night vision of a Macedonian pleading for help leads the team to conclude that God wants them in Europe.
+    - Theme: Salvation — Asked by the trembling jailer what he must do to be saved, Paul and Silas tell him to believe on the Lord Jesus Christ, with his household.
+    - Theme: Worship
+  - **Acts 17**
+    - Main idea: In Thessalonica Paul spends three Sabbaths showing from Scripture that the Messiah had to suffer and rise, winning some believers, until jealous opponents stir up a mob and accuse the group of serving a rival king to Caesar.
+    - Main idea: The people of Berea eagerly receive the message and check the Scriptures daily to test it, and many believe before agitators from Thessalonica arrive.
+    - Main idea: Troubled by the idols in Athens, Paul speaks at the Areopagus about the unknown God who made everything, calls all people to repent, and points to Jesus's resurrection, drawing both mockery and belief.
+    - Takeaway: The Bereans did not simply accept or reject Paul; they studied the Scriptures to see if he was right. Careful, open-minded checking is a mark of a sincere seeker.
+    - Takeaway: Paul's opponents complained that the believers were throwing the whole world into turmoil. Faith in Jesus as king was seen as a challenge to the claims of earthly power.
+    - Takeaway: In Athens Paul began with what his listeners already knew, their altar and their poets, and built from there toward Jesus. Meeting people where they are is wise.
+    - Takeaway: God does not need anything from people; he is the one who gives life and breath to everyone. Worship is a response to his generosity, not a service he lacks.
+    - Takeaway: Reactions to Paul's message were mixed: some laughed, some wanted to hear more, and a few believed. Faithful communication does not guarantee agreement.
+    - Theme: Scripture — The Bereans listen eagerly and examine the Scriptures every day to test the message, much as Paul had reasoned from them that the Christ must suffer and rise.
+    - Theme: Creation — Paul tells the Athenians that the Lord of heaven and earth, who made the world and gave all people life and one common origin, cannot be housed in shrines.
+    - Theme: Judgment — Paul warns that the God who overlooked past ignorance now calls everyone to repent, because a day is set when the world will be judged by the man he raised.
+- [ ] HOS 7, 9 adultery metaphor; 9:14 and child imagery need care; 10:8 (Luke 23:30, Rev 6:16); 11:1 (Matt 2:15, Israel first); 11:12 uncertain; 12 Jacob warning/model debated; 13:14 (1 Cor 15:55) debated; 13:16 atrocities.
+  - **Hosea 7**
+    - Main idea: The Lord wants to heal Israel, but every attempt exposes more lying, theft and scheming in Samaria, the capital of the northern kingdom also called Ephraim.
+    - Main idea: Using the picture of an overheated baker's oven, Hosea describes court plots, drunkenness and the murder of rulers, while no one turns to God for help.
+    - Main idea: Ephraim is like a half-baked cake and a senseless dove, running to Egypt and Assyria for help, crying on their beds yet never truly returning to the Lord.
+    - Takeaway: People often forget that God sees and remembers what they do; ignoring him does not make their actions invisible.
+    - Takeaway: Decline can happen slowly without being noticed, like gray hair appearing unseen; spiritual weakness can grow while a person feels fine.
+    - Takeaway: A life half-turned toward God, like a cake burnt on one side and raw on the other, is not wholehearted devotion.
+    - Takeaway: Crying out in distress is not the same as turning to God; Israel wailed for grain and wine while still rebelling against him.
+    - Takeaway: Running from one human power to another for security reveals a heart that does not trust the God who had already redeemed and strengthened his people.
+    - Theme: Spiritual Blindness — Foreigners have drained Ephraim's strength and gray hairs appear on him, yet he does not realize it.
+    - Theme: Foreign Alliances — Ephraim is compared to a silly dove without sense, fluttering between Egypt and Assyria, and the LORD will spread his net over it as it goes.
+    - Theme: Insincere Prayer — Their howling on their beds does not come from the heart; they gather for grain and wine, and their returning is not toward the Most High.
+- [ ] NAM 1 vengeance on Nineveh's cruelty; 1:15 ~ Isa 52:7; 2:7 Huzzab uncertain; 3:5-6 city imagery not for individuals.
+  - **Nahum 1**
+    - Main idea: Nahum's vision concerns Nineveh, the capital of Assyria, and opens by describing the Lord as jealous for his people and as a powerful judge who will not clear the guilty.
+    - Main idea: Nahum describes the LORD as jealous, avenging and mighty, whose approach shakes mountains and dries up seas, while he remains a safe stronghold for those who rely on him.
+    - Main idea: God announces that Nineveh's plots will end and its idols be destroyed, while Judah's yoke will be broken and a messenger will bring news of peace.
+    - Takeaway: God's patience is real but not endless; being slow to anger does not mean he will ignore wickedness forever.
+    - Takeaway: The same God whose power shakes the earth is a fortress for people who trust him, and he knows them personally.
+    - Takeaway: For people crushed by an oppressor, God's justice is good news; it means the cruelty they have suffered will not have the last word.
+    - Takeaway: Schemes against God and his purposes cannot succeed in the end, however strong or united the schemers appear.
+    - Theme: Refuge — The LORD is described as a stronghold on the day of distress, and he recognizes the people who take shelter in him.
+    - Theme: Divine Justice — The LORD is slow to anger yet will never declare the guilty innocent, and his fury pours out like fire so that rocks break apart.
+    - Theme: Good News — A messenger's feet appear on the mountains announcing peace, and Judah is told to keep its feasts and vows.
+- [ ] ROM 1:26-27, 1CO 6:9-10 (same-sex behaviour) summarized plainly within lists — check tone.
+  - **Romans 1**
+    - Main idea: Paul introduces himself to the believers in Rome as an apostle set apart for the good news about Jesus, the descendant of David shown to be God's Son by rising from the dead.
+    - Main idea: Paul tells the Roman church he prays for them constantly, has long wanted to visit, and is eager to share the gospel there because it is God's saving power for everyone who trusts.
+    - Main idea: Paul then explains that God's anger is directed at people who push away the truth about him that creation makes plain, trade worship of God for idols, and are handed over to spiraling corruption.
+    - Takeaway: The message about Jesus is not a set of good ideas to be embarrassed about but God's own power at work to rescue anyone who believes, whatever their background.
+    - Takeaway: Paul expected encouragement to flow both ways when he visited; even an apostle saw himself as someone who would be strengthened by the faith of ordinary believers.
+    - Takeaway: The world around us is not silent about God; its order and power point to a Maker, which means no one can honestly claim there was nothing to notice.
+    - Takeaway: Ingratitude is treated as a root problem: when people stop thanking God, their thinking goes dark, and they end up worshiping things God created instead of God himself.
+    - Takeaway: One of the most sobering forms of judgment is God letting people have what they insist on, so that sin itself becomes the consequence of turning away from him.
+    - Theme: Gospel Power — Paul refuses to feel ashamed of the good news, because through it God rescues every believer, Jew first and Greek as well.
+    - Theme: General Revelation — Since the world began, God's unseen strength and divine nature have been on display in the things he made, leaving people without an excuse.
+    - Theme: Idolatry — Paul describes how people took the glory belonging to the undying God and gave it to carved likenesses of humans, birds, animals and crawling creatures.
+  - **1 Corinthians 6**
+    - Main idea: Paul rebukes believers for suing one another before pagan courts, saying it would be better to suffer wrong than to cheat and drag fellow believers into such disputes.
+    - Main idea: He warns that people who persist in wrongdoing will not inherit God's kingdom, then reminds the Corinthians that some of them once lived that way but have been washed, made holy and declared right.
+    - Main idea: Paul counters the slogan that anything is permitted by saying that the body belongs to the Lord, will be raised by God, and was purchased at great cost, so sexual immorality is a betrayal of that bond.
+    - Takeaway: Winning an argument against a brother or sister can mean losing something more important; Paul suggests accepting loss rather than harming the church's witness.
+    - Takeaway: No one is defined forever by their past; the gospel changes people from what they were into those washed and set apart by God.
+    - Takeaway: Just because something is allowed does not mean it is helpful, and freedom can quietly turn into a new kind of slavery.
+    - Takeaway: Faith is not merely spiritual or private; what we do with our bodies matters to God, who intends to raise them.
+    - Takeaway: We belong to God because we were bought at a cost, which gives our bodies dignity and our choices weight.
+    - Theme: Transformation — Some of the Corinthians had lived in those sins, yet they were washed, set apart and made right in Jesus' name and by God's Spirit.
+    - Theme: Christian Freedom — Paul agrees that all things may be permitted, but not all are beneficial, and he refuses to be mastered by anything.
+    - Theme: Body as Temple — A believer's body is a temple where the Holy Spirit lives, and so they no longer belong to themselves.
+- [ ] 1CO 11 head coverings/headship/angels unsettled. 1CO 12-14 cessation, tongues, women's silence (14:34-35) unsettled; 13:10 "perfect" open.
+  - **1 Corinthians 11**
+    - Main idea: Paul urges the Corinthians to imitate him as he imitates Christ, then addresses how men and women should present themselves, particularly regarding head coverings, when praying or prophesying.
+    - Main idea: Paul rebukes the church because their gatherings for the Lord's Supper are marked by divisions, with some eating their fill or getting drunk while poorer members go hungry and are shamed.
+    - Main idea: Paul passes on Jesus' words from the night he was betrayed about the bread and cup, and he calls believers to examine themselves and wait for one another when they gather.
+    - Takeaway: Good spiritual leadership points beyond itself; Paul invited imitation only to the extent that he was following Christ.
+    - Takeaway: Even while discussing differences between men and women, Paul stresses that in the Lord they depend on each other and everything comes from God.
+    - Takeaway: How a church treats its poorest members at the table is a spiritual matter, not just a social one.
+    - Takeaway: Sharing the bread and cup is a way of remembering Jesus and announcing his death until he returns.
+    - Takeaway: Honest self-examination is better than careless participation; God's correction of his people aims to keep them from condemnation.
+    - Theme: Imitation — Paul asks the Corinthians to follow his example in the same way that he follows Christ's.
+    - Theme: Interdependence — Whatever distinctions Paul draws between men and women, he stresses that in the Lord neither exists apart from the other, and both come from the same God.
+    - Theme: Remembrance — Each time the church shares the bread and cup, as Jesus asked, it keeps his sacrificed body and covenant in mind and publicly points to his death until he comes.
+  - **1 Corinthians 12**
+    - Main idea: Paul begins teaching about spiritual gifts by noting that confessing Jesus as Lord comes from the Holy Spirit, who gives a variety of gifts to each believer for the good of all.
+    - Main idea: Using the human body as an illustration, Paul explains that believers from every background form one body in Christ, where each part is needed and the weaker-seeming parts deserve special honor.
+    - Main idea: God has placed people with different roles and gifts in the church, so not everyone has the same gift, and Paul prepares to show them an even better way.
+    - Takeaway: Spiritual gifts are not trophies for personal status; they are given so that the whole community benefits.
+    - Takeaway: The variety among believers is God's design, not a problem to be fixed; the same Spirit, Lord and God are at work through all of it.
+    - Takeaway: No one should write themselves off as unimportant because they are different, and no one should tell others they are not needed.
+    - Takeaway: In God's design, those who seem weakest or least impressive turn out to be essential and worthy of extra honor.
+    - Takeaway: A healthy church shares life deeply: when one person hurts, everyone feels it, and when one is honored, everyone celebrates.
+    - Theme: Spiritual Gifts — The Spirit's work is displayed in each believer through gifts given for the benefit of everyone.
+    - Theme: Diversity in Unity — Through one Spirit, Jews and Gentiles, slaves and free people were all baptized into a single body.
+    - Theme: Shared Suffering — If one body part suffers, every part suffers along with it, and if one is honored, all share its joy.
+- [ ] 1TI 1:20 "delivered unto Satan" not over-defined. 1TI 2:9-15 women in worship, "saved in childbearing" — debated, described only.
+  - **1 Timothy 1**
+    - Main idea: Paul reminds Timothy why he left him in Ephesus: to stop certain people from spreading different teaching and endless speculation that breeds arguments instead of faith and love.
+    - Main idea: Paul explains that God's law is good when used rightly, exposing wrongdoing that clashes with the healthy teaching of the gospel entrusted to him.
+    - Main idea: Paul recalls how Jesus showed mercy to him, a former persecutor, as an example of patience for future believers, and charges Timothy to fight well with faith and a clean conscience.
+    - Takeaway: The goal of Christian teaching is love coming from a clean heart, an honest conscience and real faith; teaching that only stirs debate has missed the point.
+    - Takeaway: No one is too far gone for Jesus; Paul calls himself the worst of sinners and still became a living display of Christ's patience.
+    - Takeaway: Remembering what grace has done for you can turn naturally into worship of the eternal, unseen and only wise God.
+    - Takeaway: Faith needs the companion of a good conscience; ignoring conscience can wreck a person's faith like a ship breaking apart.
+    - Theme: Sound Teaching — The real aim of Paul's instruction is love flowing from a pure heart, so Timothy must rein in teachers who chase myths and genealogies that only produce disputes.
+    - Theme: Mercy to Sinners — Paul calls it a trustworthy saying that Christ Jesus entered the world to rescue sinners, and he counts himself the foremost.
+    - Theme: Good Conscience — Paul urges Timothy to keep faith and a clean conscience, warning that some who discarded theirs wrecked their faith.
+  - **1 Timothy 2**
+    - Main idea: Paul urges the church to pray and give thanks for all people, including rulers, so believers can live peaceful, godly lives.
+    - Main idea: Paul grounds the call to pray for everyone in who God is: one God, one go-between in the person of Jesus, who paid a ransom for all, and Paul was appointed to announce this to the nations.
+    - Main idea: Paul gives instructions for worship: men are to pray without anger or quarreling, and women are to be marked by modesty and good works, followed by debated directions about women teaching.
+    - Takeaway: Praying for leaders, even ones we did not choose or agree with, is part of a Christian's responsibility, not an optional extra.
+    - Takeaway: Paul ties prayer for all people to God's own will that all men be saved and come to know the truth, so believers' prayers should reach well beyond their own circle, even to rulers.
+    - Takeaway: Paul grounds his message in a simple confession: there is one God and one mediator between God and men, Christ Jesus, who gave himself as a ransom for all.
+    - Takeaway: Anger and arguing poison prayer; lifting up hands to God fits best with a heart that has let go of hostility.
+    - Takeaway: Paul values character over display: a life of good deeds says more about devotion to God than expensive clothes or jewelry.
+    - Theme: Prayer for All — Paul asks that requests, prayers and thanks be offered for every person, including kings and everyone in authority.
+    - Theme: One Mediator — Paul declares there is a single God and a single go-between for God and people, the human Christ Jesus.
+    - Theme: Godly Character — Paul says women who claim to follow God should be adorned with good works rather than costly clothing and display.
+- [ ] 1TI 3 offices, "husband of one wife", v11 — no structure endorsed. 1TI 4:10 no universalism implied.
+  - **1 Timothy 3**
+    - Main idea: Paul describes what is required of a man who desires to be a bishop: blameless conduct, sobriety, hospitality, ability to teach, a well-ruled household, maturity in faith and a good report from outsiders.
+    - Main idea: Deacons, too, must be serious, honest, not greedy, tested first, and faithful in family life, and those who serve well gain standing and confidence in their faith.
+    - Main idea: Paul explains he writes so Timothy knows how to conduct himself in God's household, the church, and celebrates the great mystery of Christ revealed in the flesh.
+    - Takeaway: Character matters more than charisma for church leadership; nearly every item Paul lists is about how a person lives, not how gifted they are.
+    - Takeaway: How someone treats their own family is a real test of whether they can care for God's people.
+    - Takeaway: Rushing new believers into leadership can feed pride; trust and responsibility are best given after a season of proven faithfulness.
+    - Takeaway: The church is not just a gathering of individuals but the household of the living God, called to uphold the truth about Jesus.
+    - Theme: Leadership — A bishop must be blameless and sober, rule his own house well, and have a good report from outsiders, since a novice lifted up with pride could fall into the devil's condemnation.
+    - Theme: Faithful Service — Deacons who serve well earn a good standing and gain great confidence in the faith that rests in Christ Jesus.
+    - Theme: Christ Revealed — Paul sums up the secret behind a godly life as Christ himself: shown in human form, vindicated by the Spirit, announced to the nations and taken up to glory, with the church upholding that truth.
+  - **1 Timothy 4**
+    - Main idea: Paul warns that some will abandon the faith for deceptive teaching that bans marriage and certain foods, though everything God made is good when received with thanks.
+    - Main idea: He tells Timothy to teach these things, avoid silly myths, and train himself in godliness, which benefits this life and the next, because his hope is in the living God.
+    - Main idea: Paul encourages young Timothy to be an example to believers, to give himself to reading, exhortation and doctrine, not to neglect the gift in him, and to watch both his life and his teaching.
+    - Takeaway: Rules that make faith look stricter are not automatically holier; Paul calls some of these bans deceptive because they reject good gifts God made.
+    - Takeaway: Food and the ordinary good things of life can be enjoyed with gratitude, since prayer and God's word set them apart for his purposes.
+    - Takeaway: Spiritual growth takes training; just as athletes practice, followers of Jesus can deliberately build habits that shape a godly life.
+    - Takeaway: Age is not the measure of spiritual influence; a young person can lead by how they speak, live, love, trust and stay pure.
+    - Takeaway: What we believe and how we live belong together; paying attention to both protects us and helps the people listening to us.
+    - Theme: Gratitude — Marriage and foods that deceptive teachers forbid are creations of God, fit to be accepted with thankfulness and made holy through his word and prayer.
+    - Theme: Spiritual Training — Physical training helps somewhat, Paul says, but godliness is useful in every way, holding promise for now and the future.
+    - Theme: Example — Timothy's youth should not lessen his influence, because his speech, love and purity can set the pattern, and careful attention to himself and his teaching serves both him and his hearers.
+- [ ] 1TI 5 widows list first-century; v23 personal advice. 1TI 6, TIT 2:9-10, PHM: slavery described, not endorsed; 1TI 6 not prosperity teaching.
+  - **1 Timothy 5**
+    - Main idea: Paul tells Timothy to treat church members like family, with respect for older people and purity toward younger ones.
+    - Main idea: He gives detailed guidance on caring for widows, stressing that families should support their own relatives so the church can help widows who truly have no one.
+    - Main idea: Paul instructs that faithful elders be honored and paid, that accusations against them need witnesses, and that Timothy act without favoritism, recognizing that both sins and good deeds eventually come to light.
+    - Takeaway: Seeing the church as a family shapes how we correct and care for one another, with the gentleness and respect owed to parents and siblings.
+    - Takeaway: Caring for your own family members is a real expression of faith; neglecting them contradicts what a believer claims to believe.
+    - Takeaway: Generosity works best with wisdom; Paul wanted the church's help aimed at those genuinely in need rather than spread thin.
+    - Takeaway: People who work hard teaching and leading deserve fair support and honor, just as a working animal or laborer deserves to be fed and paid.
+    - Takeaway: Fairness protects everyone: accusations need evidence, and leaders should not play favorites or rush to endorse people they barely know.
+    - Theme: Family Duty — Paul says anyone who fails to provide for relatives, above all those in his own household, has in effect walked away from the faith, and he ties this to widows who have children or grandchildren to care for them.
+    - Theme: Compassion — A widow left truly alone is marked by her reliance on God and steady prayer, and the church's support is meant for those like her, with a record of hospitality and service.
+    - Theme: Impartiality — Timothy is solemnly charged to apply these rules without favorites, and to hear charges against an elder only with two or three witnesses, correcting open sin publicly.
+  - **1 Timothy 6**
+    - Main idea: Paul tells believers who were slaves in that society to respect their masters so God's name is not dishonored, and warns against conceited teachers who argue endlessly and treat godliness as a way to make money.
+    - Main idea: He explains that true wealth is godliness joined with being satisfied, warning that the craving for riches traps people and leads them away from faith.
+    - Main idea: Timothy is told to run from money-hunger and pursue righteousness and faith, to keep fighting for eternal life until Christ appears, to urge the wealthy toward trust in God and generosity, and to guard what he was given.
+    - Takeaway: Using religion as a path to profit is a warning sign; Paul links that mindset with pride, quarrels and a corrupted grasp of the truth.
+    - Takeaway: Contentment is freeing: since we arrive with nothing and leave with nothing, basic needs met can be enough for a full life.
+    - Takeaway: Wanting money above all is a trap that can cause deep pain and pull people away from faith, so it calls for running the other way.
+    - Takeaway: Wealth is not condemned, but the rich are warned not to feel superior or rely on it, and to use it for generosity and good works.
+    - Takeaway: Faithfulness is an active struggle, sustained by looking to the unseen God who alone is immortal and rules over every ruler.
+    - Theme: Contentment — Paul says real profit comes from godliness paired with a satisfied heart, not from chasing more possessions.
+    - Theme: Greed — Paul explains that wanting to get rich pulls people into temptation and ruinous desires, and that craving money has led some away from the faith and left them pierced with many griefs.
+    - Theme: Generosity — Verse 18 turns the idea of being rich around: wealthy believers are to measure their riches by good works and an open hand toward others, building a solid foundation for the future.
+  - **Titus 2**
+    - Main idea: Paul tells Titus to teach conduct fitting sound doctrine for older men, older women, younger women and younger men, so that God's word is not discredited.
+    - Main idea: Titus himself must model good works and honest teaching, and slaves in that society are urged to be trustworthy so their lives make God's teaching attractive.
+    - Main idea: Paul explains the reason behind it all: God's saving grace has appeared, training believers to reject ungodliness and wait for Christ, who gave himself to redeem them.
+    - Takeaway: Mentoring across generations is built into healthy church life, with older believers helping younger ones learn how to live well.
+    - Takeaway: Leaders teach most powerfully by example; Titus was to show in his own conduct the integrity he taught.
+    - Takeaway: Ordinary faithfulness in daily roles can make the message about God look beautiful to those watching.
+    - Takeaway: Grace does not just forgive; it actively trains people to say no to what is wrong and live with self-control and devotion now.
+    - Takeaway: Christ's self-giving was aimed at more than escape from wrongdoing; it forms a people who belong to him, and an eagerness for good deeds is meant to be their recognizable trait.
+    - Theme: Grace — Paul says God's grace that brings salvation has shown up for all people and teaches believers to turn from ungodliness.
+    - Theme: Christian Hope — Verse 13 describes believers as people waiting with joyful hope for the glorious appearing of Jesus Christ the Saviour, a future that gives their present self-control its purpose.
+    - Theme: Redemption — Christ gave himself to redeem his people from all iniquity and to purify for himself a peculiar people zealous of good works.
+- [ ] PSA 49:15 "grave's grip" — afterlife vs early death debated. PSA 58:10-11, 137 violence described plainly, not modelled.
+  - **Psalms 49**
+    - Main idea: A teacher calls everyone, rich and poor, to listen to his wise reflection, asking why he should fear when wicked, wealthy people surround him.
+    - Main idea: No amount of wealth can ransom a life from death; wise and foolish alike die, leave their riches to others, and lie in the grave like sheep despite naming lands after themselves.
+    - Main idea: By contrast, the writer trusts God to rescue his life from the grave's grip, and he tells readers not to be intimidated by the rich, since they carry nothing with them at death.
+    - Takeaway: Money cannot buy what matters most; no one can pay God a price to escape death for themselves or anyone else.
+    - Takeaway: Death levels everyone, so building identity on property and fame is shortsighted.
+    - Takeaway: Envy of wealthy people loses its grip once we remember that their glory does not follow them into the grave.
+    - Takeaway: Hope beyond death rests on God's power to redeem, not on human achievement or riches.
+    - Theme: Wealth — Those who trust in their riches and brag about their wealth cannot ransom even a brother from death by paying God.
+    - Theme: Mortality — The wise die just as fools do, leaving their wealth behind for others.
+    - Theme: Redemption — God will redeem the writer's life from the grip of the grave and take him to himself.
+  - **Psalms 58**
+    - Main idea: The psalm challenges rulers and judges who claim to act justly but secretly plan wickedness and spread violence on the earth.
+    - Main idea: It portrays the wicked as liars from the start, like a deaf snake that refuses to listen, and asks God to break their power and make them vanish.
+    - Main idea: Using stark battlefield imagery, the psalm ends with the righteous witnessing God's judgment and concluding that faithfulness is not wasted, because a real God governs and judges the earth.
+    - Takeaway: Corruption among people who hold power to judge is a serious evil, because those meant to protect justice are the ones twisting it.
+    - Takeaway: Stubbornly refusing to listen to wise correction, like a snake that blocks its ears, hardens people in their wrongdoing.
+    - Takeaway: These fierce prayers express a longing that evil not have the last word; they hand judgment over to God rather than taking it into one's own hands.
+    - Theme: Corrupt Justice — The rulers are asked whether they truly judge fairly, when in fact they devise wickedness and measure out violence.
+    - Theme: Stubborn Evil — The wicked are like a deaf adder that shuts its ears and will not respond to the charmer's voice.
+    - Theme: Vindication — Seeing wrongdoers answer for their crimes leads onlookers to say that the righteous do receive a reward and that a God exists who judges on earth.
+
+## Part B — debated or technical points (skim)
+
+- [ ] JAS 2: faith/works (2:14-26) vs Paul on justification; content avoids framing as contradiction or settling the debate.
+  - **James 2**
+    - Main idea: James rebukes a congregation that seats a wealthy, gold-ringed visitor in honor while sending a poor man to the floor, calling such favoritism a sin against the royal law of neighbor love.
+    - Main idea: Breaking even one point of God's law makes a person a lawbreaker, so believers should speak and act as people who will be judged, remembering that mercy triumphs over judgment.
+    - Main idea: Faith that never shows itself in action is dead, James argues, pointing to Abraham offering Isaac and Rahab sheltering the messengers as faith proven by what they did.
+    - Takeaway: How we treat people in church reveals what we really value. Favoring the impressive and sidelining the poor contradicts the faith we claim in Jesus.
+    - Takeaway: God often sees riches where the world sees poverty. Those with little money may be rich in faith and heirs of his kingdom.
+    - Takeaway: Nobody gets to pick the sins that matter. Seeing ourselves as lawbreakers too should make us quicker to show mercy to others.
+    - Takeaway: Kind words without help are empty. If someone lacks food or clothing, faith responds with practical care, not just good wishes.
+    - Takeaway: Even demons believe God exists. Saving faith is more than agreeing with facts; it trusts God enough to act, as Abraham and Rahab did.
+    - Theme: Impartiality — The scene of a man with a gold ring getting the best seat while a poor man is told to stand exposes favoritism as judging people by appearance.
+    - Theme: Mercy — James warns that anyone who has refused to show mercy will face judgment without it, while a merciful life has reason for confidence on that day.
+    - Theme: Living Faith — Using the picture of a body and its spirit, James argues that a faith which never moves into works is as lifeless as a corpse.
+- [ ] JAS 4: v5 is difficult to translate/interpret; worded modestly.
+  - **James 4**
+    - Main idea: Quarrels among believers come from selfish cravings at war inside them, and their prayers go unanswered because they either do not ask or ask only to feed their pleasures.
+    - Main idea: Calling friendship with the world unfaithfulness toward God, James promises more grace to the humble and urges readers to submit to God, resist the devil and grieve honestly over their sin.
+    - Main idea: Believers must stop slandering and judging one another, stop boasting about future plans as if life were in their control, and do the good they know they should do.
+    - Takeaway: Many conflicts are not really about the other person. They often grow out of wants inside us that we have not surrendered to God.
+    - Takeaway: Prayer is not a tool for getting whatever we want. God cares about the motives behind our requests, not just the words.
+    - Takeaway: Pride puts us at odds with God, but humility opens the door to more of his grace. He lifts up those who lower themselves before him.
+    - Takeaway: Only God is the true lawgiver and judge. When we tear others down, we take a seat that is not ours.
+    - Takeaway: Life is short and uncertain, like morning mist. Making plans is fine, but holding them loosely with a sense of dependence on God is wise.
+    - Theme: Humility — James quotes Scripture showing God opposing the proud yet giving further grace to the humble, which is why he calls readers to submit to God.
+    - Theme: Nearness to God — When people come near to God he comes near to them, and they are called to clean their hands and purify their divided hearts.
+    - Theme: Life's Brevity — No one knows what tomorrow brings, for life is like a vapor that shows up briefly and then vanishes.
+- [ ] 1PE 1: election/foreknowledge (1:2, 1:20) — neutral wording.
+  - **1 Peter 1**
+    - Main idea: Peter writes to believers scattered as outsiders across several provinces, praising God, whose mercy has given them a fresh start, a hope grounded in Jesus' resurrection and an inheritance kept safe in heaven.
+    - Main idea: Though weighed down for a while by various trials that test their faith, believers can rejoice in Christ and in a salvation the prophets searched into and even angels are curious about.
+    - Main idea: Because they were rescued by Christ's precious blood rather than silver or gold, believers are called to set their hope on grace, live holy lives and love one another deeply.
+    - Takeaway: Christian hope rests on an event, Jesus rising from the dead, not on wishful thinking. Because God's power guards believers, their future is not as fragile as it may feel.
+    - Takeaway: Faith tested by hardship becomes more valuable than gold. Pain does not prove God has left; it can reveal and strengthen genuine trust.
+    - Takeaway: It is possible to love and rejoice in Jesus without having seen him. Faith reaches toward a real person, not just an idea.
+    - Takeaway: Holiness flows from knowing what our rescue cost. Christ's blood, not money or effort, paid to free us from an empty way of life.
+    - Takeaway: Human achievements and reputations fade like dry grass, but God's word lasts. Building life on what he has said, and loving fellow believers sincerely, gives a foundation that does not wilt.
+    - Theme: Hope — Peter traces the believer's new beginning to God's abundant mercy and anchors their hope in the resurrection of Jesus Christ from the dead.
+    - Theme: Holiness — Peter reasons that since the one who called them is holy, every part of a believer's conduct should reflect that same holiness, as Scripture had long required.
+    - Theme: Redemption — Peter contrasts perishable silver and gold with the costly blood of Christ, pictured as a spotless lamb, as the price that set believers free.
+- [ ] 1PE 4: v6 (gospel preached to the dead) debated; kept out of takeaways.
+  - **1 Peter 4**
+    - Main idea: Since Christ suffered in the body, believers should adopt the same mindset and live for God's will rather than return to the partying and idolatry of their past.
+    - Main idea: With the end of all things near, believers should stay sober and watchful in prayer, love one another earnestly, open their homes without complaint, and use their gifts so God is honored in everything.
+    - Main idea: Peter tells readers that trials are no surprise, that suffering as a Christian shares in Christ's path and brings no shame, and that sufferers should entrust themselves to their faithful Creator.
+    - Takeaway: Old friends may find it strange when your life changes direction. Following Jesus can cost social approval, and that is not a sign you are wrong.
+    - Takeaway: Love that runs deep makes room for others' failures. Communities survive by love that covers offenses instead of keeping score.
+    - Takeaway: Every believer has received some gift from God, and it is meant for serving others, whether through speaking or practical help, not for self-promotion.
+    - Takeaway: Suffering does not mean something unusual has gone wrong. Peter treats trials as an expected part of following a Savior who suffered too.
+    - Takeaway: Not all suffering is for Christ. Hardship from our own wrongdoing or meddling is different from being mistreated for bearing his name.
+    - Theme: Fervent Love — Peter ranks deep, fervent love as the top priority among believers because it is willing to overlook many sins, and he pairs it with hospitality given without grudging.
+    - Theme: Stewardship — Each person should use the gift they have received to serve others as faithful managers of God's varied grace.
+    - Theme: Suffering — Believers should not be surprised at the fiery trial testing them but rejoice that they share in Christ's sufferings.
+- [ ] 1PE 5: "Babylon" (5:13) as possible code for Rome not stated as fact.
+  - **1 Peter 5**
+    - Main idea: Peter, a fellow elder and witness of Christ's sufferings, urges church elders to shepherd God's flock willingly and humbly, as examples rather than bosses, awaiting the chief Shepherd's reward.
+    - Main idea: Everyone is to wear humility toward one another, humble themselves under God's mighty hand, hand all their worries to him, and stand firm against the devil.
+    - Main idea: Closing the letter, Peter assures readers that the gracious God who called them will make them whole and firm after their brief suffering, notes that Silvanus helped carry the letter, and passes on greetings from the church and from Mark.
+    - Takeaway: Motives matter in ministry. Serving out of mere obligation or for money falls short; God wants leaders who serve gladly and whose lives others can safely imitate.
+    - Takeaway: You can hand your anxieties to God because he genuinely cares about you. Humility and trust go together.
+    - Takeaway: Spiritual opposition is real, so believers need to stay alert. Knowing others around the world face the same struggles can strengthen us to stand firm.
+    - Takeaway: Suffering is not the last word in Peter's outlook. He prays with confidence that the God of all grace, who called believers to eternal glory, will mature, steady and strengthen them after their brief hardship.
+    - Theme: Servant Leadership — Elders should shepherd God's flock willingly and eagerly, not for dishonest gain or by lording it over people, but as examples.
+    - Theme: Trust — Humbling oneself under God's mighty hand includes handing over every care to him, and Peter grounds this in God's genuine concern for his people.
+    - Theme: Vigilance — Because the devil is portrayed as a roaring lion on the hunt, Peter calls for sober watchfulness and steady faith that resists him, knowing fellow believers face the same.
+- [ ] 2PE 1: "make your calling and election sure" (1:10) — modest wording on assurance/perseverance.
+  - **2 Peter 1**
+    - Main idea: Peter greets believers whose faith is as valuable as his own and reminds them that knowing Christ brings great promises, escape from the world's corruption and a share in God's own nature.
+    - Main idea: He urges them to work hard at adding goodness, knowledge, self-control, endurance, godliness, kindness and love to their faith, so their lives are fruitful and their calling confirmed.
+    - Main idea: Knowing his death is near, Peter insists the message about Christ is not a clever myth, since he witnessed Jesus' glory on the mountain, and Scripture came from the Holy Spirit.
+    - Takeaway: Believers are not left to scrape together spiritual resources alone. God's power has already provided what is needed to live a life that honors him.
+    - Takeaway: Grace does not make effort pointless. Peter calls for real diligence in growing character, one quality building on another, ending in love.
+    - Takeaway: Forgetting how much we have been forgiven makes us spiritually shortsighted. Remembering grace keeps our growth alive.
+    - Takeaway: Reminders are not a waste of time. Even mature believers need to hear core truths again, and Peter made it a priority until his last days.
+    - Takeaway: Faith in Christ is not built on legends someone invented. Peter appeals to what he saw and heard on the mountain and to Scripture's Spirit-given origin, so believers can trust with open eyes.
+    - Theme: Spiritual Growth — Peter lays out a chain of qualities, moving from faith through virtue, knowledge and self-control toward love, that keeps believers from being barren and unfruitful.
+    - Theme: Eyewitness Testimony — Peter grounds what he taught about Christ's power and coming in his own experience as an eyewitness of Jesus' majesty, not in invented fables.
+    - Theme: Scripture — Prophecy never came from human will; holy people of God spoke as the Holy Spirit carried them along.
+- [ ] 2PE 2: 2:20-22 used in eternal-security debates; no side taken; angels in chains (2:4) not expanded.
+  - **2 Peter 2**
+    - Main idea: Peter warns that false teachers will sneak destructive ideas into the church, deny the Lord who bought them, and exploit believers out of greed, bringing judgment on themselves.
+    - Main idea: Fallen angels, the flood and the ashes of Sodom and Gomorrah show that God judges the ungodly, while his rescue of Noah and Lot shows that he also preserves the righteous.
+    - Main idea: He describes these teachers as arrogant, sensual and greedy like Balaam, promising freedom while enslaved to corruption, and says turning back from known truth leaves people worse off.
+    - Takeaway: Not every confident religious voice can be trusted. Greed, sensuality and contempt for authority are warning signs that a teacher has gone wrong.
+    - Takeaway: God's patience should not be mistaken for indifference. History shows he takes evil seriously and will bring judgment in his time.
+    - Takeaway: Lot was distressed day after day by the wickedness around him, and God rescued him. God knows how to deliver his people out of trials.
+    - Takeaway: Promises of freedom can be a trap. Whatever controls a person becomes their master, so true freedom is not doing whatever we feel like.
+    - Takeaway: Knowing the truth carries responsibility. Hearing the way of righteousness and then turning away from it is a serious and tragic step.
+    - Theme: False Teaching — Peter links the false prophets of Israel's past with false teachers still to come, whose secret heresies amount to rejecting the very Lord who bought them.
+    - Theme: Deliverance — The accounts of Noah and righteous Lot support Peter's conclusion that the Lord is fully able to pull the godly out of temptation while holding the unjust for judgment.
+    - Theme: False Freedom — Peter points out the irony of teachers who advertise liberty with boastful words while they themselves remain in bondage to corruption.
+- [ ] 1JN 2: antichrist (2:18-22) and anointing (2:20, 27); no end-times speculation.
+  - **1 John 2**
+    - Main idea: John explains that he writes so his readers will avoid sin, yet reassures them that when they do fail, Jesus the righteous one pleads their case and his sacrifice deals with sin for the whole world.
+    - Main idea: Knowing God shows itself in obeying him and loving fellow believers, and John tells his readers not to love the passing world with its cravings and pride.
+    - Main idea: Warning that many antichrists have already appeared, John explains that those who left the fellowship and deny Jesus is the Christ were never truly part of it, and urges readers to hold to what they first heard and remain in Christ.
+    - Takeaway: Falling into sin does not leave a believer without hope. Jesus stands as an advocate with the Father on behalf of those who fail.
+    - Takeaway: Claiming to know God means little if our lives look nothing like Jesus. Following him shows up in how we actually live.
+    - Takeaway: Holding on to hatred leaves a person stumbling in the dark, unable to see where life is heading. Love for fellow believers keeps the path clear and steady.
+    - Takeaway: The pull of the world, whether physical cravings, envy of what we see, or pride in possessions, fades away, but doing God's will lasts.
+    - Takeaway: Staying anchored in the original message about Jesus protects us from teachers who would lead us away from him.
+    - Theme: Christ's Advocacy — John presents Jesus Christ the righteous as an advocate with the Father whose sacrifice, the propitiation for sin, reaches beyond the church to the whole world.
+    - Theme: Worldliness — Believers should not love the world or its things, for whoever loves the world does not have the Father's love in them.
+    - Theme: Abiding — John urges his little children to remain in Christ so they can be confident and unashamed when he appears.
+- [ ] 1JN 3: "cannot sin" (3:6-9) readings vary; not settled.
+  - **1 John 3**
+    - Main idea: John marvels at the Father's love in making believers his children, an identity the world fails to grasp, and says it carries a future likeness to Christ and a present pursuit of purity.
+    - Main idea: He contrasts God's children, who practice righteousness, with those who keep on sinning like the devil, explaining that Jesus came to take away sin and destroy the devil's works.
+    - Main idea: Love for one another, unlike Cain's hatred, shows believers have passed from death to life; Christ's self-giving defines love, which must be practical, and obeying God brings confidence and the Spirit's assurance.
+    - Takeaway: Being called God's children is not a title we earned. It flows from the lavish love of the Father, and it secures who we are now.
+    - Takeaway: Hope in Christ's return is not escapism. It motivates believers to pursue purity in the present.
+    - Takeaway: Hatred is treated with great seriousness. John links it to murder, showing that what we nurse in our hearts matters to God.
+    - Takeaway: Love is proven by action. Seeing someone in need and closing our hearts to them calls into question whether God's love lives in us.
+    - Takeaway: Believers are not left at the mercy of a restless conscience. God knows them more completely than their own hearts do, and his verdict is the one that finally counts.
+    - Theme: God's Children — The Father has shown such great love that believers are called the children of God.
+    - Theme: Sacrificial Love — John defines love by pointing to Christ laying down his life for us, and concludes that believers should be willing to give their lives for one another.
+    - Theme: Assurance — John answers a self-condemning heart by appealing to God's greater knowledge of all things, which steadies believers and gives them confidence before him.
+- [ ] 1JN 5: KJV 5:7-8 (three witnesses in heaven) is absent from most early manuscripts; content does not rely on it. "Sin unto death" (5:16) unclear.
+  - **1 John 5**
+    - Main idea: Everyone who believes Jesus is the Christ is born of God, loves God's children and keeps his commands, and that faith in Jesus as the Son of God is what overcomes the world.
+    - Main idea: John grounds faith in God's own testimony about Jesus, which is that eternal life is given in the Son, and he says he wrote so believers can be sure of it.
+    - Main idea: John assures believers that God hears prayers made according to his will, encourages prayer for a sinning brother, and ends by affirming Jesus as the true God and warning against idols.
+    - Takeaway: God's commands are not crushing burdens. Loving him and obeying him go hand in hand and are not meant to grind us down.
+    - Takeaway: Overcoming the world's pull does not depend on willpower. John links that victory to faith, to trusting that Jesus is the Son of God.
+    - Takeaway: Eternal life is not a vague reward but is found in a person. Having the Son means having life, and John wants believers to know that with confidence.
+    - Takeaway: Prayer rests on confidence that God listens when we ask in line with his will, which shapes both our boldness and our requests.
+    - Takeaway: Anything that takes God's place in our hearts can become an idol, so John's last word urges believers to guard their devotion.
+    - Theme: Overcoming Faith — Rather than human effort, John names faith as the means by which those born of God prevail over the world, specifically faith that Jesus is the Son of God.
+    - Theme: Eternal Life — God's record about his Son is that eternal life is a gift located in Jesus, so having life depends on having the Son.
+    - Theme: Confident Prayer — Believers can be confident that if they ask anything according to God's will, he hears them.
+- [ ] 2JN: "elect lady" left open (person or church); vv10-11 about false teachers, not hospitality generally.
+- [ ] JUD: Michael/Moses' body (v9) and Enoch's prophecy (vv14-15) — no speculation on sources; v4 "ordained to this condemnation" touches predestination debates.
+- [ ] JDG 1: Adoni-bezek mutilation recorded, not endorsed.
+  - **Judges 1**
+    - Main idea: After Joshua dies, Israel asks the LORD who should lead the fight, and Judah, joined by Simeon, wins victories at Bezek, Jerusalem, Hebron and other towns.
+    - Main idea: Caleb offers his daughter Achsah to whoever captures Debir; Othniel takes the city, and Achsah boldly asks her father for land with springs of water.
+    - Main idea: Tribe after tribe, including Benjamin, Manasseh, Ephraim, Zebulun, Asher, Naphtali and Dan, fails to drive out the Canaanites and settles for living beside them or taxing them.
+    - Takeaway: Israel starts well by asking the LORD for direction, which shows that seeking God first is wise, yet a good beginning does not guarantee faithful follow-through.
+    - Takeaway: Adoni-bezek admits he is getting back what he did to seventy kings, a sobering reminder that cruelty has a way of returning on the one who practices it.
+    - Takeaway: Achsah's request for springs shows that asking plainly for what you need from someone who loves you is not greed; Caleb answers her generously.
+    - Takeaway: When Israel grew strong, it chose to profit from the Canaanites instead of fully obeying, showing how comfort and gain can quietly replace wholehearted obedience.
+    - Theme: Seeking Guidance — With Joshua gone, the Israelites ask the LORD which tribe should go up first against the Canaanites, and he names Judah.
+    - Theme: Retribution — Adoni-bezek, maimed after his capture, confesses that God has paid him back for cutting off the thumbs and toes of seventy kings.
+    - Theme: Partial Obedience — Once Israel became strong, it forced the Canaanites into labor and payment rather than removing them as commanded.
+- [ ] JDG 3: Ehud's deception/assassination narrated without moral comment; not a template.
+  - **Judges 3**
+    - Main idea: The LORD leaves certain nations in Canaan to test Israel, but Israel intermarries with them and worships their gods, forgetting the LORD.
+    - Main idea: After eight years under a Mesopotamian king, Israel cries for help, and the LORD's Spirit empowers Othniel, Caleb's younger brother, to defeat the oppressor and bring forty years of peace.
+    - Main idea: When Moab's king Eglon oppresses Israel, the left-handed Benjamite Ehud kills him in private, rallies Israel to defeat Moab, and Shamgar later strikes down six hundred Philistines.
+    - Takeaway: Marriage and close alliance with people who worshiped other gods pulled Israel away from the LORD, showing how relationships can shape what we ultimately love.
+    - Takeaway: The LORD even used enemy nations as instruments of discipline, which suggests that hard seasons can be part of God's dealings with his people, not outside his reach.
+    - Takeaway: Othniel's success is credited to the Spirit of the LORD coming on him, not to his family name or skill. Real rescue in Judges starts with God's initiative and power.
+    - Takeaway: The deliverers here are surprising: a left-handed man with a homemade dagger, and Shamgar, who struck down six hundred Philistines with an ox goad. Rescue comes through unexpected people and ordinary tools.
+    - Theme: Testing — The nations left in Canaan served as a test to reveal whether Israel would follow the commands the LORD had given their ancestors through Moses.
+    - Theme: Spiritual Compromise
+    - Theme: Deliverance — When Israel cried out under Eglon, the LORD answered by raising up Ehud, a left-handed man from Benjamin, to set them free.
+- [ ] JDG 4: Barak's condition (v8) ambiguous; Jael's breach of hospitality not evaluated in-chapter.
+  - **Judges 4**
+    - Main idea: After Ehud dies, Israel sins again and suffers twenty years under Jabin of Hazor, whose commander Sisera has nine hundred iron chariots.
+    - Main idea: Deborah, a prophetess who is judging Israel, summons Barak with God's command to fight; he insists she come along, and she warns that a woman will get the honor of defeating Sisera.
+    - Main idea: Sisera gathers his nine hundred iron chariots, but Barak's troops rout them, and Sisera, fleeing on foot, is killed in Jael's tent, which ends Canaan's grip on Israel.
+    - Takeaway: God spoke and led through Deborah, a woman serving as prophet and judge, showing that he chose whom he willed to guide Israel in that crisis.
+    - Takeaway: Barak's reluctance did not cancel God's plan, but it did shift who received the honor, suggesting that hesitation to trust God's word can have real consequences.
+    - Takeaway: Nine hundred iron chariots looked unbeatable, yet the text credits the LORD with throwing Sisera's forces into confusion. Overwhelming odds are not the final word.
+    - Takeaway: Deborah's question about whether the LORD had gone ahead of Barak invites readers to act on what God has said rather than wait for perfect circumstances.
+    - Theme: God-Given Leadership — Deborah, a prophetess and wife of Lapidoth, settled disputes for Israel while sitting under her palm tree in Ephraim's hill country.
+    - Theme: Trust — Barak tells Deborah he will only go into battle if she goes with him, and refuses otherwise.
+    - Theme: Divine Victory
+- [ ] JDG 6: fleece is descriptive, not a method for discerning God's will.
+  - **Judges 6**
+    - Main idea: Israel's sin brings seven years of raids by Midian and its allies, who strip the land bare; when Israel cries out, God sends a prophet reminding them of their disobedience.
+    - Main idea: The angel of the LORD calls Gideon, who is hiding his wheat, to save Israel; Gideon voices doubt and asks for a sign, then builds an altar after fire consumes his offering.
+    - Main idea: Gideon tears down his father's Baal altar by night, survives the town's anger, gathers tribes when the Spirit comes on him, and twice tests God with a fleece.
+    - Takeaway: When Israel cried out, God's first answer was a prophet who named the real problem, their disobedience, before any rescuer appeared. Honest diagnosis often comes before deliverance.
+    - Takeaway: God called Gideon a valiant warrior while he was hiding in a winepress. God's view of a person can be far ahead of how that person sees themselves.
+    - Takeaway: Gideon listed his reasons for being the wrong person: his family was poor in Manasseh and he was the least in his father's house. God answered not by praising his abilities but by promising His own presence.
+    - Takeaway: Faithfulness to God started at home for Gideon, with his own family's idol, before it reached the battlefield.
+    - Takeaway: Joash's challenge, that a real god could defend himself, exposes how powerless idols are and how odd it is to protect a god who cannot act.
+    - Theme: God's Presence — The angel of the LORD greets Gideon by telling him the LORD is with him and calling him a mighty warrior.
+    - Theme: Doubt — Gideon asks why, if the LORD is with Israel, they suffer under Midian and see none of the wonders their ancestors described.
+    - Theme: Idolatry
+- [ ] JDG 7: water-drinking test unexplained by text; no alertness/character claim.
+  - **Judges 7**
+    - Main idea: God tells Gideon his army of thirty-two thousand is too large, so the fearful go home and a drinking test at the water leaves only three hundred men.
+    - Main idea: To steady Gideon's courage, God sends him into the Midianite camp, where he overhears a soldier's dream of a barley loaf flattening a tent, interpreted as Gideon's victory.
+    - Main idea: Gideon's three hundred surround the camp with trumpets, jars and torches; the enemy panics and turns on itself, and Ephraim joins in capturing the princes Oreb and Zeeb.
+    - Takeaway: God shrank the army so no one could claim credit for the win. He sometimes works in ways that leave no room for human boasting.
+    - Takeaway: God gently accommodated Gideon's fear by offering a way to hear encouragement firsthand, showing patience toward a servant who still felt afraid.
+    - Takeaway: Gideon's first response to the dream was worship, then action. Encouragement from God is meant to move people forward, not just make them feel better.
+    - Takeaway: The weapons were trumpets, clay jars and lamps, yet the LORD caused the enemy to destroy itself, making plain that the victory belonged to him.
+    - Theme: Humility — God trims Gideon's army so Israel cannot brag that their own strength won the battle, promising to save them with just three hundred men.
+    - Theme: Fear
+    - Theme: God's Victory — When the three hundred blew their trumpets, the LORD made the Midianites strike one another with their swords throughout the camp.
+- [ ] JDG 8: Succoth/Penuel punishment and ephod recorded, ephod called a snare.
+  - **Judges 8**
+    - Main idea: Gideon calms Ephraim's anger with humble words, then pursues the kings of Midian; when Succoth and Penuel refuse his weary men bread, he threatens and later punishes them harshly.
+    - Main idea: Gideon captures and kills Zebah and Zalmunna for murdering his brothers, then refuses the people's offer to make him and his sons rulers, saying the LORD will rule.
+    - Main idea: Gideon makes a gold ephod from the spoils that becomes an object of idolatry; after his death Israel turns to Baal-berith and forgets both God and Gideon's family.
+    - Takeaway: A gentle, humble answer defused Ephraim's anger. How we respond to criticism can calm a conflict before it spreads.
+    - Takeaway: Gideon's men were exhausted yet still pursuing. Faithfulness sometimes looks like pressing on while tired rather than feeling strong.
+    - Takeaway: Gideon rightly said the LORD should rule Israel, yet he then created an object that led the nation astray. Good words do not guarantee wise actions.
+    - Takeaway: Even a God-used leader can leave a trap for his own household. Spiritual success in one season does not protect against compromise later.
+    - Takeaway: Israel quickly forgot the God who rescued them and the man he used, showing how short memory and ingratitude go hand in hand.
+    - Theme: Humility — Gideon tells the upset Ephraimites that their leftover grapes beat Abiezer's full harvest, and their anger toward him cools.
+    - Theme: God's Kingship — Offered a ruling dynasty, Gideon declines for himself and his son and says the LORD will be Israel's ruler.
+    - Theme: Ingratitude — After Gideon died, Israel forgot the LORD who saved them and showed no loyalty to Jerubbaal's family despite his good to them.
+- [ ] JDG 9: "evil spirit" sent by God (v23) — presented as the text's description of judgment.
+  - **Judges 9**
+    - Main idea: Abimelech, Gideon's son by a concubine in Shechem, wins Shechem's support, hires reckless men with temple silver, and murders his seventy brothers; only Jotham escapes.
+    - Main idea: From Mount Gerizim, Jotham tells a parable of trees choosing a thornbush as king and warns that if Shechem acted wrongly, fire will consume both them and Abimelech.
+    - Main idea: After three years God stirs distrust between Abimelech and Shechem; rebellion under Gaal fails, Abimelech destroys the city and its tower, then dies at Thebez, and the narrator calls it payback for his crimes.
+    - Takeaway: Abimelech's appeal to family ties and self-interest won him power, but power gained through violence and manipulation proved unstable and short-lived.
+    - Takeaway: Jotham's parable suggests that good leaders are often busy being fruitful, while those most eager to rule may offer little but harm.
+    - Takeaway: Those who help someone do evil share in the consequences. Shechem backed Abimelech's murders and was later destroyed by him.
+    - Takeaway: God is not indifferent to injustice. Even when wrongdoing seems to succeed for a time, the chapter insists that he repaid both Abimelech and Shechem.
+    - Theme: Ambition — Abimelech asks Shechem's leaders whether seventy rulers or one is better and reminds them he is their own flesh and blood, then pays killers with silver from Baal-berith's temple.
+    - Theme: Leadership — In Jotham's parable, the bramble invites the trees to shelter in its shade or else be devoured by fire from it.
+    - Theme: Retribution — The narrator concludes that God paid Abimelech back for murdering his seventy brothers, and Shechem too, bringing Jotham's curse to pass.
+- [ ] JDG 11: Jephthah's vow — literal sacrifice vs dedication debated; text does not approve; Law forbids human sacrifice.
+  - **Judges 11**
+    - Main idea: Jephthah, a strong fighter driven out by his half-brothers because his mother was a prostitute, is called back by Gilead's elders to lead the war against Ammon.
+    - Main idea: Jephthah sends messages to Ammon's king, recounting how Israel gained the disputed land and asking the LORD to judge between them, but the king ignores him.
+    - Main idea: Empowered by the Spirit, Jephthah makes a rash vow, defeats Ammon, and then is devastated when his only child, his daughter, is the first to come out to greet him.
+    - Takeaway: People who were once rejected may be the very ones others need later. Jephthah's past rejection did not keep him from being used to deliver Israel.
+    - Takeaway: Jephthah tried diplomacy and an appeal to history before battle, showing the value of seeking a just resolution before turning to force.
+    - Takeaway: The Spirit had already come on Jephthah before he vowed. His vow was not needed to win God's help, a warning against trying to bargain with God.
+    - Takeaway: The chapter ends in grief, not celebration. Careless words spoken to God can bring heartbreak, and Israel's daughters remembered this loss every year.
+    - Theme: Rejection — Jephthah asks Gilead's elders why they come to him in their trouble after they had hated him and pushed him out of his father's family.
+    - Theme: God as Judge — Jephthah tells Ammon's king he has done no wrong and asks the LORD, the true Judge, to decide between Israel and Ammon.
+    - Theme: Rash Vows — Jephthah promised the LORD a burnt offering of whatever came out of his house first, and when his daughter appeared he tore his clothes, feeling unable to take his word back.
+- [ ] JDG 13: identity of the angel of the LORD debated; Manoah says they saw God (v22).
+  - **Judges 13**
+    - Main idea: During forty years of Philistine rule, the angel of the LORD tells Manoah's childless wife she will bear a son who must be a Nazirite from birth and will begin to free Israel.
+    - Main idea: Manoah prays for the messenger to return, and when the angel comes back he repeats the instructions for the mother, refuses food, points Manoah's offering to the LORD, and keeps his name hidden.
+    - Main idea: When Manoah offers a sacrifice, the angel rises in the altar flame; Manoah fears death, his wife reasons that God means them good, and Samson is born and blessed.
+    - Takeaway: God began his rescue plan with a childless woman who is not even named, showing his attention to people others might overlook.
+    - Takeaway: Manoah's prayer asks for guidance on raising his son, a good model of parents seeking God's wisdom for a child's life before the child even arrives.
+    - Takeaway: Manoah's wife calmly reasoned from what God had already done to what he likely intended. Past kindness from God can steady us when fear rises.
+    - Takeaway: Samson's calling was set apart from the womb, but the chapter notes he would only begin Israel's deliverance, hinting that one person was not the full solution.
+    - Theme: Consecration — The angel says no razor may touch the child's head, because he will be set apart to God as a Nazirite from birth.
+    - Theme: Seeking Guidance — Manoah asks the LORD to send the man of God back to instruct them about the coming child, and God listens and sends the angel again.
+    - Theme: Awe — As the flame rose from the altar, the angel ascended in it, and Manoah and his wife fell face down to the ground.
+- [ ] JDG 14: "of the LORD" (v4) not approval of Samson's motives.
+  - **Judges 14**
+    - Main idea: Samson sees a Philistine woman in Timnah and insists his parents arrange the marriage despite their objection, though the narrator says God was using it to confront the Philistines who ruled Israel.
+    - Main idea: On the way to Timnah the Spirit enables Samson to tear apart a lion barehanded; later he finds honey in its carcass, eats it and secretly shares it with his parents.
+    - Main idea: At his wedding feast Samson poses a riddle; his bride, threatened by the guests, pressures him into revealing it, and he angrily kills thirty men to pay the bet.
+    - Takeaway: Samson's request was driven by what pleased his eyes, and he waved off his parents' concerns. Decisions made purely on attraction often carry hidden costs.
+    - Takeaway: God can work his purposes even through flawed human choices, yet the chapter does not suggest those choices were wise or right.
+    - Takeaway: Samson casually ignored his Nazirite boundaries by touching a carcass and keeping secrets. Gifts from God do not automatically produce personal integrity.
+    - Takeaway: Threats, pressure and wounded pride turned a celebration into violence and a broken marriage, showing how quickly relationships unravel without trust.
+    - Theme: Self-Will — When his parents ask why he would marry a Philistine, Samson simply tells his father to get her because she pleases him.
+    - Theme: Providence — The narrator lets readers see what Samson's parents could not: behind his stubborn choice of a Timnite bride, the LORD was seeking an opening against Philistine rule.
+    - Theme: Betrayal — Samson's bride wept for seven days until he told her the riddle, and she passed it on to her people.
+- [ ] JDG 20: no stated reason for initial defeats; Levite's account (v5) omits his own role.
+  - **Judges 20**
+    - Main idea: Israel gathers at Mizpah, hears the Levite's account, and demands that Benjamin hand over Gibeah's guilty men, but Benjamin refuses and prepares for war.
+    - Main idea: Israel asks God about the battle, yet is badly defeated twice, losing forty thousand men; they weep, fast and offer sacrifices before asking again.
+    - Main idea: On the third day an ambush succeeds, the LORD strikes Benjamin, and Israel kills over twenty-five thousand Benjamites and burns their towns, leaving only six hundred survivors.
+    - Takeaway: Benjamin chose loyalty to its own tribe over justice for a terrible crime. Protecting wrongdoers because they are 'ours' can lead to catastrophe.
+    - Takeaway: The Levite told the assembly a version that left out how he pushed the woman outside. People in conflict often shape the story to protect themselves.
+    - Takeaway: Israel's two defeats led them to deeper humility, with weeping, fasting and offerings. Sometimes setbacks expose a need to come before God more honestly.
+    - Takeaway: Even a war started over real evil spiraled into the near destruction of a whole tribe, showing how justice pursued in anger can become devastation.
+    - Theme: Unity
+    - Theme: Accountability — Israel asks Benjamin to hand over Gibeah's worthless men so they can be executed and the evil removed, but Benjamin refuses to listen.
+    - Theme: Seeking God — After a second defeat, all Israel went to the house of God, wept, fasted until evening, and offered burnt and peace offerings.
+- [ ] JDG 21: Jabesh-gilead and Shiloh abductions narrated, not approved; v25 frames lawlessness.
+  - **Judges 21**
+    - Main idea: Israel grieves that Benjamin is nearly wiped out, but their own oath forbids giving their daughters to Benjamin as wives.
+    - Main idea: Because Jabesh-gilead skipped the assembly, Israel destroys the town and gives its four hundred surviving young women to Benjamin's remaining men.
+    - Main idea: Still short of wives, the elders tell the Benjamites to seize young women dancing at Shiloh's festival, and the book ends noting that everyone did what seemed right to them.
+    - Takeaway: Israel asked God why a tribe was missing, though their own actions had caused it. People can lament outcomes they helped create without seeing their part.
+    - Takeaway: Instead of seeking a new way forward, the leaders kept the letter of their rash oaths while committing fresh violence. Clever loopholes can mask deeper wrongdoing.
+    - Takeaway: Women in this chapter are treated as a solution to a problem rather than as people. The narrator lets that injustice stand as evidence of how broken society had become.
+    - Takeaway: Judges closes without a hero or a happy ending, leaving readers longing for faithful leadership and for a better way than everyone deciding for themselves.
+    - Theme: Rash Oaths — At Mizpah the men of Israel had sworn that none of them would give a daughter as a wife to anyone from Benjamin.
+    - Theme: Lament — At the house of God, the people wept loudly and asked the LORD why one tribe was now missing from Israel.
+    - Theme: Moral Chaos — The book ends by noting again that Israel had no king and everyone did whatever seemed right in their own eyes.
+- [ ] JOS 2: Rahab's lie recorded, not approved.
+  - **Joshua 2**
+    - Main idea: Joshua sends two spies to Jericho, where they stay at the house of Rahab, a prostitute, who hides them from the king's men and sends the search party off on a false trail.
+    - Main idea: On the roof Rahab explains why she sided with the spies: news of Israel's God, who dried up the sea and defeated two Amorite kings, has left her whole city terrified.
+    - Main idea: The spies swear to spare Rahab's household if she ties a scarlet cord in her window and keeps quiet; she lowers them from the wall, and they return to report that the land is theirs.
+    - Takeaway: God's reputation traveled ahead of His people. Stories of what He had done reached Jericho long before Israel's army did, and those stories led one woman to faith.
+    - Takeaway: Rahab was an outsider with a questionable past, yet she is the one in Jericho who recognizes the true God. Nobody's background puts them beyond the reach of God's mercy.
+    - Takeaway: Rahab's courage put her own life at risk, and once she believed, her first request was for her parents and siblings. Real faith tends to think about the people we love, not only ourselves.
+    - Takeaway: The scarlet cord turned a promise into a visible sign. Rahab had to trust the agreement and act on it, tying the cord in the window just as she was told.
+    - Theme: Faith
+    - Theme: Mercy
+    - Theme: God's Sovereignty — Rahab declares that Israel's God is not a local deity but the God who rules both the heavens above and the earth below.
+- [ ] JOS 5: commander of the LORD's host — angel or theophany debated.
+  - **Joshua 5**
+    - Main idea: The Canaanite kings lose heart after hearing of the Jordan crossing, and the LORD has Joshua circumcise the men born in the wilderness, renewing Israel's covenant sign at Gilgal.
+    - Main idea: Israel celebrates the Passover on the plains of Jericho, eats food grown in Canaan, and the manna that fed them for forty years stops the very next day.
+    - Main idea: Near Jericho Joshua meets an armed stranger who says he leads the LORD's army rather than taking a side, and Joshua is told to remove his sandals because the ground is holy.
+    - Takeaway: Before any battle, God dealt with Israel's identity. The generation that would take the land first had to bear the mark of belonging to Him, even if it left them vulnerable for a time.
+    - Takeaway: The previous generation lost the land through disobedience. The text is honest that unbelief has real costs, while also showing God raising up their children to receive the promise.
+    - Takeaway: Manna stopped on the very day Israel could eat from the land. God's provision may change its form as circumstances change, but he supplied what each new season required.
+    - Takeaway: Joshua asked whose side the visitor was on, but the real question was whether Joshua was on God's side. God is not a tool for our agendas; we come to Him in humble worship.
+    - Theme: Covenant Identity — After the wilderness-born men are circumcised, the LORD says the shame of Egypt has been rolled off Israel, which is why the place gets the name Gilgal.
+    - Theme: Provision — The day after Israel ate the produce of Canaan, the manna ended and they lived on the land's harvest that year.
+    - Theme: Reverence — The commander's order to take off the sandals, with Joshua already bowed low, shows that the spot becomes sacred because of who is present, not because of the place itself.
+- [ ] JOS 7: guilt of Achan's family (v24-25) debated.
+  - **Joshua 7**
+    - Main idea: Achan of Judah secretly takes forbidden items from Jericho, and when Israel sends a small force against Ai, they are routed and thirty-six men are killed.
+    - Main idea: Joshua and the elders grieve before the ark, and the LORD reveals that Israel has broken His covenant by stealing devoted things, so He will not stay with them until it is dealt with.
+    - Main idea: Through a process of elimination Achan is identified, confesses that he coveted and hid silver, gold and a robe in his tent, and is stoned in the Valley of Achor.
+    - Takeaway: One person's hidden sin affected the whole community. The text treats Israel as a people bound together, where private wrongdoing had public consequences.
+    - Takeaway: Fresh from Jericho, the spies judged Ai an easy target and advised sending only a few thousand men; the chapter records no word from the LORD before the attack. Past success can breed careless confidence.
+    - Takeaway: Joshua poured out raw complaint and worry for God's reputation, yet the LORD told him to stand up because there was a real problem to fix. Prayer sometimes leads us to action rather than replacing it.
+    - Takeaway: Achan's confession traces a familiar pattern: he saw, he wanted, he took, and he hid. Sin often grows step by step from desire into concealment.
+    - Takeaway: Sin that is hidden is not hidden from God. The account is a grave reminder that God takes covenant betrayal seriously, and that His anger turned only after the wrong was removed.
+    - Theme: Covetousness — The robe, silver and gold buried beneath Achan's tent show how desire for plunder led one man to take what belonged to God and bring trouble on all Israel.
+    - Theme: Covenant Faithfulness — The LORD tells Joshua that Israel has sinned and broken His covenant by stealing from the devoted things and lying about it.
+    - Theme: Confession — Joshua urges Achan to honor the LORD God of Israel by confessing and telling plainly what he had done without hiding it.
+- [ ] JOS 10: sun standing still (v12-14) — nature/poetic quotation from Jasher debated.
+  - **Joshua 10**
+    - Main idea: Five Amorite kings led by the king of Jerusalem attack Gibeon for making peace with Israel, and Joshua marches all night to defend his new allies.
+    - Main idea: The LORD throws the enemy into panic, sends deadly hailstones, and at Joshua's request the sun and moon stand still, a day unlike any other because the LORD fought for Israel.
+    - Main idea: The five kings are found hiding in a cave and executed, and Joshua goes on to conquer city after city across the southern region, as the LORD commanded.
+    - Takeaway: Israel kept its treaty with Gibeon even when it meant war. A commitment made in God's name was honored at real cost, not just when convenient.
+    - Takeaway: The text stresses that more died from God's hailstones than from Israel's swords. The victory belonged to the LORD, not to Israel's army.
+    - Takeaway: Joshua prayed boldly in a desperate moment, and the LORD listened. The chapter presents this as unique, not as a formula, but it shows God responding to a person's request.
+    - Takeaway: Joshua used the defeat of the kings to encourage his officers, repeating the words of courage he himself had once received from the LORD.
+    - Takeaway: The repeated accounts of total destruction are difficult to read. The text frames them as God's judgment carried out on His command, not as a model for human violence.
+    - Theme: Alliance
+    - Theme: Divine Warrior — The narrator marks this day as one of a kind, when the LORD responded to a human request, explaining that the LORD Himself was fighting on Israel's side.
+    - Theme: Courage — Joshua tells his commanders not to fear or lose heart, because the LORD will do the same to every enemy they face.
+- [ ] JOS 11: hardening (v20) touches sovereignty/free-will debate.
+  - **Joshua 11**
+    - Main idea: Jabin, king of Hazor, rallies the northern kings into a huge alliance with countless horses and chariots, and they gather their forces at the waters of Merom to attack Israel.
+    - Main idea: Encouraged by the LORD, Joshua launches a surprise attack, crushes the coalition, disables their horses, burns their chariots, and then captures and burns Hazor, the leading city of the region.
+    - Main idea: Over a long campaign Joshua takes the whole land, defeats the Anakim, and gives the territory to the tribes, and the land finally rests from war.
+    - Takeaway: Numbers and military technology did not decide the outcome. A force as many as the sand on the shore still fell when the LORD gave the victory.
+    - Takeaway: The LORD told Joshua to lame the enemy's horses and burn their chariots, and Joshua did exactly that rather than keeping such powerful equipment. Obedience sometimes means giving up what looks useful.
+    - Takeaway: Instructions passed from the LORD to Moses to Joshua, and Joshua carried them out completely. Faithfulness is often about finishing what was handed to us, not inventing something new.
+    - Takeaway: The summary sounds swift, but the text admits the war dragged on for a long time. Seeing God's promise fulfilled often involves a long, tiring stretch before any rest arrives.
+    - Theme: Obedience — Just as the LORD commanded Moses and Moses commanded Joshua, Joshua did everything without leaving any command unfinished.
+    - Theme: Dependence — Joshua does exactly what the LORD ordered with the captured warhorses and chariots, disabling the horses and burning the chariots instead of adding them to Israel's army.
+    - Theme: Rest — Joshua takes the whole land as the LORD told Moses, divides it among the tribes, and the land rests from war.
+- [ ] JOS 20: cities of refuge not typologically linked to Christ (no NT warrant).
+  - **Joshua 20**
+    - Main idea: The LORD tells Joshua to set up cities of refuge, as promised through Moses, where someone who killed a person by accident could escape the victim's avenging relative.
+    - Main idea: The person fleeing must explain the case to the city's elders, be protected until standing trial before the community, and may go home after the high priest dies.
+    - Main idea: Six cities are named, three on each side of the Jordan, open to Israelites and to foreigners living among them alike.
+    - Takeaway: God's law made a clear distinction between murder and accidental killing. Justice in Israel was meant to consider intent, not only outcome.
+    - Takeaway: The cities of refuge restrained cycles of revenge. Rather than letting grief turn into private vengeance, God provided a place where the facts could be heard.
+    - Takeaway: Refuge was not a loophole; the person still had to stand before the community for judgment. Protection and accountability were held together.
+    - Takeaway: Protection in these cities was open to foreigners living in Israel as well as to Israelites. God's concern for fair treatment did not stop at the borders of His own people.
+    - Theme: Refuge — Someone who killed another person accidentally could run to one of these cities and be safe from the relative seeking revenge.
+    - Theme: Justice — The elders were not to hand over the one who fled, since he killed his neighbor by accident and held no prior hatred.
+    - Theme: Equality
+- [ ] JOS 21: v43-45 "all came to pass" vs unconquered land — read as God keeping his side.
+  - **Joshua 21**
+    - Main idea: The Levite family heads remind Israel's leaders at Shiloh that the LORD commanded towns for them, and the tribes give cities with pasturelands out of their own land.
+    - Main idea: By lot, the priests and the other Levite clans of Kohath, Gershon and Merari receive forty-eight towns scattered throughout all the tribes, including the cities of refuge.
+    - Main idea: The chapter concludes that the LORD gave Israel the land He swore to their ancestors, gave them rest, and not one of His good promises failed.
+    - Takeaway: The Levites spoke up to claim what God had commanded for them. Trusting God's provision did not mean staying silent about what He had promised.
+    - Takeaway: Every tribe gave up some of its own land so the Levites could live among them. Supporting those who serve God was a shared responsibility.
+    - Takeaway: Placing forty-eight Levite towns across every tribe meant that people who taught and served in worship lived near all of Israel, so spiritual care was spread through the whole nation instead of being concentrated in one corner.
+    - Takeaway: The book pauses to declare that God kept every good word He had spoken. Looking back over a long story can reveal His faithfulness more clearly than any single moment.
+    - Theme: God's Faithfulness — Not a single good thing the LORD had promised to Israel went unfulfilled; every word came true.
+    - Theme: Generosity — At the LORD's command, the Israelites gave cities and pasturelands from their own inheritance to the Levites.
+    - Theme: Rest — As He had sworn to their ancestors, the LORD gave Israel peace on every border, with no enemy able to hold out against them.
+- [ ] JOS 23: intermarriage warning (v12) framed as about idolatry, not ethnicity.
+  - **Joshua 23**
+    - Main idea: Now old, Joshua gathers Israel's leaders and reminds them that the LORD Himself fought for them and will continue to drive out the remaining nations as He promised.
+    - Main idea: He urges them to be courageous in keeping the law of Moses, to avoid the gods of the nations still around them, and to hold tightly to the LORD and love Him.
+    - Main idea: Joshua warns that if they mix with these nations and serve other gods, those peoples will become traps and pain to them, and the LORD will remove Israel from the good land.
+    - Takeaway: Joshua points away from himself to the LORD as the one who did the fighting. A good leader's final words direct people to God, not to the leader's own achievements.
+    - Takeaway: Love for God is something to guard carefully. Joshua tells the people to watch themselves closely so that their love for the LORD stays real.
+    - Takeaway: Small compromises with other gods could become snares, whips and thorns. Influences we treat lightly can end up wounding us deeply.
+    - Takeaway: The same faithfulness that kept every good promise also stands behind God's warnings. His word is reliable in both blessing and judgment.
+    - Theme: Holding Fast
+    - Theme: God's Faithfulness — Joshua, near death, reminds Israel they know deep down that none of the good things the LORD promised has failed.
+    - Theme: Warning — If Israel clings to the remaining nations, they will become snares, traps, whips and thorns until Israel is removed from the land.
+- [ ] JOS 24: "ye cannot serve the LORD" (v19) debated; presented as a serious challenge.
+  - **Joshua 24**
+    - Main idea: At Shechem, Joshua retells Israel's history from God's point of view, from Abraham's idol-worshiping family to the exodus, the wilderness, and the gift of Canaan.
+    - Main idea: Joshua challenges the people to fear the LORD, throw away other gods, and choose whom they will serve, declaring that he and his household will serve the LORD.
+    - Main idea: Israel makes a covenant, Joshua writes it down and sets up a stone as witness, and then Joshua dies at 110, followed by the burial of Joseph's bones and the death of Eleazar.
+    - Takeaway: In the retelling, God says 'I' again and again: I took, I gave, I sent, I brought. Israel's story was fundamentally the story of God's initiative and grace.
+    - Takeaway: Israel's victories were never proof of its own strength. Reminding them that sword and bow had not won the land guarded them against pride in what they now enjoyed.
+    - Takeaway: Faith requires a real decision. Joshua set out the options plainly and asked the people to choose, while making his own commitment and his family's clear.
+    - Takeaway: Joshua refused to let the people make an easy promise. By stressing God's holiness, he pushed them to count the cost of following Him seriously.
+    - Takeaway: Israel stayed faithful as long as people who had seen God's works were alive. Faith that is not passed on can fade within a generation.
+    - Theme: Choice — Joshua tells Israel to choose today whom they will serve, but declares that he and his household will serve the LORD.
+    - Theme: Grace — The LORD reminds Israel that He gave them land they did not work for and cities they did not build.
+    - Theme: Covenant — Joshua makes a covenant with the people at Shechem that day, giving them decrees and laws to live by.
+- [ ] RUT 1: Naomi's view that the LORD afflicted her is her grief, not narrator's verdict.
+  - **Ruth 1**
+    - Main idea: During a famine in the time of the judges, Elimelech moves his family from Bethlehem to Moab, where he and both his sons die, leaving Naomi with two Moabite daughters-in-law.
+    - Main idea: Hearing that the LORD has provided food in Judah, Naomi heads home and urges Orpah and Ruth to go back to their families; Orpah leaves, but Ruth vows to stay with Naomi and her God.
+    - Main idea: When the two women reach Bethlehem the whole town is stirred, and Naomi tells her old neighbors to rename her Mara, blaming the Almighty for sending her home empty, just as barley harvest begins.
+    - Takeaway: The book opens with loss upon loss and does not rush past it. Scripture makes room for people whose lives have been emptied by grief.
+    - Takeaway: Naomi's bitterness is spoken honestly to God and to others. Faith does not always sound cheerful; sometimes it sounds like a hurting person telling the truth about their pain.
+    - Takeaway: Ruth chose loyalty when it offered her nothing in return: no husband, no security, a foreign land. Love sometimes means sticking with someone when walking away would be easier.
+    - Takeaway: Ruth's commitment was not only to Naomi but to Naomi's God. Choosing to belong to God's people can begin with choosing to stand beside one of them.
+    - Theme: Loyalty — Ruth tells Naomi to stop urging her to leave, because wherever Naomi goes and stays, Ruth will go and stay too.
+    - Theme: Grief — Naomi asks the women of Bethlehem to call her Mara, saying the Almighty has made her life very bitter.
+    - Theme: Conversion — Ruth declares that Naomi's people will become her people, and Naomi's God will become her God.
+- [ ] RUT 3: threshing-floor scene treated as an honorable request; no speculation.
+  - **Ruth 3**
+    - Main idea: Naomi wants to find a secure future for Ruth, so she tells her to prepare herself, go to the threshing floor at night, and lie at the feet of Boaz.
+    - Main idea: At midnight Boaz finds Ruth there, and she asks him to spread his garment over her as the family's redeemer; he blesses her and promises to act, though a closer relative has the first right.
+    - Main idea: Boaz sends Ruth home before dawn with a generous gift of barley for Naomi, who tells Ruth to wait because Boaz will settle the matter that very day.
+    - Takeaway: Naomi shifts from despair to looking out for Ruth's future. Caring for someone else's well-being can be part of healing from our own grief.
+    - Takeaway: Ruth made a bold, vulnerable request, and Boaz responded with honor and protection rather than taking advantage of the situation.
+    - Takeaway: Boaz respected the proper order of the law, even though it might cost him what he wanted. Integrity means doing things the right way, not just getting the outcome we hope for.
+    - Takeaway: Ruth's reputation for good character had spread through the town. Faithfulness lived out over time becomes something others recognize.
+    - Theme: Rest
+    - Theme: Redemption — Ruth identifies herself to Boaz and asks him to cover her with the corner of his garment because he is a close relative.
+    - Theme: Integrity
+- [ ] RUT 4: link to Jesus only via Matthew 1.
+  - **Ruth 4**
+    - Main idea: At the town gate before ten elders, Boaz offers the closer relative the chance to redeem Elimelech's land, but he declines once he learns it includes marrying Ruth.
+    - Main idea: Boaz publicly buys the property and takes Ruth as his wife to preserve her late husband's name, and the people bless the marriage.
+    - Main idea: The LORD gives Ruth a son, Obed, whom the women celebrate as Naomi's restorer; the book closes with a genealogy showing Obed became grandfather of King David.
+    - Takeaway: Boaz handled the matter openly, with witnesses and proper procedure. Doing right by others includes doing it transparently.
+    - Takeaway: The nearer relative protected his own inheritance, while Boaz was willing to take on cost for someone else's family. Redemption here involves sacrifice.
+    - Takeaway: Naomi, who once said she came home empty, now holds a grandson in her arms. God can bring fullness to lives that seemed finished.
+    - Takeaway: The women say Ruth's love is worth more to Naomi than seven sons. Faithful love from an unexpected person can be among life's greatest gifts.
+    - Takeaway: A Moabite widow became the great-grandmother of David. God's purposes for His people reach through outsiders and ordinary families in ways no one could have predicted.
+    - Theme: Redemption — Boaz tells the elders and townspeople they are witnesses that he has bought everything that belonged to Elimelech and his sons from Naomi.
+    - Theme: Restoration — The women see Ruth's baby as the one who will revive Naomi's spirits and provide for her final years, because his mother's love is worth more to Naomi than seven sons.
+    - Theme: God's Purposes — The neighbors name the child Obed, and the narrator adds that he later fathered Jesse, whose son was David, tying this small family story to Israel's king.
+- [ ] 2SA 1: Amalekite's account vs 1 Sam 31 left undecided.
+  - **2 Samuel 1**
+    - Main idea: Three days after David returns to Ziklag from fighting the Amalekites, a young man arrives from Saul's camp with torn clothes and reports that Israel lost and Saul and Jonathan are dead.
+    - Main idea: The messenger, an Amalekite, claims he finished off the wounded Saul at Saul's request and hands David the crown and armband, but David has him executed for striking the LORD's anointed king.
+    - Main idea: David composes a lament for Saul and Jonathan, honoring their courage, grieving Israel's loss, and expressing deep love for Jonathan as a brother and friend.
+    - Takeaway: David mourns the man who hunted him for years instead of celebrating his rival's fall, showing that grief for an enemy can be more honest than relief.
+    - Takeaway: The Amalekite brought Saul's crown expecting a reward, but his own boast became the evidence against him. Trying to profit from someone else's downfall can turn back on the one who tries it.
+    - Takeaway: David treats the king's office as set apart by the LORD, refusing to let anyone treat violence against God's anointed as a small thing, even when the king was flawed.
+    - Takeaway: Lament has a place in the life of faith; David puts loss into words, teaches the song to others, and lets a whole nation grieve together.
+    - Theme: Grief — David's song pictures Saul and Jonathan as swift and strong, united even in death, and calls Israel's women to weep for Saul.
+    - Theme: Respect for Authority
+    - Theme: Friendship — David calls Jonathan his brother and says Jonathan's love for him was more remarkable than the love of women.
+- [ ] 2SA 7: NT applies the throne promise to Jesus; v14b not directly applicable to him.
+  - **2 Samuel 7**
+    - Main idea: Settled in his cedar palace and at peace, David tells the prophet Nathan it feels wrong that God's ark sits in a tent, and Nathan at first encourages him to go ahead.
+    - Main idea: That night the LORD tells Nathan that David will not build him a house; instead the LORD will build David a 'house', a lasting dynasty, with a son who will build the temple and a throne established forever.
+    - Main idea: David sits before the LORD amazed, praising his greatness, recalling his rescue of Israel, and asking him to do just as he has promised.
+    - Takeaway: Even good intentions for God need his direction; Nathan's quick approval had to be corrected, showing that sincere plans should still be held openly before the LORD.
+    - Takeaway: The LORD reminds David he took him from following sheep; whatever position someone reaches, it began with God's grace, not personal achievement.
+    - Takeaway: The LORD promises discipline for wrongdoing in David's line but not the removal of his steady love, as happened with Saul, showing that correction and covenant love can go together.
+    - Takeaway: David's response is humble wonder rather than pride; real prayer often starts by remembering who God is and how little we deserve.
+    - Takeaway: David prays God's promises back to him, asking him to do what he said; prayer can rest on what God has already spoken.
+    - Theme: Covenant Promise — The LORD promises that David's house and kingdom will stand secure and his throne will last forever.
+    - Theme: Humility — David goes in and sits before the LORD, wondering who he and his family are that God has carried them this far, and still promised more for the future.
+    - Theme: God's Faithfulness — David declares that the Lord GOD is truly God, that his words are true, and that he has promised good to his servant.
+- [ ] 2SA 8: harsh treatment of Moab (v2) reported only.
+  - **2 Samuel 8**
+    - Main idea: David defeats the surrounding nations, including the Philistines, Moab, Hadadezer of Zobah, the Syrians of Damascus, and Edom, placing garrisons and receiving tribute.
+    - Main idea: King Toi of Hamath, Hadadezer's old enemy, sends his son with gifts of silver, gold and bronze, and David dedicates these to the LORD along with the treasure taken from conquered nations.
+    - Main idea: David reigns over all Israel with justice and fairness, and the chapter lists his main officials, including Joab over the army and Zadok and Ahimelech as priests.
+    - Takeaway: The narrator twice credits David's victories to the LORD who kept him safe wherever he went, keeping the focus on God rather than on David's military skill.
+    - Takeaway: David devoted the valuable spoils to the LORD rather than simply enriching himself, a reminder that success can be offered back to God.
+    - Takeaway: Military strength is only part of the picture; the chapter highlights that David did what was right and fair for all his people.
+    - Takeaway: Good leadership involves organizing trustworthy people into clear roles; David's kingdom is shown as more than one man's achievement.
+    - Theme: Divine Protection — After David stations garrisons throughout Edom and its people become his subjects, the narrator again credits the LORD with keeping David safe on every campaign.
+    - Theme: Justice — As king over all Israel, David carries out judgment and fairness for every one of his people.
+    - Theme: Dedication
+- [ ] 2SA 11: Bathsheba not blamed; consent not stated by text.
+  - **2 Samuel 11**
+    - Main idea: While his army fights the Ammonites, David stays in Jerusalem, sees Bathsheba bathing, learns she is Uriah's wife, sends for her, sleeps with her, and she becomes pregnant.
+    - Main idea: David recalls Uriah from the battle and tries twice to get him to go home to his wife, but Uriah refuses to enjoy comfort while the ark and army are in tents.
+    - Main idea: David sends Uriah back carrying a letter ordering Joab to let him die in battle; after Uriah is killed, David marries Bathsheba, but the LORD is displeased with what David has done.
+    - Takeaway: David's fall started in a moment of idleness and wandering eyes, then grew through a string of choices; sin rarely stays a single act.
+    - Takeaway: Covering up one wrong led David to deception, manipulation and finally murder; hiding sin usually requires more sin.
+    - Takeaway: Uriah, a foreigner, shows more integrity than Israel's king; faithfulness can be found in unexpected people, and status is no guarantee of character.
+    - Takeaway: David's cold comment that the sword takes one as well as another shows how sin can numb a person's conscience toward the harm done to others.
+    - Takeaway: The chapter's final line reminds readers that even a powerful king's hidden deeds are fully seen by the LORD, who is not indifferent to injustice.
+    - Theme: Abuse of Power — Learning she is Uriah's wife, David still sends messengers who bring Bathsheba to him, and he sleeps with her.
+    - Theme: Faithfulness
+    - Theme: God Sees
+- [ ] 2SA 15: "forty years" (v7) likely textual issue.
+  - **2 Samuel 15**
+    - Main idea: Absalom wins people's loyalty by standing at the city gate, hearing complaints, criticizing the king's justice, and greeting people with kisses, stealing the hearts of Israel.
+    - Main idea: Using a vow as an excuse, Absalom goes to Hebron and launches a rebellion, gaining David's counselor Ahithophel and growing support, so David flees Jerusalem with his household.
+    - Main idea: As David leaves weeping, Ittai the foreigner pledges loyalty, the ark is sent back to Jerusalem, and Hushai returns as a secret agent to undermine Ahithophel's advice.
+    - Takeaway: Absalom built a following through flattery and promises rather than truth; charm and attention can be used to manipulate people's loyalty.
+    - Takeaway: Absalom used religious language about a vow to cover a political plot; spiritual words can be twisted to hide selfish aims.
+    - Takeaway: Ittai, a newcomer and foreigner, chooses to stay with David in life or death, showing that loyalty is proven in hard times.
+    - Takeaway: David refused to take the ark with him as a kind of guarantee. He placed his future in God's hands instead of trying to hold onto a sacred object to secure God's favor.
+    - Takeaway: David both prays that Ahithophel's counsel would fail and takes practical steps by sending Hushai; prayer and wise action can work together.
+    - Theme: Manipulation — By treating every petitioner this way, Absalom quietly wins over the hearts of Israel's men.
+    - Theme: Loyalty — Though David urges Ittai, a newly arrived foreign exile, to go back, Ittai swears by the LORD to share the king's fate whether it brings life or death.
+    - Theme: Surrender to God — David tells Zadok to return the ark, saying that if the LORD is displeased with him, he accepts whatever God sees fit.
+- [ ] 2SA 18: text says his head caught in the oak (not hair).
+  - **2 Samuel 18**
+    - Main idea: David organizes his army under Joab, Abishai and Ittai, agrees to stay behind at his people's urging, and publicly orders his commanders to treat young Absalom gently.
+    - Main idea: David's men defeat Israel in the forest of Ephraim; Absalom's head catches in an oak, and Joab kills him despite the king's order, burying him under a pile of stones.
+    - Main idea: Two runners bring the news; Ahimaaz avoids the truth, but the Cushite makes clear Absalom is dead, and David goes up to the room over the gate, weeping and wishing he had died instead.
+    - Takeaway: David's men valued his life above their own, and David listened to their advice; good leaders accept counsel even when it means stepping back.
+    - Takeaway: Even facing a son who had tried to overthrow him, David asked for mercy toward him; a parent's love can persist through deep betrayal.
+    - Takeaway: Joab chose what he saw as practical necessity over the king's clear command; the chapter leaves readers to wrestle with obedience, loyalty and violence.
+    - Takeaway: Absalom set up a monument to keep his own name alive, but he ended in a pit under stones; chasing a lasting reputation cannot guarantee one.
+    - Takeaway: Victory over enemies brought David no joy because the cost was his son; personal grief can outweigh public success.
+    - Theme: Parental Love — Weeping in the room above the gate, David cries out for his son Absalom and wishes he could have died in his place.
+    - Theme: Mercy — Before the battle, David orders Joab, Abishai and Ittai, in everyone's hearing, to deal gently with young Absalom for his sake.
+    - Theme: Vanity — Having no son to carry on his name, Absalom built a pillar in the king's valley and named it after himself.
+- [ ] 2SA 21: execution of Saul's descendants hard; v8 Michal/Merab; v19 Elhanan/Goliath vs 1 Chr 20:5.
+  - **2 Samuel 21**
+    - Main idea: During a three-year famine, the LORD tells David it is because Saul broke Israel's oath by killing the Gibeonites, and the Gibeonites demand seven of Saul's descendants, whom David hands over but spares Mephibosheth.
+    - Main idea: Rizpah, mother of two of the men executed, guards their bodies from birds and animals for months, and David responds by giving the bones of Saul, Jonathan and the executed men an honorable burial.
+    - Main idea: In later wars with the Philistines, David grows exhausted and is rescued by Abishai, and his warriors kill four huge descendants of the giant in Gath.
+    - Takeaway: Israel's oath to the Gibeonites still mattered generations later; the chapter shows that promises made before God carry lasting weight.
+    - Takeaway: David asked the LORD why the famine continued rather than ignoring it; seeking God's perspective in hardship is better than guessing.
+    - Takeaway: Rizpah's silent, persistent grief moved the king to act with dignity toward the dead; faithful love can influence the powerful without a single word.
+    - Takeaway: Even David weakened in battle and needed rescue; no leader is strong enough to stand alone, and others' help can be a gift from God.
+    - Theme: Broken Oaths — The LORD reveals that the famine comes because of Saul and his bloodguilty house for killing the Gibeonites.
+    - Theme: Faithful Love — Rizpah's long vigil on sackcloth beside her sons' bodies, driving off birds and wild animals until the rains came, was the report that moved David to act.
+    - Theme: Human Weakness — When David grows weary fighting the Philistines, Abishai rescues him and his men vow he will not go into battle again.
+- [ ] 2SA 22: innocence claims vs ch 11-12; parallels Psalm 18.
+  - **2 Samuel 22**
+    - Main idea: After the LORD rescues him from all his enemies and from Saul, David sings a song praising God as his solid rock, safe stronghold and rescuer when death seemed to surround him.
+    - Main idea: David pictures the LORD coming down in storm, earthquake, fire and thunder to pull him out of deep waters, and connects this rescue with God's fairness toward those who walk faithfully.
+    - Main idea: David credits the LORD with lighting his darkness, training and strengthening him for battle, giving him victory over enemies and nations, and showing lasting kindness to David and his descendants.
+    - Takeaway: David piles up images like rock, fortress, shield and tower to describe God; when life feels unsafe, it helps to remember specific ways God protects.
+    - Takeaway: From the depths of distress David called out, and the LORD heard; no situation is too overwhelming for honest prayer.
+    - Takeaway: The LORD rescued David because he took delight in him, showing that God's help flows from his love, not merely from duty.
+    - Takeaway: The song warns that God lifts up the humble and humbles the proud; how we approach others and God matters to him.
+    - Takeaway: David's victories are repeatedly credited to God's strength rather than his own; success seen rightly leads to gratitude instead of pride.
+    - Theme: Refuge — David calls the LORD his rock, stronghold and rescuer, the one he trusts as shield, high tower and safe place from violence.
+    - Theme: Answered Prayer
+    - Theme: Faithfulness — David ends his song by calling the LORD a tower of rescue for his king, whose loyal kindness reaches David and his offspring for all time.
+- [ ] 2SA 23: v5 translation varies.
+  - **2 Samuel 23**
+    - Main idea: In his last words, David says God's Spirit spoke through him about a ruler who governs justly in reverence for God, and he rests his hope on the everlasting covenant God made with his house.
+    - Main idea: The exploits of David's top warriors are recounted, including Adino, Eleazar and Shammah, three men who brought water from Bethlehem's well, and the feats of Abishai and Benaiah.
+    - Main idea: A roll of David's thirty mighty men is given, beginning with Asahel and ending with Uriah the Hittite, thirty-seven names in all.
+    - Takeaway: Leadership that is just and rooted in reverence for God brings refreshment to people, like sunshine after rain on new grass.
+    - Takeaway: David's hope at the end of his life rested on God's secure covenant rather than on his family's record, which he knew was imperfect.
+    - Takeaway: Shammah stood his ground in a field of lentils when others ran, and the LORD gave victory; faithfulness in seemingly small places can matter greatly.
+    - Takeaway: David refused to drink water that cost his men such risk and offered it to the LORD instead, honoring their sacrifice rather than using it for himself.
+    - Takeaway: Uriah's name at the end of the honor roll reminds readers that faithful people wronged by the powerful are not forgotten in Scripture's record.
+    - Theme: Just Leadership — God tells David that a ruler over people must be just and govern with reverent fear of God.
+    - Theme: Honoring Sacrifice — David will not drink the water from Bethlehem's well, saying it is like the blood of men who risked their lives, and he pours it out to the LORD.
+    - Theme: Courage
+- [ ] 2SA 24: v1 (LORD moved David) vs 1 Chr 21:1 (Satan); reason census was sinful not stated.
+  - **2 Samuel 24**
+    - Main idea: With the LORD angry at Israel, David orders a census of fighting men despite Joab's objection, and after nine months the count comes back at 800,000 in Israel and 500,000 in Judah.
+    - Main idea: Struck with guilt, David confesses; through the prophet Gad he must choose a punishment, and a three-day plague kills seventy thousand until the LORD halts the angel at Araunah's threshing floor.
+    - Main idea: Told to build an altar on Araunah's threshing floor, David insists on paying for it rather than accepting it as a gift, offers sacrifices, and the plague ends.
+    - Takeaway: Joab questioned why the king wanted the census, but David pushed ahead; refusing wise caution from others can lead to great harm.
+    - Takeaway: David trusted God's mercy more than human mercy even when facing judgment, showing that God remains the safest place to turn after failure.
+    - Takeaway: The LORD himself said 'enough' and stopped the destruction, revealing that his mercy can limit judgment.
+    - Takeaway: Seeing the angel strike the people, David owns the guilt and asks that the penalty fall on him and his family, showing a leader who takes responsibility rather than deflecting it to those he governs.
+    - Takeaway: David would not offer God something that cost him nothing; real worship and devotion involve genuine sacrifice.
+    - Theme: Confession — After the counting, David's heart troubles him, and he tells the LORD he has sinned greatly and acted very foolishly.
+    - Theme: God's Mercy — David tells Gad he would rather fall into the LORD's hands, because his mercies are great, than into human hands.
+    - Theme: Costly Worship — David refuses Araunah's gift and pays for the threshing floor, unwilling to offer burnt offerings that cost him nothing.
+- [ ] 1SA 2: "his king/anointed" (v10) before monarchy — messianic reading kept modest.
+  - **1 Samuel 2**
+    - Main idea: Hannah sings a prayer of praise celebrating a holy God who humbles the proud, lifts up the poor and weak, and will give strength to his chosen king.
+    - Main idea: Eli's sons Hophni and Phinehas abuse their role as priests, grabbing sacrifice meat by force and sleeping with women at the tabernacle, while young Samuel faithfully serves and grows.
+    - Main idea: A prophet confronts Eli for honoring his sons above God and announces that his family will lose the priesthood, both sons dying on one day, while God raises up a faithful priest.
+    - Takeaway: Hannah's song shows that God sees what the world overlooks. Status, wealth and strength can be reversed by him in a moment, so pride is foolish and hope for the lowly is real.
+    - Takeaway: Leaders who use holy things for personal gain do deep damage; the sons' greed made ordinary people despise the offerings brought to God.
+    - Takeaway: Knowing about sin and only scolding mildly is not enough. Eli warned his sons but kept benefiting from their abuse, and God held him responsible.
+    - Takeaway: A young person can stay faithful even when the adults around them are corrupt. Samuel kept serving and growing in favor right in the middle of Eli's compromised household.
+    - Takeaway: God's principle is clear and searching: he honors those who honor him, and those who treat him with contempt will come to be lightly regarded.
+    - Theme: God's Holiness — Hannah declares that no one is holy like the LORD, that there is no one besides him, and no rock compares with Israel's God.
+    - Theme: Great Reversal — Hannah pictures the LORD lifting the poor out of the dust and the beggar off the ash heap to seat them with princes, because the earth's foundations belong to him.
+    - Theme: Honoring God — Through the man of God, the LORD tells Eli that he will honor people who honor him, but those who despise him will be disregarded.
+- [ ] 1SA 5: "emerods" likely tumours; exact illness uncertain.
+  - **1 Samuel 5**
+    - Main idea: The Philistines place the captured ark beside their god Dagon in Ashdod, and twice the statue is found face down before it, the second time broken.
+    - Main idea: The LORD strikes the people of Ashdod with painful tumors, so they move the ark to Gath, where the same plague and panic break out.
+    - Main idea: When the ark reaches Ekron, the terrified city demands it be sent back to Israel, as death and disease spread and their cries rise to heaven.
+    - Takeaway: Israel's defeat did not mean Israel's God was defeated. Even in enemy territory, the LORD showed that no rival god could stand before him.
+    - Takeaway: Trying to fit the true God alongside other gods does not work; Dagon could not even stay standing in his own temple.
+    - Takeaway: The Philistine leaders kept relocating the ark as if the problem were where it sat. Shuffling God around to avoid facing him only spread the trouble from city to city.
+    - Theme: God's Supremacy — Two mornings in a row Ashdod finds Dagon toppled before the ark of the LORD, and the second time the idol's head and hands lie broken on the threshold.
+    - Theme: Divine Judgment — The LORD's hand presses heavily on Ashdod and its region, bringing destruction and afflicting the people with tumors.
+    - Theme: Fear — The people of Ekron cry out that the ark of Israel's God has been brought to them to kill them and their people.
+- [ ] 1SA 6: Beth-shemesh death toll (v19) textually disputed; number not stated.
+  - **1 Samuel 6**
+    - Main idea: After seven months of plagues, Philistine priests advise returning the ark with a guilt offering of golden tumors and mice, warning not to harden hearts like Pharaoh.
+    - Main idea: Two nursing cows pull the cart straight toward Beth-shemesh, leaving their calves behind, confirming the plague came from Israel's God; the Israelites rejoice and offer sacrifices.
+    - Main idea: When men of Beth-shemesh look into the ark, many are struck down, and the frightened town asks Kirjath-jearim to come and take it.
+    - Takeaway: Even outsiders recognized that the God of Israel was real and must be honored; they had learned from the Exodus story not to resist him stubbornly.
+    - Takeaway: God can work through ordinary creatures and events to make his hand clear, as the cows went against their instincts to carry the ark home.
+    - Takeaway: Joy at God's presence must be joined with reverence. Beth-shemesh rejoiced, but treating the holy ark casually brought deadly consequences.
+    - Takeaway: Encountering God's holiness raises honest questions about who can stand before him, a question the people asked aloud in their grief.
+    - Theme: Hardened Hearts — The Philistine priests warn their people not to harden their hearts the way Pharaoh and the Egyptians did before letting Israel go.
+    - Theme: Divine Guidance — The cows head straight down the road to Beth-shemesh, lowing as they go, without turning aside either way.
+    - Theme: God's Holiness — Grieving their dead, the men of Beth-shemesh ask who can possibly stand before this holy LORD God.
+- [ ] 1SA 13: v1 numbers uncertain in Hebrew; no figures given.
+  - **1 Samuel 13**
+    - Main idea: After Jonathan attacks a Philistine outpost, a massive Philistine army gathers at Michmash, and terrified Israelites hide in caves or flee while Saul waits at Gilgal.
+    - Main idea: When Samuel does not arrive within seven days and his troops scatter, Saul offers the burnt offering himself, and Samuel says his kingdom will not last because he disobeyed.
+    - Main idea: Israel is left weak and outnumbered, raided by Philistine bands and without blacksmiths, so only Saul and Jonathan have swords or spears.
+    - Takeaway: Pressure exposes what we really trust. As his army melted away, Saul relied on doing a ritual rather than waiting for God's instructions.
+    - Takeaway: Reasonable-sounding excuses do not change disobedience into obedience; Saul explained himself, but Samuel still called it foolish.
+    - Takeaway: God looks for leaders whose hearts are aligned with his, not merely people with a title or impressive looks.
+    - Takeaway: Fear spreads quickly among people when the odds look overwhelming, and it can leave a community practically defenseless.
+    - Theme: Fear
+    - Theme: Impatience — Samuel tells Saul that by offering the burnt offering himself instead of keeping the LORD's command, he threw away a kingdom that could have lasted.
+    - Theme: Heart for God — Samuel announces that Saul's rule will end because the LORD has already looked for and appointed a different leader, a man whose heart matches his own.
+- [ ] 1SA 14: v18 ark/ephod textual variant.
+  - **1 Samuel 14**
+    - Main idea: Trusting that God can save by many or few, Jonathan and his armor-bearer climb up to a Philistine outpost, defeat it, and spark a panic that turns into a great Israelite victory.
+    - Main idea: Saul's rash oath forbidding food weakens his troops; Jonathan unknowingly eats honey, and the starving soldiers later eat meat with the blood until Saul builds an altar.
+    - Main idea: When God is silent, Saul's lot falls on Jonathan and Saul vows his son must die, but the people rescue Jonathan; the chapter closes with Saul's wars and family.
+    - Takeaway: God's power does not depend on numbers. Jonathan's bold faith rested on the conviction that the LORD can rescue through a few as easily as many.
+    - Takeaway: Courage is contagious; one person's faithful step drew hiding Israelites back into the fight and turned the battle.
+    - Takeaway: Showy, impulsive vows can harm the very people they are meant to help. Saul's oath left his army faint and led them into sin.
+    - Takeaway: Pride can make a leader more concerned with saving face than with justice, as Saul was ready to kill his own son over his reckless command.
+    - Takeaway: Sometimes ordinary people see more clearly than their leader; the soldiers recognized God's hand with Jonathan and refused to let him die.
+    - Theme: Bold Faith — Jonathan sets out for the Philistine outpost reasoning that nothing limits the LORD from rescuing, whether he works through a large army or only a few men.
+    - Theme: Rash Vows — Saul puts his men under a curse against eating anything before evening so he can get revenge, leaving them weak and hungry.
+    - Theme: God's Deliverance — The LORD rescues Israel that day, and the fighting spreads as far as Beth-aven.
+- [ ] 1SA 16: "evil spirit from the LORD" — no explanation offered.
+  - **1 Samuel 16**
+    - Main idea: God sends Samuel to Bethlehem to anoint one of Jesse's sons as the next king, and Samuel goes under the cover of offering a sacrifice to avoid Saul's anger.
+    - Main idea: After God passes over Jesse's impressive older sons, Samuel anoints the youngest, David, who is out tending sheep, and the Spirit of the LORD comes powerfully on him.
+    - Main idea: As the Spirit leaves Saul and a tormenting spirit troubles him, Saul's servants recommend David as a skilled harpist, and David's music brings Saul relief.
+    - Takeaway: People judge by looks and stature, but God pays attention to the heart. Even a seasoned prophet like Samuel needed that correction.
+    - Takeaway: Being overlooked by your own family does not mean God has overlooked you; David was not even invited until Samuel insisted.
+    - Takeaway: God's plans often unfold quietly. David was anointed king yet returned to everyday service, first with sheep and then in Saul's court.
+    - Takeaway: Faithfully developed skills can open doors God uses; David's music, courage and good sense brought him into the king's presence.
+    - Theme: True Worth — When Samuel is impressed by tall Eliab, the LORD corrects him, explaining that people judge by appearance while he sees what lies in the heart.
+    - Theme: Anointing — Samuel pours the horn of oil on David with his brothers looking on, and from then on the Spirit of the LORD rests on him powerfully.
+    - Theme: Comfort — When the troubling spirit comes on Saul, David plays the harp, and Saul is refreshed and the spirit leaves him.
+- [ ] 1SA 17: Saul's question about David (v55-58) vs ch 16 — known puzzle.
+  - **1 Samuel 17**
+    - Main idea: The giant Philistine champion Goliath challenges Israel to send one man to fight him, and for forty days Saul and his army are paralyzed by fear.
+    - Main idea: David arrives with food for his brothers, is outraged that Goliath mocks the living God's army, brushes off Eliab's scolding, convinces Saul by recalling the lion and bear, and sets aside the king's armor for his sling and five stones.
+    - Main idea: Declaring that the battle belongs to the LORD, David kills Goliath with a sling and stone, the Philistines flee, and Saul asks who this young man's father is.
+    - Takeaway: How we see a problem depends on how we see God. Israel measured Goliath against themselves, while David measured him against the living God.
+    - Takeaway: Past experiences of God's help can build courage for present challenges, as David remembered the lion and the bear.
+    - Takeaway: We do not have to fight in someone else's armor; David faced his challenge with the tools and gifts God had already trained him to use.
+    - Takeaway: Criticism from those closest to us can be sharp and unfair, as Eliab's was; David answered briefly and kept his focus.
+    - Takeaway: David's aim was bigger than winning a fight or earning the king's reward. He wanted every nation, and Israel itself, to see that the LORD is real and rescues without relying on weapons.
+    - Theme: Fear — Hearing the Philistine's challenge, Saul and all Israel are shaken and deeply afraid.
+    - Theme: Trust — David reasons that the LORD who rescued him from the lion and the bear will also rescue him from Goliath, whom he faces in the name of the LORD of hosts rather than with a sword.
+    - Theme: God's Battle — David says everyone gathered will learn that the LORD does not save by sword and spear, because the battle belongs to him.
+- [ ] 1SA 21: David's lie and feigned madness reported, not modelled.
+  - **1 Samuel 21**
+    - Main idea: Fleeing alone, David comes to the priest Ahimelech at Nob, claims to be on a secret mission for Saul, and receives the holy bread since no ordinary bread is available.
+    - Main idea: Doeg the Edomite, Saul's chief herdsman, is present at Nob, and David asks for a weapon and receives the sword of Goliath that was kept there.
+    - Main idea: Running on to Achish king of Gath, David is recognized as the hero of Israel's victory songs, so out of fear he acts insane, and the disgusted king sends him off.
+    - Takeaway: Fear can push even a faithful person into deception; the story reports David's lies honestly without holding them up as an example.
+    - Takeaway: Human need and God's holy things meet in this scene, as the priest gave consecrated bread to hungry men who had none.
+    - Takeaway: A single overlooked detail, like Doeg's presence, can carry serious consequences that are not yet visible in the moment.
+    - Theme: Desperation
+    - Theme: Provision — With no common bread available, the priest gives David the holy showbread that had been removed from the LORD's presence.
+    - Theme: Fear
+- [ ] 1SA 25, 27: polygamy and no-survivor raids/lies reported, not approved.
+  - **1 Samuel 25**
+    - Main idea: After Samuel's death, David asks wealthy Nabal for provisions in return for protecting his shepherds, but Nabal insults him, and David sets out with four hundred men to kill Nabal's household.
+    - Main idea: Nabal's wise wife Abigail hurries to meet David with generous gifts and persuades him not to shed blood and avenge himself, and David thanks God for sending her.
+    - Main idea: When Abigail tells Nabal what happened, he is struck down and dies about ten days later; David praises God for vindicating him and marries Abigail.
+    - Takeaway: Even good people can be swept toward violence by wounded pride. David, who had spared Saul, nearly destroyed a whole household over an insult.
+    - Takeaway: Wise, timely words can turn someone away from a terrible decision; Abigail's humility and insight changed David's course.
+    - Takeaway: Being open to correction is a sign of strength. David accepted Abigail's counsel and blessed God for stopping him.
+    - Takeaway: Arrogance and ingratitude lead to ruin; Nabal's harsh refusal to repay kindness revealed the foolishness his name suggested.
+    - Takeaway: Leaving vengeance to God spares us from regret; Abigail reminded David that one day he would be glad he had not shed blood needlessly.
+    - Theme: Wise Counsel — David credits Abigail's good sense, and the LORD who sent her, with stopping him that day from bloodshed and from taking revenge with his own hand.
+    - Theme: Foolishness — Abigail tells David not to pay attention to Nabal, because his name means fool and foolishness is exactly what he shows.
+    - Theme: Vengeance — Hearing of Nabal's death, David praises the LORD for defending him and keeping him from doing evil himself.
+- [ ] 1SA 28: whether Samuel truly appeared at Endor debated; no encouragement of necromancy.
+  - **1 Samuel 28**
+    - Main idea: As the Philistines gather for war, Achish expects David to fight with him, while Saul, terrified and receiving no answer from God, seeks out a medium at Endor.
+    - Main idea: In disguise, Saul asks the medium to bring up Samuel; Samuel appears and declares that because of Saul's disobedience the kingdom goes to David and Saul and his sons will die tomorrow.
+    - Main idea: Saul collapses in fear and exhaustion, and the woman and his servants persuade him to eat a meal before he goes out into the night.
+    - Takeaway: Turning to forbidden sources in desperation shows how far someone can drift; Saul broke his own ban on mediums when God felt silent.
+    - Takeaway: God's silence can be a consequence of a long pattern of ignoring him, not a sudden abandonment, as Samuel's words tie Saul's situation to past disobedience.
+    - Takeaway: No clever method can change what God has already declared; going to the medium only confirmed the judgment Saul feared.
+    - Takeaway: Fear without faith can drain a person completely; Saul fell to the ground with no strength left after hearing Samuel's words.
+    - Takeaway: Even in a dark scene, simple compassion appears, as the woman cared for Saul's physical needs and urged him to eat.
+    - Theme: Divine Silence — When Saul inquires of the LORD, God gives no answer through dreams, Urim, or prophets.
+    - Theme: Desperation — Saul sends his servants to find a medium at Endor and visits her in disguise, even though he himself had driven such people out of the land.
+    - Theme: Consequences — Samuel traces Saul's loss of the kingdom straight back to his failure to carry out the LORD's judgment on Amalek, and adds that Saul and his sons will die the next day.
+- [ ] 1KI 2: David's charges re Joab/Shimei and Solomon's executions presented as political narrative.
+  - **1 Kings 2**
+    - Main idea: Before he dies, David urges Solomon to obey the LORD's law and asks him to settle accounts with Joab and Shimei while showing kindness to Barzillai's family.
+    - Main idea: Adonijah asks for Abishag as his wife through Bathsheba, and Solomon treats the request as a bid for the throne and has him executed.
+    - Main idea: Solomon banishes Abiathar the priest, has Joab killed at the altar, and later executes Shimei for breaking his oath, firmly securing the kingdom.
+    - Takeaway: David's final charge puts obedience to God ahead of political strategy. Real strength for a leader begins with walking in God's ways with a whole heart.
+    - Takeaway: Old wrongs, like Joab's killing of Abner and Amasa during peacetime, do not simply disappear. The chapter shows that shed blood and hidden violence eventually come to account.
+    - Takeaway: Barzillai's sons are honored because their father helped David when he was running for his life. Kindness shown in someone's darkest hour is worth remembering and repaying.
+    - Takeaway: Shimei agreed to Solomon's terms and then ignored them when it became inconvenient. Careless disregard for a promise we made can carry consequences we did not expect.
+    - Takeaway: Abiathar's removal is linked to an earlier word against Eli's family. Even through messy human politics, the narrator shows God's word reaching its fulfillment.
+    - Theme: Obedience — David tells Solomon to keep the LORD's commands written in Moses' law so that he will do well wherever he goes.
+    - Theme: Divine Justice — Solomon declares that the LORD will bring Joab's own bloodshed back on him for killing two men better than himself.
+    - Theme: Accountability — Solomon asks Shimei why he did not honor his oath before the LORD and the command not to leave Jerusalem.
+- [ ] 1KI 9: Hiram's displeasure and forced labour reported without moralizing.
+  - **1 Kings 9**
+    - Main idea: The LORD appears to Solomon a second time, saying he has set apart the temple, but warns that turning to other gods would bring exile and leave the temple in ruins.
+    - Main idea: Solomon gives Hiram twenty towns in Galilee that Hiram finds disappointing, and the chapter lists the forced labor Solomon used to build the temple, palace, walls, and cities.
+    - Main idea: Solomon offers sacrifices three times a year and builds a fleet with Hiram's sailors that brings back large amounts of gold from Ophir.
+    - Takeaway: God answered Solomon's prayer, yet immediately reminded him that the blessing came with responsibility. Answered prayer is not permission to stop listening to God.
+    - Takeaway: The warning is strikingly honest: a holy building could become a ruin that people mock. No sacred place can shield a nation that walks away from God.
+    - Takeaway: Even outsiders would be able to explain Israel's ruin as the result of abandoning the God who rescued them from Egypt. Unfaithfulness becomes visible to others.
+    - Takeaway: Solomon's achievements came at a cost to many workers. The chapter's lists of labor and building quietly show that grand projects often rest on other people's toil.
+    - Theme: Covenant Conditions
+    - Theme: God's Presence — The LORD tells Solomon he has made the temple holy, placing his name there and keeping his eyes and heart on it.
+    - Theme: Consequences — Passersby will be told the land was devastated because Israel abandoned the LORD who freed them from Egypt and served other gods.
+- [ ] 1KI 12: v15 (turn of events "from the LORD") — sovereignty/responsibility balance kept modest.
+  - **1 Kings 12**
+    - Main idea: At Shechem the northern tribes ask Rehoboam to lighten Solomon's heavy demands, but he rejects the elders' advice and harshly threatens to make their burden worse.
+    - Main idea: The northern tribes reject David's family, stone Rehoboam's labor chief Adoram, and make Jeroboam king, while the prophet Shemaiah stops Judah from going to war against them.
+    - Main idea: Fearing his people will return to Jerusalem to worship, Jeroboam sets up golden calves at Bethel and Dan, appoints non-Levite priests, and invents his own festival.
+    - Takeaway: The older advisers said a leader who serves people will be followed for life. Humble, kind words often hold relationships together far better than shows of force.
+    - Takeaway: Rehoboam chose the advice of friends who simply echoed his own pride. Who we listen to can shape outcomes that last for generations.
+    - Takeaway: Judah's army turned back from civil war because a prophet spoke God's word. Choosing to listen to God can stop a conflict before it starts.
+    - Takeaway: Jeroboam's new religion grew out of fear of losing power. When worship is reshaped to protect our position, it quickly drifts from what God asked.
+    - Takeaway: The text plainly calls the calves at Bethel and Dan a sin. Making faith more convenient by redesigning it can lead people away from the true God.
+    - Theme: Pride
+    - Theme: Servant Leadership — The elders tell Rehoboam that if he will serve the people that day and speak kindly to them, they will serve him for good.
+    - Theme: False Worship — Jeroboam makes two gold calves and tells Israel that these are the gods that brought them out of Egypt.
+- [ ] 1KI 13: old prophet's lie and man of God's death — no speculation on reasons.
+  - **1 Kings 13**
+    - Main idea: A man of God from Judah denounces Jeroboam's altar at Bethel, predicting a future king named Josiah, and the altar splits while Jeroboam's outstretched hand withers and is then healed.
+    - Main idea: An old prophet in Bethel lies that an angel told him to bring the man of God home, and the man of God disobeys God's command and is later killed by a lion.
+    - Main idea: The old prophet buries the man of God and affirms his message will come true, yet Jeroboam keeps appointing anyone as priest, which leads to his family's downfall.
+    - Takeaway: The man of God refused even half the king's wealth to keep God's instructions. Faithfulness sometimes means turning down attractive offers.
+    - Takeaway: A clear word from God was set aside because someone claiming spiritual authority said otherwise. Even religious voices should be weighed against what God has already said.
+    - Takeaway: Jeroboam asked for prayer when his hand withered but did not change his ways afterward. Relief from trouble is not the same thing as real repentance.
+    - Takeaway: The lion killed the man yet left the body and the donkey untouched, marking the event as God's doing. Disobedience was taken seriously, even for a messenger who began faithfully.
+    - Theme: Deception
+    - Theme: Prophecy — The man of God declares that a son of David's line named Josiah will one day burn the bones of Bethel's priests on that altar.
+    - Theme: Hardened Heart — Even after these events, Jeroboam does not turn from his evil path but keeps making anyone who wants it a priest of the high places.
+- [ ] 1KI 14: KJV "sodomites" (v24) likely shrine prostitution; worded carefully.
+  - **1 Kings 14**
+    - Main idea: When Jeroboam's son Abijah falls ill, Jeroboam sends his wife in disguise to the blind prophet Ahijah, who recognizes her at once by God's revelation.
+    - Main idea: Ahijah announces that the child will die and Jeroboam's whole family will be wiped out for his idolatry, and the boy dies as she reaches home.
+    - Main idea: In Judah, Rehoboam's people worship idols on every hill, and Shishak of Egypt plunders the temple and palace, taking Solomon's gold shields.
+    - Takeaway: Jeroboam tried to hide his wife's identity from a blind prophet, but nothing was hidden from God. We cannot manage God by disguising who we are.
+    - Takeaway: God reminds Jeroboam that he raised him up from among the people. Forgetting who gave us our position can lead to treating God as an afterthought.
+    - Takeaway: Only this child is said to have something good toward the LORD in that family. God notices even a small spark of faith in a dark setting.
+    - Takeaway: Leaders influence those who follow them; Jeroboam is described as the one who sinned and caused Israel to sin. Our choices can affect many others.
+    - Takeaway: Rehoboam replaced gold shields with bronze ones and kept up the ceremony. Keeping appearances going cannot hide what has truly been lost.
+    - Theme: God's Knowledge — Though Ahijah is blind with age, the LORD has already told him who is coming, so the disguise of Jeroboam's wife fails as soon as her footsteps reach his door.
+    - Theme: Judgment — God says he will bring disaster on Jeroboam's house because he made other gods and threw the LORD behind his back.
+    - Theme: Idolatry — Under Rehoboam, Judah covered hilltops and shady groves with high places, sacred poles and images, sliding into the very practices of the nations God had driven out.
+- [ ] 1KI 20: prophet struck / lion episode — hard passages, no speculation.
+  - **1 Kings 20**
+    - Main idea: Ben-hadad of Syria besieges Samaria with thirty-two allied kings and makes escalating demands, and when Ahab refuses, a prophet promises that God will give Israel victory.
+    - Main idea: The Syrians claim Israel's God rules only the hills and return to fight on the plain, but God gives Israel another great victory to show that he is the LORD.
+    - Main idea: Ahab spares Ben-hadad and makes a treaty with him, and a prophet uses a staged story to announce that Ahab will pay with his own life.
+    - Takeaway: Ahab's reply points out that confidence before a struggle is cheap, since the outcome is only known once the fight is over. Arrogant predictions about the future can be quickly overturned.
+    - Takeaway: Twice God gives victory to a king who has not earned it, so that Israel would recognize him as the LORD. God's rescue can be aimed at revealing who he is rather than rewarding those rescued.
+    - Takeaway: The Syrians thought Israel's God was limited to certain places. The chapter shows that God is not confined to any region or circumstance.
+    - Takeaway: Ahab quickly embraced a defeated enemy as his brother and sent him away with a deal. Political convenience can lead people to ignore what God has said.
+    - Theme: Boasting — Ahab tells Ben-hadad that someone just strapping on armor should not brag like someone who has already taken it off.
+    - Theme: God's Sovereignty — Because Syria's officers dismissed the LORD as a god of the hills only, God promises victory in the valley to prove his rule reaches every kind of ground.
+    - Theme: Consequences — Ahab's release of the man God had marked for destruction brings a verdict that the king's own life and people will pay instead, and he goes home sullen and resentful.
+- [ ] 1KI 22: lying spirit in Micaiah's vision — presented as his vision; no position taken.
+  - **1 Kings 22**
+    - Main idea: Ahab invites Jehoshaphat of Judah to help retake Ramoth-gilead, and four hundred prophets promise victory, but Jehoshaphat asks for a true prophet of the LORD.
+    - Main idea: Micaiah first mocks the prophets' promise, then reveals a vision of Israel scattered and a lying spirit misleading Ahab's prophets; he is struck and jailed, insisting Ahab will not return safely.
+    - Main idea: Ahab disguises himself in battle, but a random arrow kills him and dogs lick his blood, while Jehoshaphat reigns faithfully in Judah and Ahaziah continues Baal worship in Israel.
+    - Takeaway: Ahab disliked Micaiah because he never said anything pleasant about him. Avoiding people who tell us hard truths can lead us straight into disaster.
+    - Takeaway: Micaiah was urged to go along with the four hundred and say something agreeable. When everyone else agrees, it takes real integrity to stay with what God has actually said.
+    - Takeaway: Jehoshaphat asked for God's word but went to battle anyway after hearing a warning. Seeking guidance means little if we do not follow it.
+    - Takeaway: Ahab's disguise could not stop an arrow shot at random. Human schemes cannot outmaneuver what God has declared.
+    - Takeaway: Jehoshaphat did right as his father Asa had, though the high places remained. Real faithfulness can exist alongside unfinished areas of reform.
+    - Theme: Truthfulness — Micaiah swears by the living LORD that he will speak only what God tells him.
+    - Theme: False Prophets
+    - Theme: Fulfilled Word — After Ahab dies from a stray arrow, his bloody chariot is washed at Samaria's pool and dogs lick up the blood, exactly as the LORD had said.
+- [ ] 1JN 5 mainIdeas[1] range includes 5:7 (Comma Johanneum); text mentions only Spirit, water, blood.
+  - **1 John 5**
+    - Main idea: Everyone who believes Jesus is the Christ is born of God, loves God's children and keeps his commands, and that faith in Jesus as the Son of God is what overcomes the world.
+    - Main idea: John grounds faith in God's own testimony about Jesus, which is that eternal life is given in the Son, and he says he wrote so believers can be sure of it.
+    - Main idea: John assures believers that God hears prayers made according to his will, encourages prayer for a sinning brother, and ends by affirming Jesus as the true God and warning against idols.
+    - Takeaway: God's commands are not crushing burdens. Loving him and obeying him go hand in hand and are not meant to grind us down.
+    - Takeaway: Overcoming the world's pull does not depend on willpower. John links that victory to faith, to trusting that Jesus is the Son of God.
+    - Takeaway: Eternal life is not a vague reward but is found in a person. Having the Son means having life, and John wants believers to know that with confidence.
+    - Takeaway: Prayer rests on confidence that God listens when we ask in line with his will, which shapes both our boldness and our requests.
+    - Takeaway: Anything that takes God's place in our hearts can become an idol, so John's last word urges believers to guard their devotion.
+    - Theme: Overcoming Faith — Rather than human effort, John names faith as the means by which those born of God prevail over the world, specifically faith that Jesus is the Son of God.
+    - Theme: Eternal Life — God's record about his Son is that eternal life is a gift located in Jesus, so having life depends on having the Son.
+    - Theme: Confident Prayer — Believers can be confident that if they ask anything according to God's will, he hears them.
+- [ ] JUD mainIdeas[1] mentions Enoch prophecy as Jude quotes it.
+- [ ] 2KI 3:27: source/target of "great indignation" debated.
+  - **2 Kings 3**
+    - Main idea: Jehoram son of Ahab becomes king of Israel; he removes his father's Baal pillar but still clings to the sins of Jeroboam, and Moab rebels against him.
+    - Main idea: Stranded without water on a long march through Edom, the kings of Israel, Judah and Edom turn to Elisha, who agrees to help for Jehoshaphat's sake and announces water and victory.
+    - Main idea: Water fills the valley, the Moabites mistake its red glow for blood and are routed, and the war ends grimly when Moab's king sacrifices his son on the wall.
+    - Takeaway: Partial reform is not the same as wholehearted return. Jehoram removed one idol yet kept the false worship that had led Israel astray for generations.
+    - Takeaway: Plans made without seeking God can lead into a dry wilderness. The kings marched first and only asked for the LORD's word when they were desperate.
+    - Takeaway: One faithful person can bring blessing to others. Elisha said he helped only out of regard for Jehoshaphat, Judah's king.
+    - Takeaway: What feels impossible to us can be a small thing to God. He supplied water with no wind or rain and called it a light matter.
+    - Takeaway: Misreading circumstances can be disastrous. Moab saw red water, assumed its enemies were dead, and rushed in to collect plunder.
+    - Theme: Half-Hearted Reform — Jehoram does evil but not as much as his parents, removing Baal's image while still holding to Jeroboam's sins.
+    - Theme: God's Provision — Elisha says the valley will fill with water for the armies and animals even though no wind or rain will be seen.
+    - Theme: Seeking Guidance — In the waterless wilderness it is Jehoshaphat who thinks to look for a prophet of the LORD, and Elisha, Elijah's former helper, is pointed out.
+- [ ] 2KI 5:18-19: Naaman's pardon request and "go in peace" read differently.
+  - **2 Kings 5**
+    - Main idea: Naaman, a powerful Syrian commander with leprosy, hears about Israel's prophet from a captive Israelite girl, and his king sends him to Israel's king for healing.
+    - Main idea: Insulted by Elisha's simple instruction to wash seven times in the Jordan, Naaman nearly leaves, but his servants persuade him, he is healed, and he confesses Israel's God alone.
+    - Main idea: Elisha's servant Gehazi secretly chases Naaman for silver and clothing, lies to his master, and is struck with Naaman's leprosy.
+    - Takeaway: God can use the least powerful person in the room. A captive servant girl's quiet word of hope set in motion a foreign general's healing.
+    - Takeaway: Pride can be the biggest obstacle to receiving help. Naaman expected a dramatic ceremony and almost walked away from a simple act of trust.
+    - Takeaway: God's grace reaches beyond national and ethnic lines. A commander from an enemy nation came to know that Israel's God is the only true God.
+    - Takeaway: Refusing payment kept the gift clearly God's. Elisha would not let healing look like something purchased from a prophet.
+    - Takeaway: Greed often brings lying along with it, and hidden sin is not hidden from God. Gehazi's grab for gain cost him far more than he took.
+    - Theme: Pride
+    - Theme: Simple Obedience — Naaman's skin is restored only after he stops arguing and actually goes down into the Jordan seven times, just as Elisha's messenger had directed.
+    - Theme: Greed — Elisha asks Gehazi whether this is a time to take money, clothes, vineyards, flocks and servants, then pronounces Naaman's leprosy on him.
+- [ ] 2KI 6:33: speaker ambiguous.
+  - **2 Kings 6**
+    - Main idea: While the prophets cut timber for a larger dwelling, a borrowed axe head sinks in the Jordan and Elisha makes the iron float so it can be recovered.
+    - Main idea: Elisha repeatedly warns Israel's king of Syrian ambushes; when Syria surrounds him at Dothan, God reveals fiery forces, blinds the soldiers, and Elisha has them fed and sent home.
+    - Main idea: Later, King Ben-hadad besieges Samaria, famine drives mothers to eat a child, and Israel's despairing king blames Elisha and swears to kill him.
+    - Takeaway: No problem is too small for God's care. A borrowed tool mattered to a worried man, and God met him in that ordinary moment.
+    - Takeaway: Fear often comes from seeing only part of reality. The servant saw an army, but God opened his eyes to see that God's protection was greater.
+    - Takeaway: Showing kindness to enemies can end a cycle of violence. Feeding the captured soldiers instead of killing them stopped the raids into Israel.
+    - Takeaway: Sin and siege can push people into horrors that reveal how broken a society has become. The chapter does not hide the depth of Samaria's suffering.
+    - Takeaway: Leaders can wear signs of sorrow and still refuse to look at the real problem. Israel's king wore sackcloth but aimed his anger at God's prophet.
+    - Theme: Unseen Protection — Elisha's prayer lets his frightened servant see the hillside around Dothan filled with fiery horses and chariots guarding the prophet.
+    - Theme: Mercy to Enemies — Elisha stops the king from killing the blinded Syrian raiders and has him give them bread and water before sending them home.
+    - Theme: Despair — When the king's messenger reaches Elisha's house, the starving city's despair is voiced: this disaster comes from the LORD, so why wait on him any longer?
+- [ ] 2KI 8:10: "may recover, yet shall surely die" explained variously.
+  - **2 Kings 8**
+    - Main idea: The Shunammite woman follows Elisha's advice to escape a seven-year famine, then returns and, while Gehazi is telling the king her story, has her house and land restored.
+    - Main idea: In Damascus, Elisha weeps as he tells Hazael he will become Syria's king and bring terrible suffering on Israel, and Hazael promptly smothers the sick Ben-hadad and takes the throne.
+    - Main idea: In Judah, Jehoram and then his son Ahaziah follow the evil ways of Ahab's family through marriage ties, yet the LORD preserves Judah for David's sake.
+    - Takeaway: Taking God's warnings seriously can protect a household. The woman acted on Elisha's word about the coming famine and moved her family to safety.
+    - Takeaway: God's timing can line up details no one could arrange. The woman arrived to plead her case at the exact moment the king was hearing about her son.
+    - Takeaway: Knowing the future suffering of God's people moved the prophet to tears. Faithful service includes grief over evil, not cold detachment.
+    - Takeaway: People can be shocked at the evil they are capable of, yet still choose it. Hazael protested the prophecy and then murdered his king the next day.
+    - Takeaway: Close relationships shape the direction of a life. Judah's kings were drawn into Ahab's ways through marriage, showing how influence works both ways.
+    - Theme: Providence — Just as Gehazi tells the king how Elisha raised a dead boy, the boy's mother arrives to appeal for her house and land.
+    - Theme: Covenant Faithfulness — Though Jehoram did evil, the LORD would not destroy Judah because of his promise to give David a lasting lamp.
+    - Theme: Compassion — Elisha stares at Hazael until the man is embarrassed, then weeps because he foresees the burning of fortresses and the slaughter Hazael will inflict on Israel.
+- [ ] 2KI 13:5 unnamed saviour; 13:21 not to support relic practices.
+  - **2 Kings 13**
+    - Main idea: Jehoahaz of Israel continues Jeroboam's sins and suffers under Syria, yet when he pleads with the LORD, God sees the oppression and sends relief.
+    - Main idea: Jehoash becomes king, and the dying Elisha has him shoot an arrow and strike the ground, then rebukes him for stopping at three strikes, limiting his victories over Syria.
+    - Main idea: After Elisha is buried, a corpse thrown into his tomb comes back to life, and the LORD, remembering his covenant with Abraham, Isaac and Jacob, lets Jehoash win back Israel's towns in three battles.
+    - Takeaway: God listens even to flawed people who cry out to him. Jehoahaz did evil, yet the LORD heard his plea because he saw Israel's suffering.
+    - Takeaway: Relief from trouble does not always lead to change. Israel was rescued from Syria and still held on to the same idolatry.
+    - Takeaway: Half-hearted response can limit what we experience. The king's three tired strikes on the ground revealed a lack of eager faith in God's promised victory.
+    - Takeaway: God's mercy is rooted in his own faithfulness, not in his people's performance. He spared Israel because of his promises to their ancestors.
+    - Takeaway: God's power is not limited by a prophet's death. The life-giving miracle at Elisha's tomb pointed to the LORD who had worked through him.
+    - Theme: Answered Prayer — Jehoahaz pleads with the LORD, and the LORD listens because he sees how harshly Syria is oppressing Israel.
+    - Theme: Persistence — King Joash strikes the ground with arrows only three times, and the dying Elisha is angry, explaining that a fuller effort would have meant total defeat of Syria rather than limited wins.
+    - Theme: Covenant Mercy — The LORD holds back from destroying Israel because of his covenant with Abraham, Isaac and Jacob, and Joash regains the lost cities.
+- [ ] 2KI 18:25: Rab-shakeh's claim is enemy propaganda.
+  - **2 Kings 18**
+    - Main idea: Hezekiah becomes king of Judah, trusts the LORD like no other king, destroys the high places and even the bronze serpent from Moses' time, and rebels against Assyria.
+    - Main idea: The text recalls Samaria's fall to Assyria for breaking the covenant, then tells how Sennacherib captures Judah's fortified towns and Hezekiah pays heavy tribute.
+    - Main idea: Assyrian officials surround Jerusalem, and the Rab-shakeh loudly mocks Hezekiah's trust in the LORD, urging the people on the wall to surrender.
+    - Takeaway: Even good things can become idols. Hezekiah destroyed the bronze serpent because people had begun burning incense to it.
+    - Takeaway: Trust shows itself in steady obedience. Hezekiah held tightly to the LORD and kept his commands, and God was with him.
+    - Takeaway: Faithful people can still face frightening setbacks. Hezekiah's good reign did not prevent Assyria from overrunning Judah's cities.
+    - Takeaway: The enemy's strategy often targets our confidence in God. The Assyrian speech aimed to convince the people that trusting the LORD was foolish.
+    - Takeaway: Sometimes the wisest response to taunting is silence. The people obeyed the king's command and answered the Rab-shakeh nothing.
+    - Theme: Wholehearted Trust — Hezekiah stands out among all Judah's kings for relying on the LORD, holding fast to Moses' commands, and the LORD is with him as he resists Assyria.
+    - Theme: Religious Reform — Hezekiah tears down the high places and smashes Moses' bronze serpent, which the Israelites had turned into an object of incense worship.
+    - Theme: Intimidation — The Rab-shakeh asks where the gods of Hamath, Arpad and Sepharvaim were, and whether they saved Samaria from Assyria.
+- [ ] 2KI 20:19: Hezekiah's reply — humility or self-focus.
+  - **2 Kings 20**
+    - Main idea: Isaiah tells the gravely ill Hezekiah he will die, but Hezekiah prays with tears, and the LORD promises healing, fifteen more years, and protection for Jerusalem.
+    - Main idea: As a sign that he will recover, Hezekiah asks for the shadow on Ahaz's stairway to move back ten steps, and the LORD does it.
+    - Main idea: Hezekiah shows his entire treasury to envoys from Babylon, and Isaiah announces that all of it and some of his descendants will one day be carried to Babylon.
+    - Takeaway: God hears honest, tearful prayer. Hezekiah's grief was not hidden from God, who said he had both heard the prayer and seen the tears.
+    - Takeaway: God's healing and the use of ordinary remedies can go together. The fig poultice was applied as part of how Hezekiah recovered.
+    - Takeaway: Hezekiah opened every storehouse and armory to the Babylonian visitors, and Isaiah then announced that all of it would one day be hauled off to Babylon. Choices made in an unguarded moment can carry consequences far beyond what anyone expects.
+    - Takeaway: Our choices can affect generations after us. Isaiah's warning concerned Hezekiah's descendants more than Hezekiah himself.
+    - Theme: Answered Prayer — The LORD tells Isaiah to return and say he has heard Hezekiah's prayer, seen his tears, and will heal him within three days.
+    - Theme: Divine Signs — When Isaiah calls on the LORD, the shadow on the stairway of Ahaz moves backward ten steps.
+    - Theme: Consequences — After Hezekiah shows the Babylonian envoys every treasure he owns, Isaiah warns that all of it, with what his ancestors stored up, will be carried away to Babylon.
+- [ ] 2KI 22:20 vs 23:29: "in peace" vs death in battle.
+  - **2 Kings 22**
+    - Main idea: Josiah becomes king at eight and follows the LORD fully; in his eighteenth year he sends his secretary Shaphan to arrange payment for temple repairs.
+    - Main idea: The high priest Hilkiah finds a law book in the temple and a secretary reads it to the king, who tears his clothes in distress and sends officials to ask the LORD about its warnings.
+    - Main idea: The prophetess Huldah confirms that disaster will come on Jerusalem for its idolatry, but because Josiah humbled himself, he will die before seeing it.
+    - Takeaway: God's word can be lost through neglect, even inside a place of worship. Rediscovering Scripture became the turning point for an entire nation.
+    - Takeaway: Hearing God's word honestly should lead to a response. Josiah did not argue or delay; he grieved and sought the LORD immediately.
+    - Takeaway: A tender, humble heart matters to God. Josiah's tears and repentance were noticed and answered, even though the larger judgment still stood.
+    - Takeaway: God speaks through people others might overlook. Leaders of the kingdom went to Huldah, a prophetess, to hear what the LORD was saying.
+    - Theme: Recovered Scripture — The book of the law that Hilkiah uncovers in the temple is read aloud to Josiah, and its contents shake the king to the core.
+    - Theme: Repentance — On hearing the words of the law book, King Josiah tears his clothes in grief.
+    - Theme: Mercy — Huldah relayed that because Josiah's heart was soft and he humbled himself before the LORD, he would be spared from seeing the disaster and laid to rest in peace.
+- [ ] 2KI 23:7: "sodomites" likely cult prostitutes.
+  - **2 Kings 23**
+    - Main idea: Josiah gathers all Judah at the temple, reads the covenant book aloud, and leads the king and people to commit to follow the LORD wholeheartedly.
+    - Main idea: Josiah carries out a sweeping reform, destroying idols, shrines and altars in Judah and Bethel, fulfilling an old prophecy, and holds an unmatched Passover.
+    - Main idea: Despite Josiah's reforms the LORD holds to his decision against Judah for Manasseh's sins; Josiah dies at Megiddo confronting Pharaoh Necho, who then controls Judah's next kings and taxes the land.
+    - Takeaway: Josiah read the whole rediscovered book aloud to everyone, from the least to the greatest, so that God's word was handed to ordinary people and not kept by officials.
+    - Takeaway: Real change requires removing what competes with God, not just adding good things. Josiah tore down practices that had lingered for centuries.
+    - Takeaway: God remembers his word across centuries. The destruction of Bethel's altar matched what a man of God from Judah had announced long before.
+    - Takeaway: Celebration and obedience belong together. The renewed covenant led straight into a Passover kept according to the book, a joyful remembering unlike anything in generations.
+    - Takeaway: Even sincere reform by one leader may not reverse the long-term consequences of a nation's sin. Josiah's faithfulness was real, yet judgment still came.
+    - Theme: Covenant Renewal — Standing beside a temple pillar, Josiah pledges to follow the LORD's commands with all his heart and soul, and the whole people join the pledge.
+    - Theme: Devotion — The writer ranks Josiah as unmatched among Judah's kings for turning to the LORD with his entire heart, soul and strength in line with Moses' law.
+    - Theme: Unrelenting Wrath — Even after Josiah's reforms, the LORD's anger over Manasseh's provocations stands, and he resolves to reject Jerusalem and its temple as he did Israel.
+- [ ] 2KI 25:27-30: Jehoiachin's release as a hint of hope, not a stated promise.
+  - **2 Kings 25**
+    - Main idea: After a long siege and famine, Jerusalem's walls are breached; Zedekiah flees but is captured, sees his sons executed, is blinded, and is taken to Babylon.
+    - Main idea: Babylon's commander burns the temple, palace and city, tears down the walls, carries off the bronze temple furnishings, and executes leading officials, completing Judah's exile.
+    - Main idea: Gedaliah is made governor but assassinated, the survivors flee to Egypt, and years later Babylon's new king releases Jehoiachin from prison and gives him a place at his table.
+    - Takeaway: The destruction of the temple shows that no building or tradition can shield people from the results of persistent unfaithfulness to God.
+    - Takeaway: Grief is an appropriate response to this chapter. The fall of Jerusalem is told in plain, painful detail, not softened or explained away.
+    - Takeaway: Fear can drive people away from stability. After Gedaliah urged calm, his murder sent the remaining people fleeing to Egypt.
+    - Takeaway: Even at the darkest point, the story ends with a small act of kindness to David's descendant, leaving a quiet thread of hope.
+    - Theme: Destruction — Nebuzar-adan sets fire to the LORD's house, the royal palace and Jerusalem's great homes, while the Babylonian army levels the city walls.
+    - Theme: Loss — Zedekiah's sons are killed in front of him, then his eyes are put out and he is taken in bronze chains to Babylon.
+    - Theme: Hope — Thirty-seven years into exile, Babylon's new king freed Jehoiachin from prison, spoke kindly to him, and gave him a seat above the other captive kings.
+- [ ] NUM 3: Levite clan totals sum to 22,300 vs v39 22,000 — not explained.
+  - **Numbers 3**
+    - Main idea: The chapter recalls Aaron's four priestly sons, noting that Nadab and Abihu died for offering unauthorized fire, leaving Eleazar and Ithamar to serve.
+    - Main idea: The LORD gives the Levites to Aaron as helpers and claims them as his own in place of Israel's firstborn, then counts the three Levite clans and assigns each a side of the tabernacle and specific duties.
+    - Main idea: Israel's 22,273 firstborn outnumber the Levites by 273, so those extra firstborn are redeemed with five shekels each, and the money is given to Aaron and his sons.
+    - Takeaway: The deaths of Nadab and Abihu are mentioned plainly at the start. Even priests could not treat worship on their own terms; holiness was not a game.
+    - Takeaway: God claimed Israel's firstborn because he spared them when he struck Egypt's firstborn. Being rescued by God means belonging to him.
+    - Takeaway: The Levites stood in for others, serving God in place of the firstborn of every tribe. The idea of one person taking another's place runs deep in Scripture.
+    - Takeaway: Even the 273 extra firstborn were accounted for and redeemed with a price. No one slipped through the cracks of God's arrangement.
+    - Takeaway: Different clans received different jobs, from curtains to the ark to tent pegs. Every task connected with God's dwelling mattered, not only the most visible ones.
+    - Theme: Substitution — The LORD took the Levites for himself instead of every firstborn son among the Israelites.
+    - Theme: Redemption — The 273 firstborn beyond the number of Levites were bought back at five shekels each, paid to Aaron and his sons.
+    - Theme: God's Ownership — All firstborn belonged to the LORD because he set them apart on the day he struck Egypt's firstborn.
+- [ ] NUM 5: jealousy ritual described, not modelled.
+  - **Numbers 5**
+    - Main idea: People with skin disease, bodily discharges, or contact with a corpse are to be placed outside the camp so the camp where God lives among them is not made unclean.
+    - Main idea: Anyone who wrongs another person is treated as having broken faith with the LORD and must own the wrong, repay the loss plus a fifth, and settle with the priest if no relative remains to receive it.
+    - Main idea: For a husband who suspects secret adultery with no witness, the law sets out a ritual at the sanctuary: the wife takes an oath before the priest and drinks water mixed with tabernacle dust, leaving the verdict to God.
+    - Takeaway: Wronging a neighbor is called unfaithfulness toward the LORD. How we treat people is never separate from how we stand with God.
+    - Takeaway: Real repentance included both admitting the wrong out loud and making it right with extra payment. Saying sorry was meant to be matched by repair.
+    - Takeaway: Suspicion in a marriage was not to be settled by a husband's anger or private punishment. The matter was brought before God, who alone knows what is hidden.
+    - Takeaway: The laws of the camp rested on the fact that God lived in the middle of it. His nearness gave everyday purity and honesty their weight.
+    - Theme: God's Presence — Unclean people were sent outside the camp so they would not defile the place where the LORD lived among Israel.
+    - Theme: Restitution — A guilty person had to confess the sin and repay what was taken, adding a fifth, to the one who was wronged.
+    - Theme: Hidden Sin — If a wife's unfaithfulness was concealed with no witness, the case was placed before the LORD through the priest.
+- [ ] NUM 8: Levite service age 25 here vs 30 in ch 4 — no harmonization asserted.
+  - **Numbers 8**
+    - Main idea: Before the Levites are set apart, Aaron is told how to set up the seven lamps of the golden lampstand, and the chapter notes that it was made to the pattern God showed Moses.
+    - Main idea: The Levites are cleansed with water, shaving and washed clothes, then presented before the whole nation, who lay hands on them, and sacrifices are offered to make atonement for them before they begin serving.
+    - Main idea: The LORD sets the Levites' working years from twenty-five to fifty, after which they no longer do heavy labor but may help their fellow Levites keep watch.
+    - Takeaway: Those who served God had to be cleansed first. Being useful to God starts with being made clean by him, not with talent or eagerness.
+    - Takeaway: All Israel laid hands on the Levites, showing the Levites served on behalf of the whole people. Ministry is done for and with the community, not apart from it.
+    - Takeaway: The Levites are called a gift to Aaron and his sons. People given to help with God's work are themselves a gift from God.
+    - Takeaway: Their service protected Israel from plague when the people came near the sanctuary. Faithful work by a few could guard the well-being of many.
+    - Takeaway: Older Levites stepped back from heavy labor yet still had a role helping others. Seasons of life change how we serve, but they need not end it.
+    - Theme: Cleansing — Moses sprinkled purifying water on the Levites, who shaved their bodies and washed their clothes to become clean.
+    - Theme: Belonging to God — Aaron presented the Levites before the LORD like a wave offering from Israel, setting them apart so that they would be the LORD's own.
+    - Theme: Life Seasons — At age fifty Levites retired from the heavy work but could still assist their brothers in keeping watch at the tent.
+- [ ] NUM 15: Sabbath-breaker stoning presented honestly, not applied today.
+  - **Numbers 15**
+    - Main idea: Right after the wilderness judgment, the LORD gives rules for offerings to bring once Israel is living in the land, specifying grain, oil and wine with each animal, the same for native and foreigner.
+    - Main idea: Sacrifices are provided for unintentional sins of the whole community or an individual, but anyone who sins defiantly despises the LORD's word and must be cut off.
+    - Main idea: A man caught gathering sticks on the Sabbath is put to death at the LORD's command, and Israel is then told to wear blue-corded tassels as reminders of God's commands.
+    - Takeaway: These laws begin with when you enter the land. Even after the failure at Kadesh, God was still speaking of the future he promised.
+    - Takeaway: Foreigners living among Israel were under the same law and stood the same way before the LORD. God's standards and welcome were not divided by ethnicity.
+    - Takeaway: God distinguished between sins of weakness or ignorance and sins of open defiance. Hidden mistakes could be atoned for, while deliberate contempt for his word was far more serious.
+    - Takeaway: The Sabbath case shows how seriously the covenant signs were to be taken in Israel's life. Its severity is uncomfortable, and it is meant to be.
+    - Takeaway: The tassels were a daily, visible reminder to obey rather than follow one's own desires. People need practical habits that bring God's word back to mind.
+    - Theme: Equality — The same law and the same way of offering applied to Israelites and to foreigners living among them.
+    - Theme: Defiant Sin — Anyone who sinned with a high hand, native or foreigner, insulted the LORD and was to be cut off from the people.
+    - Theme: Remembering — Blue-corded tassels on their garments would prompt Israelites to recall the LORD's commands and not chase their own desires.
+- [ ] NUM 16: households vs 26:11 (Korah's sons survived) — worded carefully.
+  - **Numbers 16**
+    - Main idea: Korah, a Levite, joins Dathan, Abiram and 250 respected leaders to challenge Moses and Aaron, claiming the whole community is holy and accusing the two of exalting themselves.
+    - Main idea: In a test with incense before the LORD, the ground opens and swallows Dathan, Abiram and Korah's people, and fire consumes the 250 men, whose bronze censers are hammered into a covering for the altar as a warning.
+    - Main idea: The next day the people blame Moses and Aaron for the deaths, a plague breaks out, and Aaron runs with burning incense to stand between the dead and the living until it stops.
+    - Takeaway: Korah used true-sounding words, that all God's people are holy, to cover a grab for power. Spiritual language can be misused for selfish ambition.
+    - Takeaway: Moses asked Korah whether being near God in Levite service was too small a thing. Discontent can blind us to the privileges we already have.
+    - Takeaway: Twice Moses and Aaron dropped to the ground and pleaded for the very crowd that had turned on them. Praying for people who oppose us is hard, yet it reflects God's own heart.
+    - Takeaway: Aaron literally stood in the gap between death and life. The scene shows how atonement before God can hold back judgment and protect others.
+    - Takeaway: The people quickly blamed the wrong ones for God's judgment. When hearts are set against God's order, even clear signs get reinterpreted as grievances.
+    - Theme: Rebellion — Korah and his followers accused Moses and Aaron of going too far and placing themselves above the LORD's people.
+    - Theme: Divine Judgment — The ground split open under the rebels and swallowed them along with their tents and belongings.
+    - Theme: Mediation — With his censer of incense, Aaron became a dividing line in the camp: the dead lay on one side, the living on the other, and the plague went no further.
+- [ ] NUM 20: Moses' sin at Meribah debated; text names unbelief.
+  - **Numbers 20**
+    - Main idea: Miriam dies at Kadesh, and when the people run out of water they quarrel with Moses; God tells him to speak to the rock, but Moses scolds the people and strikes it twice, and water pours out.
+    - Main idea: God's verdict on the scene at the rock is costly: Moses and Aaron will not be the ones to bring Israel into Canaan, and the place is named Meribah, recalling the people's quarrel with the LORD.
+    - Main idea: Edom refuses Israel passage despite polite requests, and at Mount Hor Aaron's priestly clothes are placed on his son Eleazar before Aaron dies, and Israel mourns him thirty days.
+    - Takeaway: Even great leaders can fail under pressure. Moses' frustration with the people spilled into how he handled God's command, and it cost him dearly.
+    - Takeaway: God still gave the water despite Moses' wrong approach. His care for thirsty people did not depend on his servant's perfect obedience.
+    - Takeaway: Leaders are held to a high standard because they represent God before others. How we act in front of people says something about who God is.
+    - Takeaway: Israel asked Edom courteously, offered to pay even for water, and turned aside when refused. Not every closed door had to be forced open, especially with a related people.
+    - Takeaway: Aaron's death was public and orderly, with his role passed to Eleazar. God's work continues beyond any single leader's lifetime.
+    - Theme: Honoring God — At Meribah, Moses and Aaron failed to trust the LORD and to show his holiness to the people, and so lost the privilege of bringing Israel into the land.
+    - Theme: Provision — After Moses struck the rock twice, water flowed out in plenty for the people and their animals to drink.
+    - Theme: Succession — On top of Mount Hor, Moses moved Aaron's priestly garments onto Eleazar, and Aaron died there with his office already handed to his son.
+- [ ] NUM 21: bronze serpent linked to Christ only via John 3:14.
+  - **Numbers 21**
+    - Main idea: After the Canaanite king of Arad attacks and takes captives, Israel vows to destroy his cities if the LORD gives victory, and the LORD does, so the place is named Hormah.
+    - Main idea: When the people complain against God and Moses about food and water, venomous snakes bite and kill many, and after they confess, God has Moses set a bronze snake on a pole so those who look at it live.
+    - Main idea: Israel travels on toward Moab, receives water at Beer, and when Sihon of the Amorites and Og of Bashan come out to fight, Israel defeats both kings and settles in their lands.
+    - Takeaway: The long detour around Edom wore the people down, and their weariness hardened into contempt for the bread God supplied. Discouragement left unchecked can sour into ingratitude.
+    - Takeaway: When the people admitted their sin, God did not simply remove the snakes but gave a way to live through looking at what he provided. Rescue came by trusting his remedy.
+    - Takeaway: Jesus later pointed to the lifted snake to describe his own being lifted up. This strange story became a picture of salvation by looking in faith.
+    - Takeaway: Moses prayed for people who had just spoken against him. Interceding for others does not depend on how they have treated us.
+    - Takeaway: God told Moses not to fear Og. After years of fear and failure, Israel began to experience the victories God had promised.
+    - Theme: Healing — Anyone bitten by a snake who looked at the bronze serpent Moses put on a pole stayed alive.
+    - Theme: Confession — The turning point came when the people owned their sin against the LORD and against Moses and asked for prayer, and Moses interceded for them without holding a grudge.
+    - Theme: Victory
+- [ ] NUM 22: God's anger at Balaam after permission debated.
+  - **Numbers 22**
+    - Main idea: Terrified by Israel's size and victories, Balak king of Moab sends leaders with payment to hire Balaam, a well-known diviner, to curse Israel, but God tells Balaam not to go because Israel is blessed.
+    - Main idea: Balak sends higher officials with bigger promises; Balaam says he cannot go beyond the LORD's word, yet asks again, and God lets him go on the condition that he speak only what God says.
+    - Main idea: On the road, the angel of the LORD blocks Balaam's way three times; his donkey sees it and turns aside, the LORD lets the donkey speak, and Balaam's eyes are opened before he continues to Balak.
+    - Takeaway: Balak believed a curse could be bought. But blessing and cursing were in God's hands, not for sale to the highest bidder.
+    - Takeaway: Balaam said the right words about obeying God, yet kept reopening a question God had already answered. Saying no to temptation once and then entertaining it again is a warning sign.
+    - Takeaway: A donkey saw what a famous seer could not. Spiritual reputation does not guarantee spiritual sight, and God can use the most unlikely means to get our attention.
+    - Takeaway: Balaam's anger at his donkey blinded him to the fact that she had saved his life. Frustration can make us attack the very things God uses to protect us.
+    - Takeaway: Even someone hired to oppose God's people could be compelled to speak only God's words. God's purposes cannot be hijacked by human schemes.
+    - Theme: Spiritual Blindness
+    - Theme: God's Blessing — God refused to let Balaam travel with Balak's men to curse Israel, since that people already stood under his blessing.
+    - Theme: God's Word — Balaam told Balak he had no power of his own and would speak only the word God put in his mouth.
+- [ ] NUM 24: star/sceptre (v17) as a Christian reading, not sole meaning.
+  - **Numbers 24**
+    - Main idea: Seeing that the LORD wants to bless Israel, Balaam stops seeking omens, the Spirit of God comes on him, and he praises Israel's tents as well-watered gardens and its king as exalted.
+    - Main idea: Balak angrily dismisses Balaam without reward, but Balaam reminds him he can speak only the LORD's words and then foretells a star and scepter rising from Israel to defeat Moab and Edom.
+    - Main idea: Balaam announces the future ruin of Amalek, the Kenites and other peoples, then both he and Balak go home.
+    - Takeaway: Balak's plan to curse Israel ended with a third and even fuller blessing. God can turn the plans of enemies into occasions to declare his goodness.
+    - Takeaway: The blessing on Israel looked back to the rescue from Egypt. God's future plans for his people rest on what he has already done for them.
+    - Takeaway: Balaam lost the honor and payment Balak offered because God held him back. Obeying God can cost worldly reward.
+    - Takeaway: Balaam saw a coming ruler but said it was not near. God's purposes can unfold over long stretches of time, beyond what any one generation sees.
+    - Takeaway: The oracles about nations show that God rules history beyond Israel. No people is so strong that it lies outside his sovereignty.
+    - Theme: Abundance — Balaam described Israel's tents spread out like valleys and gardens beside a river, like trees the LORD had planted near water.
+    - Theme: Coming King — Balaam saw a star coming out of Jacob and a scepter rising from Israel, though not soon or nearby.
+    - Theme: God's Sovereignty
+- [ ] NUM 30: vow laws reflect patriarchal household; described, not prescribed.
+  - **Numbers 30**
+    - Main idea: Moses tells the tribal leaders that a man who makes a vow or binding oath to the LORD must carry out every word he has committed himself to.
+    - Main idea: A young woman's vow in her father's house, or a wife's vow, stands unless her father or husband objects on the day he hears it, in which case the LORD releases her.
+    - Main idea: A widow's or divorced woman's vow is binding on her, and a husband who cancels his wife's vow after the day he hears it bears the guilt himself.
+    - Takeaway: Words spoken to God matter. A promise made to him was to be kept, which calls for thinking before we commit.
+    - Takeaway: The LORD would forgive a woman whose vow was overruled. God did not hold people guilty for promises they were not free to keep.
+    - Takeaway: Silence counted as agreement. Not speaking up when we have responsibility can be a decision in itself.
+    - Takeaway: A husband who blocked a vow late carried the guilt himself. Those with authority are accountable for how they use it.
+    - Theme: Integrity — The opening rule makes a man's vow or oath to the LORD binding, so a promise once spoken had to be carried out in full rather than quietly dropped.
+    - Theme: Accountability — If a husband nullified his wife's vow some time after hearing it, he would carry her guilt.
+    - Theme: Release — When a father or husband overruled a woman's vow on the day he learned of it, the LORD would not hold her guilty for leaving it unfulfilled.
+- [ ] NUM 35: high priest's death → Christ offered only as possible reading.
+  - **Numbers 35**
+    - Main idea: The other tribes must give the Levites forty-eight towns with surrounding pasturelands, contributing in proportion to the size of their own territory.
+    - Main idea: Six of these towns are to be cities of refuge, open to Israelites and foreigners alike, where someone who killed a person by accident can flee from the avenger until a fair hearing.
+    - Main idea: The law distinguishes deliberate murder, which requires death on the testimony of more than one witness, from accidental killing, whose perpetrator must stay in the refuge city until the high priest dies, because shed blood pollutes the land where God lives.
+    - Takeaway: Justice looked at intent and circumstances, not only outcomes. God's law separated hatred and ambush from tragic accidents.
+    - Takeaway: Protection for the accused came before any verdict. Safe towns made sure that the anger of a grieving family would not take the place of a proper hearing before the community.
+    - Takeaway: Careful justice protects the innocent as well as punishing the guilty. Israel's law refused to let one accuser's word, however sincere, decide whether someone lived or died.
+    - Takeaway: Human life was so valuable that murder could not be settled with a payment. A life could not be bought back with money.
+    - Takeaway: Violence was said to pollute the land because the LORD lived there. How a society treats human life matters to God, who dwells among his people.
+    - Theme: Refuge — Six cities would give safety from the avenger to anyone, Israelite or foreigner, who killed a person by accident.
+    - Theme: Due Process — A murder charge had to be confirmed by several witnesses and weighed by the congregation, so a death sentence never rested on a lone accuser.
+    - Theme: Sanctity of Life — Bloodshed was said to stain the land itself, and only the murderer's own death could clear it, since no payment could be accepted in exchange for his life.
+- [ ] DEU 13: death penalty for enticement to idolatry is Israel's covenant law, not a model for coercion.
+  - **Deuteronomy 13**
+    - Main idea: Even if a prophet or dreamer performs a sign that comes true, Israel must reject him if he urges them to follow other gods, since God is testing their love.
+    - Main idea: If a close family member or dearest friend secretly urges the worship of other gods, Israel must not shield them but bring them to judgment.
+    - Main idea: If reports say a whole town has turned to other gods, Israel must investigate carefully, and if it is true, destroy the town and keep nothing from it.
+    - Takeaway: Impressive signs are not enough to prove a message is from God. What a messenger says about God matters more than what he can do.
+    - Takeaway: Loyalty to God was to come before even the closest human relationships. The text takes seriously how persuasive loved ones can be.
+    - Takeaway: Serious accusations required careful investigation before any action. Even in grave matters, Israel had to find out whether the report was really true.
+    - Takeaway: Turning people away from the God who rescued them is treated as an extremely serious wrong, because it pulls them away from the source of their freedom.
+    - Theme: Testing — When a prophet's sign comes true but he urges other gods, God is testing whether Israel loves him with all their heart and soul.
+    - Theme: Steadfast Loyalty — Against every persuasive voice, Moses lists what Israel owes the Lord alone: following, revering, obeying, serving and clinging closely to him.
+    - Theme: Discernment — When a town is reported to have turned to other gods, Israel must ask, search and investigate thoroughly to confirm the report is true.
+- [ ] DEU 15, 23: servitude and interest laws reflect ancient economy; Israelite/foreigner distinction.
+  - **Deuteronomy 15**
+    - Main idea: Every seventh year, Israelite creditors must cancel debts owed by fellow Israelites, with the goal that there be no poor people among them.
+    - Main idea: Israel must lend freely and gladly to poor neighbors, not refusing because the year of release is near, since there will always be needy people in the land.
+    - Main idea: Hebrew servants go free in the seventh year with generous provisions unless they choose to stay, and firstborn animals belong to God and are eaten before him.
+    - Takeaway: Generosity is a matter of the heart, not just the hand. God warned against the calculating thought that withholds help because giving might cost too much.
+    - Takeaway: Releasing someone from debt or service was not enough; they were to be sent off with plenty. God's idea of freedom includes a fresh start.
+    - Takeaway: Israel's own story of being rescued from slavery was the reason to treat servants well. Mercy received should become mercy given.
+    - Takeaway: The text is realistic that need will never fully disappear, and draws from that not despair but a standing call to keep an open hand.
+    - Theme: Open-Handedness — Since the poor will always be in the land, Israel is commanded to open their hand wide to the needy brother.
+    - Theme: Debt Release — The seventh-year release is called the Lord's own, so a creditor cancelling a neighbor's loan was honoring God, not merely being kind.
+    - Theme: Redeemed Living — Israel must remember they were slaves in Egypt whom the Lord redeemed, and so treat freed servants generously.
+- [ ] DEU 18: prophet like Moses — Acts 3, 7 apply to Jesus; also read as prophetic line.
+  - **Deuteronomy 18**
+    - Main idea: The Levites receive no land, since the Lord is their inheritance, and are supported by portions of the people's sacrifices and firstfruits.
+    - Main idea: Israel must not practice child sacrifice, divination, sorcery or consulting the dead, which are detestable to God and are why he drives out the nations.
+    - Main idea: Answering Israel's fear at Horeb, God promises a future prophet like Moses who will carry his words, and gives a test: if a prophet's prediction never happens, the message did not come from the LORD.
+    - Takeaway: Those who give their lives to serving God and his people deserve to be supported by the community they serve.
+    - Takeaway: Seeking hidden knowledge or control through occult practices was forbidden. God's people were to look to him and his word for guidance.
+    - Takeaway: God answered Israel's fear at Sinai with kindness, promising a human prophet to carry his words. The New Testament sees this promise reaching its fullest point in Jesus.
+    - Takeaway: People do not need to be afraid of a prophet who speaks presumptuously. Claims to speak for God should be tested, not simply accepted.
+    - Theme: God's Provision — The Levites have no inheritance among their fellow Israelites, because the Lord himself is their inheritance.
+    - Theme: Spiritual Purity — No one in Israel may sacrifice a child in fire or practice divination, sorcery, spell-casting or consulting the dead.
+    - Theme: True Prophecy — God promises to raise up from among the Israelites a prophet like Moses and put his own words in that prophet's mouth.
+- [ ] DEU 23: assembly exclusions debated; softened in Isa 56, Ruth.
+  - **Deuteronomy 23**
+    - Main idea: Certain people are barred from the Lord's assembly, including Ammonites and Moabites for opposing Israel, while Edomites and Egyptians may join after three generations.
+    - Main idea: Israel's war camp must be kept clean, including proper waste disposal, because God himself walks in the camp to protect them.
+    - Main idea: Further laws protect runaway slaves, forbid cult prostitution and charging interest to fellow Israelites, require keeping vows, and allow passersby to eat from a neighbor's field.
+    - Takeaway: God turned Balaam's curse into a blessing because he loved Israel. Hostile words do not have the final say over those God protects.
+    - Takeaway: Israel was told not to despise Egyptians, since they had once lived as foreigners in Egypt. Past hurts did not cancel the call to remember kindness and kinship.
+    - Takeaway: An escaped slave was to be sheltered and allowed to live where he chose, not handed back or mistreated. The law sided with the vulnerable person.
+    - Takeaway: Promises to God matter. No one had to make a vow, but once spoken it should be kept.
+    - Takeaway: Hungry travelers could eat from a neighbor's field or vineyard, but not haul off a harvest. Generosity and respect for property were held together.
+    - Theme: God's Presence — The camp must be kept holy because the Lord walks in the middle of it to rescue Israel and defeat their enemies.
+    - Theme: Refuge — A slave who escapes to Israel must not be returned to his master but may live in whatever town he prefers.
+    - Theme: Keeping Promises — Whatever someone has promised with their own lips as a vow to God, they must faithfully carry out.
+- [ ] DEU 25: levirate marriage, vv11-12, Amalek command are hard texts.
+  - **Deuteronomy 25**
+    - Main idea: Judges must rule rightly, limit a beating to forty strokes so the guilty person is not degraded, and allow a working ox to eat while it threshes.
+    - Main idea: If a man dies childless, his brother should marry the widow to carry on his name, and a brother who refuses is publicly shamed before the elders.
+    - Main idea: Israel must use honest weights and measures, and must remember how Amalek attacked their weakest stragglers and one day blot out Amalek's memory.
+    - Takeaway: Even punishment had limits. The guilty were still a brother, and the law guarded against humiliating them beyond what was just.
+    - Takeaway: Letting the ox eat while it works shows fairness toward those who labor. Paul later applies this to supporting those who serve in ministry.
+    - Takeaway: Family loyalty included caring for a widow and preserving a dead brother's name. Refusing that duty brought public shame.
+    - Takeaway: Dishonest business is detestable to God. Using one set of weights to buy and another to sell is a form of injustice he sees.
+    - Takeaway: Attacking the weak and exhausted is singled out as especially wicked. God takes note of those who prey on the vulnerable.
+    - Theme: Human Dignity — Capping a court-ordered beating at forty strokes kept the guilty person from being degraded, because he was still a fellow Israelite whose worth had to be respected.
+    - Theme: Honesty — Israel must keep accurate and fair weights and measures, not one large and one small set in the bag or the house.
+    - Theme: Protecting the Weak — Amalek struck down the worn-out stragglers at the back of Israel's line and had no fear of God.
+- [ ] DEU 29: v4 touches divine/human agency debate.
+  - **Deuteronomy 29**
+    - Main idea: In Moab, Moses reminds Israel of the wonders in Egypt and God's care in the wilderness, yet says they still have not been given hearts to truly understand.
+    - Main idea: Everyone, from tribal leaders to children, wives, foreigners and the laborers who cut wood and haul water, stands before the LORD to enter the covenant, which also binds generations not yet present.
+    - Main idea: Moses warns that anyone who secretly turns to idols while assuming he is safe will face the covenant curses, and the ruined land will become a lesson to the nations.
+    - Takeaway: Seeing miracles does not automatically produce understanding. People can witness much of God's work and still miss its meaning.
+    - Takeaway: God's covenant gathered everyone, including the lowest workers and outsiders. No one was too small or too foreign to stand before him.
+    - Takeaway: Telling yourself you will be fine while stubbornly going your own way is a dangerous kind of self-deception.
+    - Takeaway: One person's quiet turning away can spread like a bitter, poisonous root through a whole community.
+    - Takeaway: There are things only God knows, but what he has revealed is enough to live by. Our responsibility is to act on what is clear.
+    - Theme: Spiritual Blindness — Though Israel saw great signs and miracles, Moses says the Lord had not yet given them a heart to understand or eyes to see.
+    - Theme: Self-Deception — Moses warns of the person who hears the covenant curses yet assures himself he will have peace while following his own stubborn heart.
+    - Theme: Revelation — Hidden matters belong to the Lord, but what he has revealed belongs to Israel and their children so they can obey this law.
+- [ ] DEU 30: vv11-14 applied in Rom 10.
+  - **Deuteronomy 30**
+    - Main idea: Even after exile, if Israel returns to God with all their heart, he will have compassion, gather them from the farthest places, and bring them back to the land.
+    - Main idea: God promises to circumcise the hearts of his people and their children so they can love him fully and live.
+    - Main idea: Moses insists God's command is not out of reach but close at hand, then sets before Israel two outcomes, life and blessing or death and curse, urging them to hold fast to the LORD, who is their life.
+    - Takeaway: Even after the worst consequences, the way back to God remains open. Returning to him wholeheartedly is met with compassion.
+    - Takeaway: Real change of heart is something God himself promises to do. People are not left to transform themselves alone.
+    - Takeaway: God did not make his will a puzzle for experts or adventurers to solve. What he asks is already known and within reach, which removes the excuse that obedience is impossible to figure out.
+    - Takeaway: Choosing God is choosing life itself. Moses presents loving and clinging to the Lord as the source of life, not merely a set of rules.
+    - Theme: Restoration — Even if Israel is driven to the farthest edge of the heavens, the Lord their God will gather them and bring them back from there.
+    - Theme: Heart Renewal — The LORD pledges to deal with the hardness in the hearts of Israel and their descendants himself, making wholehearted love for him possible and leading them to life.
+    - Theme: Choice — With heaven and earth called as witnesses, Moses lays out two roads, one toward life and blessing and one toward death and curse, and presses Israel toward life for their children's sake.
+- [ ] DEU 33: obscure poetic tribal blessings.
+  - **Deuteronomy 33**
+    - Main idea: Before his death Moses blesses Israel, opening with a picture of God coming from Sinai in splendor and giving his people the law out of love.
+    - Main idea: Moses speaks a blessing over each tribe, praying for Judah's help, Levi's faithful teaching, Benjamin's safety, Joseph's rich land, and the strength of the others.
+    - Main idea: The blessing ends by celebrating Israel's incomparable God, the eternal refuge with everlasting arms, who saves and shields his people.
+    - Takeaway: The giving of the law is framed as an act of love. God's instruction flows from his care for his people.
+    - Takeaway: Each tribe received a different blessing, suggesting God sees the particular character and needs of different groups within one people.
+    - Takeaway: Levi's blessing honors putting loyalty to God's word above even family ties, and links that faithfulness to teaching others.
+    - Takeaway: Security is pictured not as the absence of danger but as being held by the eternal God, whose arms are always underneath.
+    - Theme: Refuge — Moses pictures the eternal God as a hiding place for Israel, with his arms always beneath to hold them up, much as he describes Benjamin resting secure under the LORD's covering.
+    - Theme: Tribal Blessing
+    - Theme: Divine Protection — Moses ends by calling Israel fortunate beyond every nation, not because of its own might but because the LORD rescues it and serves as both its shield and its sword.
+- [ ] DEU 34: Moses' death and authorship question — no settled view.
+  - **Deuteronomy 34**
+    - Main idea: From the top of Pisgah on Mount Nebo, God shows Moses the whole promised land and reminds him it is the land sworn to Abraham, Isaac and Jacob.
+    - Main idea: Moses dies in Moab at one hundred twenty, still strong and clear-sighted, God buries him in an unknown place, and Israel mourns him for thirty days.
+    - Main idea: Joshua, filled with wisdom through Moses' laying on of hands, now leads Israel, and the book ends by honoring Moses as unmatched among the prophets.
+    - Takeaway: God kept his promise to the patriarchs even though Moses did not enter the land. His purposes are bigger than any one person's lifetime.
+    - Takeaway: Grief has its place. Israel took thirty days to mourn Moses before moving forward, showing that loss deserves honest time.
+    - Takeaway: Faithful leaders prepare others to carry on. Joshua was ready because Moses had invested in him and laid hands on him.
+    - Takeaway: Moses' greatness lay in his closeness to God. The Lord knew him face to face, a relationship that set him apart from every later prophet in Israel.
+    - Theme: Promise Fulfilled — From Nebo, Moses is shown the land God had pledged to Abraham, Isaac and Jacob, a sign that the old promise is about to come true even though Moses himself stays behind.
+    - Theme: Mourning — Israel spent thirty days weeping for Moses on the plains of Moab, giving their loss its full season before that period of mourning came to a close.
+    - Theme: Prophetic Legacy — The book closes by noting that Israel never again saw a prophet equal to Moses, who had unmatched closeness with the LORD and carried out the great signs in Egypt.
+- [ ] 1CH 13: Uzza's death tied to holiness and procedure (15:13).
+  - **1 Chronicles 13**
+    - Main idea: David consults all his officers and the assembly about retrieving the ark, which had been neglected under Saul, and the people agree, so he gathers Israel from across the land to Kiriath-jearim.
+    - Main idea: The ark was carried on a new cart with joyful music, but when the oxen stumbled Uzza reached out to steady it, and the LORD struck him dead.
+    - Main idea: Now afraid, David decides not to take the ark into his own city and leaves it at the house of Obed-edom the Gittite, where it stays three months and his family is blessed.
+    - Takeaway: Enthusiasm and good intentions were present, yet something went badly wrong. Sincere worship still needs to respect how God has said he is to be approached.
+    - Takeaway: Uzza's death is a sobering reminder that God's holiness is real and not to be handled casually. Scripture does not soften this hard moment.
+    - Takeaway: David moved from celebration to anger to fear in a single day. Honest emotional responses to God's actions appear in Scripture without being hidden.
+    - Takeaway: The same ark that brought death to Uzza brought blessing to Obed-edom's household. God's presence is both awe-inspiring and good to those who receive it rightly.
+    - Theme: God's Holiness — At Chidon's threshing floor Uzza grabs the ark when the oxen stumble and dies there, a stark sign that the ark was not to be handled lightly.
+    - Theme: Fear of God — Shaken that day, David wondered aloud how he could ever bring God's ark home to himself.
+    - Theme: Blessing — For the three months the ark stays in Obed-edom's house, the LORD brings good to his household and everything belonging to him.
+- [ ] 1CH 16: 8-36 parallels Pss 105, 96, 106.
+  - **1 Chronicles 16**
+    - Main idea: With the ark placed in the tent David had set up, he offered sacrifices, blessed the people in the LORD's name and handed every man and woman a loaf of bread, a good portion of meat and a flagon of wine.
+    - Main idea: David hands Asaph's team a song of thanks that recalls God's covenant with the patriarchs, calls every nation and all creation to honor the LORD, and closes with a plea for rescue and the people's amen.
+    - Main idea: David arranged ongoing worship, with Asaph's group serving daily before the ark and Zadok's priests offering morning and evening sacrifices at Gibeon.
+    - Takeaway: Worship spilled over into generosity as David fed every person present. Celebrating God naturally leads to caring for others.
+    - Takeaway: The song looks back to God's faithfulness when Israel's ancestors were few and wandering. Remembering how God kept his word in the past strengthens trust in the present.
+    - Takeaway: The psalm insists that other gods are idols while the LORD made the heavens. Worship rests on knowing who God truly is.
+    - Takeaway: All creation, from the sea to the fields and trees, is pictured celebrating the LORD's reign. Praise is not only a human activity but the whole world's proper response.
+    - Takeaway: David built regular daily worship into the life of the nation rather than relying on a single big event. Lasting devotion is sustained by steady habits.
+    - Theme: Thanksgiving — The song's final call to gratitude rests on the LORD's goodness and on a mercy that never expires, the same refrain Heman and Jeduthun were appointed to keep singing.
+    - Theme: Covenant Memory — Israel is told to keep in mind, for all generations, the covenant God made with Abraham, swore to Isaac and fixed for Jacob, centered on the gift of Canaan.
+    - Theme: God's Reign — The heavens and earth are invited to be glad and the nations to announce that the LORD is king.
+- [ ] 1CH 17: throne promise applied to Jesus in NT; carefully worded.
+  - **1 Chronicles 17**
+    - Main idea: David wanted to build a permanent house for the ark, and Nathan first approved, but that night God told Nathan that David was not the one to build it.
+    - Main idea: God reminded David he had taken him from the sheep pens, then promised to give Israel a secure place and to build David a lasting house through a son who would build God's temple.
+    - Main idea: David sat before the LORD in humble amazement, praised God as unique, celebrated his redemption of Israel and asked him to confirm his promise forever.
+    - Takeaway: Even a godly prophet spoke too quickly before hearing from God. Good intentions and spiritual leaders still need to wait for God's direction.
+    - Takeaway: David offered to build God a house, but God answered by promising to build David a house. God's generosity outruns our best plans for him.
+    - Takeaway: God reminded David of his humble start following sheep. Remembering where we came from keeps us grateful for what God has done.
+    - Takeaway: David's response was not pride but wonder, asking who he was to receive such kindness. Real encounters with God's goodness tend to produce humility.
+    - Takeaway: God promised a son of David whose throne would last forever. The New Testament later presents Jesus as the one in whom this promise to David finds its fullest meaning.
+    - Theme: Covenant Promise — God tells David that a son will follow him, build the temple, enjoy a father-son bond with God, and have a throne secured permanently, unlike Saul whose favor was removed.
+    - Theme: Humble Wonder — Sitting before the LORD, David marvels that a man of his ordinary family has been brought this far, and that God has spoken about his household's distant future.
+    - Theme: God's Uniqueness — David confessed that no one compares to the LORD and that no God exists besides him, as Israel had always heard.
+- [ ] 1CH 20: v3 disputed (execution vs forced labour); Bathsheba episode omitted by Chronicles.
+  - **1 Chronicles 20**
+    - Main idea: In the season when kings went to war, Joab led the army against Ammon and destroyed Rabbah while David remained in Jerusalem.
+    - Main idea: Joab's army destroys the Ammonite capital Rabbah, and David takes its king's heavy gold crown and great plunder, then deals harshly with the captured people using saws, iron harrows and axes, as he did in every Ammonite city.
+    - Main idea: In later battles with the Philistines, David's men killed several giant warriors from Gath, including Goliath's brother and a man with six fingers and toes.
+    - Takeaway: The account of Ammon's defeat is told bluntly, including its severity. Scripture records the harsh realities of ancient war without presenting every action as a model to follow.
+    - Takeaway: The giants were brought down not by David alone but by his servants Sibbechai, Elhanan and Jonathan. God's victories often come through many faithful people, not one hero.
+    - Takeaway: The giant at Gath fell after he defied Israel. Opposing God's people is portrayed as a fight against God's purposes that will not ultimately succeed.
+    - Theme: Shared Victory — The giant's descendants at Gath were struck down by David and by the men who served him.
+    - Theme: Defiance — At Gath a giant with six fingers on each hand and six toes on each foot taunts Israel and is killed by Jonathan, son of David's brother Shimea.
+    - Theme: Judgment — Joab ravaged Ammon's land and besieged and destroyed Rabbah, and its king's gold crown was placed on David's head.
+- [ ] 1CH 21: Satan (v1) vs LORD (2 Sam 24:1); reason census sinful not stated.
+  - **1 Chronicles 21**
+    - Main idea: Provoked by Satan, David ordered a census of Israel's fighting men over Joab's objection, and God was displeased and struck Israel.
+    - Main idea: David confessed his sin and chose to fall into God's hands rather than man's, so a plague killed seventy thousand until God told the destroying angel to stop at Ornan's threshing floor.
+    - Main idea: At God's command David bought Ornan's threshing floor at full price, built an altar and offered sacrifices, and God answered with fire from heaven and the angel sheathed his sword.
+    - Takeaway: Joab warned David that the census would bring guilt, but the king would not listen. Ignoring wise counsel can lead even good leaders into serious wrong.
+    - Takeaway: David owned his sin plainly and asked God to take away his guilt. Honest confession without excuses is the starting point of restoration.
+    - Takeaway: David chose God's hand over human hands because God's mercies are great. Even under discipline, God's character is more trustworthy than people's.
+    - Takeaway: David begged God to punish him and his family instead of the people. Leaders' choices affect others, and godly leaders take responsibility for that.
+    - Takeaway: David refused to offer God something that cost him nothing. Genuine worship involves real sacrifice, not just convenient gestures.
+    - Theme: Costly Worship — David insisted on paying Ornan the full price, refusing to give the LORD burnt offerings that cost him nothing.
+    - Theme: Confession — David admits that ordering the census was his own serious and foolish sin, and pleads for the punishment to land on him and his family instead of the people.
+    - Theme: Mercy — As the angel strikes Jerusalem, the LORD relents and stops him beside Ornan's threshing floor, later ordering the sword returned to its sheath.
+- [ ] 1CH 23: Levite age 30 (v3) vs 20 (24, 27).
+  - **1 Chronicles 23**
+    - Main idea: When old, David made Solomon king and counted the Levites, assigning thirty-eight thousand men to temple work, administration and judging, gatekeeping and music.
+    - Main idea: David organized the Levites into divisions by their clans of Gershon, Kohath and Merari, noting that Aaron's line was set apart for the most holy duties.
+    - Main idea: Since God had given Israel rest and the tabernacle no longer needed carrying, the Levites were assigned to help the priests with offerings, purification, bread and daily praise.
+    - Takeaway: David prepared the next generation's worship before his death. Passing on faith well includes practical planning, not just good wishes.
+    - Takeaway: Moses, Israel's great leader, is listed simply as a man of God whose sons served among the Levites. Even the greatest leaders' families take ordinary places of service.
+    - Takeaway: When circumstances changed, David adapted the Levites' roles instead of clinging to old tasks. Faithful service can take new forms as God's people move into new seasons.
+    - Takeaway: Thanking God was scheduled into the start and end of every day for the Levites. Gratitude grows deeper when it becomes a regular rhythm rather than something saved for special occasions.
+    - Theme: Holiness — Aaron and his sons were set apart permanently to consecrate the most holy things, burn incense, serve the LORD and bless in his name.
+    - Theme: Rest — David said the LORD had given his people rest and a lasting home in Jerusalem, so the Levites no longer needed to carry the tabernacle.
+    - Theme: Gratitude — Levites are to stand every morning and every evening to give thanks and praise, and to assist with offerings on Sabbaths, new moons and festivals.
+- [ ] 1CH 25: musicians "prophesying" debated.
+  - **1 Chronicles 25**
+    - Main idea: David and the army leaders set apart the families of Asaph, Heman and Jeduthun to lead worship with harps, lyres and cymbals, described as prophesying in song.
+    - Main idea: Heman, the king's seer, had fourteen sons and three daughters who served in music under their father, and in all 288 trained musicians served.
+    - Main idea: The musicians drew lots for twenty-four rotating groups of twelve, with young and old, teachers and students, treated alike.
+    - Takeaway: Music in the temple is connected with speaking God's word and giving thanks. Worship through song can carry real spiritual weight, not just set a mood.
+    - Takeaway: Heman's household of fourteen sons and three daughters is presented as God's gift, and his children made music in the temple under his guidance. A family can share in serving God together.
+    - Takeaway: The musicians were instructed and skilled. Preparation and practice are fitting ways to honor God with our gifts.
+    - Takeaway: Teacher and student, small and great, drew lots on the same terms. In worship, experience and status do not create a separate class of people before God.
+    - Theme: Prophetic Praise — Jeduthun directs his six sons as they prophesy with the harp, a ministry aimed at thanking and honoring the LORD, alongside Asaph's and Heman's families.
+    - Theme: Equality — The musicians cast lots for their duties, small and great alike, teacher and pupil together.
+    - Theme: Skill — Together with relatives trained in songs for the LORD, the skilled musicians numbered two hundred eighty-eight.
+- [ ] 1CH 29: "second time" (v22) refers to 23:1.
+  - **1 Chronicles 29**
+    - Main idea: David described his vast preparations and personal gifts for the temple, then invited others to give, and Israel's leaders responded with generous, willing offerings that filled the people with joy.
+    - Main idea: David praised God before the assembly, confessing that all greatness and wealth belong to him and that the people were only giving back what God had first given them.
+    - Main idea: The people worshiped and feasted, Solomon was anointed and established as king with God's favor, and David died after forty years of reign, full of days and honor.
+    - Takeaway: David gave from his own treasure because he loved God's house, and then asked others to join him. Leaders inspire generosity best by giving first.
+    - Takeaway: The joy came because people gave willingly and wholeheartedly. Giving that flows from a free heart is described as a cause for celebration, not grudging duty.
+    - Takeaway: David confessed that everything they gave already came from God's hand. Generosity is not doing God a favor but returning what was always his.
+    - Takeaway: David described human life as brief as a shadow, with people as temporary residents before God. Remembering how short life is can help us hold possessions loosely.
+    - Takeaway: David prayed that God would keep his people's hearts directed toward him and give Solomon a whole heart. Only God can sustain lasting devotion in us.
+    - Theme: Generosity — The people rejoiced because their leaders gave freely to the LORD with whole hearts, and David also celebrated with great joy.
+    - Theme: God's Sovereignty — David praised the LORD as owner of everything in heaven and earth, the one who holds greatness, power, glory, victory and majesty.
+    - Theme: Human Frailty — David admitted they were outsiders and short-term residents before God like their ancestors, with lives as passing as a shadow.
+- [ ] PSA 128, 144: covenant/national blessing, not personal guarantees.
+  - **Psalms 128**
+    - Main idea: The person who reveres the LORD and lives by his ways is called blessed and will enjoy the results of their own work.
+    - Main idea: Home life is pictured as a flourishing vine and olive shoots around the table, painting what God's blessing on a reverent household can look like.
+    - Main idea: The psalm ends by asking for blessing from Zion, a long life that sees grandchildren, and peace resting on all of Israel.
+    - Takeaway: Reverence and daily conduct are tied together here: the blessing described belongs to people who both hold God in awe and actually walk in his ways.
+    - Takeaway: Being able to enjoy what your hands have earned is treated as a good gift, not something to take for granted.
+    - Takeaway: The table at home becomes a picture of blessing, suggesting that shared meals and family life matter to God.
+    - Takeaway: Blessing is meant to reach beyond the individual. The psalm hopes a family will live to see its city flourish and the whole nation at peace, so a good life is shared.
+    - Theme: Fear of God — Everyone who holds the LORD in awe and follows his paths is described as blessed.
+    - Theme: Family Flourishing — A reverent household is pictured with a fruitful vine beside the house and olive shoots circling the table.
+    - Theme: Legacy — The psalm hopes the blessing sent from Zion will last long enough to see grandchildren and a peaceful Israel.
+- [ ] PSA 132: v11 applied to Jesus in Acts 2:30.
+  - **Psalms 132**
+    - Main idea: The psalm asks the LORD to keep in mind David's hardships and the solemn vow he made to deny himself rest until he had secured a home for God's presence.
+    - Main idea: The people recall searching for the ark and resolve to worship, inviting the LORD to come to his resting place with priests clothed in righteousness.
+    - Main idea: God swore that David's heirs would reign if they kept his covenant, chose Zion as his lasting home, and promised bread for its poor and shame for his enemies.
+    - Takeaway: David's zeal to make room for God's presence is held up as a mark of devotion, prompting readers to ask what place God has in their priorities.
+    - Takeaway: Worship is pictured as approaching God's footstool, a reminder that coming near to him involves both joy and reverence.
+    - Takeaway: David made a vow to God, but the psalm's weight falls on God's oath to David; the stronger promise comes from the LORD's side.
+    - Takeaway: God's covenant with David's family carried a condition of faithfulness for his descendants, showing that promise and obedience were linked.
+    - Takeaway: When God chooses to dwell among his people, his presence brings care for the poor and joy for the faithful, not only ceremony.
+    - Theme: Devotion — David swore he would not sleep in his own bed until he found a dwelling for the mighty God of Jacob.
+    - Theme: Davidic Covenant — God's unbreakable oath to seat David's offspring on the throne, and to keep a lamp burning for his anointed, comes with the expectation that later sons keep his covenant.
+    - Theme: God's Dwelling — Zion is presented as God's own desire and not merely David's project, the lasting place of rest where the LORD commits to live among his people.
+- [ ] PSA 138: "before the gods" (v1), v2b debated.
+  - **Psalms 138**
+    - Main idea: The psalmist praises the LORD wholeheartedly, bowing toward his temple and thanking him for his loyal love and faithfulness, recalling how God answered and strengthened him.
+    - Main idea: The psalmist foresees earth's kings hearing God's words, praising him, and singing of his ways, because the LORD's glory is great.
+    - Main idea: Though the LORD is exalted, he cares for the lowly, and the psalmist trusts him to preserve his life in trouble and finish his purpose for him.
+    - Takeaway: Gratitude grows out of specific memories of answered prayer; the psalmist praises because he remembers the day God responded and gave him inner strength.
+    - Takeaway: Sometimes God's answer is not removing the problem but strengthening the person inside it.
+    - Takeaway: Greatness and humility meet in God: he is exalted, yet he pays close attention to people the world overlooks, while keeping the proud at a distance.
+    - Takeaway: Trusting God to complete his work in us can still be joined with prayer that he not abandon us; confidence and dependence go together.
+    - Takeaway: The psalm imagines God's praise spreading to rulers of all nations, showing that worship of Israel's God was meant to reach far beyond Israel.
+    - Theme: Answered Prayer — On the day the psalmist called out, God answered him and made his soul strong.
+    - Theme: Humility — Although the LORD is high above everything, he pays close attention to people of low standing, while the proud are kept at a distance and seen through from afar.
+    - Theme: Faithfulness — The psalmist is sure the LORD will bring to completion what concerns him, since his mercy lasts forever.
+- [ ] PSA 139: v16 not pressed into predestination.
+  - **Psalms 139**
+    - Main idea: The psalmist marvels that the LORD knows him completely: his movements, his thoughts and every word before he speaks it.
+    - Main idea: There is nowhere to escape God's presence, whether the heights, the depths, the far sea or deep darkness, because his hand is there to guide.
+    - Main idea: Formed by God in the womb, he praises God's countless thoughts, then asks God to slay the wicked, declares his hatred for God's enemies, and finally asks God to search his own heart.
+    - Takeaway: Being fully known by God could feel threatening, but here it leads to wonder, because the one who knows everything also lays a guiding hand on the person.
+    - Takeaway: No place is too far or too dark for God; even when someone tries to hide in darkness, he still sees and leads.
+    - Takeaway: Each human life is pictured as carefully shaped by God before birth, which gives every person dignity and worth.
+    - Takeaway: The writer voices raw hatred toward God's enemies and asks God to slay the wicked, but he immediately turns the searchlight on himself, asking God to expose any wicked way in his own heart.
+    - Takeaway: Inviting God to test our thoughts and point out harmful patterns is presented as the path toward life that lasts.
+    - Theme: Being Known — God has examined the psalmist and knows his sitting and rising, his paths, and every word before it reaches his tongue.
+    - Theme: God's Presence — Whether going up to heaven or lying down in the grave, the psalmist finds God already there.
+    - Theme: Human Worth — God wove the psalmist together in his mother's womb, and his body's making was marvelous work.
+- [ ] PSA 140: v3 quoted in Rom 3:13. PSA 141: vv5-7 obscure. PSA 143: v2 echoed in Rom 3:20, Gal 2:16.
+  - **Psalms 140**
+    - Main idea: The psalmist begs the LORD to rescue him from violent people who plot harm, stir up conflict and speak with venom like snakes.
+    - Main idea: He declares that the LORD is his God and the strength who shielded his head in battle, asking him not to let the wicked succeed.
+    - Main idea: He prays that the harm his enemies planned would fall back on them, and ends confident that the LORD defends the poor and afflicted.
+    - Takeaway: Words can be weapons; the psalm treats harmful, scheming speech as seriously as physical violence.
+    - Takeaway: Naming God personally as 'my God' in danger expresses a relationship, not just a belief about him.
+    - Takeaway: Asking that evil plans fail is a prayer for justice; it leaves the outcome in God's hands rather than seeking personal revenge.
+    - Takeaway: God is described as the defender of the poor and oppressed, which assures the vulnerable that their cause matters to him.
+    - Theme: Deliverance — The psalmist asks the LORD to rescue him from evil people and keep him safe from violent men.
+    - Theme: Protection — God the Lord is called the strength of his salvation who covered his head on the day of battle.
+    - Theme: God's Advocacy — The psalmist ends on settled knowledge that the LORD takes up the case of the afflicted and the poor, so that the upright end up thanking him and living in his presence.
+  - **Psalms 141**
+    - Main idea: The psalmist calls urgently to the LORD, asking that his prayer rise like incense and his raised hands be received like the evening sacrifice.
+    - Main idea: He asks God to guard his speech and keep his heart from joining wrongdoers, says he would welcome rebuke from good people, and laments bones scattered at the grave as the wicked's leaders fall.
+    - Main idea: Keeping his eyes on God, he asks to be kept from the traps of evildoers and that the wicked be caught in their own nets.
+    - Takeaway: Prayer is compared to temple worship, suggesting that sincere words lifted to God are themselves an offering.
+    - Takeaway: Asking God to guard our speech shows that controlling words is hard enough to need his help.
+    - Takeaway: Temptation often comes through attractive rewards from bad company; the psalmist asks not to be drawn in by them.
+    - Takeaway: Being teachable means treating a good person's rebuke as care rather than attack; the psalmist would rather be corrected by the righteous than pampered by evildoers.
+    - Takeaway: When danger is near, the psalmist deliberately fixes his attention on God and makes him his refuge.
+    - Theme: Prayer — The psalmist asks that his prayer be received like incense and his raised hands like the evening offering.
+    - Theme: Guarded Speech — Picturing his mouth as a doorway that needs a sentry, the psalmist hands the LORD the job of controlling what passes through his lips.
+    - Theme: Correction — Being struck or rebuked by a righteous person would be a kindness, like oil that does not harm the head.
+  - **Psalms 143**
+    - Main idea: The psalmist opens by asking the LORD to respond out of his own faithfulness and justice, yet begs not to be put on trial, since no human could pass that test.
+    - Main idea: Crushed by an enemy and sitting in darkness, he remembers God's past works and reaches out to him like dry ground thirsting for rain.
+    - Main idea: He pleads for a quick answer, for morning news of God's love, for guidance in God's will, and for rescue from his enemies as God's servant.
+    - Takeaway: The psalmist appeals to God's faithfulness rather than his own record, admitting that no one could stand if judged on merit alone.
+    - Takeaway: Remembering what God has done in the past can steady a person whose present feels dark and desolate.
+    - Takeaway: Spiritual longing can be as physical and urgent as thirst; the psalm gives words for that kind of desperate desire for God.
+    - Takeaway: Seeking direction is part of trusting: the psalmist wants to hear of God's love each morning and be taught his will, treating guidance as a gift of God's good spirit.
+    - Takeaway: The psalmist rests his requests on God's name, righteousness and mercy, grounding hope in God's character rather than his own strength.
+    - Theme: Grace — No living person can be declared righteous before God, so the psalmist begs not to be put on trial.
+    - Theme: Longing — Remembering God's past works, he stretches out his hands, his soul as thirsty for God as parched land.
+    - Theme: Guidance — He asks to be taught to do God's will and led by God's good spirit onto level, upright ground.
+- [ ] 1CH 20 mainIdeas[1]: v3 (saws, harrows, axes) worded neutrally (execution vs forced labour).
+  - **1 Chronicles 20**
+    - Main idea: In the season when kings went to war, Joab led the army against Ammon and destroyed Rabbah while David remained in Jerusalem.
+    - Main idea: Joab's army destroys the Ammonite capital Rabbah, and David takes its king's heavy gold crown and great plunder, then deals harshly with the captured people using saws, iron harrows and axes, as he did in every Ammonite city.
+    - Main idea: In later battles with the Philistines, David's men killed several giant warriors from Gath, including Goliath's brother and a man with six fingers and toes.
+    - Takeaway: The account of Ammon's defeat is told bluntly, including its severity. Scripture records the harsh realities of ancient war without presenting every action as a model to follow.
+    - Takeaway: The giants were brought down not by David alone but by his servants Sibbechai, Elhanan and Jonathan. God's victories often come through many faithful people, not one hero.
+    - Takeaway: The giant at Gath fell after he defied Israel. Opposing God's people is portrayed as a fight against God's purposes that will not ultimately succeed.
+    - Theme: Shared Victory — The giant's descendants at Gath were struck down by David and by the men who served him.
+    - Theme: Defiance — At Gath a giant with six fingers on each hand and six toes on each foot taunts Israel and is killed by Jonathan, son of David's brother Shimea.
+    - Theme: Judgment — Joab ravaged Ammon's land and besieged and destroyed Rabbah, and its king's gold crown was placed on David's head.
+- [ ] 1CH 16 themes[0]: avoids the familiar refrain wording; "a mercy that never expires" — check.
+  - **1 Chronicles 16**
+    - Main idea: With the ark placed in the tent David had set up, he offered sacrifices, blessed the people in the LORD's name and handed every man and woman a loaf of bread, a good portion of meat and a flagon of wine.
+    - Main idea: David hands Asaph's team a song of thanks that recalls God's covenant with the patriarchs, calls every nation and all creation to honor the LORD, and closes with a plea for rescue and the people's amen.
+    - Main idea: David arranged ongoing worship, with Asaph's group serving daily before the ark and Zadok's priests offering morning and evening sacrifices at Gibeon.
+    - Takeaway: Worship spilled over into generosity as David fed every person present. Celebrating God naturally leads to caring for others.
+    - Takeaway: The song looks back to God's faithfulness when Israel's ancestors were few and wandering. Remembering how God kept his word in the past strengthens trust in the present.
+    - Takeaway: The psalm insists that other gods are idols while the LORD made the heavens. Worship rests on knowing who God truly is.
+    - Takeaway: All creation, from the sea to the fields and trees, is pictured celebrating the LORD's reign. Praise is not only a human activity but the whole world's proper response.
+    - Takeaway: David built regular daily worship into the life of the nation rather than relying on a single big event. Lasting devotion is sustained by steady habits.
+    - Theme: Thanksgiving — The song's final call to gratitude rests on the LORD's goodness and on a mercy that never expires, the same refrain Heman and Jeduthun were appointed to keep singing.
+    - Theme: Covenant Memory — Israel is told to keep in mind, for all generations, the covenant God made with Abraham, swore to Isaac and fixed for Jacob, centered on the gift of Canaan.
+    - Theme: God's Reign — The heavens and earth are invited to be glad and the nations to announce that the LORD is king.
+- [ ] JOB 26: Sheol/"crooked serpent" are poetic images.
+  - **Job 26**
+    - Main idea: Job sarcastically answers Bildad, asking how his speech has actually helped someone weak, powerless and without wisdom.
+    - Main idea: Job describes God's power over the depths and the realm of the dead, the earth hung over emptiness, the clouds that hold water, and the boundary of the seas.
+    - Main idea: Job says even heaven's pillars shudder at God's rebuke, that God calms the sea and strikes down the fleeing serpent, yet all this is only the faint edge of his ways.
+    - Takeaway: Words about God that do not actually help a suffering person can be correct in theory and still fail as comfort, as Job tells Bildad.
+    - Takeaway: Death's realm is no hiding place; Job insists that nothing, however deep or secret, is closed to God's sight, which makes any attempt to escape his notice pointless.
+    - Takeaway: In Job's view, what people see in creation is impressive yet only a small glimpse of God, which calls for humility in speaking about him.
+    - Takeaway: Job and his friends agree that God is powerful; their real disagreement is about how that power relates to Job's suffering.
+    - Theme: Divine Power — God hangs the earth over empty space, holds water inside thick clouds without tearing them, and shatters the sea's pride with his understanding.
+    - Theme: Unhelpful Comfort
+    - Theme: Mystery — Job concludes that all these marvels are only the outskirts of God's ways, a faint whisper compared with the thunder of his might that nobody can fully grasp.
+- [ ] JOB 27: vv13-23 attribution (Job quoting friends?) debated. JOB 28: speaker debated.
+  - **Job 27**
+    - Main idea: Job swears by God, whom he feels has denied him justice, that he will never lie or give up his integrity by agreeing with his friends.
+    - Main idea: Job asks what hope a godless person has when God takes his life, and whether such a person truly delights in God or calls on him.
+    - Main idea: Job describes the end of the wicked oppressor: his children suffer, his wealth passes to the innocent, and terror sweeps him away like a storm.
+    - Takeaway: Job refuses to admit to guilt he does not feel just to satisfy his friends, insisting he will keep a clear conscience until death; honesty before God can mean not confessing what is untrue.
+    - Takeaway: Job can feel deeply wronged by God and still swear by God's life, showing that wrestling and faith can exist together.
+    - Takeaway: Job points out that a person who only uses God for gain has no real hope and does not truly delight in him.
+    - Takeaway: Wealth piled up by oppression is fragile, like a moth's house or a watchman's shelter, and can vanish overnight.
+    - Theme: Integrity — Job declares he will hold firmly to his righteousness and never let go, keeping a clear conscience as long as he lives.
+    - Theme: Honest Lament — Job swears by the living God, whom he says has taken away his justice and made his soul bitter.
+    - Theme: Divine Justice — Job describes the rich oppressor going to bed wealthy and opening his eyes to find everything gone.
+  - **Job 28**
+    - Main idea: The poem describes miners tunneling into dark, hidden places to dig out silver, gold, iron and gems, showing how far human skill can reach.
+    - Main idea: Yet wisdom cannot be dug up, found in the sea, or bought with any treasure; it is hidden even from living creatures and from death itself.
+    - Main idea: Only God knows where wisdom is, since he made the world, and he tells humans that revering him and turning from evil is true wisdom.
+    - Takeaway: People can do amazing things with technology and effort, yet the deepest questions of life are not answered by human cleverness alone.
+    - Takeaway: Wisdom is worth more than any jewel or fortune. This invites us to ask what we are really investing our time and energy to gain.
+    - Takeaway: Wisdom starts with God, not with us. Because he made and measures everything, he alone fully understands how life works.
+    - Takeaway: Biblical wisdom is practical: honoring God and stepping away from evil. It is less about knowing everything and more about how we live.
+    - Takeaway: In a book full of arguments about why Job suffers, this calm poem reminds readers that humans do not hold all the answers.
+    - Theme: Human Ingenuity — Miners break through rock, cut channels and bring hidden things into the light, searching where no bird or lion has gone.
+    - Theme: Priceless Wisdom — Wisdom is valued above rubies, and no coral or pearls are even worth mentioning beside it.
+    - Theme: Reverence — Because only God knows the path to wisdom, the poem closes with God defining it for people as reverence for the Lord paired with turning away from evil.
+- [ ] JOB 30: Job's scorn (1-8) and charge of cruelty (v21) are lament, not verdict.
+  - **Job 30**
+    - Main idea: Job laments that young men from the lowest outcast families, people he once looked down on, now mock him, spit at him and push him aside.
+    - Main idea: He describes his body racked with pain at night and accuses God of throwing him into the mud and ignoring his cries for help.
+    - Main idea: Job protests that he once wept for the needy, yet when he hoped for good only darkness came, and his music has turned into mourning.
+    - Takeaway: Losing status can expose how much our sense of worth depended on others' respect. Job's pain is sharpened by public shame, not only by loss.
+    - Takeaway: Scripture records honest prayers that feel unanswered. Job tells God directly that he cries out and gets no reply, and the Bible does not edit that out.
+    - Takeaway: Chronic pain and sleepless nights can shape how a person sees God. Job's physical suffering colors everything he says in this chapter.
+    - Takeaway: Kindness to others does not guarantee a painless life. Job had grieved for the poor, yet he still met darkness when he expected light.
+    - Theme: Disgrace — Job says men from despised families now sing taunting songs about him, keep their distance, and do not hesitate to spit in his face.
+    - Theme: Unanswered Prayer — Job tells God that he cries out and stands before him, yet God neither answers nor seems to notice him.
+    - Theme: Lament — Job's harp has been turned to mourning and his pipe now plays only the sound of people weeping.
+- [ ] JOB 32-37: Elihu's views presented as his own; wisdom of his speeches debated; v36:11 not a guarantee; 33:23-24 not cited in NT.
+  - **Job 32**
+    - Main idea: The three friends stop arguing because Job considers himself righteous, and the young Elihu, who had waited out of respect for their age, grows angry with Job for blaming God and with the friends for condemning him without an answer.
+    - Main idea: Elihu explains that he held back out of respect for age but now believes understanding comes from God's breath, not simply from years.
+    - Main idea: He says the friends failed to refute Job, and declares he is bursting with words and will speak without flattering anyone.
+    - Takeaway: Condemning someone without being able to show what they actually did wrong is unjust. Elihu notices that the friends gave Job a verdict but never a real answer.
+    - Takeaway: Age and experience are worth respecting, but wisdom is not automatically tied to them. Elihu says understanding ultimately comes from God.
+    - Takeaway: Listening before speaking is a strength. Elihu waited through all the speeches before giving his view, though readers can weigh whether his view is right.
+    - Takeaway: Feeling full of something to say is not proof that it is wise. Elihu's urge to burst out invites readers to test his words carefully.
+    - Theme: Anger — Elihu's anger flares at Job for justifying himself instead of God, and at the three friends for condemning Job though they had no answer.
+    - Theme: Wisdom — Elihu argues that understanding comes from the breath of the Almighty within a person, so gray hair does not guarantee insight or sound judgment.
+    - Theme: Impartiality — Elihu says he will not show favoritism or hand out flattering titles, fearing his Maker would quickly remove him.
+- [ ] JOB 38: "sons of God" likely heavenly beings; star names uncertain. JOB 39: "unicorn" = wild ox.
+  - **Job 38**
+    - Main idea: The LORD finally answers Job out of a whirlwind, asking who is clouding wise counsel with uninformed words, and tells Job to brace himself for questions.
+    - Main idea: God asks where Job was when the earth's foundations were laid, the sea was given its limits, and the dawn was commanded to spread across the earth.
+    - Main idea: He questions Job about snow, rain, lightning, stars and the feeding of lions and ravens, showing how vast and detailed his care of creation is.
+    - Takeaway: God answers Job by revealing himself rather than explaining Job's suffering. Meeting God can matter more than receiving every answer we want.
+    - Takeaway: God's questions are not cruel but humbling. They put Job's limited view in its place without accusing him of the sins his friends claimed.
+    - Takeaway: Creation began with joy, as the heavenly beings celebrated. The world was made by a God who delights in his work.
+    - Takeaway: God waters deserts where no person lives. His care extends to places and creatures humans never see, which challenges a human-centered view of the world.
+    - Takeaway: Even young ravens crying from hunger are provided for by God. If he notices them, he is not indifferent to the rest of his world.
+    - Theme: Creation — The LORD asks Job where he stood when the earth's footings were laid and its dimensions measured, while morning stars sang and heavenly beings cheered.
+    - Theme: God's Sovereignty — God describes setting doors and bars for the sea, telling its proud waves exactly where they must stop.
+    - Theme: Provision — The LORD asks whether Job could track down prey for lions crouching in their dens, and who feeds the raven when its hungry young cry to God.
+  - **Job 39**
+    - Main idea: God continues questioning Job about wild animals he does not control, such as mountain goats giving birth and the wild donkey roaming free in the wilderness.
+    - Main idea: He points to the untamable wild ox and the odd ostrich, which carelessly leaves her eggs yet can outrun a horse and rider.
+    - Main idea: God describes the fearless warhorse charging into battle and the hawk and eagle soaring and hunting, asking whether Job gave them their strength or instincts.
+    - Takeaway: God knows and cares about the hidden moments of wild creatures, like animals giving birth far from human eyes. His attention reaches far beyond us.
+    - Takeaway: Much of creation is not built for human use. The wild donkey and wild ox remind us that the world exists for God's purposes, not only ours.
+    - Takeaway: God's creation includes the strange and even seemingly foolish, like the ostrich. Not everything in the world has to make sense to us to belong to God's design.
+    - Takeaway: Strength, courage and keen sight in animals are gifts from God, not human achievements. Our skills, too, ultimately come from him.
+    - Theme: Wild Creation — God asks who set the wild donkey free and gave it the wilderness and barren land as its home.
+    - Theme: Creaturely Limits — God says the ostrich treats her young harshly because he did not give her wisdom or understanding.
+    - Theme: God-Given Strength — God asks Job whether he gave the horse its might and clothed its neck with a flowing mane.
+- [ ] JOB 40-41: Behemoth/Leviathan identity debated; fire imagery poetic.
+  - **Job 40**
+    - Main idea: God asks whether someone who argues with the Almighty can correct him, and Job humbly answers that he is small and will put his hand over his mouth.
+    - Main idea: Speaking again from the whirlwind, God asks if Job would discredit his justice to prove himself right, and challenges him to humble the proud himself.
+    - Main idea: God then points to Behemoth, a massive creature he made just as he made Job, strong and calm, which only its Maker can master.
+    - Takeaway: Sometimes the wisest response to God is silence. Job does not grovel or argue further; he simply stops talking and listens.
+    - Takeaway: Defending ourselves does not require accusing God. God gently exposes the danger of condemning him so that we can look right.
+    - Takeaway: Only God can truly judge the proud and save people. If Job could do it himself, God says, he could rely on his own hand to rescue him.
+    - Takeaway: Mighty creatures like Behemoth were made by the same God who made Job. Human beings share creation with powers we cannot control.
+    - Theme: Humility — Job admits he is of little account, wonders how he could answer, and puts his hand over his mouth.
+    - Theme: Accountability — God asks whether someone who accuses him can lecture him, and whether Job would wrongly declare God unjust to prove himself right.
+    - Theme: Creation — God tells Job to look at Behemoth, a creature he made alongside Job, which eats grass like an ox.
+- [ ] JOB 42: restoration is grace in this story, not a promise; "abhor myself" (v6) debated.
+  - **Job 42**
+    - Main idea: Job confesses that God can do anything, admits he spoke about things too wonderful for him, and says he now sees God rather than only hearing about him.
+    - Main idea: God tells Eliphaz he is angry with the three friends for not speaking rightly about him as Job did, and has them offer sacrifices while Job prays for them.
+    - Main idea: After Job prays for his friends, the LORD restores him, giving double his former wealth, ten children and a long life of four generations.
+    - Takeaway: Encountering God changes more than information. Job moves from hearing about God to seeing him, and he responds with humble repentance even though his questions are never fully explained.
+    - Takeaway: Neat explanations about suffering can misrepresent God. The friends' confident theology earned God's anger, while Job's honest struggle was called right.
+    - Takeaway: God instructs the three friends to bring a sacrifice and have Job intercede, and Job's restoration comes as he prays for them, showing that forgiving those who hurt us can be linked to our own healing.
+    - Takeaway: Community matters in recovery. Family and old friends finally come to eat with Job, comfort him and bring gifts.
+    - Takeaway: Job's daughters receive an inheritance alongside their brothers, a notable act of honor that shows Job's generosity in his restored life.
+    - Theme: Humility — After hearing God, Job admits he spoke of matters beyond him, and says that what he knew only by report he has now seen for himself.
+    - Theme: Truthful Speech — The LORD tells Eliphaz that he and his two friends angered him by not speaking what is right about him, as his servant Job had.
+    - Theme: Restoration — Once Job prays for his friends, the LORD reverses his misfortune and gives him twice his former holdings, including fourteen thousand sheep, six thousand camels and a thousand donkeys.
+- [ ] EST 4: God unnamed; providence implied (v14). EST 8: counter-decree described, not endorsed.
+  - **Esther 4**
+    - Main idea: After Haman's decree to destroy the Jews is published, Mordecai tears his clothes and wails in sackcloth, and Jews across the provinces mourn and fast.
+    - Main idea: Through the servant Hatach, Mordecai sends Esther a copy of the decree and urges her to plead with the king, but she explains that approaching him uninvited could mean death.
+    - Main idea: Mordecai warns that silence will not save her and suggests she became queen for this very moment, so Esther calls for a three-day fast and resolves to go to the king.
+    - Takeaway: Grief over injustice is not weakness. Mordecai and the Jewish communities respond to a death sentence with open mourning, fasting and crying out.
+    - Takeaway: Comfortable positions do not exempt us from our people's troubles. Mordecai tells Esther that the palace will not shield her if she stays silent.
+    - Takeaway: Our circumstances may have a purpose we did not see coming. Mordecai invites Esther to consider that her unlikely rise might be for this crisis.
+    - Takeaway: Esther does not face danger alone; she asks the Jews of Shushan to fast with her. Courage here is shared by a community, and she commits to act with no guarantee she will survive.
+    - Takeaway: Mordecai trusts that rescue will come somehow, even if Esther refuses. Hope in deliverance does not cancel personal responsibility to act.
+    - Theme: Lament — News of the king's decree sets off fasting, weeping and sackcloth among the Jews in every province, echoing Mordecai's loud, bitter cry in the city.
+    - Theme: Providence — Mordecai tells Esther that help will rise for the Jews from somewhere else if she stays silent, and asks whether she came to royalty for this moment.
+    - Theme: Courage — After a three-day fast by the Jews of Shushan, Esther resolves to approach the king against the law, accepting that it may cost her life.
+  - **Esther 8**
+    - Main idea: The king gives Haman's estate to Esther and his signet ring to Mordecai, but Esther weeps at the king's feet because Haman's decree against the Jews still stands.
+    - Main idea: Since a sealed royal decree cannot be revoked, the king lets Mordecai write a new one, sent to all 127 provinces, permitting the Jews to defend themselves on the appointed day.
+    - Main idea: Mordecai leaves the king in royal robes, Shushan celebrates, and Jews everywhere rejoice, while many people of the land identify as Jews out of fear.
+    - Takeaway: Removing an enemy is not the same as undoing the harm. Esther keeps pleading because the deadly decree is still in force.
+    - Takeaway: Love for one's people can drive persistent advocacy. Esther asks how she can bear to watch her relatives destroyed.
+    - Takeaway: When something cannot be undone, a new response can still change the outcome. The second decree does not erase the first but counters it.
+    - Takeaway: Reversals of fortune can bring overflowing joy. The Jews move from mourning in sackcloth to light, gladness and feasting.
+    - Theme: Advocacy — Esther returns to the king in tears, bowing at his feet, and asks that Haman's scheme be undone, because she cannot stand to watch her own people destroyed.
+    - Theme: Joy — The Jews experienced light, gladness, joy and honor after the new decree was issued.
+    - Theme: Irrevocable Law
+- [ ] JDG 14 theme "Providence": narrator's comment (v4); choice not called right.
+  - **Judges 14**
+    - Main idea: Samson sees a Philistine woman in Timnah and insists his parents arrange the marriage despite their objection, though the narrator says God was using it to confront the Philistines who ruled Israel.
+    - Main idea: On the way to Timnah the Spirit enables Samson to tear apart a lion barehanded; later he finds honey in its carcass, eats it and secretly shares it with his parents.
+    - Main idea: At his wedding feast Samson poses a riddle; his bride, threatened by the guests, pressures him into revealing it, and he angrily kills thirty men to pay the bet.
+    - Takeaway: Samson's request was driven by what pleased his eyes, and he waved off his parents' concerns. Decisions made purely on attraction often carry hidden costs.
+    - Takeaway: God can work his purposes even through flawed human choices, yet the chapter does not suggest those choices were wise or right.
+    - Takeaway: Samson casually ignored his Nazirite boundaries by touching a carcass and keeping secrets. Gifts from God do not automatically produce personal integrity.
+    - Takeaway: Threats, pressure and wounded pride turned a celebration into violence and a broken marriage, showing how quickly relationships unravel without trust.
+    - Theme: Self-Will — When his parents ask why he would marry a Philistine, Samson simply tells his father to get her because she pleases him.
+    - Theme: Providence — The narrator lets readers see what Samson's parents could not: behind his stubborn choice of a Timnite bride, the LORD was seeking an opening against Philistine rule.
+    - Theme: Betrayal — Samson's bride wept for seven days until he told her the riddle, and she passed it on to her people.
+- [ ] JDG 11 theme "Rash Vows": daughter's fate not stated (debated).
+  - **Judges 11**
+    - Main idea: Jephthah, a strong fighter driven out by his half-brothers because his mother was a prostitute, is called back by Gilead's elders to lead the war against Ammon.
+    - Main idea: Jephthah sends messages to Ammon's king, recounting how Israel gained the disputed land and asking the LORD to judge between them, but the king ignores him.
+    - Main idea: Empowered by the Spirit, Jephthah makes a rash vow, defeats Ammon, and then is devastated when his only child, his daughter, is the first to come out to greet him.
+    - Takeaway: People who were once rejected may be the very ones others need later. Jephthah's past rejection did not keep him from being used to deliver Israel.
+    - Takeaway: Jephthah tried diplomacy and an appeal to history before battle, showing the value of seeking a just resolution before turning to force.
+    - Takeaway: The Spirit had already come on Jephthah before he vowed. His vow was not needed to win God's help, a warning against trying to bargain with God.
+    - Takeaway: The chapter ends in grief, not celebration. Careless words spoken to God can bring heartbreak, and Israel's daughters remembered this loss every year.
+    - Theme: Rejection — Jephthah asks Gilead's elders why they come to him in their trouble after they had hated him and pushed him out of his father's family.
+    - Theme: God as Judge — Jephthah tells Ammon's king he has done no wrong and asks the LORD, the true Judge, to decide between Israel and Ammon.
+    - Theme: Rash Vows — Jephthah promised the LORD a burnt offering of whatever came out of his house first, and when his daughter appeared he tore his clothes, feeling unable to take his word back.
+- [ ] 1SA 28: Endor appearance described as told; no side taken.
+  - **1 Samuel 28**
+    - Main idea: As the Philistines gather for war, Achish expects David to fight with him, while Saul, terrified and receiving no answer from God, seeks out a medium at Endor.
+    - Main idea: In disguise, Saul asks the medium to bring up Samuel; Samuel appears and declares that because of Saul's disobedience the kingdom goes to David and Saul and his sons will die tomorrow.
+    - Main idea: Saul collapses in fear and exhaustion, and the woman and his servants persuade him to eat a meal before he goes out into the night.
+    - Takeaway: Turning to forbidden sources in desperation shows how far someone can drift; Saul broke his own ban on mediums when God felt silent.
+    - Takeaway: God's silence can be a consequence of a long pattern of ignoring him, not a sudden abandonment, as Samuel's words tie Saul's situation to past disobedience.
+    - Takeaway: No clever method can change what God has already declared; going to the medium only confirmed the judgment Saul feared.
+    - Takeaway: Fear without faith can drain a person completely; Saul fell to the ground with no strength left after hearing Samuel's words.
+    - Takeaway: Even in a dark scene, simple compassion appears, as the woman cared for Saul's physical needs and urged him to eat.
+    - Theme: Divine Silence — When Saul inquires of the LORD, God gives no answer through dreams, Urim, or prophets.
+    - Theme: Desperation — Saul sends his servants to find a medium at Endor and visits her in disguise, even though he himself had driven such people out of the land.
+    - Theme: Consequences — Samuel traces Saul's loss of the kingdom straight back to his failure to carry out the LORD's judgment on Amalek, and adds that Saul and his sons will die the next day.
+- [ ] 2SA 14 takeaway (v14): Tekoa woman's line (scripted by Joab) used as insight into God's heart — check.
+  - **2 Samuel 14**
+    - Main idea: Seeing David's longing for Absalom, Joab sends a wise woman from Tekoa to tell the king a made-up story about a widow whose only surviving son is threatened with death for killing his brother.
+    - Main idea: Once David promises to protect her son, the woman applies the story to Absalom's banishment, David realizes Joab is behind it, and he allows Absalom to return but refuses to see him.
+    - Main idea: Absalom, famous for his looks and heavy hair, waits two years, burns Joab's barley field to get attention, and is finally received and kissed by the king.
+    - Takeaway: A story can help someone see their own situation more clearly than direct argument, especially when emotions are involved.
+    - Takeaway: The woman's point is that life is fragile and cannot be undone, while God himself looks for ways to bring the exiled back. Restoration reflects God's own heart, even when people use the idea for their own ends.
+    - Takeaway: Bringing Absalom home without real reconciliation left the problem unresolved; half-hearted restoration can leave resentment growing.
+    - Takeaway: Absalom's outward beauty is praised, but his willingness to burn a field to get his way hints at a character that does not match his appearance.
+    - Takeaway: Life is short and cannot be recovered once lost, which gives urgency to choosing mercy and repairing broken relationships.
+    - Theme: Reconciliation — The woman says people die like water poured on the ground that cannot be gathered, yet God plans ways so the banished are not cut off from him.
+    - Theme: Wisdom — Joab brings in a wise woman from Tekoa and gives her the words to speak to the king while dressed as a long-grieving mourner.
+    - Theme: Estrangement — Absalom lived in Jerusalem two whole years without being allowed into the king's presence, until he finally demanded either to see David or be put to death.
+- [ ] JER 15:11 uncertain text. JER 18:19-23 imprecation as lament. JER 20:7 "deceived" as lament.
+  - **Jeremiah 15**
+    - Main idea: God declares that even if Moses and Samuel interceded, he would not relent, and he describes the death, sword, famine and exile coming on Jerusalem.
+    - Main idea: Jeremiah cries out in anguish that he was ever born, a man everyone curses, and asks God to remember him and defend him against his persecutors.
+    - Main idea: God answers Jeremiah's complaint with a challenge to come back and speak worthwhile words rather than echo the crowd, promising to make him an unbreachable wall and to rescue him from violent people.
+    - Takeaway: There can come a point where a community's persistent rejection of God means judgment will no longer be held back, even by great intercessors.
+    - Takeaway: God's servants can feel deep despair; Jeremiah wished he had never been born, and Scripture records that honestly rather than hiding it.
+    - Takeaway: Receiving God's words with hunger and delight can sustain a person even when obedience leaves them lonely and misunderstood.
+    - Takeaway: When Jeremiah questioned God's faithfulness, God answered with a call to return and a fresh promise of his presence, not with rejection.
+    - Theme: Judgment — Not even Moses and Samuel standing before God could turn his heart toward this people, who must be sent away from his presence.
+    - Theme: God's Word — Jeremiah found God's words and took them in like food, and they became the joy and delight of his heart.
+    - Theme: Restoration — If Jeremiah returns and separates the precious from the worthless, God will restore him to stand before him and be his mouth.
+  - **Jeremiah 18**
+    - Main idea: At a potter's workshop Jeremiah watches a spoiled pot reshaped, and God explains that he can reshape nations in response to whether they turn from evil or not.
+    - Main idea: God calls Judah to turn back, but the people flatly refuse, choosing their own plans and abandoning him in a way that shocks even other nations.
+    - Main idea: Jeremiah's opponents plot to discredit him, and he cries out to God, reminding him that he once pleaded for them and asking God to judge them.
+    - Takeaway: God's warnings are not fixed fate; this chapter shows him ready to hold back disaster when a people genuinely turns from wrongdoing.
+    - Takeaway: Privilege can be lost too; a nation God planned to bless could forfeit that good by refusing to listen to him.
+    - Takeaway: Saying 'there is no hope' can be a cover for wanting our own way; Judah used despair as an excuse to keep doing what they wanted.
+    - Takeaway: Abandoning God is pictured as leaving cold mountain snowmelt for something worse, an exchange that makes no sense when seen clearly.
+    - Theme: God's Sovereignty — Just as clay sits in the potter's hand, so the house of Israel lies in God's hand to shape as he chooses.
+    - Theme: Repentance — A nation under threat of being torn down can avoid disaster if it turns from evil, so Judah is urged to change its ways.
+    - Theme: Betrayal — Jeremiah asks whether good should be repaid with evil, since his enemies dug a pit for him though he once spoke up for them.
+  - **Jeremiah 20**
+    - Main idea: Pashur, a priest in charge at the temple, beats Jeremiah and locks him in stocks, and Jeremiah announces that Pashur and Judah will go captive to Babylon.
+    - Main idea: Jeremiah complains that God overpowered him into a mocked life, yet he cannot keep quiet because God's word burns inside him, and he still trusts God to deliver him.
+    - Main idea: The chapter ends in deep despair as Jeremiah curses the day he was born and asks why he came into the world only for trouble and shame.
+    - Takeaway: Religious authority can be used to silence truth; the man in charge of God's house was the one who punished God's messenger.
+    - Takeaway: A true calling can feel like an inner fire that refuses to be smothered, even when speaking brings only ridicule.
+    - Takeaway: Praise and despair sit side by side in this chapter, reminding us that faith does not always move in a neat line from sorrow to joy.
+    - Takeaway: Feeling surrounded by whispering critics and false friends is painfully human, and Jeremiah names that fear honestly before God.
+    - Theme: Persecution — The temple official Pashur has Jeremiah beaten and left in the stocks at the Benjamin gate, hoping to silence the message.
+    - Theme: Compelled Witness — Jeremiah resolves to stop mentioning God, but holding the message back feels like trapped fire in his bones that wears him out until he speaks.
+    - Theme: Despair — Jeremiah wishes a curse on his own birthday and refuses to let the day his mother delivered him be remembered as a good one.
+- [ ] JER 22:30 not linked to genealogies. JER 23:5-6 Branch linked cautiously to Jesus as David's heir.
+  - **Jeremiah 22**
+    - Main idea: Jeremiah tells the king of Judah to practice justice and protect foreigners, orphans and widows, or the royal palace will become a ruin.
+    - Main idea: God pronounces judgment on Shallum, who will die in exile, and on Jehoiakim, who built a lavish palace with unpaid labor unlike his just father Josiah.
+    - Main idea: Jerusalem is told her allies are gone, and Coniah (Jehoiachin) is cast out to Babylon with his mother, with none of his descendants to rule on David's throne.
+    - Takeaway: Power is given for protecting the weak; the king's duty was measured by how he treated outsiders, the fatherless and widows.
+    - Takeaway: Withholding a worker's fair wages to fund personal luxury is condemned outright as building one's house on injustice.
+    - Takeaway: God links knowing him with taking up the cases of poor and needy people; on this view, relationship with God shows up in how we treat those with no clout.
+    - Takeaway: Refusing to listen during good times is a long-term pattern that God names; ease can make us deaf to him.
+    - Theme: Justice — The king must do what is right, rescue the robbed, and never mistreat the foreigner, the orphan or the widow or shed innocent blood.
+    - Theme: True Knowledge — Pointing to Josiah, who defended the poor and needy in court and fared well, the LORD says that kind of justice is exactly what knowing him looks like.
+    - Theme: Exploitation — A woe falls on the king who builds a spacious house with cedar paneling and red paint by making his neighbor work for nothing.
+  - **Jeremiah 23**
+    - Main idea: God condemns Judah's leaders, pictured as shepherds who scattered his flock, and promises to gather the remnant and give them faithful shepherds.
+    - Main idea: Looking ahead, God promises a righteous king from David's line, called The LORD Our Righteousness, whose rule will keep Judah safe and bring scattered Israelites home.
+    - Main idea: In a long rebuke, God denounces prophets and priests who live immorally, claim dreams and visions he never gave, and comfort the wicked with false peace.
+    - Takeaway: Leadership is a trust from God, and those who neglect or scatter the people in their care answer to him for it.
+    - Takeaway: Beyond the failure of Judah's kings, God promised a coming King marked by justice and righteousness; the New Testament presents Jesus as David's royal heir.
+    - Takeaway: Messages that tell people living in defiance that all will be well are not kindness; true words from God aim to turn people from evil.
+    - Takeaway: No corner is too remote or secret to be outside God's sight; he is both close by and far-reaching, filling heaven and earth, which is sobering and steadying at once.
+    - Takeaway: God's word has real power, like fire or a hammer that breaks rock, which sets it apart from empty human dreams and opinions.
+    - Theme: Messianic Hope — God announces a coming King, a Branch springing from David, whose reign will bring rescue to Judah and whose name ties him to the LORD's own righteousness.
+    - Theme: Unsent Messengers — The LORD says these prophets hurried off with messages even though he never commissioned them or gave them a single word to say.
+    - Theme: God's Word — God asks whether his word is not like fire and like a hammer that smashes rock into pieces.
+- [ ] JER 25: Sheshach = Babylon (common view); seventy years not tied to end-times schemes.
+  - **Jeremiah 25**
+    - Main idea: Jeremiah reminds Judah that for twenty-three years he and other prophets urged them to turn from idols, but they never listened.
+    - Main idea: God announces that Nebuchadrezzar will devastate Judah and the nations, who will serve Babylon seventy years before Babylon itself is punished.
+    - Main idea: Jeremiah is told to make every nation, from Jerusalem and Egypt to distant kings, drink God's cup of anger, as the LORD roars against the earth and its shepherds wail.
+    - Takeaway: God's patience is long; he sent warning after warning for decades, which makes the eventual judgment a response to persistent refusal.
+    - Takeaway: Babylon is called God's servant for the task, yet it is also marked for punishment after seventy years. Being used for a purpose never excuses a nation's own cruelty or pride.
+    - Takeaway: Judgment begins with those who bear God's name, and no nation should imagine it will escape if even God's own city is not spared.
+    - Takeaway: The loss of ordinary joys like weddings, grinding grain and lamplight shows that sin's consequences reach into everyday life.
+    - Theme: God's Patience — From Josiah's thirteenth year until the twenty-third year, Jeremiah spoke God's word to the people again and again, but they did not listen.
+    - Theme: Sovereignty
+    - Theme: Universal Judgment — God hands Jeremiah a cup of the wine of his fury for every nation he is sent to, to drink.
+- [ ] JER 34:4-5 vs 39/52 not reconciled. JER 35 not a rule against wine/houses. JER 38:27 partial truth reported.
+  - **Jeremiah 34**
+    - Main idea: While Babylon's army besieges Jerusalem and the last fortified towns, Jeremiah tells King Zedekiah the city will burn and he himself will face Babylon's king and be taken away.
+    - Main idea: Zedekiah and the people make a solemn covenant to free their Hebrew slaves, obey at first, and then take the freed men and women back into servitude.
+    - Main idea: Because they broke the law of release and the covenant sealed by walking between a cut calf, God announces a grim 'freedom' for them to sword, disease and famine, and promises Babylon's return to burn the city.
+    - Takeaway: Doing the right thing under pressure and then quietly reversing it once the pressure eases shows the change was never real; God notices the reversal as much as the first step.
+    - Takeaway: How people treat the vulnerable, here fellow Hebrews forced into service, is not a side issue to God; it is tied directly to whether they honor his name.
+    - Takeaway: Promises made before God carry weight. The people used a dramatic ritual to bind themselves, and breaking it brought on them the very fate the ritual pictured.
+    - Takeaway: Even in a message of judgment, God speaks personally to Zedekiah about his future, showing that leaders are accountable to God by name, not just as part of a crowd.
+    - Theme: Broken Promises — Zedekiah's people freed their Hebrew servants under a covenant, then changed their minds and forced them back into service.
+    - Theme: Social Justice — God reminds them that the law he gave after Egypt required a Hebrew servant to go free after six years of work.
+    - Theme: Fitting Judgment — Since the people refused to grant release to their fellow Hebrews, the LORD turns the word around and gives them a grim release to sword, disease and famine.
+  - **Jeremiah 35**
+    - Main idea: During Jehoiakim's reign, God has Jeremiah bring the Rechabite family into a temple room and set wine before them, but they refuse it.
+    - Main idea: The Rechabites explain that their ancestor Jonadab told them never to drink wine, build houses or farm, and they have kept his instructions for generations, coming to Jerusalem only to escape Babylon's army.
+    - Main idea: God sets the Rechabites' steady loyalty beside Judah's refusal to heed him, announces the promised disaster on Jerusalem, and assures Jonadab's family of a lasting place in his service.
+    - Takeaway: God used a family's ordinary loyalty as a living sermon. Sometimes the clearest rebuke is simply seeing others keep their word when we have not kept ours.
+    - Takeaway: If people can honor a forefather's instructions for generations, how much more reasonable it is to listen to the living God who keeps speaking and calling.
+    - Takeaway: God's persistence is striking: he describes himself as rising early, again and again, to send messengers, which shows his patience before judgment finally comes.
+    - Takeaway: Faithfulness is noticed and honored by God, even from a small, unusual family living on the edges of the nation.
+    - Theme: Obedience — The Rechabites say they have obeyed Jonadab in everything he commanded, drinking no wine and living in tents all their days.
+    - Theme: God's Persistence — God says he sent prophet after prophet, urging Judah to turn from evil and stop serving other gods, yet they would not listen.
+    - Theme: Faithfulness Rewarded — Because Jonadab's descendants kept his commands, God promises his line will always have someone to stand before him.
+  - **Jeremiah 38**
+    - Main idea: Officials angered by Jeremiah's message to surrender to Babylon get the weak Zedekiah's permission and lower the prophet into a muddy cistern to die.
+    - Main idea: Ebed-melech, an Ethiopian official in the palace, protests to the king and, with thirty men and old rags for padding, pulls Jeremiah out of the pit.
+    - Main idea: In a secret meeting, Jeremiah tells Zedekiah that surrendering will save his life and the city, but the fearful king hides the conversation and does not act on it.
+    - Takeaway: Leaders who will not stand up for what is right end up handing power to those who do wrong. Zedekiah's shrug left Jeremiah at the mercy of his enemies.
+    - Takeaway: Courage sometimes comes from unexpected people. A foreign palace servant was the one who spoke up for God's prophet when insiders stayed silent.
+    - Takeaway: Ebed-melech's care with the rags shows that compassion pays attention to small details of another person's pain, not just the big rescue.
+    - Takeaway: Fear of what people will think can keep us from doing what we know is right. Zedekiah feared mockery more than he trusted God's word.
+    - Theme: Suffering for Truth — The officials lowered Jeremiah by ropes into a cistern with no water, only mud, and he sank into it.
+    - Theme: Courageous Compassion
+    - Theme: Fear of People — Zedekiah admitted he was afraid the Jews who had defected to Babylon would get hold of him and mock him.
+- [ ] JER 40:2-3 foreign officer's speech. JER 42:10 God "repenting" anthropomorphic.
+  - **Jeremiah 40**
+    - Main idea: Nebuzaradan, Babylon's captain, finds Jeremiah in chains among the captives at Ramah, explains the fall as Judah's punishment for sin, frees him and lets him choose where to live.
+    - Main idea: Gedaliah, the new Babylon-appointed governor at Mizpah, urges the army officers and returning Jewish refugees to settle down, serve Babylon and gather the harvest, and many do.
+    - Main idea: Johanan warns Gedaliah that Ishmael has been sent by the Ammonite king to kill him and offers to strike first, but Gedaliah refuses to believe it.
+    - Takeaway: Even a pagan officer could see that Jerusalem's fall matched what God had said, a sobering sign of how clearly the warnings had been given.
+    - Takeaway: After catastrophe, God allowed a small season of rebuilding; scattered people came home and gathered an abundant harvest from a ruined land.
+    - Takeaway: Good intentions are not the same as wisdom. Gedaliah's trusting nature was admirable, but refusing to take a serious warning seriously left him exposed.
+    - Takeaway: Jeremiah, freed and offered comfort in Babylon, chose to stay among the poor left in a broken land, a quiet example of standing with one's people when it costs something.
+    - Theme: Divine Justice — Babylon's own captain of the guard tells Jeremiah that the LORD carried out what he had threatened, because the people sinned and would not listen.
+    - Theme: Rebuilding
+    - Theme: Ignored Warning — Johanan asked Gedaliah if he knew the Ammonite king had sent Ishmael to kill him, but Gedaliah did not believe it.
+  - **Jeremiah 42**
+    - Main idea: Johanan and the whole remnant ask Jeremiah to pray for guidance and solemnly promise to obey whatever God says, whether pleasant or not.
+    - Main idea: Ten days later God answers that if they stay in Judah he will build them up, protect them from Babylon's king and show them mercy.
+    - Main idea: God warns that if they go to Egypt to escape war and hunger, those very dangers will catch them there; Jeremiah tells them they were not sincere in asking.
+    - Takeaway: Asking for God's direction while already set on a plan is not really asking. Jeremiah exposed that the people's request hid a decision already made.
+    - Takeaway: God sometimes calls people to stay put in a hard place rather than run, and he pairs that call with his presence and care.
+    - Takeaway: Running toward what looks safe without God can lead straight into what we fear; the sword and famine they fled would follow them to Egypt.
+    - Takeaway: Waiting is part of seeking God. Jeremiah waited ten days for an answer rather than inventing one to satisfy anxious people.
+    - Theme: Seeking Guidance
+    - Theme: God's Presence — God tells the remnant not to fear Babylon's king because he is with them to save and rescue them from his power.
+    - Theme: Insincerity — Jeremiah tells them they deceived themselves when they sent him to pray, promising to do whatever God said.
+- [ ] JER 44 queen of heaven unidentified. JER 46, 50 promises to Israel in context.
+  - **Jeremiah 44**
+    - Main idea: God reminds the Jews living in Egypt that Jerusalem lies in ruins because of idol worship, despite prophets warning them again and again.
+    - Main idea: God asks why the refugees are bringing ruin on themselves by burning incense to other gods in Egypt, and warns that nearly all of them will die there instead of returning home.
+    - Main idea: The people defiantly vow to keep worshiping the queen of heaven, claiming life was better when they did; Jeremiah answers that this worship caused their ruin and gives Pharaoh Hophra's fall as a sign.
+    - Takeaway: Disaster does not automatically produce humility. After losing nearly everything, these people still had not changed their hearts.
+    - Takeaway: God's heartbreak shows in his plea through the prophets not to do what he hates; his anger came after long, repeated appeals.
+    - Takeaway: People can read their own history backward, blaming hard times on abandoning idols rather than on unfaithfulness to God. Our explanations of events can be deeply mistaken.
+    - Takeaway: Shared sin can bind households together; husbands and wives here backed each other in vows that led them away from God.
+    - Takeaway: In the end the question is whose word will stand, God's or ours, and the chapter insists that his will.
+    - Theme: Idolatry — The refugees insist on keeping their pledge to offer incense and drink offerings to the queen of heaven, crediting her with the full pantries and good times of the past.
+    - Theme: Stubbornness — God says they have not humbled themselves even now, nor feared him, nor followed his law.
+    - Theme: Reliable Word — God says the survivors returning from Egypt will learn whose words will stand, his or theirs.
+  - **Jeremiah 46**
+    - Main idea: Jeremiah's oracles against the nations begin with Egypt, mocking Pharaoh Necho's proud army as it rises like a flood only to collapse before Babylon at Carchemish on the Euphrates.
+    - Main idea: A second oracle announces Nebuchadnezzar's invasion of Egypt itself, picturing its soldiers fleeing, its forests cut down and its people and gods handed over to the northern enemy.
+    - Main idea: The chapter closes by telling Israel not to fear, because God will bring them back from captivity and, though he will discipline them, he will not wipe them out.
+    - Takeaway: National power and military display cannot stand against God's purposes. Egypt boasted it would cover the earth, yet it stumbled and fell.
+    - Takeaway: Some wounds have no human cure. Egypt could seek every remedy, but its downfall had been decided.
+    - Takeaway: God's judgment on Egypt includes its gods and all who trusted Pharaoh, a warning about placing confidence in any power other than God.
+    - Takeaway: God's discipline of his people is described as measured and purposeful, different from the complete end he brings on other nations.
+    - Theme: Pride Humbled — Egypt is pictured rising like a flooding river, boasting that it will cover the earth and destroy cities.
+    - Theme: Futile Remedies — Egypt is told to go up to Gilead for healing balm, but all its medicines will be useless.
+    - Theme: Measured Discipline — Speaking to Jacob as his servant, the LORD promises his presence and says he will finish off the nations of Israel's exile but correct Israel only in fair measure.
+- [ ] JER 52: Jehoiachin's release as hope is an inference.
+  - **Jeremiah 52**
+    - Main idea: Zedekiah does evil and rebels against Babylon, leading to a long siege and famine; when the wall is breached he flees, is captured, sees his sons killed, is blinded and imprisoned until death.
+    - Main idea: Babylon's captain burns the temple, palace and houses, tears down Jerusalem's walls, carries off the temple's bronze, gold and silver, executes leaders and deports the people in waves.
+    - Main idea: Decades later the new king of Babylon releases the exiled King Jehoiachin from prison, speaks kindly to him and gives him a place at his table for life.
+    - Takeaway: The book closes with the plain record of how Jeremiah's warnings came true, inviting readers to take God's word seriously rather than assuming disaster cannot happen.
+    - Takeaway: The careful list of temple objects carried away shows how deep the loss was; what had represented God's presence among them was broken up and hauled off as metal.
+    - Takeaway: Recording the exact numbers of exiles reminds us that national disaster is made up of real people, families and names, not just statistics.
+    - Takeaway: The quiet ending with Jehoiachin's release leaves a small opening of kindness after catastrophe, a hint that the story of God's people is not over.
+    - Theme: Fulfilled Warning — Nebuzaradan burned the LORD's house, the king's palace and every important house in Jerusalem.
+    - Theme: Loss of Worship — The Chaldeans smash the bronze pillars, stands and great bronze sea of the LORD's house and ship the metal off to Babylon, along with the vessels used in temple service.
+    - Theme: Glimmer of Hope — In Babylon, Evil-merodach treats the long-imprisoned Jehoiachin with kindness and seats him in a place of honor above the other captive kings.
+- [ ] LAM 1-4 acrostics not mentioned. LAM 2:4-5 lament language. LAM 3:22-23 kept in context of ruin.
+  - **Lamentations 1**
+    - Main idea: The poem opens on an emptied Jerusalem: once crowded and honored, it now sits isolated, abandoned by its allies, its festivals silent and its people marched into exile.
+    - Main idea: The poet admits the city's ruin came because Jerusalem sinned greatly, as enemies enter the sanctuary and starving people trade treasures for food.
+    - Main idea: Speaking for herself, Jerusalem calls passersby to see her unmatched pain, confesses that the LORD is right because she rebelled, and asks God to deal with her gloating enemies too.
+    - Takeaway: Scripture makes room for raw grief. This chapter gives words to loss without rushing to explain it away or tie it up neatly.
+    - Takeaway: Admitting that suffering came from one's own wrongdoing can go hand in hand with deep sorrow; Jerusalem both confesses and weeps.
+    - Takeaway: The repeated cry that there is no comforter shows how isolating grief can be, and how much hurting people need someone to stay near them.
+    - Takeaway: Even in shame and pain, the city keeps turning toward God and asking him to look, which is itself a form of faith.
+    - Theme: Comfortlessness — Night after night the city cries, and the poet stresses that not one of her former lovers or friends steps in to console her.
+    - Theme: Confession — Jerusalem admits the LORD is in the right because she rebelled against his command, and asks all peoples to see her sorrow.
+    - Theme: Loneliness — The city that once teemed with people now sits alone like a widow, though she was once great among the nations.
+  - **Lamentations 2**
+    - Main idea: The poet describes the Lord in his anger tearing down Zion's strongholds, palaces, altar and sanctuary, acting toward his own people like an enemy.
+    - Main idea: Elders sit silent in the dust, children faint from hunger in their mothers' arms, and the poet weeps, noting that false prophets never exposed the people's sin.
+    - Main idea: Recognizing that God has carried out what he long warned, the poet urges Zion to pour out her heart to the Lord for her children and cries out to God to see the horror.
+    - Takeaway: Biblical lament does not hide hard thoughts about God. The poet says plainly that it feels as though God has become an enemy, and still speaks to him.
+    - Takeaway: The suffering of children is a weight the poet cannot look away from; their hunger is placed at the center of his grief and his prayer.
+    - Takeaway: Comforting lies do real damage. Prophets who never named the people's sin left them unprepared for what came.
+    - Takeaway: When there is nothing left to say, the right move is still to bring everything to God, pouring the heart out like water before him.
+    - Theme: Divine Wrath — The poet pictures the Lord drawing his bow and taking an adversary's stance against Zion, so that what was lovely in her tent is destroyed.
+    - Theme: False Prophets — Jerusalem's prophets saw empty, foolish visions and never exposed her sin to prevent her captivity.
+    - Theme: Intercession — Zion is urged to rise in the night watches and empty out everything inside her before the Lord, raising her hands on behalf of starving children.
+  - **Lamentations 3**
+    - Main idea: A single sufferer describes God's hand against him in vivid images of darkness, chains, a hunting bear and arrows, until he feels his strength and hope are gone.
+    - Main idea: Turning his mind deliberately, he finds hope in the LORD's unfailing compassion and faithfulness, and reflects that the Lord does not reject forever or take pleasure in causing pain.
+    - Main idea: He calls the people to examine themselves and return to God, weeps over the city, recalls God answering him from a pit, and asks God to judge his enemies.
+    - Takeaway: Hope here is not a feeling that simply shows up; the poet chooses to call certain truths about God to mind while his pain is still fresh.
+    - Takeaway: God's mercy is described as renewed daily, which means even people living among ruins can find a reason to keep going one day at a time.
+    - Takeaway: Waiting quietly for God is presented as good, not passive; it is a patient trust that he will act in his time.
+    - Takeaway: The poet insists that God does not delight in bringing grief and does not approve of crushing prisoners or twisting justice, which shapes how suffering is understood.
+    - Takeaway: Honest self-examination is part of returning to God; lament here includes looking at our own ways, not only at what others have done.
+    - Theme: Hope — Because the LORD's compassion never runs out, the poet says, his people are not wiped out, and his mercies come fresh each morning.
+    - Theme: Affliction — The speaker introduces himself as someone who has personally lived through the beating of God's rod of anger, setting up the long list of sufferings that follows.
+    - Theme: Repentance — The poet urges the people to search out and test their ways and turn back to the LORD.
+- [ ] PSA 28, 35, 41: pleas for repayment as prayers for justice.
+  - **Psalms 28**
+    - Main idea: The psalmist cries to the LORD as his rock, afraid that if God stays silent he will be like those going down to death, and lifts his hands toward the holy place.
+    - Main idea: He asks not to be swept away with hypocrites who speak friendly words while planning harm, and calls on God to repay them for what they have done.
+    - Main idea: Praising God for hearing his prayer, he calls the LORD his strength and shield, and then prays for God's anointed king and for the whole people to be saved and carried.
+    - Takeaway: God's silence can feel like a kind of death to people who depend on him, and the psalm gives permission to say that honestly.
+    - Takeaway: Saying peaceful words while hiding harmful intentions is a serious wrong; the psalm treats such hypocrisy as deserving God's judgment.
+    - Takeaway: Prayers for justice can be brought to God instead of being carried out by our own hands; the writer leaves repayment in God's hands.
+    - Takeaway: A shift from pleading to praise within one prayer shows that being heard by God can change our outlook even before circumstances change.
+    - Theme: Answered Prayer — Verse 6 is the turning point of the psalm, as the writer praises the LORD for having truly heard the pleading voice he raised toward the holy place in verse 2.
+    - Theme: Divine Justice — The psalmist asks God to repay evildoers according to their deeds and the work of their hands.
+    - Theme: God as Protector — The LORD is named as strength and shield, and the heart that trusted him is helped and bursts into song.
+- [ ] NT uses noted: 31:5 (Luke 23:46), 32:1-2 (Rom 4), 34:20 (John 19:36), 34:12-16 (1 Pet 3), 37:11 (Matt 5:5), 40:6-8 (Heb 10), 41:9 (John 13:18), 44:22 (Rom 8:36), 45:6-7 (Heb 1:8-9).
+- [ ] PSA 37:4, 25 not promises of wealth. PSA 38 illness/sin link not generalized. PSA 47:5 ascension reading not asserted. PSA 49:15 afterlife extent debated.
+  - **Psalms 37**
+    - Main idea: The psalm urges readers not to fret over or envy evildoers, because their success is brief, but to trust the LORD, do good, delight in him, and commit their way to him.
+    - Main idea: Though the wicked plot and attack the poor and upright, their weapons will turn on themselves, while the LORD upholds the righteous and cares for them in hard times.
+    - Main idea: An older voice reflects on what he has seen, urging readers to turn from evil, keep God's way and wait for him, since the wicked vanish but the upright find peace.
+    - Takeaway: Anger and envy at people who get ahead by doing wrong can eat away at us; the psalm counsels calm trust instead of stewing.
+    - Takeaway: Delighting in God changes what we want; the promise about the heart's desires is tied to finding our joy in him first.
+    - Takeaway: Having a little with integrity is better than great wealth gained by wickedness, a message that runs against common values.
+    - Takeaway: Good people still stumble, but the psalm assures that God's hand keeps them from being thrown down for good.
+    - Takeaway: This psalm takes a long view; it asks readers to look at how lives end over time rather than judge by the success of the moment.
+    - Theme: Patient Waiting — Verse 7 counsels the reader to settle quietly before the LORD and wait for him rather than be consumed by worry over people whose wicked schemes succeed.
+    - Theme: Trust — Handing one's path over to the LORD and trusting him leads to his acting on one's behalf.
+    - Theme: Meekness — Verse 11 overturns common expectations by saying the earth will finally belong to the meek, who will enjoy deep and plentiful peace, a promise Jesus took up in his own teaching.
+  - **Psalms 38**
+    - Main idea: The psalmist begs the LORD not to discipline him in anger, describing his sickness, guilt and crushing burden of sin as arrows and a heavy hand pressing on him.
+    - Main idea: Friends and relatives keep their distance from his wounds while enemies set traps and spread lies, and he stays silent like someone who cannot hear or speak.
+    - Main idea: Placing his hope in the Lord, he confesses his sin, admits he is close to falling, and pleads with God not to leave him but to hurry to help.
+    - Takeaway: Guilt can feel physical, like a load too heavy to carry; the psalm gives a voice to people overwhelmed by the weight of their own wrongs.
+    - Takeaway: God sees our longings and hears our groans even when we cannot put them into words.
+    - Takeaway: Suffering can be lonely when even loved ones step back; the writer feels abandoned by friends yet still turns to God.
+    - Takeaway: Honest confession and sorrow over sin sit at the heart of this prayer, joined with a plea that God stay near and help quickly.
+    - Theme: Guilt — The writer's wrongdoings have risen over his head like a load far too heavy for him to bear.
+    - Theme: Repentance — The psalmist resolves to admit his wrongdoing openly and to grieve over his sin.
+    - Theme: Loneliness
+  - **Psalms 47**
+    - Main idea: All peoples are called to clap and shout to God, because the LORD Most High is awesome and the great King over the whole earth.
+    - Main idea: God is pictured going up with shouts and trumpet blasts, and the people are urged again and again to sing praises to their King with understanding.
+    - Main idea: God reigns over the nations from his holy throne, and leaders of the peoples gather with the people of Abraham's God, because earth's protectors belong to him.
+    - Takeaway: Worship can be loud and joyful; this psalm calls for clapping, shouting, trumpets and repeated songs of praise.
+    - Takeaway: Praise should engage the mind as well as the emotions, since the psalm asks people to sing with understanding.
+    - Takeaway: God's rule is not limited to one nation; the vision includes leaders of many peoples gathering with Abraham's descendants.
+    - Theme: God's Kingship — Because God is King of all the earth, people are told to sing praises to him thoughtfully.
+    - Theme: Celebration — God's ascent to his throne is met with shouts and trumpet blasts, and the people respond with loud clapping and song, calling again and again for praise.
+    - Theme: Nations United — Leaders from many peoples assemble alongside the family of Abraham's God, because he sits on his holy throne and the rulers who guard the earth are his.
+  - **Psalms 49**
+    - Main idea: A teacher calls everyone, rich and poor, to listen to his wise reflection, asking why he should fear when wicked, wealthy people surround him.
+    - Main idea: No amount of wealth can ransom a life from death; wise and foolish alike die, leave their riches to others, and lie in the grave like sheep despite naming lands after themselves.
+    - Main idea: By contrast, the writer trusts God to rescue his life from the grave's grip, and he tells readers not to be intimidated by the rich, since they carry nothing with them at death.
+    - Takeaway: Money cannot buy what matters most; no one can pay God a price to escape death for themselves or anyone else.
+    - Takeaway: Death levels everyone, so building identity on property and fame is shortsighted.
+    - Takeaway: Envy of wealthy people loses its grip once we remember that their glory does not follow them into the grave.
+    - Takeaway: Hope beyond death rests on God's power to redeem, not on human achievement or riches.
+    - Theme: Wealth — Those who trust in their riches and brag about their wealth cannot ransom even a brother from death by paying God.
+    - Theme: Mortality — The wise die just as fools do, leaving their wealth behind for others.
+    - Theme: Redemption — God will redeem the writer's life from the grip of the grave and take him to himself.
+- [ ] NUM 5 mainIdeas[2]: bitter-water ritual — check tone.
+  - **Numbers 5**
+    - Main idea: People with skin disease, bodily discharges, or contact with a corpse are to be placed outside the camp so the camp where God lives among them is not made unclean.
+    - Main idea: Anyone who wrongs another person is treated as having broken faith with the LORD and must own the wrong, repay the loss plus a fifth, and settle with the priest if no relative remains to receive it.
+    - Main idea: For a husband who suspects secret adultery with no witness, the law sets out a ritual at the sanctuary: the wife takes an oath before the priest and drinks water mixed with tabernacle dust, leaving the verdict to God.
+    - Takeaway: Wronging a neighbor is called unfaithfulness toward the LORD. How we treat people is never separate from how we stand with God.
+    - Takeaway: Real repentance included both admitting the wrong out loud and making it right with extra payment. Saying sorry was meant to be matched by repair.
+    - Takeaway: Suspicion in a marriage was not to be settled by a husband's anger or private punishment. The matter was brought before God, who alone knows what is hidden.
+    - Takeaway: The laws of the camp rested on the fact that God lived in the middle of it. His nearness gave everyday purity and honesty their weight.
+    - Theme: God's Presence — Unclean people were sent outside the camp so they would not defile the place where the LORD lived among Israel.
+    - Theme: Restitution — A guilty person had to confess the sin and repay what was taken, adding a fifth, to the one who was wronged.
+    - Theme: Hidden Sin — If a wife's unfaithfulness was concealed with no witness, the case was placed before the LORD through the priest.
+- [ ] NUM 31 keyTakeaways[0]: Midian campaign framed as response to Peor — sensitive.
+  - **Numbers 31**
+    - Main idea: At the LORD's command, Moses sends twelve thousand men, a thousand from each tribe, with Phinehas the priest, to bring judgment on Midian; they kill its men, five kings and Balaam, and take captives and plunder.
+    - Main idea: Moses is angry that the women were spared, since they had led Israel into sin at Peor on Balaam's advice, and he orders the killing of the boys and the women who had been with men, followed by seven days of purification.
+    - Main idea: The plunder is counted and split between the soldiers and the rest of Israel, with set shares for the priest and the Levites, and the officers, finding no soldier missing, bring gold to the LORD.
+    - Takeaway: The campaign is framed as the LORD's response to what Midian did at Peor. Luring God's people into idolatry is treated as a grave wrong against him, not a minor social offense.
+    - Takeaway: Balaam, who once spoke God's blessings, died among Israel's enemies. Having said true words about God does not protect someone who later works against his people.
+    - Takeaway: The violence of this chapter is hard to read, and Scripture does not ask readers to treat it lightly. It belongs to a specific moment of judgment, not to a pattern for God's people today.
+    - Takeaway: The spoils were shared between those who fought and those who stayed, with a portion set aside for God. The whole community and its worship benefited, not only the warriors.
+    - Takeaway: When no soldier was lost, the officers responded with a gift to God. Recognizing his protection naturally leads to gratitude expressed in giving.
+    - Theme: Divine Judgment — Moses told the people to arm men to carry out the LORD's vengeance on Midian.
+    - Theme: Ritual Purity — Returning soldiers must remain outside camp for a week and be cleansed on the third and seventh days, and captured goods are put through fire or water depending on the material.
+    - Theme: Thanksgiving — When the count showed that not one soldier was missing, the officers gave gold jewelry to the LORD, and it was kept in the tabernacle as a reminder for Israel.
+- [ ] DEU 30: avoided the stock phrase "choose life".
+  - **Deuteronomy 30**
+    - Main idea: Even after exile, if Israel returns to God with all their heart, he will have compassion, gather them from the farthest places, and bring them back to the land.
+    - Main idea: God promises to circumcise the hearts of his people and their children so they can love him fully and live.
+    - Main idea: Moses insists God's command is not out of reach but close at hand, then sets before Israel two outcomes, life and blessing or death and curse, urging them to hold fast to the LORD, who is their life.
+    - Takeaway: Even after the worst consequences, the way back to God remains open. Returning to him wholeheartedly is met with compassion.
+    - Takeaway: Real change of heart is something God himself promises to do. People are not left to transform themselves alone.
+    - Takeaway: God did not make his will a puzzle for experts or adventurers to solve. What he asks is already known and within reach, which removes the excuse that obedience is impossible to figure out.
+    - Takeaway: Choosing God is choosing life itself. Moses presents loving and clinging to the Lord as the source of life, not merely a set of rules.
+    - Theme: Restoration — Even if Israel is driven to the farthest edge of the heavens, the Lord their God will gather them and bring them back from there.
+    - Theme: Heart Renewal — The LORD pledges to deal with the hardness in the hearts of Israel and their descendants himself, making wholehearted love for him possible and leading them to life.
+    - Theme: Choice — With heaven and earth called as witnesses, Moses lays out two roads, one toward life and blessing and one toward death and curse, and presses Israel toward life for their children's sake.
+- [ ] DEU 33 theme[0]: arms-beneath image (v27) — check closeness.
+  - **Deuteronomy 33**
+    - Main idea: Before his death Moses blesses Israel, opening with a picture of God coming from Sinai in splendor and giving his people the law out of love.
+    - Main idea: Moses speaks a blessing over each tribe, praying for Judah's help, Levi's faithful teaching, Benjamin's safety, Joseph's rich land, and the strength of the others.
+    - Main idea: The blessing ends by celebrating Israel's incomparable God, the eternal refuge with everlasting arms, who saves and shields his people.
+    - Takeaway: The giving of the law is framed as an act of love. God's instruction flows from his care for his people.
+    - Takeaway: Each tribe received a different blessing, suggesting God sees the particular character and needs of different groups within one people.
+    - Takeaway: Levi's blessing honors putting loyalty to God's word above even family ties, and links that faithfulness to teaching others.
+    - Takeaway: Security is pictured not as the absence of danger but as being held by the eternal God, whose arms are always underneath.
+    - Theme: Refuge — Moses pictures the eternal God as a hiding place for Israel, with his arms always beneath to hold them up, much as he describes Benjamin resting secure under the LORD's covering.
+    - Theme: Tribal Blessing
+    - Theme: Divine Protection — Moses ends by calling Israel fortunate beyond every nation, not because of its own might but because the LORD rescues it and serves as both its shield and its sword.
+- [ ] ISA 45:7 "create evil" = calamity; v23 in Rom 14:11, Phil 2:10-11.
+  - **Isaiah 45**
+    - Main idea: The LORD names Cyrus, a foreign king who does not know him, as the one he has chosen to conquer nations and free Israel, so that the whole world will learn there is no other God.
+    - Main idea: Through the picture of clay arguing with the potter, the LORD warns anyone who quarrels with their Maker about how he chooses to work, since he made the earth and everything on it.
+    - Main idea: Nations that once ruled will acknowledge that God is with Israel, idol makers will be shamed, and the LORD invites the whole world to look to him and be saved.
+    - Takeaway: God can use people who do not know him at all, even a pagan emperor, to carry out his purposes for his people; no ruler is outside his reach.
+    - Takeaway: When God's methods surprise or offend us, the potter and clay image calls for humility: the creature is in no position to tell the Creator he is doing it wrong.
+    - Takeaway: Israel confesses that God often hides himself, yet he is still the Savior; seasons when God seems hidden are not evidence that he has stopped working.
+    - Takeaway: God has not spoken in riddles or told people to search for him in vain; he speaks openly and truly, so seeking him is never a wasted effort.
+    - Takeaway: The invitation to be saved is not limited to one nation; the ends of the earth are told to look to the one true God, and Paul later quotes the bowing knee of verse 23 about the Lord Jesus.
+    - Theme: Divine Calling — God tells Cyrus that he summoned him by name for the sake of Jacob his servant, even though the king has never known the LORD.
+    - Theme: Humility — A clay pot has no right to question the one shaping it, and people have no grounds to fight with their own Maker.
+    - Theme: Universal Allegiance — Everyone at the ends of the earth is invited to turn toward God for rescue, and he vows that every knee will bow and every tongue pledge loyalty to him alone.
+- [ ] ISA 48:16 speaker debated. ISA 49 servant identity debated; v6 Acts 13:47; v8 2 Cor 6:2.
+  - **Isaiah 48**
+    - Main idea: God confronts Israel for using his name without truth or righteousness, and explains that he announced events ahead of time so they could not credit their idols.
+    - Main idea: For the sake of his own reputation, the LORD holds back his anger and tests Israel in affliction rather than destroying the nation, refusing to let his name be dishonored or his glory shared.
+    - Main idea: The first and last God, who made the heavens, laments Israel's disobedience and commands them to leave Babylon joyfully, announcing that he has redeemed Jacob.
+    - Takeaway: It is possible to call on God's name and identify with his city while living without truth; religious labels are not the same as faithfulness.
+    - Takeaway: God told Israel the future in advance because he knew their stubborn streak, wanting no excuse to credit idols. Clear evidence of his work is a kindness to doubters.
+    - Takeaway: God's patience with stubborn people rests on his own name and character, not on their worthiness, which is why mercy is possible at all.
+    - Takeaway: Hardship can be a refining process; God describes choosing his people in the furnace of affliction, not abandoning them to it.
+    - Takeaway: Disobedience costs real peace; God's longing that Israel had listened shows that his commands were meant to lead to flourishing, not to burden.
+    - Theme: Hypocrisy — Israel swears by the LORD's name and speaks of the God of Israel, but without sincerity or right living.
+    - Theme: Refinement — God says he has tested his people, not as silver is tested, but by choosing them in a furnace of suffering.
+    - Theme: Missed Blessing — If Israel had paid attention to God's commands, its peace would have flowed like a river and its righteousness like ocean waves.
+  - **Isaiah 49**
+    - Main idea: The LORD's servant, called before birth and shaped like a sharp sword and polished arrow, feels his work has been wasted, yet trusts God with the outcome.
+    - Main idea: The servant's assignment is widened beyond Israel to reach the whole earth, with captives released, the hungry led to water, and distant peoples gathered, so that even creation is summoned to celebrate.
+    - Main idea: When Zion complains that God has forgotten her, he answers that he cannot forget her any more than a mother forgets her baby, and promises to return her children and defeat her oppressors.
+    - Takeaway: Feeling that your faithful effort has accomplished nothing is not the final verdict; the servant leaves the judgment of his work in God's hands.
+    - Takeaway: God's plans are often larger than his people imagine; what looked like a mission to one nation becomes light for the whole world, a verse the New Testament applies to the spread of the gospel.
+    - Takeaway: God's compassion is described as deeper than a nursing mother's love, so even those who feel abandoned are told they remain on his mind.
+    - Takeaway: Desolation is not the end of Zion's story; God pictures a ruined, childless city so crowded with returning people that it needs more room.
+    - Takeaway: What looks impossible, like rescuing captives from a powerful captor, is no obstacle for God; those who wait for him are not left embarrassed.
+    - Theme: Global Mission — Verse 6 says that renewing the tribes of Jacob is too small a job for the servant, so he is also made a light carrying God's rescue to the end of the earth.
+    - Theme: God's Faithfulness — A mother might forget the child she nurses, but God insists he will never forget Zion.
+    - Theme: Restoration — Zion's ruined and empty places will become too cramped for all the people returning to live there.
+- [ ] ISA 50 Jesus link tentative. ISA 51:9 Rahab = sea monster.
+  - **Isaiah 50**
+    - Main idea: God tells Israel that their exile was caused by their own sins, not by any divorce or debt on his part, and that his power to rescue has not weakened.
+    - Main idea: A servant whom God teaches every morning speaks of offering his back to beatings and his face to spitting, yet stays resolute because the Lord God helps and vindicates him.
+    - Main idea: Isaiah ends with two paths: those who fear the LORD yet walk in darkness should rest their trust on him, while people who light their own fires and walk by them will lie down in grief from God's hand.
+    - Takeaway: When people feel cut off from God, it is worth asking honestly whether the distance came from him or from their own choices, as Israel is asked here.
+    - Takeaway: Being able to encourage weary people begins with listening; the servant is awakened each morning to hear before he speaks.
+    - Takeaway: Confidence that God will vindicate us can give courage to endure unjust shame without running away or retaliating.
+    - Takeaway: Faithful people can walk in darkness without light; the answer offered is not a self-made fire but leaning on God's name.
+    - Theme: Encouragement — The Lord God gives his servant an instructed tongue so he knows how to speak a timely word to someone worn out.
+    - Theme: Endurance — The servant lets attackers strike his back and pull his beard, not hiding from insult and spit, because God will help him.
+    - Theme: Trust — Whoever honors the LORD yet walks in darkness with no light should rely on God's name and lean on him.
+  - **Isaiah 51**
+    - Main idea: God tells those who seek him to remember Abraham and Sarah, and promises to comfort Zion by turning its wasteland into something like the garden of Eden.
+    - Main idea: God's salvation and righteousness will outlast the heavens and earth, so his people need not fear human insults; they appeal to his mighty arm that once split the sea.
+    - Main idea: Jerusalem, staggering from drinking the cup of God's anger, is told to wake up, because God is taking that cup from her and giving it to her oppressors.
+    - Takeaway: Looking back at how God built a great people from one couple can give hope when his people feel small and few.
+    - Takeaway: Everything in creation wears out, but God's saving work and righteousness are described as permanent, a sturdier place to rest hope.
+    - Takeaway: Fear of mortal people often grows when we forget the Maker of heaven and earth; remembering who God is puts human threats in perspective.
+    - Takeaway: Prayer can boldly remind God of his past deeds, as the people call on his arm to wake up as it did at the sea crossing.
+    - Takeaway: Judgment on Jerusalem was real and bitter, but God sets a limit to it and acts as the advocate who pleads his people's case.
+    - Theme: Comfort — The LORD will comfort Zion's ruins, making its desert like Eden and filling it with joy and thanksgiving.
+    - Theme: Fearlessness — People who carry God's law in their hearts need not be frightened by the scorn or insults of others.
+    - Theme: Redemption — Those the LORD has ransomed will come back to Zion singing, with joy crowning their heads while grief runs away.
+- [ ] ISA 52: Rom 10:15, 2 Cor 6:17, Rom 15:21.
+  - **Isaiah 52**
+    - Main idea: Jerusalem is told to wake up, shake off the dust of captivity and dress as a holy city, since God will free his people for nothing and make himself known.
+    - Main idea: A messenger runs over the mountains announcing peace and declaring that Zion's God reigns, while watchmen sing and the whole world sees God's salvation.
+    - Main idea: God introduces his servant, who will be highly exalted even though his appearance is disfigured beyond recognition, leaving kings speechless.
+    - Takeaway: Israel sold itself through sin for nothing, and God says he will buy it back without money; redemption is his initiative, not a transaction people can afford.
+    - Takeaway: Good news has the power to make even dusty, ordinary feet beautiful; the apostle Paul applies this picture to those who carry the message of Christ.
+    - Takeaway: Leaving a place of captivity calls for a clean life as well as a new location, especially for those who carry what belongs to God.
+    - Takeaway: God's chosen servant is both deeply disfigured and highly lifted up, a startling combination that prepares readers for the suffering described next.
+    - Theme: Good News — The feet of the messenger crossing the mountains are lovely because he announces peace, salvation and God's reign to Zion.
+    - Theme: Holiness — Those carrying the LORD's vessels must leave Babylon and keep themselves clean, touching nothing unclean.
+    - Theme: Exaltation — God's servant will act wisely and be raised very high, even though his face was marred more than anyone's.
+- [ ] ISA 54:17 promise to Zion, not personal guarantee; v1 Gal 4:27. ISA 55: v3 Acts 13:34; v11 not a formula.
+  - **Isaiah 54**
+    - Main idea: Zion, pictured as a childless and abandoned woman, is told to sing and enlarge her tent because she will have more children than she can imagine.
+    - Main idea: Her Maker calls himself her husband and promises that his brief anger will give way to everlasting kindness and a covenant of peace as firm as his promise after Noah's flood.
+    - Main idea: God promises to rebuild the storm-tossed city with precious stones, teach her children, and protect her so that no weapon formed against her will succeed.
+    - Takeaway: Shame from the past does not have to define the future; God promises Zion that the disgrace of her youth and widowhood will be forgotten.
+    - Takeaway: God describes his relationship with his people in deeply personal terms, as a husband who calls back a rejected wife, not as a distant ruler.
+    - Takeaway: Even when God's anger was real, it is called brief compared to his compassion, which is portrayed as lasting forever.
+    - Takeaway: God's commitment is compared to the oath he made after the flood; his covenant love is meant to be more stable than mountains and hills.
+    - Theme: Covenant Love — Mountains may shake and hills move, but the LORD's kindness and his covenant of peace stay put, and his short anger gives way to lasting compassion.
+    - Theme: Renewal — The barren woman who never gave birth is told to sing because her abandoned household will outnumber the married one.
+    - Theme: Protection — Any weapon made to attack God's servants will fail, and every accusing voice against them will be proven wrong.
+  - **Isaiah 55**
+    - Main idea: God invites the thirsty and penniless to come and eat freely, asking why they spend their labor on what never satisfies, and offers a lasting covenant that also draws other nations.
+    - Main idea: People are urged to seek the LORD while he can be found and to turn from wickedness, because he pardons generously and his thoughts are far above human thinking.
+    - Main idea: God's word will do the job it was sent for, and its fruit is a joyful departure, with singing hills, clapping trees and useful plants replacing thorns as a lasting sign.
+    - Takeaway: What God offers cannot be purchased; the invitation is aimed precisely at those who have nothing to pay with.
+    - Takeaway: Much human effort goes into things that leave us empty; the chapter asks honestly why we keep paying for what does not nourish.
+    - Takeaway: There is an urgency to responding to God; the call to seek him while he is near suggests that opportunities to turn should not be put off.
+    - Takeaway: God's mercy is larger than we expect because his ways are not like ours; people tend to limit forgiveness, while he pardons abundantly.
+    - Takeaway: God's word is never wasted; like rain that makes seeds grow, it does what he sends it to do, even when results are not immediately visible.
+    - Theme: Grace — Everyone thirsty, even those without money, is invited to come and take wine and milk at no cost.
+    - Theme: Repentance — People who do wrong are told to leave their ways and thoughts and return to the LORD while he is near, because he forgives in abundance.
+    - Theme: God's Word — Just as rain and snow water the ground before returning, the word from God's mouth does not come back empty but fulfills his purpose.
+- [ ] ISA 56:7 Mark 11:17. ISA 57:1-2 debated. ISA 58 Sabbath application debated.
+  - **Isaiah 56**
+    - Main idea: The chapter opens by calling for fair dealing and justice because God's rescue is close, and it describes as happy the person who honors the Sabbath and avoids wrongdoing.
+    - Main idea: Foreigners and eunuchs who commit to the LORD need not fear exclusion; he promises them a place, a lasting name and welcome at a house of prayer for everyone.
+    - Main idea: Israel's leaders are condemned as blind watchmen and greedy, lazy dogs who look out only for themselves and spend their time drinking.
+    - Takeaway: Outsiders and people the community might write off as having no future are specifically named and reassured; God's welcome is wider than social labels or family status.
+    - Takeaway: God's house was always meant to welcome all nations; Jesus later quoted this verse when confronting misuse of the temple.
+    - Takeaway: Waiting for God's salvation is not a reason for passivity; it is the very reason given for doing justice now.
+    - Takeaway: Leaders who are supposed to warn and guard others can become self-serving and complacent, assuming tomorrow will always be as easy as today.
+    - Theme: Inclusion — Foreigners who join themselves to the LORD are brought to his holy mountain, and his house is called a house of prayer for all peoples.
+    - Theme: Justice — Verse 1 links fair dealing with the nearness of God's salvation, urging people to act justly because his rescue and righteousness are about to be revealed.
+    - Theme: Failed Leadership — The watchmen are sightless and silent like dogs that cannot bark, and the shepherds are insatiable, each chasing his own profit.
+  - **Isaiah 57**
+    - Main idea: Righteous people die and no one notices, though they are being spared from coming evil and entering peace.
+    - Main idea: God exposes his people's idolatry in vivid terms of adultery, including worship under green trees and even child sacrifice, and says their deeds and idols will not save them.
+    - Main idea: God, who lives in a high place yet stays close to the humble, promises he will not stay angry forever, heals and comforts those who return, and says the wicked will find no rest.
+    - Takeaway: The loss of good people can pass unnoticed by a distracted society, yet God sees them and grants them rest.
+    - Takeaway: Idolatry is portrayed as unfaithfulness in a relationship, not merely a religious mistake; turning to other gods is like betraying a spouse.
+    - Takeaway: People can wear themselves out chasing false hopes while refusing to admit they are hopeless; exhaustion alone does not lead to turning back.
+    - Takeaway: The God who lives in eternity also chooses to dwell with those who are crushed and humble in spirit, reviving them instead of pushing them away.
+    - Takeaway: God's anger is not endless; he sees stubborn ways yet still promises healing, guidance and comfort to those who mourn.
+    - Theme: Humility — The high and holy One who lives forever also lives with people who are crushed and lowly in spirit, in order to revive them.
+    - Theme: Idolatry — The people burn with lust for idols under every leafy tree and kill their children in the ravines beneath rocky ledges.
+    - Theme: Restlessness — The wicked are like a churning sea that can never settle, constantly throwing up mud and filth.
+  - **Isaiah 58**
+    - Main idea: God tells the prophet to announce Israel's sins loudly, because the people appear eager for God and fast regularly while exploiting workers and fighting.
+    - Main idea: The kind of fast God wants is freeing the oppressed, feeding the hungry and sheltering the homeless, and then his people would shine, be answered, and rebuild ruined places.
+    - Main idea: The chapter ends by tying the Sabbath to joy: if people stop using God's holy day for their own business and treat it as a pleasure, he promises delight in himself and a share in Jacob's inheritance.
+    - Takeaway: Religious enthusiasm can coexist with cruelty; the people loved approaching God while mistreating those who worked for them.
+    - Takeaway: Spiritual practices are not meant to impress God or prove our devotion; a fast that ignores injustice misses the point entirely.
+    - Takeaway: Genuine devotion shows up in concrete acts like sharing food, opening your home and not avoiding needy relatives.
+    - Takeaway: Pointing fingers and malicious talk are named alongside oppression as things to remove; how we speak about others matters to God.
+    - Takeaway: People who pour themselves out for the hungry are pictured as a well-watered garden and as repairers of broken walls, bringing life to others.
+    - Theme: Justice — Verses 6-7 define the fast God wants as breaking oppressive chains, lifting heavy loads off people, feeding the hungry, taking homeless poor into your house and clothing the naked.
+    - Theme: Compassion — Spending yourself on the hungry and meeting the needs of the afflicted will make your light rise in the darkness.
+    - Theme: Sabbath Rest — If people stop pursuing their own business on the holy day and treat it as a delight, they will find joy in the LORD.
+- [ ] ISA 59: Rom 3, Eph 6, 1 Thess 5:8, Rom 11:26-27. ISA 60, 65: no end-times timelines; Rev 21, 2 Pet 3:13; 65:20 debated.
+  - **Isaiah 59**
+    - Main idea: God is fully able to save and hear, but the people's sins of violence, lying and injustice have built a wall between them and him.
+    - Main idea: The people confess that they grope in darkness like the blind because their sins testify against them, and truth has collapsed in the public square.
+    - Main idea: Seeing no one to intervene, the LORD himself puts on righteousness and salvation like armor, repays his enemies, and promises a Redeemer to those in Jacob who turn from sin.
+    - Takeaway: When God seems silent, the problem is not his weakness or deafness; this chapter names sin as what creates the distance.
+    - Takeaway: Evil schemes are like spider webs that cannot be worn as clothing; what is woven from wrongdoing offers no real covering.
+    - Takeaway: Honest confession, naming our sins plainly as the people do here, is a key step toward restoration.
+    - Takeaway: In a society where truth stumbles in the streets, the person who refuses to join in evil may become a target.
+    - Takeaway: When no human could fix the problem, God acted himself; rescue ultimately depends on his initiative, a theme Paul draws on in Romans.
+    - Theme: Separation — Their wrongdoing has divided the people from their God, and their sins have hidden his face so he does not listen.
+    - Theme: Confession — The speakers admit their rebellion and lies against the LORD are many and personally known to them, and that their own sins act as witnesses against them.
+    - Theme: Divine Rescue — Seeing nobody to step in, the LORD dons righteousness like a breastplate and sends a Redeemer to Zion for those in Jacob who leave their sin.
+  - **Isaiah 60**
+    - Main idea: Zion is told to rise and shine because God's glory has dawned on her, while darkness covers the earth and nations come to her light.
+    - Main idea: Exiled children return and the wealth of nations, from camels of Midian to ships of Tarshish, streams into Zion to honor the LORD and beautify his house.
+    - Main idea: God promises Zion peace instead of violence, walls named Salvation and gates named Praise, and himself as her never-setting light.
+    - Takeaway: The light Zion shines with is not her own; it is God's glory rising on her, a reminder that his people reflect rather than generate it.
+    - Takeaway: God turns places of shame and abandonment into sources of joy for generations; his mercy follows even after his anger.
+    - Takeaway: The picture of gates that never close suggests a community open to the world, receiving the nations rather than shutting them out.
+    - Takeaway: God's ultimate gift is himself; the vision ends with the LORD as everlasting light and the end of mourning, not just with restored wealth.
+    - Theme: Divine Glory — While gloom blankets the earth, the LORD's glory rises on Zion, and her light draws nations and kings.
+    - Theme: Peace — Brutality and ruin will disappear from Zion's land, her rulers will be marked by peace and justice, and her walls and gates will be named Salvation and Praise.
+    - Theme: Everlasting Light — Neither sun nor moon will be needed, because the LORD himself will be his people's light forever and their mourning will end.
+- [ ] ISA 61: Luke 4 reading; no timeline built. ISA 63 winepress severity kept; v17 lament.
+  - **Isaiah 61**
+    - Main idea: An anointed messenger says the Spirit has sent him to comfort the grieving, free captives and replace ashes with joy, so that mourners become trees the LORD has planted.
+    - Main idea: Those restored will rebuild ancient ruins, serve as priests of the LORD, receive double honor for their shame, and live under an everlasting covenant that makes the nations recognize them as blessed.
+    - Main idea: The speaker rejoices that God has dressed him in salvation and righteousness like a bride or groom, and God will make righteousness sprout before all nations like a garden.
+    - Takeaway: In Luke's Gospel, Jesus reads the opening of this chapter in the synagogue and says it is being fulfilled, presenting his mission in these terms.
+    - Takeaway: God's good news is aimed at the hurting: the brokenhearted, prisoners and mourners are named first, not the successful or comfortable.
+    - Takeaway: God exchanges ashes for beauty and heaviness for praise; restoration here includes inner renewal, not just changed circumstances.
+    - Takeaway: God loves justice and hates robbery dressed up as worship; offerings cannot cover for dishonest gain.
+    - Takeaway: Righteousness is pictured as something God grows and gives, like clothing he puts on his people, rather than something they produce alone.
+    - Theme: Good News — The Spirit of the Lord rests on the anointed speaker, sending him to bring good tidings to the humble and bind up broken hearts.
+    - Theme: Transformation — Mourners in Zion receive beauty in place of ashes, oil of joy instead of grief, and praise in place of a heavy spirit.
+    - Theme: Joy — The speaker's soul rejoices in God, who has dressed him in salvation and wrapped him in righteousness like a wedding outfit.
+  - **Isaiah 63**
+    - Main idea: A warrior arrives from Edom with blood-stained clothes, revealed as the LORD who has trampled the nations alone like grapes in a winepress in his day of vengeance.
+    - Main idea: The prophet recalls the LORD's kindness in rescuing and carrying Israel as his own people, though their rebellion grieved his Spirit and turned him into their opponent.
+    - Main idea: Remembering Moses and the crossing of the sea, the people ask where that power has gone, call the LORD their true Father, and plead that he return despite their ruined sanctuary.
+    - Takeaway: Scripture does not hide God's wrath against evil; the winepress image is disturbing on purpose, showing that his judgment is real and that he acts when no one else will.
+    - Takeaway: God is not detached from his people's pain; the passage says he shared their distress and personally carried them, which shows how closely love ties him to those he saves.
+    - Takeaway: Rebellion grieves God's Holy Spirit; the relationship is personal enough that disobedience is described as causing sorrow, not just breaking rules.
+    - Takeaway: Recalling God's past faithfulness can turn into prayer when the present feels empty, as the people ask where the God of Moses has gone.
+    - Takeaway: Even when ancestors and heritage cannot help, the people cling to God as their Father and Redeemer; that relationship is their final appeal.
+    - Theme: Divine Judgment — The LORD says he trod the winepress by himself with no one helping, trampling the peoples so their blood stained his clothing.
+    - Theme: God's Compassion — In all Israel's affliction God was afflicted too, and in love and pity he rescued and carried them through the old days.
+    - Theme: Belonging — Even if Abraham and Israel would not recognize them, the people hold on to the LORD as their Father and Redeemer, pointing out that they are his while others never bore his name.
+- [ ] ISA 64:4 1 Cor 2:9; "filthy rags" in context. ISA 66: Acts 7:49-50, Mark 9:48; severe ending kept.
+  - **Isaiah 64**
+    - Main idea: The prayer opens with a longing for the LORD to split the sky and appear, recalling his past awesome acts and noting that he works in surprising ways for people who wait on him.
+    - Main idea: The people confess that they have sinned, that even their best deeds are unclean, and that no one calls on God because he has hidden his face from them.
+    - Main idea: Appealing to God as Father and potter, they ask him not to stay angry forever, pointing to Jerusalem's ruins and the burned temple where their ancestors praised him.
+    - Takeaway: Longing for God to act openly and dramatically is a legitimate prayer; Scripture includes this cry for him to break into a broken world.
+    - Takeaway: God works for those who wait for him in ways no one has seen or heard before, a line Paul later adapts to describe God's hidden wisdom.
+    - Takeaway: Honest confession refuses to hide behind good deeds; the people admit their whole condition is unclean and that sin has swept them away like wind-blown leaves.
+    - Takeaway: When there is nothing left to offer, people can still appeal to who God is: their Father and the potter who shaped them.
+    - Theme: Divine Intervention — In verse 1 the people beg God to split the heavens and descend, wanting mountains to quake and his name to be known to his enemies, as fire makes water boil.
+    - Theme: Sin's Corruption — Everyone has become unclean, their best righteous acts are like stained cloth, and their sins carry them off like the wind.
+    - Theme: Dependence — Calling the LORD their Father, the people describe themselves as clay shaped entirely by the potter's hand.
+  - **Isaiah 66**
+    - Main idea: The LORD, whose throne is heaven, says no building can house him, rejects empty ritual from people who choose their own ways, and promises to vindicate those who revere his word.
+    - Main idea: Zion's sudden, painless birth of a nation pictures God's power to fulfill his promise, and he invites those who love Jerusalem to share her joy, comfort and flowing peace.
+    - Main idea: God comes in fire to judge, gathers all nations to see his glory, sends messengers to distant lands, and closes with worship from all people and a grim picture of the rebels' fate.
+    - Takeaway: God is not impressed by buildings or rituals; what draws his attention is a humble, broken spirit that takes his word seriously.
+    - Takeaway: Worship offered by people who cling to their own ways is treated as offensive, no matter how correct the ritual looks.
+    - Takeaway: Those mocked or excluded by their own relatives for their loyalty to God are promised that he will appear for their joy.
+    - Takeaway: God's comfort is described in tender maternal terms; he holds and consoles his people like a mother with a child on her knees.
+    - Takeaway: The book ends with both hope and warning: all nations will come to worship, yet rebellion against God has lasting consequences, words Jesus later used about final judgment.
+    - Theme: Humility — Heaven is God's throne and earth his footstool, yet he pays attention to the poor and contrite person who trembles at his word.
+    - Theme: Comfort
+    - Theme: Worldwide Worship — God will send survivors to far-off nations who never heard of him, and they will declare his glory among the Gentiles.
+- [ ] ISA 11: v10 in Rom 15:12; animals (6-9) literal vs figurative.
+  - **Isaiah 11**
+    - Main idea: From the cut-down stump of Jesse's family line, a new shoot will grow: a king filled with the Spirit of the LORD, giving him wisdom, insight, strength and reverence for God.
+    - Main idea: This ruler will judge fairly, defending the poor and humble rather than judging by appearances, and his reign will bring such peace that even predators and prey live together without harm.
+    - Main idea: The LORD promises to raise this root of Jesse as a signal to the nations and to gather his scattered people from many lands, healing the rivalry between Ephraim and Judah and opening a road home like the exodus.
+    - Takeaway: Hope can sprout from what looks finished; the family tree of David seemed reduced to a stump, yet God promised new life from its roots.
+    - Takeaway: True justice looks past first impressions and rumors; the coming king refuses to decide by what he merely sees or hears and stands up for the vulnerable.
+    - Takeaway: The picture of a world where nothing hurts or destroys shows that God's plans aim at a complete healing of creation, rooted in people knowing him.
+    - Takeaway: God's rescue reaches beyond one nation: the root of Jesse becomes a rallying point the Gentiles seek, which Paul later applies to the good news about Jesus reaching all peoples.
+    - Theme: Spirit-Empowered King — The shoot from Jesse will have the Spirit of the LORD resting on him, bringing wisdom, understanding, counsel, might, knowledge and the fear of the LORD.
+    - Theme: Righteous Justice — Instead of trusting appearances, this king will decide fairly for the poor and the meek of the earth, with righteousness as his belt.
+    - Theme: Restored Peace — Wolf and lamb, leopard and young goat, will rest together while a small child leads them, a picture of a world without harm.
+- [ ] ISA 13, 21, 24-27, 19: judgment imagery and future visions not given end-times timelines; 24:21-22 debated.
+  - **Isaiah 13**
+    - Main idea: Isaiah announces a heavy message against Babylon: the LORD gathers armies from far away as instruments of his anger to destroy the land.
+    - Main idea: The day of the LORD is pictured as terrifying: courage collapses, the sky goes dark, the proud are brought low, and the invaders show no mercy even to families.
+    - Main idea: God names the Medes as the attackers who cannot be bought off, and he declares that proud Babylon will become as empty as Sodom and Gomorrah, inhabited only by wild animals.
+    - Takeaway: No empire is beyond God's reach; even the most splendid power of its time stands accountable to him for its pride and cruelty.
+    - Takeaway: The chapter does not make war look clean; its horrors are described plainly, reminding readers that judgment is grievous, not entertainment.
+    - Takeaway: Pride is singled out as something God opposes; the arrogance of the powerful is precisely what he promises to bring to an end.
+    - Takeaway: God can use nations as tools in history without approving everything they do, yet he remains the one who directs the outcome.
+    - Theme: Divine Wrath — Verse 6 calls for wailing because the LORD's day is close, arriving as ruin sent by the Almighty himself rather than as ordinary political misfortune.
+    - Theme: Moral Accountability — Verse 11 makes clear what this judgment targets: not random destruction but the world's evil, the guilt of the wicked and the swagger of proud tyrants.
+    - Theme: Fallen Glory — Verse 19 sets Babylon, admired as the jewel of kingdoms and pride of the Chaldeans, beside Sodom and Gomorrah to show how complete its ruin will be.
+- [ ] ISA 14:12-15 taunt against Babylon's king; Satan link not asserted.
+  - **Isaiah 14**
+    - Main idea: The LORD promises to show mercy to Israel again, return them to their land, and give them rest from hard slavery, with foreigners joining them.
+    - Main idea: Freed Israel will sing a taunt over the fallen king of Babylon, who wanted to climb above God's throne but ends up in the grave, mocked by other dead kings and denied an honorable burial.
+    - Main idea: God swears that his purpose will stand: he will crush Assyria in his land, and he warns Philistia not to celebrate early, while Zion remains a refuge for his poor.
+    - Takeaway: Tyranny does not last forever; the oppressor who seemed unstoppable is finally silenced, and the whole earth breathes a sigh of relief.
+    - Takeaway: The desire to set ourselves above God lies at the root of the king's downfall; grasping for the highest place leads instead to the lowest.
+    - Takeaway: Death strips away pomp and power; the once-feared ruler arrives among the dead as weak as anyone else.
+    - Takeaway: When God has settled a purpose, no human power can cancel it, which offers stability to those who trust him.
+    - Takeaway: In a world of shifting alliances and threats, the answer given to the nations is that the LORD has founded Zion as a place where the poor can trust.
+    - Theme: Pride's Downfall — The king of Babylon, called a shining star of the morning, is mocked for falling from the heavens and being cut down to the earth.
+    - Theme: Sovereign Purpose — The LORD of hosts has made his plan, and since his hand is stretched out, no one can cancel it or turn it back.
+    - Theme: Refuge — Verse 32 supplies the reply for foreign messengers: Zion's security rests on the LORD who established it, making it a place where his poor can rely on him.
+- [ ] ISA 16:5, 32:1 messianic readings not asserted (no NT quote). ISA 18:2 people debated. ISA 20 nakedness extent debated.
+  - **Isaiah 16**
+    - Main idea: Moab is urged to send tribute to Zion and to shelter fleeing refugees, while a future throne of David is promised that will rule with steadfast love, truth and justice.
+    - Main idea: Moab's arrogance is named as the cause of its ruin, and its famous vineyards and harvest celebrations fall silent as the prophet weeps over them.
+    - Main idea: Moab's prayers at its own shrines will not help, and the LORD sets a deadline: within three years its glory will be disgraced and few will remain.
+    - Takeaway: Protecting people who are running for their lives is presented as an act of justice; hiding the outcast is something God's word calls for.
+    - Takeaway: Pride is often wrapped up in boasting that proves empty; Moab's confident talk cannot hold up under God's judgment.
+    - Takeaway: Grief over judgment is fitting even for those who announce it; the prophet's inner being aches like a mournful harp for Moab.
+    - Takeaway: Religious effort aimed at the wrong god cannot rescue a people; Moab exhausts itself at its high place without success.
+    - Theme: Hospitality — Moab is urged to let Israel's outcasts stay with it and to be a hiding place for them from the destroyer.
+    - Theme: Faithful Kingship — A throne will be set up in mercy, and one from David's tent will sit on it in truth, seeking justice and pursuing righteousness quickly.
+    - Theme: Pride — Isaiah says they have heard of Moab's great pride, haughtiness and rage, and that its boasts are empty.
+  - **Isaiah 18**
+    - Main idea: Isaiah addresses a distant land beyond the rivers of Cush that sends envoys in papyrus boats, and he calls the whole world to watch for God's signal.
+    - Main idea: The LORD says he will wait quietly like summer heat or dew, then at the right moment cut off the proud growth like a gardener pruning vines before harvest.
+    - Main idea: The oracle ends with a reversal: the tall, feared nation that once seemed threatening is pictured bringing a gift to Mount Zion, where the LORD of hosts has placed his name.
+    - Takeaway: God's apparent stillness is not absence; he watches calmly from his dwelling and acts at the time he chooses.
+    - Takeaway: Human diplomacy and frantic messaging do not determine history's outcome; the whole world is invited to look for what God will do.
+    - Takeaway: Even a distant, intimidating nation is pictured as eventually honoring the LORD, hinting that his purposes reach far beyond Israel.
+    - Theme: God's Timing — Verse 4 portrays the LORD resting and watching from his dwelling, as steady as shimmering heat or harvest dew, until his moment to act arrives.
+    - Theme: Divine Pruning — Before harvest, when the blossom becomes a ripening grape, God will cut away the shoots with pruning knives.
+    - Theme: Universal Worship — Verse 7 closes the oracle with a surprise, as the distant people once known for power and dread arrive at Mount Zion carrying a gift for the LORD of hosts.
+  - **Isaiah 20**
+    - Main idea: When Assyria's general captured the Philistine city of Ashdod, God told Isaiah to remove his sackcloth and sandals and walk stripped and barefoot.
+    - Main idea: For three years Isaiah's appearance served as a living warning that Assyria would march Egyptian and Cushite prisoners away in the same humiliating condition.
+    - Main idea: Those along the coast who had pinned their hopes on Egypt and Cush would be left ashamed and asking how they could possibly escape.
+    - Takeaway: Obedience can be costly and embarrassing; Isaiah accepted years of public humiliation so that God's message could be seen, not just heard.
+    - Takeaway: Trusting powerful allies instead of God sets people up for disappointment; the nations everyone admired turned out to be unable to save even themselves.
+    - Takeaway: God sometimes communicates through vivid actions, making his warnings hard to ignore or forget.
+    - Theme: Prophetic Sign — Isaiah's three years of walking stripped and barefoot at the LORD's command serve as a wonder pointing to what awaits Egypt and Ethiopia.
+    - Theme: Shame — Verse 4 spells out what the sign meant, as Assyria's king would march off Egypt's and Ethiopia's people, young and old, exposed and barefoot, to Egypt's disgrace.
+    - Theme: Misplaced Trust — People of the coastland will realize that the nations they ran to for help against Assyria offer no way out.
+- [ ] ISA 22:22 key of David echoed in Rev 3:7; Eliakim not equated with Christ.
+  - **Isaiah 22**
+    - Main idea: Isaiah weeps over Jerusalem, the 'valley of vision', whose people celebrate on rooftops even as disaster, flight and invasion arrive.
+    - Main idea: The city prepares for siege by inspecting walls, tearing down houses and storing water, but never looks to God, and when called to repent it chooses partying instead.
+    - Main idea: God condemns Shebna, a royal steward building himself a showy tomb, and promises to give his office to Eliakim, though even that secure peg will eventually give way.
+    - Takeaway: Careful planning is not wrong, but planning that leaves out God misses the one who shaped the city and its future.
+    - Takeaway: When God calls for grief and repentance, carefree indulgence becomes a refusal; Jerusalem's 'eat and drink' attitude showed hearts unwilling to turn.
+    - Takeaway: Public office is a trust, not a monument to oneself; Shebna's self-promotion led to his removal.
+    - Takeaway: Good leaders serve like a father to the people under their care, which is the role God assigned to Eliakim.
+    - Takeaway: Even the most dependable human leader has limits; too much weight hung on one person can bring them down.
+    - Theme: Self-Reliance — Verse 11 points out that Jerusalem built a reservoir between its walls for the old pool yet ignored the God who had planned and shaped the city long before.
+    - Theme: Refusing Repentance
+    - Theme: Stewardship
+- [ ] ISA 23:15-17 prostitute imagery — careful wording.
+  - **Isaiah 23**
+    - Main idea: Isaiah tells the sailors of Tarshish to wail because Tyre, the wealthy trading hub fed by Egypt's grain, has been destroyed.
+    - Main idea: Isaiah asks who planned this against a city of princely merchants, answers that the LORD of hosts did it to humble human pride, and notes that even Babylon's land was ruined.
+    - Main idea: After seventy years of obscurity Tyre will go back to trading and bargaining with the nations, but her profits will end up set apart for the LORD and used to feed and clothe his people.
+    - Takeaway: Economic power can look permanent, but Tyre's merchants who acted like royalty discover that wealth does not secure a city's future.
+    - Takeaway: God opposes pride whether it shows up in armies or in markets; commercial glory is not exempt from his judgment.
+    - Takeaway: The collapse of one great trading center sends shock waves far away, a reminder of how connected nations are.
+    - Takeaway: God can redirect wealth toward good purposes; the chapter ends with Tyre's earnings dedicated to the LORD and supplying food and clothing.
+    - Theme: Humbled Pride — Verse 9 names the LORD of hosts as the one behind Tyre's ruin, showing that his aim was to expose the emptiness of human glory and the honor its merchants enjoyed.
+    - Theme: Fleeting Wealth — The ships of Tarshish are told to wail because their stronghold has been ruined.
+    - Theme: Redeemed Resources
+- [ ] ISA 25:8 in 1 Cor 15:54; Rev 7:17, 21:4. ISA 26:19 national revival vs bodily resurrection left open.
+  - **Isaiah 25**
+    - Main idea: Isaiah praises the LORD for his faithful long-planned purposes, for bringing down a fortified enemy city, and for being shelter for the poor in their storms.
+    - Main idea: On his mountain the LORD of hosts will host a lavish banquet for all peoples, remove the shroud hanging over the nations, end death's power and comfort every grieving face.
+    - Main idea: God's people will rejoice that their waiting has been rewarded with his rescue, while proud Moab is brought down to the dust.
+    - Takeaway: God's faithfulness is not improvised; his plans were made long ago and carried out with reliability.
+    - Takeaway: The poor and needy have a protector who stands between them and the blast of ruthless people, like shade in scorching heat.
+    - Takeaway: The feast and the lifted veil show God's plans reaching every nation, not one people alone; the sorrow he ends is shared by all humanity.
+    - Takeaway: Death and sorrow are not permanent features of God's world; this hope is later taken up by Paul when writing about the resurrection.
+    - Takeaway: Waiting on God is portrayed as worthwhile; those who waited are the ones who celebrate when his salvation arrives.
+    - Theme: Refuge — Verse 4 praises the LORD as the strength of the poor and needy, a shelter for them when ruthless people hit them like a storm battering a wall.
+    - Theme: Victory over Death — Verse 8 looks ahead to a time when death is defeated for good, the Lord GOD personally deals with every tear, and his people's disgrace is lifted.
+    - Theme: Rewarded Waiting — People will say that this is the God they waited for, and they will be glad and celebrate his salvation.
+  - **Isaiah 26**
+    - Main idea: Judah sings of a strong city protected by God's salvation, where the righteous enter and those who keep their minds on the LORD are guarded in peace.
+    - Main idea: The singer longs for God through the night, waits for his judgments to teach the world righteousness, and admits that other rulers have controlled them though they honor God alone.
+    - Main idea: Admitting their painful efforts produced nothing, the people receive a promise that the dead will rise, and are told to hide briefly while the LORD comes to punish the earth's guilt.
+    - Takeaway: Lasting peace is tied to where we set our minds; steady trust in the LORD is what the song connects with being kept safe.
+    - Takeaway: Longing for God can be an honest, night-time ache, not only a daytime feeling; spiritual desire is pictured as a search that starts early.
+    - Takeaway: Kindness alone does not always change a wicked person; the chapter recognizes that some refuse to learn even when shown favor.
+    - Takeaway: Our own efforts cannot produce salvation; the people admit they labored hard and brought forth only wind.
+    - Takeaway: Hope can reach beyond the grave; the promise that the dead will awake and sing points to God's power over death.
+    - Theme: Steady Trust — God guards in complete peace the person whose mind is fixed on him, because that person trusts him.
+    - Theme: Longing for God — With all his soul the speaker yearns for God in the night and seeks him early, since judgments teach the world righteousness.
+    - Theme: Resurrection — Verse 19 breaks into the people's despair with hope that the dust will not keep God's dead, for the earth will release them and they will wake to sing.
+- [ ] ISA 27 Leviathan unidentified. ISA 28:16 cornerstone (Rom 9:33, 1 Pet 2:6); 28:11 tongues use not discussed.
+  - **Isaiah 27**
+    - Main idea: On that day the LORD will defeat Leviathan, the twisting sea monster, and will tend Israel as a vineyard he waters and guards day and night.
+    - Main idea: God's discipline of Israel is measured, not as severe as his punishment of its enemies, and its purpose is to remove guilt by smashing idolatrous altars.
+    - Main idea: The chapter ends with a great trumpet gathering God's scattered people one by one from Assyria and Egypt to worship him in Jerusalem.
+    - Takeaway: No force of chaos or evil is too strong for God; the monster that stands for hostile powers falls to his sword.
+    - Takeaway: God describes himself as a watchful gardener without anger toward his vineyard, which suggests that his basic stance toward his people is protective care rather than hostility.
+    - Takeaway: God's discipline of his own people is restrained and aims at cleansing, especially from the idols that pulled them away.
+    - Takeaway: God gathers his people individually, not as a faceless crowd; the scattered are collected one by one.
+    - Theme: Divine Care — Verse 3 presents the LORD as the vineyard's own keeper, personally supplying its water and guarding it without a break, showing how closely he watches his people.
+    - Theme: Peace with God — Anyone who opposes God is invited instead to cling to his protection and make peace with him.
+    - Theme: Homecoming — Verse 13 links the blast of a great trumpet with a homecoming, as people near death in Assyria and outcasts in Egypt come to worship the LORD on his holy mount at Jerusalem.
+  - **Isaiah 28**
+    - Main idea: Isaiah warns the proud, drunken leaders of Ephraim that their fading glory will be trampled by a powerful storm, while the LORD himself becomes a beautiful crown for his faithful remnant.
+    - Main idea: Judah's priests and prophets are also drunk and mock Isaiah's simple teaching, so God will speak to them through foreign invaders, and their so-called covenant with death will collapse.
+    - Main idea: In contrast, God lays a tested cornerstone in Zion for those who trust him, and a farmer's wise, measured work illustrates how carefully God carries out his plans.
+    - Takeaway: Indulgence can quietly ruin those responsible for guiding others; even priests and prophets lost their judgment through drink.
+    - Takeaway: God offered rest to the weary, but the people refused to listen; rejecting his simple invitation leads to harder lessons.
+    - Takeaway: Lies and clever deals cannot shelter anyone from reality; the refuge built on falsehood is swept away.
+    - Takeaway: Security comes from a foundation God provides, and those who rely on it need not panic; the New Testament applies this cornerstone to Jesus.
+    - Takeaway: God's work is wise and fitting, like a farmer who knows when to plow, how to plant, and how gently to thresh each crop without crushing it.
+    - Theme: Sure Foundation — God lays in Zion a tested and precious cornerstone as a solid foundation, and whoever trusts in it will not rush in panic.
+    - Theme: False Security — Jerusalem's scoffing rulers boast of a pact with death and the grave, hiding behind lies as their shelter.
+    - Theme: Divine Wisdom — The farmer's skill comes from the LORD of hosts, whose counsel is wonderful and whose wisdom is magnificent.
+- [ ] ISA 29:13 (Matt 15, Mark 7), 29:14 (1 Cor 1:19). ISA 30:33 Tophet not used for hell doctrine.
+  - **Isaiah 29**
+    - Main idea: God warns Ariel, Jerusalem, that despite its regular festivals he will besiege it and bring it low, yet the attacking nations will vanish suddenly like a dream.
+    - Main idea: The people are spiritually blind and asleep, honoring God with their lips while their hearts are far away, and they hide their plans as if their Maker could not see.
+    - Main idea: God promises a reversal: the deaf will hear, the blind will see, the humble will rejoice, the ruthless will disappear, and Jacob's descendants will honor God's holy name.
+    - Takeaway: Religious routine is no guarantee of faithfulness; Jerusalem kept its yearly festivals while heading toward judgment.
+    - Takeaway: Worship can become mere words learned from human rules; God looks for hearts that are actually near him, as Jesus later stressed.
+    - Takeaway: Trying to hide plans from God is like clay telling the potter it has no idea what it is doing.
+    - Takeaway: When people refuse to see, God's word can become like a sealed book to them, closed to both the educated and the uneducated.
+    - Takeaway: God's coming changes favor the humble and poor and expose those who twist justice and trap honest people with words.
+    - Theme: Empty Worship — Verse 13 exposes the gap between what the people say in worship and where their hearts really are, since their reverence has shrunk to a set of human rules.
+    - Theme: God as Potter — Like clay denying the potter made it, the people turn things upside down and claim their Maker lacks understanding.
+    - Theme: Reversal — Verse 18 announces an end to the spiritual blindness described earlier, so that the words of the book, once sealed to them, become clear even to the deaf and blind.
+  - **Isaiah 30**
+    - Main idea: God rebukes Judah for sending envoys and treasure to Egypt for protection without consulting him, since Egypt's help will prove useless and shameful.
+    - Main idea: Isaiah must write down that the people want prophets to say only pleasant things; because they reject God's call to rest and quiet trust, their security will crack like a bulging wall.
+    - Main idea: Yet the LORD waits to show grace: he will answer Zion's cries, guide its steps, heal its wounds, send rich harvests and come in blazing power to strike down Assyria.
+    - Takeaway: Making plans without asking God, then seeking cover from powerful allies, piles one wrong on top of another.
+    - Takeaway: People sometimes prefer comforting falsehood to uncomfortable truth; asking only for pleasant messages is itself a form of rebellion.
+    - Takeaway: Strength may be found in turning back to God and resting in him, not in frantic escape plans; Judah's refusal shows how hard that kind of trust can be.
+    - Takeaway: God's patience is purposeful; he waits in order to show grace, and those who wait for him are called blessed.
+    - Takeaway: Hard seasons do not mean God has stopped guiding; even with bread of adversity, he promises direction about which way to walk.
+    - Theme: Quiet Trust — Verse 15 records the Holy One of Israel offering rescue through repentance and calm reliance on him, an offer Judah flatly turned down in favor of horses.
+    - Theme: Grace — Verse 18 reveals that the LORD's delay is deliberate: as a God of justice he holds back so that he can show kindness, and those who wait for him are better off for it.
+    - Theme: Guidance — Verse 21 pictures God's direction as a voice close behind a traveler, correcting the course whenever they start to drift to the right or the left.
+- [ ] 2CH 7 themes[0] (7:14): worded as God's reply to Solomon about Israel's land — confirm not a personal promise.
+  - **2 Chronicles 7**
+    - Main idea: When Solomon finishes praying, fire from heaven consumes the sacrifices and God's glory fills the temple, and the people fall on their faces praising His goodness and enduring mercy.
+    - Main idea: Solomon and Israel dedicate the temple with enormous sacrifices, music and a two-week celebration, and the people go home joyful over God's goodness to David, Solomon and Israel.
+    - Main idea: God appears to Solomon at night, promising to hear humble, repentant prayer, but warning that turning to other gods would bring uprooting and make the temple a ruin that others mock.
+    - Takeaway: God answered Solomon's prayer in a visible, overwhelming way, and the people's response was not spectacle-chasing but bowing low and thanking Him for His lasting mercy.
+    - Takeaway: Real joy in this chapter comes from remembering what God has done; the crowd leaves glad because of His goodness, not because of their own success.
+    - Takeaway: God's response to Solomon pairs humility, prayer, seeking Him and turning from evil, showing that coming back to God involves both the heart and changed behavior.
+    - Takeaway: A beautiful building could not protect a people who abandoned God; privilege and religious heritage are no substitute for ongoing faithfulness.
+    - Theme: Humble Return — God's night reply ties the recovery of a land struck by drought, locusts or disease to its people humbly coming back to Him, after which He pledges forgiveness and healing.
+    - Theme: God's Glory — Fire falls from heaven onto the sacrifices and the LORD's glory fills the temple so the priests cannot enter.
+    - Theme: Warning — If Israel serves other gods, God says He will uproot them and make the sanctified temple a byword among the nations.
+- [ ] 2CH 11 themes[2]: KJV "devils" (11:15) rendered "demon idols" — confirm.
+  - **2 Chronicles 11**
+    - Main idea: Rehoboam musters a huge army to win back the northern tribes, but the prophet Shemaiah tells them not to fight their relatives because the split is from God, and they obey.
+    - Main idea: Rehoboam fortifies many cities in Judah and Benjamin, while priests, Levites and faithful worshipers from the north move to Jerusalem after Jeroboam sets up his own priests and calf idols.
+    - Main idea: Rehoboam's large family is listed, and he favors Maachah's son Abijah as future king, wisely stationing his other sons throughout Judah's fortified cities.
+    - Takeaway: Turning back an army already assembled took real humility; obeying God sometimes means walking away from a fight we feel entitled to win.
+    - Takeaway: The Levites gave up their land and homes to keep serving the LORD, showing that faithfulness can cost comfort and security.
+    - Takeaway: People who had set their hearts to seek God crossed tribal and political lines to worship Him, and their devotion strengthened the whole kingdom.
+    - Takeaway: Judah's strength lasted only as long as its people kept to the path of David and Solomon; the note of just three years hints that stability built on faithfulness can be lost when faithfulness fades.
+    - Theme: Obedience — God tells Rehoboam through Shemaiah not to fight his brothers because the division is His doing, and the army goes home.
+    - Theme: Devotion — People from every northern tribe who had resolved to seek the LORD God of Israel travel to Jerusalem so they can sacrifice to their ancestors' God.
+    - Theme: Idolatry — With the Levites pushed out, Jeroboam installs his own priests to serve the high places, the demon idols and the calves he had made.
+- [ ] PSA 72: no messianic claim (no NT quote); v20 editorial note. PSA 73:24 afterlife vs honour debated.
+  - **Psalms 72**
+    - Main idea: The psalm is a prayer that God would give the new king his own sense of justice, so that he governs fairly, protects poor families, crushes oppressors, and brings peace and growth as lasting as the sun.
+    - Main idea: It pictures the king's reign reaching from sea to sea, with distant kings from Tarshish, Sheba and Seba bringing gifts and nations serving him.
+    - Main idea: The reason for his honor is his care for the needy who have no helper; the psalm ends praising the God of Israel and hoping his glory fills the earth.
+    - Takeaway: Power is meant to serve the weak. In this prayer, the measure of a good ruler is how he treats the poor, the needy and those with no one to help them.
+    - Takeaway: Justice is something leaders need to receive from God, not just something they produce. The psalm begins by asking God to supply the king's sense of right.
+    - Takeaway: The lives of vulnerable people are valuable; the ideal king treats their blood as precious and rescues them from deceit and violence, which says something about God's own heart.
+    - Takeaway: Even a prayer for a human king ends by giving glory to God alone, the one who truly does wonders, reminding readers where final hope rests.
+    - Theme: Just Leadership — The ruler is asked to judge God's people with fairness and rescue needy children, while breaking the power of anyone who squeezes them.
+    - Theme: Defending the Poor — The king rescues the needy person who cries out, along with the poor man who has no one else to help him.
+    - Theme: God's Glory — The closing blessing praises God's glorious name forever and longs for the whole earth to be filled with his glory.
+  - **Psalms 73**
+    - Main idea: The psalmist confesses he nearly lost his footing in faith because he envied arrogant, wicked people who seemed healthy, rich and untroubled.
+    - Main idea: He felt his clean living had been pointless, but the thought was painful until he went into God's sanctuary and saw where the wicked end up.
+    - Main idea: Recognizing his bitterness as foolish, he finds that God has held his hand all along, and he declares that God is the only thing he truly wants.
+    - Takeaway: Envy can quietly erode faith. Watching people who ignore God seem to win can make honest living feel useless, and the psalmist admits he almost slipped.
+    - Takeaway: Worship can reset perspective. What made no sense alone became clearer once the psalmist went into God's presence and considered the bigger picture.
+    - Takeaway: God's hold on us is steadier than our hold on him. Even while the psalmist was acting like a senseless animal, God was still holding his right hand.
+    - Takeaway: The real treasure is God himself, not the comfort the wicked enjoy. When body and heart give out, God remains strength and portion.
+    - Takeaway: Doubts can be carried wisely. The psalmist kept his bitter thoughts from spreading in ways that would hurt other believers while he worked them through with God.
+    - Theme: Envy — Watching ungodly people grow richer and live without trouble, the writer's feet nearly gave way beneath him, because he resented how well the foolish were doing.
+    - Theme: Perspective — Trying to understand it wore him out until he entered God's sanctuary and grasped what finally happens to the wicked.
+    - Theme: God as Portion — Though his body and heart fail, God is the strength of his heart and his share forever.
+- [ ] PSA 74, 76, 79, 83, 85: historical occasions not identified; Leviathan poetic.
+  - **Psalms 74**
+    - Main idea: The community asks why God seems to have rejected his own flock for good, urging him to remember the people he redeemed and Mount Zion where he lived.
+    - Main idea: It describes enemies smashing the carved woodwork of the sanctuary with axes, burning it to the ground, and leaving the people with no signs and no prophet to say how long.
+    - Main idea: Recalling God's ancient victories over the sea and its monsters and his command of day, night and seasons, the people beg him to defend his own name and remember the helpless against their tormentors.
+    - Takeaway: Grief over loss can be brought to God as a group. This is a whole community's lament, giving shared sorrow a place in worship.
+    - Takeaway: The hardest silence is not knowing how long trouble will last. The people name that uncertainty honestly instead of pretending they have answers.
+    - Takeaway: Remembering God's past power and his order in creation gives a reason to keep praying when present circumstances look like defeat.
+    - Takeaway: The people appeal to God's covenant and to his own reputation, not their merit. Their hope rests on who God is and what he has promised.
+    - Theme: Desolation — Enemies have set fire to God's sanctuary and torn down the place where his name dwelled, leaving it ruined.
+    - Theme: God's Sovereignty — The people affirm that God has been their King from ancient times, bringing salvation across the earth.
+    - Theme: Covenant Appeal — They ask God to keep his covenant in mind, because the dark corners of the land are filled with cruelty.
+- [ ] PSA 75: speaker shift to God (vv2-3). PSA 78:2 in Matt 13:35. PSA 80:17 "son of man" = king/nation.
+  - **Psalms 75**
+    - Main idea: The worshipers thank God because his wonderful deeds show his name is near, and God replies that when he gathers the assembly he will judge uprightly, holding up the pillars of a melting earth.
+    - Main idea: Proud and wicked people are warned not to boast or act stubbornly, because promotion comes from no direction on earth but from God, who lowers one and lifts another.
+    - Main idea: The LORD holds a cup of foaming wine that the wicked must drink to the dregs, while the psalmist vows to praise the God of Jacob forever.
+    - Takeaway: Success and status are not finally in human hands. The psalm warns that rising or falling depends on God, which humbles the proud and steadies the overlooked.
+    - Takeaway: When the world feels like it is coming apart, God is the one holding its pillars in place; his timing for justice is not lost in the chaos.
+    - Takeaway: Arrogance is treated as foolishness, not strength. The call to stop lifting up the horn is an invitation to drop stubborn pride before God.
+    - Theme: God's Nearness — The people give thanks twice over because God's wondrous works show that his name is close at hand.
+    - Theme: Humility — The wicked are told not to raise their horn high or speak with a stiff, defiant neck.
+    - Theme: Divine Judgment — God alone decides who is brought low and who is raised up, and he holds a cup of foaming wine that the wicked of the earth must drain to the bottom.
+  - **Psalms 78**
+    - Main idea: The psalmist, speaking as a teacher, insists on telling the next generation God's mighty deeds and laws so they will trust God and not repeat their ancestors' stubbornness.
+    - Main idea: He recounts how God split the sea, led by cloud and fire, and gave water from rock and manna and meat in the desert, yet Israel kept doubting and testing him.
+    - Main idea: After recalling the plagues on Egypt and the gift of the land, the psalm describes Israel's idolatry and God's rejection of Shiloh, then his choice of Judah, Zion and the shepherd David.
+    - Takeaway: Faith is meant to be passed down. Parents and elders are called to tell children about God's works so each generation can place its hope in him.
+    - Takeaway: Forgetting is a spiritual danger. Israel lost track of the very day God rescued them, and that loss of memory fed a pattern of distrust and disobedience.
+    - Takeaway: Words of repentance can be shallow. After judgment the people sought God, but their flattering speech hid hearts that were not truly loyal.
+    - Takeaway: God's patience is remarkable. Knowing people are fragile, like a breeze that passes, he often held back his anger and forgave instead of destroying them.
+    - Takeaway: Good leadership combines a sincere heart with real skill. David is pictured guiding God's people with integrity and capable hands.
+    - Theme: Generational Faith — The fathers are told not to hide God's praises, power and wonders from their children but to show them to the next generation.
+    - Theme: Unbelief — In the wilderness the people doubted whether God could set a table of food for them in the desert.
+    - Theme: Compassion — Verse 38 portrays a God full of compassion who forgave Israel's iniquity and kept holding back his anger, mindful that they were merely flesh.
+  - **Psalms 80**
+    - Main idea: The people call on God as the Shepherd of Israel, enthroned above the cherubim, to wake up his strength and save them, repeating a refrain asking him to restore them and let his face shine.
+    - Main idea: They picture Israel as a vine God brought out of Egypt and planted until it filled the land, now left with broken walls for passersby and wild boars to ravage.
+    - Main idea: They beg God to look down and care for the vine he planted and strengthen the man at his right hand, promising not to turn away again.
+    - Takeaway: Real restoration starts with God turning toward us. The repeated refrain shows that the people's deepest need is God's favor shining on them again.
+    - Takeaway: Suffering can feel like eating and drinking tears. Scripture gives room to say plainly that sorrow has become someone's daily bread.
+    - Takeaway: God's past care becomes the basis for a bold request. Because he planted the vine so carefully, the people dare to ask why he let it be trampled.
+    - Takeaway: Renewed life and renewed faithfulness are linked. The people ask God to revive them so they can keep calling on his name.
+    - Theme: Restoration — Three times the refrain asks God to bring his people back and let his face shine on them, tying their whole hope of being saved to his favor.
+    - Theme: Divine Shepherd — The opening prayer addresses God as Israel's Shepherd, the guide of Joseph who is enthroned among the cherubims, and asks him to show his radiance.
+    - Theme: Broken Protection — The people ask why God has broken down the vine's walls so everyone walking by can strip its fruit.
+- [ ] PSA 82: "gods" debated; v6 in John 10:34. PSA 84:11 trust, not material promise.
+  - **Psalms 82**
+    - Main idea: God takes his place in a great assembly and judges among those called 'gods', accusing them of unfair rulings that favor the wicked.
+    - Main idea: God charges these judges to defend the poor, the fatherless and the needy, but they lack understanding and stumble in darkness while the earth's foundations are shaken.
+    - Main idea: Though called gods and children of the Most High, they will die like ordinary people, and the psalmist calls on God himself to rise and judge the earth.
+    - Takeaway: Anyone entrusted with authority answers to God. Those who judge others are themselves under his judgment, especially for how they treat the powerless.
+    - Takeaway: Justice is not abstract; it means actually protecting orphans, the poor and the needy from people who would exploit them.
+    - Takeaway: No title or rank lifts a person above death. Even the mighty fall like everyone else, which puts human power in its place and points to God as true judge.
+    - Theme: Advocacy — Verses 3-4 make justice a duty of action, requiring judges to stand up for the poor, fatherless and afflicted and to rescue the needy from wicked people.
+    - Theme: Accountability — God stands in the assembly of the mighty and passes judgment among those called gods.
+    - Theme: Mortality — Despite their high status, these rulers will die like ordinary men and fall like any prince.
+  - **Psalms 84**
+    - Main idea: The psalmist longs with body and soul for the courts of the LORD's house, envying even the sparrows and swallows that nest near God's altars.
+    - Main idea: Pilgrims who find their strength in God are blessed; as they travel toward Zion through the dry Baca valley, it becomes a place of springs and they grow stronger.
+    - Main idea: After praying for God's anointed king, the psalmist says one day in God's courts beats a thousand elsewhere, and calls the person who trusts God blessed.
+    - Takeaway: Longing for God is a healthy desire, not a weakness. The psalmist's whole being aches to be near him, and that hunger is itself a form of worship.
+    - Takeaway: Small, overlooked creatures find a home near God's altar, a tender picture of how welcome the lowly are in his presence.
+    - Takeaway: Hard stretches of the journey can become places of refreshment for those whose strength comes from God; the dry valley turns into springs.
+    - Takeaway: The humblest place with God is better than comfort among the wicked. The psalmist would rather stand at the door of God's house than live in their tents.
+    - Theme: Longing for God — The psalmist's soul yearns and even faints for the LORD's courts, and his heart and body cry out to the living God.
+    - Theme: Pilgrim Strength — Verse 6 shows that pilgrims who rely on God do more than endure the dry valley of Baca; their passage turns it into a place of wells and rain-filled pools.
+    - Theme: Nearness to God — Counting those who live in God's house fortunate, the psalmist values one day in his courts above a long stretch elsewhere and would take a humble post at the door over comfort among the wicked.
+- [ ] PSA 86:2 "holy" = devoted. PSA 87: Rahab = Egypt; "born in Zion" debated. PSA 88 unresolved ending kept.
+  - **Psalms 86**
+    - Main idea: Calling himself poor and needy, the psalmist begs the Lord to listen, protect him and lift his spirits, confident that God is good, forgiving and will answer him in trouble.
+    - Main idea: He declares that no god compares with the LORD, that all nations will come to worship him, and asks to be taught God's way with an undivided heart.
+    - Main idea: Facing proud and violent people who ignore God, he calls on God's compassion and asks for strength and a sign of favor that will shame his enemies.
+    - Takeaway: We can come to God on the basis of his character rather than our track record; the psalmist grounds his plea in God being good and ready to forgive.
+    - Takeaway: A divided heart is a real struggle. Asking God to unite our heart to honor him admits we need help to be wholehearted.
+    - Takeaway: Wanting to learn God's way is part of praying in trouble. Even under pressure, the psalmist asks to be taught, not only to be rescued.
+    - Takeaway: When people around us act without any regard for God, the steady answer is to remember who he is: compassionate, gracious, patient and faithful.
+    - Theme: God's Mercy — The Lord is described as full of compassion and grace, slow to anger and abundant in mercy and truth.
+    - Theme: Wholehearted Devotion — In verses 11-12 the psalmist asks to learn the LORD's way and to have a heart made whole for honoring God, then pledges praise with that entire heart.
+    - Theme: God's Uniqueness — Among all the gods none is like the Lord, and no works compare with his.
+  - **Psalms 87**
+    - Main idea: The LORD founded Zion on his holy mountain and loves its gates more than any other place in Israel, so glorious things are said about this city of God.
+    - Main idea: God names nations once hostile or distant, such as Egypt (called Rahab), Babylon, Philistia, Tyre and Ethiopia, and records individuals from them as if they had been born in Zion.
+    - Main idea: The psalm ends with singers and musicians celebrating, declaring that all their sources of life and joy are found in Zion.
+    - Takeaway: God's people are wider than one nation. Even former enemies are named as belonging to God's city, a hopeful picture of welcome for outsiders.
+    - Takeaway: Belonging to God is something he records himself. The LORD keeps the register, and he decides who counts as born in his city.
+    - Takeaway: Worship flows naturally from belonging. Those counted as citizens respond with music and find their deepest refreshment in God's dwelling.
+    - Theme: City of God — Glorious things are said about Zion, which is called the city of God.
+    - Theme: Inclusion — Verse 4 lists Rahab, Babylon, Philistia, Tyre and Ethiopia among those who know God, a surprising roll call treating foreign peoples as native members of Zion.
+    - Theme: Source of Joy — Singers and instrument players declare that every one of their springs is found in Zion.
+  - **Psalms 88**
+    - Main idea: The psalmist cries day and night to the God who saves him, feeling so near death that he is already counted among those in the grave.
+    - Main idea: He pictures God's anger as a lightless pit and crashing waves, and says friends have pulled away from him, leaving him shut in and worn out from weeping and prayer.
+    - Main idea: He asks whether the dead can praise God and why God hides his face, ending with the complaint that God has removed lover and friend and left his companions in darkness.
+    - Takeaway: Not every prayer ends on a bright note. This psalm closes in darkness, showing that Scripture has room for people whose suffering has not lifted.
+    - Takeaway: Keeping on talking to God is itself faith. Even when he feels rejected, the psalmist still addresses the LORD as the God of his salvation and prays every morning.
+    - Takeaway: Isolation is one of suffering's deepest wounds. The psalmist grieves losing friends and loved ones as much as his physical distress.
+    - Takeaway: For some people suffering is lifelong. The psalmist describes affliction since his youth that has worn him down to confusion, and the Bible lets that experience stand without a quick fix.
+    - Theme: Despair — Verse 6 reveals the depth of his despair as he describes being placed by God in the lowest pit, in darkness and the deeps, as good as dead.
+    - Theme: Persistent Prayer — Despite everything, he keeps crying to the LORD and plans for his prayer to meet God each morning.
+    - Theme: Loneliness — He says God has taken lover and friend far away and put his acquaintances into darkness.
+- [ ] PSA 89: Davidic covenant; Luke 1:32-33, Acts 13:22. PSA 91: misused in Matt 4:6; not a no-harm guarantee.
+  - **Psalms 89**
+    - Main idea: The psalmist sings of the LORD's lasting faithfulness, praising him as unmatched in heaven, ruler of the raging sea and creator of the world, whose throne rests on justice.
+    - Main idea: God's promises to David are recounted in detail, including discipline but not abandonment for disobedient heirs, and that his covenant will never be broken.
+    - Main idea: The mood shifts as the psalmist complains that God seems to have rejected his anointed king and thrown his crown to the ground, asking how long this will last.
+    - Takeaway: God's faithfulness is something to sing about and pass on; the psalmist wants every generation to hear how reliable the LORD is.
+    - Takeaway: God's discipline and God's loyalty can exist together. He promises to correct David's heirs when they sin without ever withdrawing his steadfast love.
+    - Takeaway: It is possible to hold God's promises and still be confused by circumstances. The psalm honestly sets the covenant beside a crisis that seems to contradict it.
+    - Takeaway: Life is short and no one escapes death, which pushes the psalmist to ask God urgently to act within his limited time.
+    - Takeaway: Praise can be chosen even with questions unanswered. The final line blesses the LORD despite the unresolved lament before it.
+    - Theme: God's Faithfulness — The psalmist vows to sing of the LORD's mercies forever and make his faithfulness known to every generation.
+    - Theme: Davidic Covenant — God swore to his servant David that his descendants would last forever and his throne through all generations.
+    - Theme: Unfulfilled Hope — The psalmist asks where God's former lovingkindness is, the kindness he swore to David in his truth.
+  - **Psalms 91**
+    - Main idea: The psalm opens by describing the person who lives close to the Most High as permanently sheltered, and the speaker personally claims the LORD as the stronghold he relies on.
+    - Main idea: Using images of a bird sheltering its young under its wings, the psalm describes God protecting the faithful from traps, plague, terror at night and arrows by day.
+    - Main idea: God himself speaks at the end, promising to rescue, answer, be present in trouble with, and honor the one who loves him and knows his name.
+    - Takeaway: Protection in this psalm starts with relationship. The promises are tied to dwelling near God and making him one's refuge, not to a formula or charm.
+    - Takeaway: Trust in God can loosen fear's grip; the psalm addresses specific fears of night and day and sets God's faithfulness against each of them.
+    - Takeaway: God promises to be with his people in trouble, not merely to keep trouble away. His presence in hard times is part of the comfort here.
+    - Takeaway: This psalm is poetry of confidence, not a guarantee that believers never suffer. Jesus refused to use its words to force God's hand, which is a guide for reading it.
+    - Theme: Refuge — Anyone who makes the Most High his dwelling place rests in the shade of the Almighty and can call the LORD his fortress.
+    - Theme: God's Protection — God covers his people with his feathers, gives shelter under his wings, and his truth acts as their shield.
+    - Theme: God's Presence — When the one who loves God calls, God will answer and be with him in trouble, rescuing and honoring him.
+- [ ] PRO 16:4 sovereignty wording modest. PRO 17:8 bribery described not approved (cf. v23). PRO 18:1 obscure.
+  - **Proverbs 16**
+    - Main idea: The chapter begins by placing human plans under God's oversight: people make plans and weigh their own motives, but the LORD tests hearts and guides their steps.
+    - Main idea: A group of sayings describes the ideal king as one who rules by righteousness, values honest speech and holds power that can bring either danger or blessing.
+    - Main idea: The closing sayings praise wisdom over gold, warn that pride leads to ruin, describe how gossips and violent people damage others, and honor self-control above military might.
+    - Takeaway: Planning is good, but holding plans with open hands before God is wiser, since he is the one who finally directs the outcome of our steps.
+    - Takeaway: People tend to think their own motives are pure, yet God weighs what is really going on inside, which calls for humility about ourselves.
+    - Takeaway: Honesty in ordinary business matters to God; fair scales and weights are described as belonging to him.
+    - Takeaway: A whisperer can split close friends apart, so gossip is not harmless talk but a real force for broken relationships.
+    - Takeaway: Mastering one's own temper is ranked above conquering a city, suggesting that inner self-control is a greater strength than outward power.
+    - Theme: Providence — Verse 9 explains that a person's heart plans a route, but the LORD directs where the steps actually go.
+    - Theme: Pride — Verse 18 warns that a proud, haughty attitude comes right before destruction and a fall.
+    - Theme: Self-Control — Verse 32 rates someone slow to anger and ruling his own spirit above a mighty warrior who captures a city.
+  - **Proverbs 17**
+    - Main idea: The chapter begins by ranking a plain meal in peace above a lavish household full of conflict, observes that a capable servant can outrank a disgraceful heir, and says the LORD examines inner motives like a refiner.
+    - Main idea: Many sayings deal with relationships, praising those who cover offenses and stay loyal in hard times, and warning against stirring up strife, mocking the poor or repaying good with evil.
+    - Main idea: The chapter also condemns corrupt justice and bribes, mourns the grief a foolish child brings parents, and commends cheerful hearts and careful, restrained speech.
+    - Takeaway: God uses the pressures of life to reveal and refine what is in people's hearts, much as a furnace proves precious metal.
+    - Takeaway: Love sometimes chooses not to keep bringing up a wrong, while constantly repeating it can drive even close friends apart.
+    - Takeaway: Real friendship shows itself in hard seasons, not only in easy ones, so being present during someone's trouble is a mark of true love.
+    - Takeaway: Quarrels are easier to stop before they start; like a breach in a dam, conflict tends to grow once it is let loose.
+    - Takeaway: Saying less can be a sign of wisdom; holding back words and keeping a calm spirit often shows more understanding than talking a lot.
+    - Theme: Testing Hearts — Verse 3 compares the LORD trying hearts to a refining pot for silver and a furnace for gold.
+    - Theme: Loyal Friendship — Verse 17 describes a friend who loves at every moment and a brother whose purpose shows in adversity.
+    - Theme: Justice — Verse 15 puts the judge who clears the wicked and the one who condemns the just in the same category, both detestable to the LORD.
+  - **Proverbs 18**
+    - Main idea: The chapter begins by describing fools who care more about airing their opinions than understanding, and whose careless mouths lead them into fights and ruin.
+    - Main idea: A central contrast sets the name of the LORD as a true safe tower for the righteous against the rich man who imagines his wealth is a fortress.
+    - Main idea: The remaining sayings address listening before answering, hearing both sides of a case, the power of the tongue over life and death, and the value of a good wife and faithful friends.
+    - Takeaway: Real security is found in who God is, not in money; wealth can feel like a high wall, but that safety may exist mostly in one's own imagination.
+    - Takeaway: Answering before fully hearing someone out is called foolish and shameful, a reminder that listening well is part of wisdom.
+    - Takeaway: The first account of a dispute often sounds convincing until someone else examines it, so fairness means waiting to hear the other side.
+    - Takeaway: Gossip goes down easily and sinks deep, so words about others can wound far more than the speaker intends.
+    - Takeaway: Once a close relationship is offended it can be very hard to repair, which is a reason to handle family and friends with care.
+    - Theme: Refuge — Verse 10 pictures the LORD's name as a strong tower where the righteous run and find safety.
+    - Theme: Listening — Verse 13 says that replying to a matter before hearing it out brings folly and shame.
+    - Theme: Power of Words — Verse 21 teaches that the tongue holds power over death and life, and people eat the fruit of their words.
+- [ ] PRO 19:18, 20:30, 22:15, 23:13-14, 29:15-17: rod/discipline read in ancient setting; harsh physical punishment not endorsed.
+  - **Proverbs 19**
+    - Main idea: The chapter begins by valuing honest poverty over crooked speech, and observes how people flock to the wealthy and generous while the poor are often abandoned even by family.
+    - Main idea: Repeated warnings target false witnesses, laziness, uncontrolled anger and children who shame their parents, while patience in overlooking an offense is praised as a person's glory.
+    - Main idea: Throughout, the chapter urges people to receive counsel and correction, to show pity to the poor, and to trust that the LORD's purpose will stand above human plans.
+    - Takeaway: Character outweighs status: an honest poor person is worth more than a liar or a fool, and what really makes someone desirable is their kindness rather than their wealth.
+    - Takeaway: People sometimes ruin their own lives through foolish choices and then blame God, a pattern worth noticing in ourselves.
+    - Takeaway: Choosing to let an offense go, rather than nursing anger, is described as something honorable and wise.
+    - Takeaway: Kindness to the poor is so valued by God that it is pictured as a loan made to him, which he himself will repay.
+    - Takeaway: People may have many plans in mind, but it is the LORD's purpose that will last, so seeking counsel and staying teachable is wise.
+    - Theme: Integrity — Verse 1 rates a poor person who walks honestly above someone with twisted speech who is a fool.
+    - Theme: Generosity — Verse 17 treats mercy shown to the poor as though it were credit extended to the LORD himself, who takes responsibility for repaying it.
+    - Theme: God's Purpose — Verse 21 sets the many schemes stirring in a person's heart against the LORD's counsel, which is the one plan certain to stand in the end.
+- [ ] PRO 22:6 general pattern, not guarantee. PRO 25:22 coals of fire — readings vary. PRO 26:4-5 call for judgment; 26:10 hard.
+  - **Proverbs 22**
+    - Main idea: The chapter opens by valuing a good name above riches and reminding readers that the LORD made both rich and poor, then commends humility, foresight and training children well.
+    - Main idea: Further sayings describe the power debt gives lenders, praise generosity, and warn about scoffers, laziness, seductive speech and gaining wealth by oppressing the poor.
+    - Main idea: Beginning in verse 17 a new collection invites careful listening so that trust is placed in the LORD, warning against robbing the poor, befriending hot-tempered people and careless debt pledges.
+    - Takeaway: A reputation for good character is worth more than any amount of money, and it is something we build in everyday choices.
+    - Takeaway: Rich and poor stand on equal ground before the God who made them both, which challenges any sense of superiority based on wealth.
+    - Takeaway: Shaping children in the right way while they are young tends to have lasting effects, though proverbs describe patterns rather than promise outcomes.
+    - Takeaway: The people we spend time with shape us, so close friendship with someone ruled by anger can pull us into the same habits.
+    - Takeaway: Taking advantage of poor and weak people is serious, because the LORD himself is described as taking up their case.
+    - Theme: Reputation — Verse 1 says a good name and being well regarded are worth choosing over great riches, silver and gold.
+    - Theme: Raising Children — Verse 6 encourages training a child in the right way so that the path continues into old age.
+    - Theme: Defending the Poor — Verses 22-23 forbid robbing the poor or crushing the afflicted in court, because the LORD will plead their cause.
+  - **Proverbs 25**
+    - Main idea: A new collection of Solomon's proverbs, copied by King Hezekiah's men, opens with sayings about God's hidden glory, kings who search matters out, and humility before rulers.
+    - Main idea: Many sayings use vivid comparisons to describe good and bad speech and conduct among neighbors: well-timed words, wise rebukes, false witnesses, unreliable friends and overstaying a welcome.
+    - Main idea: The chapter closes by urging kindness toward a hungry enemy, comparing a righteous person who gives way before the wicked to a muddied spring, and praising people who govern their own spirit.
+    - Takeaway: It is wiser to let others invite us higher than to push ourselves into places of honor and then be asked to step down.
+    - Takeaway: Disagreements are best handled directly with the person involved rather than by spreading private matters to others.
+    - Takeaway: Saying the right thing at the right time is beautiful and valuable, while cheerful songs sung to a grieving person can make things worse.
+    - Takeaway: Meeting an enemy's basic needs with food and drink is the surprising response this chapter commends, leaving both the outcome and the reward in the LORD's hands.
+    - Takeaway: Without self-control a person is left as exposed as a city with no walls, open to every danger.
+    - Theme: Timely Words — Verse 11 compares a well-fitted word to golden apples set in silver.
+    - Theme: Love for Enemies — Verses 21-22 tell readers to give bread and water to a hungry, thirsty enemy, with the LORD rewarding it.
+    - Theme: Self-Control — Verse 28 likens someone who cannot rule his own spirit to a city broken down and without walls.
+  - **Proverbs 26**
+    - Main idea: The chapter opens with a series of pictures showing how out of place honor is for a fool, and offers two paired sayings on when to answer foolish talk and when not to.
+    - Main idea: A middle section mocks the lazy person who invents excuses like a lion in the street, turns in bed like a door on its hinges and still thinks himself wise.
+    - Main idea: The final section exposes meddlers, pranksters, gossips and smooth-talking haters, showing how their words fuel conflict and how hidden malice eventually comes to light.
+    - Takeaway: Wisdom is not a set of mechanical rules; knowing when to answer foolishness and when to stay silent requires discernment in each situation.
+    - Takeaway: Being sure of one's own wisdom can be more dangerous than plain foolishness, because it closes a person off from correction.
+    - Takeaway: Hurting someone and then claiming it was only a joke does not undo the damage; deception wounds like a reckless person throwing fire.
+    - Takeaway: Conflict often dies down when the gossip stops, just as a fire goes out without wood, so refusing to pass on rumors is a real way to make peace.
+    - Takeaway: Pleasant words can hide a hateful heart, so trust is better built on consistent character than on charm.
+    - Theme: Discernment — Verses 4-5 advise both not answering a fool in his own style and answering him so he does not think himself wise.
+    - Theme: Gossip — Verse 20 says a fire dies without wood, and in the same way quarrels end where there is no talebearer.
+    - Theme: Deceit — Verses 24-26 warn that someone who hides hatred behind smooth speech will see his wickedness exposed before the assembly.
+- [ ] PRO 29:18 "vision" = revelation, not goal-setting. PRO 30:4 Christ hint only as possibility.
+  - **Proverbs 29**
+    - Main idea: The chapter opens by warning that people who keep resisting correction will suddenly fall, and repeatedly shows how righteous or wicked leaders bring joy or grief to a whole people.
+    - Main idea: Sayings about personal conduct warn against flattery, scorn, hasty words, anger and pride, while urging care for the poor and wise correction of children.
+    - Main idea: The chapter closes by contrasting the trap of fearing people with the safety of trusting the LORD, the true source of justice that many seek from rulers.
+    - Takeaway: Repeatedly brushing off correction can harden a person until a crisis arrives with no easy fix, so staying teachable matters.
+    - Takeaway: Leadership deeply shapes a community's wellbeing; just leaders bring gladness while corrupt ones bring mourning.
+    - Takeaway: Caring about the rights of poor people is a mark of the righteous, while the wicked do not even want to know.
+    - Takeaway: Worrying about what others think can trap us, but trusting the LORD sets us in a safer place.
+    - Takeaway: People often chase the favor of the powerful, yet final justice comes from the LORD rather than from any human authority.
+    - Theme: Fear of Man — Verse 25 shows that being ruled by what other people think works like a hidden snare, whereas leaning on the LORD puts a person somewhere secure.
+    - Theme: Leadership — Verse 2 observes that people rejoice when the righteous hold authority but groan when the wicked rule.
+    - Theme: Revelation — Verse 18 says people run wild without prophetic vision, but the one who keeps God's law is blessed.
+  - **Proverbs 30**
+    - Main idea: Agur, an otherwise unknown sage, humbly admits the limits of his wisdom, asks who controls the wind and waters, and affirms that every word of God is pure and protects those who trust him.
+    - Main idea: Agur prays for honesty and for neither poverty nor riches, so that he will not forget God in plenty or dishonor him through stealing in need.
+    - Main idea: The rest of the chapter uses numbered lists from everyday life and nature, such as tiny but wise creatures, never-satisfied things and arrogant generations, to teach humility and restraint.
+    - Takeaway: Admitting how little we understand about God is a fitting starting point for wisdom rather than a sign of weakness.
+    - Takeaway: Both too much and too little can test faith, so asking God for enough, rather than for abundance, is a wise and humble prayer.
+    - Takeaway: People can be sure they are clean while still being stained by wrongdoing, a warning against self-satisfied religion.
+    - Takeaway: Size and strength are not the measure of wisdom; ants, conies, locusts and spiders thrive through foresight, shelter, cooperation and persistence despite being small or weak.
+    - Takeaway: Pushing anger, like churning milk or twisting a nose, inevitably produces conflict, so the wise stop and cover their mouths when tempted to pride.
+    - Theme: God's Word — Verse 5 calls every word of God pure and describes him as a shield for those who trust him.
+    - Theme: Contentment — Verse 8 asks God for neither poverty nor riches, only the bread that is enough.
+    - Theme: Humility — Verse 32 advises putting a hand over one's mouth after foolishly exalting oneself or plotting evil.
+- [ ] PRO 31:6-7 not general advice; 31:10-31 ideal portrait, not checklist.
+  - **Proverbs 31**
+    - Main idea: King Lemuel records his mother's advice, urging him not to waste his strength on women or drink that ruin kings, and to speak up for the poor and voiceless.
+    - Main idea: A poem then portrays a capable woman of strong character who works hard, runs her household well, trades wisely, cares for the poor and earns her husband's full trust.
+    - Main idea: The chapter ends with her family's praise, concluding that charm and beauty fade but a woman who reveres the LORD deserves honor for the fruit of her work.
+    - Takeaway: Leaders are responsible to stay clear-headed and to use their influence to defend people who cannot defend themselves.
+    - Takeaway: Wise counsel can come through a parent's voice; this chapter preserves a mother's teaching for her son the king.
+    - Takeaway: The poem shows that strength, skill, business sense and generosity can all be part of a life marked by wisdom and faith.
+    - Takeaway: Kind words and wise instruction are part of a well-lived life, not just hard work and accomplishments.
+    - Takeaway: Outward charm and beauty do not last, but reverence for the LORD shapes a character worth lasting praise.
+    - Theme: Advocacy — Verses 8-9 call King Lemuel to use his royal voice and judgment on behalf of the dumb, the condemned, the poor and the needy, whose cases might otherwise go unheard.
+    - Theme: Diligence — Verse 27 describes the capable woman watching over her household's ways and never eating idleness's bread.
+    - Theme: Reverence — Verse 30 weighs charm and beauty as passing and unreliable, and names a woman's reverence for the LORD as the real reason she deserves praise.
+- [ ] SNG: speakers interpretive; allegory as one view; sensual imagery restrained; 3:1-4/5:2-8 possibly dreams; 5:7 beating described; 6:12-13, 8:8-12 obscure.
+- [ ] JER 23 theme[0] Messianic Hope: no Christ claim in summary; NT link in a kept takeaway.
+  - **Jeremiah 23**
+    - Main idea: God condemns Judah's leaders, pictured as shepherds who scattered his flock, and promises to gather the remnant and give them faithful shepherds.
+    - Main idea: Looking ahead, God promises a righteous king from David's line, called The LORD Our Righteousness, whose rule will keep Judah safe and bring scattered Israelites home.
+    - Main idea: In a long rebuke, God denounces prophets and priests who live immorally, claim dreams and visions he never gave, and comfort the wicked with false peace.
+    - Takeaway: Leadership is a trust from God, and those who neglect or scatter the people in their care answer to him for it.
+    - Takeaway: Beyond the failure of Judah's kings, God promised a coming King marked by justice and righteousness; the New Testament presents Jesus as David's royal heir.
+    - Takeaway: Messages that tell people living in defiance that all will be well are not kindness; true words from God aim to turn people from evil.
+    - Takeaway: No corner is too remote or secret to be outside God's sight; he is both close by and far-reaching, filling heaven and earth, which is sobering and steadying at once.
+    - Takeaway: God's word has real power, like fire or a hammer that breaks rock, which sets it apart from empty human dreams and opinions.
+    - Theme: Messianic Hope — God announces a coming King, a Branch springing from David, whose reign will bring rescue to Judah and whose name ties him to the LORD's own righteousness.
+    - Theme: Unsent Messengers — The LORD says these prophets hurried off with messages even though he never commissioned them or gave them a single word to say.
+    - Theme: God's Word — God asks whether his word is not like fire and like a hammer that smashes rock into pieces.
+- [ ] JER 17 theme[1] / takeaway on deceptive heart: check for overlap.
+  - **Jeremiah 17**
+    - Main idea: Judah's sin is carved deep into their hearts and altars, and God says their wealth will be plundered and they will serve enemies in a strange land.
+    - Main idea: A series of sayings contrasts trusting people with trusting God, warns that the human heart is deceptive, and affirms that God searches hearts and rewards conduct.
+    - Main idea: Jeremiah prays for healing and protection from mockers, then is sent to the city gates to call Judah to keep the Sabbath holy, with blessing or fire to follow.
+    - Takeaway: Sin that is repeated long enough becomes engraved in a person or culture, shaping even the next generation's memories and habits.
+    - Takeaway: Where we put our trust shapes our whole life: leaning on human strength leaves us dry, while trusting God keeps us rooted through hard seasons.
+    - Takeaway: Our own hearts can fool us, so self-knowledge needs God's searching eye rather than only our own feelings.
+    - Takeaway: Money gained unjustly is like a partridge sitting on eggs it never hatches; it slips away and leaves the person looking foolish.
+    - Takeaway: The Sabbath command works here as a test of listening: refusing such a simple rest was a sign of a stiff-necked heart, and the text treats that attitude as dangerous for the whole city.
+    - Theme: Trust — The one who trusts the LORD is like a tree planted by water, with roots by the stream, staying green and fruitful in drought.
+    - Theme: The Human Heart — Jeremiah warns that the heart is more twisted and sick than anything else, so no one can fully see through it, yet the LORD examines it and repays each person's ways.
+    - Theme: Sabbath Rest — Judah is told not to haul loads out of their houses or work on the sabbath day but to keep it set apart, just as their fathers were instructed.
+- [ ] EZK 1, 10: visions described, not decoded. EZK 3 watchman = Ezekiel's accountability, not loss of salvation. EZK 4 no date calculations.
+  - **Ezekiel 1**
+    - Main idea: In the fifth year of King Jehoiachin's captivity, Ezekiel the priest is living among the exiles beside the river Chebar in the land of the Chaldeans when the sky opens and the LORD's hand comes on him.
+    - Main idea: Out of a stormy, fiery cloud from the north come four living creatures, each with four faces and four wings, moving straight wherever the spirit directs, alongside towering wheels full of eyes.
+    - Main idea: Over the creatures' heads spreads a firmament that gleams like awesome crystal, and above it a sapphire throne with a man-like figure wrapped in fire and rainbow brightness; Ezekiel knows it is the LORD's glory and falls on his face.
+    - Takeaway: God showed up to Ezekiel in a foreign land far from the temple, a reminder that his presence is not confined to one building or homeland, even for displaced people.
+    - Takeaway: The repeated words 'likeness' and 'appearance' show Ezekiel straining to describe something beyond language; honest humility fits better than pretending we can fully picture God.
+    - Takeaway: The creatures and wheels move in perfect unity with the spirit, never turning aside, which pictures a God whose purposes move forward without hesitation or confusion.
+    - Takeaway: Ezekiel's first response to God's glory is to fall on his face; a true glimpse of God tends to produce reverence before it produces any task or message.
+    - Theme: God's Glory — Ezekiel says the fiery, rainbow-ringed brightness around the figure on the throne was what the glory of the LORD looked like, and he fell facedown.
+    - Theme: God's Presence — By the river Chebar among the captives in Babylon, the heavens opened and Ezekiel saw visions of God.
+    - Theme: Divine Sovereignty — The living creatures and the wheels went wherever the spirit chose to go, moving together and never turning aside.
+  - **Ezekiel 3**
+    - Main idea: Ezekiel eats the scroll, which tastes sweet as honey, and is told that Israel, unlike foreign nations, will refuse to listen, so God makes his forehead hard as flint.
+    - Main idea: The Spirit carries Ezekiel to the exiles at Tel-abib, where he sits among them stunned for seven days after hearing the rushing sound of God's glory.
+    - Main idea: After a week of silence God names Ezekiel a watchman who must warn both wicked and righteous or be held accountable, then meets him on the plain and restricts him to his house, speaking only on God's cue.
+    - Takeaway: The scroll Ezekiel ate was full of mourning, yet it tasted sweet; taking in God's word can be good for us even when its content is heavy.
+    - Takeaway: God says foreigners who did not share Israel's language would have listened, a sobering reminder that familiarity with God's word can make people harder to reach, not easier.
+    - Takeaway: Before speaking, Ezekiel sat silently with the exiles for a week; sharing people's situation and grief can be part of faithful ministry.
+    - Takeaway: The watchman image shows that people who know of danger carry real responsibility to warn others, though each person still answers for their own response.
+    - Takeaway: Ezekiel's enforced silence meant that whenever he did speak, it would be clearly God's word, showing that restraint can give weight to what is finally said.
+    - Theme: Responsibility — God makes Ezekiel a watchman for Israel who must pass on God's warnings, or answer for the blood of those left unwarned.
+    - Theme: God's Word — Ezekiel eats the scroll God gives him, and it fills his stomach and tastes as sweet as honey in his mouth.
+    - Theme: Hard Hearts — God says the house of Israel will not listen to Ezekiel because they refuse to listen to God himself, being stubborn and hard-hearted.
+  - **Ezekiel 4**
+    - Main idea: God tells Ezekiel to act out the siege of Jerusalem by drawing the city on a clay tile, surrounding it with model siege works, and setting an iron pan between himself and it.
+    - Main idea: Ezekiel must lie on his left side 390 days for Israel's sin and on his right side 40 days for Judah's, each day standing for a year of their guilt.
+    - Main idea: He eats small rationed portions of mixed-grain bread and measured water, cooked over dung, picturing famine in Jerusalem and defiled food in exile; God allows cow dung after Ezekiel protests.
+    - Takeaway: God used Ezekiel's body and daily routine, not only his words, to communicate; a message sometimes needs to be seen and lived before people will pay attention.
+    - Takeaway: The long days on his side show that sin accumulates over years and has real weight; God takes the history of a people's wrongdoing seriously.
+    - Takeaway: Ezekiel honestly told God the command troubled his conscience, and God listened and adjusted it, showing that obedient people may bring their concerns to God.
+    - Takeaway: The rationed bread and water point to the misery of a besieged city, a reminder that turning from God has painful, practical consequences in ordinary life.
+    - Takeaway: Prophetic ministry cost Ezekiel comfort, freedom of movement and dignity; carrying God's message faithfully can demand personal sacrifice.
+    - Theme: Prophetic Warning — Ezekiel draws Jerusalem on a clay tile, builds siege works around it and sets an iron pan as a wall, acting out the coming attack as a sign for Israel.
+    - Theme: Bearing Sin — Lying on his left side, Ezekiel bears Israel's iniquity for 390 days, one day for each year of their sin.
+    - Theme: Honest Prayer — Ezekiel protests that he has never eaten anything unclean, and God lets him use cow dung instead of human dung for his fire.
+- [ ] EZK 8 Tammuz not elaborated. EZK 11 new-heart promise to exiles. EZK 12, 17, 19 kings/princes not named beyond text.
+  - **Ezekiel 8**
+    - Main idea: While Judah's elders sit with him in exile, Ezekiel is lifted in a vision to the Jerusalem temple and sees an idol that provokes God's jealousy near the north gate.
+    - Main idea: Ezekiel is told to dig through a wall, where he finds idols and crawling creatures painted all around and seventy elders burning incense in secret, convinced the LORD cannot see them.
+    - Main idea: Further sights follow: women weeping for Tammuz at the north gate and about twenty-five men bowing to the sun, so God vows a furious response and says he will not listen to their cries.
+    - Takeaway: The worst idolatry happened among respected leaders behind closed doors, showing that private, hidden compromise can be as serious as public sin.
+    - Takeaway: The elders excused themselves by saying God was not watching; losing a sense of God's attention often comes before deeper wrongdoing.
+    - Takeaway: Each scene is worse than the last, a sobering picture of how unfaithfulness tends to deepen once it begins rather than staying small.
+    - Takeaway: Men literally turned their backs on God's house to face the sun, a vivid picture of choosing creation over the Creator.
+    - Theme: Hidden Sin — In dark rooms covered with idol images, the elders burn incense and tell themselves the LORD cannot see them and has abandoned the land.
+    - Theme: Idolatry — At the very door of the LORD's temple, men turn their backs on it to bow toward the rising sun, in a place already crowded with rival images.
+    - Theme: God's Jealousy — At the inner north gate stands an image that provokes God to jealousy, right where his glory is present.
+  - **Ezekiel 11**
+    - Main idea: At the east gate, leaders who assume Jerusalem shields them like a cooking pot are told they will be driven out and judged, and Pelatiah dies as Ezekiel speaks.
+    - Main idea: God answers those in Jerusalem who scorned the exiles: though he scattered them, he will be a small sanctuary to them, gather them, give back the land, and give them a new heart and spirit.
+    - Main idea: After the promise, the cherubim lift their wings, God's glory rises from Jerusalem to the mountain east of the city, and Ezekiel is carried in the vision back to the exiles in Chaldea to report it.
+    - Takeaway: The leaders saw themselves as the choice meat safe in the pot, but God exposed their false confidence; feeling secure is not the same as being right with God.
+    - Takeaway: When Pelatiah dropped dead, Ezekiel fell on his face and cried out loudly, asking whether God would wipe out the whole remnant; delivering a warning did not stop him from pleading for the people.
+    - Takeaway: Those in Jerusalem looked down on the exiles as far from God, yet God promised to be a sanctuary to them; distance from a holy place does not mean distance from God.
+    - Takeaway: God promised to replace a heart of stone with a heart of flesh, showing that real change comes as a gift from God working inside people, not only from outward reform.
+    - Takeaway: God knows the thoughts that rise in people's minds, so no private scheme or rationalization is hidden from him.
+    - Theme: False Confidence
+    - Theme: Inner Renewal — God promises that the gathered exiles will have the stony heart removed and a soft heart and new spirit given, so they can follow his laws.
+    - Theme: God's Presence — Though God scattered the exiles among other countries, he says he will be a little sanctuary for them there.
+  - **Ezekiel 12**
+    - Main idea: In full view of the exiles, Ezekiel packs a bag like a refugee, digs through a wall at dusk, and leaves with his face covered as a sign of coming captivity.
+    - Main idea: God explains that the sign points to the prince in Jerusalem, who will try to escape, be caught in God's net, and be taken to Babylon without seeing it.
+    - Main idea: Ezekiel eats and drinks while trembling to picture Jerusalem's fear, and God rejects popular sayings that prophetic visions are delayed or always fail.
+    - Takeaway: People can have eyes and ears yet not truly see or hear; spiritual dullness is a matter of willingness, not ability.
+    - Takeaway: God gave the stubborn exiles another chance to understand, with the hope that perhaps they would think it over, showing patience even toward resistant people.
+    - Takeaway: Powerful people cannot escape accountability by slipping away at night; the prince's plans to flee are already known and answered by God.
+    - Takeaway: Treating warnings as always for someday later is a way of avoiding them; this chapter insists that what God says will actually happen.
+    - Theme: Spiritual Blindness — God calls the exiles a rebellious house with eyes and ears that fail to take in what is plain, which is why Ezekiel's daytime packing is staged before them.
+    - Theme: Sign Acts — God tells the exiles that Ezekiel is their sign: as he packed up and left, so they will go into captivity.
+    - Theme: God's Faithfulness — God declares that the words he speaks will come to pass and will no longer be delayed.
+- [ ] EZK 13:18-21 bands/veils uncertain. EZK 14:9 hard text; Daniel (v14) identity debated.
+  - **Ezekiel 13**
+    - Main idea: Ezekiel condemns Israel's false prophets, who invent visions from their own minds and claim the LORD sent them, yet never went up into the gaps or repaired the protective hedge for the people.
+    - Main idea: Prophets who announce peace when there is none are like workers smearing weak, unmixed plaster on a flimsy wall; God will send rain, hail and wind to flatten it and lay bare its foundation.
+    - Main idea: God also condemns women who prophesy from their own hearts, sewing pillows for the arms and making head coverings to hunt people's souls for handfuls of barley and bread, and he vows to free his people.
+    - Takeaway: Using God's name to back up our own ideas is a serious wrong; claiming divine authority for personal opinions misleads people who trust us.
+    - Takeaway: Comforting messages that ignore real danger are not kindness; smearing weak mortar over a flimsy wall only hides its faults until the storm brings the whole thing down.
+    - Takeaway: False teaching discouraged good people and encouraged the wicked to keep going, showing that lies about God distort both comfort and warning.
+    - Takeaway: Leaders who should have repaired the broken wall instead looked out for themselves, like foxes among ruins; real spiritual leadership stands in the gap for others.
+    - Theme: False Prophecy — God denounces prophets who invent visions from their own spirit and announce 'the LORD says' about messages he never gave them.
+    - Theme: False Peace — The prophets lead the people astray by announcing peace when there is none, like workers coating a shaky wall with mortar that cannot hold it together.
+    - Theme: God's Rescue — God declares he will rip away the head coverings the false prophetesses used to hunt souls and will free his people from their grip for good.
+  - **Ezekiel 14**
+    - Main idea: Some of Israel's elders come to Ezekiel for guidance while harboring idols in their hearts, and God says he will answer such people himself and calls them to repent.
+    - Main idea: God says that if a land sins grievously, then even Noah, Daniel and Job living there would save only themselves, not their children, whether the judgment is famine, wild animals, sword or plague.
+    - Main idea: Yet when Jerusalem suffers these four judgments, some survivors will come out, and seeing their ways will help the exiles understand God did nothing without cause.
+    - Takeaway: People can come asking for God's guidance while privately holding onto idols; God looks at what has the heart's loyalty, not just at outward religious activity.
+    - Takeaway: God's goal in confronting idolatry is restoration, so that his people stop wandering and he can be their God, not simply punishment for its own sake.
+    - Takeaway: No one can ride on another person's faithfulness; even the most righteous people cannot transfer their standing with God to others.
+    - Takeaway: Both the false prophet and the one who seeks him share responsibility, a reminder that we are accountable for whose voices we choose to listen to.
+    - Takeaway: Understanding why hard things happened can bring a measure of comfort, even when the events themselves are painful.
+    - Theme: Idolatry — Elders sit before Ezekiel, yet God says they have raised idols in their heart and set a stumblingblock of guilt before them, so he questions their right to inquire.
+    - Theme: Repentance — God calls the house of Israel to repent, turn from their idols, and turn their faces away from all their abominations.
+    - Theme: Individual Righteousness — Even three famously righteous men, were they living in a doomed land, would rescue only their own lives by their goodness and could not carry their sons or daughters.
+- [ ] EZK 17 cedar shoot messianic reading not asserted. EZK 18 not used to settle eternal-security debates.
+  - **Ezekiel 17**
+    - Main idea: Ezekiel tells a riddle about a great eagle that snaps the top off a cedar and plants a low vine, which then turns its roots toward a second eagle and will wither.
+    - Main idea: God explains that the king of Babylon took Jerusalem's king to Babylon and set up another royal heir under oath, but this ruler broke the covenant by seeking Egypt's help and will die in Babylon.
+    - Main idea: God promises to take a tender shoot from the top of the cedar himself and plant it on Israel's high mountain, where it will become a fruitful tree sheltering every kind of bird.
+    - Takeaway: Breaking a solemn promise is treated as serious, even when it was made to a foreign king; God holds people to their word and counts it as his own oath being despised.
+    - Takeaway: Looking to Egypt's horses and armies for rescue ended in ruin, a warning that frantic schemes for security can lead away from the faithfulness God asked for.
+    - Takeaway: Parables and riddles invite reflection; God sometimes speaks in pictures that make listeners stop and ask what the story means.
+    - Takeaway: The closing promise shows God bringing down the proud and raising up the lowly, so the final word on Israel's future is his own work, not human power.
+    - Takeaway: Political events are not outside God's view; behind kings and treaties, he is the one who says he will act and bring things to completion.
+    - Theme: Keeping Promises — Because the king despised his oath and broke the covenant after giving his hand, God says he will not escape.
+    - Theme: Misplaced Trust — The king rebelled by sending messengers to Egypt for horses and troops, and God asks whether such a man can succeed.
+    - Theme: God's Reversal — All the trees will know that the LORD brings down the high tree, lifts up the low one, and makes the dry tree flourish.
+  - **Ezekiel 18**
+    - Main idea: Israelites quote a saying that children suffer for what their fathers did, but God rejects the proverb and insists that every life belongs to him and each person answers for their own sin.
+    - Main idea: Three generations show the principle: a just man lives, his violent son dies for his own crimes, and that son's son, who sees his father's sins and refuses them, lives.
+    - Main idea: The wicked who change course will live and the righteous who turn to evil will not be spared; when Israel calls this unfair, God answers that their ways are the crooked ones and urges them to repent.
+    - Takeaway: Blaming previous generations can become an excuse to avoid change; God insists each person is responsible before him and free to respond.
+    - Takeaway: The righteous man's description joins worship with feeding the hungry, clothing the poor and lending fairly, showing that faithfulness to God reaches everyday treatment of others.
+    - Takeaway: Someone raised in a destructive home is not trapped by it; the grandson notices his father's sins and chooses a different path.
+    - Takeaway: God's stated wish is not the death of the guilty but their turning around, so even warnings of judgment come with a sincere invitation to change.
+    - Takeaway: Past goodness is no shield for present wrongdoing, and past wrongdoing need not define the future; the direction a person turns matters deeply.
+    - Theme: Personal Responsibility — A son will not carry his father's guilt nor a father his son's; each person's righteousness or wickedness stays with them.
+    - Theme: Repentance — God urges Israel to throw off their transgressions and make themselves a new heart and spirit, asking why they should die.
+    - Theme: God's Compassion — God insists that the death of a guilty person gives him no joy; what he wants is for them to change direction and live.
+- [ ] PSA 58 (v10 feet in blood) described only as rejoicing at judgment.
+  - **Psalms 58**
+    - Main idea: The psalm challenges rulers and judges who claim to act justly but secretly plan wickedness and spread violence on the earth.
+    - Main idea: It portrays the wicked as liars from the start, like a deaf snake that refuses to listen, and asks God to break their power and make them vanish.
+    - Main idea: Using stark battlefield imagery, the psalm ends with the righteous witnessing God's judgment and concluding that faithfulness is not wasted, because a real God governs and judges the earth.
+    - Takeaway: Corruption among people who hold power to judge is a serious evil, because those meant to protect justice are the ones twisting it.
+    - Takeaway: Stubbornly refusing to listen to wise correction, like a snake that blocks its ears, hardens people in their wrongdoing.
+    - Takeaway: These fierce prayers express a longing that evil not have the last word; they hand judgment over to God rather than taking it into one's own hands.
+    - Theme: Corrupt Justice — The rulers are asked whether they truly judge fairly, when in fact they devise wickedness and measure out violence.
+    - Theme: Stubborn Evil — The wicked are like a deaf adder that shuts its ears and will not respond to the charmer's voice.
+    - Theme: Vindication — Seeing wrongdoers answer for their crimes leads onlookers to say that the righteous do receive a reward and that a God exists who judges on earth.
+- [ ] PSA 46/47 theme titles "Peace"/"Nations United" — could be reworded.
+  - **Psalms 46**
+    - Main idea: Declaring God their shelter and strength, the people refuse to be afraid even if the earth gives way and mountains crash into raging seas.
+    - Main idea: A river brings gladness to the city where God lives; because he is in her midst she will stand, even as nations rage and the earth melts at his voice.
+    - Main idea: Everyone is invited to see how the LORD ends wars by breaking weapons, and God calls people to stop striving and recognize that he will be honored among all nations.
+    - Takeaway: God's help is described as close at hand in trouble, not distant, which gives a basis for courage when life feels like it is collapsing.
+    - Takeaway: Security in this psalm comes from God's presence among his people, not from the stability of circumstances around them.
+    - Takeaway: The God who can make the earth melt uses his power to end wars and destroy weapons, revealing his desire for peace.
+    - Takeaway: Sometimes the right response to chaos is to stop our frantic efforts and remember who God is.
+    - Theme: Refuge — The opening line names God as a shelter and strength, always close in trouble, and the refrain repeats that the LORD of hosts and Jacob's God stands with his people.
+    - Theme: God's Presence — Because God lives in the middle of his city, it cannot be shaken, and he helps it as dawn breaks.
+    - Theme: Peace — The LORD ends wars across the earth by snapping bows and burning chariots, then tells everyone to stop and recognize who he is.
+- [ ] PSA 49:15 phrased modestly.
+  - **Psalms 49**
+    - Main idea: A teacher calls everyone, rich and poor, to listen to his wise reflection, asking why he should fear when wicked, wealthy people surround him.
+    - Main idea: No amount of wealth can ransom a life from death; wise and foolish alike die, leave their riches to others, and lie in the grave like sheep despite naming lands after themselves.
+    - Main idea: By contrast, the writer trusts God to rescue his life from the grave's grip, and he tells readers not to be intimidated by the rich, since they carry nothing with them at death.
+    - Takeaway: Money cannot buy what matters most; no one can pay God a price to escape death for themselves or anyone else.
+    - Takeaway: Death levels everyone, so building identity on property and fame is shortsighted.
+    - Takeaway: Envy of wealthy people loses its grip once we remember that their glory does not follow them into the grave.
+    - Takeaway: Hope beyond death rests on God's power to redeem, not on human achievement or riches.
+    - Theme: Wealth — Those who trust in their riches and brag about their wealth cannot ransom even a brother from death by paying God.
+    - Theme: Mortality — The wise die just as fools do, leaving their wealth behind for others.
+    - Theme: Redemption — God will redeem the writer's life from the grip of the grave and take him to himself.
+- [ ] ISA 53 theme "Intercession" (11-12) tied modestly to NT reading.
+  - **Isaiah 53**
+    - Main idea: The servant grows up unimpressive and unwanted, a man familiar with grief whom people despised and turned away from, assuming God was punishing him.
+    - Main idea: In fact he was crushed for the wrongs of others; while everyone wandered like lost sheep, the LORD laid their guilt on him, and he went silently like a lamb to slaughter.
+    - Main idea: His death is described as an offering for sin that pleased the LORD's purpose, after which the servant sees life beyond it, makes many righteous, and intercedes for wrongdoers.
+    - Takeaway: Appearances can be badly misleading; people looked at the suffering servant and concluded God was against him, when he was actually carrying their own sorrows.
+    - Takeaway: The chapter treats sin as both universal and personal: every person has turned to their own way, and the cost of that wandering is real.
+    - Takeaway: Peace with God here comes through substitution, one innocent person bearing punishment for the guilty; the New Testament reads this passage as describing Jesus' death.
+    - Takeaway: The servant's silence before oppressors shows strength under injustice rather than weakness; Peter later points to this as a pattern for Christians who suffer unfairly.
+    - Takeaway: Suffering is not the end of the servant's story; after pouring out his life he sees offspring, is rewarded, and keeps praying for those who wronged him.
+    - Theme: Substitution — The servant was pierced for others' rebellion and crushed for their guilt, and his wounds bring them healing and peace.
+    - Theme: Rejection — He was looked down on and turned away by people, a man of sorrow whom others refused even to look at.
+    - Theme: Intercession — Because the servant poured out his life and was counted among lawbreakers, he carries the sin of many and pleads for those who rebelled.
+- [ ] ISA 25, 65-66 imagery phrased as prophetic vision, no scheme.
+  - **Isaiah 25**
+    - Main idea: Isaiah praises the LORD for his faithful long-planned purposes, for bringing down a fortified enemy city, and for being shelter for the poor in their storms.
+    - Main idea: On his mountain the LORD of hosts will host a lavish banquet for all peoples, remove the shroud hanging over the nations, end death's power and comfort every grieving face.
+    - Main idea: God's people will rejoice that their waiting has been rewarded with his rescue, while proud Moab is brought down to the dust.
+    - Takeaway: God's faithfulness is not improvised; his plans were made long ago and carried out with reliability.
+    - Takeaway: The poor and needy have a protector who stands between them and the blast of ruthless people, like shade in scorching heat.
+    - Takeaway: The feast and the lifted veil show God's plans reaching every nation, not one people alone; the sorrow he ends is shared by all humanity.
+    - Takeaway: Death and sorrow are not permanent features of God's world; this hope is later taken up by Paul when writing about the resurrection.
+    - Takeaway: Waiting on God is portrayed as worthwhile; those who waited are the ones who celebrate when his salvation arrives.
+    - Theme: Refuge — Verse 4 praises the LORD as the strength of the poor and needy, a shelter for them when ruthless people hit them like a storm battering a wall.
+    - Theme: Victory over Death — Verse 8 looks ahead to a time when death is defeated for good, the Lord GOD personally deals with every tear, and his people's disgrace is lifted.
+    - Theme: Rewarded Waiting — People will say that this is the God they waited for, and they will be glad and celebrate his salvation.
+- [ ] JER 18 "Repentance" theme: God "repenting" (7-11) read plainly — debated.
+  - **Jeremiah 18**
+    - Main idea: At a potter's workshop Jeremiah watches a spoiled pot reshaped, and God explains that he can reshape nations in response to whether they turn from evil or not.
+    - Main idea: God calls Judah to turn back, but the people flatly refuse, choosing their own plans and abandoning him in a way that shocks even other nations.
+    - Main idea: Jeremiah's opponents plot to discredit him, and he cries out to God, reminding him that he once pleaded for them and asking God to judge them.
+    - Takeaway: God's warnings are not fixed fate; this chapter shows him ready to hold back disaster when a people genuinely turns from wrongdoing.
+    - Takeaway: Privilege can be lost too; a nation God planned to bless could forfeit that good by refusing to listen to him.
+    - Takeaway: Saying 'there is no hope' can be a cover for wanting our own way; Judah used despair as an excuse to keep doing what they wanted.
+    - Takeaway: Abandoning God is pictured as leaving cold mountain snowmelt for something worse, an exchange that makes no sense when seen clearly.
+    - Theme: God's Sovereignty — Just as clay sits in the potter's hand, so the house of Israel lies in God's hand to shape as he chooses.
+    - Theme: Repentance — A nation under threat of being torn down can avoid disaster if it turns from evil, so Judah is urged to change its ways.
+    - Theme: Betrayal — Jeremiah asks whether good should be repaid with evil, since his enemies dug a pit for him though he once spoke up for them.
+- [ ] MRK 4:11-12 descriptive. MRK 7:27 "dogs" reply covered briefly.
+  - **Mark 4**
+    - Main idea: Teaching from a boat, Jesus tells the parable of a farmer whose seed lands on four kinds of soil, then privately explains it as different ways people receive God's word.
+    - Main idea: Short sayings and parables about a lamp, careful listening, seed that grows on its own, and a tiny mustard seed show how God's kingdom grows quietly yet surely.
+    - Main idea: Crossing the lake at night, the disciples panic in a violent storm while Jesus sleeps; he calms wind and waves with a word and questions their lack of faith.
+    - Takeaway: Hearing God's message is not the same as letting it take root. Shallow enthusiasm, trouble, worry, and the pull of money can all keep it from bearing fruit.
+    - Takeaway: How carefully we listen matters. Those who take in what they hear and act on it are given more understanding over time.
+    - Takeaway: God's work often grows in ways we cannot see or explain, like seed sprouting while a farmer sleeps. Our part is faithful sowing, not controlling every result.
+    - Takeaway: Small and unimpressive beginnings are no measure of what God can bring about; the kingdom starts like the tiniest seed and becomes something large and sheltering.
+    - Takeaway: Fear in a crisis can make us doubt that Jesus cares, yet the storm story shows he is present and has power over what overwhelms us.
+    - Theme: Receptive Hearts — The sower's seed that lands in good soil is the message heard and welcomed, and it yields grain in multiplied amounts.
+    - Theme: Kingdom Growth
+    - Theme: Authority — After the disciples wake him in a swamped boat, Jesus commands wind and sea to settle, then asks why they lacked faith, leaving them awed at who he is.
+  - **Mark 7**
+    - Main idea: Pharisees criticize Jesus' disciples for eating without ritual hand-washing, and Jesus exposes how their traditions, like the Corban practice, set aside God's command to honor parents.
+    - Main idea: Jesus teaches that what goes into the stomach does not make a person unclean; the evil that comes from the heart is what truly defiles.
+    - Main idea: In Gentile territory a Syrophoenician mother's persistent faith wins healing for her daughter, and near Galilee Jesus opens the ears and loosens the tongue of a deaf man.
+    - Takeaway: Religious habits can become a way to dodge God's actual commands. The Corban example shows tradition used as a loophole to avoid caring for aging parents.
+    - Takeaway: Real impurity is not on our hands but in our hearts. Greed, deceit, pride, and lust grow from within, so change has to begin there.
+    - Takeaway: A foreign woman with no religious standing kept humbly asking and trusted Jesus would have enough even for her, and he honored her answer.
+    - Takeaway: Jesus dealt with the deaf man privately and personally, using touch and a sigh toward heaven, meeting him in a way he could understand.
+    - Theme: Hypocrisy — Quoting Isaiah, Jesus said these people honor God with their lips while their hearts stay far from him.
+    - Theme: Inner Purity
+    - Theme: Persistent Faith — The Greek woman agreed with Jesus yet pointed out that even dogs under the table get the children's crumbs, and he healed her daughter for that reply.
+- [ ] MRK 9: v1 debated; "and fasting" (v29), vv44/46 textual; 43-48 hyperbole, not self-harm.
+  - **Mark 9**
+    - Main idea: On a high mountain Jesus is transfigured before Peter, James, and John, Moses and Elijah appear, and God's voice tells them to listen to his beloved Son.
+    - Main idea: When the disciples fail to free a boy from a violent spirit, his desperate father admits mixed faith, Jesus heals the boy, and he points his followers to prayer.
+    - Main idea: Jesus again predicts his death and rising, teaches that greatness means serving, welcomes a child, rebukes exclusiveness, and warns sternly against causing others to sin.
+    - Takeaway: Faced with something glorious, Peter rushed to do something; the voice from the cloud redirected him to simply listen to Jesus.
+    - Takeaway: A father told that belief makes everything possible admitted his faith was incomplete and asked for help anyway; Jesus answered, so honest, imperfect trust is not turned away.
+    - Takeaway: When Jesus asked what they had argued about on the road, the disciples went quiet because the dispute was over who was greatest; he answered by sitting them down and redefining first place as serving everyone.
+    - Takeaway: Jesus warned his followers not to shut out others who worked in his name just because they were not part of their group.
+    - Takeaway: Sin is serious enough to deal with drastically. Jesus' vivid language about cutting off a hand urges us to remove whatever leads us or others into sin.
+    - Theme: Divine Glory — Jesus was transformed in front of three disciples, and his clothing became dazzling white beyond what any launderer could achieve.
+    - Theme: Faith — The boy's father, hearing that nothing is impossible for the one who believes, cried out that he trusted yet needed help with his lingering doubt.
+    - Theme: Servanthood — Jesus told the twelve that anyone who wants to be first must take the last place and be the servant of all.
+- [ ] MRK 11:23-24 not a blank-cheque guarantee; v26 textual. MRK 12 tenants parable one point.
+  - **Mark 11**
+    - Main idea: Jesus rides into Jerusalem on a young donkey while crowds spread cloaks and branches, shouting praises for the coming kingdom of David.
+    - Main idea: Jesus curses a leafy fig tree that has no fruit, drives the buyers and sellers out of the temple, and the next morning the tree is found withered.
+    - Main idea: Jesus teaches about faith-filled prayer and forgiveness, then turns the tables on religious leaders who question his authority by asking about John's baptism.
+    - Takeaway: Jesus entered Jerusalem humbly on a borrowed colt, not as a conquering warrior, showing what kind of king he came to be.
+    - Takeaway: When Peter pointed out that the cursed fig tree had withered, Jesus used the moment to call his disciples to have faith in God and to pray trusting him rather than doubting.
+    - Takeaway: Jesus was angered when worship space meant for all nations became a marketplace for profit, showing his zeal for genuine worship.
+    - Takeaway: Prayer and an unforgiving heart do not go together. Jesus tied our own forgiveness from God to forgiving others.
+    - Takeaway: The leaders cared more about protecting their position than about the truth, so they refused to answer honestly about John.
+    - Theme: Kingship
+    - Theme: Worship — Jesus upended the money changers' tables, charging that a place meant for prayer by all nations had been turned into a robbers' hideout.
+    - Theme: Prayer — Jesus told his followers that when they pray they should forgive anyone they hold something against, so the Father can forgive them.
+  - **Mark 12**
+    - Main idea: Jesus tells a parable of tenant farmers who beat the owner's servants and kill his beloved son, a story the religious leaders recognize is aimed at them.
+    - Main idea: Opponents try to trap Jesus with questions about paying taxes to Caesar and the resurrection, and a sincere scribe asks which commandment matters most.
+    - Main idea: Jesus raises a question about the Messiah as David's Lord, warns against showy scribes who exploit widows, and praises a poor widow who gives everything.
+    - Takeaway: God is patient, sending messenger after messenger, but rejecting his Son is a serious matter with real consequences.
+    - Takeaway: Jesus refused to be trapped into a false choice. We owe governments what belongs to them, but our deepest allegiance belongs to God.
+    - Takeaway: Jesus told the Sadducees their error came from not knowing the Scriptures or God's power; the Lord is God of the living, so death does not end his covenant care.
+    - Takeaway: Love for God with everything we are and love for our neighbor sit at the heart of all God's commands, above religious rituals.
+    - Takeaway: God measures generosity by the heart and the cost, not the size of the gift; the widow's two small coins were worth more than large donations.
+    - Theme: Rejection — Jesus quoted the scripture about a stone the builders threw away becoming the main cornerstone.
+    - Theme: Love — A scribe hears that loving the one Lord with heart, soul, mind and strength, and loving a neighbor as oneself, outweighs burnt offerings, and Jesus says he is near the kingdom.
+    - Theme: Sacrificial Giving — A poor widow dropped two tiny coins into the temple offering box, and Jesus said she had given more than all the wealthy donors.
+- [ ] MRK 13: temple vs return, "this generation" debated; no timeline. MRK 14 Lord's Supper kept to text.
+  - **Mark 13**
+    - Main idea: As they leave the temple, Jesus predicts its stones will all be torn down, and on the Mount of Olives four disciples ask when this will happen and what sign will precede it.
+    - Main idea: Jesus warns of deceivers, wars, persecution, betrayal by family, and great distress, urging his followers to stay alert, endure, and rely on the Holy Spirit when put on trial.
+    - Main idea: After the distress the Son of man appears in the clouds and gathers his chosen ones, no one knows the day, and so Jesus repeatedly tells everyone to stay awake.
+    - Takeaway: Even impressive religious buildings are temporary. Jesus' words, by contrast, will outlast heaven and earth.
+    - Takeaway: Jesus' main concern was not satisfying curiosity about dates but keeping his followers from being misled by false messiahs and alarming news.
+    - Takeaway: Faithfulness may cost something, even within families, but Jesus promised the Spirit's help under pressure and called for endurance to the end.
+    - Takeaway: Since not even the Son claimed to know the timing, anyone who predicts dates is overreaching. Our task is to stay faithful and attentive with the work we have been given.
+    - Theme: Discernment — Jesus warned that false messiahs and prophets would perform signs and wonders to lead people astray, so his followers must not believe them.
+    - Theme: Endurance — Though followers would be hated by everyone because of Jesus, whoever holds firm to the very end will be rescued.
+    - Theme: Watchfulness — Jesus likened himself to a householder who may return at evening, midnight, rooster-crow or morning, so his servants must stay awake.
+  - **Mark 14**
+    - Main idea: As leaders plot Jesus' death, a woman anoints him with costly perfume at Bethany, which Jesus calls preparation for his burial, and Judas agrees to betray him for money.
+    - Main idea: At the Passover meal Jesus foretells his betrayal, shares bread and cup as his body and blood of the covenant, and predicts Peter's denial; then he prays in anguish in Gethsemane.
+    - Main idea: Judas betrays Jesus with a kiss, the disciples flee, the council condemns him for claiming to be the Christ, and Peter denies knowing him three times before weeping.
+    - Takeaway: What some saw as waste, Jesus called a beautiful act. Devotion offered to him wholeheartedly is never thrown away, even when others criticize it.
+    - Takeaway: Jesus' death was not an accident. He spoke of his body and blood given for many, showing he went to the cross knowingly and on purpose.
+    - Takeaway: Jesus honestly asked the Father to remove his suffering yet surrendered to the Father's will. Honest prayer and trusting submission can go together.
+    - Takeaway: Good intentions are not enough on their own. The disciples wanted to stay alert, but weariness won, and Jesus urged them to watch and pray against temptation.
+    - Takeaway: Peter's bold promise collapsed under pressure from a servant girl's questions. Overconfidence in our own loyalty can set us up for failure.
+    - Theme: Devotion — Jesus defended the woman who poured costly ointment on his head, saying she had done what she could and anointed him ahead of his burial.
+    - Theme: Surrender — In Gethsemane Jesus falls to the ground and asks his Father, to whom all things are possible, to remove the cup, then yields to the Father's will.
+    - Theme: Betrayal — Judas gave the arresting crowd a signal, greeting Jesus as teacher and kissing him so they would know whom to seize.
+- [ ] MRK 15:28 textual. MRK 16:9-20 absent from some early manuscripts; no practice from 17-18; one theme uses 15, 20.
+  - **Mark 15**
+    - Main idea: The religious council hands Jesus over to Pilate, who finds him silent under accusation, sees the priests' envy, and still frees the insurrectionist Barabbas and sends Jesus to be flogged and crucified.
+    - Main idea: Soldiers mock Jesus as a king, Simon of Cyrene carries his cross, and Jesus is crucified between two criminals while passersby and leaders jeer at him.
+    - Main idea: Midday darkness covers the land, Jesus cries out and dies, the temple curtain tears, a centurion names him God's Son, and Joseph of Arimathea buries him in a rock tomb as women observe.
+    - Takeaway: Pilate could see the charges were driven by jealousy and could not name Jesus' crime, yet he chose the crowd's approval over justice; knowing what is right does not guarantee doing it.
+    - Takeaway: The mockers said Jesus saved others but could not save himself. In truth he stayed on the cross by choice, not weakness.
+    - Takeaway: Jesus' cry of abandonment shows the real depth of his suffering. It also gives honest words to anyone who has felt far from God in their darkest hour.
+    - Takeaway: A Roman soldier, an outsider, was the one who recognized Jesus as the Son of God at the moment of his death.
+    - Takeaway: Women who had followed and served Jesus in Galilee watched from a distance and saw where he was laid, while Joseph of Arimathea boldly asked Pilate for the body and buried him.
+    - Theme: Injustice — Though Pilate asks what evil Jesus has done, he gives in to a crowd stirred up by priests and hands Jesus over to be crucified.
+    - Theme: Suffering — At the ninth hour Jesus called out loudly in Aramaic, asking his God why he had been abandoned.
+    - Theme: Access — The temple curtain ripped in two from top to bottom when Jesus died, a striking sign connected with his death.
+  - **Mark 16**
+    - Main idea: Early on Sunday the women bring spices to the tomb, find the stone moved, hear a young man announce that Jesus is risen, and flee in trembling fear.
+    - Main idea: In the longer ending, the risen Jesus appears to Mary Magdalene, to two disciples walking in the country, and to the eleven, who at first refuse to believe the reports.
+    - Main idea: Jesus sends the disciples into all the world with the good news, is taken up to heaven, and the disciples go out preaching while the Lord works with them.
+    - Takeaway: The women went to the tomb worried about a problem they could not solve, only to find God had already dealt with it before they arrived.
+    - Takeaway: The message to tell the disciples and Peter by name shows that Peter's denial had not cut him off. Failure is not the end of a follower's story.
+    - Takeaway: The first witnesses responded with trembling and fear, and the disciples struggled to believe. Doubt and fear are honestly recorded, not hidden.
+    - Takeaway: The resurrection is not a private comfort only; it launched a mission to share the good news with everyone everywhere.
+    - Theme: Resurrection — The young man in the tomb told the frightened women that Jesus of Nazareth, who was crucified, had risen and was no longer there.
+    - Theme: Restoration — The women were told to go tell the disciples and Peter that Jesus was going ahead of them to Galilee, where they would see him.
+    - Theme: Mission — Jesus commissioned his followers to go out into the whole world and proclaim the gospel to all people.
+- [ ] MAT 13: only Jesus-explained parables interpreted; "brethren" (v55) undefined.
+  - **Matthew 13**
+    - Main idea: Sitting in a boat by the lake, Jesus tells the story of a farmer whose seed lands on four kinds of ground, then privately explains that it pictures how differently people receive the message of God's kingdom.
+    - Main idea: Jesus tells his disciples that knowing the kingdom's mysteries is given to them but not to the others, whose hearts have grown dull as Isaiah foretold, then adds parables of tares among wheat, a mustard seed, leaven, hidden treasure, a pearl and a net.
+    - Main idea: Back in his hometown of Nazareth, people who knew Jesus as the carpenter's son take offense at his wisdom and power, and their unbelief limits the miracles he does there.
+    - Takeaway: Hearing God's word is not the same as letting it take root; trouble, worry and the lure of money can quietly choke out what once seemed promising.
+    - Takeaway: Understanding Jesus depends partly on the posture of the listener; those who keep coming back with questions, as the disciples did, are given more light.
+    - Takeaway: God's kingdom may start out looking tiny and hidden, but Jesus insists it grows and spreads far beyond what its small beginnings suggest.
+    - Takeaway: Jesus tells his followers not to rip out the weeds themselves; final sorting of good and evil belongs to God at the harvest, which calls for patience and humility now.
+    - Takeaway: Familiarity can blind people; the neighbors at Nazareth thought they had Jesus figured out, and that settled opinion kept them from receiving what he offered.
+    - Theme: Receptive Hearts — The seed sown in good soil stands for a person who hears the message, grasps it, and goes on to produce a large harvest.
+    - Theme: Final Judgment
+    - Theme: Kingdom's Worth — A man who stumbles on treasure buried in a field happily sells everything he owns so he can buy that field.
+- [ ] MAT 15: reply to Canaanite woman presented honestly, motive not claimed.
+  - **Matthew 15**
+    - Main idea: Religious leaders from Jerusalem criticize the disciples for skipping ritual hand-washing, and Jesus answers that their traditions actually cancel God's command to honor parents.
+    - Main idea: Jesus teaches that what truly makes a person unclean is not food but the evil thoughts and actions that come out of the heart.
+    - Main idea: A Canaanite mother persistently begs Jesus to free her daughter, and he praises her great faith; then he heals many by the Sea of Galilee and feeds four thousand men from seven loaves.
+    - Takeaway: Religious rules can become a clever way to dodge what God actually asks, such as caring for aging parents; worship that skips the heart is empty.
+    - Takeaway: The real problem with people is internal; outward cleanliness cannot fix a heart that produces hatred, lust, greed and lies.
+    - Takeaway: The Canaanite woman kept asking through silence and hard words, and Jesus honored her humble, stubborn trust; outsiders could receive his mercy too.
+    - Takeaway: Jesus noticed that the crowd had gone three days without food and cared about their physical hunger, not only their spiritual needs.
+    - Theme: Heart Religion — Quoting Isaiah, Jesus says these people honor God with their lips while their hearts remain far away from him.
+    - Theme: Inner Purity
+    - Theme: Persistent Faith — Jesus tells the Canaanite woman her faith is great and grants her request, and her daughter is healed that very hour.
+- [ ] MAT 16:18-19 rock/keys and v28 debated. MAT 17:21, 23:14 textual.
+  - **Matthew 16**
+    - Main idea: Pharisees and Sadducees demand a sign from heaven and Jesus refuses; then he warns his disciples about these groups' leaven, which they finally realize means their teaching.
+    - Main idea: At Caesarea Philippi, after the disciples report what others say, Peter declares Jesus the Christ, the Son of the living God; Jesus calls him blessed, speaks of building his church on this rock, promises him the keys, and orders silence.
+    - Main idea: Jesus begins telling his disciples he must suffer, die and rise again; when Peter objects, Jesus rebukes him and teaches that following him means denying oneself and taking up the cross.
+    - Takeaway: People can read the weather with ease yet miss what God is doing right in front of them; demanding proof can be a way of avoiding commitment.
+    - Takeaway: The disciples worried about forgotten bread right after seeing two feeding miracles, a reminder of how quickly people forget what God has already done.
+    - Takeaway: Knowing what others say about Jesus is not enough; each person eventually faces his personal question of who they believe he is.
+    - Takeaway: Peter went from inspired insight to a dangerous blind spot within minutes, showing that even sincere followers can think in purely human terms about God's plans.
+    - Takeaway: Gaining everything this world offers is a bad trade if it costs your very self; Jesus calls for a life given to him rather than clutched tightly.
+    - Theme: Confessing Christ — Asked who he thinks Jesus is, Simon Peter answers that he is the Christ, Son of the living God.
+    - Theme: Suffering Messiah — When Jesus explains that he must go to Jerusalem, be killed by the leaders and rise on the third day, Peter objects, and Jesus says Peter is thinking like people rather than like God.
+    - Theme: Self-Denial — Anyone who wants to follow Jesus must set aside self-interest, pick up a cross, and walk after him.
+  - **Matthew 17**
+    - Main idea: On a high mountain Jesus shines in glory with Moses and Elijah, God's voice from a cloud calls him beloved Son, and as they descend he links Elijah's coming to John the Baptist.
+    - Main idea: Jesus frees a boy tormented by a demon after the disciples fail, and he tells them their failure came from lack of faith, then again predicts his death and resurrection.
+    - Main idea: When the tribute collectors ask whether Jesus pays, he points out that kings do not tax their own children, yet to avoid giving offense he has Peter find a coin in a fish's mouth for both of them.
+    - Takeaway: When Peter wanted to build shelters and honor three figures, the Father's voice pointed to Jesus alone; listening to him is the response God asks for.
+    - Takeaway: In their terror the disciples felt Jesus' touch and heard him tell them to get up and not be afraid; his glory came with gentleness.
+    - Takeaway: The disciples' failure with the boy did not stop Jesus from helping; it became a lesson that even a small, genuine faith rests on God's power, not our own.
+    - Takeaway: Jesus had every right to refuse the tax, but he chose to pay to avoid needless offense, showing that freedom can be used generously.
+    - Theme: Glory — On the mountain, Jesus' face blazes like the sun and his clothing turns brilliant white while Moses and Elijah talk with him, unveiling a majesty normally hidden from Peter, James and John.
+    - Theme: Divine Sonship — From a bright cloud the Father names Jesus his beloved Son and tells the three to listen to him, and when the cloud lifts only Jesus remains.
+    - Theme: Faith — Asked privately why they could not drive out the demon, the disciples hear that their lack of trust was the issue, and that even a mustard seed's worth could order a mountain to move.
+- [ ] MAT 20 vineyard: owner's generosity only. MAT 21 fig tree modest; v22 in context.
+  - **Matthew 20**
+    - Main idea: Jesus tells of a landowner who pays workers hired late in the day the same as those who worked from morning, and answers the grumblers that he is free to be generous.
+    - Main idea: On the road to Jerusalem Jesus again predicts his betrayal, mocking, crucifixion and resurrection, and then corrects James and John's mother when she asks for places of honor for her sons.
+    - Main idea: Leaving Jericho, two blind men keep shouting to Jesus for mercy despite the crowd's scolding, and he stops, touches their eyes, and they see and follow him.
+    - Takeaway: Resentment can grow when we compare ourselves with others who receive grace; the workers' complaint exposed envy, not injustice.
+    - Takeaway: James and John wanted glory without understanding the suffering Jesus was heading toward; asking to be near Jesus means sharing his path.
+    - Takeaway: Jesus overturns the usual model of power: among his followers, greatness means serving others rather than ruling over them.
+    - Takeaway: Jesus describes his own mission as serving and giving his life to set many free, which shapes the kind of servanthood he asks of his people.
+    - Takeaway: The blind men refused to be silenced by the crowd, and Jesus stopped for them and asked what they wanted, treating them as people, not interruptions.
+    - Theme: Generous Grace — The vineyard owner asks the complaining worker if he is allowed to do as he likes with his own money, and why goodness should make him jealous.
+    - Theme: Servant Leadership — Unlike rulers of the nations who lord it over people, Jesus says greatness among his followers is measured by serving, as he himself came to give his life for many.
+    - Theme: Persistent Prayer — Told to be quiet, the two blind men by the road cry out even louder for the Son of David to have mercy.
+  - **Matthew 21**
+    - Main idea: Jesus rides into Jerusalem on a donkey, fulfilling Zechariah's words about a humble king, while crowds spread cloaks and branches and praise him as the Son of David.
+    - Main idea: Jesus clears merchants and moneychangers from the temple, heals the blind and lame while children praise him, and then withers a leafy but fruitless fig tree, using it to teach his disciples about faith and prayer.
+    - Main idea: When the chief priests and elders question his authority, Jesus answers with a question about John and with parables of two sons and of tenants who kill the owner's son.
+    - Takeaway: Jesus entered the capital as a king, yet on a donkey rather than a warhorse, showing a kind of royal power marked by humility.
+    - Takeaway: Jesus' anger in the temple was directed at turning a house of prayer into a place of profit, and right after it he made room for the blind, the lame and children.
+    - Takeaway: When the disciples marveled at how fast the fig tree withered, Jesus did not explain the tree itself but used the moment to teach them about faith without doubting and believing prayer.
+    - Takeaway: Saying yes to God means little without doing his will, while a person who first refuses can still turn around and obey.
+    - Takeaway: The religious leaders refused a straight answer about John because they cared more about their position and the crowd's opinion than the truth.
+    - Theme: Humble Kingship — Quoting the prophet, Matthew presents Jesus as Zion's king arriving gently, seated on a donkey and its colt.
+    - Theme: True Worship — Jesus overturns the traders' tables, citing Scripture that God's house is for prayer, though they have made it a hideout for robbers.
+    - Theme: Rejection — Jesus quotes the psalm about the stone the builders threw out becoming the cornerstone, as the Lord's wonderful work.
+- [ ] MAT 22 wedding garment, Ps 110 question uninterpreted.
+  - **Matthew 22**
+    - Main idea: Jesus tells of a king whose invited guests refuse his son's wedding feast, so he fills the hall with people from the streets, though one guest without wedding clothes is thrown out.
+    - Main idea: Opponents try to trap Jesus with questions about paying taxes to Caesar and about marriage in the resurrection, and each time his answer leaves them amazed or silenced.
+    - Main idea: Asked for the greatest commandment, Jesus names love for God and love for neighbor, then stumps the Pharisees by asking how the Messiah can be both David's son and David's Lord.
+    - Takeaway: Some invited guests were not hostile, just busy with farms and business; ordinary distractions can lead people to brush off God's invitation.
+    - Takeaway: The king's invitation went out to everyone on the roads, good and bad alike, which shows how wide God's welcome is.
+    - Takeaway: The coin carried Caesar's image and name, so it could go back to him; yet Jesus sets what is owed to God right alongside it, so paying the state never cancels what we owe God.
+    - Takeaway: Jesus says the Sadducees erred by not knowing Scripture or God's power; resurrection life will not simply be this life continued.
+    - Takeaway: All of God's law and the prophets' teaching rest on two loves, one for God with everything we are and one for neighbor as ourselves.
+    - Theme: God's Invitation — After the first guests refuse, the king sends servants out to the main roads to invite everyone they meet to the wedding.
+    - Theme: Resurrection — Answering the Sadducees, Jesus says they misunderstand Scripture and God's power, and that God introduced himself to Abraham, Isaac and Jacob as the God of the living.
+    - Theme: Love — Asked about the great commandment, Jesus names wholehearted love for the Lord first and love for a neighbor second, saying the entire law and prophets depend on these.
+- [ ] MAT 24-25: no end-times scheme; "this generation", "least of these" open.
+  - **Matthew 24**
+    - Main idea: After Jesus predicts the temple will be torn down stone by stone, his disciples ask him privately on the Mount of Olives when this will happen and what will signal his coming and the end of the world.
+    - Main idea: Jesus warns of deceivers, wars, famines, persecution and a coming great tribulation, urging his followers not to be misled and to hold on, and he describes the Son of man arriving in glory.
+    - Main idea: Since only the Father knows the day and hour, Jesus urges constant readiness, comparing his return to Noah's flood, a thief at night, and a master checking on his servants.
+    - Takeaway: Jesus' first concern was not that his followers decode a timeline but that they avoid being deceived by people claiming to speak for him.
+    - Takeaway: Wars and disasters can be frightening, but Jesus told his followers not to panic, since such things do not by themselves mean the end has arrived.
+    - Takeaway: When wrongdoing spreads, love can grow cold; Jesus calls his people to keep enduring and stay faithful through hard seasons.
+    - Takeaway: Jesus plainly says no one but the Father knows the day or hour, a caution against anyone who claims to predict it.
+    - Takeaway: Readiness looks like faithful, everyday service, caring for others as assigned, rather than assuming there is plenty of time and growing careless.
+    - Theme: Deception — Jesus warns that many will claim to be the Christ and false prophets will perform impressive signs, so convincing that even the chosen could nearly be misled.
+    - Theme: Endurance — Jesus foresees hatred, betrayal and spreading wickedness that cool the love of many, and says the person who stays the course to the finish is the one who is saved.
+    - Theme: Watchfulness — Because the hour of the Lord's coming is unknown, Jesus tells his disciples to stay alert.
+- [ ] MAT 28:19 baptism form not addressed.
+  - **Matthew 28**
+    - Main idea: At dawn after the Sabbath, two women named Mary find an angel at the open tomb who announces that Jesus has risen, and on their way to tell the disciples they meet Jesus himself.
+    - Main idea: The guards report what happened, and the chief priests pay them to spread a story that the disciples stole the body while the soldiers slept.
+    - Main idea: On a mountain in Galilee the risen Jesus, given all power in heaven and earth, sends the eleven to teach all nations and baptize them, and promises to be with them always, to the end of the world.
+    - Takeaway: The first people entrusted with the news of the resurrection were women who had stayed near Jesus to the end, and they ran off with both fear and joy.
+    - Takeaway: Jesus called the disciples who had abandoned him his brothers, a sign that his resurrection came with restoration, not rejection.
+    - Takeaway: Some of the disciples worshiped while others still had doubts, and Jesus gave his mission to the whole group; honest uncertainty did not disqualify them.
+    - Takeaway: The mission to teach and baptize every nation rests on Jesus' authority and comes with the assurance of his ongoing presence.
+    - Theme: Resurrection — The angel tells the women that Jesus is no longer in the tomb because he has risen just as he promised, and invites them to look.
+    - Theme: Christ's Authority — Approaching the eleven, Jesus declares that he has been given full authority over heaven and earth.
+    - Theme: Discipleship — The eleven are sent to teach every nation, baptizing people in the name of the Father, Son and Holy Ghost and teaching them to keep all Jesus commanded, with him present to the world's end.
+- [ ] PSA 87:4 glosses Rahab as Egypt — confirm.
+  - **Psalms 87**
+    - Main idea: The LORD founded Zion on his holy mountain and loves its gates more than any other place in Israel, so glorious things are said about this city of God.
+    - Main idea: God names nations once hostile or distant, such as Egypt (called Rahab), Babylon, Philistia, Tyre and Ethiopia, and records individuals from them as if they had been born in Zion.
+    - Main idea: The psalm ends with singers and musicians celebrating, declaring that all their sources of life and joy are found in Zion.
+    - Takeaway: God's people are wider than one nation. Even former enemies are named as belonging to God's city, a hopeful picture of welcome for outsiders.
+    - Takeaway: Belonging to God is something he records himself. The LORD keeps the register, and he decides who counts as born in his city.
+    - Takeaway: Worship flows naturally from belonging. Those counted as citizens respond with music and find their deepest refreshment in God's dwelling.
+    - Theme: City of God — Glorious things are said about Zion, which is called the city of God.
+    - Theme: Inclusion — Verse 4 lists Rahab, Babylon, Philistia, Tyre and Ethiopia among those who know God, a surprising roll call treating foreign peoples as native members of Zion.
+    - Theme: Source of Joy — Singers and instrument players declare that every one of their springs is found in Zion.
+- [ ] PSA 128, 144:15 blessings in context, not promises.
+  - **Psalms 128**
+    - Main idea: The person who reveres the LORD and lives by his ways is called blessed and will enjoy the results of their own work.
+    - Main idea: Home life is pictured as a flourishing vine and olive shoots around the table, painting what God's blessing on a reverent household can look like.
+    - Main idea: The psalm ends by asking for blessing from Zion, a long life that sees grandchildren, and peace resting on all of Israel.
+    - Takeaway: Reverence and daily conduct are tied together here: the blessing described belongs to people who both hold God in awe and actually walk in his ways.
+    - Takeaway: Being able to enjoy what your hands have earned is treated as a good gift, not something to take for granted.
+    - Takeaway: The table at home becomes a picture of blessing, suggesting that shared meals and family life matter to God.
+    - Takeaway: Blessing is meant to reach beyond the individual. The psalm hopes a family will live to see its city flourish and the whole nation at peace, so a good life is shared.
+    - Theme: Fear of God — Everyone who holds the LORD in awe and follows his paths is described as blessed.
+    - Theme: Family Flourishing — A reverent household is pictured with a fruitful vine beside the house and olive shoots circling the table.
+    - Theme: Legacy — The psalm hopes the blessing sent from Zion will last long enough to see grandchildren and a peaceful Israel.
+- [ ] PSA 98, 149 theme titles narrow ("Musical Praise", "Celebration"). PSA 137 theme "Weeping".
+  - **Psalms 98**
+    - Main idea: A new song is called for because the LORD has won a victory, shown his saving justice to the nations, and kept his loving promises to Israel for all to see.
+    - Main idea: All the earth is urged to shout for joy and make loud music to the LORD the King with harps, voices, trumpets and horns.
+    - Main idea: The sea, rivers, hills and everyone living on earth are pictured celebrating before the LORD, who is coming to govern the world and its peoples fairly.
+    - Takeaway: Fresh acts of God call for fresh praise. The new song is a response to what he has actually done, not routine words.
+    - Takeaway: God's faithfulness to Israel became a display for the whole world; his loyalty to his promises was meant to be seen by every nation.
+    - Takeaway: Fair judgment is good news. Creation rejoices at God's coming because he will set things right with equity.
+    - Theme: Salvation — Every corner of the earth has seen how God saved, after he remembered his mercy and faithfulness toward Israel.
+    - Theme: Musical Praise — Everyone is summoned to shout and make music with harp, trumpets and horn before the LORD as King.
+    - Theme: Creation's Joy — The rivers are pictured clapping their hands and the hills singing together before the LORD.
+  - **Psalms 137**
+    - Main idea: Exiled Israelites sit weeping by Babylon's rivers, hanging up their harps when their captors mockingly demand cheerful songs about Zion.
+    - Main idea: The psalmist swears never to forget Jerusalem, wishing his hand and tongue would fail if he ever stopped treasuring it above every joy.
+    - Main idea: In bitter grief he asks God to remember Edom's cheering at Jerusalem's fall and calls down shocking retribution on Babylon for what it did.
+    - Takeaway: Scripture makes room for grief so deep that singing feels impossible; faith here sounds like tears, not forced cheerfulness.
+    - Takeaway: Being mocked in the middle of loss adds a second wound, and the psalm honestly records how cruel that demand felt.
+    - Takeaway: Loyal memory is a form of faithfulness; the exiles refuse to let a foreign land erase their love for the place of God's worship.
+    - Takeaway: The closing curse is painful to read; it shows raw rage handed to God in prayer and asks him to judge, rather than offering a model for how to treat enemies.
+    - Theme: Weeping — By the rivers of Babylon the exiles sat weeping over Zion and hung their harps on the willows.
+    - Theme: Exile — The captors' taunting demand for a Zion song exposes the exiles' dilemma: songs that belong to the LORD's worship feel impossible to offer on foreign soil.
+    - Theme: Cry for Justice — The psalmist asks the LORD to remember how the Edomites urged that Jerusalem be torn down to its foundations.
+- [ ] Job replacements attribute speech to speakers; JOB 21 theme "Unpunished Wickedness".
+  - **Job 21**
+    - Main idea: Job asks his friends simply to listen closely, saying their attention would be real comfort, and explains that his complaint is aimed at God and makes him tremble when he thinks of it.
+    - Main idea: Job challenges the friends' theory by describing wicked people who live long, raise thriving families and herds, enjoy music and wealth and die quickly and peacefully, though they tell God to leave them alone.
+    - Main idea: Job points out that the wicked and the content often die alike and are honored at their burials, so the friends' answers are empty and false.
+    - Takeaway: Listening can be a gift of comfort in itself. Job asks his friends simply to hear him, which is often what hurting people need most.
+    - Takeaway: Job notices that wicked people sometimes thrive. Faith does not require pretending the world is fairer than it is.
+    - Takeaway: Some people reject God because they see no profit in prayer. Treating God only as a means to benefits is a shallow view of him.
+    - Takeaway: Job asks whether anyone can teach God knowledge. Even while challenging his friends, he acknowledges that God is the ultimate judge.
+    - Takeaway: Explanations that ignore real evidence leave people uncomforted. Honest answers must deal with life as it actually is.
+    - Theme: Unpunished Wickedness — Job asks why evil people reach old age and power, see their children thrive in safe homes, enjoy music and cattle, and then die peacefully after a prosperous life.
+    - Theme: Rejecting God
+    - Theme: Empty Answers — Job asks how his friends can comfort him with nonsense when their answers are full of falsehood.
+- [ ] 1CH 2-3 genealogy items descriptive only.
+  - **1 Chronicles 2**
+    - Main idea: The genealogy begins by naming Jacob's twelve sons, then narrows to Judah's descendants, noting his sons' deaths and Tamar's twins and recalling Achar, whose theft of devoted goods troubled Israel.
+    - Main idea: Through Hezron and Ram the line runs to Boaz, Jesse and finally David, the seventh son, along with his sisters and their famous warrior sons.
+    - Main idea: The rest of the chapter traces other branches of Hezron's family through Jerahmeel and Caleb, linking them to towns such as Bethlehem and Kirjath-jearim.
+    - Takeaway: After naming all twelve sons of Israel, the chronicler turns first to a detailed record of Judah's family, even though it openly includes Er's evil and Achar's theft. God's plans kept moving through flawed families, not polished ones.
+    - Takeaway: David appears as the youngest of seven brothers. The detail quietly reminds readers that God often chooses people others would overlook.
+    - Takeaway: An Egyptian servant named Jarha married into Sheshan's family and carried on its line for many generations. Outsiders became part of Judah's story in ordinary, family ways.
+    - Takeaway: Several men in Jerahmeel's line are noted as dying childless, and Sheshan had only daughters. The record still names them, a reminder that a life matters to God even when no heir follows.
+    - Theme: Accountability — Er, Judah's firstborn, did evil before the LORD and was put to death, showing God does not overlook wrongdoing even in the chosen tribe.
+    - Theme: Royal Lineage — The family line runs from Ram through Nahshon, Boaz, Obed and Jesse to David, carefully placing him among Judah's leaders.
+    - Theme: Family Roots
+- [ ] JDG 14, ECC 2, SNG 1-8: wording looser than verse; Song speaker attributions are interpretive.
+  - **Judges 14**
+    - Main idea: Samson sees a Philistine woman in Timnah and insists his parents arrange the marriage despite their objection, though the narrator says God was using it to confront the Philistines who ruled Israel.
+    - Main idea: On the way to Timnah the Spirit enables Samson to tear apart a lion barehanded; later he finds honey in its carcass, eats it and secretly shares it with his parents.
+    - Main idea: At his wedding feast Samson poses a riddle; his bride, threatened by the guests, pressures him into revealing it, and he angrily kills thirty men to pay the bet.
+    - Takeaway: Samson's request was driven by what pleased his eyes, and he waved off his parents' concerns. Decisions made purely on attraction often carry hidden costs.
+    - Takeaway: God can work his purposes even through flawed human choices, yet the chapter does not suggest those choices were wise or right.
+    - Takeaway: Samson casually ignored his Nazirite boundaries by touching a carcass and keeping secrets. Gifts from God do not automatically produce personal integrity.
+    - Takeaway: Threats, pressure and wounded pride turned a celebration into violence and a broken marriage, showing how quickly relationships unravel without trust.
+    - Theme: Self-Will — When his parents ask why he would marry a Philistine, Samson simply tells his father to get her because she pleases him.
+    - Theme: Providence — The narrator lets readers see what Samson's parents could not: behind his stubborn choice of a Timnite bride, the LORD was seeking an opening against Philistine rule.
+    - Theme: Betrayal — Samson's bride wept for seven days until he told her the riddle, and she passed it on to her people.
+  - **Ecclesiastes 2**
+    - Main idea: The Preacher tests pleasure, wine, great building projects, gardens, servants, treasure and music, holding nothing back, yet finds it all empty and unprofitable in the end.
+    - Main idea: Comparing wisdom with folly, he admits wisdom is far better, like light over darkness, but is troubled that the wise and the fool both die and are forgotten.
+    - Main idea: Facing the fact that his achievements will pass to an unknown heir, the Preacher grows bitter about his work, yet concludes that simple enjoyment is a gift from God, who rewards the pleasing.
+    - Takeaway: Having everything we want does not satisfy the deepest longings of the heart; even unlimited pleasure and achievement left the Preacher feeling empty.
+    - Takeaway: Wisdom clearly beats foolishness, like seeing in daylight, but the Preacher notes that death ends both and neither is remembered, so wisdom has to be valued for more than lasting fame.
+    - Takeaway: Working only to build up wealth can become a source of sleepless anxiety, especially when we realize we cannot control who will inherit it.
+    - Takeaway: Ordinary pleasures like eating, drinking and finding satisfaction in work are presented as gifts from God, not as distractions to be despised.
+    - Takeaway: The ability to truly enjoy what we have is itself something God gives, which suggests contentment depends on him rather than on possessions.
+    - Theme: Empty Pleasure — Verses 10-11 tell how the Preacher denied himself no pleasure, yet looking back on his works he found no lasting profit.
+    - Theme: Gift of Enjoyment — Verse 24 says nothing is better than eating, drinking and finding good in one's work, and this comes from God's hand.
+    - Theme: Mortality
+  - **Song of Solomon 1**
+    - Main idea: The book opens with the woman voicing her longing for her beloved's affection, praising his reputation, and picturing the companions who share her delight in him.
+    - Main idea: She tells the city women that sun-darkened skin does not make her less lovely, explains that her brothers made her tend vineyards, and asks her beloved where he pastures his flock at midday.
+    - Main idea: The lovers then exchange admiring words, comparing each other to fine horses, jewels, fragrant myrrh and blossoms, and delighting in their shared green bed and cedar-beamed home.
+    - Takeaway: Scripture includes a whole book celebrating romantic love, which shows that desire and delight between lovers are part of the good world God made.
+    - Takeaway: The woman speaks honestly about feeling looked down on for her appearance, yet she affirms her own beauty, a reminder that worth is not defined by others' disapproval.
+    - Takeaway: Love grows through words of admiration and appreciation spoken openly to one another.
+    - Takeaway: Longing to be near the one you love, and seeking them out, is presented as a natural and honest part of real affection.
+    - Theme: Desire
+    - Theme: Self-Worth — The woman says her sunburned skin is dark yet attractive, like Kedar's tents, and explains it came from family anger that put her to work in the vineyards.
+    - Theme: Mutual Admiration — Verses 15-16 show the lovers each calling the other beautiful, with him praising her dove-like eyes.
+- [ ] 2KI 13 arrow-striking read as limited persistence (interpretive). 1PE 3-4 passages described generally.
+  - **2 Kings 13**
+    - Main idea: Jehoahaz of Israel continues Jeroboam's sins and suffers under Syria, yet when he pleads with the LORD, God sees the oppression and sends relief.
+    - Main idea: Jehoash becomes king, and the dying Elisha has him shoot an arrow and strike the ground, then rebukes him for stopping at three strikes, limiting his victories over Syria.
+    - Main idea: After Elisha is buried, a corpse thrown into his tomb comes back to life, and the LORD, remembering his covenant with Abraham, Isaac and Jacob, lets Jehoash win back Israel's towns in three battles.
+    - Takeaway: God listens even to flawed people who cry out to him. Jehoahaz did evil, yet the LORD heard his plea because he saw Israel's suffering.
+    - Takeaway: Relief from trouble does not always lead to change. Israel was rescued from Syria and still held on to the same idolatry.
+    - Takeaway: Half-hearted response can limit what we experience. The king's three tired strikes on the ground revealed a lack of eager faith in God's promised victory.
+    - Takeaway: God's mercy is rooted in his own faithfulness, not in his people's performance. He spared Israel because of his promises to their ancestors.
+    - Takeaway: God's power is not limited by a prophet's death. The life-giving miracle at Elisha's tomb pointed to the LORD who had worked through him.
+    - Theme: Answered Prayer — Jehoahaz pleads with the LORD, and the LORD listens because he sees how harshly Syria is oppressing Israel.
+    - Theme: Persistence — King Joash strikes the ground with arrows only three times, and the dying Elisha is angry, explaining that a fuller effort would have meant total defeat of Syria rather than limited wins.
+    - Theme: Covenant Mercy — The LORD holds back from destroying Israel because of his covenant with Abraham, Isaac and Jacob, and Joash regains the lost cities.
+  - **1 Peter 3**
+    - Main idea: Wives are encouraged to win unbelieving husbands through godly conduct and inner character rather than outward adornment, and husbands are told to honor their wives with understanding as fellow heirs of grace.
+    - Main idea: All believers are called to unity, compassion and humility, repaying insults with blessing and pursuing peace, since the Lord watches over the righteous and hears their prayers.
+    - Main idea: Peter prepares readers for undeserved suffering by telling them to keep Christ set apart in their hearts, answer questions about their hope gently, and remember that Christ himself suffered and is now exalted.
+    - Takeaway: Peter shifts attention from hairstyles, gold and clothing to the hidden person of the heart. A settled, unassuming character is what God values highly, and it never wears out.
+    - Takeaway: How a husband treats his wife matters to God so much that it affects his prayers. Marriage is a partnership of shared grace, not domination.
+    - Takeaway: Responding to insults with blessing breaks the cycle of revenge. Peter presents this as part of the calling of every believer.
+    - Takeaway: A clear conscience matters when believers are slandered. Peter hopes that their good conduct in Christ will leave false accusers ashamed, so a consistent life backs up the reason they give for their hope.
+    - Takeaway: Christ's death was the innocent suffering for the guilty to bring us to God. Since he now sits at God's right hand over every power, suffering believers follow a Lord who has already prevailed.
+    - Theme: Inner Beauty — Peter moves the idea of adornment away from braided hair and gold to the hidden person of the heart, whose meek and quiet spirit God counts as very costly.
+    - Theme: Blessing — Rather than trading evil for evil, believers are called to answer hostility with blessing, a calling that itself leads to inheriting a blessing.
+    - Theme: Ready Witness — Believers should honor Christ as Lord in their hearts and always be ready to give a reason for their hope, gently and respectfully.
+- [ ] DAN 10 prince of Persia/Michael described only. DAN 7, 8, 11, 12, EZK 38-39 visions, no scheme; DAN 12 "time, times" not timed.
+  - **Daniel 10**
+    - Main idea: After three weeks of mourning by the Tigris, Daniel alone sees a radiant man in linen, while his companions flee in terror and he collapses, drained of all strength.
+    - Main idea: A hand raises the trembling Daniel, and the visitor says that his prayer was heard from the first day but that conflict with the prince of Persia delayed him until Michael helped.
+    - Main idea: Daniel, speechless and breathless, is touched and strengthened again, and the messenger says he must go back to contend with the prince of Persia and then Greece, with only Michael standing beside him.
+    - Takeaway: Daniel was heard from the first day he humbled himself to understand, even though the answer took three weeks to arrive; a delay is not the same as being ignored.
+    - Takeaway: The chapter hints at unseen conflict behind earthly kingdoms, suggesting that human history is not the whole picture of what is going on.
+    - Takeaway: God's messenger repeatedly touched and strengthened Daniel, showing that God does not just give hard revelations but also gives the strength to bear them.
+    - Takeaway: Being called greatly loved did not make Daniel feel strong; the reassurance came to him at his weakest, when he had no breath left.
+    - Theme: Heard Prayer — The messenger tells Daniel not to fear, because from the first day he set his heart to understand and humble himself, his words were heard.
+    - Theme: Spiritual Conflict — An unseen power tied to the Persian kingdom blocked the messenger for twenty-one days until Michael, a chief prince, came alongside, and further struggle with Persia and Greece lies ahead.
+    - Theme: Divine Encouragement — Daniel, with no strength left and unable to speak, is touched again and told not to fear but to be strong, and he finds he can talk.
+  - **Daniel 7**
+    - Main idea: In a night vision, Daniel sees four strange beasts rise from a storm-tossed sea, ending with a terrifying fourth beast with iron teeth, ten horns and a small horn that boasts.
+    - Main idea: The scene shifts to heaven, where the Ancient of days takes his throne, the books are opened, the boastful horn's beast is destroyed, and a figure like a son of man receives an everlasting kingdom.
+    - Main idea: A heavenly attendant explains that the beasts are kings, the little horn will oppress the holy ones for a set time, and then judgment will give the kingdom to God's people forever.
+    - Takeaway: The beastly powers in the vision look overwhelming, yet they are judged in a single scene before God's throne, which puts frightening world events in a larger perspective.
+    - Takeaway: The oppression of the holy ones is real but limited to a set period; the vision does not pretend suffering is absent, but it insists suffering is not the final word.
+    - Takeaway: The everlasting kingdom given to the son of man figure contrasts with every temporary empire. Jesus later took 'Son of Man' as his own title, and many Christians see that connection here.
+    - Takeaway: Daniel did not hide his distress or pretend to understand everything; he asked questions and held what he saw in his heart, an honest response to hard revelation.
+    - Takeaway: The promise that God's people will share in his kingdom shows that God's purpose includes not just defeating evil but restoring those who belong to him.
+    - Theme: Divine Judgment — The Ancient of Days takes his seat on a fiery throne, countless attendants serve him, the court sits, and the books are opened.
+    - Theme: Eternal Kingdom — One like a son of man is brought before the Ancient of Days and given a rule over all peoples that no later power will end.
+    - Theme: Persecution — The arrogant horn speaks against the Most High and wears down his holy ones for a limited period of time.
+  - **Ezekiel 38**
+    - Main idea: Ezekiel is told to denounce Gog of Magog, whom God will lead out with a mixed coalition of nations and cavalry, to invade a restored land in a distant future like a storm cloud.
+    - Main idea: Gog schemes to plunder Israel's peaceful, unwalled villages for their goods, while other trading nations ask whether he has come only to seize loot.
+    - Main idea: When Gog attacks, the LORD responds with an earthquake, confusion among the invaders, plague, hail, fire and sulfur, so that many nations will recognize who he is.
+    - Takeaway: The vision portrays even the largest coalition of hostile powers as under God's control, led out with hooks in its jaws rather than acting independently.
+    - Takeaway: Gog's plan begins with an evil thought about taking advantage of people who seem defenseless, showing how greed often targets the vulnerable.
+    - Takeaway: Israel's safety in this vision rests on the LORD defending them, not on walls or weapons, since they live in open villages without gates.
+    - Takeaway: The stated purpose of these events is that the nations would come to know God, revealing that his judgments aim at making himself known.
+    - Theme: God's Sovereignty — The LORD says he will turn Gog around, put hooks in his jaws and bring him out with his whole armored army.
+    - Theme: Greed — Gog plans to go up against unwalled villages of people living quietly at rest, without bars or gates, in order to plunder them.
+    - Theme: God's Holiness — By drawing Gog against the land and then dealing with him, God intends to display his holiness in front of the nations so they recognize who he is.
+  - **Daniel 12**
+    - Main idea: The vision's climax sets a period of unprecedented distress alongside protection for Michael's people, a coming awakening of the dead to very different outcomes, and an instruction for Daniel to keep the book closed.
+    - Main idea: Two figures ask the man in linen how long it will be; he swears by the One who lives forever that it will be a time, times and a half, and Daniel, not understanding, is told the words stay sealed while many are purified.
+    - Main idea: The chapter closes with puzzling day counts, a blessing on those who persevere, and a personal promise that Daniel will rest and rise to his reward at the end.
+    - Takeaway: The passage speaks of waking from the dust to different outcomes, implying that how people live carries lasting significance beyond death, while leaving many details unexplained.
+    - Takeaway: Those who are wise and lead others toward righteousness are given a lasting, shining honor, suggesting that helping others toward God has eternal significance.
+    - Takeaway: Even Daniel, after all his visions, admitted he did not understand, which invites humility about how much anyone can know of the future.
+    - Takeaway: Faithful waiting is blessed; the call is less about calculating dates than about remaining steadfast until the end.
+    - Takeaway: Daniel's final instruction was simply to go his way, rest and trust that he would rise to receive his allotted place, a quiet hope for an ordinary faithful life.
+    - Theme: Final Destiny — Sleepers in the dust of the earth wake to two different ends, and Daniel is told he will rest and then stand in his appointed lot.
+    - Theme: Deliverance — In an unequaled time of distress, Michael arises and everyone found written in the book is rescued.
+    - Theme: Faithful Waiting — A blessing is pronounced on the one who keeps waiting and reaches the one thousand three hundred thirty-five days.
+- [ ] EZK 38 "distant future" paraphrases "after many days/latter years".
+  - **Ezekiel 38**
+    - Main idea: Ezekiel is told to denounce Gog of Magog, whom God will lead out with a mixed coalition of nations and cavalry, to invade a restored land in a distant future like a storm cloud.
+    - Main idea: Gog schemes to plunder Israel's peaceful, unwalled villages for their goods, while other trading nations ask whether he has come only to seize loot.
+    - Main idea: When Gog attacks, the LORD responds with an earthquake, confusion among the invaders, plague, hail, fire and sulfur, so that many nations will recognize who he is.
+    - Takeaway: The vision portrays even the largest coalition of hostile powers as under God's control, led out with hooks in its jaws rather than acting independently.
+    - Takeaway: Gog's plan begins with an evil thought about taking advantage of people who seem defenseless, showing how greed often targets the vulnerable.
+    - Takeaway: Israel's safety in this vision rests on the LORD defending them, not on walls or weapons, since they live in open villages without gates.
+    - Takeaway: The stated purpose of these events is that the nations would come to know God, revealing that his judgments aim at making himself known.
+    - Theme: God's Sovereignty — The LORD says he will turn Gog around, put hooks in his jaws and bring him out with his whole armored army.
+    - Theme: Greed — Gog plans to go up against unwalled villages of people living quietly at rest, without bars or gates, in order to plunder them.
+    - Theme: God's Holiness — By drawing Gog against the land and then dealing with him, God intends to display his holiness in front of the nations so they recognize who he is.
+- [ ] JHN 3:5 water and Spirit; 16-21 choice vs response — unsettled.
+  - **John 3**
+    - Main idea: Nicodemus, a respected Pharisee, visits Jesus at night and learns that no one can see God's kingdom without a new birth brought about by the Spirit.
+    - Main idea: Jesus links his coming from heaven to the bronze serpent Moses lifted up, explains that God sent his Son out of love to rescue, and says people prefer darkness or light by their deeds.
+    - Main idea: When his followers worry that crowds are leaving for Jesus, John the Baptist rejoices like a groom's friend and says Jesus must grow greater while he becomes less.
+    - Takeaway: Spiritual life is not something even a learned religious leader can produce by effort or knowledge; it is a fresh start that comes from God's Spirit.
+    - Takeaway: The motive behind God sending his Son is love for the whole world, and his purpose was rescue, not to pile up condemnation on people.
+    - Takeaway: People sometimes avoid Jesus not because evidence is lacking but because they would rather keep their actions hidden; honesty about ourselves draws us toward the light.
+    - Takeaway: Nicodemus came with honest questions, and Jesus engaged him patiently, showing that sincere seeking and even confusion have a place on the road to faith.
+    - Takeaway: John the Baptist found joy, not jealousy, in seeing Jesus gain followers, a healthy example for anyone tempted to compare their influence with others.
+    - Theme: New Birth — In verse 3 Jesus tells Nicodemus that a person needs to be born anew before they can even see the kingdom of God.
+    - Theme: God's Love — Jesus explains that the Father's love for the world is the reason the Son was given, so that believers are spared ruin and the purpose of the sending is rescue rather than a verdict.
+    - Theme: Humility — In verse 30 John the Baptist says that Jesus' importance must keep growing while his own shrinks.
+- [ ] JHN 5:3b-4, 7:53-8:11 textual; noted gently. JHN 8:44 not to label any ethnic group.
+  - **John 5**
+    - Main idea: At the pool of Bethesda Jesus heals a man who had been ill for thirty-eight years, telling him to get up, take up his bed and walk, and it happens on the Sabbath.
+    - Main idea: Leaders object that the healed man carries his mat on the Sabbath and seek to kill Jesus, who answers that he works as his Father works and the Son gives life and judges.
+    - Main idea: Jesus lists the witnesses who back his claims, including John the Baptist, his own works, the Father and the Scriptures, yet his listeners still refuse to come to him for life.
+    - Takeaway: Jesus noticed a man who had been waiting for decades with no one to help him, a sign that he sees the people everyone else steps past.
+    - Takeaway: Rule keeping can become so important that people miss a miracle right in front of them; the leaders cared more about a carried mat than a healed man.
+    - Takeaway: Jesus presents eternal life as something a person can already hold: those who listen to him and trust the Father who sent him have crossed over from death and will not face condemnation.
+    - Takeaway: It is possible to study Scripture closely and still miss its point; Jesus said the Scriptures testify about him, yet his hearers would not come to him.
+    - Takeaway: Craving approval from other people can block faith, because a heart fixed on human praise struggles to value the honor that comes from God alone.
+    - Theme: Healing — Verses 8-9 show Jesus telling a man disabled for thirty-eight years to stand, take his bed and walk, and he does so at once.
+    - Theme: Divine Sonship — Verse 19 has Jesus explaining that the Son does nothing on his own but does exactly what he sees the Father doing.
+    - Theme: Eternal Life — In verse 24 Jesus says that whoever hears his word and believes the Sender possesses everlasting life and has moved from death into life.
+  - **John 8**
+    - Main idea: Religious leaders drag before Jesus a woman caught in adultery to trap him, but he invites anyone without sin to throw the first stone; they leave one by one, and he sends her away uncondemned, telling her to stop sinning.
+    - Main idea: Jesus presents himself as the light that guides followers into life; when the Pharisees object that he vouches only for himself, he points to the Father as a second witness and warns that unbelief leaves people in their sins.
+    - Main idea: Jesus says the truth he gives sets people free from slavery to sin, argues that his opponents do not truly act like Abraham's children, and claims to exist before Abraham, prompting them to pick up stones.
+    - Takeaway: Jesus refused both to excuse the woman's sin and to crush her with condemnation; he offered mercy and a new direction together.
+    - Takeaway: Before pointing fingers at someone else's failure, it is wise to take an honest look at our own record, as the accusers were forced to do.
+    - Takeaway: Following Jesus means not stumbling around in moral and spiritual darkness, because he gives a light that leads to real life.
+    - Takeaway: Real freedom is not just about outward circumstances; Jesus taught that anyone who keeps on sinning is enslaved, and only the Son can truly release them.
+    - Takeaway: Religious heritage alone does not make someone God's child; Jesus said the true sign is loving the One God sent and living as Abraham did.
+    - Theme: Mercy — Verse 11 records Jesus telling the woman that he does not condemn her either, then sending her off to leave her sin behind.
+    - Theme: Freedom — Verse 36 promises that when the Son releases someone from sin's bondage, that person is free in reality.
+    - Theme: Christ's Eternity — In verse 58 Jesus claims that he already existed, as the ever-present I AM, before Abraham was ever born.
+- [ ] JHN 6:37,44,65; 6:51-58; 10:26-29; 12:37-40; 15:6; 17 — predestination/sacrament/security debates left open.
+  - **John 6**
+    - Main idea: Near Passover, Jesus feeds a crowd of about five thousand men from a boy's five barley loaves and two fish, then slips away when the people want to force him to be king.
+    - Main idea: That night Jesus comes to his frightened disciples walking on the stormy sea, tells them not to fear, and the boat immediately reaches the shore.
+    - Main idea: The crowd chases Jesus for more bread, and he teaches that he is the bread from heaven; many disciples turn away over this hard saying, while Peter and the twelve stay.
+    - Takeaway: Small, ordinary resources handed over to Jesus can become far more than expected; a boy's lunch fed thousands with leftovers to spare.
+    - Takeaway: People can follow Jesus for what they hope to get from him rather than for who he is, and he gently but firmly points them beyond full stomachs to lasting life.
+    - Takeaway: Jesus redefined the work God wants from people: before anything else, it is to trust the One the Father has sent.
+    - Takeaway: Jesus promised that anyone who comes to him will not be turned away, a steady comfort for those who fear they are too far gone.
+    - Takeaway: Even when Jesus' teaching is hard to grasp and others walk away, honest faith can say with Peter that his words alone lead to eternal life.
+    - Theme: Provision — Verses 11-13 show Jesus giving thanks and distributing a few loaves and fish until everyone is full and twelve baskets of leftovers remain.
+    - Theme: Spiritual Nourishment — Jesus names himself the bread that gives life, so that coming to him and believing ends a person's deepest hunger and thirst.
+    - Theme: Commitment — Verse 68 records Peter answering that there is nowhere else to turn, since Jesus holds the words that bring eternal life.
+- [ ] JHN 13 foot washing as example of service, not rite position. JHN 14:6 stated plainly; 14:28 debated.
+  - **John 13**
+    - Main idea: Knowing his hour has come, Jesus gets up from the meal, wraps a towel around himself and washes his disciples' feet, including a protesting Peter, as an example of humble service.
+    - Main idea: Deeply troubled, Jesus announces that one of the twelve will betray him, identifies Judas by handing him a piece of bread, and Judas leaves into the night.
+    - Main idea: With Judas gone, Jesus speaks of the glory now unfolding, leaves his followers a new instruction about loving each other, and tells a self-assured Peter that he will deny him three times before dawn.
+    - Takeaway: Jesus knew he had all authority from the Father, and that security freed him to take the lowest servant's role rather than guard his status.
+    - Takeaway: Receiving care from Jesus can be harder than giving it; Peter's resistance shows that pride sometimes hides inside apparent humility.
+    - Takeaway: Knowing the right thing is not enough; Jesus said blessing comes to those who actually put his example of service into practice.
+    - Takeaway: Jesus washed the feet of the man he knew would betray him, showing a love that does not wait for people to deserve it.
+    - Takeaway: The clearest sign that people follow Jesus is not their knowledge or activity but the way they love one another as he loved them.
+    - Theme: Humble Service — Having washed the disciples' feet, their Lord and Teacher says he has set a pattern and that they ought to wash one another's feet.
+    - Theme: Betrayal — Verses 26-27 show Jesus handing Judas a dipped piece of bread, after which Satan enters Judas and he goes out.
+    - Theme: Love — In verse 34 Jesus gives a new command for his followers to love each other in the same way he has loved them.
+  - **John 14**
+    - Main idea: Jesus calms his anxious disciples by saying he is going to prepare a place for them in his Father's house and will return to take them to be with him.
+    - Main idea: Thomas asks about the way, and Jesus says he is the way to the Father; Philip asks to see the Father, and Jesus replies that knowing him is seeing the Father, and promises answered prayer in his name.
+    - Main idea: Jesus promises another Comforter, the Spirit of truth, who will live in his followers and teach them, and he leaves them a peace unlike anything the world gives.
+    - Takeaway: Jesus' answer to troubled hearts is not a technique but himself; he invites his friends to trust him just as they trust God.
+    - Takeaway: Christian hope about the future is personal at its core: the best part of the promise is being with Jesus where he is.
+    - Takeaway: If people want to know what God is like, Jesus points them to himself; his words and actions show the Father's character.
+    - Takeaway: Love for Jesus and obedience to him go together; Jesus linked keeping his words with the Father and Son making their home with that person.
+    - Takeaway: The peace Jesus offers does not depend on calm circumstances, since he gave it on the night before his arrest while his friends were afraid.
+    - Theme: Assurance — Jesus urges his troubled disciples to trust him, explaining that there is abundant room in his Father's house and that he is going to make a place ready and will return for them.
+    - Theme: Knowing the Father — Jesus says he is the way, truth and life, and that anyone who has seen him has seen the Father, answering Thomas and Philip.
+    - Theme: Holy Spirit — Jesus says the Father will send the Comforter, the Holy Ghost, in his name to teach the disciples everything and bring his words back to their minds.
+- [ ] JHN 15:7, 16:23-24 not blank-cheque prayer promises.
+  - **John 15**
+    - Main idea: Jesus calls himself the true vine and his Father the husbandman who tends it, urging his disciples to abide in him like branches, because without him they can do nothing.
+    - Main idea: Jesus calls his disciples to remain in his love by keeping his commands, above all to love one another, and he names them his friends rather than servants.
+    - Main idea: Jesus warns that the world will hate his followers as it hated him, but promises that the Spirit of truth will testify about him and that they too will bear witness.
+    - Takeaway: A fruitful life with God is less about straining harder and more about staying close to Jesus, the way a branch draws everything it needs from the vine.
+    - Takeaway: God's pruning can feel like loss, yet the text presents it as the careful work of a gardener aiming for more fruit, not as rejection.
+    - Takeaway: Jesus wants his followers to share his own joy in full, which suggests obedience to him leads toward gladness rather than grim duty.
+    - Takeaway: The highest form of love is giving up one's life for friends, and Jesus invites people into that kind of friendship with himself, sharing openly what the Father told him.
+    - Takeaway: Opposition for following Jesus is not a sign that something has gone wrong; he told his friends to expect the same treatment he received.
+    - Theme: Abiding — Verse 5 pictures Jesus as the vine and his followers as branches who bear plenty of fruit by staying joined to him, but nothing without him.
+    - Theme: Friendship — In verse 15 Jesus says he no longer calls the disciples servants but friends, because he has shared with them everything from the Father.
+    - Theme: Persecution — Verse 18 reminds the disciples that if the world hates them, it hated Jesus first.
+- [ ] ZEC 12 pierced one described neutrally, Gospel link not stated. ZEC 6 Branch — no Christological claim.
+  - **Zechariah 12**
+    - Main idea: The LORD who stretched out the heavens and formed the human spirit announces that Jerusalem will become like a heavy stone and a staggering cup to the nations that besiege it.
+    - Main idea: Judah's leaders draw strength from God, who saves the rural towns first so the royal house cannot boast over them, and makes even the weakest in Jerusalem as strong as David.
+    - Main idea: God pours out a spirit of grace and prayer on Jerusalem, the people look on the one they pierced, and grief spreads through the land with each family mourning separately.
+    - Takeaway: The God who made the heavens and earth also shapes the spirit inside every person, so both world events and inner lives are within his reach.
+    - Takeaway: God saves in a way that keeps one group from exalting itself over another, a reminder that his rescue humbles pride rather than feeding it.
+    - Takeaway: Sorrow over wrong is a gift as much as a choice: here it is God's poured-out spirit of grace and prayer that leads people to look at what they have done and grieve.
+    - Takeaway: John's Gospel sees the pierced one of this chapter in Jesus on the cross, which invites readers to look at his suffering with honest grief and repentance.
+    - Theme: God as Creator — The message comes from the one who stretched out the heavens, laid the foundation of the earth and formed the spirit inside each person.
+    - Theme: Divine Defense — On that day the LORD shields Jerusalem's residents, making even the weakest like David, and sets out to destroy every nation that attacks the city.
+    - Theme: Mourning — Those who look on the one they pierced will grieve as bitterly as for an only son, with every family weeping on its own.
+  - **Zechariah 6**
+    - Main idea: In the last night vision, four chariots pulled by different colored horses come out from between two bronze mountains and are sent out as the four spirits of heaven to patrol the earth.
+    - Main idea: Zechariah is told to collect silver and gold from exiles recently arrived from Babylon and shape crowns, which are to be set on the head of Joshua the high priest.
+    - Main idea: Joshua is told about a man named the Branch who will build the LORD's temple and rule as a priest on his throne, while people from far away come to help build if Israel obeys.
+    - Takeaway: Heavenly messengers who stand before the Lord of all the earth are sent out in every direction, picturing God's rule as reaching north, south and everywhere, not limited to Jerusalem.
+    - Takeaway: The vision says God's spirit has been put to rest in the north, suggesting that his justice brings settledness when he deals with oppressive powers.
+    - Takeaway: The crowns become a memorial in the temple, so the hope announced to Joshua is meant to be remembered and passed on, not just heard once.
+    - Takeaway: The promise that distant people will help build is tied to a clear condition: it will happen if Israel carefully obeys the voice of the LORD.
+    - Theme: Divine Oversight — Four chariots come out between brass mountains as spirits that stand before the Lord of all the earth and travel through it at his command.
+    - Theme: Priest and King — A man called the Branch will grow up from his own place, build the LORD's temple, and sit ruling on his throne, with peaceful counsel between his offices.
+    - Theme: Obedience — Those living far away will come and help build the temple, but the passage attaches a condition: the promise holds only if the people diligently listen to the LORD.
+- [ ] MIC 4, ZEC 14 future statements descriptive.
+  - **Micah 4**
+    - Main idea: Micah looks ahead to the last days, when the LORD's mountain will be raised high and many nations will come to learn his ways, turning weapons into farm tools and living in peace.
+    - Main idea: God promises to gather the lame, the scattered and the afflicted, turning them into a strong remnant over whom he will reign in Zion forever.
+    - Main idea: Zion is pictured as a woman in labor who must go to Babylon, yet there she will be rescued, and the nations gathered against her will be threshed like sheaves.
+    - Takeaway: Lasting peace in Micah's vision grows out of people learning God's ways. Swords become plowshares when nations come to be taught by him.
+    - Takeaway: The hope pictured here is simple and personal: everyone sitting safely under their own vine and fig tree with nothing to fear.
+    - Takeaway: God's future people are built from those the world counted out: the limping, the exiled and the hurt. Weakness is not a barrier to belonging.
+    - Takeaway: Other peoples follow their own gods, but Israel's choice here is to commit to the LORD for good. Faith is an allegiance chosen deliberately and kept up day after day, not a mood.
+    - Takeaway: Pain is not always a sign that hope is gone. Labor pains lead to birth, and even exile to Babylon becomes the place where God redeems.
+    - Theme: Peace — God will arbitrate among many peoples and correct powerful nations far away, so weapons become farm tools, war training ends, and each person rests unafraid under vine and fig tree.
+    - Theme: God's Instruction — Many nations will stream to the LORD's mountain, asking to be taught his ways and walk his paths, because his word goes out from Zion.
+    - Theme: Redemption — Daughter Zion will go to Babylon, and there the LORD will rescue and redeem her from her enemies' hand.
+  - **Zechariah 14**
+    - Main idea: On the coming day of the LORD, nations attack Jerusalem and take half of it, but the LORD himself fights them, splits the Mount of Olives, and opens an escape valley.
+    - Main idea: That day brings strange light at evening, living water flowing from Jerusalem year-round, and the LORD reigning as the one King over all the earth while the city is lifted up and dwells in safety.
+    - Main idea: Enemy nations are struck by plague and panic, survivors go up each year to worship the King at the Feast of Tabernacles, and even ordinary pots in Jerusalem become holy to the LORD.
+    - Takeaway: The chapter does not hide how severe the suffering of God's people can be, yet it insists that the story turns when the LORD himself steps in.
+    - Takeaway: God's rule is pictured as total and exclusive: there will be one LORD with one name, which challenges every rival loyalty in our lives.
+    - Takeaway: Light at evening and life-giving waters express hope that God can bring renewal precisely when things seem to be ending.
+    - Takeaway: Former enemies of Jerusalem end up worshiping the King, showing God's purpose to draw the nations to himself and not only to defeat them.
+    - Takeaway: When everyday things like horse bells and cooking pots are marked holy, the line between sacred and ordinary disappears, picturing a life fully devoted to God.
+    - Theme: God's Kingship — The LORD will be king over the whole earth with a single name, and survivors among the nations will go up yearly to bow to him and keep the feast of tabernacles.
+    - Theme: Renewal — Living waters will flow out from Jerusalem toward the eastern and western seas, continuing through both summer and winter.
+    - Theme: Holiness — Even horse bells and ordinary cooking pots in Jerusalem will be marked as devoted to the LORD, so that everyday objects count as sacred as temple bowls.
+- [ ] LUK 3 genealogy differs from Matthew; no harmonization asserted.
+  - **Luke 3**
+    - Main idea: In a specific moment of Roman and Jewish history, John the son of Zechariah begins calling people to be baptized as a sign of turning from sin, fulfilling Isaiah's words about a voice in the wilderness.
+    - Main idea: John warns the crowds that family descent from Abraham cannot save them, gives practical instructions to ordinary people, tax collectors and soldiers, and points ahead to someone far greater than himself, before Herod jails him.
+    - Main idea: After the crowds are baptized, Jesus is baptized and prays, the Spirit descends like a dove with the Father's affirming voice, and Luke traces his ancestry about thirty years on, back through David and Abraham to Adam.
+    - Takeaway: Real repentance shows up in daily choices like sharing clothes and food, charging fairly and refusing to bully or lie, not just in religious ceremony.
+    - Takeaway: Spiritual heritage cannot be inherited like a family name; John insists that each person must respond to God personally rather than lean on their ancestors.
+    - Takeaway: John knew his role and refused to inflate it, gladly pointing people away from himself toward the one who was mightier, a healthy model for anyone in ministry.
+    - Takeaway: By tracing Jesus back to Adam rather than only to Abraham, Luke hints that Jesus belongs to the whole human family and not to one nation alone.
+    - Theme: Repentance — John tells the crowds to produce lives that match a changed heart instead of trusting that Abraham is their ancestor.
+    - Theme: Humility — John says he baptizes only with water, while one stronger is coming whose sandal strap he is not worthy to untie.
+    - Theme: Sonship — As Jesus prays after his baptism, the Holy Spirit descends like a dove and heaven's voice declares delight in him as the beloved Son.
+- [ ] LUK 9:27, 12:10, 17:21, 22:36-38 left uninterpreted/open. LUK 10:19 to the seventy, not personal guarantee.
+  - **Luke 9**
+    - Main idea: Jesus sends the Twelve out to preach and heal, puzzles Herod, and then feeds a crowd of about five thousand men with five loaves and two fish, with twelve baskets left over.
+    - Main idea: Peter declares Jesus to be God's Messiah, and Jesus foretells his own suffering, death and resurrection, then tells his followers they must deny themselves and carry their cross every day.
+    - Main idea: On a mountain Jesus is transfigured and speaks with Moses and Elijah; afterward he heals a boy, rebukes his disciples' rivalry and harshness, and firmly sets out toward Jerusalem.
+    - Takeaway: When the disciples wanted to send the hungry crowd away, Jesus told them to feed it; he often works through what little his people have once they place it in his hands.
+    - Takeaway: Each person eventually has to answer for themselves who Jesus is, not just repeat what the crowds or the culture think about him.
+    - Takeaway: Following Jesus is a daily letting go of self-centered living, and holding tightly to life on our own terms ends up losing what matters most.
+    - Takeaway: While the disciples argued about who was greatest, Jesus held up a child, saying that greatness in his kingdom belongs to the one who counts least.
+    - Takeaway: James and John wanted fire to destroy an unwelcoming village, but Jesus rebuked them, showing that his mission is to save lives, not to punish people who reject him.
+    - Theme: Self-Denial — Jesus tells everyone that whoever wants to come after him must say no to self and shoulder a cross day after day.
+    - Theme: Divine Glory — Out of the cloud on the mountain, a voice names Jesus as God's beloved Son and commands the disciples to listen to him.
+    - Theme: True Greatness — Placing a child beside him, Jesus says whoever is least among them all is the one who is great.
+  - **Luke 10**
+    - Main idea: Jesus sends seventy followers ahead in pairs to bring peace, heal and announce God's kingdom, and warns of serious consequences for towns that reject his message.
+    - Main idea: The seventy return thrilled that demons obeyed them, but Jesus tells them to rejoice more that their names are written in heaven, and he thanks the Father for revealing truth to the childlike.
+    - Main idea: A lawyer asks what earns eternal life and who his neighbor is, and Jesus answers with the Samaritan who helps a wounded man, then visits Martha and Mary and prizes listening over busyness.
+    - Takeaway: Jesus describes the need for people to bring in God's harvest as huge and tells his followers to ask God to send workers, which makes prayer the starting point of mission instead of an afterthought.
+    - Takeaway: Spiritual success can become a source of pride; our deepest joy should rest on belonging to God, not on what we accomplish for him.
+    - Takeaway: Jesus is overflowing with joy when he thanks the Father for revealing truth to simple, humble people instead of the clever, a reminder that real understanding of God comes as a gift received with open hands.
+    - Takeaway: The lawyer wanted to define who counted as a neighbor, but Jesus turns the question around and asks who acted like one, so love is measured by the one who shows it rather than by who deserves it.
+    - Takeaway: Serving Jesus is good, but anxious busyness can crowd out the one thing that matters most, which is spending time listening to him.
+    - Theme: Mercy — The lawyer admits that the true neighbor was the one who took pity on the wounded man, and Jesus tells him to go and live the same way.
+    - Theme: Love — Asked how to gain eternal life, a lawyer sums up the law as loving the Lord with all heart, soul, strength and mind and loving his neighbor, and Jesus says to do this and live.
+    - Theme: Devotion — Jesus tells a worried Martha that she is fretting over many things when just one matters, and Mary's choice of it will not be stripped away.
+- [ ] LUK 12:35-48, 17:22-37, 21:5-36 no timeline; "this generation" debated.
+  - **Luke 12**
+    - Main idea: Jesus warns his followers against the hypocrisy of the Pharisees and tells them to fear God rather than people, since God knows and values even the smallest sparrow.
+    - Main idea: When a man asks Jesus to settle an inheritance, Jesus warns against greed with a story of a rich fool, then tells his disciples not to worry but to seek God's kingdom first.
+    - Main idea: Jesus urges his servants to stay ready and faithful for their master's unexpected return, and warns that his coming will divide even families and call for discernment.
+    - Takeaway: People can only harm the body, but God holds ultimate authority, and that same God knows every hair on our heads, so reverence for him frees us from fear of others.
+    - Takeaway: A person's life is not measured by how much they own; storing up wealth while ignoring God leaves someone poor where it counts.
+    - Takeaway: Anxious thought cannot make anyone even a little taller; Jesus points to ravens and lilies to remind worried people that the Father knows what they need.
+    - Takeaway: What we treasure shapes where our heart goes, so generous giving is one way to pull the heart toward God's kingdom.
+    - Takeaway: Greater knowledge and greater gifts bring greater responsibility, and faithful service matters most when no one seems to be checking.
+    - Theme: Greed — God calls the rich farmer a fool, because his life is demanded that very night and his stored-up goods will belong to someone else.
+    - Theme: Trust — Jesus points to ravens that neither plant nor harvest nor own barns, yet God feeds them, and people are worth far more.
+    - Theme: Readiness — Jesus urges his followers to stay prepared, since the Son of Man will arrive at a time no one is counting on.
+- [ ] LUK 19:27 parable detail. LUK 22:19-20 no sacramental position. LUK 23:43 paradise not used to settle intermediate state.
+  - **Luke 19**
+    - Main idea: In Jericho, Zacchaeus, a wealthy chief tax collector, climbs a tree to see Jesus; Jesus invites himself to his home, and Zacchaeus promises to give generously and repay those he cheated.
+    - Main idea: Because people expected the kingdom to appear at once, Jesus tells of a nobleman who entrusts money to servants before leaving, then rewards the faithful and judges the fearful servant and his enemies.
+    - Main idea: Jesus rides into Jerusalem on a colt as his disciples praise him as king, weeps over the city's coming ruin, and clears the temple of traders.
+    - Takeaway: Jesus went to the house of a man everyone despised, and that welcome sparked real change; acceptance by Jesus often comes before transformation, not after.
+    - Takeaway: Zacchaeus' repentance reached his wallet, as he made generous, concrete repair to those he had wronged.
+    - Takeaway: The servant who wrapped up his pound blamed his fear of a demanding master, but the master judged him by his own words: if he believed that, he could at least have banked the money. Fear did not excuse doing nothing.
+    - Takeaway: Jesus wept over Jerusalem even as he warned of its judgment, showing that God's warnings come from a heart that grieves, not one that gloats.
+    - Takeaway: Jesus drove out the sellers and buyers, quoting Scripture that God's house is a house of prayer which they had made a den of thieves; he would not let worship space be turned to other ends.
+    - Theme: Salvation — Jesus announces that rescue has arrived at Zacchaeus's home, because he too is a descendant of Abraham, and that the Son of Man came to look for lost people.
+    - Theme: Faithful Service — The nobleman praises the servant whose single coin earned ten more and puts him in charge of ten cities for being faithful in little.
+    - Theme: Kingship
+  - **Luke 22**
+    - Main idea: As Passover nears, Judas agrees to betray Jesus for money, and Jesus eats a last Passover with the Twelve, giving them bread he calls his body given for them and a cup he calls the new testament in his blood.
+    - Main idea: At the table the disciples argue about who is greatest, and Jesus redefines leadership as service, warns Peter that he will deny him three times, and promises to pray for his faith.
+    - Main idea: On the Mount of Olives Jesus prays in anguish, is betrayed by Judas with a kiss and arrested, Peter denies him three times and weeps, and the council hears Jesus say he will sit at God's right hand.
+    - Takeaway: Jesus deeply wanted to share that last meal with his friends, even knowing one would betray him and the rest would fail him, which shows the depth of his commitment to them.
+    - Takeaway: In a world where powerful people demand to be called benefactors, Jesus defines greatness as serving others, and he models it himself.
+    - Takeaway: Jesus knew Peter would fail, yet he prayed for him ahead of time and gave him a future task, so failure does not have to be the end of someone's story.
+    - Takeaway: Jesus brought his honest dread to the Father and still chose the Father's will, showing that obedience can coexist with real anguish.
+    - Takeaway: Even while being arrested, Jesus stopped the violence and healed the ear of a servant who came to seize him.
+    - Theme: Sacrifice — Jesus breaks bread and tells his disciples it is his body given for them, to be done in memory of him.
+    - Theme: Surrender — Kneeling in anguish, Jesus asks the Father to take away the cup of suffering if possible, yet submits his own wish to the Father's will, with sweat falling like blood.
+    - Theme: Failure — When the rooster crows, the Lord turns and looks at Peter, who remembers Jesus' warning and goes out weeping bitterly.
+  - **Luke 23**
+    - Main idea: The council brings Jesus to Pilate, who sends him to Herod and back; though both find no crime worthy of death, Pilate gives in to the crowd, frees the rebel and murderer Barabbas, and hands Jesus over.
+    - Main idea: Simon of Cyrene is made to carry the cross, Jesus warns the weeping women of Jerusalem about coming suffering, and he is crucified between two criminals while praying for his executioners' forgiveness.
+    - Main idea: Darkness falls and the temple curtain tears as Jesus entrusts his spirit to the Father and dies; a centurion declares him righteous, and Joseph of Arimathea buries him while the women watch.
+    - Takeaway: Pilate declared Jesus innocent three times yet still condemned him, a sobering picture of how public pressure can override what a person knows is right.
+    - Takeaway: The crowd demanded freedom for a man jailed for rebellion and murder and death for Jesus, whom even a criminal said had done nothing wrong; the guilty walked out while the innocent went to the cross.
+    - Takeaway: Jesus asks the Father to forgive the very people carrying out his execution, saying they do not grasp what they are doing, which shows mercy extended in the middle of cruelty rather than after it.
+    - Takeaway: One of the men dying beside Jesus asked only to be remembered, and Jesus answered with a promise of paradise that very day; honest confession and simple trust were enough, even at the last hour.
+    - Takeaway: Jesus' last words were a calm handing over of his spirit to the Father, showing trust in God even at the moment of death.
+    - Theme: Forgiveness — While being crucified Jesus asks the Father to pardon those who do not grasp what they are doing, and promises a repentant criminal he will be in paradise that day.
+    - Theme: Innocence — The second criminal admits that the two of them deserve their punishment, but says Jesus has done nothing wrong.
+    - Theme: Trust — Crying out loudly, Jesus places his spirit into the Father's hands and then breathes his last.
+- [ ] ACT 1 lots described, not method; no timelines (6-7, 11). ACT 2 tongues as languages; v38 order not a formula; sharing voluntary (also ACT 4).
+  - **Acts 1**
+    - Main idea: Luke picks up from his earlier account, telling Theophilus that the risen Jesus appeared to the apostles over forty days and taught them about God's kingdom.
+    - Main idea: Before leaving, Jesus told his followers to wait in Jerusalem for the Spirit, said their task was to testify worldwide, and then rose into a cloud while two men promised his return.
+    - Main idea: Back in Jerusalem the believers pray together, and Peter leads them in choosing Matthias by lot to take Judas's place as a witness of the resurrection.
+    - Takeaway: Jesus redirects curiosity about timing toward a task: rather than knowing when God will act, his followers are given power to tell others about him wherever they go.
+    - Takeaway: Waiting is not wasted time. The first believers spent the days between the ascension and the Spirit's coming praying together, men and women, family and apostles alike.
+    - Takeaway: Judas's betrayal did not derail God's purposes. Even a painful failure inside the closest circle is faced honestly and the work carries on.
+    - Takeaway: Christian faith rests on eyewitness testimony. The replacement for Judas had to be someone who had been with Jesus from John's baptism through the resurrection.
+    - Theme: Witness — Jesus describes the apostles' coming role as testifiers whose message would travel outward from Jerusalem, and Peter later sets eyewitness experience of the resurrection as the qualification for joining them.
+    - Theme: Second Coming — After Jesus rises out of sight in a cloud, two men in white tell the staring Galileans that this same Jesus will come back in a similar way.
+    - Theme: Prayer — The gathered disciples, including Mary and Jesus's brothers, kept praying together in agreement, and before the lot they asked the Lord who knows every heart to show his choice.
+  - **Acts 2**
+    - Main idea: On the day of Pentecost the Holy Spirit comes with a sound like wind and flames resting on each believer, and they speak in languages that Jewish visitors from many nations understand.
+    - Main idea: Peter explains the event through Joel's prophecy, then argues from David's psalms that God raised the crucified Jesus and made him Lord and Messiah.
+    - Main idea: Stung deeply by Peter's words, about three thousand people repent and are baptized, forming a community that sticks with the apostles' teaching, fellowship, shared meals, prayer and generous sharing.
+    - Takeaway: The Spirit's arrival made the message about Jesus understandable to people from many lands, hinting that the good news was never meant for one language or culture.
+    - Takeaway: Peter, who had once denied Jesus, now stands up publicly and boldly. The change shows what God can do with a person who has failed.
+    - Takeaway: The resurrection sits at the center of Peter's message. He presents it as God's verdict on Jesus, overturning the judgment of those who crucified him.
+    - Takeaway: Hearing the truth about Jesus called for a personal response. The crowd's question about what to do was answered with a call to turn around and be baptized.
+    - Takeaway: The early church's life together was marked by learning, eating together, praying and caring for anyone in need, all done with joy and sincerity.
+    - Theme: Holy Spirit — On Pentecost the Spirit fills the believers, who are given speech in other tongues, and Peter says the Spirit is poured out on sons, daughters, young and old alike.
+    - Theme: Repentance — When the troubled crowd asks what to do, Peter tells each of them to turn around, be baptized in Jesus's name for the forgiveness of sins, and rescue themselves from that stubborn generation.
+    - Theme: Community — The new believers kept learning from the apostles, sharing life and meals together, and praying, with ongoing devotion.
+  - **Acts 4**
+    - Main idea: Temple leaders arrest Peter and John for preaching the resurrection, yet the number of believing men grows to about five thousand.
+    - Main idea: Before the council, Peter declares that the lame man was healed by the name of Jesus, the only source of salvation, and the apostles refuse to stop speaking about him.
+    - Main idea: Released, the believers pray for boldness, are filled with the Spirit, and share their goods so that no one is in need, as Barnabas does by selling a field.
+    - Takeaway: The council noticed that ordinary, untrained men spoke with surprising boldness, and traced it to their time with Jesus. Being with him shapes people more than credentials do.
+    - Takeaway: When told to stay silent, Peter and John asked the leaders to judge whether obeying people over God could be right. Some convictions cannot be bargained away.
+    - Takeaway: Facing threats, the believers did not ask for safety but for courage to keep speaking. Their prayer began by remembering that God made everything and rules over history.
+    - Takeaway: Hostile rulers who opposed Jesus ended up carrying out what God had already planned. Human opposition does not escape God's purposes.
+    - Takeaway: Because the believers were united in heart and soul, nobody among them went without. Barnabas, whose new name meant son of consolation, sold land and brought the money to the apostles.
+    - Theme: Salvation — Peter tells the rulers that the healed man stands whole because of Jesus of Nazareth, and that no other name among people carries salvation.
+    - Theme: Boldness — After the threats, the believers ask for courage rather than safety, and once they pray the meeting place shakes and they proclaim God's message fearlessly.
+    - Theme: Generosity — The believers were united in heart and soul, and none treated their possessions as only their own, but held everything in common.
+- [ ] ACT 6 "deacons" not named by text. ACT 7 Stephen's speech details vs Genesis not reconciled; 51-53 no collective blame.
+  - **Acts 6**
+    - Main idea: As the church grows, Greek-speaking believers complain that their widows are overlooked in daily food distribution, so the apostles have the community pick seven respected, Spirit-filled men to oversee it while they stay devoted to prayer and teaching.
+    - Main idea: The arrangement frees the apostles for prayer and teaching, and the message spreads, with many priests also coming to faith.
+    - Main idea: Stephen, full of faith and power, out-argues opponents who then hire false witnesses to accuse him before the council, where his face looks like an angel's.
+    - Takeaway: Even an early, Spirit-filled church had tensions along cultural lines. The leaders took the complaint seriously instead of dismissing it.
+    - Takeaway: Practical service such as feeding widows was not treated as minor work; the people chosen for it had to be wise, honest and full of the Spirit.
+    - Takeaway: Sharing responsibility let different people serve in different ways, and the whole community benefited as the word kept spreading.
+    - Takeaway: When opponents could not answer Stephen, they turned to lies and manipulation. Losing an argument sometimes tempts people to attack the person instead.
+    - Theme: Fairness — The complaint that Greek-speaking widows were neglected in the daily distribution is taken seriously and fixed, so no group is left on the margins.
+    - Theme: Service — The seven were to be men of good reputation, filled with the Spirit and wisdom, and were prayed over with laid hands before taking up the work.
+    - Theme: False Accusation — Unable to win the argument, Stephen's opponents secretly recruit men and set up false witnesses to claim he spoke against the holy place and Moses's customs.
+  - **Acts 7**
+    - Main idea: Answering the high priest, Stephen retells Israel's early story: God called Abraham with a promise, brought Joseph through betrayal to rule in Egypt, and settled Jacob's family there until a new king oppressed them.
+    - Main idea: Stephen continues with Moses, who was first pushed aside by his own people, then sent by God to free them, while Israel turned to a golden calf and later built a temple.
+    - Main idea: Stephen accuses the council of resisting the Spirit as their ancestors did; enraged, they stone him while he sees Jesus in glory and prays for his killers, as a young man named Saul looks on.
+    - Takeaway: God met his people in Mesopotamia, Egypt, Midian and the desert. His presence was never limited to one sacred place, and it still is not.
+    - Takeaway: Joseph and Moses were both first rejected by their own people and later shown to be the deliverers God had chosen. Stephen sees the same pattern repeating with Jesus.
+    - Takeaway: Religious people can cling to holy places and traditions while missing what God is actually doing among them. Outward devotion does not guarantee an open heart.
+    - Takeaway: Stephen's last words were a prayer to be received by the Lord Jesus and a plea that his killers not be held accountable, showing mercy even at the point of death.
+    - Takeaway: Saul, who will later become a central figure in this book, first appears guarding coats at an execution. No one's story is finished at their worst moment.
+    - Theme: Rejection
+    - Theme: God's Presence — Stephen insists that the Most High does not dwell in houses built by people, since heaven is his throne and the earth his footstool.
+    - Theme: Forgiveness — As the stones hit him, Stephen commends his spirit to Lord Jesus and begs that this sin not be counted against those attacking him.
+- [ ] ACT 8, 10, 19: Spirit/baptism order varies — debate not settled; 8:37 textual. ACT 9 conversion not a required pattern.
+  - **Acts 8**
+    - Main idea: After Stephen's death a fierce persecution, led partly by Saul, scatters believers across Judea and Samaria, and they share the message wherever they go.
+    - Main idea: Philip preaches in Samaria with healings and great joy; many are baptized, including the sorcerer Simon, who later tries to buy the power to give the Spirit and is sharply rebuked by Peter.
+    - Main idea: Guided by an angel and the Spirit, Philip explains Isaiah's suffering servant passage to an Ethiopian official, who believes in Jesus, is baptized and goes home rejoicing.
+    - Takeaway: Persecution meant to crush the church instead spread its message beyond Jerusalem. God can work through scattering and loss in ways no one expects.
+    - Takeaway: Samaritans, long looked down on by many Jews, receive the same message and the same Spirit. The good news crosses old ethnic and religious barriers.
+    - Takeaway: Simon wanted spiritual power as a commodity. God's gifts cannot be bought, and treating them as a path to status reveals a heart that needs to change.
+    - Takeaway: The Ethiopian official honestly admitted he needed help understanding Scripture. Asking questions and having a guide are part of how faith often grows.
+    - Takeaway: Philip left a thriving work to go to a desert road for one person. God's attention reaches individuals, not only crowds.
+    - Theme: Gospel Spread — Those driven out of Jerusalem by persecution went from place to place telling the message.
+    - Theme: Greed
+    - Theme: Understanding Scripture
+  - **Acts 9**
+    - Main idea: On his way to arrest believers in Damascus, Saul is struck down by a light from heaven and hears Jesus ask why Saul is persecuting him, leaving him blind for three days.
+    - Main idea: The Lord sends a hesitant disciple named Ananias to restore Saul's sight; Saul is baptized, preaches Jesus boldly, escapes murder plots, and is welcomed in Jerusalem through Barnabas.
+    - Main idea: Peter heals the paralyzed Aeneas at Lydda and raises the generous disciple Tabitha, also called Dorcas, at Joppa, and many people believe in the Lord.
+    - Takeaway: Jesus tells Saul that persecuting believers means persecuting him. He identifies closely with the people who belong to him.
+    - Takeaway: Ananias voiced his fear about Saul's record, and the Lord answered with a plan rather than a rebuke. Obeying can still happen alongside honest worry when God shows what he intends.
+    - Takeaway: No one was beyond the reach of Jesus, not even the most aggressive opponent of the church. Saul's change was dramatic enough that people struggled to believe it.
+    - Takeaway: Barnabas risked his reputation to vouch for Saul when everyone else kept their distance. One person willing to stand beside a newcomer can change their future.
+    - Takeaway: Dorcas is remembered through the clothes she made for widows. Quiet, practical kindness leaves a mark that others treasure.
+    - Theme: Conversion — Struck to the ground by a light from heaven, Saul hears a voice asking him why he is persecuting him.
+    - Theme: Encouragement
+    - Theme: Good Works — Tabitha, known as Dorcas, was a disciple at Joppa whose life was filled with good deeds and giving to the poor.
+- [ ] ACT 14, 20:28 no church-government conclusion. ACT 15 council requirements neither binding nor dismissed.
+  - **Acts 14**
+    - Main idea: In Iconium, Paul and Barnabas speak boldly and many believe, but the city splits over them, and a plot to stone them forces them to flee to Lystra and Derbe.
+    - Main idea: At Lystra Paul heals a man lame from birth, and the crowd tries to worship Paul and Barnabas as gods until the two tear their clothes and point them to the living Creator.
+    - Main idea: Opponents stone Paul and leave him for dead, but he gets up, and the missionaries later revisit the young churches, appoint elders and report back to Antioch.
+    - Takeaway: Paul and Barnabas were horrified at being treated as gods. Being admired is a temptation, and faithful people redirect honor to the one who deserves it.
+    - Takeaway: Speaking to people without the Jewish Scriptures, Paul pointed to rain, harvests and food as signs of God's kindness. Ordinary good gifts can bear witness to their giver.
+    - Takeaway: Crowds can swing quickly from praise to violence. Popular opinion is a weak foundation for faith or identity.
+    - Takeaway: The missionaries honestly told new believers that following Jesus would involve hardship. Faith was not sold as an easy path.
+    - Takeaway: After nearly being killed, Paul went back to the same cities to strengthen the believers there. Care for people outweighed concern for personal safety.
+    - Theme: Humility — Barnabas and Paul rush into the crowd insisting they are mere men with the same nature as everyone, urging them toward the living God.
+    - Theme: General Revelation — Paul says God has always given evidence of himself by sending rain and fruitful seasons and filling people with food and joy.
+    - Theme: Endurance — The apostles strengthen the disciples and urge them to remain in the faith, warning that entering God's kingdom involves many hardships.
+  - **Acts 15**
+    - Main idea: Visitors from Judea insist that non-Jewish believers must be circumcised to be saved, so after sharp debate in Antioch, Paul and Barnabas travel to Jerusalem, where church leaders meet to settle the dispute.
+    - Main idea: Peter, Barnabas, Paul and James argue that God saves Gentiles by grace through faith; the council sends a letter asking Gentiles only to avoid a few practices, and Antioch rejoices.
+    - Main idea: Paul and Barnabas disagree so sharply over taking John Mark on another journey that they split, with Barnabas taking Mark to Cyprus and Paul taking Silas through Syria and Cilicia.
+    - Takeaway: The early church faced a deep disagreement and handled it by gathering, listening to testimony, weighing Scripture and seeking the Spirit together.
+    - Takeaway: Peter's argument is that God had already shown acceptance of Gentiles by giving them the Spirit, so the same grace that saves Jewish believers must be enough for them too.
+    - Takeaway: Leaders refused to load new believers with burdens that even they had not been able to carry. Faith should not be made harder than God requires.
+    - Takeaway: The Jerusalem letter encouraged the Gentile believers. Clear, gracious communication can bring relief to people confused by conflicting voices.
+    - Takeaway: Even two godly friends like Paul and Barnabas could clash and part ways. Acts records the split honestly without declaring either one right.
+    - Theme: Grace — Peter holds that Jews and Gentiles alike are saved by the generosity of the Lord Jesus, a conclusion backed by God giving Gentiles the Spirit and cleansing their hearts through trust.
+    - Theme: Unity
+    - Theme: Conflict — The disagreement between Paul and Barnabas over Mark grew so heated that they separated and went different directions.
+- [ ] ACT 18 vow, Apollos baptism open. ACT 20:7 no worship-day/communion conclusion. ACT 21:4 tension noted.
+  - **Acts 18**
+    - Main idea: In Corinth Paul works as a tentmaker with Aquila and Priscilla, preaches in the synagogue, and after opposition turns to the Gentiles, while the synagogue ruler Crispus and many Corinthians believe.
+    - Main idea: The Lord tells Paul in a vision not to be afraid, so he stays eighteen months, and the governor Gallio refuses to hear the case his opponents bring against him.
+    - Main idea: Paul travels back toward Antioch and then strengthens the churches, while in Ephesus Priscilla and Aquila privately explain the way of God more fully to the gifted teacher Apollos.
+    - Takeaway: Paul supported himself by making tents alongside fellow believers. Ordinary work and gospel ministry were not in competition in his life.
+    - Takeaway: In a night vision the Lord assured Paul he had many people in Corinth, which turned Paul's fear into a long stay. Knowing God is already at work can steady a nervous servant.
+    - Takeaway: When Apollos wanted to cross to Achaia, the believers in Ephesus wrote ahead urging the disciples there to welcome him; he became a great help to those who had believed and publicly proved from Scripture to the Jews that Jesus was the Christ.
+    - Takeaway: Apollos was eloquent and well versed in Scripture yet still teachable. Gifted people still have room to learn.
+    - Takeaway: Paul made his plans with the phrase if God wills. Holding plans loosely acknowledges that God is in charge of the future.
+    - Theme: Courage — The Lord speaks to Paul in a vision at night, telling him not to be afraid and to keep talking, because he is with him and has many people in the city.
+    - Theme: Teachability — Aquila and Priscilla took Apollos aside and explained the way of God to him more accurately.
+    - Theme: Partnership
+  - **Acts 20**
+    - Main idea: Paul travels through Macedonia and Greece encouraging believers, and at Troas a young man named Eutychus falls asleep during Paul's long talk, drops from a window and is restored to life.
+    - Main idea: Hurrying toward Jerusalem, Paul calls the Ephesian elders to Miletus and reminds them how he served among them with humility, tears and complete honesty about God's message.
+    - Main idea: In his charge to the Ephesian elders, Paul warns of false teachers who will arise, entrusts them to God's word, and leaves after a tearful, prayerful farewell at the ship.
+    - Takeaway: Paul did not know exactly what waited for him in Jerusalem, only that hardship was coming. Faithfulness sometimes means walking forward without knowing the details.
+    - Takeaway: Paul measured his life not by its length or comfort but by finishing the task Jesus had given him. Purpose can matter more than self-preservation.
+    - Takeaway: Leaders are called to watch over themselves as well as others. Danger can come from outside the community and also from within it.
+    - Takeaway: Paul worked with his own hands so he would not burden others, and he passed on Jesus's teaching that there is greater blessing in giving than in getting.
+    - Takeaway: The goodbye at Miletus shows deep affection among believers. Spiritual friendships can run so deep that parting brings real grief.
+    - Theme: Perseverance — Aware that prison and troubles await in Jerusalem, Paul counts his own life as secondary to finishing the ministry received from Jesus, after serving the Ephesians humbly and with tears.
+    - Theme: Vigilance — Paul tells the Ephesian overseers to guard themselves and the flock, because fierce wolves will arrive from outside and some of their own number will speak twisted things to draw followers away.
+    - Theme: Generosity — Paul reminds them that by hard work they should help the weak, remembering Jesus's saying that giving brings more blessing than getting.
+  - **Acts 21**
+    - Main idea: Traveling toward Jerusalem, Paul is repeatedly warned through believers and the prophet Agabus that chains await him, but he says he is ready even to die for Jesus.
+    - Main idea: In Jerusalem, James and the elders rejoice at Paul's report but ask him to join a purification rite to show Jewish believers that he respects the law.
+    - Main idea: Visitors from Asia falsely accuse Paul of bringing Greeks into the temple, a mob drags him out to kill him, and Roman soldiers arrest him before he speaks to the crowd.
+    - Takeaway: Friends who loved Paul begged him not to go, and he loved them too, yet he followed what he believed was the Lord's will. Sometimes obedience breaks hearts on both sides.
+    - Takeaway: Paul's friends finally released their wishes into God's hands. Accepting the Lord's will can be the hardest and most mature response to fear.
+    - Takeaway: Paul went along with the elders' plan to purify himself with four men and pay their costs so Jewish believers would see he kept the law, yet the riot came anyway; even well-meant efforts at peace cannot control how others react.
+    - Takeaway: Rumors had distorted Paul's teaching, and a false assumption about Trophimus nearly got him killed. Unchecked rumors can do serious harm.
+    - Takeaway: Families with wives and children knelt on a beach to pray with Paul. Ordinary believers played a real part in supporting his mission.
+    - Theme: Surrender
+    - Theme: Prophecy — Agabus ties his own hands and feet with Paul's girdle to act out the Holy Ghost's warning that Paul will be bound in Jerusalem, echoing what the disciples at Tyre had said through the Spirit.
+    - Theme: Mob Violence — Seeing Paul in the temple, Jews from Asia stirred up the crowd and seized him, shouting that he taught against the people, the law and the temple.
+- [ ] ACT 22:16 baptism debate open. ACT 23 Paul's tactics not judged. ACT 26:20 not works-salvation.
+  - **Acts 22**
+    - Main idea: Speaking in Hebrew from the fortress steps, Paul tells the crowd of his strict upbringing under Gamaliel and his former zeal in persecuting followers of the Way.
+    - Main idea: Paul describes meeting Jesus near Damascus, being healed and told by Ananias to witness, and later hearing in the temple that Jesus was sending him far away to the Gentiles.
+    - Main idea: At the mention of Gentiles the crowd erupts again; the commander orders Paul flogged, but Paul's Roman citizenship stops it, and he is brought before the Jewish council.
+    - Takeaway: Paul did not hide his violent past; he made it part of his testimony. Honest stories of change can speak louder than polished arguments.
+    - Takeaway: Paul identified with his hearers' zeal for God, saying he had once been just like them. Starting from common ground can open hearts to listen.
+    - Takeaway: The crowd listened until Paul mentioned God's concern for the Gentiles. Prejudice can shut down even an otherwise attentive audience.
+    - Takeaway: Paul used his legal rights as a Roman citizen to avoid unjust punishment. Following Jesus does not require refusing lawful protection.
+    - Theme: Calling — Ananias tells the blinded Paul that the God of the fathers picked him to know his will, see the Just One and become a witness to everyone of what he saw and heard.
+    - Theme: Transformation — Paul admits he once imprisoned and beat believers in every synagogue and stood approving as Stephen's blood was shed.
+    - Theme: Justice — As the soldiers tie Paul up to be whipped, he asks the centurion whether it is legal to flog an uncondemned Roman, and the examination is dropped in alarm.
+  - **Acts 23**
+    - Main idea: Struck on the high priest's order, Paul rebukes him, then says he had not known he was high priest, and splits Pharisees from Sadducees by raising the resurrection.
+    - Main idea: That night the Lord stands beside Paul in the fortress and promises that just as he has testified in Jerusalem, he will also testify in Rome.
+    - Main idea: More than forty men swear to kill Paul, but his nephew uncovers the plot, and the commander sends Paul under heavy guard to Governor Felix in Caesarea.
+    - Takeaway: When told he had reviled God's high priest, Paul said he had not known who the man was and pointed to the law against speaking evil of a ruler; even while mistreated he measured himself by Scripture.
+    - Takeaway: After a day of near-lynching and division, Paul received personal reassurance from the Lord. In the hardest stretches, a reminder that the work is not finished can restore courage.
+    - Takeaway: God's protection came through an unexpected chain of ordinary people: a nephew who overheard, a centurion who listened, a commander who acted.
+    - Takeaway: The hatred of Paul's opponents was so intense that they bound themselves by oath to kill him. Religious zeal can turn into something murderous.
+    - Theme: Conscience — Paul opens his defense by telling the council he has lived before God with a fully clear conscience up to that day.
+    - Theme: Resurrection — Paul tells the council he is a Pharisee on trial over the hope of the dead rising, a point the Sadducees reject along with angels and spirits.
+    - Theme: God's Protection — Paul's sister's son hears about the ambush, goes into the fortress, and warns Paul.
+  - **Acts 26**
+    - Main idea: Before King Agrippa, Paul describes his life as a strict Pharisee and says he is on trial for the hope God promised Israel, asking why raising the dead should seem unbelievable.
+    - Main idea: Paul admits he once persecuted believers fiercely, then recounts the heavenly light, Jesus's commission to serve and witness, and his obedience in preaching to Jews and Gentiles, which led to his arrest.
+    - Main idea: Festus says Paul's learning has driven him mad, Paul appeals to Agrippa's belief in the prophets, and the officials agree Paul could have been freed had he not appealed to Caesar.
+    - Takeaway: Paul had once sincerely believed he was right to oppose Jesus. Sincerity alone does not make a person right, and it is possible to be zealous in the wrong direction.
+    - Takeaway: Jesus describes the goal of Paul's mission as more than information: it is a change of allegiance and belonging, with forgiveness and a place among God's people available through trust in him.
+    - Takeaway: Paul's message remained consistent: it was what Moses and the prophets had foretold about a suffering and risen Messiah. He claimed nothing new beyond what Scripture pointed to.
+    - Takeaway: Paul reminded Agrippa that none of this happened in secret. Christian faith rests on events that took place openly in history.
+    - Takeaway: Though a prisoner in chains, Paul wished his judges and listeners could share what he had found. His goodwill toward the people deciding his fate is striking.
+    - Theme: Resurrection — Paul asks the court why anyone should consider it unbelievable that God raises the dead.
+    - Theme: Mission — Jesus tells Paul he is sent to open eyes, turn people from darkness to light and from Satan's power to God, a message Paul says fits what the prophets foretold.
+    - Theme: Persuasion
+- [ ] ACT 27:22-24 voyage-specific promise. ACT 28 viper described, not promised.
+  - **Acts 27**
+    - Main idea: Paul sails toward Rome as a prisoner under the centurion Julius, and when the voyage grows dangerous he warns of disaster, but the officers ignore him and leave port.
+    - Main idea: A violent storm drives the ship for days until all hope is lost, then Paul tells everyone that an angel has promised that no life will be lost, though the ship will be.
+    - Main idea: As land nears, Paul stops sailors from deserting, urges everyone to eat, gives thanks for bread, and all 276 people reach shore safely when the ship breaks apart.
+    - Takeaway: The centurion trusted the experts over Paul, and majority opinion carried the day. Being outnumbered does not make a cautious voice wrong.
+    - Takeaway: When hope had drained away for everyone, Paul's calm came from trusting what God had said. Faith can steady a person when circumstances offer nothing to hold.
+    - Takeaway: Trusting God's promise did not make Paul careless; he insisted the sailors stay and that everyone eat. Faith and practical wisdom work together.
+    - Takeaway: Before a frightened, starving crew, Paul thanked God over bread and ate, and the others took heart. A visible act of gratitude in the middle of a crisis can lift a whole group.
+    - Takeaway: Many people's lives were spared because of one person's presence and God's purpose for him. God's care can overflow onto those around his servants.
+    - Theme: Hope — After many days with neither sun nor stars and the storm still raging, every hope of being rescued was gone.
+    - Theme: Faith — Paul urges the crew to take heart, saying he believes God that everything will happen exactly as he was told.
+    - Theme: Gratitude — On the fourteenth day, Paul takes bread, thanks God in front of everyone, and begins to eat, after which the exhausted passengers also take food and are cheered.
+  - **Acts 28**
+    - Main idea: Shipwrecked on Malta, the survivors are welcomed by islanders; Paul survives a viper bite and heals Publius's father and many other sick people.
+    - Main idea: After three months Paul sails on to Italy, where believers come out to meet him, and he is allowed to live under guard in Rome.
+    - Main idea: Paul explains his case to Jewish leaders in Rome and teaches about Jesus from Moses and the prophets; some believe, and Paul spends two years openly preaching God's kingdom.
+    - Takeaway: The islanders first took Paul for a murderer when the snake hung on him, then for a god when he was unharmed. Quick judgments from appearances are unreliable.
+    - Takeaway: Strangers showed unusual kindness to shipwrecked people. Hospitality from unexpected places is noticed and valued in Scripture.
+    - Takeaway: When Paul saw fellow believers coming to meet him, he thanked God and took courage. Even strong people need the encouragement of others.
+    - Takeaway: The same message produced belief in some and rejection in others. Responses to Jesus have always been divided, and this is not a sign of failure.
+    - Takeaway: Acts ends with Paul still under guard but freely teaching about Jesus. The story of God's word spreading stays open-ended, inviting readers to carry it on.
+    - Theme: Hospitality — The island people lit a fire for the soaked, cold survivors, Publius lodged them for three days, and when they left the islanders loaded them with supplies.
+    - Theme: Encouragement
+    - Theme: God's Kingdom — Paul spends two years receiving visitors in his rented house, announcing the kingdom of God and teaching about Jesus openly, with no one stopping him.
+- [ ] EZK 42-48 temple vision; fulfilment debated, no scheme; "prince" identity debated; rituals belong to the vision; 47 resembles Rev 22.
+  - **Ezekiel 42**
+    - Main idea: Ezekiel's guide leads him into the outer court and shows him three-story blocks of chambers on the north and south sides, describing their walkways, doors and dimensions.
+    - Main idea: The guide explains that these are holy rooms where priests eat the most holy portions of the offerings and change out of the garments they wear while serving.
+    - Main idea: Finally the guide measures the whole temple area on every side, finding a square five hundred reeds each way, enclosed by a wall that marks holy ground off from common ground.
+    - Takeaway: Even dining rooms and changing rooms are planned in this vision, a reminder that serving a holy God touches ordinary routines, not only the dramatic moments of worship.
+    - Takeaway: The priests leave their service clothes inside before meeting the people, picturing a clear line between what is set apart for God and everyday life.
+    - Takeaway: The careful, repeated measuring shows a God of order whose dwelling is not improvised, offering exiles a concrete picture of a restored and well-ordered worship.
+    - Theme: Separation — The square wall measured five hundred reeds on every side exists to divide the sanctuary from ordinary, unholy ground.
+    - Theme: Priestly Service
+    - Theme: Holiness — The rooms by the sanctuary count as holy because priests eat the most sacred offerings there, and they must change out of their service clothes before mixing with the people.
+- [ ] JOB 26-27 attribution debated; 27:13-23 attributed to Job per KJV with caution. JOB 29 not a blessing formula.
+  - **Job 26**
+    - Main idea: Job sarcastically answers Bildad, asking how his speech has actually helped someone weak, powerless and without wisdom.
+    - Main idea: Job describes God's power over the depths and the realm of the dead, the earth hung over emptiness, the clouds that hold water, and the boundary of the seas.
+    - Main idea: Job says even heaven's pillars shudder at God's rebuke, that God calms the sea and strikes down the fleeing serpent, yet all this is only the faint edge of his ways.
+    - Takeaway: Words about God that do not actually help a suffering person can be correct in theory and still fail as comfort, as Job tells Bildad.
+    - Takeaway: Death's realm is no hiding place; Job insists that nothing, however deep or secret, is closed to God's sight, which makes any attempt to escape his notice pointless.
+    - Takeaway: In Job's view, what people see in creation is impressive yet only a small glimpse of God, which calls for humility in speaking about him.
+    - Takeaway: Job and his friends agree that God is powerful; their real disagreement is about how that power relates to Job's suffering.
+    - Theme: Divine Power — God hangs the earth over empty space, holds water inside thick clouds without tearing them, and shatters the sea's pride with his understanding.
+    - Theme: Unhelpful Comfort
+    - Theme: Mystery — Job concludes that all these marvels are only the outskirts of God's ways, a faint whisper compared with the thunder of his might that nobody can fully grasp.
+  - **Job 29**
+    - Main idea: Job longs for the past months when God watched over him, his lamp lit Job's path, God's friendship rested on his home, and his children were around him.
+    - Main idea: Job recalls how respected he was at the city gate, because he rescued the poor, orphans and widows, and stood up for the blind, the lame and strangers.
+    - Main idea: Job remembers expecting a long, secure life, and how people waited eagerly for his advice and found comfort in his leadership.
+    - Takeaway: Grief often includes painful memories of better days; Job's longing shows that remembering lost blessings is part of honest sorrow.
+    - Takeaway: For Job, the deepest loss was not wealth but closeness with God, which he recalls first and most warmly.
+    - Takeaway: Real righteousness in Job's description is active: rescuing the vulnerable, investigating unknown cases, and confronting those who exploit others.
+    - Takeaway: Job expected his goodness to guarantee a peaceful old age, but his story shows that faithful people are not promised an easy life.
+    - Theme: Longing — Job wishes he could return to the months when God guarded him and his lamp shone over his head.
+    - Theme: Compassion — Job says he helped the blind see their way and the lame get around, acting like a father to the poor.
+    - Theme: Righteousness — Job says he wore righteousness like clothing and fair judgment like a robe and turban.
+- [ ] MIC 5:2 (Matt 2:5-6); 5:5-6 debated; 6:7 rhetorical; 7:6 (Matt 10:35-36); 7:8-10 speaker Zion.
+  - **Micah 5**
+    - Main idea: Though Jerusalem is under siege and Israel's ruler is humiliated, a future ruler will come from small Bethlehem Ephrathah, one whose origins reach back to ancient days.
+    - Main idea: The ruler from Bethlehem will tend his flock in the LORD's strength, be their peace when Assyria invades, and raise up capable shepherds to push the invader back out.
+    - Main idea: The surviving remnant of Jacob will be like refreshing dew and like a strong lion among nations, while God removes Israel's horses, fortresses, sorcery and idols.
+    - Takeaway: God often works through what seems small and overlooked; the promised ruler comes from a town considered insignificant among Judah's clans.
+    - Takeaway: The coming ruler leads like a shepherd, caring for the flock in God's strength rather than his own, which reshapes what true leadership looks like.
+    - Takeaway: God removes the things his people lean on instead of him, including weapons, fortresses, fortune-telling and idols, so they will stop worshiping what their hands have made.
+    - Takeaway: Matthew's Gospel later points to this Bethlehem promise when describing where Jesus was born, connecting the hope of Micah to the Christmas story.
+    - Theme: Messianic Hope — From little Bethlehem Ephrathah will come a ruler for Israel whose beginnings are from long ago.
+    - Theme: Peace — This ruler will himself be their peace when Assyria invades their land and marches into their fortresses.
+    - Theme: Purification
+- [ ] HAB 1:5 (Acts 13:41); 2:4 (Rom 1:17, Gal 3:11, Heb 10:38); 3 obscure terms.
+  - **Habakkuk 1**
+    - Main idea: Habakkuk cries out that the LORD seems deaf to the violence and injustice around him, with the law paralyzed and the wicked surrounding those who do right.
+    - Main idea: God answers that he is raising up the Chaldeans, a fierce and fast nation that will sweep across lands, mock kings and credit their power to their own god.
+    - Main idea: Habakkuk protests again, asking how a holy God can use a nation more wicked than Judah, which catches people like fish and worships its own nets.
+    - Takeaway: Bringing hard questions to God is part of faithful prayer; Habakkuk asks 'how long' and 'why' directly to the Lord rather than walking away.
+    - Takeaway: God's answers can be more unsettling than the questions; his plan may unfold in ways people would never have guessed or chosen.
+    - Takeaway: When people make their own strength their god, as the Chaldeans do with their nets, success itself becomes an object of worship.
+    - Takeaway: Habakkuk anchors his confusion in what he knows about God's eternal and holy character, even when he cannot understand God's actions.
+    - Theme: Lament — Habakkuk's opening complaint is that his prayers for help against violence seem to go unanswered while the law goes slack and justice never comes out.
+    - Theme: God's Sovereignty — The Lord says he is stirring up the Chaldeans, a harsh and swift nation, to seize lands that are not theirs.
+    - Theme: God's Holiness — Because the LORD is eternal and too pure to tolerate wrongdoing, the prophet cannot understand why he stays silent while treacherous people swallow up someone more righteous.
+- [ ] ZEP day of the LORD no timeline; oracles not applied to modern nations.
+- [ ] A Psalms fix agent (round 3) reported writing 76 replacement items without reading the KJV text. Those items were treated as invalid and re-queued for independent regeneration from the KJV (regen/fix_tasks/PSA.json).
+- [ ] ACT 2:38, 10:44-47, 19:2-6 Spirit/tongues summaries descriptive — spot-check.
+  - **Acts 2**
+    - Main idea: On the day of Pentecost the Holy Spirit comes with a sound like wind and flames resting on each believer, and they speak in languages that Jewish visitors from many nations understand.
+    - Main idea: Peter explains the event through Joel's prophecy, then argues from David's psalms that God raised the crucified Jesus and made him Lord and Messiah.
+    - Main idea: Stung deeply by Peter's words, about three thousand people repent and are baptized, forming a community that sticks with the apostles' teaching, fellowship, shared meals, prayer and generous sharing.
+    - Takeaway: The Spirit's arrival made the message about Jesus understandable to people from many lands, hinting that the good news was never meant for one language or culture.
+    - Takeaway: Peter, who had once denied Jesus, now stands up publicly and boldly. The change shows what God can do with a person who has failed.
+    - Takeaway: The resurrection sits at the center of Peter's message. He presents it as God's verdict on Jesus, overturning the judgment of those who crucified him.
+    - Takeaway: Hearing the truth about Jesus called for a personal response. The crowd's question about what to do was answered with a call to turn around and be baptized.
+    - Takeaway: The early church's life together was marked by learning, eating together, praying and caring for anyone in need, all done with joy and sincerity.
+    - Theme: Holy Spirit — On Pentecost the Spirit fills the believers, who are given speech in other tongues, and Peter says the Spirit is poured out on sons, daughters, young and old alike.
+    - Theme: Repentance — When the troubled crowd asks what to do, Peter tells each of them to turn around, be baptized in Jesus's name for the forgiveness of sins, and rescue themselves from that stubborn generation.
+    - Theme: Community — The new believers kept learning from the apostles, sharing life and meals together, and praying, with ongoing devotion.
+- [ ] ACT 13:46-48 "Inclusion" omits v48 phrase. ACT 15 Peter's argument only. ACT 21:4, 11 prophecy reported without judging Paul's decision.
+  - **Acts 13**
+    - Main idea: The Spirit directs the Antioch church to send out Barnabas and Saul, who preach on Cyprus, where the sorcerer Elymas is blinded and the governor Sergius Paulus believes.
+    - Main idea: In the synagogue at Pisidian Antioch, Paul traces Israel's story from Egypt to David and proclaims Jesus, raised from the dead, as the promised Savior offering forgiveness.
+    - Main idea: Many Gentiles welcome the message, but jealous opponents stir up persecution; Paul and Barnabas turn to the Gentiles, shake off the dust and move on, leaving joyful disciples behind.
+    - Takeaway: The first planned mission began in a setting of worship, fasting and prayer. The church's outward work grew out of time spent seeking God together.
+    - Takeaway: The Antioch leaders came from varied backgrounds, including someone raised with Herod. God draws very different people into shared leadership.
+    - Takeaway: Paul presents Jesus as the fulfillment of promises God made to Israel's ancestors. The gospel is the climax of a long story, not a new invention.
+    - Takeaway: Paul says the forgiveness on offer through Jesus reaches further than the law of Moses could, so hearers are urged to rely on him rather than on their own record.
+    - Takeaway: Envy can turn people against good news simply because others are drawn to it. Rejection did not end the mission; it pushed it toward new people.
+    - Theme: Calling — As the leaders worshipped and fasted, the Holy Ghost told them to set Barnabas and Saul apart for the work he had called them to.
+    - Theme: Forgiveness — Paul announces that pardon for sins comes through Jesus, and that everyone who trusts him is cleared of guilt that Moses' law was never able to remove.
+    - Theme: Inclusion — When local leaders reject the message, Paul and Barnabas turn to the Gentiles, citing the Lord's charge to be a light bringing salvation to the ends of the earth.
+  - **Acts 15**
+    - Main idea: Visitors from Judea insist that non-Jewish believers must be circumcised to be saved, so after sharp debate in Antioch, Paul and Barnabas travel to Jerusalem, where church leaders meet to settle the dispute.
+    - Main idea: Peter, Barnabas, Paul and James argue that God saves Gentiles by grace through faith; the council sends a letter asking Gentiles only to avoid a few practices, and Antioch rejoices.
+    - Main idea: Paul and Barnabas disagree so sharply over taking John Mark on another journey that they split, with Barnabas taking Mark to Cyprus and Paul taking Silas through Syria and Cilicia.
+    - Takeaway: The early church faced a deep disagreement and handled it by gathering, listening to testimony, weighing Scripture and seeking the Spirit together.
+    - Takeaway: Peter's argument is that God had already shown acceptance of Gentiles by giving them the Spirit, so the same grace that saves Jewish believers must be enough for them too.
+    - Takeaway: Leaders refused to load new believers with burdens that even they had not been able to carry. Faith should not be made harder than God requires.
+    - Takeaway: The Jerusalem letter encouraged the Gentile believers. Clear, gracious communication can bring relief to people confused by conflicting voices.
+    - Takeaway: Even two godly friends like Paul and Barnabas could clash and part ways. Acts records the split honestly without declaring either one right.
+    - Theme: Grace — Peter holds that Jews and Gentiles alike are saved by the generosity of the Lord Jesus, a conclusion backed by God giving Gentiles the Spirit and cleansing their hearts through trust.
+    - Theme: Unity
+    - Theme: Conflict — The disagreement between Paul and Barnabas over Mark grew so heated that they separated and went different directions.
+  - **Acts 21**
+    - Main idea: Traveling toward Jerusalem, Paul is repeatedly warned through believers and the prophet Agabus that chains await him, but he says he is ready even to die for Jesus.
+    - Main idea: In Jerusalem, James and the elders rejoice at Paul's report but ask him to join a purification rite to show Jewish believers that he respects the law.
+    - Main idea: Visitors from Asia falsely accuse Paul of bringing Greeks into the temple, a mob drags him out to kill him, and Roman soldiers arrest him before he speaks to the crowd.
+    - Takeaway: Friends who loved Paul begged him not to go, and he loved them too, yet he followed what he believed was the Lord's will. Sometimes obedience breaks hearts on both sides.
+    - Takeaway: Paul's friends finally released their wishes into God's hands. Accepting the Lord's will can be the hardest and most mature response to fear.
+    - Takeaway: Paul went along with the elders' plan to purify himself with four men and pay their costs so Jewish believers would see he kept the law, yet the riot came anyway; even well-meant efforts at peace cannot control how others react.
+    - Takeaway: Rumors had distorted Paul's teaching, and a false assumption about Trophimus nearly got him killed. Unchecked rumors can do serious harm.
+    - Takeaway: Families with wives and children knelt on a beach to pray with Paul. Ordinary believers played a real part in supporting his mission.
+    - Theme: Surrender
+    - Theme: Prophecy — Agabus ties his own hands and feet with Paul's girdle to act out the Holy Ghost's warning that Paul will be bound in Jerusalem, echoing what the disciples at Tyre had said through the Spirit.
+    - Theme: Mob Violence — Seeing Paul in the temple, Jews from Asia stirred up the crowd and seized him, shouting that he taught against the people, the law and the temple.
+- [ ] HEB 4:8 KJV "Jesus" = Joshua. HEB 6:4-8, 10:26-31, 12:17 warnings described without settling apostasy debate.
+  - **Hebrews 4**
+    - Main idea: God's promise of entering his rest is still open, but hearing the good news without trust does no good, as the wilderness generation showed.
+    - Main idea: Because David's psalm speaks of another 'today' long after Joshua, the writer concludes that a Sabbath-like rest still remains for God's people, and urges them to strive to enter it.
+    - Main idea: God's word exposes the heart completely, yet believers can come confidently to God's throne because Jesus, their high priest, was tempted in every way and did not sin.
+    - Takeaway: Hearing truth is not the same as receiving it; a message brings benefit only when it is joined with genuine trust in the God who speaks it.
+    - Takeaway: The rest on offer is likened to God ceasing from his own work, so entering it means trusting what God has done instead of straining to earn standing with him.
+    - Takeaway: Scripture is described as living and active, able to sort out our real motives, so reading it can be uncomfortable as well as healing.
+    - Takeaway: Nothing about us is hidden from God, yet the same chapter invites us to approach him boldly, holding together honesty about ourselves with confidence in his grace.
+    - Takeaway: Jesus felt the pull of temptation as we do without giving in, so he sympathizes with our weakness instead of looking down on it.
+    - Theme: God's Rest — A Sabbath kind of rest is still waiting for God's people, and entering it means ceasing from one's own works as God did.
+    - Theme: Accountability — God's word is pictured as a living, double-edged blade that reaches the innermost parts of a person, so that hidden thoughts and motives lie exposed before the one we answer to.
+    - Theme: Access — Because Jesus has passed into heaven as high priest and knows weakness from experience, believers can approach the throne of grace expecting mercy and help when they need it.
+  - **Hebrews 6**
+    - Main idea: The writer wants readers to stop going over the beginner's lessons about Christ again and again, things like repentance, resurrection and final judgment, and to grow up in faith as God allows.
+    - Main idea: A severe warning describes people who have experienced God's gifts and then fall away, comparing them to land that soaks up rain yet produces only thorns.
+    - Main idea: The writer expresses confidence in the readers' love and service, then grounds their hope in God's promise to Abraham, sealed with an oath, and in Jesus who has entered God's presence ahead of them.
+    - Takeaway: Basic truths matter, but faith is meant to grow beyond the starting line; staying at the beginning forever is not the goal of the Christian life.
+    - Takeaway: The warning about falling away is meant to be taken seriously, and Christians have long discussed how to understand it, but its plain aim is to keep readers from treating Christ lightly.
+    - Takeaway: God notices acts of love done for his people and does not forget them, an encouragement for anyone whose quiet service seems to go unseen.
+    - Takeaway: Inheriting God's promises takes both faith and patience, as Abraham's long wait shows, so delay is not proof that God has failed.
+    - Takeaway: Hope in Christ is pictured as an anchor that holds firm, rooted not in our feelings but in God's own promise and oath, which cannot lie.
+    - Theme: Perseverance — Readers should show the same eagerness right to the end, imitating those who receive the promises through faith and patience.
+    - Theme: God's Promise — Having no one greater to swear by, God swore by himself when he promised Abraham blessing and many descendants.
+    - Theme: Hope's Anchor — Two unchangeable things, God's promise and his oath, give refuge-seekers strong comfort, and hope becomes an anchor of the soul reaching behind the veil where Jesus has gone ahead as forerunner.
+- [ ] REV 1 seven Spirits/angels; REV 2 Nicolaitans, ten days; REV 3:10 rapture debate — no position.
+  - **Revelation 1**
+    - Main idea: The book introduces itself as a revelation from Jesus Christ given to John, promising a blessing to those who read, hear, and keep its message.
+    - Main idea: John greets seven churches in Asia and praises Jesus, who loves his people, freed them from sin by his blood, made them priests, and will come with the clouds.
+    - Main idea: On the island of Patmos, John hears a trumpet-like voice telling him to write to seven churches, sees a radiant figure among seven lampstands, and is steadied and commissioned after falling in fear.
+    - Takeaway: Revelation begins not with charts or dates but with a person; the whole book is first of all an unveiling of who Jesus Christ is.
+    - Takeaway: The book opens with a blessing on whoever reads it aloud, on those who hear it, and on those who keep what it says, so it is meant to be lived out, not only studied.
+    - Takeaway: Jesus' love for his people comes before the description of what he did for them, showing that his saving work flows from genuine love.
+    - Takeaway: John calls himself a fellow sufferer with his readers, reminding us that this vision was given to people under real pressure, not to comfortable spectators.
+    - Takeaway: Even John collapsed in fear before the glorified Christ, yet Jesus touched him and told him not to be afraid, joining overwhelming majesty with personal tenderness.
+    - Theme: Divine Eternity — God is spoken of as the one who is, who was and who is coming, called Alpha and Omega and the Almighty, so every era of history lies within his reach.
+    - Theme: Risen Authority — Jesus describes himself as the one who lived, died and now lives forever, holding the keys of death and hell, and is also ruler over earthly kings.
+    - Theme: Faithful Witness
+  - **Revelation 2**
+    - Main idea: Ephesus is commended for hard work, endurance, and testing false apostles, but is told it has abandoned its first love and must return or lose its lampstand.
+    - Main idea: The persecuted, poor church in Smyrna is told it is truly rich and is encouraged to stay faithful even to death, while Pergamum is praised for loyalty yet rebuked for tolerating false teaching.
+    - Main idea: Thyatira is praised for love, faith, and growing service but rebuked for tolerating a self-styled prophetess called Jezebel, who leads people into immorality and idol feasts.
+    - Takeaway: A church can be busy, doctrinally careful, and hardworking yet still lose its love; Christ values the heart behind the work, not just the activity.
+    - Takeaway: Outward poverty does not mean spiritual poverty; Christ sees a struggling, persecuted church as rich in what truly counts.
+    - Takeaway: Christ does not promise to remove all suffering, but he promises life to those who remain faithful through it, even to death.
+    - Takeaway: Putting up with teaching that pulls people toward idol-linked feasts and sexual compromise is treated as a serious fault, so a community's tolerance can be a spiritual failing and not a virtue.
+    - Takeaway: Christ gives people time to repent before judgment, revealing both patience and the seriousness of refusing to turn back.
+    - Theme: Lost Love — Despite its labor and patience, the Ephesian church has left its first love, and the call is to remember how far it has fallen and return to its earlier works.
+    - Theme: Faithful Suffering — Smyrna is told not to fear coming imprisonment but to stay faithful to death and receive the crown of life.
+    - Theme: Repentance — Christ gave the prophetess Jezebel time to turn from her immorality, but she refused to repent.
+  - **Revelation 3**
+    - Main idea: Christ tells the church in Sardis that its lively reputation covers real deadness, urging it to wake up, repent and strengthen what remains, while promising white garments to the few who stayed faithful.
+    - Main idea: Philadelphia, though weak, has kept Christ's word, so he sets an open door before them and promises to keep them and make them pillars in God's temple.
+    - Main idea: Laodicea, neither hot nor cold and boasting of its wealth, is told it is truly poor and blind, and the Lord urges zeal and repentance, then stands knocking and promises a seat on his throne to the one who overcomes.
+    - Takeaway: A good reputation can hide a dying faith; what others think of us matters far less than what Christ actually sees.
+    - Takeaway: Christ honors faithfulness even in people with little strength, so limited resources or influence do not disqualify anyone from pleasing him.
+    - Takeaway: Comfort and wealth can make people feel self-sufficient while hiding deep spiritual need, which makes honest self-examination especially important for the well-off.
+    - Takeaway: Christ's rebuke is described as an act of love, so correction from God is a sign of care rather than rejection.
+    - Takeaway: Even to a complacent church, Christ makes a personal offer of fellowship to any individual who hears him and responds.
+    - Theme: Spiritual Deadness — Sardis has a name for being alive, but Christ declares that the church is actually dead.
+    - Theme: Complacency — Because Laodicea is lukewarm, neither hot nor cold, Christ says he will spit them out of his mouth.
+    - Theme: Fellowship with Christ — Christ pictures himself knocking at a door, ready to come in and eat with anyone who hears and opens.
+- [ ] REV 4 elders/creatures; REV 6, 8 seals/trumpets no timeline; REV 7, 14 144,000 unresolved.
+  - **Revelation 4**
+    - Main idea: John is invited through an open door into heaven, where he sees a throne and someone seated on it, shining like precious stones and encircled by an emerald-like rainbow.
+    - Main idea: Around the throne sit twenty-four elders in white with gold crowns, while lightning, thunder, seven blazing lamps, and a crystal sea surround the scene.
+    - Main idea: Four strange winged creatures covered with eyes praise God without rest, and the elders bow, lay their crowns down, and declare that the Creator alone deserves glory, honor and power.
+    - Takeaway: Before any scenes of conflict, Revelation shows God firmly on his throne, reminding troubled readers that the universe is not out of control.
+    - Takeaway: Heaven's worship centers on God's holiness and his role as Creator, suggesting that our worship should be shaped by who he is, not only by what we want from him.
+    - Takeaway: The elders cast their crowns before the throne, a picture of giving back to God any honor we receive, since every good thing comes from him.
+    - Theme: God's Holiness — The four creatures never stop calling the Lord God Almighty holy three times over, the one who was, is, and is coming.
+    - Theme: Creation — The elders lay their crowns at the throne because the Lord made all things, and everything exists and was brought into being by his will.
+    - Theme: God's Throne — Through an open door in heaven, John sees a throne set in place with someone seated on it.
+  - **Revelation 6**
+    - Main idea: As the Lamb breaks the first four seals, four horses ride out in turn, bringing conquest, bloodshed, scarce and costly food, and finally death with the grave behind it.
+    - Main idea: The fifth seal reveals people who were killed for their loyalty to God's word crying out beneath the altar, and they are given white robes and told to wait until their number is complete.
+    - Main idea: The sixth seal brings an earthquake and darkened sun and moon, falling stars and shifting mountains, and people of every rank hide in terror, saying the great day of wrath has come.
+    - Takeaway: Even the terrible forces of war, famine, and death in this vision are released only as the Lamb opens the seals, showing they remain under his authority.
+    - Takeaway: Martyrs crying out for justice are not scolded for asking how long; honest lament about injustice has a place before God.
+    - Takeaway: When God's judgment comes, earthly status gives no protection; kings, generals, the wealthy, and slaves all stand equally exposed.
+    - Takeaway: The phrase about the wrath of the Lamb reminds us that the gentle Savior is also the rightful judge, so his kindness should never be mistaken for indifference to evil.
+    - Theme: Divine Wrath — Rich and poor, kings and slaves alike run to the rocks, asking to be hidden from the throne and from the Lamb's anger on the great day, and wondering who could stand.
+    - Theme: Martyrdom — Under the altar John sees the souls of people killed because of God's word and the testimony they kept.
+    - Theme: Waiting for Justice — The slain under the altar ask how long the holy and true Lord will hold off before avenging their blood, and receive white robes and a command to rest a little longer.
+  - **Revelation 7**
+    - Main idea: Four angels at the corners of the earth hold back destructive winds until another angel, carrying the living God's seal, has marked God's servants on their foreheads.
+    - Main idea: John hears the number of those marked, 144,000, listed as twelve thousand from each of twelve tribes of Israel, named one by one.
+    - Main idea: John then sees a countless multitude from every nation in white robes before the throne, who came out of great tribulation and whom God shelters, feeds, and comforts.
+    - Takeaway: God marks his servants as his own before trouble breaks out, picturing his protective care over his people in dangerous times.
+    - Takeaway: Even a crowd that came through great tribulation does not boast of its endurance; its first cry gives the credit for rescue to God and the Lamb alone.
+    - Takeaway: Those before the throne came through great hardship rather than avoiding it, showing that faithfulness and suffering often go together in this life.
+    - Takeaway: The vision ends with God wiping tears away and the Lamb acting as a shepherd, a tender picture of the comfort awaiting his people.
+    - Theme: God's Protection
+    - Theme: Salvation — The huge crowd with palm branches credits their deliverance entirely to God on the throne and to the Lamb, not to anything they achieved.
+    - Theme: Comfort — The Lamb acts as shepherd, guiding the multitude to springs of life-giving water, and God himself ends their weeping.
+- [ ] REV 9-13, 16-18: locusts, witnesses, woman, beasts, 666, Armageddon, Babylon not identified with any historical/modern entity.
+  - **Revelation 9**
+    - Main idea: At the fifth trumpet a fallen star opens the abyss, releasing smoke and strange scorpion-stinging locusts that torment only people without God's seal for five months, ruled by a destroying angel.
+    - Main idea: At the sixth trumpet, four angels bound at the Euphrates are released, and an enormous army of fearsome horses and riders kills a third of humanity.
+    - Main idea: Despite these plagues, the survivors refuse to turn from worshiping demons and lifeless idols or from their murders, sorceries, immorality, and theft.
+    - Takeaway: Even the destructive forces from the abyss operate under limits they are given, showing that evil does not have unlimited power in God's world.
+    - Takeaway: Suffering alone does not automatically produce repentance; people can endure great hardship and still cling to what is destroying them.
+    - Takeaway: Idols are described as unable to see, hear, or walk, exposing how foolish it is to trust things we make rather than the living God.
+    - Takeaway: The list of unrepented sins joins false worship with harm to others, showing how turning from God often goes along with mistreating people.
+    - Theme: Hard Hearts — The survivors still do not abandon the idols of gold, silver, brass, stone and wood they worship, nor their murders, sorceries, immorality and thefts.
+    - Theme: Limited Evil — The locusts were ordered to spare the grass and trees and harm only people without God's seal on their foreheads.
+    - Theme: Anguish — During the locusts' five months of torment, people long to die but find that death keeps slipping away from them.
+- [ ] REV 19-20 battle timing and millennium — no pre/post/amillennial view adopted.
+  - **Revelation 19**
+    - Main idea: A great heavenly crowd praises God for judging the corrupting city, and then rejoices that the Lamb's marriage has come, his bride dressed in clean linen, while John is told to worship God alone.
+    - Main idea: Heaven opens to show Christ riding a white horse as Faithful and True, leading heavenly armies as he comes to judge and to rule the nations in righteousness.
+    - Main idea: An angel summons the birds to feast on the fallen, the beast and earth's kings gather to fight the rider, and the beast and false prophet are seized and thrown into a fiery lake while the rest are killed.
+    - Takeaway: Praise in heaven celebrates God's justice as well as his salvation, showing that his people rejoice when evil is finally dealt with rightly.
+    - Takeaway: The relationship between Christ and his people is pictured as a wedding celebration, revealing the joy and intimacy God intends for them.
+    - Takeaway: When John bows before the angel, he is told to worship God alone, a clear reminder that no messenger or spiritual being deserves the worship that belongs to God.
+    - Takeaway: Christ is called Faithful and True and judges with righteousness, so his final victory is not raw power but justice carried out by someone wholly trustworthy.
+    - Takeaway: The battle ends swiftly as the rider's word defeats the gathered armies, showing that the opposition to Christ, however large, is no real match for him.
+    - Theme: God's Reign — A vast crowd, sounding like rushing waters and thunder, shouts hallelujah because the Lord God Almighty reigns.
+    - Theme: Lamb's Wedding — The angel tells John to write that those invited to the Lamb's wedding feast are blessed.
+    - Theme: Triumph — The rider called Faithful and True bears the title King of Kings on his robe, and the beast and false prophet who oppose him are seized and thrown into the fiery lake.
+- [ ] MRK 15 theme "Access" modest. JHN 10:27-29 takeaway worded as Jesus' description (security debate).
+  - **Mark 15**
+    - Main idea: The religious council hands Jesus over to Pilate, who finds him silent under accusation, sees the priests' envy, and still frees the insurrectionist Barabbas and sends Jesus to be flogged and crucified.
+    - Main idea: Soldiers mock Jesus as a king, Simon of Cyrene carries his cross, and Jesus is crucified between two criminals while passersby and leaders jeer at him.
+    - Main idea: Midday darkness covers the land, Jesus cries out and dies, the temple curtain tears, a centurion names him God's Son, and Joseph of Arimathea buries him in a rock tomb as women observe.
+    - Takeaway: Pilate could see the charges were driven by jealousy and could not name Jesus' crime, yet he chose the crowd's approval over justice; knowing what is right does not guarantee doing it.
+    - Takeaway: The mockers said Jesus saved others but could not save himself. In truth he stayed on the cross by choice, not weakness.
+    - Takeaway: Jesus' cry of abandonment shows the real depth of his suffering. It also gives honest words to anyone who has felt far from God in their darkest hour.
+    - Takeaway: A Roman soldier, an outsider, was the one who recognized Jesus as the Son of God at the moment of his death.
+    - Takeaway: Women who had followed and served Jesus in Galilee watched from a distance and saw where he was laid, while Joseph of Arimathea boldly asked Pilate for the body and buried him.
+    - Theme: Injustice — Though Pilate asks what evil Jesus has done, he gives in to a crowd stirred up by priests and hands Jesus over to be crucified.
+    - Theme: Suffering — At the ninth hour Jesus called out loudly in Aramaic, asking his God why he had been abandoned.
+    - Theme: Access — The temple curtain ripped in two from top to bottom when Jesus died, a striking sign connected with his death.
+  - **John 10**
+    - Main idea: Jesus pictures a sheepfold where the true shepherd comes in by the door and the sheep know his voice, then calls himself the door, unlike thieves who come only to steal, kill and destroy.
+    - Main idea: Jesus contrasts the good shepherd who freely lays down his life with a man working only for wages who abandons the sheep to the wolf, mentions other sheep to gather, and divides his hearers.
+    - Main idea: At the winter Feast of Dedication, Jesus says no one can snatch his sheep from his or the Father's hand and claims oneness with the Father, so opponents try to stone him and he withdraws beyond the Jordan.
+    - Takeaway: Jesus knows his followers personally, calling each by name, which means faith is a relationship with someone who knows us and not merely a set of ideas.
+    - Takeaway: Many voices compete for our loyalty, and some only take from people; Jesus came so that people could have life in rich abundance.
+    - Takeaway: Jesus' death was not an accident or a defeat forced on him; he said he laid down his life freely and had authority to take it back.
+    - Takeaway: Jesus spoke of other sheep beyond the original fold, hinting that his flock would be wider than the people listening to him expected.
+    - Takeaway: Jesus pictures his followers as listening and following, held securely in the hands of both himself and the Father, so that no outside power can pull them away.
+    - Theme: Sacrifice — Unlike a paid worker who abandons the flock, the good shepherd knows his sheep as closely as he knows the Father and gives up his own life on their behalf.
+    - Theme: Security — Verse 28 promises that Jesus gives his sheep eternal life and that no one can pull them out of his grip.
+    - Theme: Christ's Deity — In verse 30 Jesus states that he and the Father are one, which his hearers took as a claim to be God.
+- [ ] JHN 11 "Substitution", JHN 14 "Divine Revelation" interpretive titles. JOB 27 takeaway: Job refuses false confession, not claimed faultless.
+  - **John 11**
+    - Main idea: When his friend Lazarus falls ill, Jesus deliberately waits two days before going to Bethany, saying the sickness will bring glory to God, and by the time he arrives Lazarus has been buried four days.
+    - Main idea: Arriving after Lazarus has lain four days in the tomb, Jesus declares himself the resurrection and the life, weeps with the grieving sisters, and calls Lazarus out of the grave.
+    - Main idea: The miracle leads many to believe but alarms the council; the high priest Caiaphas says one man should die for the nation, and from then on the leaders plot Jesus' death.
+    - Takeaway: Jesus loved Mary, Martha and Lazarus, yet stayed away two more days; a delay that feels like neglect can still sit inside his care and larger purposes.
+    - Takeaway: Jesus received the raw honesty of both sisters, who each told him their brother would have lived if he had come sooner, showing that grief and faith can be spoken together.
+    - Takeaway: Jesus wept at the tomb even though he knew he was about to raise Lazarus, revealing that he truly feels the sorrow of death alongside those who grieve.
+    - Takeaway: Jesus offers more than a future hope; he presents himself as the source of resurrection life, so that trusting him reaches beyond death itself.
+    - Takeaway: Clear evidence does not always produce faith; the same miracle that led some to believe hardened others into planning murder.
+    - Theme: Resurrection — Jesus told Martha that he himself is the source of rising and living, a claim he backed by summoning Lazarus from the tomb still wrapped in grave cloths.
+    - Theme: Compassion — Verse 35 records that Jesus broke into tears at Lazarus's grave, which onlookers took as proof of his love.
+    - Theme: Providence — Caiaphas schemes to have one man die to protect the nation, yet John says his words carried a deeper meaning, that Jesus' death would also gather God's scattered children into one.
+  - **John 14**
+    - Main idea: Jesus calms his anxious disciples by saying he is going to prepare a place for them in his Father's house and will return to take them to be with him.
+    - Main idea: Thomas asks about the way, and Jesus says he is the way to the Father; Philip asks to see the Father, and Jesus replies that knowing him is seeing the Father, and promises answered prayer in his name.
+    - Main idea: Jesus promises another Comforter, the Spirit of truth, who will live in his followers and teach them, and he leaves them a peace unlike anything the world gives.
+    - Takeaway: Jesus' answer to troubled hearts is not a technique but himself; he invites his friends to trust him just as they trust God.
+    - Takeaway: Christian hope about the future is personal at its core: the best part of the promise is being with Jesus where he is.
+    - Takeaway: If people want to know what God is like, Jesus points them to himself; his words and actions show the Father's character.
+    - Takeaway: Love for Jesus and obedience to him go together; Jesus linked keeping his words with the Father and Son making their home with that person.
+    - Takeaway: The peace Jesus offers does not depend on calm circumstances, since he gave it on the night before his arrest while his friends were afraid.
+    - Theme: Assurance — Jesus urges his troubled disciples to trust him, explaining that there is abundant room in his Father's house and that he is going to make a place ready and will return for them.
+    - Theme: Knowing the Father — Jesus says he is the way, truth and life, and that anyone who has seen him has seen the Father, answering Thomas and Philip.
+    - Theme: Holy Spirit — Jesus says the Father will send the Comforter, the Holy Ghost, in his name to teach the disciples everything and bring his words back to their minds.
+  - **Job 27**
+    - Main idea: Job swears by God, whom he feels has denied him justice, that he will never lie or give up his integrity by agreeing with his friends.
+    - Main idea: Job asks what hope a godless person has when God takes his life, and whether such a person truly delights in God or calls on him.
+    - Main idea: Job describes the end of the wicked oppressor: his children suffer, his wealth passes to the innocent, and terror sweeps him away like a storm.
+    - Takeaway: Job refuses to admit to guilt he does not feel just to satisfy his friends, insisting he will keep a clear conscience until death; honesty before God can mean not confessing what is untrue.
+    - Takeaway: Job can feel deeply wronged by God and still swear by God's life, showing that wrestling and faith can exist together.
+    - Takeaway: Job points out that a person who only uses God for gain has no real hope and does not truly delight in him.
+    - Takeaway: Wealth piled up by oppression is fragile, like a moth's house or a watchman's shelter, and can vanish overnight.
+    - Theme: Integrity — Job declares he will hold firmly to his righteousness and never let go, keeping a clear conscience as long as he lives.
+    - Theme: Honest Lament — Job swears by the living God, whom he says has taken away his justice and made his soul bitter.
+    - Theme: Divine Justice — Job describes the rich oppressor going to bed wealthy and opening his eyes to find everything gone.
+- [ ] SNG 6 takeaway mild inference (2:16 vs 6:3). SNG 2 "little foxes" figure — check.
+  - **Song of Solomon 6**
+    - Main idea: The city women ask where her beloved went so they can help look, and she answers that he has gone to his garden, declaring that they belong to one another.
+    - Main idea: The man praises her as beautiful as great cities and as awe-inspiring as an army with banners, saying that among many queens and women she is his one and only.
+    - Main idea: The chapter closes with a visit to a nut garden to check on budding vines, a sudden rush of emotion, and a call for the Shulamite to return so others may look at her.
+    - Takeaway: Her statement of belonging now begins with giving herself to him rather than claiming him, which suggests that maturing love grows more about devotion than ownership.
+    - Takeaway: True love sees the beloved as unique and irreplaceable, not as one option among many.
+    - Takeaway: Beauty can be powerful and even overwhelming, as the man admits her gaze overcomes him.
+    - Theme: Mutual Belonging — The woman describes her bond by saying she is her beloved's and he is hers, as he grazes among the lilies.
+    - Theme: Exclusive Love — Verses 8-9 contrast sixty queens, eighty concubines and countless maidens with his dove, who is his only one.
+    - Theme: Beauty — The man calls her as lovely as the city of Tirzah and as majestic as Jerusalem, and the onlookers compare her to dawn, moon and sun, awe-inspiring like an army with banners.
+  - **Song of Solomon 2**
+    - Main idea: The woman compares herself to a simple meadow flower, and the two lovers praise each other as standing out like a lily among thorns and an apple tree among forest trees.
+    - Main idea: The woman charges the city women not to rouse love too soon, then recalls her lover bounding over hills and calling her to come outside, since winter has ended and spring has arrived.
+    - Main idea: The man calls his hidden beloved to show herself and asks that foxes threatening the blooming vineyards be caught, while she affirms their belonging and asks him to return.
+    - Takeaway: Love can make a person feel safe and protected, like resting in the shade of a tree on a hot day.
+    - Takeaway: Romantic love has a right time, and wisdom means not rushing or forcing it before it is ready.
+    - Takeaway: The springtime imagery suggests that love brings a sense of new life after a long, cold season.
+    - Takeaway: Small problems left unattended can damage a relationship, just as little foxes ruin tender vines, so love includes protecting what is growing.
+    - Takeaway: Healthy love is mutual; each belongs to the other, rather than one person owning or using the other.
+    - Theme: Patience — Verse 7 charges the daughters of Jerusalem, by the gazelles and does, not to stir up love until it is ready.
+    - Theme: Renewal — The man urges her to join him because the rainy winter is over, flowers and birdsong have returned, and figs and grape blossoms are fragrant.
+    - Theme: Belonging — Verse 16 has the woman declaring that her beloved is hers and she is his, as he feeds among the lilies.
+- [ ] MAT 16 rock/keys neutral; MAT 24 "will be saved" no view; ZEC 12, 14 descriptive; LUK 17 "within you" not used; MIC 6 avoids stock phrasing.
+  - **Matthew 16**
+    - Main idea: Pharisees and Sadducees demand a sign from heaven and Jesus refuses; then he warns his disciples about these groups' leaven, which they finally realize means their teaching.
+    - Main idea: At Caesarea Philippi, after the disciples report what others say, Peter declares Jesus the Christ, the Son of the living God; Jesus calls him blessed, speaks of building his church on this rock, promises him the keys, and orders silence.
+    - Main idea: Jesus begins telling his disciples he must suffer, die and rise again; when Peter objects, Jesus rebukes him and teaches that following him means denying oneself and taking up the cross.
+    - Takeaway: People can read the weather with ease yet miss what God is doing right in front of them; demanding proof can be a way of avoiding commitment.
+    - Takeaway: The disciples worried about forgotten bread right after seeing two feeding miracles, a reminder of how quickly people forget what God has already done.
+    - Takeaway: Knowing what others say about Jesus is not enough; each person eventually faces his personal question of who they believe he is.
+    - Takeaway: Peter went from inspired insight to a dangerous blind spot within minutes, showing that even sincere followers can think in purely human terms about God's plans.
+    - Takeaway: Gaining everything this world offers is a bad trade if it costs your very self; Jesus calls for a life given to him rather than clutched tightly.
+    - Theme: Confessing Christ — Asked who he thinks Jesus is, Simon Peter answers that he is the Christ, Son of the living God.
+    - Theme: Suffering Messiah — When Jesus explains that he must go to Jerusalem, be killed by the leaders and rise on the third day, Peter objects, and Jesus says Peter is thinking like people rather than like God.
+    - Theme: Self-Denial — Anyone who wants to follow Jesus must set aside self-interest, pick up a cross, and walk after him.
+  - **Matthew 24**
+    - Main idea: After Jesus predicts the temple will be torn down stone by stone, his disciples ask him privately on the Mount of Olives when this will happen and what will signal his coming and the end of the world.
+    - Main idea: Jesus warns of deceivers, wars, famines, persecution and a coming great tribulation, urging his followers not to be misled and to hold on, and he describes the Son of man arriving in glory.
+    - Main idea: Since only the Father knows the day and hour, Jesus urges constant readiness, comparing his return to Noah's flood, a thief at night, and a master checking on his servants.
+    - Takeaway: Jesus' first concern was not that his followers decode a timeline but that they avoid being deceived by people claiming to speak for him.
+    - Takeaway: Wars and disasters can be frightening, but Jesus told his followers not to panic, since such things do not by themselves mean the end has arrived.
+    - Takeaway: When wrongdoing spreads, love can grow cold; Jesus calls his people to keep enduring and stay faithful through hard seasons.
+    - Takeaway: Jesus plainly says no one but the Father knows the day or hour, a caution against anyone who claims to predict it.
+    - Takeaway: Readiness looks like faithful, everyday service, caring for others as assigned, rather than assuming there is plenty of time and growing careless.
+    - Theme: Deception — Jesus warns that many will claim to be the Christ and false prophets will perform impressive signs, so convincing that even the chosen could nearly be misled.
+    - Theme: Endurance — Jesus foresees hatred, betrayal and spreading wickedness that cool the love of many, and says the person who stays the course to the finish is the one who is saved.
+    - Theme: Watchfulness — Because the hour of the Lord's coming is unknown, Jesus tells his disciples to stay alert.
+  - **Zechariah 12**
+    - Main idea: The LORD who stretched out the heavens and formed the human spirit announces that Jerusalem will become like a heavy stone and a staggering cup to the nations that besiege it.
+    - Main idea: Judah's leaders draw strength from God, who saves the rural towns first so the royal house cannot boast over them, and makes even the weakest in Jerusalem as strong as David.
+    - Main idea: God pours out a spirit of grace and prayer on Jerusalem, the people look on the one they pierced, and grief spreads through the land with each family mourning separately.
+    - Takeaway: The God who made the heavens and earth also shapes the spirit inside every person, so both world events and inner lives are within his reach.
+    - Takeaway: God saves in a way that keeps one group from exalting itself over another, a reminder that his rescue humbles pride rather than feeding it.
+    - Takeaway: Sorrow over wrong is a gift as much as a choice: here it is God's poured-out spirit of grace and prayer that leads people to look at what they have done and grieve.
+    - Takeaway: John's Gospel sees the pierced one of this chapter in Jesus on the cross, which invites readers to look at his suffering with honest grief and repentance.
+    - Theme: God as Creator — The message comes from the one who stretched out the heavens, laid the foundation of the earth and formed the spirit inside each person.
+    - Theme: Divine Defense — On that day the LORD shields Jerusalem's residents, making even the weakest like David, and sets out to destroy every nation that attacks the city.
+    - Theme: Mourning — Those who look on the one they pierced will grieve as bitterly as for an only son, with every family weeping on its own.
+  - **Luke 17**
+    - Main idea: Jesus warns against causing others to stumble, tells his disciples to forgive a repentant brother again and again, and teaches that even small faith is powerful and that servants do their duty without demanding praise.
+    - Main idea: On the road to Jerusalem Jesus heals ten men with leprosy, but only one, a Samaritan, comes back to thank him, and Jesus tells him his faith has made him well.
+    - Main idea: Asked when the kingdom arrives, Jesus says it will not come with visible signs, that the Son of Man will appear suddenly like lightning after suffering, and that people must stay alert, as in Noah's and Lot's days.
+    - Takeaway: Forgiveness in Jesus' community is meant to be repeated, not rationed; when someone keeps coming back sincerely sorry, the door stays open.
+    - Takeaway: Faith's power does not depend on its size but on the God it trusts; even a seed-sized faith is enough to start with.
+    - Takeaway: The master and servant picture warns against expecting applause for doing what is expected; obedience is a duty owed to God, not a favor that earns him credit.
+    - Takeaway: Ten were healed but only one returned to give thanks, and it was the outsider; gratitude is a mark of faith that should not be taken for granted.
+    - Takeaway: Ordinary routines like eating, buying and building can lull people into ignoring God; Jesus calls for readiness rather than speculation about times and places.
+    - Theme: Forgiveness — Jesus tells disciples to correct a wrongdoing brother and to forgive him when he repents, even if he wrongs them seven times in one day and returns each time.
+    - Theme: Gratitude — Seeing that he is healed, one of the ten lepers, a Samaritan, turns back, praises God loudly and falls at Jesus' feet to thank him.
+    - Theme: Watchfulness
+  - **Micah 6**
+    - Main idea: The Lord brings a case against Israel before the mountains, asking how he has wearied them and recalling how he rescued them from Egypt and protected them from Balaam's curse.
+    - Main idea: Someone asks what offering would please God, from calves to rivers of oil to a firstborn child, and Micah answers that God wants justice, loving kindness and humble walking with him.
+    - Main idea: God condemns the city's cheating scales, violence and lies, warning that they will eat without being filled and plant without harvesting because they follow Omri and Ahab.
+    - Takeaway: God invites his people to state any complaint against him, then points to his record of rescue; his faithfulness can stand up to scrutiny.
+    - Takeaway: The worshipper's questions escalate from calves to thousands of rams to a firstborn child, showing how easily people try to bargain with God, as though enough payment could replace a changed life.
+    - Takeaway: What God wants is not hidden: fair actions toward others, a heart that treasures kindness, and a humble daily walk with him.
+    - Takeaway: Cheating in business and lying in everyday speech are spiritual problems, not just economic ones, because God sees and judges them.
+    - Takeaway: Remembering what God has done in the past helps people recognize his righteousness in the present.
+    - Theme: Humble Obedience — Instead of ever larger offerings of rams, oil or a firstborn child, the LORD's requirement is fairness, love of kindness and a lowly walk with God.
+    - Theme: Covenant Lawsuit
+    - Theme: Dishonesty — The Lord asks whether he can call anyone pure who uses rigged scales and a bag of false weights.
+- [ ] ROM 2:7, 13 not works-salvation. ROM 3:22 "faith of Jesus Christ" kept general. ROM 5 inherited-sin views kept to text.
+  - **Romans 2**
+    - Main idea: Paul turns on the moral critic, arguing that anyone who condemns others for wrongdoing while practicing the same things has no defense before God's truthful verdict.
+    - Main idea: God judges every person fairly according to what they have done, without favoritism, whether they had the written law of Moses or only the law written on their conscience.
+    - Main idea: Paul confronts Jewish listeners who rely on having the law and circumcision while breaking that law, insisting that true belonging to God is a matter of the heart.
+    - Takeaway: It is easy to see sin clearly in others and miss it in ourselves; pointing a finger does not exempt anyone from the same standard.
+    - Takeaway: When God holds back judgment, it is kindness with a purpose: it gives room to turn around, and treating it lightly hardens the heart.
+    - Takeaway: God shows no favoritism; privilege, heritage and religious knowledge do not buy a lighter standard before him.
+    - Takeaway: Teaching others what is right while living differently can bring God's name into disrepute among people watching from outside.
+    - Takeaway: Outward religious marks matter little if the heart has not been changed; the approval that counts comes from God rather than from people.
+    - Theme: God's Kindness — Paul warns against looking down on God's rich patience, since his goodness is meant to draw people toward repentance.
+    - Theme: Impartial Judgment — God does not play favorites, so Jew and Gentile alike will answer to him for good or evil done.
+    - Theme: Heart Change — Real circumcision is an inward work of the Spirit on the heart, and it earns praise from God rather than from people.
+  - **Romans 3**
+    - Main idea: Paul answers objections about whether Jews have any advantage and whether human failure makes God unfair, insisting God stays faithful and true even when people do not.
+    - Main idea: Paul backs up his charge with a chain of Scripture passages describing human corruption in speech, violence and disregard for God, so that no group can claim innocence and the law leaves everyone answerable.
+    - Main idea: Paul announces that God now makes people right with himself as a free gift through faith in Jesus, whose death deals with sin and shows God is both just and the one who justifies.
+    - Takeaway: God's faithfulness does not rise or fall with ours; even widespread unbelief cannot cancel what he has committed himself to do.
+    - Takeaway: No one is in a position to look down on anyone else spiritually, because everyone falls short and stands in equal need of grace.
+    - Takeaway: Rules can show us where we are wrong, but they cannot make us right; their job is more like a mirror than a cure.
+    - Takeaway: Being made right with God is a gift paid for by Christ, which leaves no room for bragging and puts every believer on the same level.
+    - Takeaway: At the cross God did not overlook sin; he dealt with it, so that forgiving sinners is not a compromise of his justice but an expression of it.
+    - Theme: Universal Sin — Paul says everyone has sinned and missed the mark of God's glory, so in this there is no difference between people.
+    - Theme: Justification — Being declared right before God is a free gift received through trust in what Christ accomplished, and it comes with no condition of keeping the law's requirements.
+    - Theme: Divine Justice — By presenting Christ's sacrifice, God shows he remains just while also declaring right the person who trusts Jesus.
+  - **Romans 5**
+    - Main idea: Because believers have been declared right with God through faith, they now have peace with him, a secure place in his grace, and a hope that even hardship strengthens.
+    - Main idea: Paul shows how deep God's love goes: Christ died for people who were weak, ungodly and even hostile to God, and that reconciliation guarantees their future rescue.
+    - Main idea: Comparing Adam and Christ, Paul explains that one man's disobedience brought sin and death to all, while one man's obedience brings grace, righteousness and life that far outweigh the damage.
+    - Takeaway: Peace with God is not a mood that comes and goes; it is a settled relationship that Christ has secured, which believers can stand on even on bad days.
+    - Takeaway: Hard seasons are not wasted; Paul traces a path from trouble to endurance, to tested character, to a hope that will not leave us embarrassed.
+    - Takeaway: God did not wait for people to clean up before loving them; Christ died for them while they were still in the wrong.
+    - Takeaway: Paul reasons from the greater to the lesser: if God made peace with his enemies at such cost, he will surely finish rescuing those he has already reconciled.
+    - Takeaway: However large sin grows, God's grace is larger still; the story that began with Adam's failure does not get the last word.
+    - Theme: Peace with God — Having been declared right through faith, believers now live at peace with God because of what Jesus Christ has done.
+    - Theme: God's Love — Christ's death for sinners, who had nothing to offer and were still living in the wrong, is the proof Paul points to that God's love is real.
+    - Theme: Abounding Grace — The law made wrongdoing more visible, yet wherever sin piled up, God's grace overflowed even further.
+- [ ] ROM 6 baptism imagery only. ROM 7:14-25 believer vs pre-conversion left open. ROM 8:28-30, 9:11-23 predestination — no view.
+  - **Romans 6**
+    - Main idea: Paul rejects the idea that believers should keep sinning so grace can increase, explaining that through baptism they share in Christ's death and are raised to a new kind of life.
+    - Main idea: Since sin is no longer their master, believers are urged to stop offering their bodies to wrongdoing and instead offer themselves to God as people brought back from death.
+    - Main idea: Paul answers a second objection, that freedom from law makes sin harmless, by showing that people always belong to whichever master they obey, and that a change of masters has taken place.
+    - Takeaway: Grace is not permission to stay the same; being united with Christ changes who a believer is and where their loyalties belong.
+    - Takeaway: Part of growing in faith is learning to see ourselves the way God does: finished with the old life and truly alive toward him.
+    - Takeaway: Everyone serves something; the real question is not whether we will be devoted but to what, and where that devotion ultimately leads.
+    - Takeaway: Sin pays out exactly what it has earned, but eternal life is never earned at all; it comes as God's gift through Jesus.
+    - Theme: New Life — Buried with Christ through baptism into his death, believers are meant to walk in a fresh life, just as he was raised by the Father's glory.
+    - Theme: Freedom from Sin — Sin will not be in charge of believers, because they live under grace rather than under the law.
+    - Theme: Eternal Life — Death is what sin pays its workers, while life without end is God's free gift through Christ Jesus.
+  - **Romans 7**
+    - Main idea: Using the example of a widow free to remarry, Paul explains that believers have died to the law through Christ so they can belong to the risen Jesus and serve in the Spirit.
+    - Main idea: The law itself is holy and good, but sin seized on the commandment, especially the command against coveting, to stir up desire and bring death.
+    - Main idea: Speaking in the first person, Paul describes a painful split: he agrees with the law and wants to obey, yet finds sin at work in him, and he ends by crying out for rescue.
+    - Takeaway: A rule can show us what is wrong without giving us power to do right; sometimes a prohibition even makes the forbidden thing more attractive.
+    - Takeaway: The problem is not God's law but the sin in us that twists good things toward harm.
+    - Takeaway: Feeling torn between what we want to do and what we actually do is an honest part of the spiritual life, and Scripture does not hide that struggle.
+    - Takeaway: The answer to deep inner conflict is not more self-effort but a rescuer; Paul's despair turns into thanksgiving when he looks to Jesus.
+    - Theme: Inner Conflict — Paul admits the gap between intention and action: the good he wants to carry out goes undone, while the wrong he dislikes keeps happening.
+    - Theme: Goodness of Law — The law and each commandment are holy, right and good, even though sin misuses them.
+    - Theme: Deliverance — Feeling miserable, Paul asks who will free him from this body bound for death, then thanks God through Jesus.
+  - **Romans 8**
+    - Main idea: Paul opens by explaining that Christ has dealt with sin's penalty, and that the Spirit now lives in his people, replacing a self-focused outlook with life and peace.
+    - Main idea: The Spirit leads believers as God's adopted children and heirs with Christ, and he helps them in weakness while they and all creation wait for future glory.
+    - Main idea: Paul closes with confidence that God is working out his purpose for those who love him and that no power or hardship can cut them off from his love in Christ.
+    - Takeaway: For someone who belongs to Jesus, the verdict is already settled; guilt and shame no longer get to pronounce the final word.
+    - Takeaway: Believers relate to God not as nervous servants but as children who can call him Father, and the Spirit himself confirms that bond.
+    - Takeaway: Suffering is real and creation itself aches, but Paul measures present pain against a coming glory so great that the two hardly compare.
+    - Takeaway: Prayer does not depend on having the right words; when believers run out of language, the Spirit steps in, and God, who sees the heart, understands the request.
+    - Takeaway: Paul does not promise a life free of danger or loss; he promises that none of those things can pull believers away from God's love in Jesus.
+    - Theme: Freedom from Condemnation — Those who are joined to Christ Jesus face no sentence of judgment, since the Spirit's life-giving rule has released them from sin and death.
+    - Theme: Adoption — Instead of a spirit that brings back slavish fear, believers receive the Spirit who makes them sons and daughters crying out Abba, Father.
+    - Theme: Unbreakable Love — Paul lists hardship, danger, death, powers seen and unseen, and even height and depth, and concludes that none of them can pull believers away from God's love in Christ.
+- [ ] ROM 11:26 Israel's future, 20-22 warning open. ROM 13 unjust rulers not addressed. ROM 14 not mapped to modern issues. ROM 16 Phebe/Junia no office conclusions.
+  - **Romans 11**
+    - Main idea: Paul insists God has not rejected his people, pointing to himself and to a faithful remnant chosen by grace, as in Elijah's day when seven thousand stayed loyal.
+    - Main idea: Israel's stumbling has opened a door for the nations, and Paul uses a cultivated olive tree with grafted-in wild branches to warn non-Jewish believers against arrogance and to show Israel can be restored.
+    - Main idea: Paul reveals that Israel's hardening is partial and lasts until the Gentiles have come in, says God's gifts and calling stand firm, and closes the section with praise at God's unsearchable wisdom and mercy toward all.
+    - Takeaway: Even when faithfulness seems to have vanished, God still keeps people for himself; Elijah was not as alone as he felt.
+    - Takeaway: Grace that has to be earned stops being grace; the two cannot be mixed without changing what grace is.
+    - Takeaway: Believers who came into God's family from outside have no reason for pride; they are supported by a root they did not plant.
+    - Takeaway: God is both kind and severe, and both sides of his character should be taken seriously rather than picking only the one we prefer.
+    - Takeaway: When Paul reaches the edge of what he can explain, he ends not in frustration but in worship, admitting that God's ways cannot be fully searched out by anyone.
+    - Theme: Remnant — Just as in Elijah's time, there is now a remnant of Israel set apart by God's gracious choice.
+    - Theme: Humility — Gentile believers are told not to brag over the broken-off branches, since the root holds them up, not the other way round.
+    - Theme: God's Wisdom — Paul marvels at how deep God's riches, wisdom and knowledge run, and how impossible his decisions and paths are to trace.
+  - **Romans 13**
+    - Main idea: Paul tells believers to submit to governing authorities, since God established them to restrain wrongdoing, and to pay taxes and give appropriate respect and honor.
+    - Main idea: The one debt that should always remain is love, because loving a neighbor as yourself sums up and fulfills commandments like those against adultery, murder, theft and coveting.
+    - Main idea: Paul closes with an urgent reminder that the present age is running out, so believers should leave behind drunken, immoral and quarrelsome habits and let their lives be shaped by Jesus himself.
+    - Takeaway: Following Jesus does not make someone indifferent to ordinary civic duties; paying what is owed and showing respect are part of a faithful life.
+    - Takeaway: Love is a debt we never finish paying, and it is the clearest way to keep the heart of God's commands.
+    - Takeaway: Knowing that God's future is approaching should shape how we live today, not as fear but as a reason to stay alert.
+    - Takeaway: Paul's advice is practical: do not plan ways to feed wrong desires; instead, put on Christ like clothing for the day.
+    - Theme: Civil Authority — Every person should submit to governing powers, because no authority exists except what God has set in place.
+    - Theme: Love Fulfills Law — Love never harms a neighbor, which is why love completes everything the law requires.
+    - Theme: Alertness — Because the long night of this age is nearly over and daybreak is close, Paul calls believers to wake from drowsiness and take up the gear belonging to light.
+  - **Romans 14**
+    - Main idea: Paul tells the church to welcome believers with weaker consciences, and he forbids both sides of disputes over food and special days from despising or judging each other.
+    - Main idea: Paul grounds his plea for patience in the fact that everyone belongs to Christ, who is Lord of both the living and the dead, so each person will answer to God personally.
+    - Main idea: He then shifts the focus from who is right to how one's choices affect others, urging believers to pursue peace and build each other up instead of wounding a sibling over food or drink.
+    - Takeaway: Christians can disagree on secondary matters and still fully accept one another, because God has already welcomed both people.
+    - Takeaway: Before judging someone else's practice, remember that they answer to the Lord, and he is able to hold them up.
+    - Takeaway: Our lives are not our own private projects; in living and in dying we belong to the Lord.
+    - Takeaway: Being right about a freedom is not the only question; love also asks how my choice will affect a brother or sister for whom Christ died.
+    - Takeaway: Acting against your own conscience is spiritually harmful, so it matters that our choices come from genuine faith.
+    - Theme: Acceptance — The church should welcome the believer whose faith is weak, without turning that welcome into arguments over opinions.
+    - Theme: Accountability — Each person will one day explain their own life to God, which is why we should stop judging one another.
+    - Theme: Kingdom Priorities — God's kingdom is not about eating and drinking but about righteousness, peace and joy given by the Holy Spirit.
+  - **Romans 16**
+    - Main idea: Paul commends Phebe, a servant of the church at Cenchrea who had helped many, and sends greetings to a long list of men and women in Rome, including Priscilla and Aquila.
+    - Main idea: Paul warns the Romans to watch out for people who stir up divisions and teach against what they were taught, because such talkers serve their own appetites and charm the unsuspecting.
+    - Main idea: Greetings come from Paul's companions, including Timothy and Tertius who wrote the letter down, and Paul ends by praising the God who can make them firm through the gospel.
+    - Takeaway: The early church was a network of real people, many of them women, whose hard work and courage Paul noticed and honored by name.
+    - Takeaway: Faithful service often happens in ordinary places like a home where the church gathered, and it deserves gratitude.
+    - Takeaway: Not every persuasive speaker serves Christ; some people use pleasant words to serve their own appetites, so discernment matters.
+    - Takeaway: Paul wanted believers to be sharp about what is good and to stay unpracticed in evil, rather than curious about it.
+    - Takeaway: The final victory over Satan belongs to the God of peace, who will crush him under his people's feet.
+    - Theme: Sacrificial Service — Priscilla and Aquila risked their own lives for Paul, and the thanks owed to them came not just from him but from all the Gentile churches.
+    - Theme: Discernment — Believers should mark and avoid those who stir up divisions and obstacles contrary to the teaching they received.
+    - Theme: Worship — Paul closes by giving glory through Jesus to the only wise God, who can steady believers by the gospel, a once-hidden plan now made known to every nation.
+- [ ] 1CO 2:9 in context = wisdom revealed now. 1CO 3:13-15 kept to text; 16-17 temple = community. 1CO 5:5 debated.
+  - **1 Corinthians 2**
+    - Main idea: When Paul first visited Corinth he deliberately skipped polished rhetoric, arriving anxious and unimpressive, so that the crucified Christ and the Spirit's evident power would be what won people.
+    - Main idea: Among mature believers Paul does speak a deeper wisdom, God's long-hidden plan, which the rulers who put Jesus to death never grasped and which exceeds anything people could imagine on their own.
+    - Main idea: Paul explains that only God's Spirit knows God's inner thoughts, so believers who have received that Spirit can grasp what is freely given them, while people without him find it incomprehensible.
+    - Takeaway: Effective ministry does not depend on impressive speaking or confidence; Paul served while openly afraid, and God still worked.
+    - Takeaway: Faith built on clever arguments alone is fragile; Paul wanted people's trust anchored in what God himself had done.
+    - Takeaway: Spiritual truth is not simply a matter of intelligence; understanding the things of God is a gift the Spirit gives.
+    - Takeaway: The powerful people who executed Jesus thought they understood what they were doing, but they missed God's plan entirely.
+    - Theme: Christ Crucified — Paul resolved that during his time in Corinth the only subject he would claim to know was Jesus Christ and his death on the cross.
+    - Theme: God's Power — Paul's preaching came with the Spirit's power rather than persuasive human eloquence, so that faith would rest on God.
+    - Theme: Revelation — Just as only a person's own spirit knows that person's inner thoughts, only God's Spirit knows God's mind, and he is the one who discloses it to believers.
+  - **1 Corinthians 3**
+    - Main idea: Paul says the Corinthians are still spiritually immature, as shown by their jealousy and quarrels over which leader they follow.
+    - Main idea: Paul and Apollos are only servants, one planting and one watering, while God makes things grow; everyone must build carefully on the one foundation, Jesus Christ, because each person's work will be tested.
+    - Main idea: The church is God's holy temple where his Spirit lives, so no one should fool themselves with worldly wisdom or brag about human leaders, since all things belong to them and they belong to Christ.
+    - Takeaway: Spiritual maturity is shown less by how much we know and more by whether rivalry and jealousy still run our relationships.
+    - Takeaway: Ministry is teamwork under God; different people play different roles, but only God brings real growth.
+    - Takeaway: The quality of what we build with our lives matters, and one day it will be shown for what it really is.
+    - Takeaway: Damaging a church community is serious because God treats his gathered people as his holy dwelling place.
+    - Takeaway: Choosing favorite leaders shrinks our view; Paul says every gift God provides, and even life and death, belong to believers in Christ.
+    - Theme: Spiritual Immaturity — Because the Corinthians were still fed on simple teaching and were full of jealousy and quarreling, Paul says they were acting like ordinary worldly people rather than grown believers.
+    - Theme: God Gives Growth — Paul planted, Apollos watered, but it was God who caused the growth.
+    - Theme: Christ's Foundation — Paul, like a skilled builder, set down Jesus Christ as the base of the church, and no one is able to lay a different one.
+  - **1 Corinthians 5**
+    - Main idea: Paul is shocked that a man in the church is sleeping with his father's wife while the congregation is proud instead of grieving, and he tells them to remove the man from their fellowship.
+    - Main idea: Using the image of yeast spreading through dough and Christ as the Passover lamb, Paul urges them to clear out the old corruption and live with sincerity and truth.
+    - Main idea: Paul clarifies that his earlier instruction about not associating with immoral people applies to those who claim to be believers, not to outsiders, whom God will judge.
+    - Takeaway: A community can become so proud of its openness that it stops grieving over real harm happening in its midst.
+    - Takeaway: Even this severe step is aimed at the person's ultimate good; the stated hope is that being cut off from the community might lead to the man's final rescue rather than to his ruin.
+    - Takeaway: Small tolerated wrongs rarely stay small; like yeast, they work their way through a whole community.
+    - Takeaway: Believers are not told to withdraw from the world or to police outsiders, but to take seriously how those inside the church live.
+    - Theme: Spreading Sin — Paul reminds the proud Corinthians that just a bit of yeast works through the entire batch of dough.
+    - Theme: Christ Our Passover — Believers should remove the old yeast and become fresh dough, because Christ, the Passover lamb, has been sacrificed.
+    - Theme: Church Discipline
+- [ ] 1CO 7 no universal formula; "present distress" debated. 1CO 9:27 "castaway" general. 1CO 10:16-17, 11 Lord's Supper no position.
+  - **1 Corinthians 7**
+    - Main idea: Answering questions from the Corinthians, Paul affirms marriage as a guard against immorality and teaches that husbands and wives owe each other mutual sexual care, while singleness is also a gift.
+    - Main idea: Paul gives guidance for married couples, including those married to unbelievers, and tells believers generally to serve God faithfully in whatever situation they were in when called.
+    - Main idea: Because the time is short and the world's present form is passing, Paul counsels that remaining unmarried can allow undivided devotion to the Lord, though marrying is not a sin.
+    - Takeaway: In marriage, Paul describes mutual belonging; neither spouse holds all the rights, and both are called to care for the other.
+    - Takeaway: Paul openly prefers staying single because it frees a person to attend to the Lord without distraction, yet he calls each person's situation a gift from God and insists that marrying is no sin.
+    - Takeaway: Paul is careful to separate what Jesus taught from his own counsel, modeling honesty about the weight of different instructions.
+    - Takeaway: Faithfulness to God does not usually require changing our outward situation first; we can follow him right where we were called.
+    - Takeaway: Holding life's goods and griefs loosely makes sense because the present shape of this world will not last.
+    - Theme: Marriage — Husbands and wives should not withhold themselves from one another except by mutual agreement for a season of prayer.
+    - Theme: Contentment — Each believer should go on living the life the Lord assigned and called them to, as Paul instructs every church.
+    - Theme: Undivided Devotion — Paul's advice about staying single is meant to help, not trap, so believers can serve the Lord without distraction.
+  - **1 Corinthians 9**
+    - Main idea: Paul defends his apostleship and lays out several arguments, from soldiers and farmers to the temple and the law, that those who serve the church have a legitimate claim to be supported by it.
+    - Main idea: Even so, Paul has chosen not to use that right, preaching free of charge and becoming a servant to all kinds of people, Jews, Gentiles and the weak, so that he might win some.
+    - Main idea: Comparing believers to runners and fighters in training, Paul says he runs with a clear aim and keeps his body under control so that, after preaching to others, he will not himself be a castaway.
+    - Takeaway: It is fair for those who serve in gospel ministry to be supported, and churches should recognize that.
+    - Takeaway: Sometimes love means setting aside a legitimate right because insisting on it would get in the way of someone hearing about Christ.
+    - Takeaway: Paul adapted his approach to different people without abandoning his loyalty to Christ; flexibility served the message, not his comfort.
+    - Takeaway: Paul did not see himself as above the danger of drifting; even a seasoned leader needs self-discipline and focus.
+    - Takeaway: If athletes give up so much for a prize that fades, followers of Jesus have far more reason to pursue a reward that lasts.
+    - Theme: Self-Giving — Though no one had authority over him, Paul chose to make himself a slave to everybody, giving up rights so that as many people as possible would respond to the gospel.
+    - Theme: Servanthood — Although free from everyone, Paul made himself everyone's servant so that he might win more people.
+    - Theme: Self-Discipline — Paul keeps his body under and brings it into line so that, having preached to others, he himself will not be rejected as a castaway.
+  - **1 Corinthians 10**
+    - Main idea: Paul recalls that Israel in the wilderness all shared in God's provision, yet many fell through idolatry, immorality, testing God and grumbling, and these events serve as warnings.
+    - Main idea: Because sharing the Lord's cup and bread unites believers with Christ and one another, they cannot also take part in pagan sacrificial feasts, which involve demons.
+    - Main idea: On buying or being served food, Paul says to eat freely with thanks unless doing so harms someone's conscience, and to do everything for God's glory and others' good.
+    - Takeaway: Spiritual privileges are not a guarantee against falling; overconfidence is itself a warning sign.
+    - Takeaway: Temptation is part of ordinary human life, but God stays faithful in it, limiting what we face and opening a path to endure.
+    - Takeaway: Worship is never neutral; we cannot divide our loyalty between the Lord and rival powers.
+    - Takeaway: A good test for our choices is not only whether something is allowed but whether it builds others up.
+    - Takeaway: Even ordinary acts like eating and drinking can be done in a way that honors God.
+    - Theme: Warning Examples — What happened to Israel in the wilderness was written down as a warning for believers, those on whom the ends of the world have come.
+    - Theme: God's Faithfulness — No trial has come that is unusual for humans, and the faithful God will not let it go beyond what believers can bear but will provide a way through.
+    - Theme: God's Glory — Whatever believers do, including their eating and drinking, should be done to bring glory to God.
+- [ ] 1CO 15:29 obscure; no end-time scheme. 1CO 16:2 proportional giving, not reward promise.
+  - **1 Corinthians 15**
+    - Main idea: Paul restates the core gospel he received and passed on: Christ died for sins, was buried, rose on the third day, and appeared to Peter, the Twelve, over five hundred others, James and finally Paul.
+    - Main idea: Answering some who denied any resurrection of the dead, Paul argues that without it Christ is not raised and faith is empty, but Christ has indeed risen as the first of many, and death will finally be defeated.
+    - Main idea: Using the picture of a seed, Paul explains that the resurrection body will be imperishable and glorious, and that at the last trumpet believers will be changed as death is swallowed up in victory through Christ.
+    - Takeaway: The Christian message rests on events, not just ideas: a real death, a real burial, a real resurrection and real witnesses who could be asked.
+    - Takeaway: Grace does not make a person passive; Paul worked hard, yet he credited all of it to God's grace at work in him.
+    - Takeaway: Paul is unusually honest that if Christ did not rise, Christian faith would be pointless and believers would be pitiable.
+    - Takeaway: Christian hope is not escape from the body but the promise of a renewed, glorious body that cannot decay.
+    - Takeaway: Because death will not have the final word, the work believers do for the Lord now has lasting meaning and is never wasted.
+    - Theme: Resurrection — Christ's rising on the third day is described as the first installment of a harvest, guaranteeing that those who belong to him will also be raised, in contrast to Adam's legacy of death.
+    - Theme: Grace — Paul says he is what he is only by God's grace, and that grace working in him did not go to waste.
+    - Theme: Victory over Death — Paul taunts death, asking where its victory and sting have gone, and thanks God for giving victory through Jesus Christ.
+  - **1 Corinthians 16**
+    - Main idea: Paul gives practical directions for a relief offering for believers in Jerusalem, asking each person to set something aside on a regular schedule and letting approved representatives carry it.
+    - Main idea: He shares his travel plans to visit after Macedonia, explains he is staying in Ephesus where a door for work is open despite opposition, and asks them to welcome Timothy and notes Apollos's plans.
+    - Main idea: Paul closes with charges to stay alert, stand firm and do everything in love, commends Stephanas's household and others who served, and sends greetings in his own handwriting.
+    - Takeaway: Paul's approach to giving was regular, planned and proportional to what each person had, rather than pressured on the spot.
+    - Takeaway: Handling money with accountability, by sending trusted, approved people, protects both the gift and the church's integrity.
+    - Takeaway: An open opportunity and real opposition can exist side by side; difficulty is not always a sign to quit.
+    - Takeaway: Courage and love belong together; Paul calls for strength and firmness while insisting that everything be done in love.
+    - Takeaway: People who quietly devote themselves to serving others deserve recognition and respect from the church.
+    - Theme: Generosity — On the first day of each week, every believer should set aside a portion in keeping with what they have earned for the Jerusalem collection.
+    - Theme: Steadfastness — Paul urges the believers to stay alert, stand firm in the faith, act with courage and be strong.
+    - Theme: Recognizing Service — The household of Stephanas devoted themselves to serving God's people, and Paul asks the church to honor such workers.
+- [ ] 2CO 2 offender/letter unidentified. 2CO 4:4 god of this world = Satan. 2CO 5 intermediate state kept to text.
+  - **2 Corinthians 2**
+    - Main idea: Paul explains that he avoided another painful visit and instead wrote a letter with many tears, not to hurt the Corinthians but to show how much he loved them.
+    - Main idea: Since the church has already disciplined the man who caused grief, Paul urges them to forgive, comfort and reaffirm their love for him so he is not overwhelmed and Satan gains no advantage.
+    - Main idea: Paul recalls how restless he was at Troas when he could not find Titus, then thanks God who always makes him triumph in Christ and spreads the aroma of Christ through him wherever he goes.
+    - Takeaway: Hard words can come from deep love; Paul's tears show that confronting someone can be an act of care.
+    - Takeaway: Discipline in a church should have an end point; once it has done its work, forgiveness and warm restoration should follow.
+    - Takeaway: Refusing to forgive can open the door to the enemy's schemes, making a community vulnerable in ways it may not notice.
+    - Takeaway: The same message about Christ can be life to some and offensive to others; Paul knew no one is adequate for such a task in their own strength.
+    - Theme: Forgiveness — Paul asks the church to pardon and comfort the offender, and says he does the same on their behalf, so that Satan cannot exploit an unforgiving atmosphere.
+    - Theme: Spiritual Warfare — Forgiving one another keeps Satan from outwitting believers, since they are aware of his schemes.
+    - Theme: Fragrance of Christ — Paul thanks God for always making him triumph in Christ and for spreading the sweet smell of knowing Christ through him in every place.
+  - **2 Corinthians 4**
+    - Main idea: Because he has been shown mercy, Paul refuses to give up, and he describes his ministry as open and honest, aimed at people whose minds have been darkened to the gospel's light.
+    - Main idea: The treasure of the gospel is carried in fragile human containers, so that the power is clearly God's; Paul is pressed and struck down yet never crushed or destroyed.
+    - Main idea: Paul says that, although his body is wearing down, his inner self is refreshed daily, and he treats his present struggles as slight and brief compared to a lasting glory.
+    - Takeaway: Honest ministry does not need manipulation or tricks; it simply sets out the truth before God and people's consciences.
+    - Takeaway: The focus of Christian witness is Jesus as Lord, with messengers seeing themselves as servants rather than the main attraction.
+    - Takeaway: Human weakness does not disqualify someone from carrying God's message; it actually makes clear where the power comes from.
+    - Takeaway: Faith does not deny hardship; Paul names real pressure and confusion while insisting they do not have the final say.
+    - Takeaway: Fixing our attention on what is unseen and eternal can change how heavy present troubles feel.
+    - Theme: Light of Christ — The God who called light out of darkness has shone in believers' hearts, revealing his glory in the face of Jesus Christ.
+    - Theme: Strength in Weakness — Paul says the gospel treasure is kept in fragile, earthen containers so that its power is plainly God's, and he lists pressures that hurt him without ending him.
+    - Theme: Eternal Perspective — Believers fix their eyes on what cannot be seen, because visible things are temporary but the unseen lasts forever.
+  - **2 Corinthians 5**
+    - Main idea: Paul contrasts the present body, a tent that groans and wears out, with an eternal home from God, and says the Spirit is God's guarantee of that future life.
+    - Main idea: Believers live by faith, preferring to be at home with the Lord, and they aim to please him because everyone will appear before Christ's judgment seat.
+    - Main idea: Paul says Christ's love drives his ministry, and that God, through Christ, has made peace with the world, so the apostles now plead like ambassadors for people to accept it.
+    - Takeaway: Longing for something better is not a lack of faith; Paul openly groans under the weight of mortal life while trusting God's promise.
+    - Takeaway: Living by faith means trusting what God has said even when we cannot yet see the outcome.
+    - Takeaway: Knowing we will give an account to Christ is meant to shape how we live now, motivating us to please him.
+    - Takeaway: Because Christ gave his life for everyone, those who receive that gift are freed from the habit of living to please themselves, and their purpose shifts toward the one who died and rose.
+    - Takeaway: In Christ, a person's past does not have the final say; God makes them part of his new creation.
+    - Theme: New Creation — Anyone joined to Christ has become something new, and the older way of regarding people and even Christ has been replaced by a fresh outlook.
+    - Theme: Reconciliation — God was in Christ bringing the world back to himself, not counting people's sins against them, and he entrusted this message to believers.
+    - Theme: Atonement — God treated the sinless Christ as though he carried humanity's sin, so that people could receive God's own righteousness through union with him.
+- [ ] 2CO 6:14 kept general. 2CO 8-9 giving voluntary, not financial-gain promise. 2CO 10:3-5 arguments, not power technique. 2CO 12 thorn unidentified.
+  - **2 Corinthians 6**
+    - Main idea: Paul, working alongside God, urges the Corinthians not to let the grace they received go to waste, since the time God has chosen to help is now.
+    - Main idea: Paul describes how his team proves itself through endurance, hardship and sincere love, living through honor and slander alike, and then invites the Corinthians to answer his openness with an open heart.
+    - Main idea: Paul warns believers against binding themselves to unbelievers in ways that compromise loyalty to God, because the church is his living temple and he promises to be a Father to those who separate themselves.
+    - Takeaway: God's grace calls for a response today; delaying or treating it lightly misses the opportunity he is offering now.
+    - Takeaway: Integrity in ministry is proven less by success than by patience, kindness and sincere love under pressure.
+    - Takeaway: Following Christ can hold sorrow and joy, lack and richness, all at once without one cancelling the other.
+    - Takeaway: Paul opened his heart wide to the Corinthians and asked them to do the same, showing that healthy relationships call for openness on both sides.
+    - Takeaway: Because God lives among his people, their partnerships and loyalties matter; some alliances pull against faithfulness to him.
+    - Theme: Day of Salvation — Quoting God's promise, Paul announces that this present moment is the favorable time and the day God saves.
+    - Theme: Paradox of Ministry — Paul's team seems sad yet keeps rejoicing, poor yet enriches many, owning nothing yet having everything.
+    - Theme: Holiness — Believers should not be yoked with unbelievers, since right and wrong, light and darkness, have nothing in common.
+  - **2 Corinthians 8**
+    - Main idea: Paul tells the Corinthians about the Macedonian churches, who despite severe trials and deep poverty gave joyfully and beyond their means, first giving themselves to the Lord.
+    - Main idea: Pointing to Jesus, who was rich yet became poor for their sake, Paul encourages the Corinthians to finish the gift they had eagerly started, giving according to what they have so that needs are balanced.
+    - Main idea: Paul explains that Titus and two trusted brothers chosen by the churches will handle the gift, so that everything is done honorably before both the Lord and people.
+    - Takeaway: Generosity is not limited to the well-off; the Macedonians gave richly out of hardship and poverty.
+    - Takeaway: Real generosity starts with giving ourselves to the Lord before giving our money.
+    - Takeaway: God looks at what a person is actually able to offer, so a gift is valued by the willingness behind it and not by the size of the amount or by what the giver lacks.
+    - Takeaway: Christian giving aims at fairness, where one group's surplus meets another's need, knowing roles may someday reverse.
+    - Takeaway: Handling shared money with transparency and accountability is part of honoring God in public life.
+    - Theme: Grace of Giving — Though in severe hardship and extreme poverty, the Macedonian churches overflowed with joy and generous giving.
+    - Theme: Christ's Example — Jesus was rich, yet for the Corinthians' sake he became poor, so that through his poverty they might become rich.
+    - Theme: Integrity — Paul takes care to do what is honorable not only in the Lord's sight but also in the eyes of people.
+  - **2 Corinthians 10**
+    - Main idea: Appealing by Christ's gentleness, Paul answers critics who call him timid in person but bold in letters, and says he fights with spiritual weapons that tear down arguments raised against knowing God.
+    - Main idea: Paul insists his authority from the Lord is for building the Corinthians up, not tearing them down, and that he will act in person just as firmly as he writes.
+    - Main idea: Refusing to measure himself against self-praising rivals, Paul keeps to the limits of the work God has measured out to him, hopes to preach in regions beyond Corinth, and says only the Lord's commendation counts.
+    - Takeaway: Spiritual battles are not won with the same tools the world uses, like pressure or manipulation, but with God's power and truth.
+    - Takeaway: Following Christ involves the mind; part of discipleship is bringing our thoughts under his leadership.
+    - Takeaway: Measuring ourselves by comparing with others is a trap that Paul calls unwise.
+    - Takeaway: Recognition that matters comes from the Lord, not from our own self-promotion.
+    - Theme: Spiritual Warfare — The weapons Paul fights with are not fleshly but are made mighty by God for pulling down strongholds.
+    - Theme: Apostolic Authority — The right the Lord gave Paul is for strengthening the church, even though critics sneer that his letters are forceful while his physical presence and speaking are unimpressive.
+    - Theme: Comparison
+  - **2 Corinthians 12**
+    - Main idea: Paul tells of a man in Christ, generally understood to be himself, caught up to paradise fourteen years earlier, but he refuses to boast in such visions.
+    - Main idea: To keep him from pride, Paul was given a thorn in the flesh; when he begged three times for its removal, the Lord answered that his grace was enough and his power works best in weakness.
+    - Main idea: Paul defends his ministry among them, says he seeks them rather than their money, and fears that on his coming visit he will find quarreling and unrepented immorality.
+    - Takeaway: Extraordinary spiritual experiences are not the measure of a believer; Paul preferred to be judged by what people could see in his life.
+    - Takeaway: God does not always remove what we ask him to take away, but he gives grace that is enough to carry us.
+    - Takeaway: Weakness can become the very place where Christ's power is most clearly seen.
+    - Takeaway: Real love for people seeks their good, not their resources, and keeps giving even when it is not returned.
+    - Takeaway: Paul's warnings about sin and division came from grief, not superiority; he feared mourning over those who had not repented.
+    - Theme: Sufficient Grace — When Paul pleaded three times for relief, the Lord replied that his favor was enough and that divine strength shows itself most completely where human strength runs out.
+    - Theme: Humility — A painful thorn was given to Paul to keep the extraordinary revelations from inflating his sense of importance, so he chose to point to his frailties rather than his visions.
+    - Theme: Sacrificial Love — Paul compares himself to a parent who saves up for his children and says he will gladly pour out everything he has for the Corinthians, even if they love him less in return.
+- [ ] 2TH 1 judgment sober, no scheme; 2TH 2 man of sin / restrainer unsettled.
+  - **2 Thessalonians 1**
+    - Main idea: Paul, Silas and Timothy greet the church in Thessalonica, thank God for their growing faith and love, and tell how they boast to other churches about the believers' endurance under persecution.
+    - Main idea: When Jesus is revealed from heaven, Paul says, God will bring relief to his troubled people and lasting judgment on those who reject him and his good news.
+    - Main idea: Paul closes the chapter by praying that God would make them fit for their calling, power their faith-filled work, and display the honor of Jesus through their lives.
+    - Takeaway: Spiritual growth can happen in the middle of hardship; the Thessalonians' faith and love were increasing while they were being pressured for following Jesus.
+    - Takeaway: Suffering for Christ is not a sign that God has lost track of you; Paul treats it as part of a story God will set right.
+    - Takeaway: God's justice is a comfort to those being wronged, because it means cruelty against his people will not have the last word.
+    - Takeaway: Praying for others can aim higher than easier circumstances; Paul asks that God would complete their good desires and make Jesus look great through them.
+    - Theme: Endurance — Paul brags to other churches about how the Thessalonians keep trusting God and holding steady through ongoing persecution and trouble.
+    - Theme: Divine Justice — Paul says it is only right for God to repay trouble to the persecutors and give rest to the troubled believers.
+    - Theme: Glory — Paul prays that Jesus' name be honored through the Thessalonians' lives, and that when he comes he will be marveled at among those who believed the apostles' message.
+  - **2 Thessalonians 2**
+    - Main idea: Some Thessalonians were shaken by claims that the day of Christ had already arrived, so Paul says it cannot come until a falling away happens and the man of sin, who sets himself up as God in the temple, is revealed.
+    - Main idea: Paul says the Lord Jesus will destroy this deceiver at his coming, while those who refused to love the truth are handed over to the lies they preferred.
+    - Main idea: In contrast, Paul thanks God for choosing and calling the Thessalonians, urges them to hold onto what they were taught, and prays for their comfort.
+    - Takeaway: Rumors and alarming predictions can unsettle believers quickly; testing claims against what the apostles actually taught helps keep a steady mind.
+    - Takeaway: Evil may look powerful and even perform impressive signs, yet it operates on borrowed time and Jesus will end it effortlessly.
+    - Takeaway: Refusing to love the truth is dangerous; people who prefer wrongdoing can end up believing what they want rather than what is real.
+    - Takeaway: Hope rests on God's initiative: he loved, chose and called these believers, and gives lasting encouragement that strengthens both what they say and do.
+    - Theme: Discernment — Paul warns the church not to let anyone mislead them, since a falling away and the appearing of the man of sin must come before that day.
+    - Theme: Love of Truth — Those who perish are deceived because they would not welcome and cherish the truth that could have saved them.
+    - Theme: Standing Firm — Paul tells the believers to stay steady and keep holding the teachings they received, whether spoken in person or written in his letter.
+- [ ] 2TI 2:11-13 assurance unsettled; 2TI 3:1 no scheme. TIT 1 elders — no polity; v12 Cretan quote used by Paul against false teachers.
+  - **2 Timothy 2**
+    - Main idea: Paul urges Timothy to draw strength from Christ's grace, hand on what he learned to trustworthy people able to train others, and accept hardship, using pictures of a soldier, an athlete and a farmer.
+    - Main idea: Paul points to the risen Jesus, noting that though he is chained God's word is not, and cites a trustworthy saying about dying, enduring and Christ's faithfulness.
+    - Main idea: Timothy is told to work hard at handling truth rightly and avoid empty quarrels like those of Hymenaeus and Philetus, to pursue purity within God's house, and to correct opponents gently in hope they will recover.
+    - Takeaway: Faith is handed on through chains of trusted people; each generation of believers carries a responsibility to invest in others who can in turn teach those who come after them.
+    - Takeaway: Following Jesus involves endurance and focus, like a soldier, athlete or farmer who accepts hard work for a worthwhile result.
+    - Takeaway: Circumstances can restrict a messenger but cannot imprison God's message.
+    - Takeaway: Christ stays faithful even when we falter, because being faithful is part of who he is.
+    - Takeaway: Winning arguments is not the goal; patient, gentle teaching gives room for God to change hearts and free people from the devil's trap.
+    - Theme: Endurance — Paul calls Timothy to accept hardship and suffering as a dedicated soldier serving Christ Jesus.
+    - Theme: Truth — A worker who wants God's approval handles the message of truth carefully and steers clear of worldly chatter, which spreads and drags people deeper into ungodliness.
+    - Theme: Gentleness — The Lord's servant should avoid quarrels, be kind to everyone, teach well and remain patient with people who oppose him.
+  - **2 Timothy 3**
+    - Main idea: Paul warns that hard times will come in the last days, when people love themselves, money and pleasure more than God, keeping religious appearance without its power.
+    - Main idea: He describes men who creep into houses and lead away people burdened with sins, resisting the truth just as Jannes and Jambres withstood Moses, but says their folly will become plain to all.
+    - Main idea: Paul contrasts this with his own life and sufferings, warns that godly living brings persecution, and urges Timothy to stay with the Scriptures, which are inspired by God and equip believers.
+    - Takeaway: It is possible to look religious while resisting the real power of God to change a life; outward forms are no substitute for transformation.
+    - Takeaway: Constant learning without embracing the truth leaves people stuck; information alone does not bring someone to real understanding.
+    - Takeaway: Persecution is expected for those who live devotedly for Jesus, but Paul's story shows the Lord can carry people through it.
+    - Takeaway: Scripture is practical as well as sacred: it teaches, corrects and trains people so they are ready for every good work.
+    - Theme: Empty Religion — Paul describes people who keep an outward show of godliness but reject its real power, and he tells Timothy to avoid them.
+    - Theme: Persecution — Paul points to the troubles he faced in Antioch, Iconium and Lystra, from which the Lord rescued him, and says opposition is to be expected by anyone set on a godly life in Christ.
+    - Theme: Scripture — Paul teaches that every part of Scripture has its source in God's inspiration and serves to teach, confront, correct and train people in right living.
+  - **Titus 1**
+    - Main idea: Paul greets Titus, describing his mission as serving the faith and knowledge of God's people, grounded in the hope of eternal life promised by a God who never lies.
+    - Main idea: Paul reminds Titus he left him in Crete to organize the churches and appoint elders who are blameless in family and character and able to teach and refute error.
+    - Main idea: Crete is full of rebellious talkers and deceivers who upset whole households for profit, so Titus must silence and sharply correct them, because their corrupted minds show in deeds that contradict their claim to know God.
+    - Takeaway: Christian hope rests on the character of God himself, who cannot lie and whose promise of eternal life goes back before time.
+    - Takeaway: Church leaders are described as stewards of God's household, which means they manage something that belongs to him, not to themselves.
+    - Takeaway: Knowing sound teaching well equips a person both to encourage others and to answer those who push back against the truth.
+    - Takeaway: What we claim about God is tested by how we live; a confession of faith that our deeds contradict rings hollow.
+    - Theme: God's Truthfulness — Paul writes in hope of eternal life, which the God who cannot lie promised before the ages began.
+    - Theme: Leadership — A bishop must be blameless as God's steward, not quick to anger, not given to wine or greedy for gain, but hospitable, self-controlled and holding firmly to faithful teaching.
+    - Theme: Integrity — Some people say they know God, yet their actions deny him, showing them unfit for any good work.
+- [ ] TIT 2:3-5 application debated; TIT 3:5 regeneration/baptism unsettled. PHM: Onesimus "had left" (KJV doesn't say ran away); manumission implication debated.
+  - **Titus 2**
+    - Main idea: Paul tells Titus to teach conduct fitting sound doctrine for older men, older women, younger women and younger men, so that God's word is not discredited.
+    - Main idea: Titus himself must model good works and honest teaching, and slaves in that society are urged to be trustworthy so their lives make God's teaching attractive.
+    - Main idea: Paul explains the reason behind it all: God's saving grace has appeared, training believers to reject ungodliness and wait for Christ, who gave himself to redeem them.
+    - Takeaway: Mentoring across generations is built into healthy church life, with older believers helping younger ones learn how to live well.
+    - Takeaway: Leaders teach most powerfully by example; Titus was to show in his own conduct the integrity he taught.
+    - Takeaway: Ordinary faithfulness in daily roles can make the message about God look beautiful to those watching.
+    - Takeaway: Grace does not just forgive; it actively trains people to say no to what is wrong and live with self-control and devotion now.
+    - Takeaway: Christ's self-giving was aimed at more than escape from wrongdoing; it forms a people who belong to him, and an eagerness for good deeds is meant to be their recognizable trait.
+    - Theme: Grace — Paul says God's grace that brings salvation has shown up for all people and teaches believers to turn from ungodliness.
+    - Theme: Christian Hope — Verse 13 describes believers as people waiting with joyful hope for the glorious appearing of Jesus Christ the Saviour, a future that gives their present self-control its purpose.
+    - Theme: Redemption — Christ gave himself to redeem his people from all iniquity and to purify for himself a peculiar people zealous of good works.
+  - **Titus 3**
+    - Main idea: Paul tells Titus to remind believers to respect authorities, be ready to do good, and treat everyone with gentleness, remembering their own former lives.
+    - Main idea: Paul explains that God saved them out of his kindness and mercy, not their good deeds, renewing them by the Holy Spirit so they become heirs of eternal life.
+    - Main idea: Paul urges Titus to avoid foolish questions and quarrels over the law, to reject a heretick after a first and second warning, and to help fellow workers on their way, closing with plans and greetings.
+    - Takeaway: Remembering who we used to be keeps us humble and gentle toward people who do not yet know God.
+    - Takeaway: Salvation is a gift of mercy, not a reward for good behavior, and it brings genuine inner renewal through the Spirit.
+    - Takeaway: Grace and good works are not rivals; those saved by grace are meant to devote themselves to doing good.
+    - Takeaway: Some debates waste energy and divide people; wisdom can recognize when a discussion has become useless.
+    - Takeaway: A person who keeps stirring division after repeated warnings may need to be set aside for the health of the community.
+    - Theme: Gentleness — Believers are to slander no one, avoid fighting, and show real gentleness and humility toward everyone.
+    - Theme: Mercy — When God's kindness toward humanity showed up, he saved people because of his own compassion rather than anything they had earned, pouring out the Spirit through Jesus to renew them and make them heirs.
+    - Theme: Good Works — Paul wants this message stressed so that those who trust God take care to devote themselves to useful deeds and meet practical needs, rather than lead fruitless lives.
+- [ ] REV 7 144,000 listed by tribe, no identification; REV 12, 13, 17, 20-22 descriptive, no system.
+  - **Revelation 7**
+    - Main idea: Four angels at the corners of the earth hold back destructive winds until another angel, carrying the living God's seal, has marked God's servants on their foreheads.
+    - Main idea: John hears the number of those marked, 144,000, listed as twelve thousand from each of twelve tribes of Israel, named one by one.
+    - Main idea: John then sees a countless multitude from every nation in white robes before the throne, who came out of great tribulation and whom God shelters, feeds, and comforts.
+    - Takeaway: God marks his servants as his own before trouble breaks out, picturing his protective care over his people in dangerous times.
+    - Takeaway: Even a crowd that came through great tribulation does not boast of its endurance; its first cry gives the credit for rescue to God and the Lamb alone.
+    - Takeaway: Those before the throne came through great hardship rather than avoiding it, showing that faithfulness and suffering often go together in this life.
+    - Takeaway: The vision ends with God wiping tears away and the Lamb acting as a shepherd, a tender picture of the comfort awaiting his people.
+    - Theme: God's Protection
+    - Theme: Salvation — The huge crowd with palm branches credits their deliverance entirely to God on the throne and to the Lamb, not to anything they achieved.
+    - Theme: Comfort — The Lamb acts as shepherd, guiding the multitude to springs of life-giving water, and God himself ends their weeping.
+  - **Revelation 12**
+    - Main idea: John sees a woman clothed with the sun giving birth while a huge red dragon waits to devour the child, who is taken up to God while she flees to a place prepared in the wilderness.
+    - Main idea: Michael and his angels defeat the dragon, identified as the devil and Satan, who is thrown down to earth, and heaven celebrates that the accuser of believers has been cast out.
+    - Main idea: Angry, the dragon persecutes the woman, but she is carried to safety in the wilderness, so he goes to make war on the rest of her seed, those who keep God's commandments and hold the testimony of Jesus.
+    - Takeaway: Revelation pulls back the curtain on a spiritual conflict behind earthly hostility, helping believers understand that their struggles are part of a larger story.
+    - Takeaway: Heaven celebrates when the one who brought charges against believers day and night is thrown down, a reassurance that accusation does not get the final word over people who belong to God.
+    - Takeaway: Victory over the accuser is credited to the Lamb's sacrifice and to believers who spoke up faithfully and valued loyalty above survival, so triumph here looks nothing like worldly force.
+    - Takeaway: The devil's rage is described as the fury of someone who knows his time is short, which puts present evil in perspective without minimizing it.
+    - Theme: Spiritual Conflict — Michael and his angels fight the dragon and his forces in heaven, and the serpent called the Devil, who leads the whole world astray, loses his place there.
+    - Theme: Victory — The accuser is brought down, and those who held fast to their testimony, even to the point of death, are shown to have won through the Lamb's blood.
+    - Theme: God's Protection — The woman is given two great eagle's wings to fly to her wilderness place, where she is cared for away from the serpent.
+- [ ] PSA 53 "Universal Sin" kept away from Rom 3 phrasing. PSA 129:4 cords interpretation.
+  - **Psalms 53**
+    - Main idea: The psalm describes the foolish person who lives as if there is no God, and it observes that corruption has spread through the whole human race.
+    - Main idea: Those who prey on God's people as casually as eating a meal are shown to be ignorant, and they end up terrified and scattered by God.
+    - Main idea: The psalm closes with a longing for rescue to come from Zion so that God's people can be restored and rejoice.
+    - Takeaway: Denying God is described as a moral problem of the heart, not only an intellectual position, and it shows up in how people treat others.
+    - Takeaway: When God looks over humanity, no one passes the test on their own; this humbles everyone and is why the New Testament quotes this idea to show all need grace.
+    - Takeaway: People who exploit the vulnerable may seem fearless, but the psalm insists that they are not beyond God's reach.
+    - Theme: Folly — The fool tells himself inwardly that God does not exist, and corrupt actions follow from that belief.
+    - Theme: Universal Sin — When God surveys humanity looking for anyone who understands and seeks him, the verdict is that everyone has turned back and been morally soiled, without exception.
+    - Theme: Restoration — The closing wish is for deliverance to come from Zion, so that when God returns his captive people, Jacob will celebrate.
+  - **Psalms 129**
+    - Main idea: Israel is invited to recall how often enemies have attacked it since its earliest days, yet those enemies never finally won.
+    - Main idea: The nation's suffering is pictured as plowmen cutting long furrows across its back, but the righteous LORD has cut the ropes of the wicked.
+    - Main idea: The psalmist prays that those who hate Zion will be put to shame and wither like rooftop grass that no one harvests or blesses.
+    - Takeaway: Looking back over a long history of pain can also reveal a history of survival, because God did not allow the oppressors the last word.
+    - Takeaway: Scripture does not hide how deeply suffering can wound; the image of plowed-up backs names the pain honestly before speaking of rescue.
+    - Takeaway: Deliverance here rests on God's righteousness: because he is just, he breaks the hold that cruel people have on others.
+    - Takeaway: The prayer against Zion's enemies brings anger to God rather than taking revenge, asking that hatred toward his people would come to nothing.
+    - Theme: Endurance — Though enemies have attacked Israel since its earliest days, they have never gained the final victory.
+    - Theme: Deliverance — Israel's survival is credited to the righteous LORD, who severs the cords of the wicked and so breaks the hold the oppressors had over his people.
+    - Theme: Divine Justice — Haters of Zion are compared to grass on a housetop that dries up before it grows and fills no harvester's hand.
+- [ ] 1CO 11, EPH 5 neutral on application. 1CO 14 neutral on cessation. 1CO 5 discipline aim per text. ROM 9 election not elaborated.
+  - **1 Corinthians 11**
+    - Main idea: Paul urges the Corinthians to imitate him as he imitates Christ, then addresses how men and women should present themselves, particularly regarding head coverings, when praying or prophesying.
+    - Main idea: Paul rebukes the church because their gatherings for the Lord's Supper are marked by divisions, with some eating their fill or getting drunk while poorer members go hungry and are shamed.
+    - Main idea: Paul passes on Jesus' words from the night he was betrayed about the bread and cup, and he calls believers to examine themselves and wait for one another when they gather.
+    - Takeaway: Good spiritual leadership points beyond itself; Paul invited imitation only to the extent that he was following Christ.
+    - Takeaway: Even while discussing differences between men and women, Paul stresses that in the Lord they depend on each other and everything comes from God.
+    - Takeaway: How a church treats its poorest members at the table is a spiritual matter, not just a social one.
+    - Takeaway: Sharing the bread and cup is a way of remembering Jesus and announcing his death until he returns.
+    - Takeaway: Honest self-examination is better than careless participation; God's correction of his people aims to keep them from condemnation.
+    - Theme: Imitation — Paul asks the Corinthians to follow his example in the same way that he follows Christ's.
+    - Theme: Interdependence — Whatever distinctions Paul draws between men and women, he stresses that in the Lord neither exists apart from the other, and both come from the same God.
+    - Theme: Remembrance — Each time the church shares the bread and cup, as Jesus asked, it keeps his sacrificed body and covenant in mind and publicly points to his death until he comes.
+  - **Ephesians 5**
+    - Main idea: Paul calls believers to imitate God and live in love like Christ, leaving behind sexual immorality, greed and crude talk, and living instead as people who belong to the light.
+    - Main idea: Believers should live wisely, make the most of their time, and be filled with the Spirit rather than drunk, expressed in songs, gratitude and mutual submission.
+    - Main idea: Paul applies the relationship between Christ and the church to marriage, directing wives to respond to their husbands as to the Lord and husbands to love their wives with Christ's self-giving care.
+    - Takeaway: Children naturally copy the parents they love, and Paul invites believers to imitate God in the same way, with Christ's self-giving love as the model.
+    - Takeaway: Gratitude is offered as the healthy alternative to coarse joking and careless talk, showing that what fills our speech reflects what fills our hearts.
+    - Takeaway: Light exposes what is hidden; believers are called not only to avoid dark deeds but to live in a way that brings truth into the open.
+    - Takeaway: Being under the Spirit's influence is displayed in outward habits: shared music, steady thankfulness and a willingness to defer to one another, all grounded in respect for God.
+    - Takeaway: The standard for a husband's love is Christ's own sacrifice for the church, which rules out any use of authority as a license for harshness or selfishness.
+    - Theme: Imitating God — Paul tells believers to copy God as his beloved children and to walk in love, following Christ, whose self-offering rose to God like a pleasing aroma.
+    - Theme: Wise Living — Because the days are evil, believers should watch carefully how they live, acting wisely and buying back every opportunity their time affords.
+    - Theme: Marriage — A husband's care for his wife is modeled on Christ's sacrifice for the church, and Paul argues people naturally feed and cherish their own bodies, so loving a wife follows the same logic.
+  - **1 Corinthians 14**
+    - Main idea: Paul encourages the Corinthians to pursue love and spiritual gifts, especially prophecy, because understandable speech strengthens the church, while uninterpreted tongues benefit only the speaker.
+    - Main idea: Paul says tongues serve as a sign aimed at unbelievers, yet an outsider who walks into a meeting of intelligible prophecy is convicted, has his hidden thoughts exposed, and ends up worshiping God.
+    - Main idea: Paul gives practical guidelines for orderly worship, including limits on how many speak in tongues or prophesy, the need for interpretation, instructions about women speaking, and a call for decency and order.
+    - Takeaway: Paul's measure for anything done in worship is whether it builds up the people who are there.
+    - Takeaway: God values both heart and mind; Paul wanted to pray and sing with his spirit and with his understanding.
+    - Takeaway: A few clear words that help others learn can matter more than a flood of impressive but unintelligible speech.
+    - Takeaway: Worship gatherings should be considerate of visitors and outsiders, helping them encounter God rather than confusing them.
+    - Takeaway: Order in worship reflects God's own character, because he brings peace rather than chaos.
+    - Theme: Edification — Since the Corinthians are keen on spiritual gifts, Paul urges them to aim at those that strengthen the whole congregation, whether through encouraging words or any contribution at gatherings.
+    - Theme: Mind and Spirit — Paul would rather say a handful of words others can follow than a flood of speech nobody grasps, and he wants to pray and sing using both spirit and understanding.
+    - Theme: Orderly Worship — Because the God who is served in these gatherings brings peace rather than disorder, Paul closes by asking that everything in the meeting be done properly and with structure.
+  - **1 Corinthians 5**
+    - Main idea: Paul is shocked that a man in the church is sleeping with his father's wife while the congregation is proud instead of grieving, and he tells them to remove the man from their fellowship.
+    - Main idea: Using the image of yeast spreading through dough and Christ as the Passover lamb, Paul urges them to clear out the old corruption and live with sincerity and truth.
+    - Main idea: Paul clarifies that his earlier instruction about not associating with immoral people applies to those who claim to be believers, not to outsiders, whom God will judge.
+    - Takeaway: A community can become so proud of its openness that it stops grieving over real harm happening in its midst.
+    - Takeaway: Even this severe step is aimed at the person's ultimate good; the stated hope is that being cut off from the community might lead to the man's final rescue rather than to his ruin.
+    - Takeaway: Small tolerated wrongs rarely stay small; like yeast, they work their way through a whole community.
+    - Takeaway: Believers are not told to withdraw from the world or to police outsiders, but to take seriously how those inside the church live.
+    - Theme: Spreading Sin — Paul reminds the proud Corinthians that just a bit of yeast works through the entire batch of dough.
+    - Theme: Christ Our Passover — Believers should remove the old yeast and become fresh dough, because Christ, the Passover lamb, has been sacrificed.
+    - Theme: Church Discipline
+  - **Romans 9**
+    - Main idea: Paul expresses deep grief for his fellow Israelites, who received the covenants, the law, the promises and the human ancestry of the Messiah, yet many have not believed.
+    - Main idea: Paul insists God's word has not failed, since true Israel is defined by promise, not bloodline, as the stories of Isaac, Jacob and Pharaoh show that God's mercy rests on his own free purpose.
+    - Main idea: Answering objections with the image of a potter and clay, Paul says God has called people from Jews and Gentiles, while Israel stumbled by pursuing righteousness through works instead of faith.
+    - Takeaway: Paul's theology did not make him cold; he wrestled with these questions while carrying real heartache for people he loved.
+    - Takeaway: Belonging to God has never been simply a matter of family line; it rests on God's promise and his freely given mercy.
+    - Takeaway: Paul does not answer every question about God's choices, but he calls us to humility rather than putting God on trial.
+    - Takeaway: People can chase being right with God very earnestly and still miss it, if they try to earn it instead of trusting the one God has provided.
+    - Theme: Sorrow for Others — Paul says he carries heavy, constant grief over his Jewish relatives who have not embraced Christ.
+    - Theme: God's Mercy — In the end, salvation does not depend on human wanting or effort but on God who shows mercy.
+    - Theme: Faith vs. Works — Israel did not reach righteousness because they sought it through works rather than faith, and so tripped over the stumbling stone.
+- [ ] 1TH 4 "Christ's Return" summary close to vv16-17 description, no scheme.
+  - **1 Thessalonians 4**
+    - Main idea: Paul urges believers to keep growing in pleasing God, explaining that God's will is their holiness, including avoiding sexual immorality and not wronging one another.
+    - Main idea: Commending their love for fellow believers, Paul encourages them to love even more and to live quiet, responsible lives that earn outsiders' respect.
+    - Main idea: Paul comforts grieving believers that those who have died in Christ will rise when the Lord returns, and the living and the dead will be together with the Lord forever.
+    - Takeaway: Sexual ethics are treated as part of honoring God and others, since sexual wrongdoing harms other people and disregards the Holy Spirit God gives.
+    - Takeaway: An ordinary, steady life of honest work and minding one's own business can be a powerful witness to people outside the church.
+    - Takeaway: Christians still grieve when loved ones die, but their grief is shaped by hope, unlike sorrow that has no hope beyond death.
+    - Takeaway: Hope about those who have died is anchored in what happened to Jesus: since he went through death and came back, believers who have died are not lost but remain in God's care.
+    - Takeaway: Truths about the future are meant to be shared as comfort in community, not merely debated; Paul tells believers to encourage one another with them.
+    - Theme: Holiness — Paul states plainly that God's will for believers is that they be made holy and stay away from sexual immorality.
+    - Theme: Hope in Grief — Paul does not want believers to be uninformed about those who have died, so that they will not mourn like people who have no hope.
+    - Theme: Christ's Return — The Lord's descent from heaven with a shout and trumpet brings the dead in Christ up first, and then the living believers join them in the clouds, so all are with him permanently.
+
