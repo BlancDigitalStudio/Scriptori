@@ -24,15 +24,18 @@
   "contentHash": "847150a29dca"
  },
  "7": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "cb0ff36d72bb",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Says 'people from Bethel' ask the question. The chapter (v.2) says Sherezer and Regem-melech and their men were sent 'unto the house of God' to pray and ask the priests and prophets; Bethel is not named, and reading it as a place name is a disputed interpretation stated as fact."
+    "action": "rewrite",
+    "note": "follows KJV v2 'house of God'; Bethel not stated",
+    "at": "2026-12-07T06:52:11.038046+00:00"
    }
-  ],
-  "contentHash": "fbf795d5c1a5"
+  ]
  },
  "8": {
   "status": "ok",

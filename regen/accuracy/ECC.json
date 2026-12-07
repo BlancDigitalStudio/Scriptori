@@ -1,14 +1,17 @@
 {
  "1": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "d804d6e62580",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Says the insatiable eye and ear 'exposes how limited our appetite for more is.' Verse 8 says the opposite: the eye is not satisfied with seeing nor the ear filled with hearing, i.e. human desire is not satisfied or exhausted."
+    "action": "rewrite",
+    "note": "v8: eye and ear never satisfied; corrected reversed meaning",
+    "at": "2026-12-07T06:52:11.069151+00:00"
    }
-  ],
-  "contentHash": "3f22af90f412"
+  ]
  },
  "2": {
   "status": "ok",

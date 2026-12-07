@@ -16,30 +16,36 @@
   "contentHash": "f178f32835ef"
  },
  "5": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b87217c2add3",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Says the vineyard produced 'bloodshed and cries'; KJV v7 says God looked for judgment but found oppression, and for righteousness but found a cry. 'Bloodshed' is not in the text."
+    "action": "rewrite",
+    "note": "v7: oppression and a cry; removed 'bloodshed'",
+    "at": "2026-12-07T06:52:11.007680+00:00"
    }
-  ],
-  "contentHash": "938f1c8a05a6"
+  ]
  },
  "6": {
   "status": "ok",
   "contentHash": "ad46d901cdfd"
  },
  "7": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "36dbfc81ee62",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Says 'a young woman will bear a son', but the KJV (v14) says 'a virgin shall conceive'; this contradicts the chapter's own text and the content's theme and takeaway, which treat it as a virgin."
+    "action": "rewrite",
+    "note": "v14 KJV reads 'virgin'; Matthew 1 links this sign to Jesus",
+    "at": "2026-12-07T06:52:11.007680+00:00"
    }
-  ],
-  "contentHash": "3aa02033a9d2"
+  ]
  },
  "8": {
   "status": "ok",
@@ -78,15 +84,18 @@
   "contentHash": "f6ce4ed649dc"
  },
  "17": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "334d8f3fcb97",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Says forming alliances 'against God's people' does not protect a nation, but the chapter's verses 1-3 describe Damascus and Ephraim (Israel itself) falling; nothing in ch.17 says they allied against God's people."
+    "action": "rewrite",
+    "note": "removed alliance claim not in ch.17; grounded in v3 and v10",
+    "at": "2026-12-07T06:52:11.007680+00:00"
    }
-  ],
-  "contentHash": "738728c31650"
+  ]
  },
  "18": {
   "status": "ok",
@@ -153,15 +162,18 @@
   "contentHash": "e9f7aa0d1557"
  },
  "34": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "0ddf9855a08e",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Asserts 'Edom's long hostility toward God's people' as the reason for judgment, but ch.34 gives no such history; it says only that this is the day of recompence 'for the controversy of Zion' (v8). The claim is an unsupported historical addition."
+    "action": "rewrite",
+    "note": "removed unsupported historical claim; v8 'controversy of Zion'",
+    "at": "2026-12-07T06:52:11.007680+00:00"
    }
-  ],
-  "contentHash": "3880f96130a3"
+  ]
  },
  "35": {
   "status": "ok",
@@ -224,15 +236,18 @@
   "contentHash": "af3b755b9eb7"
  },
  "50": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "30960c54e84e",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Says those who kindle their own fires 'will end up in torment'; KJV v11 says only 'ye shall lie down in sorrow'. 'Torment' overstates the judgment beyond the text."
+    "action": "rewrite",
+    "note": "v11 'lie down in sorrow'; replaced 'torment'",
+    "at": "2026-12-07T06:52:11.007680+00:00"
    }
-  ],
-  "contentHash": "de8639870d02"
+  ]
  },
  "51": {
   "status": "ok",
@@ -283,15 +298,18 @@
   "contentHash": "690270e676e9"
  },
  "63": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "efdecc3d0873",
+  "resolutions": [
    {
     "field": "themes",
     "index": 2,
-    "problem": "Fatherhood summary says the LORD is the one 'whose name has always been theirs'; v19 actually says of the enemies 'thou never barest rule over them; they were not called by thy name'. The theme misreads v19 (and v16 says God's name is from everlasting, not that it was always borne by Israel)."
+    "action": "rewrite",
+    "note": "v16 name from everlasting; removed misreading of v19",
+    "at": "2026-12-07T06:52:11.007680+00:00"
    }
-  ],
-  "contentHash": "67f74fb825b9"
+  ]
  },
  "64": {
   "status": "ok",
