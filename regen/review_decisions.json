@@ -4634,6 +4634,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:2:694df1c70c": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "EZK.13": {
@@ -5021,6 +5026,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:0:f3a8b5746b": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "peters mother in law"
+    ],
+    "OriginalGuide": [
+     "peters mother in law"
+    ]
+   }
   }
  },
  "MAT.10": {
@@ -6111,6 +6129,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:2:05b594f62d": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "gather gods scattered children into one"
+    ]
+   }
   }
  },
  "JHN.12": {
@@ -7575,6 +7603,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:2:6151ccb7ef": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "believers look at the lords glory"
+    ]
+   }
   }
  },
  "2CO.4": {
@@ -8125,6 +8163,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:0:f080aef0c4": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "1TI.1": {
@@ -8205,6 +8248,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:0:6caf945ec9": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "away from the faith and"
+    ]
+   }
   }
  },
  "1TI.6": {
@@ -8212,6 +8265,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:1:5e1599beea": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "away from the faith and"
+    ]
+   }
   }
  },
  "2TI.1": {
@@ -8746,6 +8809,18 @@
     ],
     "OriginalGuide": [
      "people and ordinary tools"
+    ]
+   }
+  }
+ },
+ "REV.1": {
+  "mainIdeas:2:2d9573beb4": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "on the island of patmos"
     ]
    }
   }

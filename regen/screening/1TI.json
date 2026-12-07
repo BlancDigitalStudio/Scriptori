@@ -191,18 +191,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Anyone who does not provide for his own, especially his household, has denied the faith, and a widow's children or nephews should first show piety at home by repaying their parents.",
+    "text": "Paul says anyone who fails to provide for relatives, above all those in his own household, has in effect walked away from the faith, and he ties this to widows who have children or grandchildren to care for them.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "has denied the faith and"
-     ],
-     "OriginalGuide": [
-      "anyone who does not provide for",
-      "household has denied the faith and"
+     "EverydayScripture": [
+      "away from the faith and"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    }
   ],
@@ -233,17 +229,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Paul names the love of money as the root of all evil and says some who chased after it wandered from the faith and pierced themselves with many sorrows.",
-    "risk": "elevated",
+    "text": "Paul explains that wanting to get rich pulls people into temptation and ruinous desires, and that craving money has led some away from the faith and left them pierced with many griefs.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "wandered from the faith and pierced themselves with many"
-     ],
      "EverydayScripture": [
-      "from the faith and pierced themselves with many"
+      "away from the faith and"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    }
   ],

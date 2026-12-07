@@ -329,8 +329,8 @@
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "paul and barnabas travel to",
-      "in antioch paul and barnabas"
+      "in antioch paul and barnabas",
+      "paul and barnabas travel to"
      ],
      "OriginalGuide": [
       "believers must be circumcised"
@@ -470,8 +470,8 @@
     "matches": {
      "NIV": [
       "to the jews that jesus was the christ",
-      "a great help to those who",
       "the disciples there to welcome him",
+      "a great help to those who",
       "when apollos wanted to"
      ],
      "EverydayScripture": [
@@ -523,19 +523,6 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 1,
-    "text": "Paul charges the elders to watch over themselves and the whole flock, warning that cruel wolves will come in after he leaves and that some of their own will twist the truth.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "watch over themselves and the whole flock"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
     "text": "Paul reminds them that by hard work they should help the weak, remembering Jesus's saying that giving brings more blessing than getting.",
     "risk": "needs_review",
@@ -549,7 +536,6 @@
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Pastoral Care",
    "Generosity"
   ],
   "sources": [

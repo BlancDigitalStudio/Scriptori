@@ -137,7 +137,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Coming down from the mountain, Jesus touches and cleanses a leper, heals a centurion's servant from a distance, and cures Peter's mother-in-law and many others.",
+    "text": "Coming down from the mountain, Jesus cleanses a leper with a touch, heals a Roman officer's servant from a distance, and cures Peter's mother-in-law, then heals many more that evening.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -147,7 +147,7 @@
       "peters mother in law"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    },
    {
@@ -635,22 +635,6 @@
    },
    {
     "field": "themes.summary",
-    "index": 1,
-    "text": "Amid persecution, hatred from every nation, betrayal and love cooling as iniquity multiplies, Jesus says the one who endures to the end will be saved.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to the end will be saved"
-     ],
-     "OriginalGuide": [
-      "to the end will be saved"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
     "text": "Because the hour of the Lord's coming is unknown, Jesus tells his disciples to stay alert.",
     "risk": "needs_review",
@@ -664,6 +648,7 @@
    }
   ],
   "themeTitlesSameAsOriginal": [
+   "Endurance",
    "Watchfulness"
   ],
   "sources": [

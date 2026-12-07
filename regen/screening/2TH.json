@@ -15,20 +15,18 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul urges the believers not to be shaken by claims, even ones said to come from him, that the day of Christ is at hand, since a falling away and the revealing of the man of sin must come first.",
+    "text": "Some Thessalonians were shaken by claims that the day of the Lord had already come, so Paul says it cannot arrive until a great rebellion occurs and a lawless figure, who exalts himself as God in the temple, is revealed.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "paul urges the believers"
+     "NIV": [
+      "that the day of the lord"
      ],
      "OriginalGuide": [
-      "even ones said to come from"
+      "that the day of the lord"
      ]
     },
-    "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": [
-     "that the day of christ is at hand"
-    ]
+    "maxSeqSimToOriginal": 0.28,
+    "kjvQuote": []
    },
    {
     "field": "mainIdeas",

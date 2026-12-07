@@ -59,27 +59,6 @@
    },
    {
     "field": "themes.summary",
-    "index": 1,
-    "text": "Verse 16 says God loved the world so much that he gave his only begotten Son, so that everyone who believes in him would not perish but have everlasting life.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "that everyone who believes in him"
-     ],
-     "EverydayScripture": [
-      "the world so much that he gave his only"
-     ],
-     "OriginalGuide": [
-      "god loved the world so much that he gave his only"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.7,
-    "kjvQuote": [
-     "that he gave his only begotten son"
-    ]
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
     "text": "In verse 30 John the Baptist says that Jesus' importance must keep growing while his own shrinks.",
     "risk": "needs_review",
@@ -318,18 +297,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Caiaphas argued it was better for one man to die for the people than for the whole nation to perish, and John explains this as prophecy that Jesus would die for the nation and gather God's scattered children.",
+    "text": "Caiaphas schemes to have one man die to protect the nation, yet John says his words carried a deeper meaning, that Jesus' death would also gather God's scattered children into one.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "that jesus would die for the",
-      "die for the people than"
-     ],
      "OriginalGuide": [
-      "gather gods scattered children"
+      "gather gods scattered children into one"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -513,8 +488,8 @@
       "to testify to the truth"
      ],
      "OriginalGuide": [
-      "jesus tells pilate he was born",
-      "to testify to the truth and"
+      "to testify to the truth and",
+      "jesus tells pilate he was born"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
@@ -584,8 +559,8 @@
       "jesus appears to the"
      ],
      "OriginalGuide": [
-      "jesus appears to the",
-      "disciples behind locked doors"
+      "disciples behind locked doors",
+      "jesus appears to the"
      ]
     },
     "maxSeqSimToOriginal": 0.46,

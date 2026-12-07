@@ -1,7 +1,24 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "f599968ef985"
+  "issues": [],
+  "contentHash": "89bb3ae6c92d",
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed unsupported 'years of ministry'; vv17-18 only report Arabia, Damascus and a visit to Peter after three years",
+    "at": "2026-12-07T12:21:32.754188+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "replaced modern-translation phrase 'evil age' with own wording; v4 KJV reads 'evil world'",
+    "at": "2026-12-07T12:21:32.754188+00:00"
+   }
+  ]
  },
  "2": {
   "status": "ok",

@@ -195,8 +195,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "through a needles eye",
-      "to enter gods kingdom"
+      "to enter gods kingdom",
+      "through a needles eye"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -341,47 +341,18 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "The council hands Jesus over to Pilate, who asks what evil he has done yet, to satisfy the crowd stirred up by the chief priests, releases Barabbas and hands Jesus over to be crucified.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to satisfy the crowd"
-     ],
-     "OriginalGuide": [
-      "releases barabbas and hands jesus over"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "Midday darkness covers the land, Jesus cries out and dies, the temple curtain tears, a centurion names him God's Son, and Joseph of Arimathea buries him in a rock tomb as women observe.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "joseph of arimathea buries",
       "and joseph of arimathea",
+      "cries out and dies",
       "the temple curtain tears",
-      "cries out and dies"
+      "joseph of arimathea buries"
      ]
     },
     "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Pilate saw that the chief priests had handed Jesus over out of envy and asked what evil he had done, yet he gave the crowd what it wanted. Seeing what is right and doing it are not the same thing.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "that the chief priests had handed jesus over"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    },
    {

@@ -305,14 +305,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The LORD's glory rises from the city and stops on the mountain to its east, and the Spirit carries Ezekiel back in the vision to the exiles in Chaldea, where he tells them all he has seen.",
+    "text": "After the promise, the cherubim lift their wings, God's glory rises from Jerusalem to the mountain east of the city, and Ezekiel is carried in the vision back to the exiles in Chaldea to report it.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "in the vision to the exiles"
+      "the city and ezekiel"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    },
    {
@@ -548,8 +548,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "israel has become dross to",
-      "tin iron and lead left"
+      "tin iron and lead left",
+      "israel has become dross to"
      ]
     },
     "maxSeqSimToOriginal": 0.24,
@@ -1009,19 +1009,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Beside the north gate stood eight tables for killing the sacrifices, four of them made of cut stone for the burnt offerings.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "stone for the burnt offerings"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.16,
     "kjvQuote": []
    }
   ],

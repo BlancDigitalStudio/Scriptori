@@ -1,24 +1,7 @@
 {
  "1": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "379920d2bf4c",
-  "resolutions": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "action": "rewrite",
-    "note": "now matches v3 and no longer duplicates the next takeaway",
-    "at": "2026-12-07T12:14:03.089883+00:00"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "action": "rewrite",
-    "note": "KJV 'candlesticks'; removed unstated 'exiled'",
-    "at": "2026-12-07T12:14:03.089883+00:00"
-   }
-  ]
+  "contentHash": "b203b4a07676"
  },
  "2": {
   "status": "ok",
@@ -96,24 +79,7 @@
  },
  "12": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "a8cace50bd3e",
-  "resolutions": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "action": "rewrite",
-    "note": "follows KJV 'remnant of her seed' without identifying them",
-    "at": "2026-12-07T12:14:03.089883+00:00"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "action": "rewrite",
-    "note": "stays within vv10-11; removed added promise",
-    "at": "2026-12-07T12:14:03.089883+00:00"
-   }
-  ]
+  "contentHash": "4c2ed1c3dc22"
  },
  "13": {
   "status": "ok",
@@ -125,17 +91,7 @@
  },
  "15": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "00470b4b6805",
-  "resolutions": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "action": "rewrite",
-    "note": "removed 'universal praise' reading; stays with v4",
-    "at": "2026-12-07T12:14:03.089883+00:00"
-   }
-  ]
+  "contentHash": "571719caa2c9"
  },
  "16": {
   "status": "ok",
@@ -157,17 +113,7 @@
  },
  "18": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "a979eda5d6ab",
-  "resolutions": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "action": "rewrite",
-    "note": "keeps Babylon as the city of the vision without identifying it",
-    "at": "2026-12-07T12:14:03.089883+00:00"
-   }
-  ]
+  "contentHash": "6de53ce5480d"
  },
  "19": {
   "status": "ok",
@@ -210,6 +156,16 @@
  },
  "22": {
   "status": "ok",
-  "contentHash": "94af66cb61eb"
+  "issues": [],
+  "contentHash": "c1b2342e9c27",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed Eden comparison not found in ch. 22; vv1-3 only describe river, tree of life, healing leaves, no curse",
+    "at": "2026-12-07T12:21:32.778188+00:00"
+   }
+  ]
  }
 }

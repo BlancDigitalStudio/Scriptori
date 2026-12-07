@@ -57,17 +57,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Looking at the Lord's glory with nothing covering their faces, as if in a mirror, believers are changed by the Spirit into the same image, from one degree of glory to the next.",
+    "text": "With the veil gone, believers look at the Lord's glory as in a mirror, and by his Spirit they are gradually reshaped into that same likeness.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "from one degree of glory to"
-     ],
      "OriginalGuide": [
-      "at the lords glory"
+      "believers look at the lords glory"
      ]
     },
-    "maxSeqSimToOriginal": 0.27,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    }
   ],
@@ -94,20 +91,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The treasure of the gospel is held in earthen vessels, and Paul's troubled but unbroken life shows that the surpassing power comes from God and not from the container.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "shows that the surpassing power",
-      "power comes from god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
