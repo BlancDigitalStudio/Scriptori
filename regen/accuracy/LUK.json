@@ -50,15 +50,9 @@
   "contentHash": "f7e8bd7dbad6"
  },
  "11": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "problem": "'empty, unguarded life' leans on modern rendering; describe from KJV text [added from corrector report]"
-   }
-  ],
-  "contentHash": "90024edf81b8",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "6a372ac651a2",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -66,6 +60,13 @@
     "action": "rewrite",
     "note": "tied the lesson to Jesus' own framing in v23 rather than an imposed moral",
     "at": "2026-12-07T12:12:52.385197+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "described v24-26 from KJV text",
+    "at": "2026-12-07T12:18:12.071949+00:00"
    }
   ]
  },
@@ -84,15 +85,9 @@
   ]
  },
  "13": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 1,
-    "problem": "'yeast'/'flour' modern wording (KJV: leaven/meal) [added from corrector report]"
-   }
-  ],
-  "contentHash": "eee3eab99da2",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f6f27947dab2",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -114,6 +109,13 @@
     "action": "rewrite",
     "note": "tied to the explicit context (vv3, 5) and the vinedresser's own words (v9) instead of allegorizing details",
     "at": "2026-12-07T12:14:25.110344+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "KJV terms leaven/meal instead of yeast/flour",
+    "at": "2026-12-07T12:18:12.071949+00:00"
    }
   ]
  },

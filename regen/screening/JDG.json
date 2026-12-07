@@ -46,7 +46,25 @@
   ]
  },
  "3": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "The deliverers here are surprising: a left-handed man with a homemade dagger, and Shamgar, who struck down six hundred Philistines with an ox goad. Rescue comes through unexpected people and ordinary tools.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "who struck down six hundred philistines with an",
+      "a left handed man"
+     ],
+     "OriginalGuide": [
+      "people and ordinary tools"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

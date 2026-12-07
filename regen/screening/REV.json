@@ -4,14 +4,18 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "On the island of Patmos, where he was because of God's word and his witness to Jesus, John sees the risen Christ in dazzling glory among seven golden candlesticks, who comforts him and tells him to write.",
+    "text": "On the island of Patmos John hears a voice, turns to see a figure like the Son of man among seven golden candlesticks, and is told to record the vision for the seven churches.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "on the island of patmos"
+     ],
+     "EverydayScripture": [
+      "turns to see a",
+      "john hears a voice"
      ]
     },
-    "maxSeqSimToOriginal": 0.28,
+    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
    }
   ],
@@ -440,19 +444,6 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "In the vision, the one who accused the believers day and night is thrown down, and they overcome him by the Lamb's blood and their testimony, so the accuser does not have the last word.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "him by the lambs blood and their testimony"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Michael and his angels fight the dragon and his forces in heaven, and the serpent called the Devil, who leads the whole world astray, loses his place there.",
@@ -624,22 +615,6 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "The song links God's judgments being made plain with worship: because he alone is holy and his acts are shown openly, it asks who would not fear him and says all nations will come before him.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "alone is holy and"
-     ],
-     "OriginalGuide": [
-      "because he alone is holy and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Those who overcame the beast, its image and its number stand on a sea of glass with God's harps, singing the song of Moses and of the Lamb.",
@@ -732,27 +707,6 @@
  },
  "18": {
   "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "A voice from heaven calls God's people to come out of Babylon so they will not share in her sins or her plagues, showing that God cares that his people stay apart from evil.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "will not share in her sins"
-     ],
-     "OriginalGuide": [
-      "babylon so they will not share in her sins or her plagues",
-      "of babylon so they will not share in her sins or her",
-      "people to come out of babylon so they will not share in",
-      "to come out of babylon so they will not share in her",
-      "come out of babylon so they will not share in her sins",
-      "out of babylon so they will not share in her sins or"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.67,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,

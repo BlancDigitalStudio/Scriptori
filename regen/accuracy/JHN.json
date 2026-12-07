@@ -86,15 +86,9 @@
   ]
  },
  "10": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "problem": "'hired hand' modern wording (KJV: hireling) [added from corrector report]"
-   }
-  ],
-  "contentHash": "43618894de32",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "8315d0d4770a",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -102,6 +96,13 @@
     "action": "rewrite",
     "note": "vv1-2, 7, 9 'door'",
     "at": "2026-12-07T12:15:17.392054+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "removed modern 'hired hand'",
+    "at": "2026-12-07T12:18:12.124326+00:00"
    }
   ]
  },
@@ -128,20 +129,9 @@
   "contentHash": "172be5e322b9"
  },
  "14": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 0,
-    "problem": "'many rooms' modern wording (KJV: many mansions) [added from corrector report]"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "problem": "'Helper' modern wording (KJV: Comforter) [added from corrector report]"
-   }
-  ],
-  "contentHash": "b9a7a93b4524",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1ebd486e3c3a",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -149,6 +139,20 @@
     "action": "rewrite",
     "note": "vv16, 26 'Comforter'",
     "at": "2026-12-07T12:15:17.392054+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed modern 'many rooms'",
+    "at": "2026-12-07T12:18:12.124326+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "KJV 'Comforter' instead of 'Helper'",
+    "at": "2026-12-07T12:18:12.124326+00:00"
    }
   ]
  },
@@ -181,15 +185,9 @@
   ]
  },
  "17": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 1,
-    "problem": "'guard them from the evil one' close to modern translation (KJV: keep them from the evil) [added from corrector report]"
-   }
-  ],
-  "contentHash": "4fba9f9a8cf3",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "31bd91804e1c",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -197,6 +195,13 @@
     "action": "rewrite",
     "note": "v15 'keep them from the evil'",
     "at": "2026-12-07T12:15:17.392054+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "removed modern 'guard from the evil one'",
+    "at": "2026-12-07T12:18:12.124326+00:00"
    }
   ]
  },
@@ -215,15 +220,9 @@
   ]
  },
  "19": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 1,
-    "problem": "'sour wine' modern wording (KJV: vinegar) [added from corrector report]"
-   }
-  ],
-  "contentHash": "45ae9e83f482",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "9fff3fc57a17",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -231,6 +230,13 @@
     "action": "rewrite",
     "note": "v1 'scourged'",
     "at": "2026-12-07T12:15:17.392054+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "KJV 'vinegar' instead of 'sour wine'",
+    "at": "2026-12-07T12:18:12.124326+00:00"
    }
   ]
  },

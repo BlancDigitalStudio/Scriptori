@@ -90,15 +90,9 @@
   "contentHash": "b85c8b2d1dc2"
  },
  "10": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 0,
-    "problem": "'shows no favoritism'/'reveres God' modern wording (KJV: no respecter of persons; feareth him) [added from corrector report]"
-   }
-  ],
-  "contentHash": "45a0d7a7dd50",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f294854037b7",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -106,6 +100,13 @@
     "action": "rewrite",
     "note": "v34-35 'no respecter of persons', 'feareth him'",
     "at": "2026-12-07T12:13:54.239608+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed modern 'favoritism/reveres' wording",
+    "at": "2026-12-07T12:18:12.160413+00:00"
    }
   ]
  },
@@ -205,15 +206,9 @@
   "contentHash": "991ad3647d3c"
  },
  "23": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "problem": "says Paul apologizes; v5 does not show an apology [added from corrector report]"
-   }
-  ],
-  "contentHash": "37b41aeefa05",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ab3efe412317",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -221,6 +216,13 @@
     "action": "rewrite",
     "note": "v5: no retraction or admission stated; removed 'admitted'",
     "at": "2026-12-07T12:16:13.363164+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "v5: Paul pleads ignorance and cites the law; no explicit apology",
+    "at": "2026-12-07T12:18:12.160413+00:00"
    }
   ]
  },

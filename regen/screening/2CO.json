@@ -11,8 +11,8 @@
       "yes in christ and"
      ],
      "OriginalGuide": [
-      "finds its yes in christ",
-      "say amen to gods glory"
+      "say amen to gods glory",
+      "finds its yes in christ"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
@@ -29,21 +29,7 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul recounts his restlessness at Troas when Titus was missing, then thanks God for leading him in triumph and spreading the fragrance of Christ through him wherever he goes.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "spreading the fragrance of christ"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Forgiveness"
   ],
@@ -66,6 +52,22 @@
      ]
     },
     "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Looking at the Lord's glory with nothing covering their faces, as if in a mirror, believers are changed by the Spirit into the same image, from one degree of glory to the next.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "from one degree of glory to"
+     ],
+     "OriginalGuide": [
+      "at the lords glory"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    }
   ],
@@ -92,6 +94,20 @@
      ]
     },
     "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "The treasure of the gospel is held in earthen vessels, and Paul's troubled but unbroken life shows that the surpassing power comes from God and not from the container.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "shows that the surpassing power",
+      "power comes from god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -204,26 +220,6 @@
     },
     "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul explains that the gift will meet the needs of believers in Jerusalem and lead to many thanksgivings, prayers and praise to God, and he thanks God for his indescribable gift.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "god for his indescribable gift"
-     ],
-     "EverydayScripture": [
-      "paul explains that the",
-      "believers in jerusalem and"
-     ],
-     "OriginalGuide": [
-      "meet the needs of"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -246,7 +242,21 @@
   ]
  },
  "11": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Paul lists being lashed, beaten with rods three times, stoned once and shipwrecked three times, and spending a night and a day in the deep.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "a night and a day in the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.11,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

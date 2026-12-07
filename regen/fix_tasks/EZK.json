@@ -1,1 +1,71 @@
-{}
+{
+ "11": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "22-25"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "At the east gate, leaders who assume Jerusalem shields them like a cooking pot are told they will be driven out and judged, and Pelatiah dies as Ezekiel speaks.",
+    "God answers those in Jerusalem who scorned the exiles: he has been a small sanctuary for the scattered and will gather them, return the land, and give them a new heart and spirit."
+   ],
+   "keyTakeaways": [
+    "The leaders saw themselves as the choice meat safe in the pot, but God exposed their false confidence; feeling secure is not the same as being right with God.",
+    "When Pelatiah dropped dead, Ezekiel fell on his face and cried out loudly, asking whether God would wipe out the whole remnant; delivering a warning did not stop him from pleading for the people.",
+    "Those in Jerusalem looked down on the exiles as far from God, yet God promised to be a sanctuary to them; distance from a holy place does not mean distance from God.",
+    "God promised to replace a heart of stone with a heart of flesh, showing that real change comes as a gift from God working inside people, not only from outward reform.",
+    "God knows the thoughts that rise in people's minds, so no private scheme or rationalization is hidden from him."
+   ],
+   "themes": [
+    {
+     "title": "False Confidence",
+     "summary": null
+    },
+    {
+     "title": "Inner Renewal",
+     "summary": "God promises that the gathered exiles will have the stony heart removed and a soft heart and new spirit given, so they can follow his laws."
+    },
+    {
+     "title": "God's Presence",
+     "summary": "Though God scattered the exiles among other countries, he says he will be a little sanctuary for them there."
+    }
+   ]
+  }
+ },
+ "40": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "41, 39-43",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Fourteen years after Jerusalem's fall, Ezekiel is taken in visions to a high mountain in Israel, where a man shining like bronze with a measuring rod tells him to observe everything and report it to Israel.",
+    "The guide measures the wall, the outer court and its matching gates on the east, north and south, each with guard rooms, windows, palm carvings and steps leading up.",
+    "Moving to the inner court, the guide measures its gates, the tables for preparing sacrifices, rooms for singers and priests, the square court, the altar and the temple porch."
+   ],
+   "keyTakeaways": [
+    "This vision came to exiles long after the temple had been destroyed, offering hope that God had not abandoned the idea of dwelling among his people.",
+    "Ezekiel is told to look, listen and set his heart on what he sees, a reminder that receiving God's revelation calls for full attention, not a casual glance.",
+    "The careful, repeated measurements suggest that God's dwelling is orderly and planned, not random; holiness is reflected even in structure and proportion.",
+    "The rising steps from outer court to inner court convey that approaching God's presence involves moving step by step toward greater holiness."
+   ],
+   "themes": [
+    {
+     "title": "Vision",
+     "summary": "In visions from God, Ezekiel is brought to Israel and placed on a very high mountain beside something shaped like a city."
+    },
+    {
+     "title": "Order",
+     "summary": null
+    }
+   ]
+  }
+ }
+}

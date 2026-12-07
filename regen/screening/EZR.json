@@ -76,8 +76,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "of the surrounding peoples",
-      "offerings despite fear of"
+      "offerings despite fear of",
+      "of the surrounding peoples"
      ]
     },
     "maxSeqSimToOriginal": 0.45,
@@ -97,6 +97,22 @@
      ]
     },
     "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Grief and gladness can fill the same moment. Older priests and leaders who had seen the first house wept aloud while many others shouted for joy, and the account lets both reactions stand side by side.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "while many others shouted for joy"
+     ],
+     "OriginalGuide": [
+      "while many others shouted"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],

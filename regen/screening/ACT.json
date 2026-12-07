@@ -461,6 +461,25 @@
     },
     "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "When Apollos wanted to cross to Achaia, the believers in Ephesus wrote ahead urging the disciples there to welcome him; he became a great help to those who had believed and publicly proved from Scripture to the Jews that Jesus was the Christ.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "to the jews that jesus was the christ",
+      "a great help to those who",
+      "the disciples there to welcome him",
+      "when apollos wanted to"
+     ],
+     "EverydayScripture": [
+      "the believers in ephesus"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.1,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -504,6 +523,19 @@
   "flags": [
    {
     "field": "themes.summary",
+    "index": 1,
+    "text": "Paul charges the elders to watch over themselves and the whole flock, warning that cruel wolves will come in after he leaves and that some of their own will twist the truth.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "watch over themselves and the whole flock"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
     "index": 2,
     "text": "Paul reminds them that by hard work they should help the weak, remembering Jesus's saying that giving brings more blessing than getting.",
     "risk": "needs_review",
@@ -544,14 +576,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Agabus ties his own hands and feet with Paul's belt to act out a Spirit-given warning, joining the Tyre disciples and Philip's prophesying daughters in a chorus of forewarnings.",
+    "text": "Agabus ties his own hands and feet with Paul's girdle to act out the Holy Ghost's warning that Paul will be bound in Jerusalem, echoing what the disciples at Tyre had said through the Spirit.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "his own hands and feet with"
      ]
     },
-    "maxSeqSimToOriginal": 0.22,
+    "maxSeqSimToOriginal": 0.15,
     "kjvQuote": []
    }
   ],

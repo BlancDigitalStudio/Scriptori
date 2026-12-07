@@ -4,15 +4,9 @@
   "contentHash": "b0035c839b9f"
  },
  "2": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 1,
-    "problem": "summary nearly quotes v2 ('emptiers') [added from corrector report]"
-   }
-  ],
-  "contentHash": "db86f75856c9",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "fdaa3cb556bb",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -34,6 +28,13 @@
     "action": "rewrite",
     "note": "KJV v2 says the excellency was turned away, not restored",
     "at": "2026-12-07T12:13:35.924290+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "removed near-quotation of v2",
+    "at": "2026-12-07T12:17:51.041611+00:00"
    }
   ]
  },

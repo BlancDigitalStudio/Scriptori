@@ -1,1 +1,37 @@
-{}
+{
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-7"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul says the Lord Jesus will destroy this deceiver at his coming, while those who refused to love the truth are handed over to the lies they preferred.",
+    "In contrast, Paul thanks God for choosing and calling the Thessalonians, urges them to hold onto what they were taught, and prays for their comfort."
+   ],
+   "keyTakeaways": [
+    "Rumors and alarming predictions can unsettle believers quickly; testing claims against what the apostles actually taught helps keep a steady mind.",
+    "Evil may look powerful and even perform impressive signs, yet it operates on borrowed time and Jesus will end it effortlessly.",
+    "Refusing to love the truth is dangerous; people who prefer wrongdoing can end up believing what they want rather than what is real.",
+    "Hope rests on God's initiative: he loved, chose and called these believers, and gives lasting encouragement that strengthens both what they say and do."
+   ],
+   "themes": [
+    {
+     "title": "Discernment",
+     "summary": "Paul warns the church not to be fooled by anyone, explaining that rebellion and the man of sin must appear before that day."
+    },
+    {
+     "title": "Love of Truth",
+     "summary": "Those who perish are deceived because they would not welcome and cherish the truth that could have saved them."
+    },
+    {
+     "title": "Standing Firm",
+     "summary": "Paul tells the believers to stay steady and keep holding the teachings they received, whether spoken in person or written in his letter."
+    }
+   ]
+  }
+ }
+}

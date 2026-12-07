@@ -2,22 +2,6 @@
  "1": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The Son is named heir of all things, the one through whom God made the worlds, the radiance of God's glory and the true stamp of his person, who cleansed sins himself and then sat down at God's right hand.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the radiance of gods glory and the"
-     ],
-     "OriginalGuide": [
-      "at gods right hand"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 3,
     "text": "Angels are pictured as servants sent to help those who will inherit salvation, a reminder that heaven's attention is turned toward the good of God's people.",
@@ -199,21 +183,7 @@
   ]
  },
  "6": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "The writer urges readers to go on toward maturity rather than laying again the first basics: repentance, faith toward God, teaching about baptisms, laying on of hands, resurrection, and eternal judgment.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the writer urges readers to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Perseverance"
   ],
@@ -466,8 +436,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "follow jesus outside the camp",
-      "readers are told to remember"
+      "readers are told to remember",
+      "follow jesus outside the camp"
      ]
     },
     "maxSeqSimToOriginal": 0.45,

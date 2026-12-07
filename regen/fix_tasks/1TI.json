@@ -1,10 +1,44 @@
 {
+ "5": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "8, 4, 16",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul tells Timothy to treat church members like family, with respect for older people and purity toward younger ones.",
+    "He gives detailed guidance on caring for widows, stressing that families should support their own relatives so the church can help widows who truly have no one.",
+    "Paul instructs that faithful elders be honored and paid, that accusations against them need witnesses, and that Timothy act without favoritism, recognizing that both sins and good deeds eventually come to light."
+   ],
+   "keyTakeaways": [
+    "Seeing the church as a family shapes how we correct and care for one another, with the gentleness and respect owed to parents and siblings.",
+    "Caring for your own family members is a real expression of faith; neglecting them contradicts what a believer claims to believe.",
+    "Generosity works best with wisdom; Paul wanted the church's help aimed at those genuinely in need rather than spread thin.",
+    "People who work hard teaching and leading deserve fair support and honor, just as a working animal or laborer deserves to be fed and paid.",
+    "Fairness protects everyone: accusations need evidence, and leaders should not play favorites or rush to endorse people they barely know."
+   ],
+   "themes": [
+    {
+     "title": "Compassion",
+     "summary": "A widow left truly alone is marked by her reliance on God and steady prayer, and the church's support is meant for those like her, with a record of hospitality and service."
+    },
+    {
+     "title": "Impartiality",
+     "summary": "Timothy is solemnly charged to apply these rules without favorites, and to hear charges against an elder only with two or three witnesses, correcting open sin publicly."
+    }
+   ]
+  }
+ },
  "6": {
   "replace": [
    {
     "field": "themes",
-    "index": 2,
-    "refs": "18, 17, 19",
+    "index": 1,
+    "refs": "10, 9",
     "summary": "sentence"
    }
   ],
@@ -27,8 +61,8 @@
      "summary": "Paul says real profit comes from godliness paired with a satisfied heart, not from chasing more possessions."
     },
     {
-     "title": "Danger of Greed",
-     "summary": "Paul warns that loving money gives rise to every kind of evil and has led some astray from the faith into great grief."
+     "title": "Generosity",
+     "summary": "Verse 18 turns the idea of being rich around: wealthy believers are to measure their riches by good works and an open hand toward others, building a solid foundation for the future."
     }
    ]
   }

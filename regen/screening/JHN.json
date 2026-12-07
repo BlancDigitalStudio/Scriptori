@@ -59,6 +59,27 @@
    },
    {
     "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 16 says God loved the world so much that he gave his only begotten Son, so that everyone who believes in him would not perish but have everlasting life.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "that everyone who believes in him"
+     ],
+     "EverydayScripture": [
+      "the world so much that he gave his only"
+     ],
+     "OriginalGuide": [
+      "god loved the world so much that he gave his only"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.7,
+    "kjvQuote": [
+     "that he gave his only begotten son"
+    ]
+   },
+   {
+    "field": "themes.summary",
     "index": 2,
     "text": "In verse 30 John the Baptist says that Jesus' importance must keep growing while his own shrinks.",
     "risk": "needs_review",
@@ -117,22 +138,6 @@
  },
  "5": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "At the pool of Bethesda, Jesus heals a man who had been disabled for thirty-eight years, telling him to pick up his mat and walk, which happens on the Sabbath.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "up his mat and walk"
-     ],
-     "OriginalGuide": [
-      "jesus heals a man"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 0,
@@ -309,6 +314,23 @@
     },
     "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Caiaphas argued it was better for one man to die for the people than for the whole nation to perish, and John explains this as prophecy that Jesus would die for the nation and gather God's scattered children.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "that jesus would die for the",
+      "die for the people than"
+     ],
+     "OriginalGuide": [
+      "gather gods scattered children"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -427,15 +449,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Jesus asks the Father not to remove his disciples from the world but to guard them from the evil one, as he himself guarded them while he was here.",
+    "text": "Jesus does not ask the Father to remove his followers from the world but to hold them safe from evil while they remain in it, continuing the care he gave them himself.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "from the world but to guard them from the evil one",
-      "jesus asks the father not to remove his"
+      "to remove his followers from the world but to"
      ]
     },
-    "maxSeqSimToOriginal": 0.78,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    },
    {
@@ -466,7 +487,7 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The leaders bring Jesus to Pilate but will not enter the Roman headquarters; Pilate learns Jesus' kingdom is not of this world, finds no fault, and offers to release Barabbas, whom the crowd chooses instead.",
+    "text": "The leaders bring Jesus to Pilate but will not enter the judgment hall; Pilate hears that Jesus' kingdom is not of this world, finds no fault in him, and offers to release him, but the crowd demands Barabbas.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -479,7 +500,7 @@
       "jesus kingdom is not of this world"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    },
    {
@@ -535,6 +556,24 @@
  },
  "20": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Early on the first day of the week Mary Magdalene finds the stone moved and runs to tell Peter and the other disciple; they race to the tomb and see the grave clothes, and the other disciple believes, though they did not yet understand the scripture.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "on the first day of the week",
+      "peter and the other disciple",
+      "the grave clothes and"
+     ],
+     "OriginalGuide": [
+      "mary magdalene finds the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.16,
+    "kjvQuote": []
+   },
    {
     "field": "mainIdeas",
     "index": 2,

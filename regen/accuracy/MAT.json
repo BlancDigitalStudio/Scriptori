@@ -261,15 +261,9 @@
   ]
  },
  "25": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "problem": "'bridesmaids' modern wording (KJV: virgins) [added from corrector report]"
-   }
-  ],
-  "contentHash": "b2242e9509d1",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "2302c06eaeaf",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -284,6 +278,13 @@
     "action": "rewrite",
     "note": "removed allegory about views of God; vv24-27",
     "at": "2026-12-07T12:14:51.164580+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed modern 'bridesmaids'",
+    "at": "2026-12-07T12:18:12.098348+00:00"
    }
   ]
  },

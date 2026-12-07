@@ -57,15 +57,9 @@
   "contentHash": "a740b166f82c"
  },
  "6": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 2,
-    "problem": "'pressing on to know the LORD' echoes modern-translation wording [added from corrector report]"
-   }
-  ],
-  "contentHash": "4377f8567f94",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "361ca2f1b163",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -80,6 +74,13 @@
     "action": "rewrite",
     "note": "v6 'mercy'",
     "at": "2026-12-07T12:12:41.628354+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed modern-translation echo",
+    "at": "2026-12-07T12:18:12.003682+00:00"
    }
   ]
  },

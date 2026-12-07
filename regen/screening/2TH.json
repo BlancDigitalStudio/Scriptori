@@ -14,6 +14,24 @@
   "flags": [
    {
     "field": "mainIdeas",
+    "index": 0,
+    "text": "Paul urges the believers not to be shaken by claims, even ones said to come from him, that the day of Christ is at hand, since a falling away and the revealing of the man of sin must come first.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "paul urges the believers"
+     ],
+     "OriginalGuide": [
+      "even ones said to come from"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
+    "kjvQuote": [
+     "that the day of christ is at hand"
+    ]
+   },
+   {
+    "field": "mainIdeas",
     "index": 1,
     "text": "Paul says the Lord Jesus will destroy this deceiver at his coming, while those who refused to love the truth are handed over to the lies they preferred.",
     "risk": "needs_review",

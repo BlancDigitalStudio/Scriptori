@@ -135,6 +135,22 @@
  "8": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Coming down from the mountain, Jesus touches and cleanses a leper, heals a centurion's servant from a distance, and cures Peter's mother-in-law and many others.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "peters mother in law"
+     ],
+     "OriginalGuide": [
+      "peters mother in law"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 2,
     "text": "Jesus is honest about the cost of following him; enthusiasm alone is not enough if we have not counted what it requires.",
@@ -310,6 +326,19 @@
  "13": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Jesus tells his disciples that knowing the kingdom's mysteries is given to them but not to the others, whose hearts have grown dull as Isaiah foretold, then adds parables of tares among wheat, a mustard seed, leaven, hidden treasure, a pearl and a net.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "treasure a pearl and a net"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.2,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "A man who stumbles on treasure buried in a field happily sells everything he owns so he can buy that field.",
@@ -369,7 +398,7 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "At Caesarea Philippi, after the disciples report popular guesses, Peter declares Jesus the Christ, the Son of the living God, and Jesus responds by naming Peter the rock for his church and then asks for silence.",
+    "text": "At Caesarea Philippi, after the disciples report what others say, Peter declares Jesus the Christ, the Son of the living God; Jesus calls him blessed, speaks of building his church on this rock, promises him the keys, and orders silence.",
     "risk": "elevated",
     "matches": {
      "NIV": [
@@ -379,9 +408,9 @@
       "the son of the living god"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": [
-     "the christ the son of the living god and jesus"
+     "the christ the son of the living god"
     ]
    },
    {
@@ -592,24 +621,6 @@
  "24": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "After Jesus predicts that the temple will be torn down stone by stone, his disciples ask on the Mount of Olives when this will happen and what will signal his coming and the end of the age.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "on the mount of olives",
-      "the end of the age"
-     ],
-     "EverydayScripture": [
-      "the mount of olives when",
-      "end of the age"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.2,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 3,
     "text": "Jesus plainly says no one but the Father knows the day or hour, a caution against anyone who claims to predict it.",
@@ -625,7 +636,7 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Amid arrests, worldwide hatred, betrayal among believers and love growing cold as lawlessness spreads, Jesus says the person who holds out to the end will be saved.",
+    "text": "Amid persecution, hatred from every nation, betrayal and love cooling as iniquity multiplies, Jesus says the one who endures to the end will be saved.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -635,7 +646,7 @@
       "to the end will be saved"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    },
    {
@@ -736,6 +747,21 @@
     },
     "maxSeqSimToOriginal": 0.14,
     "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "When most disciples had fled, the women who had followed from Galilee stayed to watch, and Joseph, a rich man from Arimathaea who was also a disciple, asked Pilate for the body and laid it in his own new tomb.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "it in his own new tomb"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.15,
+    "kjvQuote": [
+     "and laid it in his own new tomb"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -758,6 +784,22 @@
      ]
     },
     "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "The eleven are sent to teach every nation, baptizing people in the name of the Father, Son and Holy Ghost and teaching them to keep all Jesus commanded, with him present to the world's end.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "in the name of the father"
+     ],
+     "OriginalGuide": [
+      "in the name of the father son and holy"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],

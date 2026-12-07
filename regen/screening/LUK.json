@@ -193,7 +193,21 @@
   ]
  },
  "11": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Right after saying that whoever is not with him is against him, Jesus warns that a man freed from an unclean spirit but left like a swept, empty house can end up far worse than before; being rid of evil is not the same as belonging to him.",
+    "risk": "elevated",
+    "matches": {
+     "EverydayScripture": [
+      "that whoever is not with him is against him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.12,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Prayer"
   ],
@@ -216,19 +230,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Worry cannot add a single hour to life; Jesus points to birds and wildflowers to remind anxious people that the Father knows what they need.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "add a single hour to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    },
    {
@@ -367,8 +368,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the son of man will",
-      "that the son of man"
+      "that the son of man",
+      "the son of man will"
      ],
      "EverydayScripture": [
       "that the son of man will"
@@ -520,7 +521,22 @@
   ]
  },
  "23": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "One of the two criminals admits his punishment is deserved and simply asks Jesus to remember him, and Jesus promises he will be with him in paradise that very day; he brought nothing but honesty and a plea.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "in paradise that very day",
+      "asks jesus to remember him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.2,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

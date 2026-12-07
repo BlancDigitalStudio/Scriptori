@@ -102,25 +102,9 @@
   "contentHash": "42b4ab672bbf"
  },
  "13": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "'whitewash' is modern-translation wording (KJV: untempered morter) [added from corrector report]"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "problem": "'whitewash' is modern-translation wording (KJV: untempered morter) [added from corrector report]"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "problem": "'veils' is modern-translation wording (KJV: kerchiefs) [added from corrector report]"
-   }
-  ],
-  "contentHash": "94b01b413653",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "9fa62e2e1729",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -142,6 +126,27 @@
     "action": "rewrite",
     "note": "v5 'gone up into the gaps, neither made up the hedge'",
     "at": "2026-12-07T12:12:29.820857+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "replaced modern 'whitewash' with description of untempered mortar",
+    "at": "2026-12-07T12:18:12.037065+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "replaced modern 'whitewash'",
+    "at": "2026-12-07T12:18:12.037065+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "replaced modern 'veils' with plain description of kerchiefs",
+    "at": "2026-12-07T12:18:12.037065+00:00"
    }
   ]
  },
@@ -225,20 +230,9 @@
   ]
  },
  "22": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 0,
-    "problem": "'foreigner' modern wording (KJV: stranger) [added from corrector report]"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "problem": "'rebuild the broken wall' modern wording (KJV: make up the hedge, stand in the gap) [added from corrector report]"
-   }
-  ],
-  "contentHash": "9893d9e9d94f",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "0e9710dc9a52",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -253,19 +247,27 @@
     "action": "rewrite",
     "note": "vv7, 29 'the stranger'",
     "at": "2026-12-07T12:12:29.820857+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed modern 'foreigner' wording",
+    "at": "2026-12-07T12:18:12.037065+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed modern 'rebuild the wall' wording",
+    "at": "2026-12-07T12:18:12.037065+00:00"
    }
   ]
  },
  "23": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 0,
-    "problem": "uses modern spellings Oholah/Oholibah (KJV: Aholah/Aholibah) [added from corrector report]"
-   }
-  ],
-  "contentHash": "ee81e09b3e5e",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "2c95e8fe5130",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -273,19 +275,20 @@
     "action": "rewrite",
     "note": "KJV spelling Aholibah (v4, 11)",
     "at": "2026-12-07T12:12:29.820857+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "KJV spellings Aholah/Aholibah",
+    "at": "2026-12-07T12:18:12.037065+00:00"
    }
   ]
  },
  "24": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 0,
-    "problem": "'corrosion' modern wording (KJV: scum) [added from corrector report]"
-   }
-  ],
-  "contentHash": "3c7183d8031c",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ab288c59692d",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -293,6 +296,13 @@
     "action": "rewrite",
     "note": "vv6, 11-12 'scum', 'filthiness'",
     "at": "2026-12-07T12:12:29.820857+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed modern 'corrosion' wording",
+    "at": "2026-12-07T12:18:12.037065+00:00"
    }
   ]
  },

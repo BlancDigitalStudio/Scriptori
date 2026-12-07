@@ -1,6 +1,25 @@
 {
  "1": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "In the fifth year of King Jehoiachin's captivity, Ezekiel the priest is living among the exiles beside the river Chebar in the land of the Chaldeans when the sky opens and the LORD's hand comes on him.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the land of the chaldeans"
+     ],
+     "OriginalGuide": [
+      "and the lords hand"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": [
+     "the fifth year of king jehoiachins captivity"
+    ]
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -245,7 +264,24 @@
   ]
  },
  "9": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "In the vision six men armed for slaughter enter the temple with a man clothed in linen who carries a scribe's inkhorn at his side, while God's glory rises from the cherub to the threshold.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "a man clothed in linen who"
+     ],
+     "EverydayScripture": [
+      "man clothed in linen who"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Intercession"
   ],
@@ -269,18 +305,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The glory of the LORD rises from the city and stops on the mountain to the east, and Ezekiel is carried back to the exiles in Babylonia to tell them everything.",
+    "text": "The LORD's glory rises from the city and stops on the mountain to its east, and the Spirit carries Ezekiel back in the vision to the exiles in Chaldea, where he tells them all he has seen.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "to the exiles in babylonia",
-      "the glory of the lord"
-     ],
-     "EverydayScripture": [
-      "the glory of the lord"
+     "OriginalGuide": [
+      "in the vision to the exiles"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    },
    {
@@ -314,10 +346,10 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The prophets mislead the people by promising peace where there is none, like daubing a weak wall with whitewash.",
+    "text": "The prophets lead the people astray by announcing peace when there is none, like workers coating a shaky wall with mortar that cannot hold it together.",
     "risk": "needs_review",
     "matches": {},
-    "maxSeqSimToOriginal": 0.45,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -469,8 +501,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the whole house of israel",
-      "house of israel will serve"
+      "house of israel will serve",
+      "the whole house of israel"
      ]
     },
     "maxSeqSimToOriginal": 0.21,
@@ -499,14 +531,25 @@
  "22": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The land is called uncleansed, and prophets, priests, princes and ordinary people all exploit and deceive; God looked for someone to repair the hedge and stand in the gap, found no one, and pours out his anger.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": [
+     "the hedge and stand in the gap"
+    ]
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "God says Israel has become dross to him, like brass, tin, iron and lead left in the furnace.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "tin iron and lead left",
-      "israel has become dross to"
+      "israel has become dross to",
+      "tin iron and lead left"
      ]
     },
     "maxSeqSimToOriginal": 0.24,
@@ -967,6 +1010,19 @@
     },
     "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Beside the north gate stood eight tables for killing the sacrifices, four of them made of cut stone for the burnt offerings.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "stone for the burnt offerings"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.16,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -1100,6 +1156,19 @@
      ]
     },
     "maxSeqSimToOriginal": 0.4,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "On the first day of the first month and again on its seventh day, blood of a sin offering is put on the temple posts, the altar's corners and the inner gate posts to reconcile the house, including for anyone who erred in simpleness.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "on the first day of the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.14,
     "kjvQuote": []
    }
   ],

@@ -10,7 +10,7 @@ def h(s): return hashlib.sha1(s.encode()).hexdigest()[:10]
 KJV = R.parent / "ScriptoriKit/Sources/ScriptoriKit/Resources/Bible/KJV"
 import re
 STOP = set("a an the and or but of to in on at by for with from as is are was were be been it its this that his her their him them they he she we us our you your who not so all".split())
-LATER = "--later" in sys.argv; sys.argv = [a for a in sys.argv if a != "--later"]
+LATER = "--later" in sys.argv; FINAL = "--final" in sys.argv; sys.argv = [a for a in sys.argv if a not in ("--later", "--final")]
 def distinctive(f, kjv_words):
     """matches containing a content word absent from the KJV chapter (translation/commentary-specific wording)"""
     return [x for v in f["matches"].values() for x in v if any(w not in kjv_words and w not in STOP for w in x.split())]
@@ -46,9 +46,9 @@ for b in sys.argv[1:]:
             kw = set(re.findall(r"[a-z0-9]+", " ".join(json.load(open(KJV / f"{b}.json"))["chapters"][int(c) - 1]).lower().replace("'", "")))
             later = LATER or (f["field"].split(".")[0], f["index"]) in regenerated
             if (needs_regen_later(f, kw) if later else needs_regen(f)):
-                if attempts[(c, f["field"].split(".")[0], f["index"])] >= 3:
+                if FINAL or attempts[(c, f["field"].split(".")[0], f["index"])] >= 3:
                     decisions.setdefault(f"{b}.{c}", {})[key] = {"decision": "human_review", "by": "escalation rule",
-                        "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.", "matches": f["matches"]}
+                        "note": ("Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review." if FINAL else "Still flagged after 3 independent regenerations; escalated for human copyright review."), "matches": f["matches"]}
                 else: flags.append(f)
             else:
                 decisions.setdefault(f"{b}.{c}", {})[key] = {"decision": "cleared", "by": "triage rule",

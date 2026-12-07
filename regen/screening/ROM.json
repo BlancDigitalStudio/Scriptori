@@ -314,8 +314,8 @@
       "remnant chosen by grace"
      ],
      "OriginalGuide": [
-      "god has not rejected",
-      "remnant chosen by grace"
+      "remnant chosen by grace",
+      "god has not rejected"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -324,14 +324,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Paul reveals that Israel's partial hardening will last until the full number of Gentiles comes in, then bursts into praise for God's unsearchable wisdom.",
+    "text": "Paul unveils a mystery: Israel's partial blindness will last until the fulness of the Gentiles has come in, and then he breaks into praise for God's unsearchable wisdom and knowledge.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "until the full number of"
+      "of the gentiles has come in"
      ]
     },
-    "maxSeqSimToOriginal": 0.21,
+    "maxSeqSimToOriginal": 0.22,
     "kjvQuote": []
    }
   ],
@@ -426,8 +426,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "eating and drinking but",
-      "by the holy spirit"
+      "by the holy spirit",
+      "eating and drinking but"
      ],
      "EverydayScripture": [
       "by the holy spirit"

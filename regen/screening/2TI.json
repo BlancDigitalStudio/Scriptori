@@ -2,6 +2,19 @@
  "1": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Paul reminds Timothy to stir up the gift of God he received through the laying on of Paul's hands, not to be ashamed of the gospel or of Paul the prisoner, and to hold fast what he was taught.",
+    "risk": "elevated",
+    "matches": {
+     "EverydayScripture": [
+      "not to be ashamed of the gospel or"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.18,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "Paul reminds Timothy that God did not give believers a timid spirit, but one of power, love and sound judgment.",
@@ -25,23 +38,7 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Paul calls Timothy to find strength in Christ's grace, pass his teaching to reliable people who will train others, and accept hardship with the focus of a soldier, athlete and farmer.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "to reliable people who will",
-      "soldier athlete and farmer",
-      "teaching to reliable people"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Endurance",
    "Gentleness"
@@ -106,19 +103,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Facing the end of his life, Paul looks back on a completed race and loyalty kept, and looks ahead to a reward from the righteous Judge that all who long for Christ's appearing will share.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "the end of his life paul"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    }
   ],

@@ -1,1 +1,74 @@
-{}
+{
+ "11": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "23-26"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "When a disciple asks to be taught to pray, Jesus gives a short model prayer and two illustrations, a friend knocking at midnight and a father giving good gifts, to encourage asking boldly.",
+    "Accused of casting out demons by Beelzebub, Jesus shows a divided kingdom cannot stand, describes a cleaned house later reoccupied by worse spirits, and offers only the sign of Jonah.",
+    "Dining at a Pharisee's house, Jesus denounces religious leaders who clean the outside while neglecting justice and love for God, load heavy burdens on others, and block people from knowledge."
+   ],
+   "keyTakeaways": [
+    "The model prayer puts God's honor and kingdom first, then brings daily needs, forgiveness and protection, showing that ordinary concerns belong in prayer alongside big ones.",
+    "If imperfect parents know how to give good things to their children, believers can approach God expecting goodness from him, especially the gift of his Spirit.",
+    "When a woman praises Jesus' mother, he redirects the compliment: being close to him in a personal or family way matters less than listening to God's message and putting it into practice.",
+    "Religious people can obsess over small details while ignoring justice and love for God; outward correctness cannot hide an unclean heart."
+   ],
+   "themes": [
+    {
+     "title": "Prayer",
+     "summary": "Jesus urges his followers to keep asking, seeking and knocking, promising that the one who asks will receive."
+    },
+    {
+     "title": "Inner Purity",
+     "summary": "Jesus charges Pharisees with scrubbing the outside of cup and dish while greed fills the inside, and compares them to unmarked graves people walk over unaware."
+    },
+    {
+     "title": "Kingdom Power",
+     "summary": "Answering the charge that he uses Beelzebub's power, Jesus argues that a divided kingdom collapses and that his casting out demons by God's finger shows the kingdom has arrived, like a stronger man defeating an armed one."
+    }
+   ]
+  }
+ },
+ "23": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "40-43"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The council brings Jesus to Pilate, who sends him to Herod and back; though both find no crime worthy of death, Pilate gives in to the crowd, frees the rebel and murderer Barabbas, and hands Jesus over.",
+    "Simon of Cyrene is made to carry the cross, Jesus warns the weeping women of Jerusalem about coming suffering, and he is crucified between two criminals while praying for his executioners' forgiveness.",
+    "Darkness falls and the temple curtain tears as Jesus entrusts his spirit to the Father and dies; a centurion declares him righteous, and Joseph of Arimathea buries him while the women watch."
+   ],
+   "keyTakeaways": [
+    "Pilate declared Jesus innocent three times yet still condemned him, a sobering picture of how public pressure can override what a person knows is right.",
+    "The crowd demanded freedom for a man jailed for rebellion and murder and death for Jesus, whom even a criminal said had done nothing wrong; the guilty walked out while the innocent went to the cross.",
+    "Jesus asks the Father to forgive the very people carrying out his execution, saying they do not grasp what they are doing, which shows mercy extended in the middle of cruelty rather than after it.",
+    "Jesus' last words were a calm handing over of his spirit to the Father, showing trust in God even at the moment of death."
+   ],
+   "themes": [
+    {
+     "title": "Forgiveness",
+     "summary": "While being crucified Jesus asks the Father to pardon those who do not grasp what they are doing, and promises a repentant criminal he will be in paradise that day."
+    },
+    {
+     "title": "Innocence",
+     "summary": "The second criminal admits that the two of them deserve their punishment, but says Jesus has done nothing wrong."
+    },
+    {
+     "title": "Trust",
+     "summary": "Crying out loudly, Jesus places his spirit into the Father's hands and then breathes his last."
+    }
+   ]
+  }
+ }
+}
