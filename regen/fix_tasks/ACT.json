@@ -1,39 +1,4 @@
 {
- "1": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "4-11"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Luke picks up from his earlier account, telling Theophilus that the risen Jesus appeared to the apostles over forty days and taught them about God's kingdom.",
-    "Back in Jerusalem the believers pray together, and Peter leads them in choosing Matthias by lot to take Judas's place as a witness of the resurrection."
-   ],
-   "keyTakeaways": [
-    "Jesus redirects curiosity about timing toward a task: rather than knowing when God will act, his followers are given power to tell others about him wherever they go.",
-    "Waiting is not wasted time. The first believers spent the days between the ascension and the Spirit's coming praying together, men and women, family and apostles alike.",
-    "Judas's betrayal did not derail God's purposes. Even a painful failure inside the closest circle is faced honestly and the work carries on.",
-    "Christian faith rests on eyewitness testimony. The replacement for Judas had to be someone who had been with Jesus from John's baptism through the resurrection."
-   ],
-   "themes": [
-    {
-     "title": "Witness",
-     "summary": "Jesus describes the apostles' coming role as testifiers whose message would travel outward from Jerusalem, and Peter later sets eyewitness experience of the resurrection as the qualification for joining them."
-    },
-    {
-     "title": "Second Coming",
-     "summary": "After Jesus rises out of sight in a cloud, two men in white tell the staring Galileans that this same Jesus will come back in a similar way."
-    },
-    {
-     "title": "Prayer",
-     "summary": "The gathered disciples, including Mary and Jesus's brothers, kept praying together in agreement, and before the lot they asked the Lord who knows every heart to show his choice."
-    }
-   ]
-  }
- },
  "3": {
   "replace": [
    {
@@ -100,42 +65,6 @@
     {
      "title": "False Accusation",
      "summary": "Unable to win the argument, Stephen's opponents secretly recruit men and set up false witnesses to claim he spoke against the holy place and Moses's customs."
-    }
-   ]
-  }
- },
- "7": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-16"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Stephen continues with Moses, who was first pushed aside by his own people, then sent by God to free them, while Israel turned to a golden calf and later built a temple.",
-    "Stephen accuses the council of resisting the Spirit as their ancestors did; enraged, they stone him while he sees Jesus in glory and prays for his killers, as a young man named Saul looks on."
-   ],
-   "keyTakeaways": [
-    "God met his people in Mesopotamia, Egypt, Midian and the desert. His presence was never limited to one sacred place, and it still is not.",
-    "Joseph and Moses were both first rejected by their own people and later shown to be the deliverers God had chosen. Stephen sees the same pattern repeating with Jesus.",
-    "Religious people can cling to holy places and traditions while missing what God is actually doing among them. Outward devotion does not guarantee an open heart.",
-    "Stephen's last words were a prayer to be received by the Lord Jesus and a plea that his killers not be held accountable, showing mercy even at the point of death.",
-    "Saul, who will later become a central figure in this book, first appears guarding coats at an execution. No one's story is finished at their worst moment."
-   ],
-   "themes": [
-    {
-     "title": "Rejection",
-     "summary": null
-    },
-    {
-     "title": "God's Presence",
-     "summary": "Stephen insists that the Most High does not dwell in houses built by people, since heaven is his throne and the earth his footstool."
-    },
-    {
-     "title": "Forgiveness",
-     "summary": "As the stones hit him, Stephen commends his spirit to Lord Jesus and begs that this sin not be counted against those attacking him."
     }
    ]
   }
@@ -246,42 +175,6 @@
    ]
   }
  },
- "16": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "11-15"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul adds Timothy to his team, and after the Spirit blocks their plans in Asia and Bithynia, a vision of a man from Macedonia calls them across to Europe.",
-    "After Paul frees a slave girl from a spirit that earned money for her owners, he and Silas are beaten and jailed; an earthquake opens the prison and the jailer and his household come to faith."
-   ],
-   "keyTakeaways": [
-    "Closed doors were part of how God guided Paul. A blocked plan is not always a failure; it can redirect a person toward something they had not considered.",
-    "Lydia listened, but it was the Lord who opened her heart. Faith is a response to God's work, not only to persuasive words.",
-    "The girl's owners cared more about lost profits than about her freedom. Exploiting vulnerable people for money stands opposed to the good news.",
-    "Battered and chained in the inner cell, Paul and Silas prayed and sang at midnight while other prisoners listened. Worship in pain can be a witness to those watching.",
-    "Paul insisted that the magistrates publicly acknowledge their unjust treatment. Seeking fair treatment can be consistent with following Jesus."
-   ],
-   "themes": [
-    {
-     "title": "Guidance",
-     "summary": "The Spirit closes off Asia and Bithynia, then a night vision of a Macedonian pleading for help leads the team to conclude that God wants them in Europe."
-    },
-    {
-     "title": "Salvation",
-     "summary": "Asked by the trembling jailer what he must do to be saved, Paul and Silas tell him to believe on the Lord Jesus Christ, with his household."
-    },
-    {
-     "title": "Worship",
-     "summary": null
-    }
-   ]
-  }
- },
  "17": {
   "replace": [
    {
@@ -320,192 +213,8 @@
    ]
   }
  },
- "18": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "26-28"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "In Corinth Paul works as a tentmaker with Aquila and Priscilla, preaches in the synagogue, and after opposition turns to the Gentiles, while the synagogue ruler Crispus and many Corinthians believe.",
-    "The Lord tells Paul in a vision not to be afraid, so he stays eighteen months, and the governor Gallio refuses to hear the case his opponents bring against him.",
-    "Paul travels back toward Antioch and then strengthens the churches, while in Ephesus Priscilla and Aquila privately explain the way of God more fully to the gifted teacher Apollos."
-   ],
-   "keyTakeaways": [
-    "Paul supported himself by making tents alongside fellow believers. Ordinary work and gospel ministry were not in competition in his life.",
-    "In a night vision the Lord assured Paul he had many people in Corinth, which turned Paul's fear into a long stay. Knowing God is already at work can steady a nervous servant.",
-    "Apollos was eloquent and well versed in Scripture yet still teachable. Gifted people still have room to learn.",
-    "Paul made his plans with the phrase if God wills. Holding plans loosely acknowledges that God is in charge of the future."
-   ],
-   "themes": [
-    {
-     "title": "Courage",
-     "summary": "The Lord speaks to Paul in a vision at night, telling him not to be afraid and to keep talking, because he is with him and has many people in the city."
-    },
-    {
-     "title": "Teachability",
-     "summary": "Aquila and Priscilla took Apollos aside and explained the way of God to him more accurately."
-    },
-    {
-     "title": "Partnership",
-     "summary": null
-    }
-   ]
-  }
- },
- "19": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-7"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul teaches for two years in Ephesus, God does extraordinary miracles, failed exorcists are humiliated, and new believers publicly burn their valuable books of magic.",
-    "The silversmith Demetrius, fearing for the trade in shrines of the goddess Diana, stirs up a citywide riot until the town clerk calms the crowd and dismisses it."
-   ],
-   "keyTakeaways": [
-    "The sons of Sceva tried to use Jesus's name like a magic formula without knowing him. Spiritual words without a real relationship carry no power.",
-    "New believers in Ephesus confessed their practices and burned costly magic books. Real change can involve giving up things of great value.",
-    "Demetrius dressed up economic self-interest as religious devotion. People sometimes defend their gods because they defend their income.",
-    "The riot shows how a crowd can gather around a slogan without knowing why. Most of the people shouting did not understand the issue, and reason was drowned out by noise.",
-    "Paul moved his teaching to a lecture hall when the synagogue became hostile, and the message reached the whole region. A change of setting can widen influence."
-   ],
-   "themes": [
-    {
-     "title": "Holy Spirit",
-     "summary": "Paul asks the Ephesian disciples whether they received the Spirit, and after they hear about Jesus and Paul lays hands on them, the Spirit comes upon them."
-    },
-    {
-     "title": "Spiritual Power",
-     "summary": "The evil spirit answered the sons of Sceva that it knew Jesus and knew Paul, but asked who they were."
-    },
-    {
-     "title": "Idolatry",
-     "summary": "Demetrius complains that Paul persuades crowds that handmade gods are no gods, which endangers both the silver-shrine trade and the temple of the great goddess Diana."
-    }
-   ]
-  }
- },
- "20": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "24, 18-21",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Paul travels through Macedonia and Greece encouraging believers, and at Troas a young man named Eutychus falls asleep during Paul's long talk, drops from a window and is restored to life.",
-    "Hurrying toward Jerusalem, Paul calls the Ephesian elders to Miletus and reminds them how he served among them with humility, tears and complete honesty about God's message.",
-    "In his charge to the Ephesian elders, Paul warns of false teachers who will arise, entrusts them to God's word, and leaves after a tearful, prayerful farewell at the ship."
-   ],
-   "keyTakeaways": [
-    "Paul did not know exactly what waited for him in Jerusalem, only that hardship was coming. Faithfulness sometimes means walking forward without knowing the details.",
-    "Paul measured his life not by its length or comfort but by finishing the task Jesus had given him. Purpose can matter more than self-preservation.",
-    "Leaders are called to watch over themselves as well as others. Danger can come from outside the community and also from within it.",
-    "Paul worked with his own hands so he would not burden others, and he passed on Jesus's teaching that there is greater blessing in giving than in getting.",
-    "The goodbye at Miletus shows deep affection among believers. Spiritual friendships can run so deep that parting brings real grief."
-   ],
-   "themes": [
-    {
-     "title": "Pastoral Care",
-     "summary": "Paul charges the elders to guard themselves and the flock, expecting savage wolves from outside and distorted teaching from among their own number."
-    },
-    {
-     "title": "Generosity",
-     "summary": "Paul reminds them that by hard work they should help the weak, remembering Jesus's saying that giving brings more blessing than getting."
-    }
-   ]
-  }
- },
- "21": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "11, 4, 9-10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Traveling toward Jerusalem, Paul is repeatedly warned through believers and the prophet Agabus that chains await him, but he says he is ready even to die for Jesus.",
-    "In Jerusalem, James and the elders rejoice at Paul's report but ask him to join a purification rite to show Jewish believers that he respects the law.",
-    "Visitors from Asia falsely accuse Paul of bringing Greeks into the temple, a mob drags him out to kill him, and Roman soldiers arrest him before he speaks to the crowd."
-   ],
-   "keyTakeaways": [
-    "Friends who loved Paul begged him not to go, and he loved them too, yet he followed what he believed was the Lord's will. Sometimes obedience breaks hearts on both sides.",
-    "Paul's friends finally released their wishes into God's hands. Accepting the Lord's will can be the hardest and most mature response to fear.",
-    "Paul was willing to take part in a Jewish practice to ease tensions with fellow believers. Flexibility on nonessentials can serve unity.",
-    "Rumors had distorted Paul's teaching, and a false assumption about Trophimus nearly got him killed. Unchecked rumors can do serious harm.",
-    "Families with wives and children knelt on a beach to pray with Paul. Ordinary believers played a real part in supporting his mission."
-   ],
-   "themes": [
-    {
-     "title": "Surrender",
-     "summary": null
-    },
-    {
-     "title": "Mob Violence",
-     "summary": "Seeing Paul in the temple, Jews from Asia stirred up the crowd and seized him, shouting that he taught against the people, the law and the temple."
-    }
-   ]
-  }
- },
- "22": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "15, 14",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Speaking in Hebrew from the fortress steps, Paul tells the crowd of his strict upbringing under Gamaliel and his former zeal in persecuting followers of the Way.",
-    "Paul describes meeting Jesus near Damascus, being healed and told by Ananias to witness, and later hearing in the temple that Jesus was sending him far away to the Gentiles.",
-    "At the mention of Gentiles the crowd erupts again; the commander orders Paul flogged, but Paul's Roman citizenship stops it, and he is brought before the Jewish council."
-   ],
-   "keyTakeaways": [
-    "Paul did not hide his violent past; he made it part of his testimony. Honest stories of change can speak louder than polished arguments.",
-    "Paul identified with his hearers' zeal for God, saying he had once been just like them. Starting from common ground can open hearts to listen.",
-    "The crowd listened until Paul mentioned God's concern for the Gentiles. Prejudice can shut down even an otherwise attentive audience.",
-    "Paul used his legal rights as a Roman citizen to avoid unjust punishment. Following Jesus does not require refusing lawful protection."
-   ],
-   "themes": [
-    {
-     "title": "Transformation",
-     "summary": "Paul admits he once imprisoned and beat believers in every synagogue and stood approving as Stephen's blood was shed."
-    },
-    {
-     "title": "Justice",
-     "summary": "As the soldiers tie Paul up to be whipped, he asks the centurion whether it is legal to flog an uncondemned Roman, and the examination is dropped in alarm."
-    }
-   ]
-  }
- },
  "24": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-9"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "15, 21",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 2,
@@ -515,6 +224,7 @@
   ],
   "keep": {
    "mainIdeas": [
+    "The high priest and elders bring a lawyer before governor Felix to accuse Paul of stirring up unrest and profaning the temple, and the other Jews agree.",
     "Paul calmly answers that the charges cannot be proven, confessing that he worships Israel's God according to the Way and shares the hope of the resurrection.",
     "Felix postpones the case, listens to Paul speak about faith, righteousness and coming judgment, becomes afraid, and keeps Paul imprisoned for two years hoping for a bribe."
    ],
@@ -528,42 +238,10 @@
     {
      "title": "Integrity",
      "summary": "Paul tells Felix he strives to keep a conscience free of offense toward God and people, and that no one can prove anything against him in Jerusalem."
-    }
-   ]
-  }
- },
- "26": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "18"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Before King Agrippa, Paul describes his life as a strict Pharisee and says he is on trial for the hope God promised Israel, asking why raising the dead should seem unbelievable.",
-    "Paul admits he once persecuted believers fiercely, then recounts the heavenly light, Jesus's commission to serve and witness, and his obedience in preaching to Jews and Gentiles, which led to his arrest.",
-    "Festus says Paul's learning has driven him mad, Paul appeals to Agrippa's belief in the prophets, and the officials agree Paul could have been freed had he not appealed to Caesar."
-   ],
-   "keyTakeaways": [
-    "Paul had once sincerely believed he was right to oppose Jesus. Sincerity alone does not make a person right, and it is possible to be zealous in the wrong direction.",
-    "Paul's message remained consistent: it was what Moses and the prophets had foretold about a suffering and risen Messiah. He claimed nothing new beyond what Scripture pointed to.",
-    "Paul reminded Agrippa that none of this happened in secret. Christian faith rests on events that took place openly in history.",
-    "Though a prisoner in chains, Paul wished his judges and listeners could share what he had found. His goodwill toward the people deciding his fate is striking."
-   ],
-   "themes": [
-    {
-     "title": "Resurrection",
-     "summary": "Paul asks the court why anyone should consider it unbelievable that God raises the dead."
     },
     {
-     "title": "Mission",
-     "summary": "Jesus tells Paul he is sent to open eyes, turn people from darkness to light and from Satan's power to God, a message Paul says fits what the prophets foretold."
-    },
-    {
-     "title": "Persuasion",
-     "summary": null
+     "title": "Resurrection Hope",
+     "summary": "Paul declares a hope in God that even his accusers share, that the dead, both just and unjust, will rise, and says this was the only cry he made before the council."
     }
    ]
   }

@@ -405,3 +405,10 @@
 - 1TI 5 widows list first-century; v23 personal advice. 1TI 6, TIT 2:9-10, PHM: slavery described, not endorsed; 1TI 6 not prosperity teaching.
 - 2TI 2:11-13 assurance unsettled; 2TI 3:1 no scheme. TIT 1 elders — no polity; v12 Cretan quote used by Paul against false teachers.
 - TIT 2:3-5 application debated; TIT 3:5 regeneration/baptism unsettled. PHM: Onesimus "had left" (KJV doesn't say ran away); manumission implication debated.
+
+## Fix-round notes (Revelation, Hebrews, Acts)
+- REV 7 144,000 listed by tribe, no identification; REV 12, 13, 17, 20-22 descriptive, no system.
+
+## Psalms redo (76 items regenerated from KJV after the process incident)
+- PSA 49:15 "grave's grip" — afterlife vs early death debated. PSA 58:10-11, 137 violence described plainly, not modelled.
+- PSA 53 "Universal Sin" kept away from Rom 3 phrasing. PSA 129:4 cords interpretation.

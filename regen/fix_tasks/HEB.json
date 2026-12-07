@@ -1,40 +1,4 @@
 {
- "2": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "1, 3"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Readers are warned not to drift away from the message of salvation, since it was first spoken by the Lord, passed on by eyewitnesses, and confirmed by God through miracles and gifts of the Spirit.",
-    "Quoting a psalm about humanity's place in creation, the writer admits everything is not yet under human rule, yet points to Jesus, honored after suffering death for everyone.",
-    "Jesus fully shared human flesh and suffering so he could break the devil's hold through death, free people from fear of dying, and serve as a merciful high priest who helps the tempted."
-   ],
-   "keyTakeaways": [
-    "We do not yet see the world fully set right, but we can see Jesus, and his victory gives hope while the rest of the story is still unfolding.",
-    "Jesus calls the people he saves his brothers and sisters and is not embarrassed by them, which speaks to anyone who feels unworthy of belonging to God's family.",
-    "Fear of death can quietly control a whole life, and Hebrews presents Christ's own death as the act that breaks that grip and sets people free.",
-    "Because Jesus himself suffered under temptation, he understands struggling people from the inside and is able to help them rather than simply judge them."
-   ],
-   "themes": [
-    {
-     "title": "Spiritual Drift",
-     "summary": "Since the earlier message through angels carried real consequences, ignoring a salvation this great leaves no way of escape."
-    },
-    {
-     "title": "Incarnation",
-     "summary": "Because God's children share flesh and blood, Jesus took on the same human nature so that by dying he could defeat the devil."
-    },
-    {
-     "title": "Merciful Priesthood",
-     "summary": "Having suffered through temptation himself, Jesus is able to come to the aid of those who are being tempted now."
-    }
-   ]
-  }
- },
  "4": {
   "replace": [
    {
@@ -113,11 +77,6 @@
  "7": {
   "replace": [
    {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "25"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "25, 24, 16",
@@ -138,6 +97,7 @@
    ],
    "keyTakeaways": [
     "The law could reveal sin and point the way, but it could not make people complete before God; Hebrews presents Jesus as the better hope that brings us near.",
+    "Because Jesus lives forever, no successor is needed and his help never lapses; anyone who comes to God through him has a representative who is permanently available.",
     "Human leaders, even religious ones, are limited by weakness and death, but Christ's priesthood does not pass to anyone else and never ends.",
     "The fitting high priest is described as holy and set apart from sinners, with no need to offer for himself first, so his single self-offering is enough where daily repeated sacrifices were not.",
     "Old Testament figures like Melchizedek can serve as pictures that help us understand Christ, reading earlier Scripture in light of what God later revealed."
@@ -146,41 +106,6 @@
     {
      "title": "Once-for-All Sacrifice",
      "summary": "Unlike priests who offered daily for their own sins and the people's, Jesus did it once when he offered himself."
-    }
-   ]
-  }
- },
- "8": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "3-5"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The main point is stated: believers have a high priest seated beside God's throne in heaven, serving in the true sanctuary that the Lord built, not people.",
-    "Jesus mediates a better covenant, and Jeremiah's prophecy of a new covenant, with laws written on hearts and sins forgotten, shows the first covenant was growing old."
-   ],
-   "keyTakeaways": [
-    "Religious buildings and rituals can point to God, but Hebrews treats them as shadows; the reality they pictured is found in Christ himself.",
-    "God's plan was never only outward rules; he promised to write his ways on people's inner lives, changing what they love and not just how they act.",
-    "Under the new covenant, knowing God is no longer reserved for teachers and experts; the promise is that people at every level, from least to greatest, will know him personally.",
-    "When God forgives under this covenant, he chooses not to keep remembering the sins, which offers real relief to people haunted by their past."
-   ],
-   "themes": [
-    {
-     "title": "Heavenly Sanctuary",
-     "summary": "Earthly priests served a copy and shadow of heavenly things, made after the pattern Moses saw on the mountain."
-    },
-    {
-     "title": "New Covenant",
-     "summary": "God promised to place his laws in people's minds and inscribe them on their hearts, so that he would be their God."
-    },
-    {
-     "title": "Forgiveness",
-     "summary": "Under the new covenant God shows mercy toward wrongdoing and chooses no longer to remember his people's sins."
     }
    ]
   }

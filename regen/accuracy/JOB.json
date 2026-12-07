@@ -159,5 +159,47 @@
    }
   ],
   "contentHash": "b5d26a55fa4b"
+ },
+ "36": {
+  "status": "ok",
+  "contentHash": "05146af2d124"
+ },
+ "37": {
+  "status": "ok",
+  "contentHash": "a8e331c5e50f"
+ },
+ "38": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "Summary says God asks whether Job could 'hunt for lions in their dens'; vv.39-40 ask whether Job will hunt the prey FOR the lion and fill the young lions' appetite, i.e. God as provider for the lions, which is the point of the Provision theme."
+   }
+  ],
+  "contentHash": "db615926d3fb"
+ },
+ "39": {
+  "status": "ok",
+  "contentHash": "a58599864b49"
+ },
+ "40": {
+  "status": "ok",
+  "contentHash": "896ffab58fd6"
+ },
+ "41": {
+  "status": "ok",
+  "contentHash": "d2a709cc856a"
+ },
+ "42": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Says the meeting with God 'brings him peace'; the text (vv.5-6) says Job sees God, abhors himself and repents in dust and ashes, and never mentions peace."
+   }
+  ],
+  "contentHash": "34f5bc8416d6"
  }
 }

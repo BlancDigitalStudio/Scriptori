@@ -1,23 +1,6 @@
 {
  "1": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Before ascending into a cloud, Jesus tells his followers to wait in Jerusalem for the Spirit, declines to name a date for Israel's kingdom, and sends them out as witnesses.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "a cloud jesus tells"
-     ],
-     "OriginalGuide": [
-      "jesus tells his followers to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Witness"
   ],
@@ -44,7 +27,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Peter and John meet a man lame from birth begging at the temple gate; with no money to offer, Peter commands him in Jesus's name to walk, and he leaps up praising God.",
+    "text": "Peter and John meet a man lame since birth begging at the temple gate; Peter heals him in Jesus's name, and the man enters the temple walking and praising God.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -54,7 +37,7 @@
       "peter and john meet a man"
      ]
     },
-    "maxSeqSimToOriginal": 0.37,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],
@@ -112,14 +95,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "As the church grows, Greek-speaking believers complain that their widows are overlooked in daily food distribution, so the apostles have the community choose seven respected men, including Stephen, to oversee it.",
-    "risk": "elevated",
+    "text": "A complaint arises that Greek-speaking widows are overlooked in daily food distribution, so the apostles have the community choose seven respected, Spirit-filled men to oversee it, and they are prayed over.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "greek speaking believers complain that their widows are overlooked in daily"
+      "widows are overlooked in daily"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    }
   ],
@@ -134,25 +117,6 @@
  },
  "7": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Questioned by the high priest, Stephen retells Israel's story from Abraham's call to Joseph's rise in Egypt, stressing that God worked with his people far from the temple.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "questioned by the high priest"
-     ],
-     "EverydayScripture": [
-      "questioned by the high priest stephen"
-     ],
-     "OriginalGuide": [
-      "with his people far"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
    {
     "field": "mainIdeas",
     "index": 2,
@@ -176,8 +140,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "rejected by their own people",
-      "joseph and moses were both"
+      "joseph and moses were both",
+      "rejected by their own people"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
@@ -246,17 +210,17 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "While Peter was still speaking, the Spirit came on the listeners, which stunned the Jewish believers and led Peter to ask whether these people could be baptized.",
+    "text": "While Peter is still speaking, the Holy Spirit falls on the Gentile listeners, and the Jewish believers with him are astonished that this gift was poured out on outsiders too.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "while peter was still speaking"
+     "EverydayScripture": [
+      "speaking the holy spirit falls"
      ],
      "OriginalGuide": [
-      "while peter was still speaking the"
+      "still speaking the holy spirit"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    }
   ],
@@ -311,11 +275,11 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Paul announces that release from sins is proclaimed through Jesus, and that everyone who believes is cleared of what the law of Moses could not clear.",
+    "text": "Paul announces that through Jesus forgiveness of sins is proclaimed, and everyone who believes is declared righteous from things the law of Moses could not clear them of.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "that everyone who believes",
+      "forgiveness of sins is proclaimed",
       "everyone who believes is"
      ],
      "EverydayScripture": [
@@ -325,7 +289,7 @@
       "the law of moses could not"
      ]
     },
-    "maxSeqSimToOriginal": 0.51,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    },
    {
@@ -367,8 +331,8 @@
       "lame from birth and"
      ],
      "EverydayScripture": [
-      "lystra paul heals a man",
-      "to worship paul and barnabas"
+      "to worship paul and barnabas",
+      "lystra paul heals a man"
      ],
      "OriginalGuide": [
       "to the living creator"
@@ -414,14 +378,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Teachers from Judea insist that Gentile believers must be circumcised to be saved, so Paul and Barnabas are sent from Antioch to Jerusalem, where the dispute is brought before the church leaders.",
+    "text": "Some teachers from Judea insist that Gentile converts must be circumcised, so Paul and Barnabas travel to Jerusalem, report what God has done, and meet resistance from believing Pharisees.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "gentile believers must be circumcised"
+     "EverydayScripture": [
+      "paul and barnabas travel to"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
    },
    {
@@ -436,15 +400,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Peter concludes that Jews and Gentiles are saved the same way, through the favor of the Lord Jesus, after God gave the Gentiles the Spirit and cleansed their hearts by faith.",
-    "risk": "elevated",
+    "text": "Peter argues that God showed he accepts Gentiles by giving them the Holy Ghost and purifying their hearts by faith, so Jews and Gentiles alike are saved by the Lord Jesus's grace.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "the same way through the",
-      "that jews and gentiles"
+      "jews and gentiles alike are saved"
      ]
     },
-    "maxSeqSimToOriginal": 0.63,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
@@ -468,19 +431,6 @@
  },
  "16": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "At Philippi the missionaries meet women praying by a river, and Lydia, a dealer in purple cloth, responds to the message, is baptized with her household, and hosts the team.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "lydia a dealer in purple cloth"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.18,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 0,
@@ -509,33 +459,34 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "In Thessalonica Paul spends three Sabbaths showing from Scripture that the Messiah had to suffer and rise; some believe, but jealous opponents start a riot and drag Jason before the city rulers.",
+    "text": "In Thessalonica Paul reasons from the Scriptures that the Messiah had to suffer and rise; some believe, but envious opponents start a riot and the missionaries leave by night.",
     "risk": "elevated",
     "matches": {
      "NIV": [
       "had to suffer and rise"
      ],
      "OriginalGuide": [
-      "that the messiah had to suffer and rise"
+      "from the scriptures that the messiah had to suffer and rise"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The Bereans examined the Scriptures every day to see whether Paul's claims held up, just as Paul had reasoned from them in the synagogue at Thessalonica.",
+    "text": "Paul spent three sabbaths explaining from the scriptures why Christ had to suffer and rise, and the Berean listeners received it eagerly while examining the scriptures each day.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "examined the scriptures every day to see"
+      "christ had to suffer and rise"
      ],
      "OriginalGuide": [
-      "the scriptures every day to see whether"
+      "had to suffer and rise",
+      "paul spent three sabbaths"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
@@ -576,19 +527,6 @@
     },
     "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Priscilla and Aquila corrected Apollos privately rather than in public, and afterward the believers wrote to support him. Gentle correction can make a gifted person more useful, not less.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "priscilla and aquila corrected apollos privately"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -603,19 +541,6 @@
  },
  "19": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Paul meets about twelve disciples in Ephesus who knew only John's baptism; he explains Jesus, they are baptized in his name, and the Spirit comes on them with tongues and prophecy.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "who knew only johns baptism"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -643,19 +568,6 @@
  },
  "20": {
   "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Paul tells the Ephesian elders that his own life matters little to him compared with completing the ministry he was given, despite tears, plots and uncertainty ahead.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "paul tells the ephesian elders"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -698,19 +610,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Believers at Tyre urged Paul not to go to Jerusalem, and Agabus tied up his own hands and feet with Paul's belt to illustrate that Paul would be handed to the Gentiles.",
+    "text": "Agabus ties his own hands and feet with Paul's belt to act out a Spirit-given warning, joining the Tyre disciples and Philip's prophesying daughters in a chorus of forewarnings.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "his own hands and feet with",
-      "to go to jerusalem and",
-      "urged paul not to go"
-     ],
-     "EverydayScripture": [
-      "paul not to go to jerusalem"
+      "his own hands and feet with"
      ]
     },
-    "maxSeqSimToOriginal": 0.19,
+    "maxSeqSimToOriginal": 0.22,
     "kjvQuote": []
    }
   ],
@@ -753,19 +660,15 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Ananias tells the blinded Paul that the God of their ancestors has picked him to know his will, see the Righteous One, and tell everyone what he has seen and heard.",
-    "risk": "elevated",
+    "text": "Ananias tells the blinded Paul that the God of the fathers picked him to know his will, see the Just One and become a witness to everyone of what he saw and heard.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "see the righteous one and"
-     ],
      "OriginalGuide": [
-      "him to know his will see the righteous one and",
-      "paul that the god of their ancestors has",
-      "what he has seen and heard"
+      "him to know his will see the",
+      "paul that the god of"
      ]
     },
-    "maxSeqSimToOriginal": 0.7,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    }
   ],
@@ -792,46 +695,19 @@
  "24": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Five days later the high priest and elders bring the lawyer Tertullus before Governor Felix, who flatters the governor and charges Paul with stirring up unrest and trying to desecrate the temple.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "days later the high priest",
-      "to desecrate the temple"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.16,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Paul says he shares with his accusers the expectation that both the righteous and the unrighteous will rise, and that this was the only matter he raised before the council.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "both the righteous and the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.21,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
-    "text": "When Paul speaks of righteousness, self-control and the judgment ahead, Felix grows frightened but sends him away, promising to call again at a more convenient time.",
-    "risk": "needs_review",
+    "text": "When Paul talks about righteousness, self-control and the judgment to come, Felix grows frightened yet puts him off until a convenient moment, after already postponing the hearing.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "righteousness self control and the judgment"
+      "righteousness self control and the judgment to come felix"
      ],
      "OriginalGuide": [
-      "righteousness self control and"
+      "about righteousness self control and"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -872,19 +748,6 @@
  },
  "26": {
   "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "The mission Jesus gave Paul was about people's deepest condition: sight for the blind, a move from darkness toward light, forgiveness and a place among those set apart by faith.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "and a place among those"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,

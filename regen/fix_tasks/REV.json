@@ -1,47 +1,6 @@
 {
- "3": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-6"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Philadelphia, though weak, has kept Christ's word, so he sets an open door before them and promises to keep them and make them pillars in God's temple.",
-    "Laodicea, neither hot nor cold and boasting of its wealth, is told it is truly poor and blind, and the Lord urges zeal and repentance, then stands knocking and promises a seat on his throne to the one who overcomes."
-   ],
-   "keyTakeaways": [
-    "A good reputation can hide a dying faith; what others think of us matters far less than what Christ actually sees.",
-    "Christ honors faithfulness even in people with little strength, so limited resources or influence do not disqualify anyone from pleasing him.",
-    "Comfort and wealth can make people feel self-sufficient while hiding deep spiritual need, which makes honest self-examination especially important for the well-off.",
-    "Christ's rebuke is described as an act of love, so correction from God is a sign of care rather than rejection.",
-    "Even to a complacent church, Christ makes a personal offer of fellowship to any individual who hears him and responds."
-   ],
-   "themes": [
-    {
-     "title": "Spiritual Deadness",
-     "summary": "Sardis has a name for being alive, but Christ declares that the church is actually dead."
-    },
-    {
-     "title": "Complacency",
-     "summary": "Because Laodicea is lukewarm, neither hot nor cold, Christ says he will spit them out of his mouth."
-    },
-    {
-     "title": "Fellowship with Christ",
-     "summary": "Christ pictures himself knocking at a door, ready to come in and eat with anyone who hears and opens."
-    }
-   ]
-  }
- },
  "4": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "6-11"
-   },
    {
     "field": "themes",
     "index": 1,
@@ -52,7 +11,8 @@
   "keep": {
    "mainIdeas": [
     "John is invited through an open door into heaven, where he sees a throne and someone seated on it, shining like precious stones and encircled by an emerald-like rainbow.",
-    "Around the throne sit twenty-four elders in white with gold crowns, while lightning, thunder, seven blazing lamps, and a crystal sea surround the scene."
+    "Around the throne sit twenty-four elders in white with gold crowns, while lightning, thunder, seven blazing lamps, and a crystal sea surround the scene.",
+    "Four strange winged creatures covered with eyes praise God without rest, and the elders bow, lay their crowns down, and declare that the Creator alone deserves glory, honor and power."
    ],
    "keyTakeaways": [
     "Before any scenes of conflict, Revelation shows God firmly on his throne, reminding troubled readers that the universe is not out of control.",
@@ -75,20 +35,8 @@
   "replace": [
    {
     "field": "themes",
-    "index": 0,
-    "refs": "12, 9",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
     "index": 1,
     "refs": "9, 10",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "13, 14",
     "summary": "sentence"
    }
   ],
@@ -104,7 +52,16 @@
     "The Lamb's redeemed people come from every language and nation, so God's family is meant to be wonderfully diverse rather than limited to one culture.",
     "Grief over a world without answers is met with a call to look at the Lamb, who alone can unlock what God is doing in history."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "Worthiness",
+     "summary": "The new song and the angelic voices agree that the slain Lamb deserves power, wisdom, honor and glory, since only he is fit to open the book's seals."
+    },
+    {
+     "title": "Worship",
+     "summary": "Every creature in heaven, on earth and in the sea joins the praise of the one on the throne and the Lamb, and the elders bow low after the creatures say Amen."
+    }
+   ]
   }
  },
  "6": {
@@ -118,15 +75,12 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "9-11"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "12-17"
    }
   ],
   "keep": {
-   "mainIdeas": [],
+   "mainIdeas": [
+    "The sixth seal brings an earthquake and darkened sun and moon, falling stars and shifting mountains, and people of every rank hide in terror, saying the great day of wrath has come."
+   ],
    "keyTakeaways": [
     "Even the terrible forces of war, famine, and death in this vision are released only as the Lamb opens the seals, showing they remain under his authority.",
     "Martyrs crying out for justice are not scolded for asking how long; honest lament about injustice has a place before God.",
@@ -152,21 +106,6 @@
  "7": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-3"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "4-8"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "10"
-   },
-   {
     "field": "themes",
     "index": 1,
     "refs": "9, 10",
@@ -181,10 +120,13 @@
   ],
   "keep": {
    "mainIdeas": [
+    "Four angels at the corners of the earth hold back destructive winds until another angel, carrying the living God's seal, has marked God's servants on their foreheads.",
+    "John hears the number of those marked, 144,000, listed as twelve thousand from each of twelve tribes of Israel, named one by one.",
     "John then sees a countless multitude from every nation in white robes before the throne, who came out of great tribulation and whom God shelters, feeds, and comforts."
    ],
    "keyTakeaways": [
     "God marks his servants as his own before trouble breaks out, picturing his protective care over his people in dangerous times.",
+    "Even a crowd that came through great tribulation does not boast of its endurance; its first cry gives the credit for rescue to God and the Lamb alone.",
     "Those before the throne came through great hardship rather than avoiding it, showing that faithfulness and suffering often go together in this life.",
     "The vision ends with God wiping tears away and the Lamb acting as a shepherd, a tender picture of the comfort awaiting his people."
    ],
@@ -231,41 +173,6 @@
     {
      "title": "Warning",
      "summary": "A messenger flying in mid-heaven cries out three woes on earth's inhabitants because of the trumpets still to sound."
-    }
-   ]
-  }
- },
- "9": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "20, 21",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "6",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "At the fifth trumpet a fallen star opens the abyss, releasing smoke and strange scorpion-stinging locusts that torment only people without God's seal for five months, ruled by a destroying angel.",
-    "At the sixth trumpet, four angels bound at the Euphrates are released, and an enormous army of fearsome horses and riders kills a third of humanity.",
-    "Despite these plagues, the survivors refuse to turn from worshiping demons and lifeless idols or from their murders, sorceries, immorality, and theft."
-   ],
-   "keyTakeaways": [
-    "Even the destructive forces from the abyss operate under limits they are given, showing that evil does not have unlimited power in God's world.",
-    "Suffering alone does not automatically produce repentance; people can endure great hardship and still cling to what is destroying them.",
-    "Idols are described as unable to see, hear, or walk, exposing how foolish it is to trust things we make rather than the living God.",
-    "The list of unrepented sins joins false worship with harm to others, showing how turning from God often goes along with mistreating people."
-   ],
-   "themes": [
-    {
-     "title": "Limited Evil",
-     "summary": "The locusts were ordered to spare the grass and trees and harm only people without God's seal on their foreheads."
     }
    ]
   }
@@ -350,11 +257,6 @@
  "12": {
   "replace": [
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "11"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "7, 8-9",
@@ -376,6 +278,7 @@
    "keyTakeaways": [
     "Revelation pulls back the curtain on a spiritual conflict behind earthly hostility, helping believers understand that their struggles are part of a larger story.",
     "Satan is called the accuser, but he has been thrown down, so believers do not need to live under his constant condemnation.",
+    "Victory over the accuser is credited to the Lamb's sacrifice and to believers who spoke up faithfully and valued loyalty above survival, so triumph here looks nothing like worldly force.",
     "The devil's rage is described as the fury of someone who knows his time is short, which puts present evil in perspective without minimizing it."
    ],
    "themes": [
@@ -392,12 +295,6 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-8"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 8, 12",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -413,6 +310,10 @@
    ],
    "themes": [
     {
+     "title": "False Worship",
+     "summary": "People bow to the dragon and ask who can match the beast or fight it, and the second beast makes the earth worship the first beast whose deadly wound healed."
+    },
+    {
      "title": "Deception",
      "summary": "The earth beast misleads earth's inhabitants through signs, persuading them to make an image honoring the wounded beast."
     },
@@ -426,20 +327,9 @@
  "14": {
   "replace": [
    {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "13"
-   },
-   {
     "field": "themes",
     "index": 1,
     "refs": "13",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "16, 14-15, 19",
     "summary": "sentence"
    }
   ],
@@ -453,62 +343,23 @@
     "Following the Lamb wherever he goes is presented as the defining mark of his people, emphasizing ongoing loyalty rather than a one-time decision.",
     "Even amid judgment scenes, the good news is proclaimed to every nation, showing God's call to worship him extends to all people.",
     "The warnings about worshiping the beast are stark, reminding readers that allegiance matters deeply and has lasting consequences.",
+    "Amid warnings about the beast, John is told to record a comfort for those who die belonging to the Lord: their labor is over and what they did is not forgotten.",
     "Truthfulness is highlighted as a feature of the redeemed, suggesting that honesty is not a minor virtue but part of belonging to the Lamb."
    ],
    "themes": [
     {
      "title": "Call to Worship",
      "summary": "An angel flying in mid-heaven carries the everlasting gospel to every nation and tells people to fear God and honor the Creator of heaven, earth, sea and springs, because his judgment hour has come."
-    }
-   ]
-  }
- },
- "15": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "2-4"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 2",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "4",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "John sees seven angels holding the seven last plagues, which complete God's wrath, introducing the final series of judgments.",
-    "The heavenly temple opens, the seven angels receive golden bowls of God's wrath, and the temple fills with smoke from God's glory so no one can enter until the plagues end."
-   ],
-   "keyTakeaways": [
-    "The victors' song praises God for who he is rather than celebrating themselves, showing that true victory leads to worship, not pride.",
-    "God's judgments are called just and true, meaning his wrath is never arbitrary but always fits his righteous character.",
-    "The song expects all nations to come and worship once God's righteous acts are plainly seen, which pictures judgment as part of a larger movement toward universal praise."
-   ],
-   "themes": [
+    },
     {
-     "title": "God's Glory",
-     "summary": null
+     "title": "Harvest",
+     "summary": "One like the Son of man on a white cloud swings his sickle at an angel's call that the harvest is ripe, and the earth is reaped, later followed by the winepress."
     }
    ]
   }
  },
  "16": {
   "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7, 5-6",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 1,
@@ -534,7 +385,12 @@
     "In the middle of the vision, Christ's sudden warning to stay alert shows that the point of these scenes is faithful readiness, not speculation.",
     "The voice declaring that it is done signals that God brings evil to a definite end; history does not drift on forever without resolution."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "Divine Justice",
+     "summary": "A voice from the altar agrees that the Lord's judgments are true and right, and the angel of the waters says those who shed saints' and prophets' blood receive blood to drink."
+    }
+   ]
   }
  },
  "17": {
@@ -545,17 +401,6 @@
     "refs": "1-6"
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "14-18"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "4, 2, 5",
-    "summary": "sentence"
-   },
-   {
     "field": "themes",
     "index": 2,
     "refs": "17",
@@ -564,7 +409,8 @@
   ],
   "keep": {
    "mainIdeas": [
-    "The angel explains the mystery of the beast, its seven heads and ten horns, describing kings who briefly join the beast and wage war against the Lamb."
+    "The angel explains the mystery of the beast, its seven heads and ten horns, describing kings who briefly join the beast and wage war against the Lamb.",
+    "The Lamb overcomes the kings who fight him, the ten horns turn on the woman and destroy her, and the angel explains that the woman is the great city ruling over earth's kings."
    ],
    "keyTakeaways": [
     "Babylon dazzles with wealth and luxury, warning that worldly glamour can hide deep corruption and violence against God's people.",
@@ -576,6 +422,10 @@
     {
      "title": "Christ's Lordship",
      "summary": "The kings will fight the Lamb, but he will defeat them because he is Lord over all lords and King over all kings."
+    },
+    {
+     "title": "Corruption",
+     "summary": "The woman called Babylon the Great, glittering in gold and pearls with a cup of filth, has led the kings and inhabitants of earth into drunken immorality."
     }
    ]
   }
@@ -586,12 +436,6 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-8"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 5",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -607,6 +451,10 @@
    ],
    "themes": [
     {
+     "title": "Holy Separation",
+     "summary": "A voice from heaven urges God's people to come out of the city so they do not join her sins or her plagues, since her sins have piled up to heaven."
+    },
+    {
      "title": "Pride",
      "summary": "Babylon tells herself she sits as a queen, not a widow, and will never see grief, so her plagues will come in a single day."
     },
@@ -619,11 +467,6 @@
  },
  "19": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-10"
-   },
    {
     "field": "mainIdeas",
     "index": 1,
@@ -642,7 +485,9 @@
    }
   ],
   "keep": {
-   "mainIdeas": [],
+   "mainIdeas": [
+    "A great heavenly crowd praises God for judging the corrupting city, and then rejoices that the Lamb's marriage has come, his bride dressed in clean linen, while John is told to worship God alone."
+   ],
    "keyTakeaways": [
     "Praise in heaven celebrates God's justice as well as his salvation, showing that his people rejoice when evil is finally dealt with rightly.",
     "The relationship between Christ and his people is pictured as a wedding celebration, revealing the joy and intimacy God intends for them.",
@@ -675,20 +520,9 @@
     "refs": "7-10"
    },
    {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "14"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "10, 2-3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "12, 11, 13",
     "summary": "sentence"
    }
   ],
@@ -699,9 +533,14 @@
    "keyTakeaways": [
     "Satan's power is shown as restricted and temporary; he can be bound, released, and finally destroyed only as God allows.",
     "Those who remained faithful to Jesus, even to death, are honored in this vision, assuring believers that costly faithfulness is not forgotten.",
-    "Every person, small and great, will stand before God, and what they have done matters, so our choices carry real and lasting weight."
+    "Every person, small and great, will stand before God, and what they have done matters, so our choices carry real and lasting weight.",
+    "Death is not treated as a permanent part of existence; the vision closes its account by showing even death and the grave ended, which offers a hopeful frame for how human grief finally resolves."
    ],
    "themes": [
+    {
+     "title": "Final Judgment",
+     "summary": "Before the great white throne, the dead of every rank, including those given up by sea and death, are judged by what is written in the opened books."
+    },
     {
      "title": "Death Destroyed",
      "summary": "Death and the grave themselves are hurled into the lake of fire, which is called the second death."
@@ -715,21 +554,6 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-4"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "9-27"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "4"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "6"
    },
    {
     "field": "keyTakeaways",
@@ -756,10 +580,13 @@
   ],
   "keep": {
    "mainIdeas": [
-    "The one on the throne declares that he is renewing everything, offers the water of life freely to the thirsty, and warns that the unrepentant wicked will face the second death."
+    "The one on the throne declares that he is renewing everything, offers the water of life freely to the thirsty, and warns that the unrepentant wicked will face the second death.",
+    "An angel shows John the bride, the holy city, glowing with God's glory, with walled gates bearing the tribes' names, apostles' foundations, jewels and gold, lit by God, and open only to those in the Lamb's book."
    ],
    "keyTakeaways": [
-    "The Bible's story does not end with souls escaping the world but with God making a new creation and coming to live with his people."
+    "The Bible's story does not end with souls escaping the world but with God making a new creation and coming to live with his people.",
+    "Grief is not brushed aside in this picture; God himself tenderly deals with every tear, which suggests that he takes our pain seriously and personally.",
+    "The speaker is both the beginning and the end, and he offers the water of life to the thirsty without charge, so what the vision promises is a gift to receive rather than a prize to earn."
    ],
    "themes": [
     {
@@ -775,11 +602,6 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-5"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "16-21"
    },
    {
     "field": "themes",
@@ -802,7 +624,8 @@
   ],
   "keep": {
    "mainIdeas": [
-    "The angel affirms that the words are trustworthy, John is again told to worship God alone, and Jesus repeatedly promises that he is coming soon to repay each person."
+    "The angel affirms that the words are trustworthy, John is again told to worship God alone, and Jesus repeatedly promises that he is coming soon to repay each person.",
+    "Jesus names himself as the source of the message and the bright morning star, an invitation to the thirsty is extended, a warning guards the book's words, and the closing prayer asks Jesus to come."
    ],
    "keyTakeaways": [
     "The final picture of Scripture echoes the garden of Eden, with the tree of life and no curse, showing God restoring what was lost at the beginning.",
