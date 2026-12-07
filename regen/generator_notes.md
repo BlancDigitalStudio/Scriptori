@@ -342,3 +342,15 @@
 - LUK 12:35-48, 17:22-37, 21:5-36 no timeline; "this generation" debated.
 - LUK 14:26 "hate" = priority. LUK 16 manager's foresight; rich man/Lazarus not an afterlife map; v18 brief.
 - LUK 19:27 parable detail. LUK 22:19-20 no sacramental position. LUK 23:43 paradise not used to settle intermediate state.
+
+## Acts
+- ACT 1 lots described, not method; no timelines (6-7, 11). ACT 2 tongues as languages; v38 order not a formula; sharing voluntary (also ACT 4).
+- ACT 3:19-21 no scheme. ACT 4 "obey God" not general licence. ACT 5 judgment for lying (v4); shadow healing described.
+- ACT 6 "deacons" not named by text. ACT 7 Stephen's speech details vs Genesis not reconciled; 51-53 no collective blame.
+- ACT 8, 10, 19: Spirit/baptism order varies — debate not settled; 8:37 textual. ACT 9 conversion not a required pattern.
+- ACT 11, 21:9 prophecy debates open. ACT 12 prayer doesn't guarantee rescue. ACT 13:48 predestination open; Gentile turn not rejection of Jews (also 28).
+- ACT 14, 20:28 no church-government conclusion. ACT 15 council requirements neither binding nor dismissed.
+- ACT 16 household baptisms — infant-baptism debate open. ACT 17:26 not pressed; pagan poets not a theology of religions.
+- ACT 18 vow, Apollos baptism open. ACT 20:7 no worship-day/communion conclusion. ACT 21:4 tension noted.
+- ACT 22:16 baptism debate open. ACT 23 Paul's tactics not judged. ACT 26:20 not works-salvation.
+- ACT 27:22-24 voyage-specific promise. ACT 28 viper described, not promised.

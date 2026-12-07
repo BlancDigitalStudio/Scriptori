@@ -1,0 +1,959 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "4-11"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "8, 22",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "11, 9-10",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "14, 24",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Luke picks up from his earlier account, telling Theophilus that the risen Jesus appeared to the apostles over forty days and taught them about God's kingdom.",
+    "Back in Jerusalem the believers pray together, and Peter leads them in choosing Matthias by lot to take Judas's place as a witness of the resurrection."
+   ],
+   "keyTakeaways": [
+    "Jesus redirects curiosity about timing toward a task: rather than knowing when God will act, his followers are given power to tell others about him wherever they go.",
+    "Waiting is not wasted time. The first believers spent the days between the ascension and the Spirit's coming praying together, men and women, family and apostles alike.",
+    "Judas's betrayal did not derail God's purposes. Even a painful failure inside the closest circle is faced honestly and the work carries on.",
+    "Christian faith rests on eyewitness testimony. The replacement for Judas had to be someone who had been with Jesus from John's baptism through the resurrection."
+   ],
+   "themes": []
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "4, 2-3, 17-18",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "38, 40",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "On the day of Pentecost the Holy Spirit comes with a sound like wind and flames resting on each believer, and they speak in languages that Jewish visitors from many nations understand.",
+    "Peter explains the event through Joel's prophecy, then argues from David's psalms that God raised the crucified Jesus and made him Lord and Messiah.",
+    "Cut to the heart, about three thousand people repent and are baptized, forming a community devoted to teaching, fellowship, shared meals, prayer and generosity."
+   ],
+   "keyTakeaways": [
+    "The Spirit's arrival made the message about Jesus understandable to people from many lands, hinting that the good news was never meant for one language or culture.",
+    "Peter, who had once denied Jesus, now stands up publicly and boldly. The change shows what God can do with a person who has failed.",
+    "The resurrection sits at the center of Peter's message. He presents it as God's verdict on Jesus, overturning the judgment of those who crucified him.",
+    "Hearing the truth about Jesus called for a personal response. The crowd's question about what to do was answered with a call to turn around and be baptized.",
+    "The early church's life together was marked by learning, eating together, praying and caring for anyone in need, all done with joy and sincerity."
+   ],
+   "themes": [
+    {
+     "title": "Community",
+     "summary": "The new believers kept learning from the apostles, sharing life and meals together, and praying, with ongoing devotion."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-10"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "When a crowd gathers, Peter insists the healing came not from their own power but from faith in Jesus, the one the people rejected and God raised.",
+    "Peter calls the people to repent so their sins can be wiped away, presenting Jesus as the prophet Moses foretold and the blessing promised to Abraham."
+   ],
+   "keyTakeaways": [
+    "The beggar asked for money and received far more. People often look to God for small fixes while he has something deeper in mind.",
+    "Peter refuses credit for the miracle and points attention straight to Jesus. Honest ministry deflects praise away from the people God uses.",
+    "Peter names the people's guilt plainly, yet acknowledges they acted in ignorance and holds out forgiveness. Truth and grace come together.",
+    "Jesus is presented as the fulfillment of what Moses and all the prophets pointed toward, tying the new movement to Israel's long story."
+   ],
+   "themes": [
+    {
+     "title": "Healing",
+     "summary": "Peter takes the lame man by the right hand and lifts him, and right away strength comes into his feet and ankles."
+    },
+    {
+     "title": "Faith",
+     "summary": "Peter explains that the name of Jesus, through faith that comes from him, has made the man whom everyone knows completely whole."
+    },
+    {
+     "title": "Forgiveness",
+     "summary": "Peter calls the crowd to repent and turn back so that their sins can be erased and refreshing can come from the Lord."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "12, 10",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "31, 13, 29",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Temple leaders arrest Peter and John for preaching the resurrection, yet the number of believing men grows to about five thousand.",
+    "Before the council, Peter declares that the lame man was healed by the name of Jesus, the only source of salvation, and the apostles refuse to stop speaking about him.",
+    "Released, the believers pray for boldness, are filled with the Spirit, and share their goods so that no one is in need, as Barnabas does by selling a field."
+   ],
+   "keyTakeaways": [
+    "The council noticed that ordinary, untrained men spoke with surprising boldness, and traced it to their time with Jesus. Being with him shapes people more than credentials do.",
+    "When told to stay silent, Peter and John asked the leaders to judge whether obeying people over God could be right. Some convictions cannot be bargained away.",
+    "Facing threats, the believers did not ask for safety but for courage to keep speaking. Their prayer began by remembering that God made everything and rules over history.",
+    "Hostile rulers who opposed Jesus ended up carrying out what God had already planned. Human opposition does not escape God's purposes.",
+    "Generosity flowed from shared faith, not from pressure. Barnabas, whose nickname meant son of encouragement, gave freely so others would not go without."
+   ],
+   "themes": [
+    {
+     "title": "Generosity",
+     "summary": "The believers were united in heart and soul, and none treated their possessions as only their own, but held everything in common."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "3, 4, 8-9",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Ananias and Sapphira sell land but secretly keep part of the money while pretending to give it all; each falls dead after lying, and fear grips the church.",
+    "The apostles perform many healings and the church grows, so the jealous high priest jails them, but an angel frees them at night to keep teaching in the temple.",
+    "Before the council, the apostles say they must obey God rather than people; Gamaliel urges caution, and after a beating they leave rejoicing and keep preaching Jesus."
+   ],
+   "keyTakeaways": [
+    "Ananias was not punished for keeping money, which Peter said was his to keep, but for lying to God. Pretending to be more devoted than we are is serious.",
+    "The holiness of God is not a background idea in this chapter. A growing, joyful church was also a community that took God seriously and felt healthy fear.",
+    "Gamaliel's reasoning offers a sober principle: movements built only on human ambition tend to collapse, while trying to stop what God is doing is fighting God himself.",
+    "The apostles considered it an honor to be disgraced for Jesus's name. Suffering for what is right can be met with a joy that does not depend on circumstances.",
+    "Peter speaks of Jesus as exalted by God to give Israel both repentance and forgiveness. Even turning back to God is presented as something he grants."
+   ],
+   "themes": [
+    {
+     "title": "Obedience to God",
+     "summary": "Peter and the apostles reply to the high priest that they must obey God over human authorities."
+    },
+    {
+     "title": "Joy in Suffering",
+     "summary": "Leaving the council after being beaten, the apostles rejoiced that they had been considered worthy to bear shame for Jesus's name."
+    }
+   ]
+  }
+ },
+ "6": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-6"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 3",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "3, 5-6",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "11, 13-14",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The arrangement frees the apostles for prayer and teaching, and the message spreads, with many priests also coming to faith.",
+    "Stephen, full of grace and power, out-argues opponents who then bring false witnesses to accuse him before the council, where his face appears like an angel's."
+   ],
+   "keyTakeaways": [
+    "Even an early, Spirit-filled church had tensions along cultural lines. The leaders took the complaint seriously instead of dismissing it.",
+    "Practical service such as feeding widows was not treated as minor work; the people chosen for it had to be wise, honest and full of the Spirit.",
+    "Sharing responsibility let different people serve in different ways, and the whole community benefited as the word kept spreading.",
+    "When opponents could not answer Stephen, they turned to lies and manipulation. Losing an argument sometimes tempts people to attack the person instead."
+   ],
+   "themes": []
+  }
+ },
+ "7": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-16"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "17-50"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "59-60"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "60, 59",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Stephen accuses the council of resisting the Spirit as their ancestors did; enraged, they stone him while he sees Jesus in glory and prays for his killers, as a young man named Saul looks on."
+   ],
+   "keyTakeaways": [
+    "God met his people in Mesopotamia, Egypt, Midian and the desert. His presence was never limited to one sacred place, and it still is not.",
+    "Joseph and Moses were both first rejected by their own people and later shown to be the deliverers God had chosen. Stephen sees the same pattern repeating with Jesus.",
+    "Religious people can cling to holy places and traditions while missing what God is actually doing among them. Outward devotion does not guarantee an open heart.",
+    "Saul, who will later become a central figure in this book, first appears guarding coats at an execution. No one's story is finished at their worst moment."
+   ],
+   "themes": [
+    {
+     "title": "Rejection",
+     "summary": null
+    },
+    {
+     "title": "God's Presence",
+     "summary": "Stephen insists that the Most High does not dwell in houses built by people, since heaven is his throne and the earth his footstool."
+    }
+   ]
+  }
+ },
+ "9": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "13-17"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "On his way to arrest believers in Damascus, Saul is struck down by a light from heaven and hears Jesus ask why Saul is persecuting him, leaving him blind for three days.",
+    "The Lord sends a hesitant disciple named Ananias to restore Saul's sight; Saul is baptized, preaches Jesus boldly, escapes murder plots, and is welcomed in Jerusalem through Barnabas.",
+    "Peter heals the paralyzed Aeneas at Lydda and raises the generous disciple Tabitha, also called Dorcas, at Joppa, and many people believe in the Lord."
+   ],
+   "keyTakeaways": [
+    "Jesus tells Saul that persecuting believers means persecuting him. He identifies closely with the people who belong to him.",
+    "No one was beyond the reach of Jesus, not even the most aggressive opponent of the church. Saul's change was dramatic enough that people struggled to believe it.",
+    "Barnabas risked his reputation to vouch for Saul when everyone else kept their distance. One person willing to stand beside a newcomer can change their future.",
+    "Dorcas is remembered through the clothes she made for widows. Quiet, practical kindness leaves a mark that others treasure."
+   ],
+   "themes": [
+    {
+     "title": "Conversion",
+     "summary": "Struck to the ground by a light from heaven, Saul hears a voice asking him why he is persecuting him."
+    },
+    {
+     "title": "Encouragement",
+     "summary": null
+    },
+    {
+     "title": "Good Works",
+     "summary": "Tabitha, known as Dorcas, was a disciple at Joppa whose life was filled with good deeds and giving to the poor."
+    }
+   ]
+  }
+ },
+ "10": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "34, 35, 28",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "44, 45-47",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Cornelius, a Roman centurion who prays and gives generously, is told by an angel to send for Peter, who is staying in Joppa.",
+    "Peter sees a vision of a sheet full of unclean animals and hears that he must not call unclean what God has cleansed; he then goes with Cornelius's messengers to a Gentile home.",
+    "Peter tells Cornelius's household about Jesus's life, death, resurrection and forgiveness through him; the Holy Spirit falls on these Gentiles, and they are baptized."
+   ],
+   "keyTakeaways": [
+    "God was already at work in Cornelius before Peter arrived. Those who seek God sincerely may be closer to him than outsiders assume.",
+    "Peter needed his own assumptions challenged before he could cross the line into a Gentile home. Sometimes God has to change the messenger before the message can go further.",
+    "When Cornelius bowed to him, Peter quickly lifted him up, saying he was only a man. Faithful leaders refuse to be treated as more than human.",
+    "God does not play favorites by nationality or background. Peter came to see that people from every nation are welcome to him.",
+    "Peter's message is centered on Jesus: anointed by God, doing good, killed, raised, and offering forgiveness to everyone who believes in him."
+   ],
+   "themes": [
+    {
+     "title": "Cleansing",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "12": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-5"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "5, 12",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "An angel wakes Peter in prison, his chains fall off, and he walks free to the house of Mary, where the praying believers can hardly believe it is really him.",
+    "Herod accepts the crowd's praise as a god and is struck down for not giving glory to God, while God's word keeps spreading."
+   ],
+   "keyTakeaways": [
+    "James died and Peter was spared. Acts does not explain why, and faithful people today still face outcomes that do not follow a neat pattern.",
+    "The church was praying hard for Peter yet struggled to believe their prayer had been answered when he knocked. God can be gracious even to doubting, praying people.",
+    "Herod's sudden end shows how seriously God treats people who take glory that belongs to him. Pride in power is dangerous.",
+    "Rulers rose and fell, but the message about Jesus kept growing. Political power could not stop God's word."
+   ],
+   "themes": [
+    {
+     "title": "Deliverance",
+     "summary": "An angel appeared, light filled the cell, he struck Peter's side to wake him, and the chains fell off his hands."
+    },
+    {
+     "title": "Pride",
+     "summary": "Herod was struck down by an angel because he did not give God the glory when the people hailed him as a god."
+    }
+   ]
+  }
+ },
+ "13": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-12"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "38-39"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "39, 38",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "47, 46, 48",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "In the synagogue at Pisidian Antioch, Paul traces Israel's story from Egypt to David and proclaims Jesus, raised from the dead, as the promised Savior offering forgiveness.",
+    "Many Gentiles welcome the message, but jealous opponents stir up persecution; Paul and Barnabas turn to the Gentiles, shake off the dust and move on, leaving joyful disciples behind."
+   ],
+   "keyTakeaways": [
+    "The first planned mission began in a setting of worship, fasting and prayer. The church's outward work grew out of time spent seeking God together.",
+    "The Antioch leaders came from varied backgrounds, including someone raised with Herod. God draws very different people into shared leadership.",
+    "Paul presents Jesus as the fulfillment of promises God made to Israel's ancestors. The gospel is the climax of a long story, not a new invention.",
+    "Envy can turn people against good news simply because others are drawn to it. Rejection did not end the mission; it pushed it toward new people."
+   ],
+   "themes": [
+    {
+     "title": "Calling",
+     "summary": "As the leaders worshipped and fasted, the Holy Ghost told them to set Barnabas and Saul apart for the work he had called them to."
+    }
+   ]
+  }
+ },
+ "15": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-6"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "9, 11"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "11, 8-9",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Peter, Barnabas, Paul and James argue that God saves Gentiles by grace through faith; the council sends a letter asking Gentiles only to avoid a few practices, and Antioch rejoices.",
+    "Paul and Barnabas disagree so sharply over taking John Mark on another journey that they split, with Barnabas taking Mark to Cyprus and Paul taking Silas through Syria and Cilicia."
+   ],
+   "keyTakeaways": [
+    "The early church faced a deep disagreement and handled it by gathering, listening to testimony, weighing Scripture and seeking the Spirit together.",
+    "Leaders refused to load new believers with burdens that even they had not been able to carry. Faith should not be made harder than God requires.",
+    "The Jerusalem letter encouraged the Gentile believers. Clear, gracious communication can bring relief to people confused by conflicting voices.",
+    "Even two godly friends like Paul and Barnabas could clash and part ways. Acts records the split honestly without declaring either one right."
+   ],
+   "themes": [
+    {
+     "title": "Unity",
+     "summary": null
+    },
+    {
+     "title": "Conflict",
+     "summary": "The disagreement between Paul and Barnabas over Mark grew so heated that they separated and went different directions."
+    }
+   ]
+  }
+ },
+ "16": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "11-15"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "16-40"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "23-25"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "9, 6-7, 10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul adds Timothy to his team, and after the Spirit blocks their plans in Asia and Bithynia, a vision of a man from Macedonia calls them across to Europe."
+   ],
+   "keyTakeaways": [
+    "Closed doors were part of how God guided Paul. A blocked plan is not always a failure; it can redirect a person toward something they had not considered.",
+    "Lydia listened, but it was the Lord who opened her heart. Faith is a response to God's work, not only to persuasive words.",
+    "The girl's owners cared more about lost profits than about her freedom. Exploiting vulnerable people for money stands opposed to the good news.",
+    "Paul insisted that the magistrates publicly acknowledge their unjust treatment. Seeking fair treatment can be consistent with following Jesus."
+   ],
+   "themes": [
+    {
+     "title": "Salvation",
+     "summary": "Asked by the trembling jailer what he must do to be saved, Paul and Silas tell him to believe on the Lord Jesus Christ, with his household."
+    },
+    {
+     "title": "Worship",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "17": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-9"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "11, 2-3",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "24, 25-26",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "31, 30",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The people of Berea eagerly receive the message and check the Scriptures daily to test it, and many believe before agitators from Thessalonica arrive.",
+    "Troubled by the idols in Athens, Paul speaks at the Areopagus about the unknown God who made everything, calls all people to repent, and points to Jesus's resurrection, drawing both mockery and belief."
+   ],
+   "keyTakeaways": [
+    "The Bereans did not simply accept or reject Paul; they studied the Scriptures to see if he was right. Careful, open-minded checking is a mark of a sincere seeker.",
+    "Paul's opponents complained that the believers were throwing the whole world into turmoil. Faith in Jesus as king was seen as a challenge to the claims of earthly power.",
+    "In Athens Paul began with what his listeners already knew, their altar and their poets, and built from there toward Jesus. Meeting people where they are is wise.",
+    "God does not need anything from people; he is the one who gives life and breath to everyone. Worship is a response to his generosity, not a service he lacks.",
+    "Reactions to Paul's message were mixed: some laughed, some wanted to hear more, and a few believed. Faithful communication does not guarantee agreement."
+   ],
+   "themes": []
+  }
+ },
+ "18": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "9-11"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "26-28"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "9, 10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "In Corinth Paul works as a tentmaker with Aquila and Priscilla, preaches in the synagogue, and after opposition turns to the Gentiles, while the synagogue ruler Crispus and many Corinthians believe.",
+    "The Lord tells Paul in a vision not to be afraid, so he stays eighteen months, and the governor Gallio refuses to hear the case his opponents bring against him.",
+    "Paul travels back toward Antioch and then strengthens the churches, while in Ephesus Priscilla and Aquila privately explain the way of God more fully to the gifted teacher Apollos."
+   ],
+   "keyTakeaways": [
+    "Paul supported himself by making tents alongside fellow believers. Ordinary work and gospel ministry were not in competition in his life.",
+    "Apollos was eloquent and well versed in Scripture yet still teachable. Gifted people still have room to learn.",
+    "Paul made his plans with the phrase if God wills. Holding plans loosely acknowledges that God is in charge of the future."
+   ],
+   "themes": [
+    {
+     "title": "Teachability",
+     "summary": "Aquila and Priscilla took Apollos aside and explained the way of God to him more accurately."
+    },
+    {
+     "title": "Partnership",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "19": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-7"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "32, 34"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "6, 2-5",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "26, 24-28",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul teaches for two years in Ephesus, God does extraordinary miracles, failed exorcists are humiliated, and new believers publicly burn their valuable books of magic.",
+    "The silversmith Demetrius, fearing for the trade in shrines of the goddess Diana, stirs up a citywide riot until the town clerk calms the crowd and dismisses it."
+   ],
+   "keyTakeaways": [
+    "The sons of Sceva tried to use Jesus's name like a magic formula without knowing him. Spiritual words without a real relationship carry no power.",
+    "New believers in Ephesus confessed their practices and burned costly magic books. Real change can involve giving up things of great value.",
+    "Demetrius dressed up economic self-interest as religious devotion. People sometimes defend their gods because they defend their income.",
+    "Paul moved his teaching to a lecture hall when the synagogue became hostile, and the message reached the whole region. A change of setting can widen influence."
+   ],
+   "themes": [
+    {
+     "title": "Spiritual Power",
+     "summary": "The evil spirit answered the sons of Sceva that it knew Jesus and knew Paul, but asked who they were."
+    }
+   ]
+  }
+ },
+ "20": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "28-38"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "24, 18-21",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "28, 29-31",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul travels through Macedonia and Greece encouraging believers, and at Troas a young man named Eutychus falls asleep during Paul's long talk, drops from a window and is restored to life.",
+    "Hurrying toward Jerusalem, Paul calls the Ephesian elders to Miletus and reminds them how he served among them with humility, tears and complete honesty about God's message."
+   ],
+   "keyTakeaways": [
+    "Paul did not know exactly what waited for him in Jerusalem, only that hardship was coming. Faithfulness sometimes means walking forward without knowing the details.",
+    "Paul measured his life not by its length or comfort but by finishing the task Jesus had given him. Purpose can matter more than self-preservation.",
+    "Leaders are called to watch over themselves as well as others. Danger can come from outside the community and also from within it.",
+    "Paul worked with his own hands so he would not burden others, and he passed on Jesus's teaching that there is greater blessing in giving than in getting.",
+    "The goodbye at Miletus shows deep affection among believers. Spiritual friendships can run so deep that parting brings real grief."
+   ],
+   "themes": [
+    {
+     "title": "Generosity",
+     "summary": "Paul reminds them that by hard work they should help the weak, remembering Jesus's saying that giving brings more blessing than getting."
+    }
+   ]
+  }
+ },
+ "21": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "11, 4, 9-10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Traveling toward Jerusalem, Paul is repeatedly warned through believers and the prophet Agabus that chains await him, but he says he is ready even to die for Jesus.",
+    "In Jerusalem, James and the elders rejoice at Paul's report but ask him to join a purification rite to show Jewish believers that he respects the law.",
+    "Visitors from Asia falsely accuse Paul of bringing Greeks into the temple, a mob drags him out to kill him, and Roman soldiers arrest him before he speaks to the crowd."
+   ],
+   "keyTakeaways": [
+    "Friends who loved Paul begged him not to go, and he loved them too, yet he followed what he believed was the Lord's will. Sometimes obedience breaks hearts on both sides.",
+    "Paul's friends finally released their wishes into God's hands. Accepting the Lord's will can be the hardest and most mature response to fear.",
+    "Paul was willing to take part in a Jewish practice to ease tensions with fellow believers. Flexibility on nonessentials can serve unity.",
+    "Rumors had distorted Paul's teaching, and a false assumption about Trophimus nearly got him killed. Unchecked rumors can do serious harm.",
+    "Families with wives and children knelt on a beach to pray with Paul. Ordinary believers played a real part in supporting his mission."
+   ],
+   "themes": [
+    {
+     "title": "Surrender",
+     "summary": null
+    },
+    {
+     "title": "Mob Violence",
+     "summary": "Seeing Paul in the temple, Jews from Asia stirred up the crowd and seized him, shouting that he taught against the people, the law and the temple."
+    }
+   ]
+  }
+ },
+ "22": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "6-21"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "15, 14",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "25, 26-29",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Speaking in Hebrew from the fortress steps, Paul tells the crowd of his strict upbringing under Gamaliel and his former zeal in persecuting followers of the Way.",
+    "At the mention of Gentiles the crowd erupts again; the commander orders Paul flogged, but Paul's Roman citizenship stops it, and he is brought before the Jewish council."
+   ],
+   "keyTakeaways": [
+    "Paul did not hide his violent past; he made it part of his testimony. Honest stories of change can speak louder than polished arguments.",
+    "Paul identified with his hearers' zeal for God, saying he had once been just like them. Starting from common ground can open hearts to listen.",
+    "The crowd listened until Paul mentioned God's concern for the Gentiles. Prejudice can shut down even an otherwise attentive audience.",
+    "Paul used his legal rights as a Roman citizen to avoid unjust punishment. Following Jesus does not require refusing lawful protection."
+   ],
+   "themes": [
+    {
+     "title": "Transformation",
+     "summary": "Paul admits he once imprisoned and beat believers in every synagogue and stood approving as Stephen's blood was shed."
+    }
+   ]
+  }
+ },
+ "23": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "11"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "11"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "6, 8",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Before the council, Paul is struck on the high priest's order, rebukes him, then apologizes, and divides the Pharisees and Sadducees by naming the resurrection as the real issue.",
+    "More than forty men swear to kill Paul, but his nephew uncovers the plot, and the commander sends Paul under heavy guard to Governor Felix in Caesarea."
+   ],
+   "keyTakeaways": [
+    "Paul quickly admitted his harsh words and appealed to Scripture's command not to speak evil of a ruler. Owning a misstep, even under pressure, shows integrity.",
+    "God's protection came through an unexpected chain of ordinary people: a nephew who overheard, a centurion who listened, a commander who acted.",
+    "The hatred of Paul's opponents was so intense that they bound themselves by oath to kill him. Religious zeal can turn into something murderous."
+   ],
+   "themes": [
+    {
+     "title": "Conscience",
+     "summary": "Paul opens his defense by telling the council he has lived before God with a fully clear conscience up to that day."
+    },
+    {
+     "title": "God's Protection",
+     "summary": "Paul's sister's son hears about the ambush, goes into the fortress, and warns Paul."
+    }
+   ]
+  }
+ },
+ "24": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-9"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "refs": "16"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "16, 12-13",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "15, 21",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "25, 22",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul calmly answers that the charges cannot be proven, confessing that he worships Israel's God according to the Way and shares the hope of the resurrection.",
+    "Felix postpones the case, listens to Paul speak about faith, righteousness and coming judgment, becomes afraid, and keeps Paul imprisoned for two years hoping for a bribe."
+   ],
+   "keyTakeaways": [
+    "Felix was shaken by talk of self-control and judgment, yet kept putting off a decision. Delay can be a quiet way of saying no to God.",
+    "Paul responded to flattery and false charges with plain facts and an honest statement of belief. Truth told calmly is a strong defense.",
+    "Felix's interest in money and political favor kept an innocent man in chains. Corruption and the desire to please others can bend justice."
+   ],
+   "themes": []
+  }
+ },
+ "26": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "9-23"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "18"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "refs": "29"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "18, 23",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Before King Agrippa, Paul describes his life as a strict Pharisee and says he is on trial for the hope God promised Israel, asking why raising the dead should seem unbelievable.",
+    "Festus says Paul's learning has driven him mad, Paul appeals to Agrippa's belief in the prophets, and the officials agree Paul could have been freed had he not appealed to Caesar."
+   ],
+   "keyTakeaways": [
+    "Paul had once sincerely believed he was right to oppose Jesus. Sincerity alone does not make a person right, and it is possible to be zealous in the wrong direction.",
+    "Paul's message remained consistent: it was what Moses and the prophets had foretold about a suffering and risen Messiah. He claimed nothing new beyond what Scripture pointed to.",
+    "Paul reminded Agrippa that none of this happened in secret. Christian faith rests on events that took place openly in history."
+   ],
+   "themes": [
+    {
+     "title": "Resurrection",
+     "summary": "Paul asks the court why anyone should consider it unbelievable that God raises the dead."
+    },
+    {
+     "title": "Persuasion",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "27": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "35-36"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "35, 36",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul sails toward Rome as a prisoner under the centurion Julius, and when the voyage grows dangerous he warns of disaster, but the officers ignore him and leave port.",
+    "A violent storm drives the ship for days until all hope is lost, then Paul tells everyone that an angel has promised that no life will be lost, though the ship will be.",
+    "As land nears, Paul stops sailors from deserting, urges everyone to eat, gives thanks for bread, and all 276 people reach shore safely when the ship breaks apart."
+   ],
+   "keyTakeaways": [
+    "The centurion trusted the experts over Paul, and majority opinion carried the day. Being outnumbered does not make a cautious voice wrong.",
+    "When hope had drained away for everyone, Paul's calm came from trusting what God had said. Faith can steady a person when circumstances offer nothing to hold.",
+    "Trusting God's promise did not make Paul careless; he insisted the sailors stay and that everyone eat. Faith and practical wisdom work together.",
+    "Many people's lives were spared because of one person's presence and God's purpose for him. God's care can overflow onto those around his servants."
+   ],
+   "themes": [
+    {
+     "title": "Hope",
+     "summary": "After many days with neither sun nor stars and the storm still raging, every hope of being rescued was gone."
+    },
+    {
+     "title": "Faith",
+     "summary": "Paul urges the crew to take heart, saying he believes God that everything will happen exactly as he was told."
+    }
+   ]
+  }
+ },
+ "28": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "refs": "4-6"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 7, 10",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "31, 23, 30",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Shipwrecked on Malta, the survivors are welcomed by islanders; Paul survives a viper bite and heals Publius's father and many other sick people.",
+    "After three months Paul sails on to Italy, where believers come out to meet him, and he is allowed to live under guard in Rome.",
+    "Paul explains his case to Jewish leaders in Rome and teaches about Jesus from Moses and the prophets; some believe, and Paul spends two years openly preaching God's kingdom."
+   ],
+   "keyTakeaways": [
+    "Strangers showed unusual kindness to shipwrecked people. Hospitality from unexpected places is noticed and valued in Scripture.",
+    "When Paul saw fellow believers coming to meet him, he thanked God and took courage. Even strong people need the encouragement of others.",
+    "The same message produced belief in some and rejection in others. Responses to Jesus have always been divided, and this is not a sign of failure.",
+    "Acts ends with Paul still under guard but freely teaching about Jesus. The story of God's word spreading stays open-ended, inviting readers to carry it on."
+   ],
+   "themes": [
+    {
+     "title": "Encouragement",
+     "summary": null
+    }
+   ]
+  }
+ }
+}
