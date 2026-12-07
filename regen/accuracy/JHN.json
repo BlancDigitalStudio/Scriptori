@@ -1,51 +1,63 @@
 {
  "1": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f1a6a0452c76",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Says Jesus reveals he already knows 'each of them' (Andrew, Simon, Philip, Nathanael). The text only shows Jesus naming Simon (v42) and seeing Nathanael under the fig tree (v47-48); nothing like this is shown for Andrew or Philip."
+    "action": "rewrite",
+    "note": "only Simon (v42) and Nathanael (vv47-48) show Jesus' prior knowledge",
+    "at": "2026-12-07T12:15:17.392054+00:00"
    }
-  ],
-  "contentHash": "d184993adb94"
+  ]
  },
  "2": {
   "status": "ok",
   "contentHash": "7f69d1fe4411"
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "9f1efe66048b",
+  "resolutions": [
    {
     "field": "themes",
     "index": 1,
-    "problem": "Wording 'his one and only Son' is modern-translation phrasing (NIV), not KJV 'only begotten Son'."
+    "action": "rewrite",
+    "note": "v16 'only begotten Son'",
+    "at": "2026-12-07T12:15:17.392054+00:00"
    }
-  ],
-  "contentHash": "baa2e193d0d4"
+  ]
  },
  "4": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "be6e165490e0",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'royal official' is modern-translation wording (NIV); KJV says 'nobleman'."
+    "action": "rewrite",
+    "note": "v46 'nobleman'",
+    "at": "2026-12-07T12:15:17.392054+00:00"
    }
-  ],
-  "contentHash": "c00a283caec0"
+  ]
  },
  "5": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "0e8e79a5c815",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'pick up his mat' and 'disabled' are modern-translation wording (NIV/ESV); KJV has 'take up thy bed' and 'impotent'/'infirmity'."
+    "action": "rewrite",
+    "note": "v5 'infirmity', v8 'take up thy bed'",
+    "at": "2026-12-07T12:15:17.392054+00:00"
    }
-  ],
-  "contentHash": "ca2b6822cf94"
+  ]
  },
  "6": {
   "status": "ok",
@@ -60,37 +72,52 @@
   "contentHash": "212296ae1a53"
  },
  "9": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "3008b69d738a",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Turns one descriptive event (Jesus finding the expelled man, v35) into a general promise that whenever people are pushed out for honesty about Jesus 'he goes looking for them'; the text makes no such general promise."
+    "action": "rewrite",
+    "note": "kept descriptive of vv35-38; no general promise",
+    "at": "2026-12-07T12:15:17.392054+00:00"
    }
-  ],
-  "contentHash": "06a15085f802"
+  ]
  },
  "10": {
   "status": "issues",
   "issues": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "problem": "Uses modern-translation wording ('gate', and 'hired hand' in mainIdeas[1]) where KJV has 'door' (v1-2, 7, 9) and 'hireling' (v12-13)."
+    "index": 1,
+    "problem": "'hired hand' modern wording (KJV: hireling) [added from corrector report]"
    }
   ],
-  "contentHash": "1793c1a1c289"
+  "contentHash": "43618894de32",
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "vv1-2, 7, 9 'door'",
+    "at": "2026-12-07T12:15:17.392054+00:00"
+   }
+  ]
  },
  "11": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f9a262c87f4f",
+  "resolutions": [
    {
     "field": "themes",
     "index": 2,
-    "problem": "Title 'Substitution' labels Caiaphas's political argument (v50) with an atonement-theory term the chapter does not use. John only says Jesus would die 'for that nation' and to gather the scattered children of God (v51-52); the label imposes a contested doctrine of the atonement."
+    "action": "rewrite",
+    "note": "title no longer names an atonement theory; follows vv50-52",
+    "at": "2026-12-07T12:15:17.392054+00:00"
    }
-  ],
-  "contentHash": "7fe2e9759c7f"
+  ]
  },
  "12": {
   "status": "ok",
@@ -104,88 +131,136 @@
   "status": "issues",
   "issues": [
    {
+    "field": "themes",
+    "index": 0,
+    "problem": "'many rooms' modern wording (KJV: many mansions) [added from corrector report]"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "'Helper' modern wording (KJV: Comforter) [added from corrector report]"
+   }
+  ],
+  "contentHash": "b9a7a93b4524",
+  "resolutions": [
+   {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'Helper' (also themes[2]) is modern-translation wording (ESV/NASB); KJV has 'Comforter'. themes[0] also says 'many rooms' (NIV) where KJV has 'many mansions'."
+    "action": "rewrite",
+    "note": "vv16, 26 'Comforter'",
+    "at": "2026-12-07T12:15:17.392054+00:00"
    }
-  ],
-  "contentHash": "2f6df921ecef"
+  ]
  },
  "15": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "36253fbdf17b",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'gardener' is modern-translation wording (NIV); KJV has 'husbandman'."
+    "action": "rewrite",
+    "note": "v1 'husbandman'",
+    "at": "2026-12-07T12:15:17.392054+00:00"
    }
-  ],
-  "contentHash": "bf139ba1a450"
+  ]
  },
  "16": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "4f4cdabd700d",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'Helper' is modern-translation wording (ESV/NASB); KJV has 'Comforter' (v7)."
+    "action": "rewrite",
+    "note": "v7 'Comforter'",
+    "at": "2026-12-07T12:15:17.392054+00:00"
    }
-  ],
-  "contentHash": "a4770f7a64aa"
+  ]
  },
  "17": {
   "status": "issues",
   "issues": [
    {
-    "field": "mainIdeas",
+    "field": "themes",
     "index": 1,
-    "problem": "'kept from the evil one' (also themes[2] Protection: 'guard them from the evil one') is modern-translation wording (NIV/ESV); KJV v15 reads 'keep them from the evil'."
+    "problem": "'guard them from the evil one' close to modern translation (KJV: keep them from the evil) [added from corrector report]"
    }
   ],
-  "contentHash": "7aba777483b6"
+  "contentHash": "4fba9f9a8cf3",
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "v15 'keep them from the evil'",
+    "at": "2026-12-07T12:15:17.392054+00:00"
+   }
+  ]
  },
  "18": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "df9977e2a6d9",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Says Pilate 'offers to release Barabbas'. In v39 Pilate offers to release 'the King of the Jews' (Jesus); the crowd then cries out for Barabbas instead (v40)."
+    "action": "rewrite",
+    "note": "v39 Pilate offers to release 'the King of the Jews'; v40 crowd chooses Barabbas",
+    "at": "2026-12-07T12:15:17.392054+00:00"
    }
-  ],
-  "contentHash": "ec0ae4849297"
+  ]
  },
  "19": {
   "status": "issues",
   "issues": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "problem": "Modern-translation wording: 'whipped' (KJV 'scourged') and, in themes[1], 'sour wine' (KJV 'vinegar')."
+    "field": "themes",
+    "index": 1,
+    "problem": "'sour wine' modern wording (KJV: vinegar) [added from corrector report]"
    }
   ],
-  "contentHash": "c438f23c521e"
+  "contentHash": "45ae9e83f482",
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "v1 'scourged'",
+    "at": "2026-12-07T12:15:17.392054+00:00"
+   }
+  ]
  },
  "20": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "c8689bbd4a16",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Claims Jesus was 'honoring someone the culture often overlooked'; the chapter says nothing about Mary's social standing, so this is an unsupported cultural claim."
+    "action": "rewrite",
+    "note": "removed unsupported cultural claim",
+    "at": "2026-12-07T12:15:17.392054+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Says Peter and the other disciple both 'begin to believe'; v8 says only the other disciple 'saw, and believed', and v9 says they did not yet know the scripture. Peter's reaction is not stated."
+    "action": "rewrite",
+    "note": "v8 only the other disciple 'saw, and believed'; v9",
+    "at": "2026-12-07T12:15:17.392054+00:00"
    },
    {
     "field": "themes",
     "index": 0,
-    "problem": "'head cloth folded apart' is modern-translation wording; KJV v7 says the napkin was 'wrapped together in a place by itself'."
+    "action": "rewrite",
+    "note": "v7 'napkin ... wrapped together in a place by itself'",
+    "at": "2026-12-07T12:15:17.392054+00:00"
    }
-  ],
-  "contentHash": "195b5e652c85"
+  ]
  },
  "21": {
   "status": "ok",

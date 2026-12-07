@@ -4,42 +4,53 @@
   "contentHash": "7ceed883e846"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b0b437b32af3",
+  "resolutions": [
    {
     "field": "themes",
     "index": 2,
-    "problem": "'victory parade' reads as modern-translation wording (NLT/NIV 'triumphal procession'); KJV v14 says 'causeth us to triumph in Christ', and v15 'a sweet savour'."
+    "action": "rewrite",
+    "note": "v14 'causeth us to triumph in Christ', v15 'sweet savour'",
+    "at": "2026-12-07T12:15:51.588504+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'leading him in triumph' follows NIV/ESV wording rather than the KJV 'always causeth us to triumph in Christ'."
+    "action": "rewrite",
+    "note": "v14 'always causeth us to triumph in Christ'",
+    "at": "2026-12-07T12:15:51.588504+00:00"
    }
-  ],
-  "contentHash": "d7c5bdaad980"
+  ]
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "87e558cc4400",
+  "resolutions": [
    {
     "field": "themes",
     "index": 2,
-    "problem": "'unveiled faces' and 'ever-increasing glory' are NIV wording; KJV v18 says 'with open face ... changed into the same image from glory to glory'."
+    "action": "rewrite",
+    "note": "v18 'with open face', 'from glory to glory'",
+    "at": "2026-12-07T12:15:51.588504+00:00"
    }
-  ],
-  "contentHash": "805fbbdac611"
+  ]
  },
  "4": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "298213cfa5bc",
+  "resolutions": [
    {
     "field": "themes",
     "index": 1,
-    "problem": "'clay jars' echoes modern translations (NIV 'jars of clay'/ESV); KJV v7 says 'earthen vessels'."
+    "action": "rewrite",
+    "note": "v7 'earthen vessels'",
+    "at": "2026-12-07T12:15:51.588504+00:00"
    }
-  ],
-  "contentHash": "c077094ec831"
+  ]
  },
  "5": {
   "status": "ok",
@@ -50,57 +61,71 @@
   "contentHash": "43327ad5f6ea"
  },
  "7": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f3720719e78f",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "'concern for justice' is NIV-style rendering ('readiness to see justice done'); KJV v11 lists 'clearing of yourselves', 'indignation', 'fear', 'vehement desire', 'zeal', 'revenge'."
+    "action": "rewrite",
+    "note": "follows the v11 list; removed 'concern for justice'",
+    "at": "2026-12-07T12:15:51.588504+00:00"
    }
-  ],
-  "contentHash": "945bc0ec7c43"
+  ]
  },
  "8": {
   "status": "ok",
   "contentHash": "eaa75d9bae48"
  },
  "9": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e2558b274c7a",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'indescribable gift' is modern-translation wording (NIV/ESV); KJV v15 says 'unspeakable gift'."
+    "action": "rewrite",
+    "note": "v15 'unspeakable gift'",
+    "at": "2026-12-07T12:15:51.588504+00:00"
    }
-  ],
-  "contentHash": "c10c1a159528"
+  ]
  },
  "10": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "23acfba36eba",
+  "resolutions": [
    {
     "field": "themes",
     "index": 0,
-    "problem": "'demolish strongholds' is NIV/ESV wording; KJV v4 says 'pulling down of strong holds'."
+    "action": "rewrite",
+    "note": "v4 'pulling down of strong holds'",
+    "at": "2026-12-07T12:15:51.588504+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'the field God assigned him' borrows modern-translation phrasing (NIV/ESV 'field'); KJV vv13-16 speak of 'the measure of the rule which God hath distributed'."
+    "action": "rewrite",
+    "note": "vv13-16 'the measure of the rule which God hath distributed'",
+    "at": "2026-12-07T12:15:51.588504+00:00"
    }
-  ],
-  "contentHash": "c20f8d69754b"
+  ]
  },
  "11": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "71384cb3546d",
+  "resolutions": [
    {
     "field": "themes",
     "index": 2,
-    "problem": "Says Paul spent a night and a day 'adrift at sea'; KJV v25 says only 'a night and a day I have been in the deep', so 'adrift' is added detail."
+    "action": "rewrite",
+    "note": "v25 'a night and a day I have been in the deep'; removed 'adrift'",
+    "at": "2026-12-07T12:15:51.588504+00:00"
    }
-  ],
-  "contentHash": "c68a4502e4c7"
+  ]
  },
  "12": {
   "status": "ok",

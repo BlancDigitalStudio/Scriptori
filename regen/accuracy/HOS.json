@@ -57,8 +57,14 @@
   "contentHash": "a740b166f82c"
  },
  "6": {
-  "status": "ok",
-  "issues": [],
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "'pressing on to know the LORD' echoes modern-translation wording [added from corrector report]"
+   }
+  ],
   "contentHash": "4377f8567f94",
   "resolutions": [
    {

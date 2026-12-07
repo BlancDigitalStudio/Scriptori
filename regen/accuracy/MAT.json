@@ -132,15 +132,18 @@
   ]
  },
  "13": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "9f01cc2aad39",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Uses 'yeast' for the KJV 'leaven' (wording borrowed from modern translations); also softens vv.11-15 where Jesus says the mysteries are given to the disciples and not to the others, rather than that parables simply 'open the kingdom to those willing to hear'."
+    "action": "rewrite",
+    "note": "vv11-15 given to disciples, not to others; v33 'leaven'",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    }
-  ],
-  "contentHash": "008ef0dd622c"
+  ]
  },
  "14": {
   "status": "ok",
@@ -151,31 +154,39 @@
   "contentHash": "8c5be8c6eb2c"
  },
  "16": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ce4724a60c76",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'yeast' for the KJV 'leaven' is modern-translation wording; v.12 explains it as the doctrine of the Pharisees and Sadducees."
+    "action": "rewrite",
+    "note": "vv6, 11-12 'leaven' = doctrine",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "States as settled that Jesus names Peter 'the rock for his church'; v.18 ('thou art Peter, and upon this rock I will build my church') is disputed (Peter, his confession, or Christ) and should not be asserted as one reading."
+    "action": "rewrite",
+    "note": "v18 reported without settling what 'this rock' refers to",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    }
-  ],
-  "contentHash": "5cd0a5475fb7"
+  ]
  },
  "17": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e55a9cf1cf44",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Calls the payment the 'temple tax'; the KJV text only says 'tribute' and 'they that received tribute money' and never says temple. Also 'as the Son he is free' is stated more narrowly than the text (v.26 'the children are free')."
+    "action": "rewrite",
+    "note": "KJV 'tribute'; v26 'the children are free'",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    }
-  ],
-  "contentHash": "4f7c20284763"
+  ]
  },
  "18": {
   "status": "ok",
@@ -190,97 +201,129 @@
   "contentHash": "1433194d1432"
  },
  "21": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5f6d88a8d9b4",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Gives the fig tree an allegorical meaning (appearance without substance/hypocrisy) that the chapter does not state; Jesus uses the withered tree to teach faith and prayer (vv.20-22)."
+    "action": "rewrite",
+    "note": "removed allegory; Jesus' own lesson in vv21-22",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    }
-  ],
-  "contentHash": "110b38337f68"
+  ]
  },
  "22": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "311c46718d8a",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "'people bear God's [image]' is not in the passage; Jesus only says render to Caesar the things that are Caesar's and to God the things that are God's (v.21)."
+    "action": "rewrite",
+    "note": "removed 'people bear God's image', not in vv19-21",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    }
-  ],
-  "contentHash": "d594207e4289"
+  ]
  },
  "23": {
   "status": "ok",
   "contentHash": "ce31ece7ad36"
  },
  "24": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ae144a111666",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'end of the age' replaces KJV 'end of the world' (v.3), modern-translation wording."
+    "action": "rewrite",
+    "note": "v3 'end of the world'",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'a time of great distress' echoes modern translations; KJV says 'great tribulation' (v.21)."
+    "action": "rewrite",
+    "note": "v21 'great tribulation'",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    },
    {
     "field": "themes",
     "index": 1,
-    "problem": "'lawlessness' for KJV 'iniquity' (v.12) is borrowed from modern translations."
+    "action": "rewrite",
+    "note": "v12 'iniquity'",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    }
-  ],
-  "contentHash": "7a9ba92dae94"
+  ]
  },
  "25": {
   "status": "issues",
   "issues": [
    {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "'bridesmaids' modern wording (KJV: virgins) [added from corrector report]"
+   }
+  ],
+  "contentHash": "b2242e9509d1",
+  "resolutions": [
+   {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'bridesmaids' is modern wording; KJV says 'virgins' (vv.1-11)."
+    "action": "rewrite",
+    "note": "v1 'virgins'",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Turns the third servant's complaint into a lesson about 'a distorted view of God', allegorizing the master as God; the text only says he feared, hid the talent, and was called wicked and slothful."
+    "action": "rewrite",
+    "note": "removed allegory about views of God; vv24-27",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    }
-  ],
-  "contentHash": "47d68685a969"
+  ]
  },
  "26": {
   "status": "ok",
   "contentHash": "1d667f7a63ae"
  },
  "27": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "362fc260192b",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Calls Joseph a 'secret disciple' who 'risked' asking; Matthew 27 says only that he was a rich man of Arimathaea who was Jesus' disciple (v.57), nothing about secrecy or risk."
+    "action": "rewrite",
+    "note": "v57 says only a rich disciple; removed 'secret' and 'risked'",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    }
-  ],
-  "contentHash": "3bfda5f0f636"
+  ]
  },
  "28": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "dabf17d2184b",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'until the age ends' and 'make followers' echo modern translations; KJV has 'unto the end of the world' and 'teach all nations' (vv.19-20)."
+    "action": "rewrite",
+    "note": "vv19-20 'teach all nations', 'end of the world'",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    },
    {
     "field": "themes",
     "index": 2,
-    "problem": "'immersing' asserts a mode of baptism (disputed) not in the KJV 'baptizing'; also 'until the age ends' and 'make followers' are modern-translation wording."
+    "action": "rewrite",
+    "note": "KJV 'teach', 'baptizing', 'end of the world'; no mode of baptism implied",
+    "at": "2026-12-07T12:14:51.164580+00:00"
    }
-  ],
-  "contentHash": "b4b5b083f790"
+  ]
  }
 }

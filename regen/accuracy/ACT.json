@@ -90,8 +90,14 @@
   "contentHash": "b85c8b2d1dc2"
  },
  "10": {
-  "status": "ok",
-  "issues": [],
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "'shows no favoritism'/'reveres God' modern wording (KJV: no respecter of persons; feareth him) [added from corrector report]"
+   }
+  ],
   "contentHash": "45a0d7a7dd50",
   "resolutions": [
    {
@@ -142,46 +148,57 @@
   "contentHash": "26d2adea2aaf"
  },
  "18": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "bf14d893f23e",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Misstates v27-28: it was the brethren (at Ephesus) who wrote exhorting the disciples in Achaia to receive Apollos, not 'the Corinthian believers' writing ahead. Also conflates the two results: in Achaia Apollos 'helped them much which had believed through grace' (v27), while his public Scripture demonstration was against the Jews (v28)."
+    "action": "rewrite",
+    "note": "v27 the brethren (at Ephesus) wrote; v27 helped believers, v28 convinced the Jews",
+    "at": "2026-12-07T12:16:13.363164+00:00"
    }
-  ],
-  "contentHash": "84571f12c189"
+  ]
  },
  "19": {
   "status": "ok",
   "contentHash": "2f0151e3307d"
  },
  "20": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ab0c19ee4214",
+  "resolutions": [
    {
     "field": "themes",
     "index": 1,
-    "problem": "'savage wolves' is modern-translation wording (NIV); KJV v29 has 'grievous wolves'."
+    "action": "rewrite",
+    "note": "v29 'grievous wolves'",
+    "at": "2026-12-07T12:16:13.363164+00:00"
    }
-  ],
-  "contentHash": "d609d2540324"
+  ]
  },
  "21": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b20352e3dcd1",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Presents Paul's taking part in the purification rite (v23-26) as a model ('Flexibility on nonessentials can serve unity'). The text only describes the act, never endorses it as a model, and the plan ends in the temple riot; it also decides which matters are 'nonessential'."
+    "action": "rewrite",
+    "note": "no longer presents the act as an endorsed model or labels anything 'nonessential'; vv23-30",
+    "at": "2026-12-07T12:16:13.363164+00:00"
    },
    {
     "field": "themes",
     "index": 1,
-    "problem": "Says Philip's prophesying daughters joined 'a chorus of forewarnings'. v9 says only that they prophesied; nothing says they warned Paul. The Tyre disciples (v4) and Agabus (v11) are the warners."
+    "action": "rewrite",
+    "note": "v9 daughters only said to prophesy; warnings from Tyre (v4) and Agabus (v11)",
+    "at": "2026-12-07T12:16:13.363164+00:00"
    }
-  ],
-  "contentHash": "830f1d43cd3b"
+  ]
  },
  "22": {
   "status": "ok",
@@ -191,27 +208,39 @@
   "status": "issues",
   "issues": [
    {
-    "field": "keyTakeaways",
+    "field": "mainIdeas",
     "index": 0,
-    "problem": "Says Paul 'quickly admitted his harsh words' and (mainIdeas[0]) 'apologizes'. In v5 Paul says he did not know Ananias was the high priest and quotes the law against speaking evil of a ruler; he does not retract or admit his rebuke (v3)."
+    "problem": "says Paul apologizes; v5 does not show an apology [added from corrector report]"
    }
   ],
-  "contentHash": "d06bf763cf48"
+  "contentHash": "37b41aeefa05",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "v5: no retraction or admission stated; removed 'admitted'",
+    "at": "2026-12-07T12:16:13.363164+00:00"
+   }
+  ]
  },
  "24": {
   "status": "ok",
   "contentHash": "5c689b3cb0bd"
  },
  "25": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "0adbcd61d4ba",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Says 'Leaders repeatedly tried to please the crowd'. The text has one official, Festus, 'willing to do the Jews a pleasure' (v9) and later saying the Jewish multitude cried that Paul should not live (v24). It does not show leaders repeatedly courting a crowd."
+    "action": "rewrite",
+    "note": "v9 a single official, Festus; removed 'repeatedly' and 'crowd'",
+    "at": "2026-12-07T12:16:13.363164+00:00"
    }
-  ],
-  "contentHash": "9bf0623106ba"
+  ]
  },
  "26": {
   "status": "ok",

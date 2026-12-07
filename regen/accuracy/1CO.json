@@ -24,46 +24,57 @@
   "contentHash": "3a0eef3f2188"
  },
  "7": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "d5349f8e89be",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Says singleness and marriage are not presented as a higher and lower path, but Paul says 'it is good for them if they abide even as I' (v8), the one who does not give in marriage 'doeth better' (v38), and the widow is 'happier if she so abide' (v40), though marrying is no sin (v28)."
+    "action": "rewrite",
+    "note": "vv8, 38, 40 show Paul's preference; v7 gift, v28 not sin",
+    "at": "2026-12-07T12:15:38.318602+00:00"
    }
-  ],
-  "contentHash": "ea1c77f75ae7"
+  ]
  },
  "8": {
   "status": "ok",
   "contentHash": "c2218ca4dcd0"
  },
  "9": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "d4feed322a5d",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'disqualified' is modern-translation wording (NIV/ESV); KJV v27 says 'castaway'."
+    "action": "rewrite",
+    "note": "v27 'castaway'",
+    "at": "2026-12-07T12:15:38.318602+00:00"
    },
    {
     "field": "themes",
     "index": 2,
-    "problem": "'disqualified' is modern-translation wording (NIV/ESV); KJV v27 says 'castaway'."
+    "action": "rewrite",
+    "note": "v27 'castaway'",
+    "at": "2026-12-07T12:15:38.318602+00:00"
    }
-  ],
-  "contentHash": "8ee1924f0e09"
+  ]
  },
  "10": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "4c38f34810a1",
+  "resolutions": [
    {
     "field": "themes",
     "index": 0,
-    "problem": "'the culmination of the ages' is NIV wording; KJV v11 says 'the ends of the world are come'."
+    "action": "rewrite",
+    "note": "v11 'the ends of the world are come'",
+    "at": "2026-12-07T12:15:38.318602+00:00"
    }
-  ],
-  "contentHash": "5b5d9ae5d59d"
+  ]
  },
  "11": {
   "status": "ok",

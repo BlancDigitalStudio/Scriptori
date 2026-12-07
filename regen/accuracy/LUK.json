@@ -50,8 +50,14 @@
   "contentHash": "f7e8bd7dbad6"
  },
  "11": {
-  "status": "ok",
-  "issues": [],
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "'empty, unguarded life' leans on modern rendering; describe from KJV text [added from corrector report]"
+   }
+  ],
   "contentHash": "90024edf81b8",
   "resolutions": [
    {
@@ -78,8 +84,14 @@
   ]
  },
  "13": {
-  "status": "ok",
-  "issues": [],
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "'yeast'/'flour' modern wording (KJV: leaven/meal) [added from corrector report]"
+   }
+  ],
   "contentHash": "eee3eab99da2",
   "resolutions": [
    {

@@ -16,15 +16,18 @@
   "contentHash": "af159a259d93"
  },
  "5": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1083827f1e6d",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Calls Belshazzar 'the young king'. KJV ch. 5 gives no age for him (only Darius's age, 62, in v31); this is unsupported."
+    "action": "rewrite",
+    "note": "no age is given for Belshazzar; v22",
+    "at": "2026-12-07T12:15:25.799949+00:00"
    }
-  ],
-  "contentHash": "0bbf4cd10f60"
+  ]
  },
  "6": {
   "status": "ok",
@@ -35,15 +38,18 @@
   "contentHash": "54b25167c775"
  },
  "8": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ad2670361297",
+  "resolutions": [
    {
     "field": "themes",
     "index": 1,
-    "problem": "Says the answer is 'two thousand three hundred evenings and mornings'. KJV 8:14 reads 'two thousand and three hundred days' (the 'evening morning' wording is a modern-translation rendering, not KJV). Also KJV says the sanctuary shall be 'cleansed', not 'restored'."
+    "action": "rewrite",
+    "note": "v14 'days', 'cleansed'",
+    "at": "2026-12-07T12:15:25.799949+00:00"
    }
-  ],
-  "contentHash": "621c3845b595"
+  ]
  },
  "9": {
   "status": "ok",
@@ -54,25 +60,31 @@
   "contentHash": "aec81bdf2cc7"
  },
  "11": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "63c27361c2b2",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Describes the ruler as 'a contemptible ruler'. KJV 11:21 says 'a vile person'; 'contemptible' is modern-translation wording, not KJV."
+    "action": "rewrite",
+    "note": "v21 'a vile person'",
+    "at": "2026-12-07T12:15:25.799949+00:00"
    }
-  ],
-  "contentHash": "cba793322d8b"
+  ]
  },
  "12": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e4198adcec63",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Uses 'a time, times and half a time'. KJV 12:7 reads 'a time, times, and an half'; 'half a time' is modern-translation phrasing."
+    "action": "rewrite",
+    "note": "v7 'a time, times, and an half'",
+    "at": "2026-12-07T12:15:25.799949+00:00"
    }
-  ],
-  "contentHash": "ef842c18845b"
+  ]
  }
 }

@@ -102,8 +102,24 @@
   "contentHash": "42b4ab672bbf"
  },
  "13": {
-  "status": "ok",
-  "issues": [],
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "'whitewash' is modern-translation wording (KJV: untempered morter) [added from corrector report]"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "'whitewash' is modern-translation wording (KJV: untempered morter) [added from corrector report]"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "'veils' is modern-translation wording (KJV: kerchiefs) [added from corrector report]"
+   }
+  ],
   "contentHash": "94b01b413653",
   "resolutions": [
    {
@@ -209,8 +225,19 @@
   ]
  },
  "22": {
-  "status": "ok",
-  "issues": [],
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "'foreigner' modern wording (KJV: stranger) [added from corrector report]"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "'rebuild the broken wall' modern wording (KJV: make up the hedge, stand in the gap) [added from corrector report]"
+   }
+  ],
   "contentHash": "9893d9e9d94f",
   "resolutions": [
    {
@@ -230,8 +257,14 @@
   ]
  },
  "23": {
-  "status": "ok",
-  "issues": [],
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "uses modern spellings Oholah/Oholibah (KJV: Aholah/Aholibah) [added from corrector report]"
+   }
+  ],
   "contentHash": "ee81e09b3e5e",
   "resolutions": [
    {
@@ -244,8 +277,14 @@
   ]
  },
  "24": {
-  "status": "ok",
-  "issues": [],
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "'corrosion' modern wording (KJV: scum) [added from corrector report]"
+   }
+  ],
   "contentHash": "3c7183d8031c",
   "resolutions": [
    {
