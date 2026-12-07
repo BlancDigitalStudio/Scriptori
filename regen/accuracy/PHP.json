@@ -4,20 +4,25 @@
   "contentHash": "d88fd2d150aa"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "844ffc33a45f",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "'Jesus did not cling to his status' imports modern 'grasp/cling' wording not in the KJV. KJV v.6 says he 'thought it not robbery to be equal with God' and v.7 'made himself of no reputation'; the sense of 'robbery' is itself debated and should not be reduced to one reading."
+    "action": "rewrite",
+    "note": "removed modern 'cling' wording; kept KJV terms",
+    "at": "2026-12-07T12:14:30.060317+00:00"
    },
    {
     "field": "themes",
     "index": 0,
-    "problem": "'set aside the privileges of his status' is modern paraphrase (kenosis reading) not in the KJV, which says he 'made himself of no reputation, and took upon him the form of a servant'; what he gave up is debated."
+    "action": "rewrite",
+    "note": "removed kenosis paraphrase; stays with what the verses state",
+    "at": "2026-12-07T12:14:30.060317+00:00"
    }
-  ],
-  "contentHash": "f9c9222a8e77"
+  ]
  },
  "3": {
   "status": "ok",

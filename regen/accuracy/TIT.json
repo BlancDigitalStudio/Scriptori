@@ -1,35 +1,44 @@
 {
  "1": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "fe223aae725c",
+  "resolutions": [
    {
     "field": "themes",
     "index": 1,
-    "problem": "Uses 'overseer' (modern-translation wording) where the KJV has 'bishop' in v.7, and treats the elder/bishop office as settled; 'free of temper, drink and greed' paraphrases 'not soon angry, not given to wine, not given to filthy lucre'. Church-office questions are debated; keep the KJV terms."
+    "action": "rewrite",
+    "note": "kept KJV 'bishop'; no settled office claim",
+    "at": "2026-12-07T12:14:30.168987+00:00"
    }
-  ],
-  "contentHash": "19a8fed291db"
+  ]
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1218b847c5c8",
+  "resolutions": [
    {
     "field": "themes",
     "index": 2,
-    "problem": "'free his people from all lawlessness' is modern-translation wording (ESV/NIV); KJV v.14 says 'redeem us from all iniquity'. Likewise 'a people of his own' replaces KJV 'a peculiar people'."
+    "action": "rewrite",
+    "note": "kept KJV terms in v14",
+    "at": "2026-12-07T12:14:30.168987+00:00"
    }
-  ],
-  "contentHash": "63993359d3c3"
+  ]
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "15a766c964ac",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'a divisive person' is modern-translation wording (NIV/ESV) for the KJV 'heretick' in v.10; the KJV says reject a heretick after the first and second admonition. The chapter does not define the term as merely 'divisive'."
+    "action": "rewrite",
+    "note": "kept KJV 'heretick' rather than modern 'divisive'",
+    "at": "2026-12-07T12:14:30.168987+00:00"
    }
-  ],
-  "contentHash": "ba751dfad937"
+  ]
  }
 }

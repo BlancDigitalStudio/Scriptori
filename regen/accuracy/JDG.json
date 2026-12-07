@@ -8,15 +8,18 @@
   "contentHash": "baaa2361a49f"
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "81417d1a0727",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Calls Shamgar 'a farmer armed with a cattle prod'. KJV 3:31 says only that Shamgar son of Anath slew 600 Philistines with an ox goad and delivered Israel; nothing says he was a farmer, and 'cattle prod' is modern wording."
+    "action": "rewrite",
+    "note": "removed 'farmer' and modern 'cattle prod'",
+    "at": "2026-12-07T12:14:30.221914+00:00"
    }
-  ],
-  "contentHash": "93b05af09d65"
+  ]
  },
  "4": {
   "status": "ok",

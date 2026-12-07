@@ -8,15 +8,18 @@
   "contentHash": "911e922a51f4"
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "6efa43875900",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Says 'the old men mourned ... while the young rejoiced'. KJV 3:12 says many priests, Levites and chief fathers who were ancient men and had seen the first house wept, while 'many shouted aloud for joy'; the joyful group is not identified as young."
+    "action": "rewrite",
+    "note": "removed unsupported 'young'",
+    "at": "2026-12-07T12:14:30.195194+00:00"
    }
-  ],
-  "contentHash": "391de4abd4c4"
+  ]
  },
  "4": {
   "status": "ok",

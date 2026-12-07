@@ -4,68 +4,87 @@
   "contentHash": "554d7ae41715"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "49a97756f9d5",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "States as settled that God has 'his desire for people to be saved' reaching every person, from v.4 'who will have all men to be saved'. How 'all men' and 'will have' are understood is part of the debate over election and the extent of God's saving purpose, so it should not be stated as a settled doctrine."
+    "action": "rewrite",
+    "note": "stays with v4 wording; avoids settling election debate",
+    "at": "2026-12-07T12:14:30.116016+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Draws the sweeping conclusion that 'no one needs another go-between to approach God'; the text only says there is one God and one mediator between God and men, the man Christ Jesus. Whether this excludes other forms of intercession is a disputed question the chapter does not address."
+    "action": "rewrite",
+    "note": "removed sweeping inference beyond the text",
+    "at": "2026-12-07T12:14:30.116016+00:00"
    }
-  ],
-  "contentHash": "3beb4ca481a1"
+  ]
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a99164955f98",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Uses 'overseer' (modern-translation wording) where the KJV has 'bishop'; also treats it as a settled church office/title. Church-office questions are debated, so keep the KJV term and avoid settling the office."
+    "action": "rewrite",
+    "note": "kept KJV 'bishop'; describes qualifications without settling church order",
+    "at": "2026-12-07T12:14:30.116016+00:00"
    },
    {
     "field": "themes",
     "index": 0,
-    "problem": "'above criticism' is modern-translation wording (KJV 'blameless'), and 'overseer' again replaces KJV 'bishop'. 'Steady in habits' is not in the text."
+    "action": "rewrite",
+    "note": "kept KJV terms; removed 'steady in habits'",
+    "at": "2026-12-07T12:14:30.116016+00:00"
    }
-  ],
-  "contentHash": "9b709de5fdfa"
+  ]
  },
  "4": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b4cfbed0bdc9",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'devote himself to Scripture reading' adds 'Scripture' (modern-translation wording); the KJV only says 'give attendance to reading, to exhortation, to doctrine'."
+    "action": "rewrite",
+    "note": "removed added 'Scripture'; follows v13",
+    "at": "2026-12-07T12:14:30.116016+00:00"
    }
-  ],
-  "contentHash": "08a0740cb513"
+  ]
  },
  "5": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "98352a00b9e9",
+  "resolutions": [
    {
     "field": "themes",
     "index": 0,
-    "problem": "'children and grandchildren should repay their parents' uses modern-translation 'grandchildren'; KJV v.4 says 'children or nephews'. The widow-support rule is also given as a general principle without the chapter's limits."
+    "action": "rewrite",
+    "note": "kept KJV 'children or nephews'; tied to the widow context of v4",
+    "at": "2026-12-07T12:14:30.116016+00:00"
    }
-  ],
-  "contentHash": "273d2e4619ea"
+  ]
  },
  "6": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "622821046f97",
+  "resolutions": [
    {
     "field": "themes",
     "index": 1,
-    "problem": "'loving money gives rise to every kind of evil' is modern-translation wording (NIV-style 'all kinds of evil'); the KJV says 'the love of money is the root of all evil'."
+    "action": "rewrite",
+    "note": "follows KJV v10 rather than modern rendering",
+    "at": "2026-12-07T12:14:30.116016+00:00"
    }
-  ],
-  "contentHash": "db32ea5bc2a0"
+  ]
  }
 }

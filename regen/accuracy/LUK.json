@@ -78,36 +78,46 @@
   ]
  },
  "13": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "eee3eab99da2",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'yeast' for KJV 'leaven' (v.21) is modern-translation wording; similarly themes[0] 'yeast'/'flour' (KJV 'leaven', 'meal')."
+    "action": "rewrite",
+    "note": "v21 'leaven', 'meal'",
+    "at": "2026-12-07T12:14:25.110344+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'narrow door' is modern wording; KJV has 'strait gate' (v.24)."
+    "action": "rewrite",
+    "note": "v24 'strait gate'",
+    "at": "2026-12-07T12:14:25.110344+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Allegorizes the fig-tree parable (gardener = God's patience, warning that patience 'does not last forever'); Jesus gives no interpretation of the details, only the call to repent in vv.3,5."
+    "action": "rewrite",
+    "note": "tied to the explicit context (vv3, 5) and the vinedresser's own words (v9) instead of allegorizing details",
+    "at": "2026-12-07T12:14:25.110344+00:00"
    }
-  ],
-  "contentHash": "5bcb25e3bc7e"
+  ]
  },
  "14": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "9cb6e81dcb0a",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'a man with swelling' replaces KJV 'dropsy' (v.2), modern-translation wording."
+    "action": "rewrite",
+    "note": "v2 'dropsy'",
+    "at": "2026-12-07T12:14:25.110344+00:00"
    }
-  ],
-  "contentHash": "6c0ee769772b"
+  ]
  },
  "15": {
   "status": "ok",
@@ -126,62 +136,78 @@
   "contentHash": "99b0641e8243"
  },
  "19": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1f2a94fa8214",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Allegorizes the pounds parable into 'a distorted picture of God can paralyze faithfulness'; the text only shows the servant's fear of an austere man, hiding the pound, and the master's rebuke (vv.20-23), with no teaching about views of God."
+    "action": "rewrite",
+    "note": "removed allegory about views of God; stays with vv20-23",
+    "at": "2026-12-07T12:14:25.110344+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Says Jesus 'was angered' and adds a warning for 'any community that profits from religion'; v.45-46 only says he cast out the sellers and quoted Scripture, with no anger or exploitation stated."
+    "action": "rewrite",
+    "note": "removed 'angered' and the added application; v45-46",
+    "at": "2026-12-07T12:14:25.110344+00:00"
    }
-  ],
-  "contentHash": "03b4be2ae2ff"
+  ]
  },
  "20": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "fd7df814daed",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "'what bears God's image, our very selves, belongs to God' is not in the text; Jesus says only 'Render ... unto God the things which be God's' (v.25); the image on the coin is Caesar's (v.24)."
+    "action": "rewrite",
+    "note": "removed 'bears God's image' claim not in v24-25",
+    "at": "2026-12-07T12:14:25.110344+00:00"
    }
-  ],
-  "contentHash": "7d6eb55ece4a"
+  ]
  },
  "21": {
   "status": "ok",
   "contentHash": "8e5e0bd0bd82"
  },
  "22": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "976dbd25dd14",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Calls the bread and cup 'signs' of his body and blood, taking a side in the disputed meaning of the Lord's Supper; the text says 'This is my body' and 'This cup is the new testament in my blood' (vv.19-20)."
+    "action": "rewrite",
+    "note": "follows vv19-20 wording without taking a side on the meaning of the supper",
+    "at": "2026-12-07T12:14:25.110344+00:00"
    }
-  ],
-  "contentHash": "0ece610a5110"
+  ]
  },
  "23": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5a3e9b5d6d23",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Asserts 'Jesus died in place of the guilty' as a literal substitution theme from Barabbas's release; the text only says Pilate released Barabbas and delivered Jesus to their will (vv.18-25) and states no atonement meaning here."
+    "action": "rewrite",
+    "note": "kept to what vv18-25, 41 state; no atonement theory asserted",
+    "at": "2026-12-07T12:14:25.110344+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Concludes that 'acceptance with God is not earned by good deeds' from the criminal's request and Jesus' reply (vv.40-43); the text does not state this, and it reads a disputed doctrinal point into a brief exchange."
+    "action": "rewrite",
+    "note": "removed doctrinal conclusion not stated in vv40-43",
+    "at": "2026-12-07T12:14:25.110344+00:00"
    }
-  ],
-  "contentHash": "13cf83c2683a"
+  ]
  },
  "24": {
   "status": "ok",

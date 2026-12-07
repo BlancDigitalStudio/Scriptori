@@ -1,34 +1,42 @@
 {
  "1": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "de926726cb3f",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'fan his God-given gift into flame' is modern-translation wording (ESV/NIV/NLT); KJV says 'stir up the gift of God, which is in thee by the putting on of my hands'."
+    "action": "rewrite",
+    "note": "removed modern 'fan into flame' wording",
+    "at": "2026-12-07T12:14:30.142644+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "'clear, disciplined thinking' (and 'sound judgment' in the theme) is modern-translation wording for the KJV's 'sound mind'; also 'Timidity' replaces KJV 'spirit of fear'."
+    "action": "rewrite",
+    "note": "kept KJV terms 'spirit of fear' and 'sound mind'",
+    "at": "2026-12-07T12:14:30.142644+00:00"
    }
-  ],
-  "contentHash": "271db0f522b8"
+  ]
  },
  "2": {
   "status": "ok",
   "contentHash": "1a56e9ca9a2b"
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b3d0e7c64ac6",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Calls Jannes and Jambres 'the magicians who opposed Moses'. The chapter only names Jannes and Jambres as men who withstood Moses; 'magicians' is outside tradition not stated in the text. Also 'vulnerable people' softens KJV 'silly women laden with sins'."
+    "action": "rewrite",
+    "note": "removed 'magicians' (not in text); closer to v6",
+    "at": "2026-12-07T12:14:30.142644+00:00"
    }
-  ],
-  "contentHash": "915f4b9ca730"
+  ]
  },
  "4": {
   "status": "ok",
