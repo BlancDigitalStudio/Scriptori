@@ -629,5 +629,52 @@
  "140": {
   "status": "ok",
   "contentHash": "d311f55ec163"
+ },
+ "141": {
+  "status": "ok",
+  "contentHash": "72e1c50aa5f1"
+ },
+ "142": {
+  "status": "ok",
+  "contentHash": "2e309f95872b"
+ },
+ "143": {
+  "status": "ok",
+  "contentHash": "87bca509ffaa"
+ },
+ "144": {
+  "status": "ok",
+  "contentHash": "2da044b29566"
+ },
+ "145": {
+  "status": "ok",
+  "contentHash": "6bc6f72729fa"
+ },
+ "146": {
+  "status": "ok",
+  "contentHash": "c02cdfb8c3e3"
+ },
+ "147": {
+  "status": "ok",
+  "contentHash": "4fa43fccfdf9"
+ },
+ "148": {
+  "status": "ok",
+  "contentHash": "6040455ac620"
+ },
+ "149": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Asserts as settled that in vv.6-9 'justice remains his own decision rather than personal revenge'. The psalm itself pictures the saints with a twoedged sword in hand to 'execute vengeance upon the heathen' and bind kings; whether this is literal, future or figurative is disputed, and the takeaway presents one resolution as fact while smoothing over the imprecatory/violent movement. It should say the text depicts the faithful executing the written judgment and not offer reassurance the psalm does not state."
+   }
+  ],
+  "contentHash": "0be8009b52e1"
+ },
+ "150": {
+  "status": "ok",
+  "contentHash": "27a20b75063c"
  }
 }
