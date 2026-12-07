@@ -1,0 +1,150 @@
+{
+ "1": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The day of the Lord is near, when God will punish royal officials, violent servants, merchants and complacent people who think he will do nothing either good or bad.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "will do nothing either good or bad",
+      "the day of the lord is near"
+     ],
+     "EverydayScripture": [
+      "the day of the lord"
+     ],
+     "OriginalGuide": [
+      "will do nothing either good or bad"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.4,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Trying to worship the Lord while also swearing by other gods is not partial faithfulness but a form of turning away.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the lord while also swearing by"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Zephaniah calls the great day of the Lord near and fast approaching, so bitter that even warriors cry out.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the great day of the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.25,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "The Lord will search Jerusalem with lamps for settled people who think he will do neither good nor harm.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "will search jerusalem with lamps"
+     ],
+     "OriginalGuide": [
+      "will search jerusalem with lamps"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Neither silver nor gold can save anyone on the day of the Lord's wrath, when his jealous fire consumes the land.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "on the day of the lords wrath"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.53,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Complacency"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Zephaniah urges the shameless nation to gather before the day of the Lord's anger, calling the humble to seek the Lord, righteousness and humility so they might be sheltered.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": [
+     "before the day of the lords anger"
+    ]
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "God hears the taunts aimed at his people and treats mockery of them as pride against him.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "aimed at his people and treats"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.67,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Humility"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "The Lord promises to rescue the lame, gather the outcasts and give them praise and honor in every land of their shame.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "give them praise and honor in every land"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Restoration"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "4-8"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "7",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "3, 2, 6",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Nahum's vision concerns Nineveh, the capital of Assyria, and opens by describing the Lord as jealous for his people and as a powerful judge who will not clear the guilty.",
+    "God announces that Nineveh's plots will end and its idols be destroyed, while Judah's yoke will be broken and a messenger will bring news of peace."
+   ],
+   "keyTakeaways": [
+    "God's patience is real but not endless; being slow to anger does not mean he will ignore wickedness forever.",
+    "The same God whose power shakes the earth is a fortress for people who trust him, and he knows them personally.",
+    "For people crushed by an oppressor, God's justice is good news; it means the cruelty they have suffered will not have the last word.",
+    "Schemes against God and his purposes cannot succeed in the end, however strong or united the schemers appear."
+   ],
+   "themes": [
+    {
+     "title": "Good News",
+     "summary": "A messenger's feet appear on the mountains announcing peace, and Judah is told to keep its feasts and vows."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 2-3",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Nahum pronounces woe on Nineveh as a violent city full of lies and plunder, describing its streets filled with charging horses and countless dead.",
+    "Nineveh is pictured as a seductive sorceress who enslaved nations, and God will expose her shame so that no one mourns her fall, just as the great city of No fell.",
+    "Nineveh's fortresses will fall like ripe figs, its merchants and officials will vanish like locusts, and every nation that suffered its cruelty will clap at its end."
+   ],
+   "keyTakeaways": [
+    "Violence and deceit build up a debt that eventually comes due; Nineveh's bloodshed is the reason given for its ruin.",
+    "No power is too large to fall; Nineveh is reminded that another strong city with mighty allies was still taken captive.",
+    "Leaders who are asleep while their people scatter bring disaster; Assyria's shepherds slumber and no one gathers the flock.",
+    "The book closes with the world celebrating Nineveh's fall, a sobering picture of how cruelty isolates a nation from all sympathy."
+   ],
+   "themes": [
+    {
+     "title": "Pride's Fall",
+     "summary": "Nineveh is asked whether it is greater than No, a city ringed by water with vast allies, which still went into captivity."
+    },
+    {
+     "title": "Judgment",
+     "summary": "Assyria's wound cannot be healed, and everyone who hears the news claps, because all had suffered its constant cruelty."
+    }
+   ]
+  }
+ }
+}

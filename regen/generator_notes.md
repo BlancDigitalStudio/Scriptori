@@ -354,3 +354,12 @@
 - ACT 18 vow, Apollos baptism open. ACT 20:7 no worship-day/communion conclusion. ACT 21:4 tension noted.
 - ACT 22:16 baptism debate open. ACT 23 Paul's tactics not judged. ACT 26:20 not works-salvation.
 - ACT 27:22-24 voyage-specific promise. ACT 28 viper described, not promised.
+
+## OT remainders (Ezekiel 42-48, Hosea 7-14, Job 26/27/29, Micah 5-7, Nahum, Habakkuk, Zephaniah)
+- EZK 42-48 temple vision; fulfilment debated, no scheme; "prince" identity debated; rituals belong to the vision; 47 resembles Rev 22.
+- HOS 7, 9 adultery metaphor; 9:14 and child imagery need care; 10:8 (Luke 23:30, Rev 6:16); 11:1 (Matt 2:15, Israel first); 11:12 uncertain; 12 Jacob warning/model debated; 13:14 (1 Cor 15:55) debated; 13:16 atrocities.
+- JOB 26-27 attribution debated; 27:13-23 attributed to Job per KJV with caution. JOB 29 not a blessing formula.
+- MIC 5:2 (Matt 2:5-6); 5:5-6 debated; 6:7 rhetorical; 7:6 (Matt 10:35-36); 7:8-10 speaker Zion.
+- NAM 1 vengeance on Nineveh's cruelty; 1:15 ~ Isa 52:7; 2:7 Huzzab uncertain; 3:5-6 city imagery not for individuals.
+- HAB 1:5 (Acts 13:41); 2:4 (Rom 1:17, Gal 3:11, Heb 10:38); 3 obscure terms.
+- ZEP day of the LORD no timeline; oracles not applied to modern nations.
