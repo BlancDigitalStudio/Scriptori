@@ -1,0 +1,48 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "f7c7734ed260"
+ },
+ "2": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Asserts as settled that mocking God's messenger is 'ultimately contempt for God himself' and that the she-bear mauling shows God taking his name seriously. The text (vv.23-24) gives no stated reason beyond Elisha cursing them in the LORD's name; this imposes an unsupported explanation on a difficult passage."
+   }
+  ],
+  "contentHash": "d2c210952a25"
+ },
+ "3": {
+  "status": "ok",
+  "contentHash": "1b287230dc01"
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "7ff59157fdc1"
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "087bea4b7f40"
+ },
+ "6": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "Attributes the words 'this evil is of the LORD; what should I wait for the LORD any longer?' to the king's messenger. In v.33 the speaker is the king, who has arrived after his messenger (and keyTakeaways[4] itself treats the king as the one in despair); the messenger only arrives and does not draw this conclusion."
+   }
+  ],
+  "contentHash": "6642e3964b5d"
+ },
+ "7": {
+  "status": "ok",
+  "contentHash": "7f8c306a2d5a"
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "4222f9ea63c0"
+ }
+}

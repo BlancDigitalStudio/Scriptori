@@ -1,0 +1,114 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "f58fb234ad43"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "5563b4d2924a"
+ },
+ "3": {
+  "status": "ok",
+  "contentHash": "04a76252dbec"
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "8158af1e7506"
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "a53ac59c7a70"
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "d452cf6411af"
+ },
+ "7": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "v47 says the bronze was left unweighed 'because they were exceeding many'; it says nothing about lavish generosity toward God versus minimal giving. The generosity claim is unsupported by the text."
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "Theme 'Generosity' is not supported: v47 only notes the quantity of bronze was too great to weigh; the verse is about abundance, not giving or generosity."
+   }
+  ],
+  "contentHash": "1141a661d9f4"
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "fe3d2a1ceb0f"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "c3e8f52f0ca3"
+ },
+ "10": {
+  "status": "ok",
+  "contentHash": "a5468f88e4f7"
+ },
+ "11": {
+  "status": "ok",
+  "contentHash": "02bf9ccb6ecd"
+ },
+ "12": {
+  "status": "ok",
+  "contentHash": "d3604f043ff5"
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "be1a9995dfba"
+ },
+ "14": {
+  "status": "ok",
+  "contentHash": "c875afcc367e"
+ },
+ "15": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "Says Asa deposed his 'grandmother' Maachah; the KJV text (v10, v13) calls her 'Maachah his mother' (and v2 gives the same name for Abijam's mother). Grandmother is not stated in the chapter."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "States Asa removed his own 'grandmother'; the chapter (v13) says 'Maachah his mother'. The grandmother relationship is an unsupported addition."
+   }
+  ],
+  "contentHash": "3ef6b53129ca"
+ },
+ "16": {
+  "status": "ok",
+  "contentHash": "268e2418afd7"
+ },
+ "17": {
+  "status": "ok",
+  "contentHash": "d6945181e6ef"
+ },
+ "18": {
+  "status": "ok",
+  "contentHash": "4ed6b389245c"
+ },
+ "19": {
+  "status": "ok",
+  "contentHash": "0a501ec31296"
+ },
+ "20": {
+  "status": "ok",
+  "contentHash": "41a770a6af80"
+ },
+ "21": {
+  "status": "ok",
+  "contentHash": "65e0f2d35e3d"
+ },
+ "22": {
+  "status": "ok",
+  "contentHash": "a6a065a4c89c"
+ }
+}

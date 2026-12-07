@@ -48,5 +48,28 @@
  "9": {
   "status": "ok",
   "contentHash": "a722d3314c66"
+ },
+ "10": {
+  "status": "ok",
+  "contentHash": "59d8c1584e71"
+ },
+ "11": {
+  "status": "ok",
+  "contentHash": "6fe29f221427"
+ },
+ "12": {
+  "status": "ok",
+  "contentHash": "1c1be45468d6"
+ },
+ "13": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Says the people neglected their covenant promises 'within a short time'; the chapter places this after Nehemiah's return in Artaxerxes' 32nd year (v6), i.e. long after the wall (20th year), so the lapse came over years, not a short time."
+   }
+  ],
+  "contentHash": "68704a16037f"
  }
 }

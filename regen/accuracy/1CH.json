@@ -61,5 +61,115 @@
  "8": {
   "status": "ok",
   "contentHash": "d16357c16db6"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "d3460b406098"
+ },
+ "10": {
+  "status": "ok",
+  "contentHash": "e33b8b5bd17c"
+ },
+ "11": {
+  "status": "ok",
+  "contentHash": "a7099eccd4fc"
+ },
+ "12": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Says neighbors brought food 'from far away'; v40 says those 'nigh them' (near), including Issachar, Zebulun and Naphtali, brought it."
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "Says neighbors came 'from as far as' Issachar, Zebulun, Naphtali; v40 says they were nigh (near) and brought provisions."
+   }
+  ],
+  "contentHash": "354b213fb12f"
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "de919e95e6a2"
+ },
+ "14": {
+  "status": "ok",
+  "contentHash": "9ec4d750dd69"
+ },
+ "15": {
+  "status": "ok",
+  "contentHash": "23fe4956cbba"
+ },
+ "16": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "Says David gave bread, meat and raisins; v3 (KJV) says a loaf of bread, a good piece of flesh and a flagon of wine."
+   }
+  ],
+  "contentHash": "3322a11e7dd7"
+ },
+ "17": {
+  "status": "ok",
+  "contentHash": "d83b12328653"
+ },
+ "18": {
+  "status": "ok",
+  "contentHash": "8e23acb687f1"
+ },
+ "19": {
+  "status": "ok",
+  "contentHash": "8a42d11368ab"
+ },
+ "20": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "Says the captives were put to work with saws and iron tools; v3 says David cut them with saws, harrows of iron and axes (killing/torturing them), not set them to labor."
+   }
+  ],
+  "contentHash": "a0f3ae32bb62"
+ },
+ "21": {
+  "status": "ok",
+  "contentHash": "3084a4eea2ad"
+ },
+ "22": {
+  "status": "ok",
+  "contentHash": "376546603a16"
+ },
+ "23": {
+  "status": "ok",
+  "contentHash": "c46b674409fa"
+ },
+ "24": {
+  "status": "ok",
+  "contentHash": "3498a5846298"
+ },
+ "25": {
+  "status": "ok",
+  "contentHash": "6908d05df44b"
+ },
+ "26": {
+  "status": "ok",
+  "contentHash": "246904ecb1af"
+ },
+ "27": {
+  "status": "ok",
+  "contentHash": "c0e4c70bec39"
+ },
+ "28": {
+  "status": "ok",
+  "contentHash": "cec8225f5ff5"
+ },
+ "29": {
+  "status": "ok",
+  "contentHash": "aa6aed2e5de5"
  }
 }
