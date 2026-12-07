@@ -370,3 +370,10 @@
 ## Fix-round notes (Acts)
 - ACT 2:38, 10:44-47, 19:2-6 Spirit/tongues summaries descriptive — spot-check.
 - ACT 13:46-48 "Inclusion" omits v48 phrase. ACT 15 Peter's argument only. ACT 21:4, 11 prophecy reported without judging Paul's decision.
+
+## Hebrews, Revelation
+- HEB 4:8 KJV "Jesus" = Joshua. HEB 6:4-8, 10:26-31, 12:17 warnings described without settling apostasy debate.
+- REV 1 seven Spirits/angels; REV 2 Nicolaitans, ten days; REV 3:10 rapture debate — no position.
+- REV 4 elders/creatures; REV 6, 8 seals/trumpets no timeline; REV 7, 14 144,000 unresolved.
+- REV 9-13, 16-18: locusts, witnesses, woman, beasts, 666, Armageddon, Babylon not identified with any historical/modern entity.
+- REV 19-20 battle timing and millennium — no pre/post/amillennial view adopted.

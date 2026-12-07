@@ -1,0 +1,943 @@
+{
+ "1": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "3"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "8, 4, 17",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "18, 5",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The book introduces itself as a revelation from Jesus Christ given to John, promising a blessing to those who read, hear, and keep its message.",
+    "John greets seven churches in Asia and praises Jesus, who loves his people, freed them from sin by his blood, made them priests, and will come with the clouds.",
+    "Exiled on Patmos, John sees a vision of the risen Christ in dazzling glory among seven lampstands, who comforts him and commands him to write what he sees."
+   ],
+   "keyTakeaways": [
+    "Revelation begins not with charts or dates but with a person; the whole book is first of all an unveiling of who Jesus Christ is.",
+    "Jesus' love for his people comes before the description of what he did for them, showing that his saving work flows from genuine love.",
+    "John calls himself a fellow sufferer with his readers, reminding us that this vision was given to people under real pressure, not to comfortable spectators.",
+    "Even John collapsed in fear before the glorified Christ, yet Jesus touched him and told him not to be afraid, joining overwhelming majesty with personal tenderness."
+   ],
+   "themes": [
+    {
+     "title": "Faithful Witness",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-7"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "14-15, 20"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "4, 5",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The persecuted, poor church in Smyrna is told it is truly rich and is encouraged to stay faithful even to death, while Pergamum is praised for loyalty yet rebuked for tolerating false teaching.",
+    "Thyatira is praised for love, faith, and growing service but rebuked for tolerating a self-styled prophetess called Jezebel, who leads people into immorality and idol feasts."
+   ],
+   "keyTakeaways": [
+    "A church can be busy, doctrinally careful, and hardworking yet still lose its love; Christ values the heart behind the work, not just the activity.",
+    "Outward poverty does not mean spiritual poverty; Christ sees a struggling, persecuted church as rich in what truly counts.",
+    "Christ does not promise to remove all suffering, but he promises life to those who remain faithful through it, even to death.",
+    "Christ gives people time to repent before judgment, revealing both patience and the seriousness of refusing to turn back."
+   ],
+   "themes": [
+    {
+     "title": "Faithful Suffering",
+     "summary": "Smyrna is told not to fear coming imprisonment but to stay faithful to death and receive the crown of life."
+    },
+    {
+     "title": "Repentance",
+     "summary": "Christ gave the prophetess Jezebel time to turn from her immorality, but she refused to repent."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-6"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "14-22"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Philadelphia, though weak, has kept Christ's word, so he sets an open door before them and promises to keep them and make them pillars in God's temple."
+   ],
+   "keyTakeaways": [
+    "A good reputation can hide a dying faith; what others think of us matters far less than what Christ actually sees.",
+    "Christ honors faithfulness even in people with little strength, so limited resources or influence do not disqualify anyone from pleasing him.",
+    "Comfort and wealth can make people feel self-sufficient while hiding deep spiritual need, which makes honest self-examination especially important for the well-off.",
+    "Christ's rebuke is described as an act of love, so correction from God is a sign of care rather than rejection.",
+    "Even to a complacent church, Christ makes a personal offer of fellowship to any individual who hears him and responds."
+   ],
+   "themes": [
+    {
+     "title": "Spiritual Deadness",
+     "summary": "Sardis has a name for being alive, but Christ declares that the church is actually dead."
+    },
+    {
+     "title": "Complacency",
+     "summary": "Because Laodicea is lukewarm, neither hot nor cold, Christ says he will spit them out of his mouth."
+    },
+    {
+     "title": "Fellowship with Christ",
+     "summary": "Christ pictures himself knocking at a door, ready to come in and eat with anyone who hears and opens."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "6-11"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "11, 10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "John is invited through an open door into heaven, where he sees a throne and someone seated on it, shining like precious stones and encircled by an emerald-like rainbow.",
+    "Around the throne sit twenty-four elders in white with gold crowns, while lightning, thunder, seven blazing lamps, and a crystal sea surround the scene."
+   ],
+   "keyTakeaways": [
+    "Before any scenes of conflict, Revelation shows God firmly on his throne, reminding troubled readers that the universe is not out of control.",
+    "Heaven's worship centers on God's holiness and his role as Creator, suggesting that our worship should be shaped by who he is, not only by what we want from him.",
+    "The elders cast their crowns before the throne, a picture of giving back to God any honor we receive, since every good thing comes from him."
+   ],
+   "themes": [
+    {
+     "title": "God's Holiness",
+     "summary": "The four creatures never stop calling the Lord God Almighty holy three times over, the one who was, is, and is coming."
+    },
+    {
+     "title": "God's Throne",
+     "summary": "Through an open door in heaven, John sees a throne set in place with someone seated on it."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-4"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "12, 9",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "9, 10",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "13, 14",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "An elder announces that the Lion of Judah has triumphed, but John sees a Lamb that looks as if it had been slain, who takes the scroll from the one on the throne.",
+    "The creatures, elders, countless angels, and finally every creature everywhere break into songs of praise to the Lamb, who by his blood redeemed people from every nation."
+   ],
+   "keyTakeaways": [
+    "The announced Lion turns out to be a slain Lamb, showing that Christ's victory comes through sacrificial death, not through brute force.",
+    "The prayers of God's people are pictured as incense held before the throne, suggesting that ordinary prayers are valued and kept in heaven.",
+    "The Lamb's redeemed people come from every language and nation, so God's family is meant to be wonderfully diverse rather than limited to one culture.",
+    "Grief over a world without answers is met with a call to look at the Lamb, who alone can unlock what God is doing in history."
+   ],
+   "themes": []
+  }
+ },
+ "6": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-8"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "9-11"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "12-17"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "16, 17, 15",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "10, 11",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [],
+   "keyTakeaways": [
+    "Even the terrible forces of war, famine, and death in this vision are released only as the Lamb opens the seals, showing they remain under his authority.",
+    "Martyrs crying out for justice are not scolded for asking how long; honest lament about injustice has a place before God.",
+    "When God's judgment comes, earthly status gives no protection; kings, generals, the wealthy, and slaves all stand equally exposed.",
+    "The phrase about the wrath of the Lamb reminds us that the gentle Savior is also the rightful judge, so his kindness should never be mistaken for indifference to evil."
+   ],
+   "themes": [
+    {
+     "title": "Martyrdom",
+     "summary": "Under the altar John sees the souls of people killed because of God's word and the testimony they kept."
+    }
+   ]
+  }
+ },
+ "7": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-3"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "4-8"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "10"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "9, 10",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "17, 16",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "John then sees a countless multitude from every nation in white robes before the throne, who came out of great tribulation and whom God shelters, feeds, and comforts."
+   ],
+   "keyTakeaways": [
+    "God marks his servants as his own before trouble breaks out, picturing his protective care over his people in dangerous times.",
+    "Those before the throne came through great hardship rather than avoiding it, showing that faithfulness and suffering often go together in this life.",
+    "The vision ends with God wiping tears away and the Lamb acting as a shepherd, a tender picture of the comfort awaiting his people."
+   ],
+   "themes": [
+    {
+     "title": "God's Protection",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "8": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-2"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "3-6"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "4, 3",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The first four trumpets bring disasters striking a third of the land, sea, fresh water, and sky, and an eagle-like messenger warns of three woes still to come."
+   ],
+   "keyTakeaways": [
+    "The silence in heaven before judgment suggests that God's acts of justice are weighty and solemn, never casual or trivial.",
+    "The prayers of believers rise before God and are connected to what happens next on earth, a reminder that prayer is not wasted words.",
+    "The judgments here strike only a third of each realm, which suggests limits and warning rather than total destruction, leaving room for people to turn back.",
+    "Creation itself suffers in these visions, reminding readers that human rebellion and its consequences affect the whole world, not just individuals."
+   ],
+   "themes": [
+    {
+     "title": "Holy Silence",
+     "summary": null
+    },
+    {
+     "title": "Warning",
+     "summary": "A messenger flying in mid-heaven cries out three woes on earth's inhabitants because of the trumpets still to sound."
+    }
+   ]
+  }
+ },
+ "9": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-12"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "20, 21",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "6",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "At the sixth trumpet, four angels bound at the Euphrates are released, and an enormous army of fearsome horses and riders kills a third of humanity.",
+    "Despite these plagues, the survivors refuse to turn from worshiping demons and lifeless idols or from their murders, sorceries, immorality, and theft."
+   ],
+   "keyTakeaways": [
+    "Even the destructive forces from the abyss operate under limits they are given, showing that evil does not have unlimited power in God's world.",
+    "Suffering alone does not automatically produce repentance; people can endure great hardship and still cling to what is destroying them.",
+    "Idols are described as unable to see, hear, or walk, exposing how foolish it is to trust things we make rather than the living God.",
+    "The list of unrepented sins joins false worship with harm to others, showing how turning from God often goes along with mistreating people."
+   ],
+   "themes": [
+    {
+     "title": "Limited Evil",
+     "summary": "The locusts were ordered to spare the grass and trees and harm only people without God's seal on their foreheads."
+    }
+   ]
+  }
+ },
+ "10": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-4"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "5-7"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "8-11"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "refs": "4"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "7, 6",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [],
+   "keyTakeaways": [
+    "God's word can be sweet to receive yet painful to carry, especially when it includes hard messages of judgment for others.",
+    "The angel's oath assures readers that God's purposes will not be postponed forever, offering hope to those who wonder whether God will act."
+   ],
+   "themes": [
+    {
+     "title": "Bittersweet Message",
+     "summary": "The little scroll tasted like honey in John's mouth but made his stomach bitter once he had eaten it."
+    },
+    {
+     "title": "Prophetic Calling",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "11": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "15-19"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "15, 17",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "11, 12",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "John is told to measure God's temple and worshipers but leave out the outer court, which the nations will trample for forty-two months.",
+    "Two witnesses prophesy in sackcloth with miraculous power, are killed by the beast from the abyss, lie unburied while the world celebrates, then are raised by God and taken up to heaven."
+   ],
+   "keyTakeaways": [
+    "God's faithful witnesses may appear defeated for a time, but this vision shows that their apparent loss is not the final word.",
+    "The world's celebration over silenced truth-tellers is shown as short-lived, warning against rejoicing when God's messengers are mocked or harmed.",
+    "History is moving toward the day when God's rule is openly acknowledged over every earthly kingdom, which reframes the power struggles of the present.",
+    "God's judgment includes both rewarding his servants, small and great, and destroying those who ruin the earth, showing his justice covers both blessing and reckoning."
+   ],
+   "themes": [
+    {
+     "title": "Faithful Witness",
+     "summary": "God's two witnesses prophesy dressed in sackcloth for 1,260 days, empowered by him."
+    }
+   ]
+  }
+ },
+ "12": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-6"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "11"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "7, 8-9",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "11, 10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Michael and his angels defeat the dragon, identified as the devil and Satan, who is thrown down to earth, and heaven celebrates that the accuser of believers has been cast out.",
+    "Enraged, the dragon pursues the woman, but she is protected in the wilderness, so he turns to wage war on her other children who keep God's commands and hold to Jesus' testimony."
+   ],
+   "keyTakeaways": [
+    "Revelation pulls back the curtain on a spiritual conflict behind earthly hostility, helping believers understand that their struggles are part of a larger story.",
+    "Satan is called the accuser, but he has been thrown down, so believers do not need to live under his constant condemnation.",
+    "The devil's rage is described as the fury of someone who knows his time is short, which puts present evil in perspective without minimizing it."
+   ],
+   "themes": [
+    {
+     "title": "God's Protection",
+     "summary": "The woman is given two great eagle's wings to fly to her wilderness place, where she is cared for away from the serpent."
+    }
+   ]
+  }
+ },
+ "13": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-8"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "4, 8, 12",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The beast is allowed to wage war on God's people for a set time, and believers are called to patient endurance and faith rather than violence.",
+    "A second beast from the earth, lamb-like yet speaking like a dragon, performs signs to deceive people into worshiping the first beast and forces a mark needed for buying and selling, linked to the number 666."
+   ],
+   "keyTakeaways": [
+    "Evil powers in this vision imitate God, even mimicking death and recovery, warning that deception often looks impressive and almost holy.",
+    "Miraculous signs alone do not prove something comes from God; this chapter shows that wonders can be used to lead people astray.",
+    "Pressure to conform may reach into everyday life, like buying and selling, yet God's people are called to steady endurance and faith.",
+    "The number of the beast is presented as a call for wisdom and discernment, so believers should approach it with humility rather than sensational speculation."
+   ],
+   "themes": [
+    {
+     "title": "Deception",
+     "summary": "The earth beast misleads earth's inhabitants through signs, persuading them to make an image honoring the wounded beast."
+    },
+    {
+     "title": "Patient Endurance",
+     "summary": "Those meant for captivity or the sword will meet it, and this calls for the endurance and faith of God's people."
+    }
+   ]
+  }
+ },
+ "14": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "14-20"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "13"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "7, 6",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "13",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "16, 14-15, 19",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "John sees the Lamb on Mount Zion with 144,000 who bear his Father's name, singing a new song as people redeemed, devoted, and truthful followers of the Lamb.",
+    "Three angels announce the eternal gospel calling all nations to fear God, declare Babylon's fall, and warn of severe judgment on those who worship the beast."
+   ],
+   "keyTakeaways": [
+    "Following the Lamb wherever he goes is presented as the defining mark of his people, emphasizing ongoing loyalty rather than a one-time decision.",
+    "Even amid judgment scenes, the good news is proclaimed to every nation, showing God's call to worship him extends to all people.",
+    "The warnings about worshiping the beast are stark, reminding readers that allegiance matters deeply and has lasting consequences.",
+    "Truthfulness is highlighted as a feature of the redeemed, suggesting that honesty is not a minor virtue but part of belonging to the Lamb."
+   ],
+   "themes": []
+  }
+ },
+ "15": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "2-4"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "4"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "3, 2",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "4",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "John sees seven angels holding the seven last plagues, which complete God's wrath, introducing the final series of judgments.",
+    "The heavenly temple opens, the seven angels receive golden bowls of God's wrath, and the temple fills with smoke from God's glory so no one can enter until the plagues end."
+   ],
+   "keyTakeaways": [
+    "The victors' song praises God for who he is rather than celebrating themselves, showing that true victory leads to worship, not pride.",
+    "God's judgments are called just and true, meaning his wrath is never arbitrary but always fits his righteous character."
+   ],
+   "themes": [
+    {
+     "title": "God's Glory",
+     "summary": null
+    }
+   ]
+  }
+ },
+ "16": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "12-21"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "7, 5-6",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "9, 11, 21",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "15",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Seven angels pour out bowls of God's wrath, bringing painful sores, seas and rivers turned to blood, and scorching heat on those who follow the beast.",
+    "Angels declare God righteous in his judgments, yet those afflicted curse God and refuse to repent even as darkness covers the beast's kingdom."
+   ],
+   "keyTakeaways": [
+    "Heaven affirms that God's judgments are true and fair, suggesting that his justice will in the end be recognized as right, even when it is severe.",
+    "Some people respond to suffering by cursing God rather than turning to him, showing how pride can harden a heart against every warning.",
+    "In the middle of the vision, Christ's sudden warning to stay alert shows that the point of these scenes is faithful readiness, not speculation.",
+    "The voice declaring that it is done signals that God brings evil to a definite end; history does not drift on forever without resolution."
+   ],
+   "themes": []
+  }
+ },
+ "17": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-6"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "14-18"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "4, 2, 5",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "17",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The angel explains the mystery of the beast, its seven heads and ten horns, describing kings who briefly join the beast and wage war against the Lamb."
+   ],
+   "keyTakeaways": [
+    "Babylon dazzles with wealth and luxury, warning that worldly glamour can hide deep corruption and violence against God's people.",
+    "However powerful the alliances against him seem, the Lamb wins, and his followers share in that victory as people who are called, chosen, and faithful.",
+    "Evil powers in this vision turn on one another, showing that alliances built on rebellion against God are unstable and self-destructive.",
+    "Even rebellious rulers end up carrying out God's purposes until his words are fulfilled, a reminder that he remains sovereign over history."
+   ],
+   "themes": [
+    {
+     "title": "Christ's Lordship",
+     "summary": "The kings will fight the Lamb, but he will defeat them because he is Lord over all lords and King over all kings."
+    }
+   ]
+  }
+ },
+ "18": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-8"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "4, 5",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Kings, merchants, and sailors who grew rich through Babylon stand at a distance and mourn as her vast wealth, including trade in human beings, is lost in a single hour.",
+    "Heaven and God's people are told to rejoice, and an angel throws a huge millstone into the sea as a sign that Babylon will vanish completely because of her deceit and bloodshed."
+   ],
+   "keyTakeaways": [
+    "God's people are called to separate themselves from a corrupt system's sins, showing that faithfulness may require refusing to share in a culture's wrongdoing.",
+    "Babylon's boast that she will never know sorrow exposes the arrogance of self-sufficiency, which this chapter shows collapsing suddenly.",
+    "The list of trade goods ends with human lives, revealing how unchecked greed can treat people as merchandise and why God judges such exploitation.",
+    "Wealth built on injustice can disappear in an hour, a sobering reminder not to place ultimate trust in money or economic power."
+   ],
+   "themes": [
+    {
+     "title": "Pride",
+     "summary": "Babylon tells herself she sits as a queen, not a widow, and will never see grief, so her plagues will come in a single day."
+    },
+    {
+     "title": "Greed",
+     "summary": "Merchants mourn because no one buys their cargo anymore, a list ending with slaves and human lives."
+    }
+   ]
+  }
+ },
+ "19": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-10"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "11-16"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "17-21"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "16, 11, 20",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [],
+   "keyTakeaways": [
+    "Praise in heaven celebrates God's justice as well as his salvation, showing that his people rejoice when evil is finally dealt with rightly.",
+    "The relationship between Christ and his people is pictured as a wedding celebration, revealing the joy and intimacy God intends for them.",
+    "When John bows before the angel, he is told to worship God alone, a clear reminder that no messenger or spiritual being deserves the worship that belongs to God.",
+    "Christ is called Faithful and True and judges with righteousness, so his final victory is not raw power but justice carried out by someone wholly trustworthy.",
+    "The battle ends swiftly as the rider's word defeats the gathered armies, showing that the opposition to Christ, however large, is no real match for him."
+   ],
+   "themes": [
+    {
+     "title": "God's Reign",
+     "summary": "A vast crowd, sounding like rushing waters and thunder, shouts hallelujah because the Lord God Almighty reigns."
+    },
+    {
+     "title": "Lamb's Wedding",
+     "summary": "The angel tells John to write that those invited to the Lamb's wedding feast are blessed."
+    }
+   ]
+  }
+ },
+ "20": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-6"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "7-10"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "14"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "10, 2-3",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "12, 11, 13",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Before a great white throne, the dead are judged according to their deeds, and death, Hades, and everyone not found in the book of life are cast into the lake of fire."
+   ],
+   "keyTakeaways": [
+    "Satan's power is shown as restricted and temporary; he can be bound, released, and finally destroyed only as God allows.",
+    "Those who remained faithful to Jesus, even to death, are honored in this vision, assuring believers that costly faithfulness is not forgotten.",
+    "Every person, small and great, will stand before God, and what they have done matters, so our choices carry real and lasting weight."
+   ],
+   "themes": [
+    {
+     "title": "Death Destroyed",
+     "summary": "Death and the grave themselves are hurled into the lake of fire, which is called the second death."
+    }
+   ]
+  }
+ },
+ "21": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-4"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "9-27"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "4"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "6"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "12, 14"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "refs": "22-23"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "5, 1",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "3, 22",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The one on the throne declares that he is renewing everything, offers the water of life freely to the thirsty, and warns that the unrepentant wicked will face the second death."
+   ],
+   "keyTakeaways": [
+    "The Bible's story does not end with souls escaping the world but with God making a new creation and coming to live with his people."
+   ],
+   "themes": [
+    {
+     "title": "End of Sorrow",
+     "summary": "God will dry every tear, and death, mourning, crying, and pain will be gone because the old order has passed."
+    }
+   ]
+  }
+ },
+ "22": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-5"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "16-21"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 1, 3",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "17",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "20, 7, 12",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The angel affirms that the words are trustworthy, John is again told to worship God alone, and Jesus repeatedly promises that he is coming soon to repay each person."
+   ],
+   "keyTakeaways": [
+    "The final picture of Scripture echoes the garden of Eden, with the tree of life and no curse, showing God restoring what was lost at the beginning.",
+    "Seeing God's face is presented as the heart of the future hope, suggesting that the greatest gift of eternity is God himself.",
+    "The book closes with an open invitation to anyone who is thirsty, so Revelation ends not with fear but with a welcome to come to Christ.",
+    "The warning against adding to or removing from this prophecy calls for humility and care in how we handle and teach God's word.",
+    "Believers can echo John's closing prayer, longing for Jesus to come, which shapes a life oriented toward his return with hope rather than dread."
+   ],
+   "themes": []
+  }
+ }
+}
