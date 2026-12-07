@@ -16,15 +16,18 @@
   "contentHash": "afb127c1b3b0"
  },
  "5": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b672dc9f11bb",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Says people were more upset about loss of property than glad of the man's restoration. Mark 5:15-17 says only that they were afraid and asked Jesus to leave; their motive (property loss) is not stated."
+    "action": "rewrite",
+    "note": "vv15-17 state only fear and the request; removed the unstated property motive",
+    "at": "2026-12-07T12:13:23.961997+00:00"
    }
-  ],
-  "contentHash": "29ebc53a6134"
+  ]
  },
  "6": {
   "status": "ok",
@@ -39,30 +42,36 @@
   "contentHash": "c9bf0166d38f"
  },
  "9": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e7e96a6c31d5",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Says Jesus knew what the disciples had discussed. Mark 9:33 has Jesus asking 'What was it that ye disputed among yourselves by the way?' and does not say he already knew; the claim about private ambitions never being hidden goes beyond the text."
+    "action": "rewrite",
+    "note": "v33 Jesus asks; removed claim that he already knew",
+    "at": "2026-12-07T12:13:23.961997+00:00"
    }
-  ],
-  "contentHash": "005dd1f2f95f"
+  ]
  },
  "10": {
   "status": "ok",
   "contentHash": "e98853e5e8c9"
  },
  "11": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1ff07e6afa94",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Turns the cursed fig tree into an allegorical warning about outward signs of life without fruit. Mark 11:13-14, 20-21 gives no such interpretation; Jesus is hungry, finds only leaves, and curses it, and the text only notes that it was not the season for figs. The moral is imposed on the passage."
+    "action": "rewrite",
+    "note": "replaced imposed allegory with the lesson Jesus himself draws in vv22-24",
+    "at": "2026-12-07T12:13:23.961997+00:00"
    }
-  ],
-  "contentHash": "b1f5c824033b"
+  ]
  },
  "12": {
   "status": "ok",
@@ -77,20 +86,25 @@
   "contentHash": "4de94a31c545"
  },
  "15": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ff936462bab3",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Says Pilate knew Jesus was innocent and 'handed over out of envy'. Mark 15:10 says Pilate knew the chief priests had delivered Jesus for envy; the envy was theirs, not Pilate's. Pilate's knowledge of Jesus' innocence is implied (v14) but not stated, and v15 says he acted 'willing to content the people'."
+    "action": "rewrite",
+    "note": "v10: the envy was the chief priests'; v15 'willing to content the people'",
+    "at": "2026-12-07T12:13:23.961997+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Says Pilate 'finds no crime'. Mark 15 never records a verdict of no crime; Pilate only asks 'Why, what evil hath he done?' (v14) and then yields to the crowd."
+    "action": "rewrite",
+    "note": "v14 Pilate asks 'what evil hath he done?'; no verdict recorded",
+    "at": "2026-12-07T12:13:23.961997+00:00"
    }
-  ],
-  "contentHash": "51183159ceae"
+  ]
  },
  "16": {
   "status": "ok",

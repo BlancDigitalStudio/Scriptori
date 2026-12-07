@@ -2,27 +2,14 @@
  "1": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul argues that the message of a crucified Messiah looks like folly to proud human thinkers, yet God chose it, and chose unimpressive people, so that no one could take credit for salvation.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the message of a crucified messiah looks"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "Since Christ has become wisdom, righteousness, holiness and redemption for believers, anyone who boasts should boast in the Lord.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "boast in the lord",
-      "righteousness holiness and redemption"
+      "righteousness holiness and redemption",
+      "boast in the lord"
      ],
      "OriginalGuide": [
       "should boast in the lord"

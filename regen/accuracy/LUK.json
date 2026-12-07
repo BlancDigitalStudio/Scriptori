@@ -76,5 +76,115 @@
     "at": "2026-12-07T12:12:52.385197+00:00"
    }
   ]
+ },
+ "13": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "'yeast' for KJV 'leaven' (v.21) is modern-translation wording; similarly themes[0] 'yeast'/'flour' (KJV 'leaven', 'meal')."
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'narrow door' is modern wording; KJV has 'strait gate' (v.24)."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Allegorizes the fig-tree parable (gardener = God's patience, warning that patience 'does not last forever'); Jesus gives no interpretation of the details, only the call to repent in vv.3,5."
+   }
+  ],
+  "contentHash": "5bcb25e3bc7e"
+ },
+ "14": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "'a man with swelling' replaces KJV 'dropsy' (v.2), modern-translation wording."
+   }
+  ],
+  "contentHash": "6c0ee769772b"
+ },
+ "15": {
+  "status": "ok",
+  "contentHash": "4ed98fe50b01"
+ },
+ "16": {
+  "status": "ok",
+  "contentHash": "a2e0135d2947"
+ },
+ "17": {
+  "status": "ok",
+  "contentHash": "d9a26c71c049"
+ },
+ "18": {
+  "status": "ok",
+  "contentHash": "99b0641e8243"
+ },
+ "19": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Allegorizes the pounds parable into 'a distorted picture of God can paralyze faithfulness'; the text only shows the servant's fear of an austere man, hiding the pound, and the master's rebuke (vv.20-23), with no teaching about views of God."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Says Jesus 'was angered' and adds a warning for 'any community that profits from religion'; v.45-46 only says he cast out the sellers and quoted Scripture, with no anger or exploitation stated."
+   }
+  ],
+  "contentHash": "03b4be2ae2ff"
+ },
+ "20": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "'what bears God's image, our very selves, belongs to God' is not in the text; Jesus says only 'Render ... unto God the things which be God's' (v.25); the image on the coin is Caesar's (v.24)."
+   }
+  ],
+  "contentHash": "7d6eb55ece4a"
+ },
+ "21": {
+  "status": "ok",
+  "contentHash": "8e5e0bd0bd82"
+ },
+ "22": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "Calls the bread and cup 'signs' of his body and blood, taking a side in the disputed meaning of the Lord's Supper; the text says 'This is my body' and 'This cup is the new testament in my blood' (vv.19-20)."
+   }
+  ],
+  "contentHash": "0ece610a5110"
+ },
+ "23": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Asserts 'Jesus died in place of the guilty' as a literal substitution theme from Barabbas's release; the text only says Pilate released Barabbas and delivered Jesus to their will (vv.18-25) and states no atonement meaning here."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Concludes that 'acceptance with God is not earned by good deeds' from the criminal's request and Jesus' reply (vv.40-43); the text does not state this, and it reads a disputed doctrinal point into a brief exchange."
+   }
+  ],
+  "contentHash": "13cf83c2683a"
+ },
+ "24": {
+  "status": "ok",
+  "contentHash": "47288a43ea29"
  }
 }

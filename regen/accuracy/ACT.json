@@ -81,5 +81,43 @@
  "8": {
   "status": "ok",
   "contentHash": "7fa47fd922bd"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "b85c8b2d1dc2"
+ },
+ "10": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "'does not play favorites' (and 'shows no favoritism', 'reveres God' in themes[0]) is modern-translation wording (NIV); KJV v34-35 has 'no respecter of persons' and 'feareth him'."
+   }
+  ],
+  "contentHash": "e57cc785fd79"
+ },
+ "11": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Calls the Antioch church 'mostly Gentile'. The text says the scattered believers first preached to Jews only (v19), then some spoke to the Grecians (v20), and many believed; it gives no composition of the church."
+   }
+  ],
+  "contentHash": "79afb94e2bf0"
+ },
+ "12": {
+  "status": "ok",
+  "contentHash": "7892ef08afa3"
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "e4108c5ceca8"
+ },
+ "14": {
+  "status": "ok",
+  "contentHash": "3abec96d0296"
  }
 }

@@ -3,22 +3,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Paul opens by stressing that his apostleship comes from Jesus and the Father rather than any human body, and he describes Christ's death as a rescue from the present evil age.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "from the present evil age"
-     ],
-     "OriginalGuide": [
-      "from the present evil age"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "text": "Skipping his usual thanks, Paul expresses shock that the Galatian believers are quickly drifting to a distorted message, and he pronounces a curse on anyone, even an angel, who preaches a different gospel.",
     "risk": "needs_review",

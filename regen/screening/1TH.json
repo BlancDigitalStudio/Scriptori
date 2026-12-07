@@ -111,25 +111,10 @@
     },
     "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The Lord himself will come down with a shout and trumpet, the dead in Christ will rise first, and then living believers join them to be with the Lord for good.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the dead in christ will rise first",
-      "the lord himself will come down"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.2,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Holiness",
-   "Resurrection Hope"
+   "Holiness"
   ],
   "sources": [
    "NIV PDF (book text)",

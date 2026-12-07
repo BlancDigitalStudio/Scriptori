@@ -1,67 +1,34 @@
 {
- "10": {
+ "2": {
   "replace": [
    {
     "field": "themes",
-    "index": 0,
-    "refs": "12",
+    "index": 1,
+    "refs": "14, 15",
     "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
-    "Israel is a vine that grows fruit for itself, building more altars as it prospers, with a divided heart that will see its altars and idols destroyed.",
-    "Without a trustworthy king or honest covenants, Samaria will mourn as its calf idol is carried to Assyria and its king disappears like foam on water.",
-    "Recalling sin since Gibeah, God urges Israel to sow righteousness and seek him, but because they trusted their own strength, war will devastate them."
+    "Speaking as a wronged husband, the Lord accuses Israel of chasing other lovers, the Baals, and crediting them with the grain, wine and wool he himself provided.",
+    "God announces he will block her paths, take back his gifts, end her festivals and expose her, so that she realizes life was better with her first husband.",
+    "Then God promises to win her back in the wilderness, turn the valley of trouble into a door of hope, and bind her to himself forever in faithfulness and compassion."
    ],
    "keyTakeaways": [
-    "Prosperity can feed idolatry instead of gratitude; Israel's richer harvests only led to more altars and finer images.",
-    "A divided heart cannot stand for long; loyalty split between God and other gods eventually shows itself to be false.",
-    "Even in a chapter of judgment, God calls for change: prepare hard ground, plant what is right, and seek him while there is time.",
-    "Trusting your own way and your military strength is the root of the harvest of wickedness Hosea describes.",
-    "The object Israel worshiped becomes a gift handed to a foreign king, showing how idols fail exactly when they are needed."
+    "Israel's deepest failure was not knowing where her blessings came from; forgetting God as the giver can quietly lead people to trust other sources.",
+    "God sometimes allows paths to be blocked and comforts to be removed so that people will recognize their emptiness and turn back to him.",
+    "After judgment, God speaks tenderly and leads his people into the wilderness, not to punish further but to renew the relationship.",
+    "God's promise to take Israel as his bride is grounded in righteousness, fair judgment, lovingkindness, mercy and faithfulness, and it leads to the people truly knowing the LORD; the bond rests on his character, not a passing feeling.",
+    "God wants to be known as a husband, not a master, revealing that he desires a relationship of love rather than fear or mere duty."
    ],
    "themes": [
     {
-     "title": "Divided Heart",
-     "summary": null
+     "title": "Ingratitude",
+     "summary": "Israel credits her lovers with her bread, wool and oil, never recognizing that the LORD supplied the grain, wine, silver and gold that she then gave to Baal."
     },
     {
-     "title": "Self-Reliance",
-     "summary": "Because Israel trusted its own way and its many warriors, it has plowed evil and eaten the fruit of lies."
-    }
-   ]
-  }
- },
- "11": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "11, 10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The Lord remembers loving Israel as a child, calling him out of Egypt, teaching him to walk and feeding him, yet the more he called, the more Israel ran to idols.",
-    "Because Israel refused to return, Assyria will rule over them and war will strike their cities, for the people are bent on turning away.",
-    "Even so, the LORD cannot bring himself to destroy Ephraim as he did Admah and Zeboim, for he is God and not man, and he will call the scattered back to their houses."
-   ],
-   "keyTakeaways": [
-    "God's love is pictured as a parent's patient care, holding a toddler's arms and bending down to feed, even when the child never notices who is healing him.",
-    "Rejected love is real grief; the chapter shows God's own heart in turmoil over his people rather than cold detachment.",
-    "Because God is not human, his mercy is not limited by human patterns of revenge; his holiness becomes the reason he restrains his anger.",
-    "Judgment is not God's last word to Israel; he plans to call scattered people back from Egypt and Assyria and settle them in their homes again."
-   ],
-   "themes": [
-    {
-     "title": "Fatherly Love",
-     "summary": "God recalls Israel's earliest days as a child he loved, whom he brought out of Egypt, taught to walk and cared for with gentle ties of kindness."
-    },
-    {
-     "title": "Compassion",
-     "summary": "The Lord asks how he could give up Ephraim or treat him like Admah and Zeboim, as his heart turns within him."
+     "title": "Covenant Renewal",
+     "summary": "God vows to join Israel to himself forever with righteousness, love and faithfulness, and to show compassion to those who had been called not his people."
     }
    ]
   }

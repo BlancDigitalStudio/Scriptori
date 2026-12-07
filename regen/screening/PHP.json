@@ -4,17 +4,15 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul greets the church at Philippi with warm thanks for their partnership in the gospel, assures them God will finish what he began among them, and prays for their love to deepen with discernment.",
+    "text": "Paul greets the Philippians warmly, thanks God for their partnership in spreading the gospel, and prays that their love will mature with insight so they are pure and fruitful when Christ returns.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "partnership in the gospel"
-     ],
-     "EverydayScripture": [
-      "god will finish what he"
+     "OriginalGuide": [
+      "and prays that their love will",
+      "in spreading the gospel"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],

@@ -49,25 +49,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The reason for praying for everyone is that God longs for all people to be saved, and the one go-between who makes that possible is Jesus, who gave himself as a ransom, a message Paul was appointed to carry to the Gentiles.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "who gave himself as a ransom"
-     ],
-     "EverydayScripture": [
-      "paul was appointed to"
-     ],
-     "OriginalGuide": [
-      "gave himself as a ransom"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 2,
     "text": "Jesus alone stands between God and humanity, so no one needs another go-between to approach God.",
@@ -137,20 +118,6 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The church is the support of the truth, and that truth centers on a confessed secret of devotion: God appeared in a body, was vindicated, proclaimed to the nations, and taken up in glory.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "appeared in a body was vindicated",
-      "taken up in glory"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -205,19 +172,6 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Timothy's youth should not give anyone grounds to look down on him, since he can model speech, conduct, love, faith and purity while giving himself fully to growth that others can see.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "speech conduct love faith and purity"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -249,19 +203,6 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "A widow truly left alone puts her hope in God and keeps up prayers day and night, and the church's list is for those with such a record of good deeds.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "alone puts her hope in god and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.14,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -291,20 +232,19 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The wealthy are told to rest their hope on God rather than on shaky riches, and to become rich in good deeds and ready to share, storing up a firm footing for the future.",
+    "text": "Wealthy believers are told that instead of becoming arrogant and relying on shaky riches, they should put their hope in God and become rich in sharing and good deeds, storing up something lasting.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "rich in good deeds and"
-     ],
-     "EverydayScripture": [
-      "rich in good deeds"
+      "put their hope in god",
+      "hope in god and"
      ],
      "OriginalGuide": [
-      "rich in good deeds and"
+      "wealthy believers are told",
+      "hope in god and"
      ]
     },
-    "maxSeqSimToOriginal": 0.37,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    }
   ],

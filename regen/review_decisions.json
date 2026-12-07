@@ -3107,6 +3107,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:2:57024d0a90": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "PSA.2": {
@@ -7001,6 +7006,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:0:32e4ec76ac": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "an angel shows john a"
+    ]
+   }
   }
  },
  "REV.18": {
@@ -7030,6 +7045,20 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:2:467fae20a0": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "into the fiery lake"
+    ],
+    "OriginalGuide": [
+     "the rider called faithful and true",
+     "and the beast and false prophet"
+    ]
+   }
   }
  },
  "REV.21": {
@@ -7047,6 +7076,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "mainIdeas:0:4a5a45a6a1": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "REV.22": {
@@ -7054,6 +7088,40 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:0:ffcf56e311": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "john is shown the river of life"
+    ]
+   }
+  },
+  "themes.summary:1:711b9d8873": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "the spirit and the bride"
+    ],
+    "OriginalGuide": [
+     "come and anyone who is thirsty",
+     "the spirit and the bride"
+    ]
+   }
+  },
+  "themes.summary:2:cc2cfe03ca": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "and the book ends with"
+    ]
+   }
   }
  },
  "MRK.10": {
@@ -7444,6 +7512,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:2:e9c5769755": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "and members of gods household"
+    ],
+    "OriginalGuide": [
+     "fellow citizens and members of gods household a"
+    ]
+   }
   }
  },
  "EPH.3": {
@@ -7808,6 +7889,17 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:dadb1a24ce": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "gods word has not failed",
+     "is defined by promise"
+    ]
+   }
   }
  },
  "ROM.10": {
@@ -7882,6 +7974,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:2:17ae19c85a": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "2TH.2": {
@@ -8090,6 +8187,19 @@
    "matches": {
     "OriginalGuide": [
      "hosea is told to love a woman"
+    ]
+   }
+  },
+  "themes.summary:1:5fde5f3970": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "is loved by another and"
+    ],
+    "OriginalGuide": [
+     "just as the lord keeps loving israel while"
     ]
    }
   }
@@ -8354,6 +8464,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "mainIdeas:1:b0535c459c": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "thrown into the lake of fire"
+    ],
+    "OriginalGuide": [
+     "thrown into the lake of fire"
+    ]
+   }
   }
  },
  "HEB.4": {
@@ -8391,6 +8514,34 @@
     ],
     "OriginalGuide": [
      "righteousness self control and judgment"
+    ]
+   }
+  }
+ },
+ "HOS.10": {
+  "themes.summary:0:6f3c72376e": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "time to seek the lord until he"
+    ],
+    "OriginalGuide": [
+     "time to seek the lord until he"
+    ]
+   }
+  }
+ },
+ "PHP.1": {
+  "mainIdeas:0:2e896eb606": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "and prays that their love will",
+     "in spreading the gospel"
     ]
    }
   }

@@ -63,5 +63,51 @@
  "8": {
   "status": "ok",
   "contentHash": "eaa75d9bae48"
+ },
+ "9": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'indescribable gift' is modern-translation wording (NIV/ESV); KJV v15 says 'unspeakable gift'."
+   }
+  ],
+  "contentHash": "c10c1a159528"
+ },
+ "10": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "'demolish strongholds' is NIV/ESV wording; KJV v4 says 'pulling down of strong holds'."
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'the field God assigned him' borrows modern-translation phrasing (NIV/ESV 'field'); KJV vv13-16 speak of 'the measure of the rule which God hath distributed'."
+   }
+  ],
+  "contentHash": "c20f8d69754b"
+ },
+ "11": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "Says Paul spent a night and a day 'adrift at sea'; KJV v25 says only 'a night and a day I have been in the deep', so 'adrift' is added detail."
+   }
+  ],
+  "contentHash": "c68a4502e4c7"
+ },
+ "12": {
+  "status": "ok",
+  "contentHash": "cd25864b2f47"
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "d07aad28f80d"
  }
 }

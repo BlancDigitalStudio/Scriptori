@@ -59,16 +59,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Gentiles are no longer outsiders but fellow citizens and members of God's family, joined into a growing sanctuary resting on the apostles and prophets with Jesus as the cornerstone.",
-    "risk": "needs_review",
+    "text": "Former outsiders now have full standing as fellow citizens and members of God's household, a growing sacred building anchored by the apostles, prophets and Christ as cornerstone.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "the apostles and prophets with",
-      "and members of gods"
+      "and members of gods household"
      ],
      "OriginalGuide": [
-      "fellow citizens and members of gods",
-      "are no longer outsiders"
+      "fellow citizens and members of gods household a"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -77,7 +75,8 @@
   ],
   "themeTitlesSameAsOriginal": [
    "Grace",
-   "Reconciliation"
+   "Reconciliation",
+   "Belonging"
   ],
   "sources": [
    "NIV PDF (book text)",

@@ -3,19 +3,6 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "God is the source of encouragement in every trouble, and the relief Paul has received from him equips him to console others who go through hardship, since Christ's sufferings and his consolation both overflow.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "god is the source of"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
     "text": "Every one of God's promises finds its yes in Christ, and through him believers say amen to God's glory.",
     "risk": "needs_review",
@@ -24,15 +11,17 @@
       "yes in christ and"
      ],
      "OriginalGuide": [
-      "say amen to gods glory",
-      "finds its yes in christ"
+      "finds its yes in christ",
+      "say amen to gods glory"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Comfort"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -164,27 +153,7 @@
   ]
  },
  "7": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Paul, pointing to God's promises, urges the Corinthians to clean up their lives out of reverence for God, and asks them to make room for him and his team, who have wronged nobody.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "out of reverence for god"
-     ],
-     "EverydayScripture": [
-      "urges the corinthians to"
-     ],
-     "OriginalGuide": [
-      "to make room for him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Encouragement",
    "Repentance"

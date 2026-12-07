@@ -218,15 +218,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Paul shows that God's word has not failed, because real belonging to Israel follows his promise, as the stories of Isaac, Jacob and Pharaoh illustrate, and it depends on his mercy rather than human effort.",
+    "text": "Paul insists God's word has not failed, since true Israel is defined by promise, not bloodline, as the stories of Isaac, Jacob and Pharaoh show that God's mercy rests on his own free purpose.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "gods word has not failed because",
-      "mercy rather than human effort"
+      "gods word has not failed",
+      "is defined by promise"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
@@ -314,8 +314,8 @@
       "remnant chosen by grace"
      ],
      "OriginalGuide": [
-      "remnant chosen by grace",
-      "god has not rejected"
+      "god has not rejected",
+      "remnant chosen by grace"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -426,15 +426,15 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "by the holy spirit",
-      "eating and drinking but"
+      "eating and drinking but",
+      "by the holy spirit"
      ],
      "EverydayScripture": [
       "by the holy spirit"
      ],
      "OriginalGuide": [
-      "about righteousness peace and joy",
-      "not about eating and drinking"
+      "not about eating and drinking",
+      "about righteousness peace and joy"
      ]
     },
     "maxSeqSimToOriginal": 0.44,
@@ -488,23 +488,22 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Paul ends the letter by directing all glory to the only wise God, who strengthens believers through the gospel, a plan long hidden and now made known to every nation.",
+    "text": "Paul closes by giving glory through Jesus to the only wise God, who can steady believers by the gospel, a once-hidden plan now made known to every nation.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "to the only wise god"
      ],
      "OriginalGuide": [
-      "glory to the only wise god who"
+      "to the only wise god who"
      ]
     },
-    "maxSeqSimToOriginal": 0.57,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Discernment",
-   "Praise"
+   "Discernment"
   ],
   "sources": [
    "NIV PDF (book text)",

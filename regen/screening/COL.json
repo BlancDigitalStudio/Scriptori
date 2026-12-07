@@ -13,19 +13,6 @@
     },
     "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Paul presents Christ as the visible likeness of the unseen God, the maker and sustainer of everything, and the one whose cross brings peace and reconciles even former enemies, provided they hold firmly to the hope.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "of the unseen god the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -47,9 +34,9 @@
       "not let anyone judge"
      ],
      "OriginalGuide": [
+      "not let anyone judge",
       "look wise but cannot",
-      "let anyone judge them",
-      "not let anyone judge"
+      "let anyone judge them"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -82,23 +69,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Since believers have been raised with Christ, who sits at God's right hand, Paul tells them to aim their desires at the realm above rather than at earthly concerns.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "have been raised with christ"
-     ],
-     "OriginalGuide": [
-      "have been raised with christ",
-      "at gods right hand"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],

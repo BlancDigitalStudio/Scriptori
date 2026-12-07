@@ -39,14 +39,17 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Believers live in expectation of the glorious appearing of the great God and Savior Jesus Christ, and that coming day gives shape to how they conduct themselves now.",
+    "text": "Believers wait eagerly for the glorious appearing of the great God and Savior Jesus Christ, who gave himself to cleanse a people of his own, eager to do good.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "great god and savior jesus christ"
+     ],
+     "OriginalGuide": [
+      "eager to do good"
      ]
     },
-    "maxSeqSimToOriginal": 0.14,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": [
      "the glorious appearing of the great god and"
     ]

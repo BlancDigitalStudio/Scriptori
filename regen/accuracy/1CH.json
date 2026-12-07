@@ -89,24 +89,7 @@
  },
  "12": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "d8df859ce8d5",
-  "resolutions": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "action": "rewrite",
-    "note": "v40 says those nigh them brought food, not people from far away",
-    "at": "2026-12-07T06:49:33.585587+00:00"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "action": "reject",
-    "note": "v40 says those nigh them, 'even unto Issachar and Zebulun and Naphtali', brought food; 'even unto' means as far as, so 'from as far as Issachar, Zebulun and Naphtali' matches the verse",
-    "at": "2026-12-07T06:49:33.585587+00:00"
-   }
-  ]
+  "contentHash": "10e3ad6dc303"
  },
  "13": {
   "status": "ok",

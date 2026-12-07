@@ -60,6 +60,19 @@
     },
     "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "God says he will draw Israel into the wilderness and speak words of comfort to her, turning the valley of Achor into a door of hope.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "turning the valley of achor into a door of hope"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.52,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -87,18 +100,23 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Hosea is told to love a woman who is adulterous and loved by someone else, which mirrors how the LORD loves an Israel that chases other gods.",
-    "risk": "needs_review",
+    "text": "Hosea is sent to love a woman who is loved by another and unfaithful, just as the LORD keeps loving Israel while it turns to other gods.",
+    "risk": "elevated",
     "matches": {
+     "NIV": [
+      "is loved by another and"
+     ],
      "OriginalGuide": [
-      "hosea is told to love a woman"
+      "just as the lord keeps loving israel while"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Faithful Love"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -241,7 +259,7 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The call to work up the unplowed ground and sow righteousness describes real change as urgent effort, because now is the time to seek the LORD until he sends righteousness down like rain.",
+    "text": "The prophet calls Israel to cultivate righteousness like a farmer breaking up neglected soil, because now is the time to seek the LORD until he sends righteousness down like rain.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -251,7 +269,7 @@
       "time to seek the lord until he"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -277,19 +295,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The scattered will hurry back, trembling like birds from Egypt and Assyria, and the LORD promises to settle them in their own houses again.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "trembling like birds from egypt"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],
