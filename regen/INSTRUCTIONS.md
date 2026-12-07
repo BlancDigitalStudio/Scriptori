@@ -5,7 +5,7 @@ biblical scholar and pastor. For each assigned chapter, write `mainIdeas`, `keyT
 
 ## Sources — strict
 - ONLY source: the KJV text, printed by `python3 regen/scripts/kjv.py <OSIS> <first> [last]`
-  (extracted from bible_versions/public_domain/kjv.pdf). Read the WHOLE chapter before writing.
+  (extracted from bible_versions/public_domain/kjv.pdf). Read the WHOLE chapter before writing (one chapter per call if output is long; page long chapters with `| sed -n 1,90p` etc.). Never write from memory; if you cannot read the text, stop and report it.
 - Your counts/null pattern come from `regen/specs/<OSIS>.json` (numbers only).
 - Do NOT open, read, grep or list anything in `study_guide/`, `ScriptoriKit/Sources/ScriptoriKit/Resources/Guides/`,
   any NIV/other-translation file, other Bible versions (ASV/WEB/YLT), the internet, or git history.

@@ -19,3 +19,6 @@ INDEPENDENTLY from the KJV. Follow every rule in regen/INSTRUCTIONS.md (read it 
 {"3": [{"field": "keyTakeaways", "index": 2, "text": "...", "refs": "19-20"},
        {"field": "themes", "index": 1, "title": "Assurance", "summary": "...", "refs": "20"}]}
 JSON`
+- MANDATORY: read the KJV text of every chapter before writing its items. Print ONE chapter per call; if a
+  long chapter is truncated, read it in parts, e.g. `python3 regen/scripts/kjv.py PSA 119 | sed -n 1,90p`.
+  Never write from memory. If you cannot read the KJV text, stop and report it instead of writing items.

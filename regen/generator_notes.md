@@ -363,3 +363,6 @@
 - NAM 1 vengeance on Nineveh's cruelty; 1:15 ~ Isa 52:7; 2:7 Huzzab uncertain; 3:5-6 city imagery not for individuals.
 - HAB 1:5 (Acts 13:41); 2:4 (Rom 1:17, Gal 3:11, Heb 10:38); 3 obscure terms.
 - ZEP day of the LORD no timeline; oracles not applied to modern nations.
+
+## Process incident
+- A Psalms fix agent (round 3) reported writing 76 replacement items without reading the KJV text. Those items were treated as invalid and re-queued for independent regeneration from the KJV (regen/fix_tasks/PSA.json).
