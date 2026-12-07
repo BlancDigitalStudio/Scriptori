@@ -32,165 +32,12 @@
    ]
   }
  },
- "3": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "13-21"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Nicodemus, a respected Pharisee, visits Jesus at night and learns that no one can see God's kingdom without a new birth brought about by the Spirit.",
-    "When his followers worry that crowds are leaving for Jesus, John the Baptist rejoices like a groom's friend and says Jesus must grow greater while he becomes less."
-   ],
-   "keyTakeaways": [
-    "Spiritual life is not something even a learned religious leader can produce by effort or knowledge; it is a fresh start that comes from God's Spirit.",
-    "The motive behind God sending his Son is love for the whole world, and his purpose was rescue, not to pile up condemnation on people.",
-    "People sometimes avoid Jesus not because evidence is lacking but because they would rather keep their actions hidden; honesty about ourselves draws us toward the light.",
-    "Nicodemus came with honest questions, and Jesus engaged him patiently, showing that sincere seeking and even confusion have a place on the road to faith.",
-    "John the Baptist found joy, not jealousy, in seeing Jesus gain followers, a healthy example for anyone tempted to compare their influence with others."
-   ],
-   "themes": [
-    {
-     "title": "New Birth",
-     "summary": "In verse 3 Jesus tells Nicodemus that a person needs to be born anew before they can even see the kingdom of God."
-    },
-    {
-     "title": "God's Love",
-     "summary": "Verse 16 explains that God's love for the world moved him to give his one and only Son so believers would have unending life."
-    },
-    {
-     "title": "Humility",
-     "summary": "In verse 30 John the Baptist says that Jesus' importance must keep growing while his own shrinks."
-    }
-   ]
-  }
- },
- "4": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "23, 21, 24",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Tired and thirsty at Jacob's well in Samaria, Jesus asks a Samaritan woman for a drink and offers her a lasting inner spring of life, then gently exposes her troubled history of relationships.",
-    "When the woman raises the old dispute over the right mountain for worship, Jesus says the Father seeks worshippers who come in spirit and truth, and he openly reveals himself as the Messiah.",
-    "Back in Cana, a royal official begs Jesus to heal his dying son; Jesus simply says the boy will live, and the man trusts him and later finds his son recovered at that very hour."
-   ],
-   "keyTakeaways": [
-    "Jesus crossed ethnic, religious and social lines that others kept firmly in place, treating a Samaritan woman with a shady reputation as someone worth a real conversation.",
-    "The things people chase to fill their inner emptiness tend to leave them thirsty again, while what Jesus offers satisfies from the inside out.",
-    "Worship is less about the correct location and more about approaching God honestly, with a heart that is alive to him and aligned with what is true.",
-    "A person with a messy past can become a powerful witness; the woman's simple invitation to come and see brought her whole town to meet Jesus.",
-    "Faith sometimes means walking away with nothing but a promise, as the official did, trusting Jesus' word before seeing any evidence that it came true."
-   ],
-   "themes": [
-    {
-     "title": "Living Water",
-     "summary": "In verse 14 Jesus promises that the water he gives becomes a fountain inside a person, bubbling up toward life that never ends."
-    },
-    {
-     "title": "Trusting Faith",
-     "summary": "Verse 50 shows the official taking Jesus at his word that his son would live and setting off home before seeing any proof."
-    }
-   ]
-  }
- },
- "5": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "10-30"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "24-25"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "At the pool of Bethesda, Jesus heals a man who had been disabled for thirty-eight years, telling him to pick up his mat and walk, which happens on the Sabbath.",
-    "Jesus lists the witnesses who back his claims, including John the Baptist, his own works, the Father and the Scriptures, yet his listeners still refuse to come to him for life."
-   ],
-   "keyTakeaways": [
-    "Jesus noticed a man who had been waiting for decades with no one to help him, a sign that he sees the people everyone else steps past.",
-    "Rule keeping can become so important that people miss a miracle right in front of them; the leaders cared more about a carried mat than a healed man.",
-    "It is possible to study Scripture closely and still miss its point; Jesus said the Scriptures testify about him, yet his hearers would not come to him.",
-    "Craving approval from other people can block faith, because a heart fixed on human praise struggles to value the honor that comes from God alone."
-   ],
-   "themes": [
-    {
-     "title": "Healing",
-     "summary": "Verses 8-9 show Jesus telling a man disabled for thirty-eight years to stand, take his bed and walk, and he does so at once."
-    },
-    {
-     "title": "Divine Sonship",
-     "summary": "Verse 19 has Jesus explaining that the Son does nothing on his own but does exactly what he sees the Father doing."
-    },
-    {
-     "title": "Eternal Life",
-     "summary": "In verse 24 Jesus says that whoever hears his word and believes the Sender possesses everlasting life and has moved from death into life."
-    }
-   ]
-  }
- },
- "6": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "22-71"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "35, 48-51",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Near Passover, Jesus feeds a crowd of about five thousand men from a boy's five barley loaves and two fish, then slips away when the people want to force him to be king.",
-    "That night Jesus comes to his frightened disciples walking on the stormy sea, tells them not to fear, and the boat immediately reaches the shore."
-   ],
-   "keyTakeaways": [
-    "Small, ordinary resources handed over to Jesus can become far more than expected; a boy's lunch fed thousands with leftovers to spare.",
-    "People can follow Jesus for what they hope to get from him rather than for who he is, and he gently but firmly points them beyond full stomachs to lasting life.",
-    "Jesus redefined the work God wants from people: before anything else, it is to trust the One the Father has sent.",
-    "Jesus promised that anyone who comes to him will not be turned away, a steady comfort for those who fear they are too far gone.",
-    "Even when Jesus' teaching is hard to grasp and others walk away, honest faith can say with Peter that his words alone lead to eternal life."
-   ],
-   "themes": [
-    {
-     "title": "Provision",
-     "summary": "Verses 11-13 show Jesus giving thanks and distributing a few loaves and fish until everyone is full and twelve baskets of leftovers remain."
-    },
-    {
-     "title": "Commitment",
-     "summary": "Verse 68 records Peter answering that there is nowhere else to turn, since Jesus holds the words that bring eternal life."
-    }
-   ]
-  }
- },
  "7": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 2,
     "refs": "37-53"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "3-5"
    }
   ],
   "keep": {
@@ -199,6 +46,7 @@
     "Teaching in the temple, Jesus says his message comes from the One who sent him and challenges leaders who want him dead for healing on the Sabbath, while people debate whether he could be the Christ."
    ],
    "keyTakeaways": [
+    "Jesus' own brothers urged him to seek publicity yet did not believe in him; being near Jesus, or related to him, is not the same as trusting him.",
     "Jesus said that a person willing to do God's will would come to recognize whether his teaching is from God, linking real understanding to an open, obedient heart.",
     "Snap judgments based on surface impressions can be badly wrong; Jesus called people to weigh things fairly and rightly rather than by appearances.",
     "Jesus' offer is wide open: anyone who is thirsty may come, and he promises that the Spirit will flow through those who trust him.",
@@ -256,62 +104,12 @@
    ]
   }
  },
- "9": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-12"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "35-41"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The Pharisees question the healed man and his frightened parents, argue over a Sabbath healing, and finally throw the man out when he insists Jesus must come from God."
-   ],
-   "keyTakeaways": [
-    "Suffering is not always a direct punishment for someone's sin; Jesus refused that simple explanation and pointed instead to what God could do in the situation.",
-    "You do not need every answer to speak honestly about what Jesus has done; the man could not settle the theological debate, but he knew he once could not see and now he could.",
-    "Fear of social or religious consequences can keep people silent, as it did with the man's parents, who would not speak up for fear of being expelled.",
-    "When people are pushed out for their honesty about Jesus, he goes looking for them, as he sought out the man who had been thrown out.",
-    "Spiritual blindness is most dangerous when people are certain they already see; admitting our need is where real sight begins."
-   ],
-   "themes": [
-    {
-     "title": "Suffering",
-     "summary": "In verse 3 Jesus says the man's blindness came not from his or his parents' sin but so God's work could be seen in him."
-    },
-    {
-     "title": "Testimony",
-     "summary": "Verse 25 shows the healed man admitting what he does not know, yet holding firmly to the one fact he does: he was blind and now sees."
-    },
-    {
-     "title": "Spiritual Blindness",
-     "summary": "Verse 41 has Jesus telling the Pharisees that their guilt stays precisely because they insist they can see."
-    }
-   ]
-  }
- },
  "10": {
   "replace": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-10"
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "refs": "11-21"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "refs": "27-29"
    },
    {
     "field": "themes",
@@ -322,13 +120,15 @@
   ],
   "keep": {
    "mainIdeas": [
+    "Jesus describes a sheepfold in which the shepherd enters by the gate and sheep know his voice, then calls himself the gate, in contrast to thieves who only steal and destroy.",
     "At the winter Feast of Dedication, Jesus says no one can snatch his sheep from his or the Father's hand and claims oneness with the Father, so opponents try to stone him and he withdraws beyond the Jordan."
    ],
    "keyTakeaways": [
     "Jesus knows his followers personally, calling each by name, which means faith is a relationship with someone who knows us and not merely a set of ideas.",
     "Many voices compete for our loyalty, and some only take from people; Jesus came so that people could have life in rich abundance.",
     "Jesus' death was not an accident or a defeat forced on him; he said he laid down his life freely and had authority to take it back.",
-    "Jesus spoke of other sheep beyond the original fold, hinting that his flock would be wider than the people listening to him expected."
+    "Jesus spoke of other sheep beyond the original fold, hinting that his flock would be wider than the people listening to him expected.",
+    "Jesus pictures his followers as listening and following, held securely in the hands of both himself and the Father, so that no outside power can pull them away."
    ],
    "themes": [
     {
@@ -348,23 +148,6 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "18-44"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "3, 5-6"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "25, 26, 43-44",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "51, 50, 52",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -373,6 +156,7 @@
     "The miracle leads many to believe but alarms the council; the high priest Caiaphas says one man should die for the nation, and from then on the leaders plot Jesus' death."
    ],
    "keyTakeaways": [
+    "Jesus loved Mary, Martha and Lazarus, yet stayed away two more days; a delay that feels like neglect can still sit inside his care and larger purposes.",
     "Jesus received the raw honesty of both sisters, who each told him their brother would have lived if he had come sooner, showing that grief and faith can be spoken together.",
     "Jesus wept at the tomb even though he knew he was about to raise Lazarus, revealing that he truly feels the sorrow of death alongside those who grieve.",
     "Jesus offers more than a future hope; he presents himself as the source of resurrection life, so that trusting him reaches beyond death itself.",
@@ -380,8 +164,16 @@
    ],
    "themes": [
     {
+     "title": "Resurrection",
+     "summary": "Jesus told Martha that he himself is the source of rising and living, a claim he backed by summoning Lazarus from the tomb still wrapped in grave cloths."
+    },
+    {
      "title": "Compassion",
      "summary": "Verse 35 records that Jesus broke into tears at Lazarus's grave, which onlookers took as proof of his love."
+    },
+    {
+     "title": "Substitution",
+     "summary": "Caiaphas argued that one man dying for the people was better than the nation perishing, and John adds that this death would also gather God's scattered children."
     }
    ]
   }
@@ -461,32 +253,16 @@
  "14": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "5-14"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "1, 2-3",
-    "summary": "sentence"
-   },
-   {
     "field": "themes",
     "index": 1,
     "refs": "6, 7, 9",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "26, 16-17",
     "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
     "Jesus calms his anxious disciples by saying he is going to prepare a place for them in his Father's house and will return to take them to be with him.",
+    "Thomas asks about the way, and Jesus says he is the way to the Father; Philip asks to see the Father, and Jesus replies that knowing him is seeing the Father, and promises answered prayer in his name.",
     "Jesus promises another Helper, the Spirit of truth, who will live in his followers and teach them, and he leaves them a peace unlike anything the world offers."
    ],
    "keyTakeaways": [
@@ -496,7 +272,16 @@
     "Love for Jesus and obedience to him go together; Jesus linked keeping his words with the Father and Son making their home with that person.",
     "The peace Jesus offers does not depend on calm circumstances, since he gave it on the night before his arrest while his friends were afraid."
    ],
-   "themes": []
+   "themes": [
+    {
+     "title": "Assurance",
+     "summary": "Jesus told his anxious disciples to calm their hearts, since his Father's house has many rooms and he would go ahead to prepare a place and come back for them."
+    },
+    {
+     "title": "Holy Spirit",
+     "summary": "The Father would send, at Jesus' request and in his name, a Helper called the Spirit of truth, who would teach the disciples and remind them of what Jesus had said."
+    }
+   ]
   }
  },
  "16": {
@@ -505,12 +290,6 @@
     "field": "mainIdeas",
     "index": 1,
     "refs": "8-15"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "33, 32",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -533,6 +312,10 @@
     {
      "title": "Joy from Sorrow",
      "summary": "Verse 21 compares the disciples' grief to a woman in labor whose pain is forgotten in her joy once her child is born."
+    },
+    {
+     "title": "Peace",
+     "summary": "Jesus told his scattering disciples that he had spoken so they could find peace in him, since the world brings trouble but he has already overcome it."
     }
    ]
   }
@@ -543,16 +326,6 @@
     "field": "mainIdeas",
     "index": 0,
     "refs": "1-5"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "6-19"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "15-16"
    },
    {
     "field": "themes",
@@ -575,10 +348,12 @@
   ],
   "keep": {
    "mainIdeas": [
+    "Jesus prays for the disciples the Father gave him, asking that they be guarded and kept from the evil one, made holy by truth, and sent into the world as he was.",
     "Jesus also prays for all future believers, asking that they be one as he and the Father are one so the world will believe, and that they will one day be with him to see his glory."
    ],
    "keyTakeaways": [
     "Eternal life is described here not mainly as endless time but as a relationship of truly knowing God and the Son he sent.",
+    "Jesus did not ask for his followers to be pulled out of the world but to be protected within it, since they belong to him while still living among people who do not.",
     "God's word is the means by which he shapes and sets apart his people, so staying close to it matters for growing in holiness.",
     "Hours before his arrest, Jesus prayed for people who would believe in the future, meaning later believers were on his heart that night.",
     "The unity of Jesus' followers is meant to be a visible sign to the world that the Father sent him and loves them, so division among believers is no small matter."
@@ -589,11 +364,6 @@
  "18": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "28-40"
-   },
-   {
     "field": "themes",
     "index": 2,
     "refs": "37, 38",
@@ -603,7 +373,8 @@
   "keep": {
    "mainIdeas": [
     "In a garden across the Kidron valley, Jesus steps forward to meet Judas and the arresting soldiers, who fall back when he identifies himself; he protects his disciples and tells Peter to put away his sword.",
-    "While Jesus is questioned and struck before the high priest's household, Peter, warming himself by a fire in the courtyard, three times denies being his disciple, and a rooster crows."
+    "While Jesus is questioned and struck before the high priest's household, Peter, warming himself by a fire in the courtyard, three times denies being his disciple, and a rooster crows.",
+    "The leaders bring Jesus to Pilate but will not enter the Roman headquarters; Pilate learns Jesus' kingdom is not of this world, finds no fault, and offers to release Barabbas, whom the crowd chooses instead."
    ],
    "keyTakeaways": [
     "Jesus was not captured helplessly; he went out to meet his captors, showed his authority, and still chose to drink the cup his Father had given him.",
@@ -660,55 +431,12 @@
    ]
   }
  },
- "20": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-10"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "21, 22",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Weeping outside the tomb, Mary mistakes the risen Jesus for the gardener until he speaks her name, and he sends her to tell the disciples he is going up to his Father and theirs.",
-    "Jesus appears to the frightened disciples behind locked doors, gives them peace and the Spirit and sends them out; a week later doubting Thomas sees his wounds and confesses him as Lord and God."
-   ],
-   "keyTakeaways": [
-    "The first person to meet the risen Jesus was a grieving woman, and he trusted her to carry the news to the others, honoring someone the culture often overlooked.",
-    "Jesus can be near even when grief keeps us from recognizing him; Mary's sorrow turned to recognition the moment he called her by name.",
-    "Jesus met his fearful friends with peace rather than blame, even though they had abandoned him, and then entrusted them with his mission.",
-    "Honest doubt was not rejected; Jesus met Thomas where he was and invited him to look and touch, leading him to a bold confession of faith.",
-    "John says plainly why he wrote his book: so readers would believe Jesus is the Christ and Son of God and find life by trusting him."
-   ],
-   "themes": [
-    {
-     "title": "Resurrection",
-     "summary": "Verses 6-8 describe the burial linens lying in place and the head cloth folded apart, and the other disciple seeing this and believing."
-    },
-    {
-     "title": "Doubt and Faith",
-     "summary": "In verse 29 Jesus tells Thomas that he believed because he saw, and pronounces a blessing on those who believe without seeing."
-    }
-   ]
-  }
- },
  "21": {
   "replace": [
    {
     "field": "mainIdeas",
     "index": 1,
     "refs": "15-19"
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "15-17"
    }
   ],
   "keep": {
@@ -719,6 +447,7 @@
    "keyTakeaways": [
     "The risen Jesus cared about his friends' ordinary needs, cooking fish and bread for tired fishermen, which shows his concern reaches into everyday life.",
     "Failure does not have to be the end of someone's story with Jesus; Peter, who had denied him three times, was given three chances to affirm his love and a renewed calling.",
+    "Each time Peter said he loved Jesus, Jesus tied that love to feeding and tending people, which suggests devotion is meant to show itself in practical care for others.",
     "Comparing our path with someone else's is a distraction; Jesus redirected Peter's curiosity about another disciple back to his own call to follow."
    ],
    "themes": [

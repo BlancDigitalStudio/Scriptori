@@ -104,8 +104,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "streams that dry up",
-      "friends to streams that"
+      "friends to streams that",
+      "streams that dry up"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -169,24 +169,9 @@
     },
     "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Job describes God as the one who alone stretched out the sky, walks over the sea's waves, set the constellations, and performs marvels too many and too deep for anyone to grasp.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "job describes god as the one who alone"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.54,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Divine Power"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -276,14 +261,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Job asks his friends whether dishonest arguments in God's defense are acceptable, and warns that God will rebuke them for favoritism and for treating the matter as casually as one person fooling another.",
+    "text": "Job asks his friends whether they would speak crookedly and deceitfully for God's sake, warning that hidden favoritism will earn them a rebuke from God.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "job asks his friends whether"
+      "job asks his friends whether they"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],
@@ -547,55 +532,39 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Job says the heavens tremble and the sea is stilled at God's command, yet all this is only the edge of his ways, a faint whisper of his full power.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "a faint whisper of his full power"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Nothing is hidden from God, not even the realm of the dead; his knowledge reaches places no human can see.",
+    "text": "Job says the realm of the dead lies fully exposed before God, a reminder that no place, not even death itself, lies beyond his sight.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "even the realm of the dead"
+      "the realm of the dead lies"
      ]
     },
-    "maxSeqSimToOriginal": 0.37,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Job says God spreads the northern sky over empty space and suspends the earth on nothing.",
-    "risk": "elevated",
+    "text": "Job declares that God stretches the northern sky over empty space, hangs the earth on nothing, holds water in clouds, and shatters the sea's proud monster.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "over empty space and"
+      "hangs the earth on nothing",
+      "god stretches the northern"
      ]
     },
-    "maxSeqSimToOriginal": 0.69,
+    "maxSeqSimToOriginal": 0.57,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "After listing God's wonders, Job says these are only the fringes of his ways, a whisper compared with his thunderous power.",
+    "text": "Job concludes that all these marvels are only the outskirts of God's ways, a faint whisper compared with the thunder of his might that nobody can fully grasp.",
     "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "job says these are only the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -608,19 +577,6 @@
  },
  "27": {
   "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Job refuses to confess sins he did not commit just to end the argument; honesty before God matters more than appearing humble.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "job refuses to confess sins he did not commit"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -701,14 +657,18 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Job says those he once looked down on now sing mocking songs about him, keep their distance, and even spit in his face.",
-    "risk": "needs_review",
+    "text": "Job says men from despised families now sing taunting songs about him, keep their distance, and do not hesitate to spit in his face.",
+    "risk": "elevated",
     "matches": {
+     "NIV": [
+      "do not hesitate to spit in"
+     ],
      "OriginalGuide": [
-      "him keep their distance and"
+      "him keep their distance and do not hesitate to spit in his",
+      "keep their distance and do not hesitate to spit in his face"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.73,
     "kjvQuote": []
    },
    {
@@ -771,7 +731,7 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Elihu argues that understanding comes from the breath of the Almighty within a person, not automatically from seniority, since neither the prominent nor the elderly are always discerning.",
+    "text": "Elihu argues that understanding comes from the breath of the Almighty within a person, so gray hair does not guarantee insight or sound judgment.",
     "risk": "elevated",
     "matches": {
      "NIV": [
@@ -781,7 +741,7 @@
       "understanding comes from the breath of the almighty"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -818,21 +778,7 @@
   ]
  },
  "34": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Elihu says God shows no partiality to princes or the wealthy over the poor, since he made them all, and powerful people can be removed suddenly at night.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "shows no partiality to princes"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.18,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Divine Justice"
   ],
@@ -898,25 +844,7 @@
   ]
  },
  "38": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The LORD asks Job where he stood when the earth's foundation was set, who measured it and laid its cornerstone while the morning stars sang and heavenly beings cheered.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "while the morning stars sang"
-     ],
-     "OriginalGuide": [
-      "when the earths foundation was",
-      "asks job where he"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Creation"
   ],

@@ -84,22 +84,11 @@
     },
     "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Instead of hating enemies, Jesus' followers are to love them, bless them and pray for those who mistreat them, imitating the Father who sends sun and rain on everyone.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "the father who sends sun and rain on"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Enemy Love"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -132,27 +121,7 @@
   ]
  },
  "7": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Treating others the way we would want to be treated sums up the Law and the Prophets, giving a practical test that cuts through endless debates about rules.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "sums up the law and the prophets"
-     ],
-     "EverydayScripture": [
-      "the law and the prophets"
-     ],
-     "OriginalGuide": [
-      "want to be treated sums up the law and the prophets"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.65,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Obedience",
    "Discernment"
@@ -211,41 +180,9 @@
  "9": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Jesus forgives and heals a paralyzed man despite the scribes' objection, then calls the tax collector Matthew and eats with sinners, telling critics he came for the sick.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "jesus forgives and heals a paralyzed man"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "To show he has authority on earth to forgive sins, Jesus tells the paralyzed man to stand up and carry his bed home, and the man does.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "has authority on earth to forgive sins"
-     ],
-     "EverydayScripture": [
-      "jesus tells the paralyzed man to stand up and"
-     ],
-     "OriginalGuide": [
-      "the paralyzed man to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
-    "text": "Answering critics of his dinner with tax collectors and sinners, Jesus compares himself to a doctor, who is needed by the sick rather than the healthy.",
+    "text": "When Pharisees object to his dinner with tax collectors and sinners, Jesus answers that doctors serve the sick and that God cares more about compassion than ritual offerings.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -255,27 +192,28 @@
       "with tax collectors and sinners"
      ]
     },
-    "maxSeqSimToOriginal": 0.23,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Seeing worn-out crowds wandering like sheep without a shepherd, Jesus tells his disciples the harvest is huge and asks them to pray for more workers.",
+    "text": "Seeing crowds worn out and aimless like sheep without a shepherd, Jesus is moved with pity and tells his disciples the harvest is huge but workers are few, so they should ask for more.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "like sheep without a shepherd",
       "his disciples the harvest is"
+     ],
+     "OriginalGuide": [
+      "crowds worn out and"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Forgiveness",
-   "Mercy",
    "Compassion"
   ],
   "sources": [
@@ -298,23 +236,6 @@
     },
     "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The twelve are authorized and sent to announce that the kingdom of heaven is near, healing the sick and driving out spirits as they go.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the kingdom of heaven is near"
-     ],
-     "EverydayScripture": [
-      "that the kingdom of heaven is near",
-      "healing the sick and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -332,57 +253,27 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "John, imprisoned, sends disciples to ask whether Jesus is the expected one, and Jesus answers by pointing to the healings and good news for the poor, blessing those who do not stumble over him.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "to ask whether jesus is the expected one",
-      "answers by pointing to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Jesus rebukes Chorazin, Bethsaida and Capernaum for ignoring his miracles, thanks the Father for revealing truth to the humble, and invites the weary to come to him for rest.",
+    "text": "John, in prison, hears about Jesus' works and sends disciples to ask whether he is the expected one; Jesus points to healings and good news for the poor, and warns against stumbling over him.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "the father for revealing"
-     ],
      "OriginalGuide": [
-      "invites the weary to come to him"
+      "is the expected one jesus points to"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "From prison, John sends messengers asking whether Jesus is truly the one who was to come or whether to wait for someone else, and Jesus replies by pointing to what is happening.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "the one who was to come or whether"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Jesus thanks the Father for hiding these things from the clever and disclosing them to the childlike, and says only the Son and those he chooses truly know the Father.",
+    "text": "Jesus thanks the Father for hiding these things from the self-assured while showing them to the childlike, and says that knowing the Father comes only through the Son.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "for hiding these things from the"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],
@@ -481,7 +372,7 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Near Caesarea Philippi, Peter declares that Jesus is the Christ, the Son of the living God, and Jesus says this was revealed by the Father and promises to build his church.",
+    "text": "At Caesarea Philippi, after the disciples report popular guesses, Peter declares Jesus the Christ, the Son of the living God, and Jesus responds by naming Peter the rock for his church and then asks for silence.",
     "risk": "elevated",
     "matches": {
      "NIV": [
@@ -491,7 +382,7 @@
       "the son of the living god"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": [
      "the christ the son of the living god and jesus"
     ]
@@ -515,17 +406,18 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "From this point Jesus starts explaining that he must go to Jerusalem, suffer at the hands of the leaders, be killed, and rise on the third day.",
+    "text": "When Jesus explains that he must go to Jerusalem, be killed by the leaders and rise on the third day, Peter objects, and Jesus says Peter is thinking like people rather than like God.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "that he must go to jerusalem"
      ],
      "EverydayScripture": [
-      "that he must go to jerusalem"
+      "that he must go to jerusalem",
+      "jesus explains that he"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
    }
   ],
@@ -539,70 +431,33 @@
  "17": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "On a high mountain Jesus is transformed in shining glory before Peter, James and John, Moses and Elijah appear, and the Father's voice calls Jesus his beloved Son and tells them to listen to him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "tells them to listen to him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "On the mountain Jesus is changed before three disciples, his face shining like the sun and his clothes bright as light.",
-    "risk": "elevated",
+    "text": "Jesus' face shines like the sun and his clothes turn dazzling white while Moses and Elijah appear and talk with him before three astonished disciples.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "like the sun and his clothes"
      ],
      "OriginalGuide": [
-      "his face shining like the sun and his clothes"
+      "like the sun and his clothes"
      ]
     },
-    "maxSeqSimToOriginal": 0.65,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "A voice from a bright cloud names Jesus as the beloved Son who pleases the Father and commands the disciples to hear him.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "a voice from a bright cloud"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.64,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Jesus tells the disciples that faith even as small as a mustard seed could order a mountain to move.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "as small as a mustard seed"
-     ],
-     "EverydayScripture": [
-      "jesus tells the disciples that faith"
-     ],
-     "OriginalGuide": [
-      "that faith even as small as a mustard seed"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
+    "text": "From a bright cloud the Father names Jesus his beloved Son and tells the three to listen to him, and when the cloud lifts only Jesus remains.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Divine Glory",
-   "Listening"
+   "Faith"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -637,35 +492,6 @@
     },
     "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Jesus says whoever takes the low place like this little child is the greatest in heaven's kingdom.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "child is the greatest in"
-     ],
-     "OriginalGuide": [
-      "little child is the greatest in"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.65,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "A man with a hundred sheep leaves the ninety-nine on the hills to search for the single one that has wandered off.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the ninety nine on the hills"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -679,24 +505,7 @@
   ]
  },
  "19": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Jesus welcomes little children whom the disciples try to turn away, saying the kingdom belongs to people like them, and he lays his hands on them.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "lays his hands on"
-     ],
-     "OriginalGuide": [
-      "children whom the disciples try to turn away"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Marriage"
   ],
@@ -711,28 +520,21 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Jesus says the Son of man came to serve rather than be served and to give his life as a ransom for many.",
+    "text": "Jesus says anyone wanting to be great among his followers must act as a servant, just as he came to serve and to give his life as a payment freeing many.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "and to give his life as a ransom for many",
-      "the son of man came"
-     ],
-     "EverydayScripture": [
-      "came to serve rather than be served and"
+      "to serve and to give his life as a"
      ],
      "OriginalGuide": [
-      "and to give his life as a ransom for many",
-      "the son of man came to serve"
+      "came to serve and to give his life as a"
      ]
     },
-    "maxSeqSimToOriginal": 0.85,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [
-   "Servant Leadership"
-  ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -741,19 +543,6 @@
  },
  "21": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "In the temple Jesus drives out the traders, heals the blind and lame, and welcomes children's praise; the next morning he curses a fruitless fig tree and teaches about faith in prayer.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "the temple jesus drives out the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.19,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 1,
@@ -792,27 +581,32 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Jesus points out that God calls himself the God of Abraham, Isaac and Jacob, the God of the living, not of the dead.",
-    "risk": "elevated",
+    "text": "Jesus tells the Sadducees they misunderstand Scripture and God's power, since God calling himself the God of Abraham, Isaac and Jacob shows he is God of the living.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "the god of abraham isaac and jacob"
+      "the god of abraham isaac and jacob",
+      "is god of the living"
      ]
     },
-    "maxSeqSimToOriginal": 0.62,
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The first and greatest command, Jesus says, is to love the Lord your God with your whole heart, soul and mind.",
-    "risk": "elevated",
+    "text": "Asked for the greatest commandment, Jesus names loving the Lord with heart, soul and mind, then a second like it, loving your neighbor as yourself, as the support for all the Law and Prophets.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "love the lord your god with"
+      "your neighbor as yourself"
+     ],
+     "EverydayScripture": [
+      "loving your neighbor as yourself",
+      "loving the lord with"
      ]
     },
-    "maxSeqSimToOriginal": 0.63,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    }
   ],
@@ -828,29 +622,20 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Jesus grieves over Jerusalem, which kills the prophets, saying he longed to gather its people like a hen gathers chicks, but they refused, and their house will be left desolate.",
+    "text": "Jesus mourns over Jerusalem, which kills the prophets sent to it, saying he longed to gather its people like a hen with chicks, but they refused, so their house is left abandoned until they welcome him.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "jerusalem which kills the prophets",
-      "like a hen gathers"
+      "jerusalem which kills the prophets"
      ]
     },
-    "maxSeqSimToOriginal": 0.59,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Jesus laments that he often wanted to gather Jerusalem's children as a hen shelters her chicks, but they would not let him.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Hypocrisy"
+   "Hypocrisy",
+   "Lament"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -893,18 +678,9 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "Jesus' first answer to the disciples' question is a warning to watch out so that nobody leads them astray.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 1,
-    "text": "Jesus says the person who holds firm all the way to the end will be saved.",
-    "risk": "elevated",
+    "text": "Amid arrests, worldwide hatred, betrayal among believers and love growing cold as lawlessness spreads, Jesus says the person who holds out to the end will be saved.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "to the end will be saved"
@@ -913,7 +689,7 @@
       "to the end will be saved"
      ]
     },
-    "maxSeqSimToOriginal": 0.73,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    },
    {
@@ -931,8 +707,6 @@
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Discernment",
-   "Endurance",
    "Watchfulness"
   ],
   "sources": [
@@ -942,21 +716,7 @@
   ]
  },
  "25": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "All ten bridesmaids fell asleep, but only some had prepared for a long wait; being ready for Jesus is something no one can borrow from someone else at the last minute.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "from someone else at the last"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Readiness"
   ],
@@ -1057,19 +817,20 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Jesus sends his followers out to every nation to teach people to follow him, baptizing them in the name of Father, Son and Holy Spirit.",
-    "risk": "elevated",
+    "text": "The risen Jesus sends his followers to make disciples among all nations, to teach them to keep everything he commanded, and promises to remain with them to the end of the age.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "baptizing them in the name of"
+      "the end of the age"
+     ],
+     "EverydayScripture": [
+      "end of the age"
      ],
      "OriginalGuide": [
-      "baptizing them in the name of",
-      "father son and holy spirit",
-      "jesus sends his followers"
+      "jesus sends his followers to"
      ]
     },
-    "maxSeqSimToOriginal": 0.71,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],

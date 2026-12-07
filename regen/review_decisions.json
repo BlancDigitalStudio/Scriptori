@@ -749,6 +749,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:0:44fc34484f": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "bethel jericho and the jordan"
+    ],
+    "OriginalGuide": [
+     "elisha swore by the"
+    ]
+   }
   }
  },
  "2KI.3": {
@@ -1374,6 +1387,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:0:c71e91aa2e": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "a daughter named tamar"
+    ],
+    "OriginalGuide": [
+     "born in hebron during his seven"
+    ]
+   }
   }
  },
  "1CH.4": {
@@ -1431,6 +1457,20 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:2:4c3dab03d5": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "as issachar zebulun and naphtali",
+     "neighbors from as far"
+    ],
+    "OriginalGuide": [
+     "neighbors from as far as issachar zebulun and naphtali"
+    ]
+   }
   }
  },
  "1CH.14": {
@@ -1707,6 +1747,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:1:5b539f694e": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "the ark of the lord"
+    ],
+    "OriginalGuide": [
+     "pharaohs daughter out of davids"
+    ]
+   }
   }
  },
  "2CH.9": {
@@ -1887,6 +1940,20 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:2ae51e9489": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "priests levites singers gatekeepers and temple servants",
+     "excluded from the priesthood"
+    ],
+    "OriginalGuide": [
+     "who could not prove their ancestry"
+    ]
+   }
   }
  },
  "EZR.3": {
@@ -1977,6 +2044,20 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:0:00f6e971aa": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "in jerusalem and the rest of the people",
+     "the holy city while"
+    ],
+    "OriginalGuide": [
+     "leaders settle in jerusalem and"
+    ]
+   }
   }
  },
  "NEH.12": {
@@ -2010,6 +2091,18 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:2:615f87d309": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "be spared from seeing the disaster",
+     "that because josiahs heart was",
+     "and he humbled himself"
+    ]
+   }
   }
  },
  "2KI.23": {
@@ -2017,6 +2110,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "keyTakeaways:0:1248fdfa6f": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "from the least to the greatest"
+    ],
+    "OriginalGuide": [
+     "to everyone from the least to the greatest"
+    ]
+   }
   }
  },
  "1CH.9": {
@@ -2085,6 +2191,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:0:207d52e56a": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "job asks his friends whether they"
+    ]
+   }
   }
  },
  "JOB.17": {
@@ -2149,6 +2265,20 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:0:e45e92b879": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "do not hesitate to spit in"
+    ],
+    "OriginalGuide": [
+     "him keep their distance and do not hesitate to spit in his",
+     "keep their distance and do not hesitate to spit in his face"
+    ]
+   }
   }
  },
  "JOB.32": {
@@ -2156,6 +2286,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:1:de72179c9f": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "the breath of the almighty"
+    ],
+    "OriginalGuide": [
+     "understanding comes from the breath of the almighty"
+    ]
+   }
   }
  },
  "JOB.33": {
@@ -3960,6 +4103,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:2:30e85202ed": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "SNG.8": {
@@ -4699,6 +4847,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:0:6bd4a3a4ba": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "ZEC.4": {
@@ -4886,6 +5039,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:1:c7d41af294": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "MRK.9": {
@@ -4912,6 +5070,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:1:56697c60f2": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "MRK.14": {
@@ -5101,6 +5264,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:2:e73692bafa": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "JOB.27": {
@@ -5482,6 +5650,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:3dae14ed28": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:1:ca4788395d": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "MAT.18": {
@@ -5525,6 +5703,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:1:464c0f95be": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "MAT.26": {
@@ -6092,6 +6275,116 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  }
+ },
+ "MRK.10": {
+  "themes.summary:1:7023b6d21b": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "MRK.15": {
+  "themes.summary:2:ef245e98e1": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "JHN.18": {
+  "mainIdeas:2:45b2917070": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "2KI.25": {
+  "themes.summary:2:49dc071067": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "spoke kindly to him and gave him a seat"
+    ]
+   }
+  }
+ },
+ "1CH.15": {
+  "themes.summary:0:030ed6cda1": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "their shoulders just as moses had",
+     "the ark on poles"
+    ]
+   }
+  }
+ },
+ "2CH.4": {
+  "themes.summary:2:9cd785cd60": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "to burn in front of the inner sanctuary",
+     "lampstands of pure gold"
+    ],
+    "OriginalGuide": [
+     "to burn in front of the inner sanctuary",
+     "lampstands of pure gold"
+    ]
+   }
+  }
+ },
+ "2CH.35": {
+  "themes.summary:2:3a8b36a0c4": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "LUK.10": {
+  "themes.summary:1:9f05a7a638": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "LUK.17": {
+  "mainIdeas:2:6e2a28eb9d": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:0:c44fb08d09": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "LUK.19": {
+  "themes.summary:0:b15d2afc09": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "LUK.24": {
+  "themes.summary:1:0c3f037b2a": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "MAT.17": {
+  "themes.summary:1:bf2d1f6ace": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  }
 }

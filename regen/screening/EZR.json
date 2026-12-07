@@ -30,15 +30,18 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The list continues with the priests, Levites, singers, gatekeepers and temple servants, then names families whose ancestry could not be proven, leaving some priests barred from sacred food until a priest could consult the Urim and Thummim.",
+    "text": "Priests, Levites, singers, gatekeepers and temple servants are counted, while some who could not prove their ancestry are excluded from the priesthood until a priest can consult the Urim and Thummim.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "priests levites singers gatekeepers and temple servants",
-      "the priests levites singers gatekeepers"
+      "excluded from the priesthood"
+     ],
+     "OriginalGuide": [
+      "who could not prove their ancestry"
      ]
     },
-    "maxSeqSimToOriginal": 0.15,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    },
    {

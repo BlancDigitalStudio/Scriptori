@@ -1,40 +1,4 @@
 {
- "4": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "4-8"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The Preacher looks at the tears of oppressed people who have no one to comfort them and is so grieved that he calls the dead and the unborn better off.",
-    "He praises companionship, showing how two people can help, warm and defend each other, and then notes how quickly even a wise young king's popularity fades."
-   ],
-   "keyTakeaways": [
-    "Scripture does not look away from the suffering of oppressed people; noticing their tears and their lack of comfort is part of seeing the world honestly.",
-    "Much ambition is fueled by comparison and envy, which can turn even good work into a draining competition.",
-    "A modest amount with peace of mind is better than double the possessions bought with constant strain.",
-    "Working without purpose or people to share it with can leave a person empty, so asking who we are working for is a healthy question.",
-    "People are made to support one another; friendship brings help in falling, warmth in cold and strength against attack."
-   ],
-   "themes": [
-    {
-     "title": "Oppression",
-     "summary": "The Preacher sees oppressed people weeping with no one to console them while their oppressors hold power, and that sight makes him think the dead or unborn are better off."
-    },
-    {
-     "title": "Companionship",
-     "summary": "Verses 9-10 say two people are better off than one, since one can lift the other up after a fall."
-    },
-    {
-     "title": "Quiet Contentment",
-     "summary": "Verse 6 values one handful with calm over two handfuls full of toil and striving after wind."
-    }
-   ]
-  }
- },
  "5": {
   "replace": [
    {
@@ -98,77 +62,6 @@
     {
      "title": "Restless Desire",
      "summary": "Verse 9 says seeing what is before you is better than a roving appetite, which is also empty striving."
-    }
-   ]
-  }
- },
- "9": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-3"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Because life still holds hope, he urges people to eat with joy, dress well, love their spouse and work wholeheartedly before they reach the grave.",
-    "He notes that success does not always go to the fastest or strongest, and tells of a poor wise man who saved a city by his wisdom but was soon forgotten."
-   ],
-   "keyTakeaways": [
-    "Being alive carries real hope and opportunity, so life should not be wasted waiting for some better time.",
-    "Everyday joys like food, clothing and married love are presented as good parts of life God has given, meant to be received gladly.",
-    "Whatever work is in front of us is worth doing with full effort, since our time to act is limited.",
-    "Talent and strength do not guarantee results; timing and unforeseen events affect everyone, which calls for humility about success.",
-    "Wisdom can achieve what force cannot, even if the world fails to remember or honor the wise person."
-   ],
-   "themes": [
-    {
-     "title": "Hope",
-     "summary": "As long as someone is alive there is still hope, so even a lowly living dog beats a dead lion, since the dead are forgotten and receive no more reward."
-    },
-    {
-     "title": "Wholehearted Work",
-     "summary": "Verse 10 urges doing whatever your hand finds with all your strength, because there is no work in the grave."
-    },
-    {
-     "title": "Unpredictability",
-     "summary": "Verse 11 notes that the race is not always won by the swift nor battle by the strong, since time and chance come to all."
-    }
-   ]
-  }
- },
- "12": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "9-14"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The Preacher calls the young to remember their Creator early, before the hard years of old age arrive, which he describes through a series of fading and breaking images.",
-    "The Preacher pictures death as a cord snapping, a bowl smashed and a pulley collapsing, the body returning to dust and the spirit to God, and he repeats that everything under the sun is meaningless."
-   ],
-   "keyTakeaways": [
-    "Turning toward God is not something to postpone until later in life; youth is a fitting time to remember who made us.",
-    "Life on earth is short and fragile, and the honest images of aging here invite us to live with purpose while we have strength.",
-    "After all its searching questions, the book lands on reverence for God and obedience to him as what gives life its true direction.",
-    "Nothing we do is hidden from God, including secret things, which gives every ordinary choice real weight."
-   ],
-   "themes": [
-    {
-     "title": "Aging",
-     "summary": null
-    },
-    {
-     "title": "Remembering God",
-     "summary": "Verse 1 urges people to remember their Creator in their youth, before the troubled years come."
-    },
-    {
-     "title": "Final Accountability",
-     "summary": "The Preacher's closing verdict is that reverence for God and keeping his commands is what matters most, because he will judge each deed, including hidden ones, as good or evil."
     }
    ]
   }

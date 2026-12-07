@@ -20,8 +20,8 @@
       "elisha asks for a double"
      ],
      "OriginalGuide": [
-      "the jordan with elijahs cloak",
-      "taken up in a whirlwind"
+      "taken up in a whirlwind",
+      "the jordan with elijahs cloak"
      ]
     },
     "maxSeqSimToOriginal": 0.35,
@@ -30,14 +30,23 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Three times Elijah tells Elisha to stay behind, and three times Elisha vows by the LORD's life that he will not leave his master.",
+    "text": "Told three times to stay behind at Bethel, Jericho and the Jordan, Elisha swore by the LORD's life and his master's that he would not leave Elijah.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.59,
+    "matches": {
+     "EverydayScripture": [
+      "bethel jericho and the jordan"
+     ],
+     "OriginalGuide": [
+      "elisha swore by the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Loyalty"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -53,8 +62,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "to the sins of jeroboam",
-      "the sins of jeroboam and"
+      "the sins of jeroboam and",
+      "to the sins of jeroboam"
      ],
      "EverydayScripture": [
       "ahab becomes king of israel"
@@ -496,15 +505,16 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Because Josiah's heart was soft and he lowered himself on hearing the warnings, God promises he will die peacefully and be spared from seeing the coming disaster.",
+    "text": "Huldah relayed that because Josiah's heart was soft and he humbled himself before the LORD, he would be spared from seeing the disaster and laid to rest in peace.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "be spared from seeing the",
-      "because josiahs heart was"
+      "be spared from seeing the disaster",
+      "that because josiahs heart was",
+      "and he humbled himself"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -522,17 +532,17 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Josiah did not merely read the covenant privately; he assembled everyone from the least to the greatest, read it publicly, and personally pledged wholehearted obedience, setting an example that invited the whole nation to follow.",
-    "risk": "needs_review",
+    "text": "Josiah read the whole rediscovered book aloud to everyone, from the least to the greatest, so that God's word was handed to ordinary people and not kept by officials.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
       "from the least to the greatest"
      ],
      "OriginalGuide": [
-      "everyone from the least to the greatest"
+      "to everyone from the least to the greatest"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.61,
     "kjvQuote": []
    },
    {
@@ -591,15 +601,11 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "In the thirty-seventh year of exile, Babylon's new king frees Jehoiachin, honors him above other captive kings, replaces his prison clothes and gives him a daily allowance for life.",
-    "risk": "needs_review",
+    "text": "Thirty-seven years into exile, Babylon's new king freed Jehoiachin from prison, spoke kindly to him, and gave him a seat above the other captive kings.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "in the thirty seventh year of",
-      "his prison clothes and"
-     ],
-     "OriginalGuide": [
-      "his prison clothes and"
+      "spoke kindly to him and gave him a seat"
      ]
     },
     "maxSeqSimToOriginal": 0.28,

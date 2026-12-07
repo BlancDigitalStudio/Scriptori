@@ -136,17 +136,19 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Ten gold lampstands, five on each side, are set in the temple, and their lamps are to burn in front of the inner sanctuary in the prescribed way.",
+    "text": "Solomon made ten lampstands of pure gold, set to burn in front of the inner sanctuary in keeping with the prescribed design.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "to burn in front of the inner sanctuary"
+      "to burn in front of the inner sanctuary",
+      "lampstands of pure gold"
      ],
      "OriginalGuide": [
-      "to burn in front of the inner sanctuary"
+      "to burn in front of the inner sanctuary",
+      "lampstands of pure gold"
      ]
     },
-    "maxSeqSimToOriginal": 0.51,
+    "maxSeqSimToOriginal": 0.63,
     "kjvQuote": []
    }
   ],
@@ -230,14 +232,17 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Solomon moves Pharaoh's daughter out of David's city because any place the ark has entered counts as holy, so she should not live there.",
+    "text": "Solomon moved Pharaoh's daughter out of David's city because any place the ark of the LORD had entered was set apart as sacred.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "the ark of the lord"
+     ],
      "OriginalGuide": [
       "pharaohs daughter out of davids"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    }
   ],
@@ -801,19 +806,6 @@
  "31": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Hezekiah ordered Jerusalem's residents to contribute the share belonging to priests and Levites so they could focus on God's law, showing that supporting ministers is tied to what they are freed to do.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "priests and levites so they could"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.2,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "In every work Hezekiah began for God's house, law and commands, he sought his God with all his heart and prospered.",
@@ -865,25 +857,6 @@
     },
     "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "In distress Manasseh humbles himself and prays, returns to Jerusalem, removes foreign gods and the idol from the temple, repairs the altar and urges Judah to serve the LORD.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "judah to serve the lord"
-     ],
-     "EverydayScripture": [
-      "removes foreign gods and"
-     ],
-     "OriginalGuide": [
-      "humbles himself and prays returns to jerusalem"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -909,18 +882,16 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "After Josiah is wounded and dies in Jerusalem, all Judah grieves, Jeremiah composes a lament, and singers keep recalling him in songs that became a tradition.",
+    "text": "Jeremiah composed a lament over Josiah, and the singing men and women kept mentioning him in their sorrowful songs, which became a custom in Israel.",
     "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "him in songs that became a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Grief"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",

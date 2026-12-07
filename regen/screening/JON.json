@@ -4,12 +4,9 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Jonah tells the sailors to throw him overboard; after rowing in vain they reluctantly do, the sea calms, they worship the LORD, and God arranges a great fish to swallow Jonah for three days.",
+    "text": "Jonah tells the sailors to throw him overboard; after rowing hard in vain and pleading for mercy, they do, the sea calms, they worship, and God provides a great fish to hold Jonah three days.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "a great fish to swallow jonah"
-     ],
      "EverydayScripture": [
       "the sailors to throw him overboard"
      ],
@@ -17,7 +14,7 @@
       "the sailors to throw him"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    }
   ],
@@ -33,39 +30,20 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Jonah contrasts people who cling to worthless idols with himself, promising a thankful sacrifice and declaring that rescue belongs to the LORD, who then commands the fish to put him on dry land.",
+    "text": "Jonah contrasts those who cling to worthless idols with himself, promises a thank offering and the vow he made, says rescue belongs to the LORD, and is deposited on dry land by the fish.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "who cling to worthless idols"
-     ],
-     "OriginalGuide": [
-      "commands the fish to"
+      "those who cling to worthless idols"
      ]
     },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Though he sank to the roots of the mountains as if locked in forever, Jonah says God lifted his life out of the pit and that deliverance comes from the LORD.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to the roots of the mountains",
-      "comes from the lord"
-     ],
-     "OriginalGuide": [
-      "to the roots of the mountains",
-      "comes from the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.16,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Deliverance"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -87,22 +65,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "text": "Jonah settles outside the city to watch; God grows a plant to shade him, then sends a worm and a scorching wind, and Jonah, glad and then despairing, insists his anger is justified.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "a plant to shade"
-     ],
-     "OriginalGuide": [
-      "then sends a worm and a scorching wind"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "God points out that Jonah cared about a plant he never worked for, and asks whether he should not care about Nineveh's many people and animals, leaving the question open.",
     "risk": "needs_review",
@@ -117,22 +79,24 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "God points out that the city holds over a hundred twenty thousand people who cannot tell right from left, plus livestock, and asks whether he should not spare it.",
-    "risk": "elevated",
+    "text": "God contrasts Jonah's pity for a plant he never tended with his own concern for Nineveh's huge population, people who cannot tell right from left, along with its animals.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "twenty thousand people who cannot tell"
+      "people who cannot tell"
      ],
      "OriginalGuide": [
-      "twenty thousand people who cannot tell right from left",
-      "asks whether he should not"
+      "people who cannot tell right from left",
+      "with his own concern for ninevehs"
      ]
     },
-    "maxSeqSimToOriginal": 0.53,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Compassion"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",

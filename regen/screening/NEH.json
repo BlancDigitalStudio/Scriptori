@@ -35,22 +35,6 @@
     },
     "maxSeqSimToOriginal": 0.25,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The work begins with the high priest and his fellow priests, who build the Sheep Gate and dedicate it with its doors, while Jericho's men take the section beside them.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the high priest and his fellow priests"
-     ],
-     "OriginalGuide": [
-      "the high priest and his fellow priests"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -236,17 +220,18 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Leaders settle in Jerusalem while lots select one family in ten from the rest to move there, and the people thank those who volunteered to live in the holy city.",
-    "risk": "needs_review",
+    "text": "The leaders settle in Jerusalem, and the rest of the people draw lots so that one family in ten moves into the holy city, while volunteers are praised.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "who volunteered to live in"
+      "in jerusalem and the rest of the people",
+      "the holy city while"
      ],
      "OriginalGuide": [
-      "leaders settle in jerusalem"
+      "leaders settle in jerusalem and"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    },
    {

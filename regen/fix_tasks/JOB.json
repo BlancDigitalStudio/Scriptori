@@ -1,78 +1,6 @@
 {
- "9": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8-9, 10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Job agrees God is just but asks how any human could win a case against him, describing God's overwhelming power over mountains, earth, sun, stars and sea.",
-    "Job feels that even if he were innocent he could not answer God, and he bitterly claims God destroys the blameless and wicked alike.",
-    "Job says his days race by like swift ships and diving eagles, that scrubbing himself clean would not make him innocent before God, and that no one stands between them to judge fairly."
-   ],
-   "keyTakeaways": [
-    "God's greatness, seen in the stars and the sea, can feel comforting or terrifying. For Job in pain, the power of God makes him feel small and unheard.",
-    "Job says God passes by unseen. Sometimes God is at work even when we cannot sense his presence at all.",
-    "Job's claim that God destroys the innocent and guilty alike is spoken from anguish. The book records it honestly, but God's later answer shows it is not the full picture.",
-    "No amount of self-cleaning makes Job feel acceptable before God. His frustration shows how deeply humans need someone to bridge the gap between them and God.",
-    "Job longs for an arbiter who understands both sides. His ache for a go-between voices a real human need to be heard fairly by God."
-   ],
-   "themes": [
-    {
-     "title": "Righteousness",
-     "summary": "Job asks how a mortal could ever be in the right before God, unable to answer even one question out of a thousand."
-    },
-    {
-     "title": "Mediator",
-     "summary": "Job wishes for an umpire between himself and God who could rest a hand on both of them."
-    }
-   ]
-  }
- },
- "13": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7, 8-10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Job tells his friends they are worthless doctors who smear lies, and warns them that God will rebuke them for speaking falsely in his defense.",
-    "Job resolves to risk everything and present his case to God, declaring that even if God kills him he will still hope in him and argue his ways.",
-    "Job asks God to lift his heavy hand, show him his sins, and explain why he hides his face and treats Job like an enemy."
-   ],
-   "keyTakeaways": [
-    "Lying on God's behalf is not loyalty to God. Job warns that twisting the truth to defend God is something God himself will judge.",
-    "Sometimes the wisest thing a would-be comforter can do is stay quiet. Silence can be more helpful than speeches that do not fit the situation.",
-    "Job holds on to God even while feeling crushed by him. Trust can survive alongside hard questions and painful honesty.",
-    "Feeling that God has hidden his face is one of the deepest pains of faith. Job names that experience instead of hiding it."
-   ],
-   "themes": [
-    {
-     "title": "Trust",
-     "summary": "Job intends to keep hoping in God even if it costs his life, while still arguing his case, confident that a godless person would never dare come before God."
-    },
-    {
-     "title": "Hiddenness of God",
-     "summary": "Job asks why God hides his face and treats him as an enemy."
-    }
-   ]
-  }
- },
  "26": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "11-14"
-   },
    {
     "field": "keyTakeaways",
     "index": 1,
@@ -83,18 +11,13 @@
     "index": 0,
     "refs": "7, 8, 12",
     "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "14",
-    "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
     "Job sarcastically answers Bildad, asking how his speech has actually helped someone weak, powerless and without wisdom.",
-    "Job describes God's power over the depths and the realm of the dead, the earth hung over emptiness, the clouds that hold water, and the boundary of the seas."
+    "Job describes God's power over the depths and the realm of the dead, the earth hung over emptiness, the clouds that hold water, and the boundary of the seas.",
+    "Job says even heaven's pillars shudder at God's rebuke, that God calms the sea and strikes down the fleeing serpent, yet all this is only the faint edge of his ways."
    ],
    "keyTakeaways": [
     "Words about God that do not actually help a suffering person can be correct in theory and still fail as comfort, as Job tells Bildad.",
@@ -105,174 +28,10 @@
     {
      "title": "Unhelpful Comfort",
      "summary": null
-    }
-   ]
-  }
- },
- "27": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "4-6"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Job swears by God, whom he feels has denied him justice, that he will never lie or give up his integrity by agreeing with his friends.",
-    "Job asks what hope a godless person has when God takes his life, and whether such a person truly delights in God or calls on him.",
-    "Job describes the end of the wicked oppressor: his children suffer, his wealth passes to the innocent, and terror sweeps him away like a storm."
-   ],
-   "keyTakeaways": [
-    "Job can feel deeply wronged by God and still swear by God's life, showing that wrestling and faith can exist together.",
-    "Job points out that a person who only uses God for gain has no real hope and does not truly delight in him.",
-    "Wealth piled up by oppression is fragile, like a moth's house or a watchman's shelter, and can vanish overnight."
-   ],
-   "themes": [
-    {
-     "title": "Integrity",
-     "summary": "Job declares he will hold firmly to his righteousness and never let go, keeping a clear conscience as long as he lives."
     },
     {
-     "title": "Honest Lament",
-     "summary": "Job swears by the living God, whom he says has taken away his justice and made his soul bitter."
-    },
-    {
-     "title": "Divine Justice",
-     "summary": "Job describes the rich oppressor going to bed wealthy and opening his eyes to find everything gone."
-    }
-   ]
-  }
- },
- "30": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "9, 10",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Job laments that young men from the lowest outcast families, people he once looked down on, now mock him, spit at him and push him aside.",
-    "He describes his body racked with pain at night and accuses God of throwing him into the mud and ignoring his cries for help.",
-    "Job protests that he once wept for the needy, yet when he hoped for good only darkness came, and his music has turned into mourning."
-   ],
-   "keyTakeaways": [
-    "Losing status can expose how much our sense of worth depended on others' respect. Job's pain is sharpened by public shame, not only by loss.",
-    "Scripture records honest prayers that feel unanswered. Job tells God directly that he cries out and gets no reply, and the Bible does not edit that out.",
-    "Chronic pain and sleepless nights can shape how a person sees God. Job's physical suffering colors everything he says in this chapter.",
-    "Kindness to others does not guarantee a painless life. Job had grieved for the poor, yet he still met darkness when he expected light."
-   ],
-   "themes": [
-    {
-     "title": "Unanswered Prayer",
-     "summary": "Job tells God that he cries out and stands before him, yet God neither answers nor seems to notice him."
-    },
-    {
-     "title": "Lament",
-     "summary": "Job's harp has been turned to mourning and his pipe now plays only the sound of people weeping."
-    }
-   ]
-  }
- },
- "32": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "8, 9",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The three friends stop arguing because Job considers himself righteous, and the young Elihu, who had waited out of respect for their age, grows angry with Job for blaming God and with the friends for condemning him without an answer.",
-    "Elihu explains that he held back out of respect for age but now believes understanding comes from God's breath, not simply from years.",
-    "He says the friends failed to refute Job, and declares he is bursting with words and will speak without flattering anyone."
-   ],
-   "keyTakeaways": [
-    "Condemning someone without being able to show what they actually did wrong is unjust. Elihu notices that the friends gave Job a verdict but never a real answer.",
-    "Age and experience are worth respecting, but wisdom is not automatically tied to them. Elihu says understanding ultimately comes from God.",
-    "Listening before speaking is a strength. Elihu waited through all the speeches before giving his view, though readers can weigh whether his view is right.",
-    "Feeling full of something to say is not proof that it is wise. Elihu's urge to burst out invites readers to test his words carefully."
-   ],
-   "themes": [
-    {
-     "title": "Righteous Anger",
-     "summary": "Elihu becomes angry at Job for defending himself rather than God, and at the friends for condemning Job without an answer."
-    },
-    {
-     "title": "Impartiality",
-     "summary": "Elihu says he will not show favoritism or hand out flattering titles, fearing his Maker would quickly remove him."
-    }
-   ]
-  }
- },
- "34": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "19, 20",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Elihu calls on the wise listeners to test words carefully, then quotes Job's claim that he is righteous but God has denied him justice.",
-    "He insists that God never does wrong, repays people according to their ways, rules the whole world, and shows no favoritism to princes or the rich.",
-    "Elihu suggests a humble prayer of repentance and concludes that Job speaks without knowledge and adds rebellion to his sin."
-   ],
-   "keyTakeaways": [
-    "Words should be tested the way a tongue tests food. Elihu's own call to weigh speech carefully is a good reason to weigh his conclusions too.",
-    "God's justice is a foundation of biblical faith. Elihu rightly affirms that the Almighty does not twist what is right, even if he applies it harshly to Job.",
-    "Every person exists because God sustains their breath. If he withdrew it, all life would return to dust, which shows how dependent we are.",
-    "Asking God to show us what we cannot see in ourselves is a healthy prayer for anyone, regardless of whether Elihu was right about Job."
-   ],
-   "themes": [
-    {
-     "title": "Divine Justice",
-     "summary": "Elihu declares that God would never act wickedly and that the Almighty would never pervert justice."
-    },
-    {
-     "title": "Teachability",
-     "summary": "Elihu suggests praying that God would teach what one cannot see and promising to stop any wrong one has done."
-    }
-   ]
-  }
- },
- "38": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 5-7",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The LORD finally answers Job out of a whirlwind, asking who is clouding wise counsel with uninformed words, and tells Job to brace himself for questions.",
-    "God asks where Job was when the earth's foundations were laid, the sea was given its limits, and the dawn was commanded to spread across the earth.",
-    "He questions Job about snow, rain, lightning, stars and the feeding of lions and ravens, showing how vast and detailed his care of creation is."
-   ],
-   "keyTakeaways": [
-    "God answers Job by revealing himself rather than explaining Job's suffering. Meeting God can matter more than receiving every answer we want.",
-    "God's questions are not cruel but humbling. They put Job's limited view in its place without accusing him of the sins his friends claimed.",
-    "Creation began with joy, as the heavenly beings celebrated. The world was made by a God who delights in his work.",
-    "God waters deserts where no person lives. His care extends to places and creatures humans never see, which challenges a human-centered view of the world.",
-    "Even young ravens crying from hunger are provided for by God. If he notices them, he is not indifferent to the rest of his world."
-   ],
-   "themes": [
-    {
-     "title": "God's Sovereignty",
-     "summary": "God describes setting doors and bars for the sea, telling its proud waves exactly where they must stop."
-    },
-    {
-     "title": "Provision",
-     "summary": "The LORD asks whether Job could hunt for lions in their dens, and who supplies the raven, whose hungry chicks cry out to God."
+     "title": "Mystery",
+     "summary": "Job concludes that all these marvels are only the outskirts of God's ways, a faint whisper compared with the thunder of his might that nobody can fully grasp."
     }
    ]
   }

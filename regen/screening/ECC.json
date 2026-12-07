@@ -31,21 +31,7 @@
   ]
  },
  "4": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The Preacher observes that rivalry drives much of human work, while laziness ruins a person, that a quiet handful beats frantic gain, and that a lonely workaholic has no one to enjoy the wealth.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "while laziness ruins a person"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Oppression",
    "Companionship"
@@ -87,14 +73,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The Preacher says that when God lets someone have wealth and the ability to savor it, the capacity to find pleasure in their work is itself a gift, keeping the heart occupied with joy.",
+    "text": "The Preacher says that being able to eat from one's wealth, accept one's share and find gladness in labor is itself a gift from God.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "work is itself a gift"
+      "is itself a gift from god"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],
@@ -113,14 +99,15 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "People cannot argue with one stronger than them, and since nobody knows what is good for a brief, shadow-like life or what comes next, more words add no benefit.",
-    "risk": "needs_review",
+    "text": "The Preacher asks who can say what is truly good for a person during a fleeting, shadow-like life, or what will happen on earth after they are gone.",
+    "risk": "elevated",
     "matches": {
-     "NIV": [
-      "knows what is good for a"
+     "OriginalGuide": [
+      "what is truly good for a person",
+      "life or what will happen"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.63,
     "kjvQuote": []
    }
   ],
@@ -179,24 +166,7 @@
   ]
  },
  "9": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "The Preacher concludes that the righteous and wise are in God's hands, yet the same fate meets good and wicked alike, which he finds troubling because human hearts are full of evil while alive.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "are in gods hands"
-     ],
-     "OriginalGuide": [
-      "wise are in gods hands"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -223,24 +193,7 @@
   ]
  },
  "12": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The book closes by commending the Preacher's careful teaching, describing wise sayings as prods and firm nails given by one shepherd, and summing up the whole matter as reverence for God and obedience, since he will judge every hidden deed.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "nails given by one shepherd"
-     ],
-     "OriginalGuide": [
-      "will judge every hidden deed"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.25,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Aging"
   ],

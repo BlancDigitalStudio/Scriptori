@@ -377,3 +377,11 @@
 - REV 4 elders/creatures; REV 6, 8 seals/trumpets no timeline; REV 7, 14 144,000 unresolved.
 - REV 9-13, 16-18: locusts, witnesses, woman, beasts, 666, Armageddon, Babylon not identified with any historical/modern entity.
 - REV 19-20 battle timing and millennium — no pre/post/amillennial view adopted.
+
+## Fix-round notes (Mark, John, history, wisdom — round 3)
+- MRK 15 theme "Access" modest. JHN 10:27-29 takeaway worded as Jesus' description (security debate).
+- JHN 11 "Substitution", JHN 14 "Divine Revelation" interpretive titles. JOB 27 takeaway: Job refuses false confession, not claimed faultless.
+- SNG 6 takeaway mild inference (2:16 vs 6:3). SNG 2 "little foxes" figure — check.
+
+## Fix-round notes (Luke, Matthew, minor prophets — round 3)
+- MAT 16 rock/keys neutral; MAT 24 "will be saved" no view; ZEC 12, 14 descriptive; LUK 17 "within you" not used; MIC 6 avoids stock phrasing.

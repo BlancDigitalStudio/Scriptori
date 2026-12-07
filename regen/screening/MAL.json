@@ -11,8 +11,8 @@
       "would shut the temple doors"
      ],
      "OriginalGuide": [
-      "shut the temple doors",
-      "among the nations and"
+      "among the nations and",
+      "shut the temple doors"
      ]
     },
     "maxSeqSimToOriginal": 0.27,
@@ -81,34 +81,7 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "God promises to send a messenger and then arrive suddenly at his temple like a refiner's fire, purifying the Levites, judging abusers and the unfaithful, yet sparing Jacob's descendants.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "god promises to send a messenger"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Because the LORD does not change, the descendants of Jacob have not been consumed, and he invites them to turn back so that he will turn to them.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "because the lord does not change"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Refinement"
   ],
@@ -123,17 +96,17 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "For those who revere God's name, the sun of righteousness will rise bringing healing, and they will leap with joy and trample the wicked, who will be ashes under their feet.",
+    "text": "For those who honor God's name, a sun of righteousness will rise with healing, and they will trample the wicked, who are left as ashes underfoot.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "name the sun of righteousness will rise"
+      "sun of righteousness will rise with healing"
      ],
      "OriginalGuide": [
-      "name the sun of righteousness will rise"
+      "sun of righteousness will rise with healing"
      ]
     },
-    "maxSeqSimToOriginal": 0.53,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    },
    {
@@ -148,18 +121,17 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "For those who honor God's name, the sun of righteousness will rise with healing, and they will leap like well-fed calves let out of their stall.",
+    "text": "For people who revere the LORD's name, the sun of righteousness will rise bringing healing, and they will burst out with the joy of calves let out of a stall.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "name the sun of righteousness will rise with healing"
+      "name the sun of righteousness will rise"
      ],
      "OriginalGuide": [
-      "name the sun of righteousness will rise with healing",
-      "like well fed calves"
+      "who revere the lords name the sun of righteousness will rise"
      ]
     },
-    "maxSeqSimToOriginal": 0.72,
+    "maxSeqSimToOriginal": 0.61,
     "kjvQuote": []
    },
    {
@@ -173,7 +145,6 @@
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Healing",
    "Reconciliation"
   ],
   "sources": [

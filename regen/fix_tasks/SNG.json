@@ -1,40 +1,4 @@
 {
- "2": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "14-17"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The woman compares herself to a simple meadow flower, and the two lovers praise each other as standing out like a lily among thorns and an apple tree among forest trees.",
-    "The woman charges the city women not to rouse love too soon, then recalls her lover bounding over hills and calling her to come outside, since winter has ended and spring has arrived."
-   ],
-   "keyTakeaways": [
-    "Love can make a person feel safe and protected, like resting in the shade of a tree on a hot day.",
-    "Romantic love has a right time, and wisdom means not rushing or forcing it before it is ready.",
-    "The springtime imagery suggests that love brings a sense of new life after a long, cold season.",
-    "Small problems left unattended can damage a relationship, just as little foxes ruin tender vines, so love includes protecting what is growing.",
-    "Healthy love is mutual; each belongs to the other, rather than one person owning or using the other."
-   ],
-   "themes": [
-    {
-     "title": "Patience",
-     "summary": "Verse 7 charges the daughters of Jerusalem, by the gazelles and does, not to stir up love until it is ready."
-    },
-    {
-     "title": "Renewal",
-     "summary": "The man urges her to join him because the rainy winter is over, flowers and birdsong have returned, and figs and grape blossoms are fragrant."
-    },
-    {
-     "title": "Belonging",
-     "summary": "Verse 16 has the woman declaring that her beloved is hers and she is his, as he feeds among the lilies."
-    }
-   ]
-  }
- },
  "5": {
   "replace": [
    {
@@ -68,52 +32,12 @@
    ]
   }
  },
- "6": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "3"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The city women ask where her beloved went so they can help look, and she answers that he has gone to his garden, declaring that they belong to one another.",
-    "The man praises her as beautiful as great cities and as awe-inspiring as an army with banners, saying that among many queens and women she is his one and only.",
-    "The chapter closes with a visit to a nut garden to check on budding vines, a sudden rush of emotion, and a call for the Shulamite to return so others may look at her."
-   ],
-   "keyTakeaways": [
-    "True love sees the beloved as unique and irreplaceable, not as one option among many.",
-    "Beauty can be powerful and even overwhelming, as the man admits her gaze overcomes him."
-   ],
-   "themes": [
-    {
-     "title": "Mutual Belonging",
-     "summary": "The woman describes her bond by saying she is her beloved's and he is hers, as he grazes among the lilies."
-    },
-    {
-     "title": "Exclusive Love",
-     "summary": "Verses 8-9 contrast sixty queens, eighty concubines and countless maidens with his dove, who is his only one."
-    },
-    {
-     "title": "Beauty",
-     "summary": "The man calls her as lovely as the city of Tirzah and as majestic as Jerusalem, and the onlookers compare her to dawn, moon and sun, awe-inspiring like an army with banners."
-    }
-   ]
-  }
- },
  "7": {
   "replace": [
    {
     "field": "themes",
     "index": 1,
     "refs": "10",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "12, 11, 13",
     "summary": "sentence"
    }
   ],
@@ -132,6 +56,10 @@
     {
      "title": "Delight",
      "summary": "Verse 6 exclaims how lovely and pleasant the beloved is, a source of joy and delight."
+    },
+    {
+     "title": "Invitation",
+     "summary": "She asks him to head out to the countryside, rise early to check the vineyards for buds and blossoms, and there she will offer her love, with choice fruits saved for him."
     }
    ]
   }

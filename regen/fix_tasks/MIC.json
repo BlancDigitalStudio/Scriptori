@@ -69,42 +69,6 @@
    ]
   }
  },
- "4": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "refs": "5"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Micah looks ahead to the last days, when the LORD's mountain will be raised high and many nations will come to learn his ways, turning weapons into farm tools and living in peace.",
-    "God promises to gather the lame, the scattered and the afflicted, turning them into a strong remnant over whom he will reign in Zion forever.",
-    "Zion is pictured as a woman in labor who must go to Babylon, yet there she will be rescued, and the nations gathered against her will be threshed like sheaves."
-   ],
-   "keyTakeaways": [
-    "Lasting peace in Micah's vision grows out of people learning God's ways. Swords become plowshares when nations come to be taught by him.",
-    "The hope pictured here is simple and personal: everyone sitting safely under their own vine and fig tree with nothing to fear.",
-    "God's future people are built from those the world counted out: the limping, the exiled and the hurt. Weakness is not a barrier to belonging.",
-    "Pain is not always a sign that hope is gone. Labor pains lead to birth, and even exile to Babylon becomes the place where God redeems."
-   ],
-   "themes": [
-    {
-     "title": "Peace",
-     "summary": "God will arbitrate among many peoples and correct powerful nations far away, so weapons become farm tools, war training ends, and each person rests unafraid under vine and fig tree."
-    },
-    {
-     "title": "God's Instruction",
-     "summary": "Many nations will stream to the LORD's mountain, asking to be taught his ways and walk his paths, because his word goes out from Zion."
-    },
-    {
-     "title": "Redemption",
-     "summary": "Daughter Zion will go to Babylon, and there the LORD will rescue and redeem her from her enemies' hand."
-    }
-   ]
-  }
- },
  "5": {
   "replace": [
    {
@@ -143,11 +107,6 @@
  "6": {
   "replace": [
    {
-    "field": "keyTakeaways",
-    "index": 1,
-    "refs": "6-7"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "8, 6-7",
@@ -162,6 +121,7 @@
    ],
    "keyTakeaways": [
     "God invites his people to state any complaint against him, then points to his record of rescue; his faithfulness can stand up to scrutiny.",
+    "The worshipper's questions escalate from calves to thousands of rams to a firstborn child, showing how easily people try to bargain with God, as though enough payment could replace a changed life.",
     "What God wants is not hidden: fair actions toward others, a heart that treasures kindness, and a humble daily walk with him.",
     "Cheating in business and lying in everyday speech are spiritual problems, not just economic ones, because God sees and judges them.",
     "Remembering what God has done in the past helps people recognize his righteousness in the present."

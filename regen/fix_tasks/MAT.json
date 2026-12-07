@@ -1,87 +1,6 @@
 {
- "5": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "44, 43, 45",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Sitting on a mountain, Jesus begins teaching his disciples by declaring God's blessing on the humble, grieving, gentle, merciful, pure-hearted, peacemakers and persecuted.",
-    "Jesus calls his followers salt and light for the world and says he came not to abolish the Law and the Prophets but to bring them to completion.",
-    "Through a series of contrasts with what people had heard, Jesus deepens God's commands to reach anger, lust, marriage, oaths, revenge and love for enemies."
-   ],
-   "keyTakeaways": [
-    "The people Jesus calls blessed are often the ones the world overlooks: the spiritually needy, the sad, the gentle and the mistreated.",
-    "Jesus treats contempt and insults as serious, not minor; the heart attitude behind violence matters to God, not only the act itself.",
-    "Making things right with someone you have hurt is so important that Jesus puts it ahead of bringing an offering to God.",
-    "Jesus' followers are to be people whose plain yes or no can be trusted, without needing oaths to prop up their honesty.",
-    "Loving enemies and praying for persecutors imitates a Father who gives sun and rain to both good and evil people, whereas kindness limited to friends is nothing out of the ordinary."
-   ],
-   "themes": [
-    {
-     "title": "Blessing",
-     "summary": "Jesus declares the spiritually needy to be heirs of the kingdom and calls mourners, the gentle, mercy-givers, peacemakers and the persecuted blessed."
-    },
-    {
-     "title": "Witness",
-     "summary": "Jesus wants his followers' good deeds to shine where others can see them, so that people end up praising the Father in heaven."
-    }
-   ]
-  }
- },
- "7": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "refs": "12"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jesus warns against harsh, hypocritical judging of others and encourages persistent asking, since the Father gives good things to his children.",
-    "Jesus contrasts the narrow way to life with the wide road to destruction and warns that false prophets can be recognized by the fruit of their lives.",
-    "Jesus ends his sermon with two builders, showing that hearing and obeying his words is like building on rock, and the crowds marvel at his authority."
-   ],
-   "keyTakeaways": [
-    "Before pointing out someone else's fault, deal honestly with your own; it is hard to help others see clearly when your own vision is blocked.",
-    "Jesus invites people to keep asking, seeking and knocking, assuring them that God is a better and more generous Father than any human parent.",
-    "Religious activity, even impressive works done in Jesus' name, is no substitute for actually knowing him and doing the Father's will.",
-    "Storms come to both builders; what makes the difference is whether a life is grounded in putting Jesus' words into practice."
-   ],
-   "themes": [
-    {
-     "title": "Judgment",
-     "summary": "Jesus asks why someone stares at the speck in another person's eye while ignoring the wooden beam in their own."
-    },
-    {
-     "title": "Obedience",
-     "summary": "Jesus compares the person who hears his teaching and acts on it to a wise man whose house stands firm on rock."
-    },
-    {
-     "title": "Discernment",
-     "summary": "Jesus warns that false prophets look like harmless sheep while being hungry wolves underneath, and that their fruit will expose them."
-    }
-   ]
-  }
- },
  "9": {
   "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-13"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "6, 2, 8",
-    "summary": "sentence"
-   },
    {
     "field": "themes",
     "index": 1,
@@ -97,6 +16,7 @@
   ],
   "keep": {
    "mainIdeas": [
+    "Friends bring a paralyzed man to Jesus, who forgives him and then heals him to answer the scribes' silent charge, before calling the tax collector Matthew and defending his meal with sinners.",
     "Questioned about fasting, Jesus says his disciples cannot mourn while the bridegroom is with them, using patches and wineskins to show his newness.",
     "A ruler's daughter is raised, a woman with a long illness is healed by touching his cloak, blind and mute men are restored, and Jesus, seeing leaderless crowds, asks for workers for the harvest."
    ],
@@ -107,39 +27,10 @@
     "A woman who had suffered for twelve years and approached Jesus quietly was not brushed aside; he turned, called her daughter and made her whole.",
     "Jesus' heart broke for exhausted, scattered people, and he asked his followers to pray for more workers to care for them."
    ],
-   "themes": []
-  }
- },
- "10": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "7, 1, 5-8",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jesus names twelve apostles, gives them authority to heal and drive out evil spirits, and sends them to Israel's towns to announce that the kingdom is near.",
-    "Jesus warns the twelve that they will face arrest, betrayal and hatred, yet tells them not to fear because the Father values them and the Spirit will speak through them.",
-    "Jesus says following him may divide families, demands loyalty above even parents and children, and promises that welcoming his messengers, even with a simple cup of cold water, will be rewarded."
-   ],
-   "keyTakeaways": [
-    "What the disciples received freely from Jesus they were to give freely, a pattern of generosity rather than profit in ministry.",
-    "Jesus wanted his followers to be shrewd about danger without becoming harmful or deceitful themselves.",
-    "Sparrows sold for next to nothing do not fall without the Father noticing, and numbered hairs show his attention to the smallest details of his followers' lives, so fear is out of proportion.",
-    "Jesus does not promise his followers an easy life; he expects them to share his rejection and to keep going to the end.",
-    "Small acts of kindness toward Jesus' people, like a cup of cold water, are not overlooked by God."
-   ],
    "themes": [
     {
-     "title": "Courage",
-     "summary": "Disciples need not fear people who can kill only the body, because God notices even sparrows and treasures his followers far more."
-    },
-    {
-     "title": "Cost of Discipleship",
-     "summary": "Being a follower of Jesus demands taking up a cross and putting him ahead of the closest family ties, and clinging to one's life leads to losing it."
+     "title": "Authority",
+     "summary": "After seeing the faith of the men carrying the paralytic, Jesus announces his sins forgiven and heals him, and the crowds are awed that God has given such authority to people."
     }
    ]
   }
@@ -152,17 +43,6 @@
     "refs": "1-6"
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "20-30"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "3, 2, 4-6",
-    "summary": "sentence"
-   },
-   {
     "field": "themes",
     "index": 2,
     "refs": "25, 26-27",
@@ -171,7 +51,8 @@
   ],
   "keep": {
    "mainIdeas": [
-    "Jesus praises John as more than a prophet, then criticizes a generation that rejected both John's austerity and his own friendship with sinners."
+    "Jesus praises John as more than a prophet, then criticizes a generation that rejected both John's austerity and his own friendship with sinners.",
+    "Jesus scolds Chorazin, Bethsaida and Capernaum for ignoring his miracles, praises the Father for revealing truth to the humble, and invites weary, burdened people to come and carry his gentle yoke."
    ],
    "keyTakeaways": [
     "Even a strong believer like John could have questions in a dark place, and Jesus answered him with evidence rather than a rebuke.",
@@ -184,44 +65,10 @@
     {
      "title": "Rest",
      "summary": "Jesus invites worn-out, overloaded people to come to him and promises relief, describing himself as gentle and humble with a yoke that fits comfortably."
-    }
-   ]
-  }
- },
- "16": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "13-20"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "21, 22-23",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Pharisees and Sadducees demand a sign from heaven, and Jesus refuses, then warns his disciples to beware of these leaders' teaching, which he calls yeast.",
-    "Jesus begins telling his disciples he must suffer, die and rise again; when Peter objects, Jesus rebukes him and teaches that following him means denying oneself and taking up the cross."
-   ],
-   "keyTakeaways": [
-    "People can read the weather with ease yet miss what God is doing right in front of them; demanding proof can be a way of avoiding commitment.",
-    "The disciples worried about forgotten bread right after seeing two feeding miracles, a reminder of how quickly people forget what God has already done.",
-    "Knowing what others say about Jesus is not enough; each person eventually faces his personal question of who they believe he is.",
-    "Peter went from inspired insight to a dangerous blind spot within minutes, showing that even sincere followers can think in purely human terms about God's plans.",
-    "Gaining everything this world offers is a bad trade if it costs your very self; Jesus calls for a life given to him rather than clutched tightly."
-   ],
-   "themes": [
-    {
-     "title": "Confessing Christ",
-     "summary": "Asked who he thinks Jesus is, Simon Peter answers that he is the Christ, Son of the living God."
     },
     {
-     "title": "Self-Denial",
-     "summary": "Anyone who wants to follow Jesus must set aside self-interest, pick up a cross, and walk after him."
+     "title": "Doubt",
+     "summary": "John, jailed and hearing reports, wonders whether Jesus really is the coming one, and Jesus answers by pointing to restored sight, cleansed lepers and good news reaching the poor."
     }
    ]
   }
@@ -229,31 +76,15 @@
  "17": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-13"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "2, 1, 3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "5, 8",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "20, 19",
     "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "On a high mountain Jesus shines in glory with Moses and Elijah, God's voice from a cloud calls him beloved Son, and as they descend he links Elijah's coming to John the Baptist.",
     "Jesus frees a boy tormented by a demon after the disciples fail, and he tells them their failure came from lack of faith, then again predicts his death and resurrection.",
     "When collectors ask about the temple tax, Jesus explains that as the Son he is free from it, yet to avoid causing offense he provides the coin through a fish."
    ],
@@ -263,77 +94,14 @@
     "The disciples' failure with the boy did not stop Jesus from helping; it became a lesson that even a small, genuine faith rests on God's power, not our own.",
     "Jesus had every right to refuse the tax, but he chose to pay to avoid needless offense, showing that freedom can be used generously."
    ],
-   "themes": []
-  }
- },
- "18": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 2-3",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "12, 13-14",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "When the disciples ask who is greatest, Jesus places a child among them and teaches that humility like a child's is the way into the kingdom, warning sternly against causing little ones to stumble.",
-    "Jesus outlines how to approach a fellow believer who has sinned against you, privately at first and then with others, and promises his presence where two or three gather in his name.",
-    "Answering Peter's question about limits on forgiveness, Jesus tells of a servant forgiven a massive debt who then refused to forgive a small one, and was punished."
-   ],
-   "keyTakeaways": [
-    "In Jesus' kingdom, greatness is measured by humility and dependence, not status; the person who lowers themselves like a child stands tallest.",
-    "Leading a vulnerable believer into sin is deadly serious to Jesus, and he uses vivid exaggeration to urge us to remove whatever drags us into sin.",
-    "Like a shepherd who goes after one lost sheep, the Father does not want even one of these little ones to be lost.",
-    "Conflict should be handled directly and privately first, with the goal of winning back a brother or sister rather than winning the argument.",
-    "Those who know how much they have been forgiven are expected to forgive others from the heart; refusing to do so is a serious matter before God."
-   ],
    "themes": [
     {
-     "title": "Forgiveness",
-     "summary": "When Peter suggests forgiving seven times, Jesus answers that he must forgive seventy times seven, far beyond any count."
-    }
-   ]
-  }
- },
- "19": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "13-15"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Pharisees test Jesus with a question about divorce, and he points back to creation, teaching that God joins husband and wife as one and that divorce was permitted only because of hard hearts.",
-    "A rich young man asks how to gain eternal life, but leaves sad when told to sell his possessions and follow Jesus, who then teaches that salvation is possible only with God."
-   ],
-   "keyTakeaways": [
-    "Jesus treats marriage as more than a contract; he roots it in God's original design, where two people become one and God himself does the joining.",
-    "The disciples saw children as an interruption, but Jesus made time for them; those the world overlooks have a welcome place with him.",
-    "A person can keep many rules and still have one attachment that keeps them from following Jesus; for this man it was his wealth.",
-    "Entering God's kingdom is not something anyone can achieve on their own, rich or poor; it is something only God can make possible.",
-    "What is given up for Jesus' sake is not lost; he promises it will be repaid far beyond its cost, along with eternal life."
-   ],
-   "themes": [
-    {
-     "title": "Marriage",
-     "summary": "Since husband and wife are now one body, Jesus says no human should pull apart what God has united."
+     "title": "Divine Sonship",
+     "summary": "From a bright cloud the Father names Jesus his beloved Son and tells the three to listen to him, and when the cloud lifts only Jesus remains."
     },
     {
-     "title": "Wealth's Grip",
-     "summary": "Hearing he must sell his possessions and follow Jesus, the young man walks away sad because he owns a great deal."
-    },
-    {
-     "title": "God's Power",
-     "summary": "When the disciples wonder who can be saved, Jesus says it is impossible for people but everything is possible for God."
+     "title": "Faith",
+     "summary": "Asked privately why they could not drive out the demon, the disciples hear that their lack of trust was the issue, and that even a mustard seed's worth could order a mountain to move."
     }
    ]
   }
@@ -368,42 +136,6 @@
     {
      "title": "Persistent Prayer",
      "summary": "Told to be quiet, the two blind men by the road cry out even louder for the Son of David to have mercy."
-    }
-   ]
-  }
- },
- "21": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "refs": "12-22"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jesus rides into Jerusalem on a donkey, fulfilling Zechariah's words about a humble king, while crowds spread cloaks and branches and praise him as the Son of David.",
-    "When the chief priests and elders question his authority, Jesus answers with a question about John and with parables of two sons and of tenants who kill the owner's son."
-   ],
-   "keyTakeaways": [
-    "Jesus entered the capital as a king, yet on a donkey rather than a warhorse, showing a kind of royal power marked by humility.",
-    "Jesus' anger in the temple was directed at turning a house of prayer into a place of profit, and right after it he made room for the blind, the lame and children.",
-    "A tree full of leaves but no fruit pictures something that looks alive without producing what it should, a warning against appearance without substance.",
-    "Saying yes to God means little without doing his will, while a person who first refuses can still turn around and obey.",
-    "The religious leaders refused a straight answer about John because they cared more about their position and the crowd's opinion than the truth."
-   ],
-   "themes": [
-    {
-     "title": "Humble Kingship",
-     "summary": "Quoting the prophet, Matthew presents Jesus as Zion's king arriving gently, seated on a donkey and its colt."
-    },
-    {
-     "title": "True Worship",
-     "summary": "Jesus overturns the traders' tables, citing Scripture that God's house is for prayer, though they have made it a hideout for robbers."
-    },
-    {
-     "title": "Rejection",
-     "summary": "Jesus quotes the psalm about the stone the builders threw out becoming the cornerstone, as the Lord's wonderful work."
     }
    ]
   }
@@ -450,12 +182,6 @@
     "field": "mainIdeas",
     "index": 2,
     "refs": "37-39"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "37, 38-39",
-    "summary": "sentence"
    }
   ],
   "keep": {
@@ -478,78 +204,10 @@
     {
      "title": "Justice and Mercy",
      "summary": "Jesus says the leaders tithe even mint and cumin yet ignore the law's weightier demands of justice, mercy and faithfulness."
-    }
-   ]
-  }
- },
- "24": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "4, 5, 11, 24",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 1,
-    "refs": "13, 9-12",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "After Jesus predicts that the temple will be torn down stone by stone, his disciples ask on the Mount of Olives when this will happen and what will signal his coming and the end of the age.",
-    "Jesus warns of deceivers, wars, disasters, persecution and a time of great distress, urging his followers not to be misled and to endure, and he describes the Son of man's coming in glory.",
-    "Since only the Father knows the day and hour, Jesus urges constant readiness, comparing his return to Noah's flood, a thief at night, and a master checking on his servants."
-   ],
-   "keyTakeaways": [
-    "Jesus' first concern was not that his followers decode a timeline but that they avoid being deceived by people claiming to speak for him.",
-    "Wars and disasters can be frightening, but Jesus told his followers not to panic, since such things do not by themselves mean the end has arrived.",
-    "When wrongdoing spreads, love can grow cold; Jesus calls his people to keep enduring and stay faithful through hard seasons.",
-    "Jesus plainly says no one but the Father knows the day or hour, a caution against anyone who claims to predict it.",
-    "Readiness looks like faithful, everyday service, caring for others as assigned, rather than assuming there is plenty of time and growing careless."
-   ],
-   "themes": [
-    {
-     "title": "Watchfulness",
-     "summary": "Because the hour of the Lord's coming is unknown, Jesus tells his disciples to stay alert."
-    }
-   ]
-  }
- },
- "25": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "refs": "5-10"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Jesus tells of ten bridesmaids waiting for a delayed bridegroom; five brought extra oil and enter the feast, while five who were unprepared find the door shut.",
-    "In another story a master entrusts servants with different sums before a long trip; two put the money to work and are rewarded, but one buries his out of fear and is condemned.",
-    "Jesus describes the Son of man on his glorious throne separating all nations like sheep from goats, judging them by how they treated the hungry, sick, strangers and prisoners."
-   ],
-   "keyTakeaways": [
-    "The master did not expect the same results from everyone; he gave according to ability and praised the two who were faithful with what they had.",
-    "The third servant's fear and harsh picture of his master led him to do nothing; a distorted view of God can paralyze faithful living.",
-    "Jesus identifies so closely with people in need that caring for them counts as caring for him, and neglecting them counts as neglecting him.",
-    "Neither group in the judgment scene realized they had met Jesus in the needy; real compassion often happens in ordinary acts without thought of reward."
-   ],
-   "themes": [
-    {
-     "title": "Readiness",
-     "summary": "While the foolish bridesmaids are away buying oil, the bridegroom arrives, the prepared ones go in to the feast, and the door is closed."
     },
     {
-     "title": "Faithful Stewardship",
-     "summary": "The master praises the servant who doubled his money as good and trustworthy, promising him greater responsibility and a share in his joy."
-    },
-    {
-     "title": "Mercy",
-     "summary": "The King tells the righteous that whatever they did for the lowliest of his brothers and sisters, they did for him."
+     "title": "Lament",
+     "summary": "Jesus grieves over Jerusalem, wishing to shelter her people the way a hen covers her chicks, yet their unwillingness leaves their house empty."
     }
    ]
   }

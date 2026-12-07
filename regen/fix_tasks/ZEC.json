@@ -2,17 +2,6 @@
  "1": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-6"
-   },
-   {
-    "field": "themes",
-    "index": 0,
-    "refs": "3, 4",
-    "summary": "sentence"
-   },
-   {
     "field": "themes",
     "index": 2,
     "refs": "16, 13-14, 17",
@@ -21,6 +10,7 @@
   ],
   "keep": {
    "mainIdeas": [
+    "In the eighth month of Darius's second year, Zechariah is told that God was deeply angry with earlier generations, and the present people are offered a way back instead of a repeat of that failure.",
     "In a night vision Zechariah sees horsemen among myrtle trees reporting that the earth is at rest, and the angel of the LORD asks how long God will withhold mercy from Jerusalem after seventy years.",
     "God answers with comforting words: he is jealous for Zion, angry with the complacent nations, ready to rebuild his house, and in a second vision craftsmen come to throw down the horns that scattered Judah."
    ],
@@ -31,6 +21,10 @@
     "God may use nations to discipline his people, yet he holds them accountable when they go beyond his purpose and add cruelty to the affliction."
    ],
    "themes": [
+    {
+     "title": "Repentance",
+     "summary": "God makes the offer mutual: if the people come back to him, he will come back to them, unlike ancestors who brushed aside the earlier prophets' appeals."
+    },
     {
      "title": "God's Watchfulness",
      "summary": null
@@ -73,41 +67,6 @@
    ]
   }
  },
- "3": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-3"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The filthy garments are removed, Joshua's sin is declared taken away, and he receives clean clothes and a clean turban, then is promised authority if he walks in God's ways.",
-    "God announces he will bring his servant the Branch, sets a stone with seven eyes before Joshua, and promises to remove the land's guilt in a single day, bringing peace among neighbors."
-   ],
-   "keyTakeaways": [
-    "Accusation does not get the last word over someone God has rescued; the LORD himself silences the accuser on his chosen one's behalf.",
-    "Cleansing in this vision is something God does to Joshua, not something Joshua earns, as others strip off his filthy garments and dress him in clean ones.",
-    "Forgiveness is followed by a call to walk in God's ways, showing that grace and faithful obedience belong together rather than compete.",
-    "Forgiveness reaches beyond individuals to the community: when the land's guilt is removed, the result is friendly neighbors and everyday security, with people inviting one another to sit under their vines and fig trees."
-   ],
-   "themes": [
-    {
-     "title": "Forgiveness",
-     "summary": "Joshua's filthy garments are stripped away, his guilt is declared gone, and he is dressed in fresh clothing with a clean turban set on his head."
-    },
-    {
-     "title": "Spiritual Opposition",
-     "summary": "The LORD rebukes Satan for accusing Joshua, describing the high priest as a burning brand snatched from the fire."
-    },
-    {
-     "title": "Messianic Hope",
-     "summary": "God tells Joshua and his companions that they are a sign, because he will bring forth his servant the Branch."
-    }
-   ]
-  }
- },
  "6": {
   "replace": [
    {
@@ -143,41 +102,6 @@
     {
      "title": "Priest and King",
      "summary": "A man called the Branch will grow up from his own place, build the LORD's temple, and sit ruling on his throne, with peaceful counsel between his offices."
-    }
-   ]
-  }
- },
- "7": {
-  "replace": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "refs": "8-14"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "In Darius's fourth year, people from Bethel ask the priests and prophets whether they should keep mourning and fasting in the fifth month as they have for many years.",
-    "God answers with a question of his own, asking whether their fasting and feasting through the seventy years were really for him or for themselves."
-   ],
-   "keyTakeaways": [
-    "Religious habits can continue for years without anyone asking who they are really for; God pushes beneath the ritual to the motive behind it.",
-    "God's interest in justice and kindness toward the vulnerable is not new; he points back to what he had already said through earlier prophets.",
-    "Evil plans in the heart are named alongside outward oppression, showing that God cares about the private attitudes we hold toward others.",
-    "Refusing to listen can harden into a heart like flint, and the chapter honestly shows that persistent deafness to God carried real consequences."
-   ],
-   "themes": [
-    {
-     "title": "Sincerity",
-     "summary": "God asks whether the fasting and mourning of seventy years was truly directed to him, or whether even their eating and drinking served only themselves."
-    },
-    {
-     "title": "Justice",
-     "summary": "The LORD calls for true judgment and for mercy and compassion shown by each person toward his brother."
-    },
-    {
-     "title": "Stubbornness",
-     "summary": "The ancestors made their hearts like flint to avoid hearing the law and the prophets, so God stopped listening when they cried and scattered them like a whirlwind."
     }
    ]
   }
@@ -252,39 +176,6 @@
    ]
   }
  },
- "11": {
-  "replace": [
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "16, 17, 5",
-    "summary": "sentence"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "The chapter opens with a lament as fire sweeps through Lebanon's cedars and Bashan's oaks, and shepherds wail because their glory is ruined.",
-    "The prophet is told to shepherd a flock destined for slaughter whose owners exploit them; using two staffs called Beauty and Bands, he tends them, then breaks the staffs to signal a broken covenant and a divided people.",
-    "Paid off with thirty pieces of silver, an insulting price, the prophet throws it to the potter in the LORD's house, and then acts out the role of a worthless shepherd who will abandon the flock and face judgment."
-   ],
-   "keyTakeaways": [
-    "Leaders who profit from the people in their care while calling it a blessing from God show how faith language can be used to cover exploitation.",
-    "The scornful wage of thirty silver pieces shows how cheaply the people valued God's care, and Matthew later sees this echoed in the price paid to betray Jesus.",
-    "Rejecting a good shepherd does not lead to freedom but to the rule of a worthless one who ignores the lost, the young and the wounded.",
-    "Abandoning the flock is a serious wrong in God's eyes, and the worthless shepherd's sword-struck arm and darkened eye show that neglect brings judgment."
-   ],
-   "themes": [
-    {
-     "title": "Rejection",
-     "summary": "The people weigh out thirty pieces of silver as the prophet's wages, and God sarcastically calls it a fine price before it is thrown to the potter."
-    },
-    {
-     "title": "Broken Covenant",
-     "summary": "The prophet breaks his staff named Beauty in two, showing that the covenant made with all the peoples was being broken."
-    }
-   ]
-  }
- },
  "12": {
   "replace": [
    {
@@ -323,25 +214,15 @@
  "14": {
   "replace": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "refs": "1-5"
-   },
-   {
     "field": "themes",
     "index": 0,
     "refs": "9, 16",
-    "summary": "sentence"
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "refs": "20, 21",
     "summary": "sentence"
    }
   ],
   "keep": {
    "mainIdeas": [
+    "On the coming day of the LORD, nations attack Jerusalem and take half of it, but the LORD himself fights them, splits the Mount of Olives, and opens an escape valley.",
     "That day brings strange light at evening, living water flowing from Jerusalem year-round, and the LORD reigning as the one King over all the earth while the city is lifted up and dwells in safety.",
     "Enemy nations are struck by plague and panic, survivors go up each year to worship the King at the Feast of Tabernacles, and even ordinary pots in Jerusalem become holy to the LORD."
    ],
@@ -356,6 +237,10 @@
     {
      "title": "Renewal",
      "summary": "Living waters will flow out from Jerusalem toward the eastern and western seas, continuing through both summer and winter."
+    },
+    {
+     "title": "Holiness",
+     "summary": "Even horse bells and ordinary cooking pots in Jerusalem will be marked as devoted to the LORD, so that everyday objects count as sacred as temple bowls."
     }
    ]
   }

@@ -17,14 +17,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Ammon is judged for cutting open pregnant women in Gilead merely to widen its borders, and the answer is fire on Rabbah and exile for its king.",
+    "text": "Ammon's soldiers ripped open pregnant women in Gilead just to enlarge their territory, and God treats that expansion by slaughtering the defenseless as a crime demanding fire.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "open pregnant women in gilead"
+      "open pregnant women in gilead just to"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
    }
   ],
@@ -66,19 +66,6 @@
  },
  "5": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Wailing will fill every street and vineyard, the longed-for day of the LORD will bring darkness instead of light, and God rejects festivals and songs before sending the people into exile.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "day of the lord will bring darkness"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -134,20 +121,19 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "God swears by himself that he loathes the swagger of Jacob and will give up the city, while the people credit their own strength for their conquests.",
+    "text": "God swears by himself that he loathes Jacob's pride and will give up the city, while the people brag about a worthless victory won, they think, by their own strength.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "swears by himself that he"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Complacency",
-   "Pride"
+   "Complacency"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -157,22 +143,6 @@
  },
  "7": {
   "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The Lord stands beside a wall with a plumb line, measuring Israel against a true standard and declaring he will no longer overlook them.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "with a plumb line"
-     ],
-     "OriginalGuide": [
-      "a wall with a plumb line"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -209,8 +179,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "famine not of food",
-      "god warns of a"
+      "god warns of a",
+      "famine not of food"
      ]
     },
     "maxSeqSimToOriginal": 0.47,

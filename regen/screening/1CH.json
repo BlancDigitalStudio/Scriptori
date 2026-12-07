@@ -49,17 +49,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The chapter lists David's sons by their mothers, grouping those born in Hebron during his seven-and-a-half-year reign there and those born in Jerusalem, including Solomon, and mentions their sister Tamar.",
-    "risk": "elevated",
+    "text": "David's sons are listed in two groups: six born in Hebron during his seven-year reign there, and thirteen born in Jerusalem, including Solomon, plus a daughter named Tamar.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "seven and a half"
+     "EverydayScripture": [
+      "a daughter named tamar"
      ],
      "OriginalGuide": [
-      "born in hebron during his seven and a half"
+      "born in hebron during his seven"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
    },
    {
@@ -306,17 +306,18 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "After three days at Hebron, neighbors from Issachar, Zebulun and Naphtali bring loads of bread, figs, raisins, wine, oil and cattle on donkeys, camels, mules and oxen.",
-    "risk": "needs_review",
+    "text": "Neighbors from as far as Issachar, Zebulun and Naphtali hauled in flour, figs, wine, oil and livestock on donkeys and camels, because gladness filled Israel.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "on donkeys camels mules and oxen"
+      "as issachar zebulun and naphtali",
+      "neighbors from as far"
      ],
      "OriginalGuide": [
-      "on donkeys camels mules and oxen"
+      "neighbors from as far as issachar zebulun and naphtali"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    }
   ],
@@ -403,27 +404,15 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "David explains that the first attempt failed because they did not follow the proper order, so this time only Levites carry the ark on poles, as Moses had directed.",
-    "risk": "needs_review",
+    "text": "The Levites hoisted the ark on poles over their shoulders just as Moses had directed, correcting the careless handling that earlier brought a breach.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "the ark on poles as moses"
+      "their shoulders just as moses had",
+      "the ark on poles"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Singers and instrumentalists are appointed, and all Israel escorts the covenant chest up to Jerusalem with shouting, trumpets, cymbals, harps and lyres.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "trumpets cymbals harps and lyres"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.19,
+    "maxSeqSimToOriginal": 0.6,
     "kjvQuote": []
    }
   ],
@@ -518,22 +507,6 @@
  },
  "20": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "David takes the Ammonite king's heavy gold crown, studded with jewels, plus great plunder from Rabbah, and its people are put to forced labor with saws, iron picks and axes, as in other Ammonite cities.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "iron picks and axes"
-     ],
-     "OriginalGuide": [
-      "the ammonite kings heavy gold crown"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
