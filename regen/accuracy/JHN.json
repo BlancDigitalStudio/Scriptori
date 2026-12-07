@@ -1,0 +1,39 @@
+{
+ "1": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "Says Jesus reveals he already knows 'each of them' (Andrew, Simon, Philip, Nathanael). The text only shows Jesus naming Simon (v42) and seeing Nathanael under the fig tree (v47-48); nothing like this is shown for Andrew or Philip."
+   }
+  ],
+  "contentHash": "d184993adb94"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "7f69d1fe4411"
+ },
+ "3": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "Wording 'his one and only Son' is modern-translation phrasing (NIV), not KJV 'only begotten Son'."
+   }
+  ],
+  "contentHash": "baa2e193d0d4"
+ },
+ "4": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'royal official' is modern-translation wording (NIV); KJV says 'nobleman'."
+   }
+  ],
+  "contentHash": "c00a283caec0"
+ }
+}

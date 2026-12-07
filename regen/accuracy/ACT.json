@@ -4,50 +4,63 @@
   "contentHash": "a784a79f9331"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "93376121bd42",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'Cut to the heart' is modern-translation wording; KJV 2:37 says 'pricked in their heart'."
+    "action": "rewrite",
+    "note": "replaced modern-translation phrase; v37 'pricked in their heart'",
+    "at": "2026-12-07T12:11:51.204606+00:00"
    },
    {
     "field": "themes",
     "index": 1,
-    "problem": "'the crooked age' / 'stung crowd' borrows modern-translation phrasing; KJV 2:40 reads 'this untoward generation' and 2:37 'pricked in their heart'."
+    "action": "rewrite",
+    "note": "v37 'pricked in their heart', v40 'untoward generation'; removed borrowed wording",
+    "at": "2026-12-07T12:11:51.204606+00:00"
    }
-  ],
-  "contentHash": "12824f0db935"
+  ]
  },
  "3": {
   "status": "ok",
   "contentHash": "1ad5be108aa9"
  },
  "4": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5a14ea3bbb0f",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "'son of encouragement' is modern-translation wording; KJV 4:36 says 'The son of consolation'. Also the claim that generosity flowed 'not from pressure' is not stated in the chapter."
+    "action": "rewrite",
+    "note": "v36 'son of consolation'; dropped unsupported 'not from pressure' claim",
+    "at": "2026-12-07T12:11:51.204606+00:00"
    }
-  ],
-  "contentHash": "64ad1bf1eddb"
+  ]
  },
  "5": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "534fb7f8ae26",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'jealous high priest' borrows modern wording; KJV 5:17 says they were 'filled with indignation'."
+    "action": "rewrite",
+    "note": "v17 'filled with indignation'",
+    "at": "2026-12-07T12:11:51.204606+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Gamaliel's speech (5:35-39) is a non-believing Pharisee's argument, not presented by the text as a general 'principle' that human movements collapse; it treats a descriptive statement as a rule the text does not endorse."
+    "action": "rewrite",
+    "note": "presented as Gamaliel's argument rather than a general principle endorsed by the text",
+    "at": "2026-12-07T12:11:51.204606+00:00"
    }
-  ],
-  "contentHash": "da7c6f7b9fcf"
+  ]
  }
 }
