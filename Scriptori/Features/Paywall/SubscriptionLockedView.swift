@@ -30,7 +30,7 @@ struct SubscriptionLockedView: View {
                     .font(.system(size: 44))
                     .foregroundStyle(palette.accent)
                 Text("Premium is on\nanother account")
-                    .font(Typography.display(32))
+                    .font(Typography.title(32))
                     .multilineTextAlignment(.center)
                 Text("Your Apple ID has \(planDescription) that was started with a different Scriptori account.")
                     .multilineTextAlignment(.center)

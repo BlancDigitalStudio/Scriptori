@@ -63,17 +63,45 @@ extension Color {
 }
 
 extension Typeface {
-    var design: Font.Design { self == .serif ? .serif : .default }
-    var label: String { self == .serif ? "Serif" : "Sans" }
+    /// For the system faces; `serif` is Georgia, which `Typography.verse` sets by name.
+    var design: Font.Design {
+        switch self {
+        case .journey: .serif
+        case .serif: .serif
+        case .sans: .default
+        }
+    }
+
+    var label: String {
+        switch self {
+        case .journey: "Journey"
+        case .serif: "Serif"
+        case .sans: "Sans"
+        }
+    }
 }
 
 enum Typography {
     static func verse(_ size: CGFloat, _ typeface: Typeface) -> Font {
-        .system(size: size, weight: .regular, design: typeface.design)
+        switch typeface {
+        case .serif: .custom("Georgia", fixedSize: size)
+        case .journey, .sans: .system(size: size, weight: .regular, design: typeface.design)
+        }
     }
 
+    /// Titles everywhere, in the Journey tab's face and weight: New York, regular.
     static func display(_ size: CGFloat) -> Font {
-        .system(size: size, weight: .semibold, design: .serif)
+        .system(size: size, weight: .regular, design: .serif)
+    }
+
+    /// Titles on the sign-in, onboarding, paywall and chapter-intro screens: the system sans.
+    static func title(_ size: CGFloat) -> Font {
+        .system(size: size, weight: .semibold)
+    }
+
+    /// Section headings (Progress, Journal): the serif the My Journey headings use.
+    static func heading(_ size: CGFloat = 22) -> Font {
+        .system(size: size, weight: .regular, design: .serif)
     }
 
     /// Scales verse text down as more (or longer) verses share one card.

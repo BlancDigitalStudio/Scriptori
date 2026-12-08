@@ -23,6 +23,10 @@ final class AmbientAudioService {
     @ObservationIgnored private let synthesizer = AVSpeechSynthesizer()
     @ObservationIgnored private let speechDelegate = SpeechDelegate()
     @ObservationIgnored private var currentUtterance: AVSpeechUtterance?
+    /// How Listen sounds (saved in the reader's preferences).
+    private(set) var narration: NarrationMode = .gentle
+    /// Bumped by every new reading, so one waiting for the old voice to stop gives way to a newer one.
+    @ObservationIgnored private var speechGeneration = 0
 
     init() {
         synthesizer.delegate = speechDelegate
@@ -81,16 +85,12 @@ final class AmbientAudioService {
         speakingReference == reference
     }
 
-    /// Listen / Stop on a card. Listen keeps reading each new card aloud until Stop is tapped.
-    /// It goes by whether Listen is on, not by whether a voice is playing this instant: after
-    /// a card has been read to its end the button must still stop, not start over.
-    func toggleSpeaking(_ verses: [BibleVerse], reference: String) {
-        if isListening {
-            stopListening()
-        } else {
-            isListening = true
-            speak(verses, reference: reference)
-        }
+    /// Listen on a card, in the voice it's set to. Listen keeps reading each new card aloud until
+    /// it's turned off. Calling it again (say after a voice change) reads the card again in the
+    /// current voice.
+    func listen(_ verses: [BibleVerse], reference: String) {
+        isListening = true
+        speak(verses, reference: reference)
     }
 
     /// The reader moved to another card: read it aloud if Listen is on, otherwise stay quiet.
@@ -109,20 +109,115 @@ final class AmbientAudioService {
         stopSpeaking()
     }
 
+    /// Remembers the voice. Nothing plays here: see `sample`.
+    func setNarration(_ mode: NarrationMode) {
+        narration = mode
+    }
+
     func speak(_ verses: [BibleVerse], reference: String) {
-        synthesizer.stopSpeaking(at: .immediate)
         activateSession()
-        let utterance = AVSpeechUtterance(string: verses.map(\.text).joined(separator: " "))
-        utterance.rate = AVSpeechUtteranceDefaultSpeechRate * 0.88
-        utterance.pitchMultiplier = 0.95
-        utterance.postUtteranceDelay = 0.3
-        utterance.voice = AVSpeechSynthesisVoice(language: "en-US")
-        speakingReference = reference
-        currentUtterance = utterance
-        synthesizer.speak(utterance)
+        let style = Self.style(for: narration)
+        let voice = Self.bestVoice(for: style)
+        let all = Self.phrases(of: verses.map(\.text).joined(separator: " "), style: style)
+        speechGeneration += 1
+        let generation = speechGeneration
+        // A voice that is still talking is given a moment to stop before the next one starts;
+        // starting at the same instant can leave the new one silent.
+        let wasSpeaking = synthesizer.isSpeaking
+        synthesizer.stopSpeaking(at: .immediate)
+        var last: AVSpeechUtterance?
+        let utterances = all.map { phrase -> AVSpeechUtterance in
+            let utterance = AVSpeechUtterance(string: phrase.text)
+            utterance.voice = voice
+            utterance.rate = style.rate
+            // A question is read a touch higher.
+            utterance.pitchMultiplier = style.pitch + (phrase.text.hasSuffix("?") ? 0.04 : 0)
+            utterance.postUtteranceDelay = phrase.pause
+            last = utterance
+            return utterance
+        }
+        // Reading is over once the last phrase is: the earlier ones finish while it still plays.
+        currentUtterance = last
+        speakingReference = last == nil ? nil : reference
+        guard !utterances.isEmpty else { return }
+        Task { @MainActor in
+            if wasSpeaking { try? await Task.sleep(for: .milliseconds(150)) }
+            guard generation == speechGeneration, currentUtterance != nil else { return }
+            for utterance in utterances { synthesizer.speak(utterance) }
+        }
+    }
+
+    // MARK: Voices
+
+    private struct VoiceStyle {
+        /// Voices that suit the mode, best first. Any English voice of the right gender stands in.
+        let names: [String]
+        let gender: AVSpeechSynthesisVoiceGender
+        /// Accents to prefer, best first.
+        let languages: [String]
+        let rate: Float
+        let pitch: Float
+        /// Rest after a sentence, and after a clause inside one.
+        let sentencePause: TimeInterval
+        let clausePause: TimeInterval
+    }
+
+    private nonisolated static func style(for mode: NarrationMode) -> VoiceStyle {
+        switch mode {
+        case .gentle:
+            VoiceStyle(names: ["Ava", "Allison", "Samantha", "Susan", "Zoe", "Nicky"], gender: .female, languages: ["en-US", "en-AU"],
+                       rate: 0.43, pitch: 1.0, sentencePause: 0.4, clausePause: 0.15)
+        case .conversational:
+            VoiceStyle(names: ["Evan", "Nathan", "Aaron", "Tom", "Alex"], gender: .male, languages: ["en-US"],
+                       rate: 0.5, pitch: 1.0, sentencePause: 0.22, clausePause: 0.08)
+        }
+    }
+
+    /// The most natural voice installed for the style. Premium and enhanced voices (downloaded in
+    /// Settings › Accessibility › Spoken Content › Voices) sound far more human than the compact
+    /// ones, so they win within a gender; the style's own favourites and accents break ties.
+    private nonisolated static func bestVoice(for style: VoiceStyle) -> AVSpeechSynthesisVoice? {
+        let voices = AVSpeechSynthesisVoice.speechVoices().filter {
+            // The robotic novelty and Eloquence voices are never used.
+            $0.language.hasPrefix("en") && !$0.identifier.contains("eloquence") && !$0.identifier.contains("speech.synthesis")
+        }
+        func score(_ voice: AVSpeechSynthesisVoice) -> Int {
+            var total = voice.quality.rawValue * 100
+            if voice.gender == style.gender { total += 1000 }
+            if let index = style.names.firstIndex(of: voice.name) { total += 40 - index }
+            if let index = style.languages.firstIndex(of: voice.language) { total += 30 - index * 5 }
+            return total
+        }
+        return voices.max { score($0) < score($1) } ?? AVSpeechSynthesisVoice(language: "en-US")
+    }
+
+    /// The text cut into phrases at sentence ends and at semicolons and colons, each with the
+    /// rest that follows it, so the voice breathes where a person would.
+    private nonisolated static func phrases(of text: String, style: VoiceStyle) -> [(text: String, pause: TimeInterval)] {
+        var result: [(String, TimeInterval)] = []
+        text.enumerateSubstrings(in: text.startIndex..., options: .bySentences) { sentence, _, _, _ in
+            guard let sentence else { return }
+            var clauses: [String] = []
+            var current = ""
+            for character in sentence {
+                current.append(character)
+                if character == ";" || character == ":" {
+                    clauses.append(current)
+                    current = ""
+                }
+            }
+            if !current.trimmingCharacters(in: .whitespaces).isEmpty { clauses.append(current) }
+            for (index, clause) in clauses.enumerated() {
+                let trimmed = clause.trimmingCharacters(in: .whitespacesAndNewlines)
+                guard !trimmed.isEmpty else { continue }
+                result.append((trimmed, index == clauses.count - 1 ? style.sentencePause : style.clausePause))
+            }
+        }
+        return result.isEmpty ? [(text, style.sentencePause)] : result
     }
 
     private func stopSpeaking() {
+        speechGeneration += 1
         currentUtterance = nil
         synthesizer.stopSpeaking(at: .immediate)
         speakingReference = nil
@@ -234,6 +329,7 @@ final class AmbientAudioService {
 
 private final class SpeechDelegate: NSObject, AVSpeechSynthesizerDelegate, @unchecked Sendable {
     @MainActor var onFinish: ((ObjectIdentifier) -> Void)?
+
 
     func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didFinish utterance: AVSpeechUtterance) {
         let finished = ObjectIdentifier(utterance)

@@ -1,9 +1,9 @@
 import ScriptoriKit
 import SwiftUI
 
-/// A finished chapter's text, to reread. Just the verses: no reflection, check-in or streak,
-/// since those were handled when the chapter was read. The reader picks 1, 2 or 3 verses per
-/// card, swiped like the Today feed, or the whole chapter on one scrolling page.
+/// A chapter's text, to read or reread. Just the verses: no reflection, check-in or streak.
+/// The reader picks 1, 2 or 3 verses per card, swiped like the Today feed, or the whole
+/// chapter on one scrolling page, and can change the font and the Bible version.
 struct ChapterReaderView: View {
     @Environment(AppModel.self) private var model
 
@@ -15,7 +15,7 @@ struct ChapterReaderView: View {
     @AppStorage("scriptori.rereadVersesPerCard") private var versesPerCard = 0
     @State private var focusedID: String?
 
-    private var typeface: Typeface { model.profile?.preferences.typeface ?? .serif }
+    private var typeface: Typeface { model.profile?.preferences.typeface ?? .default }
     /// Verses of this chapter saved with the bookmark, marked the same way as on the Today cards.
     private var savedVerses: Set<Int> { model.bookmarks.verses(in: chapterID) }
 
@@ -44,33 +44,56 @@ struct ChapterReaderView: View {
         .toolbarColorScheme(palette.isAdaptive ? nil : (palette.isLight ? .light : .dark), for: .navigationBar)
         .toolbar {
             if chapter != nil {
-                ToolbarItem(placement: .topBarTrailing) { groupingMenu }
+                ToolbarItemGroup(placement: .topBarTrailing) {
+                    typefaceButton(palette: palette)
+                    groupingButton(palette: palette)
+                    TranslationMenu(selection: model.translation, foreground: palette.foreground) { choice in
+                        model.updatePreferences { $0.translation = choice }
+                    }
+                }
             }
         }
-        .task(id: chapterID) {
+        .task(id: "\(chapterID)|\(model.translation.code)") {
+            // Switching version keeps the reader on the same card.
+            let anchor = chapter.flatMap { currentPage(in: $0)?.firstVerse }
             chapter = await model.chapter(id: chapterID)
             didFail = chapter == nil
+            if let chapter, let anchor, versesPerCard > 0 {
+                let pages = pages(for: chapter, size: versesPerCard)
+                let index = VersePaginator.pageIndex(containing: anchor, in: pages)
+                focusedID = pages.indices.contains(index) ? FeedItem.verses(pages[index]).id : nil
+            }
         }
     }
 
-    // MARK: Grouping
+    // MARK: Controls (the same ones Today has)
 
-    private var groupingMenu: some View {
-        Menu {
-            Picker("Verses at a time", selection: groupingBinding) {
-                ForEach(ReadingPreferences.versesPerCardRange, id: \.self) { count in
-                    Text("\(count) verse\(count == 1 ? "" : "s")").tag(count)
-                }
-                Text("All verses").tag(0)
-            }
+    private func typefaceButton(palette: Palette) -> some View {
+        Button {
+            model.updatePreferences { $0.typeface = $0.typeface.next }
         } label: {
-            HStack(spacing: 4) {
-                Image(systemName: "text.line.first.and.arrowtriangle.forward")
-                Text(versesPerCard == 0 ? "All" : "\(versesPerCard)")
-                    .font(.subheadline.weight(.semibold).monospacedDigit())
-            }
+            Text("Aa").font(Typography.verse(17, typeface.next).weight(.semibold)).fontDesign(typeface.next.design)
         }
-        .accessibilityLabel("Verses at a time: \(versesPerCard == 0 ? "all" : "\(versesPerCard)")")
+        .foregroundStyle(palette.foreground)
+        .sensoryFeedback(.selection, trigger: typeface)
+        .accessibilityLabel("Font: \(typeface.label). Switch to \(typeface.next.label)")
+    }
+
+    /// Steps through 1, 2 and 3 verses a card, then the whole chapter on one page.
+    private func groupingButton(palette: Palette) -> some View {
+        Button {
+            let range = ReadingPreferences.versesPerCardRange
+            groupingBinding.wrappedValue = versesPerCard == 0 ? range.lowerBound : versesPerCard >= range.upperBound ? 0 : versesPerCard + 1
+        } label: {
+            Text(versesPerCard == 0 ? "All" : "\(versesPerCard)")
+                .font(.system(size: 18, weight: .semibold).monospacedDigit())
+                .contentTransition(.numericText())
+                .frame(minWidth: 24)
+        }
+        .foregroundStyle(palette.foreground)
+        .sensoryFeedback(.selection, trigger: versesPerCard)
+        .accessibilityLabel(versesPerCard == 0 ? "All verses on one page" : "\(versesPerCard) verse\(versesPerCard == 1 ? "" : "s") per card")
+        .accessibilityHint("Changes how many verses each card shows")
     }
 
     /// Switching keeps the reader on the verse they were looking at when cards are involved.
@@ -119,18 +142,8 @@ struct ChapterReaderView: View {
 
     private func allVerses(_ chapter: BibleChapter, palette: Palette) -> some View {
         ScrollView {
+            // Straight into the verses: the chapter is named in the bar above.
             VStack(alignment: .leading, spacing: 18) {
-                VStack(alignment: .leading, spacing: 6) {
-                    Text(chapter.reference)
-                        .font(Typography.display(34))
-                    if let title = chapter.title {
-                        Text(title)
-                            .font(.subheadline)
-                            .foregroundStyle(palette.secondaryForeground)
-                    }
-                }
-                .padding(.bottom, 8)
-
                 let saved = savedVerses
                 ForEach(chapter.verses) { verse in
                     HStack(alignment: .firstTextBaseline, spacing: 10) {
@@ -140,6 +153,7 @@ struct ChapterReaderView: View {
                             .frame(width: 24, alignment: .trailing)
                         Text(verse.text)
                             .font(Typography.verse(20, typeface))
+                            .fontDesign(typeface.design)
                             .lineSpacing(6)
                             .frame(maxWidth: .infinity, alignment: .leading)
                         if saved.contains(verse.number) {

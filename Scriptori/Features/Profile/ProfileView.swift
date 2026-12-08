@@ -1,7 +1,7 @@
 import ScriptoriKit
 import SwiftUI
 
-/// The Profile tab: the colour palette, reminders, the subscription and the account, with
+/// The Settings tab: the colour palette, reminders, the subscription and the account, with
 /// sign out and delete at the bottom.
 struct ProfileView: View {
     @Environment(AppModel.self) private var model
@@ -29,7 +29,7 @@ struct ProfileView: View {
                 }
             }
             .themedBackground(theme)
-            .navigationTitle("Profile")
+            .toolbar(.hidden, for: .navigationBar)
             .sheet(isPresented: $showPaywall) { PaywallView(isDismissible: true) }
             .manageSubscriptionsFailureAlert(isPresented: $manageSubscriptionFailed)
             .alert("Restore purchases", isPresented: Binding(get: { restoreMessage != nil }, set: { if !$0 { restoreMessage = nil } })) {
@@ -82,7 +82,7 @@ struct ProfileView: View {
             .listRowBackground(Color.clear)
             .listRowInsets(EdgeInsets())
         } header: {
-            Text("Appearance")
+            sectionHeader("Appearance")
         } footer: {
             Text("Light or dark for the whole app, in any palette. System follows your iPhone's setting.")
         }
@@ -93,21 +93,18 @@ struct ProfileView: View {
 
     private var paletteSection: some View {
         Section {
-            ForEach(AppTheme.allCases) { option in
-                Button {
-                    withAnimation(.easeInOut(duration: 0.35)) { model.theme = option }
-                } label: {
-                    PaletteRow(theme: option, isSelected: option == model.theme)
-                }
-                .buttonStyle(.plain)
-                .accessibilityAddTraits(option == model.theme ? .isSelected : [])
+            PaletteCarousel(selection: model.theme) { option in
+                withAnimation(.smooth(duration: 0.3)) { model.theme = option }
             }
+            .listRowBackground(Color.clear)
+            .listRowInsets(EdgeInsets())
         } header: {
-            Text("Color palette")
+            sectionHeader("Color palette")
         } footer: {
-            Text("Colors the whole app: your Today feed, the monthly grid on Progress, your study boards and your wrap.")
+            Text("Swipe to choose. Colors the whole app: your Today feed, the monthly grid on Progress, your Journey and your wrap.")
         }
-        .sensoryFeedback(.selection, trigger: model.theme)
+        // A soft tap as the chosen card settles.
+        .sensoryFeedback(.impact(flexibility: .soft, intensity: 0.8), trigger: model.theme)
     }
 
     private func reminderSection(_ prefs: ReadingPreferences) -> some View {
@@ -117,7 +114,7 @@ struct ProfileView: View {
                 DatePicker("Time", selection: reminderTime(prefs), displayedComponents: .hourAndMinute)
             }
         } header: {
-            Text("Reminders")
+            sectionHeader("Reminders")
         } footer: {
             Text("Missed a day? Complete the next day's chapter within 24 hours to repair your streak.")
         }
@@ -138,7 +135,7 @@ struct ProfileView: View {
             }
             Button("Restore purchases") { Task { await restore() } }
         } header: {
-            Text("Subscription")
+            sectionHeader("Subscription")
         } footer: {
             // Friendly and short: where to write if something about billing looks off.
             Text("Questions about a charge or your plan? We're happy to help — email us at [\(Self.supportEmail)](mailto:\(Self.supportEmail)).")
@@ -146,10 +143,20 @@ struct ProfileView: View {
     }
 
     private func accountSection(_ profile: UserProfile) -> some View {
-        Section("Account") {
+        Section {
             if let email = profile.email { LabeledContent("Email", value: email) }
             LabeledContent("Signed in with", value: profile.authProvider.rawValue.capitalized)
+        } header: {
+            sectionHeader("Account")
         }
+    }
+
+    /// A section's title in the serif, as written rather than in capitals.
+    private func sectionHeader(_ title: String) -> some View {
+        Text(title)
+            .font(Typography.heading(20))
+            .foregroundStyle(Color.primary)
+            .textCase(nil)
     }
 
     private func restore() async {
@@ -251,37 +258,114 @@ struct ProfileView: View {
     }
 }
 
-/// One palette on Profile: its swatches as pills, like a colour card, with its name.
-private struct PaletteRow: View {
+/// The palettes side by side, one card centred at a time. Whichever card the swipe comes to
+/// rest on is chosen; tapping a card at the side brings it to the middle and chooses it.
+private struct PaletteCarousel: View {
+    let selection: AppTheme
+    let onSelect: (AppTheme) -> Void
+
+    @State private var centred: AppTheme?
+
+    var body: some View {
+        ScrollView(.horizontal) {
+            LazyHStack(spacing: 14) {
+                ForEach(AppTheme.allCases) { option in
+                    PaletteCard(theme: option, isSelected: option == (centred ?? selection))
+                        .containerRelativeFrame(.horizontal) { width, _ in width * 0.62 }
+                        .scrollTransition(.interactive, axis: .horizontal) { card, phase in
+                            card
+                                .scaleEffect(phase.isIdentity ? 1 : 0.9)
+                                .opacity(phase.isIdentity ? 1 : 0.6)
+                        }
+                        .onTapGesture { withAnimation(.snappy) { centred = option } }
+                        .id(option)
+                        .accessibilityElement(children: .combine)
+                        .accessibilityLabel(option.name)
+                        .accessibilityAddTraits(option == selection ? [.isButton, .isSelected] : .isButton)
+                        .accessibilityAction { withAnimation(.snappy) { centred = option } }
+                }
+            }
+            .scrollTargetLayout()
+        }
+        .scrollTargetBehavior(.viewAligned)
+        .scrollPosition(id: $centred, anchor: .center)
+        .contentMargins(.horizontal, 64, for: .scrollContent)
+        .scrollIndicators(.hidden)
+        .padding(.vertical, 8)
+        .onAppear { if centred == nil { centred = selection } }
+        // The card in the middle is highlighted as the swipe comes to it, and chosen as soon as
+        // the swipe has come to rest, not as cards pass the middle on the way.
+        .modifier(ChooseWhenSettled(centred: centred) {
+            guard let centred, centred != selection else { return }
+            onSelect(centred)
+        })
+        .onChange(of: selection) { _, chosen in
+            if centred != chosen { withAnimation(.snappy) { centred = chosen } }
+        }
+    }
+}
+
+/// Runs `choose` when the carousel stops moving: at once on iOS 18, which reports when a scroll
+/// ends, and after a short pause on iOS 17, which doesn't.
+private struct ChooseWhenSettled: ViewModifier {
+    let centred: AppTheme?
+    let choose: () -> Void
+
+    func body(content: Content) -> some View {
+        if #available(iOS 18.0, *) {
+            content.onScrollPhaseChange { _, phase in
+                if phase == .idle { choose() }
+            }
+        } else {
+            content.task(id: centred) {
+                try? await Task.sleep(for: .milliseconds(150))
+                guard !Task.isCancelled else { return }
+                choose()
+            }
+        }
+    }
+}
+
+/// One palette in the carousel: its swatches as tall bars, like a paint card, with its name.
+private struct PaletteCard: View {
     let theme: AppTheme
     let isSelected: Bool
 
     var body: some View {
-        HStack(spacing: 14) {
-            HStack(spacing: 4) {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(spacing: 0) {
                 ForEach(Array(theme.swatches.enumerated()), id: \.offset) { _, color in
-                    Capsule()
-                        .fill(color)
-                        .overlay(Capsule().strokeBorder(.primary.opacity(0.08)))
-                        .frame(width: 16, height: 38)
+                    Rectangle().fill(color)
                 }
             }
-            // Room for five swatches, so every palette's name lines up.
-            .frame(width: 96, alignment: .leading)
-            VStack(alignment: .leading, spacing: 4) {
-                Text(theme.name).font(.headline)
-                HStack(spacing: 3) {
-                    ForEach(theme.ramp.indices, id: \.self) { index in
-                        RoundedRectangle(cornerRadius: 2).fill(theme.ramp[index]).frame(width: 10, height: 10)
+            .frame(height: 96)
+            .clipShape(.rect(cornerRadius: 14, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).strokeBorder(.primary.opacity(0.08)))
+            HStack {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(theme.name).font(.headline).lineLimit(1).minimumScaleFactor(0.7)
+                    HStack(spacing: 3) {
+                        ForEach(theme.ramp.indices, id: \.self) { index in
+                            RoundedRectangle(cornerRadius: 2).fill(theme.ramp[index]).frame(width: 10, height: 10)
+                        }
                     }
                 }
+                Spacer()
+                Image(systemName: isSelected ? "checkmark.circle.fill" : "circle")
+                    .font(.title3)
+                    .foregroundStyle(isSelected ? AnyShapeStyle(theme.tint) : AnyShapeStyle(.tertiary))
+                    .contentTransition(.symbolEffect(.replace))
             }
-            Spacer()
-            Image(systemName: isSelected ? "checkmark.circle.fill" : "circle")
-                .font(.title3)
-                .foregroundStyle(isSelected ? AnyShapeStyle(theme.tint) : AnyShapeStyle(.tertiary))
         }
-        .padding(.vertical, 4)
+        .padding(14)
+        .background(.background.secondary, in: .rect(cornerRadius: 22, style: .continuous))
+        .overlay {
+            RoundedRectangle(cornerRadius: 22, style: .continuous)
+                .strokeBorder(isSelected ? AnyShapeStyle(theme.tint) : AnyShapeStyle(.clear), lineWidth: 2)
+        }
         .contentShape(.rect)
+        // A small spring as a card lands in the middle, so choosing it feels like a snap.
+        .scaleEffect(isSelected ? 1 : 0.97)
+        .animation(.spring(duration: 0.35, bounce: 0.45), value: isSelected)
     }
 }

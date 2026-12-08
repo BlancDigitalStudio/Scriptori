@@ -25,12 +25,39 @@ struct VerseNotesTests {
         #expect(notes.noteCount == 2)
     }
 
-    @Test func aRereadKeepsTheNewestNoteOnAVerse() {
+    @Test func aRereadKeepsEveryReadingsNoteOnAVerse() {
         let notes = VerseNotes(entries: [
             entry("GEN.1", on: day, notes: [3: "First time"]),
             entry("GEN.1", on: day.adding(days: 30, calendar: utc), notes: [3: "Second time"]),
         ], current: nil)
-        #expect(notes.notes(in: "GEN.1").map(\.text) == ["Second time"])
+        #expect(notes.notes(in: "GEN.1").map(\.text) == ["First time", "Second time"])
+        #expect(notes.thread(in: "GEN.1", verses: 1...5).map(\.text) == ["Second time", "First time"])
+    }
+
+    @Test func aVerseCanHoldManyPostedNotes() {
+        var first = entry("GEN.1", on: day)
+        first.postedNotes = [
+            PostedNote(verse: 3, text: "One", writtenAt: day.startDate(in: utc).addingTimeInterval(60)),
+            PostedNote(verse: 3, text: "Two", writtenAt: day.startDate(in: utc).addingTimeInterval(120)),
+        ]
+        let notes = VerseNotes(entries: [first], current: nil)
+        #expect(notes.notes(in: "GEN.1").map(\.text) == ["One", "Two"])
+        #expect(notes.notes(in: "GEN.1").allSatisfy { $0.entryID == first.id && !$0.isLive && $0.postedID != nil })
+    }
+
+    @Test func notesPostedAfterCheckingInAreCountedOnce() {
+        let today = day.adding(days: 1, calendar: utc)
+        let shared = PostedNote(verse: 2, text: "Before check-in", writtenAt: today.startDate(in: utc))
+        var edited = shared
+        edited.text = "Edited after"
+        edited.editedAt = today.startDate(in: utc).addingTimeInterval(600)
+        let later = PostedNote(verse: 2, text: "Read it again", writtenAt: today.startDate(in: utc).addingTimeInterval(900))
+        var checkIn = entry("GEN.2", on: today)
+        checkIn.postedNotes = [edited, later]
+        let progress = ChapterProgress(chapterID: "GEN.2", day: today, completedAt: today.startDate(in: utc), postedNotes: [shared, later])
+        let notes = VerseNotes(entries: [checkIn], current: progress)
+        #expect(notes.notes(in: "GEN.2").map(\.text) == ["Edited after", "Read it again"])
+        #expect(notes.notes(in: "GEN.2").allSatisfy { $0.isLive && $0.entryID == checkIn.id })
     }
 
     @Test func theChapterOnTodayUsesItsLiveNotes() {
@@ -38,6 +65,19 @@ struct VerseNotesTests {
         let progress = ChapterProgress(chapterID: "GEN.2", day: today, verseNotes: [4: "Edited"], updatedAt: today.startDate(in: utc))
         let notes = VerseNotes(entries: [entry("GEN.2", on: today, notes: [4: "Original", 9: "Removed"])], current: progress)
         #expect(notes.notes(in: "GEN.2").map(\.text) == ["Edited"])
+    }
+
+    @Test func earlierReadingsShowTheirNotesOnTheSameVersesNewestFirst() {
+        let reread = day.adding(days: 60, calendar: utc)
+        let entries = [
+            entry("GEN.1", on: day, notes: [3: "First time", 9: "Out of range"]),
+            entry("GEN.1", on: day.adding(days: 30, calendar: utc), notes: [4: "Second time", 2: "  "]),
+            entry("GEN.1", on: reread, notes: [3: "Today's own"]),
+            entry("GEN.2", on: day, notes: [3: "Another chapter"]),
+        ]
+        let earlier = VerseNotes.earlier(in: entries, chapterID: "GEN.1", verses: 2...4, excluding: reread)
+        #expect(earlier.map(\.text) == ["Second time", "First time"])
+        #expect(earlier.map(\.verse) == [4, 3])
     }
 }
 

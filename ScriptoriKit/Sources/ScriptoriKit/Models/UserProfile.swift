@@ -28,14 +28,39 @@ public struct SubscriptionState: Codable, Hashable, Sendable {
     public var hasAccess: Bool { tier.isPremium }
 }
 
+/// The verses' typeface, picked under Aa. `journey` is the face the rest of the app is set in
+/// (New York, the system serif) and the default; it keeps the raw value `serif` that this face
+/// was saved under before the choices were renamed, so readers keep what they had. `serif` is
+/// a classic book face (Georgia); `sans` the system sans-serif.
 public enum Typeface: String, Codable, CaseIterable, Sendable {
-    case serif, sans
+    case journey = "serif"
+    case serif = "classic"
+    case sans
+
+    public static let `default` = Typeface.journey
+
+    /// The next one Aa switches to: Journey, then Serif, then Sans, then back.
+    public var next: Typeface {
+        let all = Self.allCases
+        return all[(all.firstIndex(of: self)! + 1) % all.count]
+    }
+
+    /// A choice this version doesn't know reads in the default.
+    public init(from decoder: Decoder) throws {
+        self = Typeface(rawValue: try decoder.singleValueContainer().decode(String.self)) ?? .default
+    }
 }
 
 public enum AmbientSound: String, Codable, CaseIterable, Identifiable, Sendable {
     case off, rain, waves, wind
 
     public var id: String { rawValue }
+
+    /// The sound a tap moves to: Off, Soft rain, Waves, Wind, then Off again.
+    public var next: AmbientSound {
+        let all = Self.allCases
+        return all[(all.firstIndex(of: self)! + 1) % all.count]
+    }
 
     /// Retired modes (lo-fi, voiceover) decode as `.off`.
     public init(from decoder: Decoder) throws {
@@ -61,6 +86,42 @@ public enum AmbientSound: String, Codable, CaseIterable, Identifiable, Sendable 
     }
 }
 
+/// How Listen reads the verses aloud: a voice, a pace and how long it rests between sentences.
+public enum NarrationMode: String, Codable, CaseIterable, Identifiable, Sendable {
+    case gentle, conversational
+
+    public var id: String { rawValue }
+
+    /// An unknown saved value falls back to the default. Storyteller, retired for sounding the
+    /// same as Conversational, decodes as Conversational.
+    public init(from decoder: Decoder) throws {
+        let raw = try decoder.singleValueContainer().decode(String.self)
+        self = raw == "storyteller" ? .conversational : NarrationMode(rawValue: raw) ?? .gentle
+    }
+
+    public var label: String {
+        switch self {
+        case .gentle: "Gentle"
+        case .conversational: "Conversational"
+        }
+    }
+
+    /// One line on how it sounds.
+    public var blurb: String {
+        switch self {
+        case .gentle: "Soft, slow and warm"
+        case .conversational: "Natural, like a friend reading"
+        }
+    }
+
+    public var symbol: String {
+        switch self {
+        case .gentle: "leaf"
+        case .conversational: "bubble.left.and.text.bubble.right"
+        }
+    }
+}
+
 public struct ReadingPreferences: Codable, Hashable, Sendable {
     public static let versesPerCardRange = 1...3
 
@@ -71,15 +132,18 @@ public struct ReadingPreferences: Codable, Hashable, Sendable {
     /// Which bundled Bible the verses are shown in.
     public var translation: BibleTranslation
     public var ambientSound: AmbientSound
+    /// How Listen sounds.
+    public var narration: NarrationMode
     public var remindersEnabled: Bool
     public var reminderHour: Int
     public var reminderMinute: Int
 
     public init(
         versesPerCard: Int = 2,
-        typeface: Typeface = .serif,
+        typeface: Typeface = .default,
         translation: BibleTranslation = .default,
         ambientSound: AmbientSound = .off,
+        narration: NarrationMode = .gentle,
         remindersEnabled: Bool = true,
         reminderHour: Int = 8,
         reminderMinute: Int = 0
@@ -88,6 +152,7 @@ public struct ReadingPreferences: Codable, Hashable, Sendable {
         self.typeface = typeface
         self.translation = translation
         self.ambientSound = ambientSound
+        self.narration = narration
         self.remindersEnabled = remindersEnabled
         self.reminderHour = reminderHour
         self.reminderMinute = reminderMinute
@@ -102,6 +167,7 @@ public struct ReadingPreferences: Codable, Hashable, Sendable {
             typeface: try container.decodeIfPresent(Typeface.self, forKey: .typeface) ?? defaults.typeface,
             translation: try container.decodeIfPresent(BibleTranslation.self, forKey: .translation) ?? defaults.translation,
             ambientSound: try container.decodeIfPresent(AmbientSound.self, forKey: .ambientSound) ?? defaults.ambientSound,
+            narration: try container.decodeIfPresent(NarrationMode.self, forKey: .narration) ?? defaults.narration,
             remindersEnabled: try container.decodeIfPresent(Bool.self, forKey: .remindersEnabled) ?? defaults.remindersEnabled,
             reminderHour: try container.decodeIfPresent(Int.self, forKey: .reminderHour) ?? defaults.reminderHour,
             reminderMinute: try container.decodeIfPresent(Int.self, forKey: .reminderMinute) ?? defaults.reminderMinute
@@ -246,6 +312,29 @@ public struct UserProfile: Codable, Hashable, Identifiable, Sendable {
         self.plan = plan
         self.onboarding = onboarding
         self.updatedAt = updatedAt
+    }
+
+    /// Only `id` is required. Everything else falls back to its default when it is missing or
+    /// can't be read (a field added later, an enum case this build doesn't know): an account
+    /// that fails to decode looks like no account at all, and must never be replaced by a blank one.
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        func value<T: Decodable>(_ key: CodingKeys) -> T? { (try? container.decodeIfPresent(T.self, forKey: key)) ?? nil }
+        self.init(
+            id: try container.decode(String.self, forKey: .id),
+            displayName: value(.displayName),
+            email: value(.email),
+            authProvider: value(.authProvider) ?? .email,
+            createdAt: value(.createdAt) ?? .distantPast,
+            streak: value(.streak) ?? StreakState(),
+            totalChaptersRead: value(.totalChaptersRead) ?? 0,
+            reflectionCount: value(.reflectionCount) ?? 0,
+            subscription: value(.subscription) ?? .free,
+            preferences: value(.preferences) ?? ReadingPreferences(),
+            plan: value(.plan) ?? PlanProgress(),
+            onboarding: value(.onboarding),
+            updatedAt: value(.updatedAt) ?? .distantPast
+        )
     }
 }
 

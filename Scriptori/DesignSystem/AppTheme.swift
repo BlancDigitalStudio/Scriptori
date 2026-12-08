@@ -2,7 +2,7 @@ import SwiftUI
 import UIKit
 
 /// The colour palette the reader picks on Profile. It tints the whole app: the Today feed's
-/// backdrop, the tab bar and buttons, the monthly grid on Progress, the boards in My Study
+/// backdrop, the tab bar and buttons, the monthly grid on Progress, Journey
 /// and the wrap.
 enum AppTheme: String, CaseIterable, Identifiable {
     case nude, cocoa, fadedJade, deepSea, seafoam, graphite

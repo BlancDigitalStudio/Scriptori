@@ -59,6 +59,25 @@ public enum SyncState: String, Codable, Sendable {
     case pending, synced
 }
 
+/// A note posted under a verse card, like a comment under a post: a verse can have any number.
+public struct PostedNote: Codable, Hashable, Identifiable, Sendable {
+    public let id: UUID
+    /// The verse it was written on.
+    public let verse: Int
+    public var text: String
+    public let writtenAt: Date
+    /// The last time it was changed; `nil` if never.
+    public var editedAt: Date?
+
+    public init(id: UUID = UUID(), verse: Int, text: String, writtenAt: Date = .now, editedAt: Date? = nil) {
+        self.id = id
+        self.verse = verse
+        self.text = text
+        self.writtenAt = writtenAt
+        self.editedAt = editedAt
+    }
+}
+
 public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
     public let id: UUID
     public let chapterID: String
@@ -75,6 +94,9 @@ public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
     public var highlights: [Int]
     /// Notes the reader wrote under verse cards, keyed by the verse each was written on.
     public var verseNotes: [Int: String]
+    /// Notes posted under verse cards in this reading, oldest first, including any added after
+    /// it was checked in on (reading the chapter again the same day, or from Journey).
+    public var postedNotes: [PostedNote]
     public var syncState: SyncState
     /// Last edit after the entry was first saved; `nil` if never edited.
     public var updatedAt: Date?
@@ -96,11 +118,13 @@ public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
         answers: [ReflectionAnswer]? = nil,
         highlights: [Int] = [],
         verseNotes: [Int: String] = [:],
+        postedNotes: [PostedNote] = [],
         syncState: SyncState = .pending,
         updatedAt: Date? = nil,
         modifiedAt: Date? = nil
     ) {
         self.verseNotes = verseNotes
+        self.postedNotes = postedNotes
         self.id = id
         self.chapterID = chapter.id
         self.chapterReference = chapter.reference
@@ -131,6 +155,7 @@ public struct ReflectionEntry: Codable, Hashable, Identifiable, Sendable {
         answers = try container.decodeIfPresent([ReflectionAnswer].self, forKey: .answers) ?? []
         highlights = try container.decodeIfPresent([Int].self, forKey: .highlights) ?? []
         verseNotes = try container.decodeIfPresent([Int: String].self, forKey: .verseNotes) ?? [:]
+        postedNotes = (try? container.decodeIfPresent([PostedNote].self, forKey: .postedNotes)) ?? []
         syncState = try container.decodeIfPresent(SyncState.self, forKey: .syncState) ?? .pending
         updatedAt = try container.decodeIfPresent(Date.self, forKey: .updatedAt)
         modifiedAt = try container.decodeIfPresent(Date.self, forKey: .modifiedAt)

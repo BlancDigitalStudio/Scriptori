@@ -1,5 +1,6 @@
 import ScriptoriKit
 import SwiftUI
+import UIKit
 
 struct ChapterIntroCard: View {
     let chapter: BibleChapter
@@ -33,13 +34,23 @@ struct ChapterIntroCard: View {
                 .foregroundStyle(palette.secondaryForeground)
             VStack(alignment: .leading, spacing: 6) {
                 Text(chapter.reference)
-                    .font(Typography.display(44))
+                    .font(Typography.title(44))
                     .minimumScaleFactor(0.7)
                     .lineLimit(2)
                 if let book {
                     Text("\(book.testament.label) · \(book.category)")
                         .foregroundStyle(palette.secondaryForeground)
                 }
+                HStack(spacing: 16) {
+                    if let book {
+                        Label("\(book.chapterCount) chapter\(book.chapterCount == 1 ? "" : "s")", systemImage: "book.pages")
+                    }
+                    Label("\(chapter.verses.count) verses", systemImage: "text.alignleft")
+                    Label(chapter.translation, systemImage: "book")
+                }
+                .font(.footnote.weight(.medium))
+                .foregroundStyle(palette.secondaryForeground)
+                .padding(.top, 2)
             }
             if let summary {
                 Text(summary)
@@ -57,19 +68,10 @@ struct ChapterIntroCard: View {
                     }
                 }
             }
-            HStack(spacing: 16) {
-                if let book {
-                    Label("\(book.chapterCount) chapter\(book.chapterCount == 1 ? "" : "s")", systemImage: "book.pages")
-                }
-                Label("\(chapter.verses.count) verses", systemImage: "text.alignleft")
-                Label(chapter.translation, systemImage: "book")
-            }
-            .font(.footnote.weight(.medium))
-            .foregroundStyle(palette.secondaryForeground)
             if let sample {
                 VStack(alignment: .leading, spacing: 8) {
                     Text("\u{201C}\(sample.text)\u{201D}")
-                        .font(.system(.body, design: .serif).italic())
+                        .font(.body)
                         .lineLimit(4)
                     Text(chapter.reference(for: [sample]))
                         .font(.caption.weight(.semibold))
@@ -121,7 +123,7 @@ struct ChapterThemesCard: View {
                     .tracking(2)
                     .foregroundStyle(palette.secondaryForeground)
                 Text("Watch for these themes")
-                    .font(Typography.display(30))
+                    .font(Typography.title(30))
             }
             VStack(alignment: .leading, spacing: 18) {
                 ForEach(chapter.reflection.themeRows) { row in
@@ -181,7 +183,7 @@ struct ChapterMainIdeasCard: View {
                     .tracking(2)
                     .foregroundStyle(palette.secondaryForeground)
                 Text("What \(chapter.reference) says")
-                    .font(Typography.display(30))
+                    .font(Typography.title(30))
                     .fixedSize(horizontal: false, vertical: true)
             }
             VStack(alignment: .leading, spacing: 18) {
@@ -227,6 +229,17 @@ struct CheckpointCard: View {
 
     @State private var draft = ""
     @FocusState private var isEditing: Bool
+    /// Top of the keyboard in screen coordinates, and the bottom of the note box within the card
+    /// (the card fills the screen from its top edge, so the two compare directly).
+    @State private var keyboardTop: CGFloat = 0
+    @State private var boxBottom: CGFloat = 0
+
+    /// How far the card has to rise for the note box to clear the keyboard: none while it
+    /// already does, a little more as the note grows. Never so far that the title leaves the screen.
+    private var lift: CGFloat {
+        guard isEditing, keyboardTop > 0 else { return 0 }
+        return min(max(0, boxBottom - keyboardTop + 16), 120)
+    }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 20) {
@@ -260,16 +273,17 @@ struct CheckpointCard: View {
             }
             VStack(alignment: .leading, spacing: 8) {
                 Text("In a few words, what's happening?").font(.subheadline.weight(.semibold))
-                TextField("Optional note for later", text: $draft)
+                // Wraps onto new lines as it's typed, up to a few, then scrolls.
+                TextField("Optional note for later", text: $draft, axis: .vertical)
                     .focused($isEditing)
-                    .submitLabel(.done)
+                    .lineLimit(1...5)
                     .padding(14)
                     .background(palette.foreground.opacity(0.1), in: .rect(cornerRadius: 16))
                     .tint(palette.accent)
                     .onChange(of: isEditing) { _, editing in
                         if !editing { onNoteChange(draft) }
                     }
-                    .onSubmit { isEditing = false }
+                    .onGeometryChange(for: CGFloat.self) { $0.frame(in: .named("checkpointCard")).maxY } action: { boxBottom = $0 }
             }
             Spacer()
             HStack {
@@ -282,11 +296,20 @@ struct CheckpointCard: View {
             .padding(.bottom, 80)
         }
         .foregroundStyle(palette.foreground)
+        .contentShape(.rect)
+        // Return starts a new line, so a tap anywhere off the field closes the keyboard.
+        .onTapGesture { isEditing = false }
         .padding(.horizontal, 28)
         .padding(.top, 100)
+        // Measured before the card is lifted, so the lift can't feed back into itself.
+        .coordinateSpace(name: "checkpointCard")
         // The feed ignores the keyboard so card heights never change; lift this card instead.
-        .offset(y: isEditing ? -160 : 0)
-        .animation(.snappy, value: isEditing)
+        .offset(y: -lift)
+        .animation(.snappy, value: lift)
+        .onReceive(NotificationCenter.default.publisher(for: UIResponder.keyboardWillChangeFrameNotification)) { notification in
+            guard let frame = notification.userInfo?[UIResponder.keyboardFrameEndUserInfoKey] as? CGRect else { return }
+            keyboardTop = frame.minY
+        }
         .onAppear { draft = note }
         .onDisappear { if draft != note { onNoteChange(draft) } }
     }

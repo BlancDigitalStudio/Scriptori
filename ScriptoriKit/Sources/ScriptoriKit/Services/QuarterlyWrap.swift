@@ -71,7 +71,7 @@ public struct ActivityLog: Equatable, Sendable {
             var day = days[entry.day] ?? Day()
             day.chapterIDs.append(entry.chapterID)
             day.savedVerses += entry.highlights.count
-            day.notes += entry.verseNotes.values.filter { !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }.count
+            day.notes += entry.verseNotes.values.filter { !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }.count + entry.postedNotes.count
             day.wordsWritten += entry.answers.reduce(0) { $0 + $1.text.split(whereSeparator: \.isWhitespace).count }
             days[entry.day] = day
         }
@@ -194,7 +194,7 @@ public struct QuarterlyWrap: Equatable, Identifiable, Sendable {
 
         savedVerses = inQuarter.flatMap { entry in entry.highlights.map { WeeklyRecap.SavedVerse(chapterID: entry.chapterID, verse: $0) } }
         notesWritten = inQuarter.reduce(0) { total, entry in
-            total + entry.verseNotes.values.filter { !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }.count
+            total + entry.verseNotes.values.filter { !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }.count + entry.postedNotes.count
         }
         wordsWritten = inQuarter
             .flatMap(\.answers)

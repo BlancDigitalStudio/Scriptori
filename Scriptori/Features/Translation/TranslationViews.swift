@@ -2,8 +2,9 @@ import ScriptoriKit
 import SwiftUI
 
 /// The pill on the Today header: shows the Bible the reader is in and lets them switch it.
-/// Switching keeps them on the same card.
+/// Switching keeps them on the same card. Lists only the versions this reader may have (no KJV in the UK).
 struct TranslationMenu: View {
+    @Environment(AppModel.self) private var model
     let selection: BibleTranslation
     let foreground: Color
     let onSelect: (BibleTranslation) -> Void
@@ -11,7 +12,7 @@ struct TranslationMenu: View {
     var body: some View {
         Menu {
             Picker("Bible version", selection: Binding(get: { selection }, set: onSelect)) {
-                ForEach(BibleTranslation.allCases) { translation in
+                ForEach(model.availableTranslations) { translation in
                     Text("\(translation.code) · \(translation.name)").tag(translation)
                 }
             }
@@ -35,13 +36,14 @@ struct TranslationMenu: View {
 
 /// One large choice per bundled Bible, for onboarding.
 struct TranslationOptionList: View {
+    @Environment(AppModel.self) private var model
     let selection: BibleTranslation
     let foreground: Color
     let onSelect: (BibleTranslation) -> Void
 
     var body: some View {
         VStack(spacing: 10) {
-            ForEach(BibleTranslation.allCases) { translation in
+            ForEach(model.availableTranslations) { translation in
                 let isSelected = translation == selection
                 Button { onSelect(translation) } label: {
                     HStack(spacing: 14) {

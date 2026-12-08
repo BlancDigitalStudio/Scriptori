@@ -15,7 +15,11 @@ struct OnboardingView: View {
     @State private var step: Step = .welcome
     @State private var answers = OnboardingAnswers()
     @State private var versesPerCard = 2
-    @State private var translation = BibleTranslation.default
+    /// `nil` until the reader picks one: then the default for where they are (no KJV in the UK).
+    @State private var pickedTranslation: BibleTranslation?
+    private var translation: BibleTranslation {
+        pickedTranslation.map { TranslationLicensing.resolve($0, kjvRestricted: model.isKJVRestricted) } ?? model.defaultTranslation
+    }
     @State private var remindersEnabled = true
     @State private var reminderTime = Calendar.current.date(bySettingHour: 8, minute: 0, second: 0, of: .now) ?? .now
     @State private var isFinishing = false
@@ -135,7 +139,7 @@ struct OnboardingView: View {
                 .font(.system(size: 54))
                 .symbolEffect(.pulse)
             Text("From doomscroll\nto bloomscroll")
-                .font(Typography.display(36))
+                .font(Typography.title(36))
             Text("Same swipe. Better feed. One chapter a day from a book you choose. First, a few questions so we can get to know you.")
                 .opacity(0.75)
             Spacer()
@@ -171,7 +175,7 @@ struct OnboardingView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 VStack(alignment: .leading, spacing: 8) {
-                    Text("Pick your first book").font(Typography.display(30))
+                    Text("Pick your first book").font(Typography.title(30))
                     Text("You'll read it one chapter a day, in order. Tap a book to preview it.")
                         .opacity(0.75)
                 }
@@ -199,7 +203,7 @@ struct OnboardingView: View {
                 .opacity(0.7)
             if let book = chosenBook {
                 BookCover(book: book, size: 84)
-                Text(book.name).font(Typography.display(40))
+                Text(book.name).font(Typography.title(40))
                 Text(planSentence(for: book))
                     .font(.title3)
                     .opacity(0.85)
@@ -223,7 +227,7 @@ struct OnboardingView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 22) {
                 VStack(alignment: .leading, spacing: 8) {
-                    Text("When will you read?").font(Typography.display(30))
+                    Text("When will you read?").font(Typography.title(30))
                     Text("Tie it to something you already do every day. Habits stick better that way.")
                         .opacity(0.75)
                 }
@@ -258,11 +262,11 @@ struct OnboardingView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 22) {
                 VStack(alignment: .leading, spacing: 8) {
-                    Text("Pick your Bible version").font(Typography.display(30))
+                    Text("Pick your Bible version").font(Typography.title(30))
                     Text("You can switch any time from the top of the feed or in Settings.")
                         .opacity(0.75)
                 }
-                TranslationOptionList(selection: translation, foreground: palette.foreground) { translation = $0 }
+                TranslationOptionList(selection: translation, foreground: palette.foreground) { pickedTranslation = $0 }
             }
             .padding(24)
         }
@@ -274,7 +278,7 @@ struct OnboardingView: View {
             Image(systemName: "rectangle.stack.fill")
                 .font(.system(size: 54))
             Text("Read at your pace")
-                .font(Typography.display(34))
+                .font(Typography.title(34))
             Text("Choose how many verses appear on each card. Change it anytime from the feed.")
                 .opacity(0.75)
             VerseGroupingPicker(selection: versesPerCard, foreground: palette.foreground) { versesPerCard = $0 }
@@ -372,7 +376,7 @@ private struct QuestionStep<Options: View>: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
                 VStack(alignment: .leading, spacing: 8) {
-                    Text(title).font(Typography.display(30))
+                    Text(title).font(Typography.title(30))
                     Text(subtitle).opacity(0.75)
                 }
                 VStack(spacing: 10) { options }

@@ -12,8 +12,8 @@ struct ScriptoriFeedView: View {
     @State private var resumingCheckIn = false
     @State private var editingEntry: ReflectionEntry?
     @State private var showBookPicker = false
-    /// Height of the note and action bar under the verses, so cards keep their verses above it.
-    @State private var dockHeight: CGFloat = 130
+    /// Height of the note and its buttons under the verses, so cards keep their verses above it.
+    @State private var dockHeight: CGFloat = 60
 
     var body: some View {
         if let today = model.today, let profile = model.profile {
@@ -51,7 +51,7 @@ struct ScriptoriFeedView: View {
                     streak: model.displayedStreak,
                     streakStatus: model.streakStatus,
                     foreground: palette.foreground,
-                    translation: prefs.translation,
+                    translation: model.translation,
                     onSelectTranslation: { choice in model.updatePreferences { $0.translation = choice } },
                     onChangeBook: { showBookPicker = true }
                 )
@@ -69,7 +69,7 @@ struct ScriptoriFeedView: View {
 
             // Fixed under the verses: only the verses move when swiping.
             if let page = session.focusedPage {
-                dock(for: page, today: today, palette: palette, prefs: prefs)
+                dock(for: page, today: today, palette: palette)
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
                     .transition(.opacity)
             }
@@ -134,6 +134,7 @@ struct ScriptoriFeedView: View {
                 palette: palette,
                 isMarked: today.session.isMarked(page),
                 onToggleMark: { today.session.toggleMark(page) },
+                options: options(for: page, today: today, prefs: prefs),
                 bottomInset: dockHeight + 36
             )
         case .reflection:
@@ -156,30 +157,46 @@ struct ScriptoriFeedView: View {
         }
     }
 
-    private func dock(for page: VersePage, today: TodayContext, palette: Palette, prefs: ReadingPreferences) -> some View {
-        let session = today.session
+    /// The "⋯" on a verse card: Listen and its voice, ambient sound, share, font and verses per card.
+    private func options(for page: VersePage, today: TodayContext, prefs: ReadingPreferences) -> CardOptions {
         let reference = today.chapter.reference(for: page.verses)
-        return VerseDock(
-            pageID: page.id,
-            palette: palette,
+        return CardOptions(
             typeface: prefs.typeface,
-            isMarked: session.isMarked(page),
-            // Listen stays on from card to card, so the dock shows Stop until it's tapped.
+            // Listen stays on from card to card, so it shows Stop until it's tapped.
             isSpeaking: model.audio.isListening,
             ambientSound: prefs.ambientSound,
-            versesPerCard: session.versesPerCard,
-            note: session.verseNote(for: page),
-            otherNotes: session.otherVerseNotes(on: page),
-            onNoteChange: { session.setVerseNote($0, for: page) },
-            onToggleMark: { session.toggleMark(page) },
-            onShare: { sharePage = page },
-            onListen: { model.audio.toggleSpeaking(page.verses, reference: reference) },
+            narration: prefs.narration,
+            versesPerCard: today.session.versesPerCard,
+            onListen: { next in
+                guard let next else { return model.audio.stopListening() }
+                // Switching voice while listening reads the card again in the new one.
+                model.updatePreferences { $0.narration = next }
+                model.audio.listen(page.verses, reference: reference)
+            },
             onSelectAmbient: { sound in model.updatePreferences { $0.ambientSound = sound } },
+            onShare: { sharePage = page },
             onToggleTypeface: { model.updatePreferences { $0.typeface = $0.typeface == .serif ? .sans : .serif } },
             onCycleVersesPerCard: {
                 let range = ReadingPreferences.versesPerCardRange
                 model.updatePreferences { $0.versesPerCard = $0.versesPerCard >= range.upperBound ? range.lowerBound : $0.versesPerCard + 1 }
-            },
+            }
+        )
+    }
+
+    private func dock(for page: VersePage, today: TodayContext, palette: Palette) -> some View {
+        let session = today.session
+        return VerseDock(
+            pageID: page.id,
+            verse: page.firstVerse,
+            palette: palette,
+            isMarked: session.isMarked(page),
+            // This time through and every earlier one: what was written on these verses.
+            thread: model.verseNotes.thread(in: today.chapter.id, verses: page.firstVerse...page.lastVerse),
+            authorName: model.noteAuthorName,
+            onPost: { verse, text in Task { await model.postNote(text, verse: verse, in: today.chapter.id) } },
+            onEdit: { note, text in Task { await model.editNote(note, text: text) } },
+            onDelete: { note in Task { await model.deleteNote(note) } },
+            onToggleMark: { session.toggleMark(page) },
             onRestingHeight: { dockHeight = $0 }
         )
     }

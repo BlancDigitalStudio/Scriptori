@@ -7,13 +7,16 @@ import SwiftUI
 struct MonthGrid: View {
     @Environment(AppModel.self) private var model
     @Environment(\.appTheme) private var theme
+    @Environment(\.colorScheme) private var colorScheme
 
     /// The first day of the month shown.
     @State private var month = MonthGrid.firstOfMonth(DayKey(AppClock.now))
     @State private var selected: DayKey?
 
     private static let weekdays = ["S", "M", "T", "W", "T", "F", "S"]
-    private let columns = Array(repeating: GridItem(.flexible(), spacing: 5), count: 7)
+    private let columns = Array(repeating: GridItem(.flexible(), spacing: 6), count: 7)
+
+    private var isLight: Bool { colorScheme == .light }
 
     var body: some View {
         let log = model.activity
@@ -21,26 +24,24 @@ struct MonthGrid: View {
         VStack(alignment: .leading, spacing: 14) {
             header(today: today)
             VStack(spacing: 8) {
-            LazyVGrid(columns: columns, spacing: 5) {
-                ForEach(0..<7, id: \.self) { index in
-                    Text(Self.weekdays[index])
-                        .font(.caption2.weight(.semibold))
-                        .foregroundStyle(.secondary)
-                        .frame(maxWidth: .infinity)
+                LazyVGrid(columns: columns, spacing: 6) {
+                    ForEach(0..<7, id: \.self) { index in
+                        Text(Self.weekdays[index])
+                            .font(.caption2.weight(.semibold))
+                            .foregroundStyle(.secondary)
+                            .frame(maxWidth: .infinity)
+                    }
                 }
-            }
-            LazyVGrid(columns: columns, spacing: 5) {
-                ForEach(Array(cells.enumerated()), id: \.offset) { _, day in
-                    if let day {
-                        cell(day, level: log.level(on: day), today: today)
-                    } else {
-                        Color.clear.aspectRatio(1, contentMode: .fit)
+                LazyVGrid(columns: columns, spacing: 6) {
+                    ForEach(Array(cells.enumerated()), id: \.offset) { _, day in
+                        if let day {
+                            cell(day, level: log.level(on: day), today: today)
+                        } else {
+                            Color.clear.aspectRatio(1, contentMode: .fit)
+                        }
                     }
                 }
             }
-            }
-            // A compact calendar, not a full-width wall of squares.
-            .frame(maxWidth: 210)
             .frame(maxWidth: .infinity)
             .gesture(DragGesture(minimumDistance: 30).onEnded { value in
                 if value.translation.width < -40 { step(1, today: today) }
@@ -55,7 +56,7 @@ struct MonthGrid: View {
     private func header(today: DayKey) -> some View {
         HStack {
             Text(month.startDate(), format: .dateTime.month(.wide).year())
-                .font(.headline)
+                .font(Typography.heading())
                 .contentTransition(.opacity)
             Spacer()
             Button { step(-1, today: today) } label: { Image(systemName: "chevron.left") }
@@ -72,16 +73,21 @@ struct MonthGrid: View {
 
     private func cell(_ day: DayKey, level: Int, today: DayKey) -> some View {
         let isFuture = day > today
-        let fill: Color = level == 0 ? theme.tint.opacity(isFuture ? 0.04 : 0.09) : shade(for: day)
-        return RoundedRectangle(cornerRadius: 5, style: .continuous)
+        // Light mode sits on a near-white card, so empty days need more ink to read as squares.
+        let emptyOpacity = isLight ? (isFuture ? 0.07 : 0.16) : (isFuture ? 0.04 : 0.09)
+        let fill: Color = level == 0 ? theme.tint.opacity(emptyOpacity) : shade(for: day)
+        return RoundedRectangle(cornerRadius: 6, style: .continuous)
             .fill(fill)
             .aspectRatio(1, contentMode: .fit)
             .overlay {
+                if level == 0, isLight, !isFuture {
+                    RoundedRectangle(cornerRadius: 6, style: .continuous).strokeBorder(theme.tint.opacity(0.18), lineWidth: 0.5)
+                }
                 if day == today {
-                    RoundedRectangle(cornerRadius: 5, style: .continuous).strokeBorder(theme.tint, lineWidth: 1.5)
+                    RoundedRectangle(cornerRadius: 6, style: .continuous).strokeBorder(theme.tint, lineWidth: 1.5)
                 }
                 if day == selected {
-                    RoundedRectangle(cornerRadius: 5, style: .continuous).strokeBorder(.primary, lineWidth: 2)
+                    RoundedRectangle(cornerRadius: 6, style: .continuous).strokeBorder(.primary, lineWidth: 2)
                 }
             }
             .scaleEffect(day == selected ? 1.08 : 1)
@@ -113,7 +119,8 @@ struct MonthGrid: View {
     /// A day's shade, picked from the palette by its date so it never changes: a mix of
     /// colours with no meaning attached.
     private func shade(for day: DayKey) -> Color {
-        let ramp = theme.ramp
+        // The faintest shade barely shows against the light card, so light mode starts one deeper.
+        let ramp = isLight ? Array(theme.ramp.dropFirst()) : theme.ramp
         var seed = UInt64(day.year * 400 + day.month * 32 + day.day) &* 0x9E37_79B9_7F4A_7C15
         seed ^= seed >> 29
         return ramp[Int(seed % UInt64(ramp.count))]

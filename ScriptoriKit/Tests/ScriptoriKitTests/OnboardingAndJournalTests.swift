@@ -44,6 +44,19 @@ struct PreferencesTests {
         #expect(prefs.reminderHour == 7)
     }
 
+    @Test func narrationDefaultsToGentleAndSurvivesARoundTrip() throws {
+        let old = #"{"versesPerCard":2,"typeface":"serif","ambientSound":"off"}"#
+        #expect(try JSONDecoder().decode(ReadingPreferences.self, from: Data(old.utf8)).narration == .gentle)
+        var prefs = ReadingPreferences()
+        prefs.narration = .conversational
+        let decoded = try JSONDecoder().decode(ReadingPreferences.self, from: JSONEncoder().encode(prefs))
+        #expect(decoded.narration == .conversational)
+        #expect(NarrationMode.allCases == [.gentle, .conversational])
+        // The retired third voice carries over as the one it sounded like.
+        let retired = #"{"narration":"storyteller"}"#
+        #expect(try JSONDecoder().decode(ReadingPreferences.self, from: Data(retired.utf8)).narration == .conversational)
+    }
+
     @Test func retiredAmbientModesDecodeAsOff() throws {
         for legacy in ["lofi", "voice"] {
             let json = #"{"versesPerCard":3,"typeface":"serif","ambientSound":"\#(legacy)","remindersEnabled":true,"reminderHour":8,"reminderMinute":0}"#
