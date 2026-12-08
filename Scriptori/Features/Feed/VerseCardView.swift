@@ -2,8 +2,25 @@ import ScriptoriKit
 import SwiftUI
 import UIKit
 
+/// What the "⋯" on a verse card pops out: Listen (and its voice), ambient sound, share, font
+/// and verses per card.
+struct CardOptions {
+    let typeface: Typeface
+    let isSpeaking: Bool
+    let ambientSound: AmbientSound
+    let narration: NarrationMode
+    let versesPerCard: Int
+    /// Listen cycles Off → Gentle → Conversational → Off. `nil` turns it off.
+    let onListen: (NarrationMode?) -> Void
+    /// Moves ambient sound on: Off, Soft rain, Waves, Wind, then Off again.
+    let onSelectAmbient: (AmbientSound) -> Void
+    let onShare: () -> Void
+    let onToggleTypeface: () -> Void
+    let onCycleVersesPerCard: () -> Void
+}
+
 /// One swipe card showing 1–3 verses with inline superscript verse numbers. Only the verses
-/// live on the card: the note and the action bar sit in `VerseDock`, which stays still while
+/// live on the card: the note and the bookmark sit in `VerseDock`, which stays still while
 /// cards swipe past. Double-tap marks the card's verses for the end-of-chapter reflection.
 struct VerseCardView: View {
     let chapter: BibleChapter
@@ -12,8 +29,11 @@ struct VerseCardView: View {
     let palette: Palette
     var isMarked = false
     var onToggleMark: () -> Void = {}
+    var options: CardOptions?
     /// Space kept clear at the bottom for the dock.
     var bottomInset: CGFloat = 170
+
+    @State private var isShowingOptions = false
 
     private var fontSize: CGFloat {
         Typography.verseSize(forCharacterCount: verses.reduce(0) { $0 + $1.text.count })
@@ -24,17 +44,20 @@ struct VerseCardView: View {
             VerseText(verses: verses, typeface: typeface, size: fontSize, palette: palette)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .layoutPriority(1)
+            // The reference, and the "⋯" for the card's other actions at the end of the same line.
             HStack(spacing: 8) {
                 Text(chapter.reference(for: verses))
+                    .font(.footnote.weight(.semibold))
+                    .textCase(.uppercase)
+                    .tracking(1.5)
                 if isMarked {
                     Image(systemName: "bookmark.fill")
                         .foregroundStyle(palette.accent)
                         .transition(.scale.combined(with: .opacity))
                 }
+                Spacer(minLength: 8)
+                if let options { optionsButton(options) }
             }
-            .font(.footnote.weight(.semibold))
-            .textCase(.uppercase)
-            .tracking(1.5)
             .foregroundStyle(palette.secondaryForeground)
         }
         .contentShape(.rect)
@@ -47,13 +70,128 @@ struct VerseCardView: View {
         .sensoryFeedback(.impact(weight: .light), trigger: isMarked)
         .accessibilityElement(children: .contain)
     }
+
+    private func optionsButton(_ options: CardOptions) -> some View {
+        Button { isShowingOptions = true } label: {
+            Image(systemName: "ellipsis")
+                .font(.system(size: 17, weight: .semibold))
+                .foregroundStyle(options.isSpeaking || options.ambientSound != .off ? palette.accent : palette.foreground)
+                .frame(width: 40, height: 32)
+                .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel("More options")
+        .accessibilityHint("Listen, voice, ambient sound, share, font and verses per card")
+        // A popover even on iPhone, so it opens right at the button.
+        .popover(isPresented: $isShowingOptions, attachmentAnchor: .point(.top), arrowEdge: .bottom) {
+            CardOptionsList(options: options, accent: palette.accent) { isShowingOptions = false }
+                .presentationCompactAdaptation(.popover)
+                .presentationBackground(.thickMaterial)
+        }
+        .sensoryFeedback(.impact(weight: .light), trigger: isShowingOptions)
+    }
+}
+
+/// The card's other actions, one per row with its icon and what it does.
+private struct CardOptionsList: View {
+    let options: CardOptions
+    let accent: Color
+    let close: () -> Void
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            Button { options.onListen(nextListen) } label: {
+                row(listenTitle, isActive: options.isSpeaking) {
+                    Image(systemName: options.isSpeaking ? "speaker.wave.2" : "speaker.slash")
+                        .contentTransition(.symbolEffect(.replace))
+                        .symbolEffect(.pulse, isActive: options.isSpeaking)
+                }
+            }
+            .accessibilityLabel(listenTitle)
+            .accessibilityHint(nextListen.map { "Switches to the \($0.label.lowercased()) voice" } ?? "Turns listening off")
+            Button { options.onSelectAmbient(options.ambientSound.next) } label: {
+                row("Ambient sound: \(options.ambientSound.label)", isActive: options.ambientSound != .off) {
+                    Image(systemName: options.ambientSound == .off ? "cloud" : options.ambientSound.symbol)
+                        .contentTransition(.symbolEffect(.replace))
+                }
+            }
+            .accessibilityLabel("Ambient sound: \(options.ambientSound.label)")
+            .accessibilityHint("Switches to \(options.ambientSound.next.label.lowercased())")
+            Button {
+                close()
+                options.onShare()
+            } label: {
+                row("Share") { Image(systemName: "square.and.arrow.up") }
+            }
+            divider
+            Button(action: options.onToggleTypeface) {
+                row(options.typeface == .serif ? "Switch to sans" : "Switch to serif") {
+                    Text("Aa").font(.system(size: 19, weight: .regular, design: options.typeface == .serif ? .default : .serif))
+                }
+            }
+            .accessibilityLabel("Switch to \(options.typeface == .serif ? "sans-serif" : "serif") font")
+            Button {
+                withAnimation(.spring(duration: 0.35)) { options.onCycleVersesPerCard() }
+            } label: {
+                row(options.versesPerCard == 1 ? "1 verse per card" : "\(options.versesPerCard) verses per card") {
+                    Text("\(options.versesPerCard)")
+                        .font(.system(size: 18, weight: .semibold).monospacedDigit())
+                        .contentTransition(.numericText())
+                }
+            }
+            .accessibilityLabel("\(options.versesPerCard) verse\(options.versesPerCard == 1 ? "" : "s") per card")
+            .accessibilityHint("Changes how many verses each card shows")
+        }
+        .buttonStyle(.plain)
+        .foregroundStyle(.primary)
+        .padding(.vertical, 6)
+        .frame(width: 270)
+        .sensoryFeedback(.selection, trigger: options.versesPerCard)
+        .sensoryFeedback(.selection, trigger: options.typeface)
+    }
+
+    private var divider: some View {
+        Rectangle()
+            .fill(Color.primary.opacity(0.12))
+            .frame(height: 0.5)
+            .padding(.vertical, 4)
+            .padding(.horizontal, 14)
+    }
+
+    /// "Listen: Off", or "Listen: Gentle" / "Listen: Conversational" for the voice in use.
+    private var listenTitle: String {
+        "Listen: \(options.isSpeaking ? options.narration.label : "Off")"
+    }
+
+    /// The state a tap moves Listen to: Off starts Gentle, Gentle moves to Conversational, and
+    /// Conversational turns Listen off.
+    private var nextListen: NarrationMode? {
+        guard options.isSpeaking else { return .gentle }
+        return options.narration == .gentle ? .conversational : nil
+    }
+
+    /// Every icon is the same colour unless what it controls is on, when it takes the accent.
+    private func row<Icon: View>(_ label: String, isActive: Bool = false, @ViewBuilder icon: () -> Icon) -> some View {
+        HStack(spacing: 12) {
+            icon()
+                .font(.system(size: 17, weight: .regular))
+                .foregroundStyle(isActive ? accent : Color.primary.opacity(0.75))
+                .frame(width: 26, height: 24)
+            Text(label)
+                .font(.subheadline.weight(.medium))
+                .lineLimit(1)
+            Spacer(minLength: 0)
+        }
+        .padding(.horizontal, 14)
+        .padding(.vertical, 10)
+        .contentShape(.rect)
+    }
 }
 
 /// The notes under today's verses, like the comments under a post: every note on these verses
 /// (from this time through the chapter and earlier ones) above a box for writing a new one,
-/// with the bookmark beside it and the rest of the card's actions tucked behind a button that
-/// pops them out. It belongs to the feed, not a card, so it stays put while the verses swipe;
-/// what it shows follows the card in focus.
+/// with the bookmark beside it. It belongs to the feed, not a card, so it stays put while the
+/// verses swipe; what it shows follows the card in focus.
 ///
 /// The box always starts empty, so a reader going through a chapter again (the same day after
 /// finishing it, or months later) adds new notes rather than writing over old ones. A note in
@@ -64,12 +202,7 @@ struct VerseDock: View {
     /// The verse a new note is written on: the card's first.
     let verse: Int
     let palette: Palette
-    let typeface: Typeface
     let isMarked: Bool
-    let isSpeaking: Bool
-    let ambientSound: AmbientSound
-    let narration: NarrationMode
-    let versesPerCard: Int
     /// Every note on these verses, newest first.
     let thread: [VerseNotes.Note]
     /// The name on the reader's notes.
@@ -78,12 +211,6 @@ struct VerseDock: View {
     let onEdit: (VerseNotes.Note, String) -> Void
     let onDelete: (VerseNotes.Note) -> Void
     let onToggleMark: () -> Void
-    let onShare: () -> Void
-    /// Listen cycles Off → Gentle → Conversational → Off. `nil` turns it off.
-    let onListen: (NarrationMode?) -> Void
-    let onSelectAmbient: (AmbientSound) -> Void
-    let onToggleTypeface: () -> Void
-    let onCycleVersesPerCard: () -> Void
     /// The dock's height while no note is being typed, so cards can keep their verses clear of it.
     var onRestingHeight: (CGFloat) -> Void = { _ in }
 
@@ -94,7 +221,6 @@ struct VerseDock: View {
     @State private var editing: VerseNotes.Note?
     @State private var deleting: VerseNotes.Note?
     @FocusState private var isEditingNote: Bool
-    @State private var isShowingOptions = false
     @State private var isShowingThread = false
     /// Top of the keyboard in screen coordinates, so the note can sit just above it.
     @State private var keyboardTop: CGFloat = 0
@@ -105,14 +231,13 @@ struct VerseDock: View {
 
     var body: some View {
         ZStack(alignment: .bottom) {
-            if isEditingNote || isShowingOptions || isShowingThread {
-                // Any tap off the field, the options or the open thread closes them.
+            if isEditingNote || isShowingThread {
+                // Any tap off the field or the open thread closes it.
                 Color.clear
                     .contentShape(.rect)
                     .onTapGesture {
                         isEditingNote = false
                         withAnimation(.spring(duration: 0.25)) {
-                            isShowingOptions = false
                             isShowingThread = false
                         }
                     }
@@ -143,7 +268,6 @@ struct VerseDock: View {
                     .transition(.opacity)
                 }
                 HStack(alignment: .center, spacing: 8) {
-                    optionsButton
                     noteField
                     markButton
                 }
@@ -170,9 +294,6 @@ struct VerseDock: View {
         }
         .onChange(of: noteDraft) { _, text in
             if draftVerse == nil, editing == nil, !text.isEmpty { draftVerse = verse }
-        }
-        .onChange(of: isEditingNote) { _, focused in
-            if focused { withAnimation(.spring(duration: 0.25)) { isShowingOptions = false } }
         }
         .onDisappear { commitDraft() }
         .onReceive(NotificationCenter.default.publisher(for: UIResponder.keyboardWillChangeFrameNotification)) { notification in
@@ -302,167 +423,6 @@ struct VerseDock: View {
         }
         .buttonStyle(.plain)
         .accessibilityLabel(isMarked ? "Unmark these verses" : "Mark these verses for your reflection")
-    }
-
-    private var optionsButton: some View {
-        Button {
-            isEditingNote = false
-            withAnimation(.spring(duration: 0.25)) { isShowingOptions.toggle() }
-        } label: {
-            Image(systemName: isShowingOptions ? "xmark" : "ellipsis")
-                .font(.system(size: 17, weight: .semibold))
-                .contentTransition(.symbolEffect(.replace))
-                .foregroundStyle(isSpeaking || ambientSound != .off ? palette.accent : palette.foreground)
-                .frame(width: 40, height: 40)
-                .background(palette.foreground.opacity(isShowingOptions ? 0.2 : 0.1), in: .circle)
-                .contentShape(.circle)
-        }
-        .buttonStyle(.plain)
-        .accessibilityLabel(isShowingOptions ? "Close options" : "More options")
-        .accessibilityHint("Listen, ambient sound, share, font and verses per card")
-        // Rises out of the button, above the note, without changing the dock's height.
-        .overlay(alignment: .bottomLeading) {
-            if isShowingOptions {
-                DockOptions(
-                    palette: palette,
-                    typeface: typeface,
-                    isSpeaking: isSpeaking,
-                    ambientSound: ambientSound,
-                    narration: narration,
-                    versesPerCard: versesPerCard,
-                    onListen: onListen,
-                    onSelectAmbient: onSelectAmbient,
-                    onShare: {
-                        withAnimation(.spring(duration: 0.25)) { isShowingOptions = false }
-                        onShare()
-                    },
-                    onToggleTypeface: onToggleTypeface,
-                    onCycleVersesPerCard: onCycleVersesPerCard
-                )
-                .fixedSize()
-                .offset(y: -52)
-                .transition(.scale(scale: 0.6, anchor: .bottomLeading).combined(with: .opacity))
-            }
-        }
-        .sensoryFeedback(.impact(weight: .light), trigger: isShowingOptions)
-    }
-}
-
-/// The card's other actions, popped out of the dock's options button: one per row, each with
-/// its icon and what it does.
-private struct DockOptions: View {
-    let palette: Palette
-    let typeface: Typeface
-    let isSpeaking: Bool
-    let ambientSound: AmbientSound
-    let narration: NarrationMode
-    let versesPerCard: Int
-    /// Listen cycles Off → Gentle → Conversational → Off. `nil` turns it off.
-    let onListen: (NarrationMode?) -> Void
-    let onSelectAmbient: (AmbientSound) -> Void
-    let onShare: () -> Void
-    let onToggleTypeface: () -> Void
-    let onCycleVersesPerCard: () -> Void
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            // Listen: Off, then Gentle, then Conversational, then Off again.
-            Button { onListen(nextListen) } label: {
-                row(listenTitle, isActive: isSpeaking) {
-                    Image(systemName: isSpeaking ? "speaker.wave.2" : "speaker.slash")
-                        .contentTransition(.symbolEffect(.replace))
-                        .symbolEffect(.pulse, isActive: isSpeaking)
-                }
-            }
-            .accessibilityLabel(listenTitle)
-            .accessibilityHint(nextListen.map { "Switches to the \($0.label.lowercased()) voice" } ?? "Turns listening off")
-            // Ambient sound: Off, Soft rain, Waves, Wind, then Off again.
-            Button { onSelectAmbient(ambientSound.next) } label: {
-                row("Ambient sound: \(ambientSound.label)", isActive: ambientSound != .off) {
-                    Image(systemName: ambientSound == .off ? "cloud" : ambientSound.symbol)
-                        .contentTransition(.symbolEffect(.replace))
-                }
-            }
-            .accessibilityLabel("Ambient sound: \(ambientSound.label)")
-            .accessibilityHint("Switches to \(ambientSound.next.label.lowercased())")
-            Button(action: onShare) {
-                row("Share") { Image(systemName: "square.and.arrow.up") }
-            }
-            divider
-            Button(action: onToggleTypeface) {
-                row("Font: \(typeface.label)") {
-                    Text("Aa")
-                        .font(Typography.verse(17, typeface).weight(.semibold))
-                        .fontDesign(typeface.design)
-                }
-            }
-            .accessibilityLabel("Font: \(typeface.label). Switch to \(typeface.next.label)")
-            Button {
-                withAnimation(.spring(duration: 0.35)) { onCycleVersesPerCard() }
-            } label: {
-                row(versesPerCard == 1 ? "1 verse per card" : "\(versesPerCard) verses per card") {
-                    Text("\(versesPerCard)")
-                        .font(.system(size: 18, weight: .semibold).monospacedDigit())
-                        .contentTransition(.numericText())
-                }
-            }
-            .accessibilityLabel("\(versesPerCard) verse\(versesPerCard == 1 ? "" : "s") per card")
-            .accessibilityHint("Changes how many verses each card shows")
-        }
-        .buttonStyle(.plain)
-        .foregroundStyle(palette.foreground)
-        .padding(.vertical, 6)
-        .frame(width: 220)
-        .background {
-            // Opaque enough that the verses behind don't show through the labels.
-            ZStack {
-                RoundedRectangle(cornerRadius: 20, style: .continuous).fill(.regularMaterial)
-                RoundedRectangle(cornerRadius: 20, style: .continuous).fill(palette.colors[0].opacity(0.75))
-            }
-        }
-        .overlay {
-            RoundedRectangle(cornerRadius: 20, style: .continuous).strokeBorder(palette.foreground.opacity(0.12))
-        }
-        .shadow(color: .black.opacity(0.18), radius: 12, y: 6)
-        .sensoryFeedback(.selection, trigger: versesPerCard)
-        .sensoryFeedback(.selection, trigger: typeface)
-    }
-
-    private var divider: some View {
-        Rectangle()
-            .fill(palette.foreground.opacity(0.12))
-            .frame(height: 0.5)
-            .padding(.vertical, 4)
-            .padding(.horizontal, 14)
-    }
-
-    /// "Listen: Off", or "Listen: Gentle" / "Listen: Conversational" for the voice in use.
-    private var listenTitle: String {
-        "Listen: \(isSpeaking ? narration.label : "Off")"
-    }
-
-    /// The state a tap moves Listen to: Off starts Gentle, Gentle moves to Conversational, and
-    /// Conversational turns Listen off.
-    private var nextListen: NarrationMode? {
-        guard isSpeaking else { return .gentle }
-        return narration == .gentle ? .conversational : nil
-    }
-
-    /// Every icon is the same colour unless what it controls is on, when it takes the accent.
-    private func row<Icon: View>(_ label: String, isActive: Bool = false, @ViewBuilder icon: () -> Icon) -> some View {
-        HStack(spacing: 12) {
-            icon()
-                .font(.system(size: 17, weight: .regular))
-                .foregroundStyle(isActive ? palette.accent : palette.foreground.opacity(0.75))
-                .frame(width: 26, height: 24)
-            Text(label)
-                .font(.subheadline.weight(.medium))
-                .lineLimit(1)
-            Spacer(minLength: 0)
-        }
-        .padding(.horizontal, 14)
-        .padding(.vertical, 10)
-        .contentShape(.rect)
     }
 }
 
