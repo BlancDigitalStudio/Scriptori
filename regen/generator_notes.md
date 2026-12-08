@@ -458,3 +458,4 @@
 - GEN 39 false accusation — no implication that accusations are generally false. GEN 42, 44 Joseph's test not over-explained; divining not approved.
 - GEN 45, 50 providence not excusing sin. GEN 47 famine policy fairness debated. GEN 49:10 Shiloh debated; messianic reading careful (Rev 5:5).
 - GEN 50:16-17 reported instruction not verified.
+- EXO fix round: ch 5 theme 'Doubt' frames Moses' complaint as honest questioning — confirm descriptive.
