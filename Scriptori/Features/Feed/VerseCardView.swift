@@ -249,16 +249,11 @@ struct VerseDock: View {
                         authorName: authorName,
                         palette: palette,
                         editingID: editing?.id,
+                        isTyping: isEditingNote,
                         isExpanded: $isShowingThread,
                         onEdit: beginEditing,
                         onDelete: { deleting = $0 }
                     )
-                    // Out of the way while typing, so a long note has the room. It keeps its
-                    // place, so the dock doesn't change height and the card behind doesn't move.
-                    .opacity(isEditingNote ? 0 : 1)
-                    .allowsHitTesting(!isEditingNote)
-                    .accessibilityHidden(isEditingNote)
-                    .animation(.smooth(duration: 0.2), value: isEditingNote)
                 }
                 if let editing {
                     HStack(spacing: 6) {
@@ -279,7 +274,8 @@ struct VerseDock: View {
                 }
                 .zIndex(1)
             }
-            .padding(.horizontal, 12)
+            // In line with the verses above: the same 28 in from each side.
+            .padding(.horizontal, 24)
             .fixedSize(horizontal: false, vertical: true)
             .onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).maxY } action: { noteBottom = $0 }
             // The feed ignores the keyboard, so only the note rises, and only far enough to clear it.
@@ -444,10 +440,15 @@ private struct NoteThread: View {
     let authorName: String
     let palette: Palette
     let editingID: String?
+    /// Something is being typed in the box below. The note steps aside and "View all" drops down
+    /// onto the box, in a pill of its own so it stays readable over whatever is behind it.
+    let isTyping: Bool
     @Binding var isExpanded: Bool
     let onEdit: (VerseNotes.Note) -> Void
     let onDelete: (VerseNotes.Note) -> Void
 
+    /// The resting note's whole height, which "View all" drops by while typing.
+    @State private var restingNoteHeight: CGFloat = 0
     /// The newest note's height as shown (two lines at most) and in full, to tell whether it's
     /// cut short.
     @State private var shownHeight: CGFloat = 0
@@ -467,17 +468,25 @@ private struct NoteThread: View {
                 }
             }
             .animation(.smooth(duration: 0.3), value: isExpanded)
+            .animation(.smooth(duration: 0.25), value: isTyping)
     }
 
     private var resting: some View {
         VStack(alignment: .leading, spacing: 10) {
-            if notes.count > 1 { header(isOpen: false) }
+            if notes.count > 1 {
+                header(isOpen: false)
+                    // While typing, down to sit just above the box, where the note was.
+                    .offset(y: isTyping ? restingNoteHeight + 10 : 0)
+            }
             if let newest = notes.first {
                 post(newest, lineLimit: 2, measuring: true, onTap: canOpen ? { isExpanded = true } : nil)
+                    .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { restingNoteHeight = $0 }
+                    .opacity(isTyping ? 0 : 1)
+                    .allowsHitTesting(!isTyping)
+                    .accessibilityHidden(isTyping)
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(.horizontal, 4)
     }
 
     /// Every note in full, newest first. One note closes on a tap, since it has no "Hide notes".
@@ -494,8 +503,7 @@ private struct NoteThread: View {
             .fixedSize(horizontal: false, vertical: true)
             .scrollIndicators(.hidden)
         }
-        .padding(.horizontal, 4)
-        .padding(.horizontal, 8)
+        .padding(.horizontal, 12)
         .padding(.top, 10)
         .padding(.bottom, 6)
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -508,6 +516,8 @@ private struct NoteThread: View {
         }
         .overlay { RoundedRectangle(cornerRadius: 20, style: .continuous).strokeBorder(palette.foreground.opacity(0.12)) }
         .shadow(color: .black.opacity(0.18), radius: 12, y: 6)
+        // The text lines up with the verses and the box; the panel reaches out around it.
+        .padding(.horizontal, -12)
     }
 
     private func header(isOpen: Bool) -> some View {
@@ -521,6 +531,16 @@ private struct NoteThread: View {
             .font(.footnote.weight(.semibold))
             .foregroundStyle(palette.secondaryForeground)
             .contentShape(.rect)
+            .background {
+                // A pill behind it while typing, reaching out around the text without moving it.
+                ZStack {
+                    Capsule().fill(.regularMaterial)
+                    Capsule().fill(palette.colors[0].opacity(0.75))
+                }
+                .padding(.horizontal, -12)
+                .padding(.vertical, -6)
+                .opacity(isTyping && !isOpen ? 1 : 0)
+            }
         }
         .buttonStyle(.plain)
     }

@@ -29,7 +29,7 @@ struct ProfileView: View {
                 }
             }
             .themedBackground(theme)
-            .navigationTitle("Settings")
+            .toolbar(.hidden, for: .navigationBar)
             .sheet(isPresented: $showPaywall) { PaywallView(isDismissible: true) }
             .manageSubscriptionsFailureAlert(isPresented: $manageSubscriptionFailed)
             .alert("Restore purchases", isPresented: Binding(get: { restoreMessage != nil }, set: { if !$0 { restoreMessage = nil } })) {
@@ -94,7 +94,7 @@ struct ProfileView: View {
     private var paletteSection: some View {
         Section {
             PaletteCarousel(selection: model.theme) { option in
-                withAnimation(.easeInOut(duration: 0.35)) { model.theme = option }
+                withAnimation(.smooth(duration: 0.3)) { model.theme = option }
             }
             .listRowBackground(Color.clear)
             .listRowInsets(EdgeInsets())
@@ -103,7 +103,8 @@ struct ProfileView: View {
         } footer: {
             Text("Swipe to choose. Colors the whole app: your Today feed, the monthly grid on Progress, your Journey and your wrap.")
         }
-        .sensoryFeedback(.selection, trigger: model.theme)
+        // A soft tap as the chosen card settles.
+        .sensoryFeedback(.impact(flexibility: .soft, intensity: 0.8), trigger: model.theme)
     }
 
     private func reminderSection(_ prefs: ReadingPreferences) -> some View {
@@ -269,7 +270,7 @@ private struct PaletteCarousel: View {
         ScrollView(.horizontal) {
             LazyHStack(spacing: 14) {
                 ForEach(AppTheme.allCases) { option in
-                    PaletteCard(theme: option, isSelected: option == selection)
+                    PaletteCard(theme: option, isSelected: option == (centred ?? selection))
                         .containerRelativeFrame(.horizontal) { width, _ in width * 0.62 }
                         .scrollTransition(.interactive, axis: .horizontal) { card, phase in
                             card
@@ -292,15 +293,35 @@ private struct PaletteCarousel: View {
         .scrollIndicators(.hidden)
         .padding(.vertical, 8)
         .onAppear { if centred == nil { centred = selection } }
-        // Chosen once the swipe has come to rest, not as cards pass the middle on the way.
-        .task(id: centred) {
+        // The card in the middle is highlighted as the swipe comes to it, and chosen as soon as
+        // the swipe has come to rest, not as cards pass the middle on the way.
+        .modifier(ChooseWhenSettled(centred: centred) {
             guard let centred, centred != selection else { return }
-            try? await Task.sleep(for: .milliseconds(300))
-            guard !Task.isCancelled else { return }
             onSelect(centred)
-        }
+        })
         .onChange(of: selection) { _, chosen in
             if centred != chosen { withAnimation(.snappy) { centred = chosen } }
+        }
+    }
+}
+
+/// Runs `choose` when the carousel stops moving: at once on iOS 18, which reports when a scroll
+/// ends, and after a short pause on iOS 17, which doesn't.
+private struct ChooseWhenSettled: ViewModifier {
+    let centred: AppTheme?
+    let choose: () -> Void
+
+    func body(content: Content) -> some View {
+        if #available(iOS 18.0, *) {
+            content.onScrollPhaseChange { _, phase in
+                if phase == .idle { choose() }
+            }
+        } else {
+            content.task(id: centred) {
+                try? await Task.sleep(for: .milliseconds(150))
+                guard !Task.isCancelled else { return }
+                choose()
+            }
         }
     }
 }
@@ -343,5 +364,8 @@ private struct PaletteCard: View {
                 .strokeBorder(isSelected ? AnyShapeStyle(theme.tint) : AnyShapeStyle(.clear), lineWidth: 2)
         }
         .contentShape(.rect)
+        // A small spring as a card lands in the middle, so choosing it feels like a snap.
+        .scaleEffect(isSelected ? 1 : 0.97)
+        .animation(.spring(duration: 0.35, bounce: 0.45), value: isSelected)
     }
 }
