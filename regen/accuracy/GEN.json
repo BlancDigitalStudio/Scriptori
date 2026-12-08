@@ -175,8 +175,14 @@
   "contentHash": "664a7ff2ae15"
  },
  "15": {
-  "status": "ok",
-  "issues": [],
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "'flaming torch' is modern-translation wording (KJV: burning lamp) [added from corrector report]"
+   }
+  ],
   "contentHash": "975d68d09890",
   "resolutions": [
    {
