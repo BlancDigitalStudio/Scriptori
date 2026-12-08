@@ -416,3 +416,18 @@
 ## Fix-round notes (Pauline epistles)
 - 1CO 11, EPH 5 neutral on application. 1CO 14 neutral on cessation. 1CO 5 discipline aim per text. ROM 9 election not elaborated.
 - 1TH 4 "Christ's Return" summary close to vv16-17 description, no scheme.
+
+## Exodus 1-20
+- EXO 3:14 "I AM" kept general. EXO 4:24-26 obscure; cautious. EXO 6:3 name JEHOVAH — unsettled.
+- EXO 7-11, 14 hardening (God/Pharaoh) — both presented; EXO 9:16 (Rom 9) no position.
+- EXO 11-12 firstborn deaths described honestly. EXO 12 Passover–Christ only via NT (1 Cor 5:7; John 19:36).
+- EXO 15:26 conditional promise to Israel, not health guarantee. EXO 17:14-16 Amalek as history.
+- EXO 20 commandments unnumbered (traditions differ); Sabbath application debated; v5 generations interpreted variously.
+
+## Exodus 21-40
+- EXO 21 servant laws described in ancient setting; 22-25 (pregnant woman) disputed, kept general.
+- EXO 22:18-20 penalties as Israel's covenant law. EXO 23 Angel unidentified; blessings to Israel; conquest as text gives it.
+- EXO 24, 25, 26, 34: Heb 9, Heb 8:5, Heb veil, 2 Cor 3 noted; no symbolic meanings invented for objects/colours.
+- EXO 28 Urim/Thummim unexplained. EXO 29 ear/thumb/toe not symbolized.
+- EXO 32 God relenting; Levites' killing — hard texts, not models. EXO 33 face to face vs face not seen kept as text has.
+- EXO 34:7 generations debated. EXO 38 mirrors of serving women kept literal. EXO 40 John 1:14 link omitted.
