@@ -13,7 +13,8 @@ if cmd == "list":
     for c, v in acc.items():
         if v["status"] != "issues": continue
         for i in v["issues"]:
-            it = gen[c][i["field"]][i["index"]]
+            f0 = i["field"]
+            it = gen[c][f0] if f0 in ("intro", "reflectionQuestion", "feelingOptions") else gen[c][f0][i["index"]]
             print(json.dumps({"chapter": c, "field": i["field"], "index": i["index"], "problem": i["problem"], "current": it}, ensure_ascii=False))
     sys.exit()
 new = json.load(sys.stdin); now = datetime.datetime.now(datetime.timezone.utc).isoformat()
@@ -21,7 +22,18 @@ for c, items in new.items():
     v = acc[str(c)]; open_ = {(i["field"], i["index"]) for i in v["issues"]}
     for it in items:
         k = (it["field"], it["index"]); assert k in open_, f"{c}: {k} not an open issue"
-        if it["action"] == "rewrite":
+        if it["action"] == "rewrite" and k[0] in ("intro", "reflectionQuestion", "feelingOptions"):
+            old = gen[str(c)][k[0]]
+            if k[0] == "feelingOptions":
+                o = it.get("options"); assert isinstance(o, list) and len(o) == 4 and len(set(o)) == 4 and all(x.isalpha() and x[0].isupper() for x in o), "options: 4 distinct capitalized words"
+                gen[str(c)][k[0]] = o
+            else:
+                t = it.get("text", "").strip(); assert t, "text required"
+                if k[0] == "reflectionQuestion": assert t.endswith("?"), "question must end with ?"
+                gen[str(c)][k[0]] = t
+            with open(R / "history" / f"{b}.jsonl", "a") as h:
+                h.write(json.dumps({"chapter": f"{b}.{c}", "field": k[0], "index": 0, "old": old, "at": now, "reason": "accuracy"}, ensure_ascii=False) + "\n")
+        elif it["action"] == "rewrite":
             old = gen[str(c)][k[0]][k[1]]
             if k[0] == "themes":
                 assert it.get("title") and len(it["title"].split()) <= 3

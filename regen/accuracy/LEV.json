@@ -21,7 +21,14 @@
   "contentHash": "5fe29daac1df"
  },
  "2": {
-  "status": "ok",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "intro",
+    "index": 0,
+    "problem": "Modern-translation wording not in the KJV: 'grain offering' (KJV 'meat offering'), 'yeast' (KJV 'leaven'), 'griddle' (KJV pan/fryingpan) appear in the intro and mainIdeas."
+   }
+  ],
   "contentHash": "d55b827f4ddb"
  },
  "3": {
@@ -33,7 +40,14 @@
   "contentHash": "5a8454fbc8e0"
  },
  "5": {
-  "status": "ok",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "intro",
+    "index": 0,
+    "problem": "'Guilt offering(s)' is modern-translation wording; KJV 5:6, 15 calls it a 'trespass offering' (v.6 also names a sin offering). Also mainIdeas[2] attaches the added fifth to all three cases, but only v.16 (holy things) mentions it; the 'forbidden acts without knowing' case (vv.17-19) does not."
+   }
+  ],
   "contentHash": "f35085007fe2"
  },
  "6": {
@@ -42,7 +56,7 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Chapter 6:12-13 only commands that the altar fire never go out; it does not say the fire pictured continual worship or God's ongoing presence. That symbolism is read in, not stated."
+    "problem": "Chapter 6:12-13 only commands that the altar fire never go out; it does not say the fire pictured continual worship or God's ongoing presence. Also mainIdeas[0] uses modern 'guilt offering' and mainIdeas[2] 'grain offering' for KJV 'trespass offering' and 'meat offering'."
    }
   ],
   "contentHash": "be26acedb584"
@@ -165,5 +179,61 @@
    }
   ],
   "contentHash": "fca141630214"
+ },
+ "21": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Asserts the blemish rules were 'symbols of wholeness' that 'do not measure a person's value'; Lev 21:17-23 gives no such explanation (it says only that a blemished descendant may not approach the vail or altar so as not to profane the sanctuaries). The symbolism is read in."
+   }
+  ],
+  "contentHash": "4fe1a44796ae"
+ },
+ "22": {
+  "status": "ok",
+  "contentHash": "7f318de573c1"
+ },
+ "23": {
+  "status": "ok",
+  "contentHash": "f5e33650afc2"
+ },
+ "24": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Says lamps and loaves 'picture Israel's continual standing before the LORD'; ch. 24:1-9 only prescribes oil for the lamps burning continually and twelve cakes set weekly, without stating this symbolism."
+   }
+  ],
+  "contentHash": "0f16ed1ec14b"
+ },
+ "25": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Editorializes that vv.44-46 are 'troubling to modern readers' and 'show the limits of Israel's ancient social laws'; the chapter states nothing of the kind, so this is the writer's judgment presented as a takeaway of the text."
+   }
+  ],
+  "contentHash": "c711e17c6108"
+ },
+ "26": {
+  "status": "ok",
+  "contentHash": "8481650c82ed"
+ },
+ "27": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "Says dedicated animals, houses and fields may all be bought back by adding a fifth; vv.9-10 say a clean beast offered to the LORD is holy and cannot be altered or exchanged, only an unclean beast (v.13), house (v.15) and field (v.19) are redeemable with a fifth. Theme 'Keeping Vows' also cites v.33, which concerns the tithe of the herd, not a vowed animal."
+   }
+  ],
+  "contentHash": "9bd026416959"
  }
 }
