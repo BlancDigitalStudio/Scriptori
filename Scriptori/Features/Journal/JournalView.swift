@@ -1,7 +1,7 @@
 import ScriptoriKit
 import SwiftUI
 
-/// The Journal part of a chapter in My Journey. One reflection opens straight away; more than
+/// The Journal part of a chapter in Journey. One reflection opens straight away; more than
 /// one (the chapter was read again) are listed, the most recently finished first, each by its
 /// date with the feeling under it.
 struct JournalChapterSection: View {

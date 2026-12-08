@@ -15,6 +15,17 @@ public struct StreakState: Codable, Hashable, Sendable {
         self.lastRepairDay = lastRepairDay
         self.recentDays = recentDays
     }
+
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        self.init(
+            current: try container.decodeIfPresent(Int.self, forKey: .current) ?? 0,
+            longest: try container.decodeIfPresent(Int.self, forKey: .longest) ?? 0,
+            lastCompletedDay: try container.decodeIfPresent(DayKey.self, forKey: .lastCompletedDay),
+            lastRepairDay: try container.decodeIfPresent(DayKey.self, forKey: .lastRepairDay),
+            recentDays: try container.decodeIfPresent([DayKey].self, forKey: .recentDays) ?? []
+        )
+    }
 }
 
 public struct StreakPolicy: Sendable {

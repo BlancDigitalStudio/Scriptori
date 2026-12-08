@@ -65,7 +65,7 @@ struct FootprintView: View {
             // Every chapter read, a chapter read again included: the same count the completion screen gives.
             stat(chapters, "Chapters", unit: "read") {
                 OpeningBook(size: 22, tint: theme.tint)
-            } action: { model.selectedTab = .chapters }
+            } action: { model.selectedTab = .journey }
             stat(model.reflections.count, "Reflections", unit: "written") {
                 TypingBubble(size: 22, tint: theme.tint)
             } action: { model.selectedTab = .journey }

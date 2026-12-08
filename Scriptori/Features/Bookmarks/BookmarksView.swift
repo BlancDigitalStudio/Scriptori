@@ -1,7 +1,7 @@
 import ScriptoriKit
 import SwiftUI
 
-/// The saved verses of one chapter, in reading order: the Bookmarks part of a chapter in My Journey.
+/// The saved verses of one chapter, in reading order: the Bookmarks part of a chapter in Journey.
 struct BookmarkedChapterSection: View {
     @Environment(AppModel.self) private var model
     @Environment(\.appTheme) private var theme

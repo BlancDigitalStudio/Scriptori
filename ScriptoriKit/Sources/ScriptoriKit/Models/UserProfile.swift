@@ -28,8 +28,27 @@ public struct SubscriptionState: Codable, Hashable, Sendable {
     public var hasAccess: Bool { tier.isPremium }
 }
 
+/// The verses' typeface, picked under Aa. `journey` is the face the rest of the app is set in
+/// (New York, the system serif) and the default; it keeps the raw value `serif` that this face
+/// was saved under before the choices were renamed, so readers keep what they had. `serif` is
+/// a classic book face (Georgia); `sans` the system sans-serif.
 public enum Typeface: String, Codable, CaseIterable, Sendable {
-    case serif, sans
+    case journey = "serif"
+    case serif = "classic"
+    case sans
+
+    public static let `default` = Typeface.journey
+
+    /// The next one Aa switches to: Journey, then Serif, then Sans, then back.
+    public var next: Typeface {
+        let all = Self.allCases
+        return all[(all.firstIndex(of: self)! + 1) % all.count]
+    }
+
+    /// A choice this version doesn't know reads in the default.
+    public init(from decoder: Decoder) throws {
+        self = Typeface(rawValue: try decoder.singleValueContainer().decode(String.self)) ?? .default
+    }
 }
 
 public enum AmbientSound: String, Codable, CaseIterable, Identifiable, Sendable {
@@ -121,7 +140,7 @@ public struct ReadingPreferences: Codable, Hashable, Sendable {
 
     public init(
         versesPerCard: Int = 2,
-        typeface: Typeface = .serif,
+        typeface: Typeface = .default,
         translation: BibleTranslation = .default,
         ambientSound: AmbientSound = .off,
         narration: NarrationMode = .gentle,
@@ -293,6 +312,29 @@ public struct UserProfile: Codable, Hashable, Identifiable, Sendable {
         self.plan = plan
         self.onboarding = onboarding
         self.updatedAt = updatedAt
+    }
+
+    /// Only `id` is required. Everything else falls back to its default when it is missing or
+    /// can't be read (a field added later, an enum case this build doesn't know): an account
+    /// that fails to decode looks like no account at all, and must never be replaced by a blank one.
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        func value<T: Decodable>(_ key: CodingKeys) -> T? { (try? container.decodeIfPresent(T.self, forKey: key)) ?? nil }
+        self.init(
+            id: try container.decode(String.self, forKey: .id),
+            displayName: value(.displayName),
+            email: value(.email),
+            authProvider: value(.authProvider) ?? .email,
+            createdAt: value(.createdAt) ?? .distantPast,
+            streak: value(.streak) ?? StreakState(),
+            totalChaptersRead: value(.totalChaptersRead) ?? 0,
+            reflectionCount: value(.reflectionCount) ?? 0,
+            subscription: value(.subscription) ?? .free,
+            preferences: value(.preferences) ?? ReadingPreferences(),
+            plan: value(.plan) ?? PlanProgress(),
+            onboarding: value(.onboarding),
+            updatedAt: value(.updatedAt) ?? .distantPast
+        )
     }
 }
 

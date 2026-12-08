@@ -44,6 +44,7 @@ struct ReflectionView: View {
         }
         entry.highlights = session.progress.markedVerses
         entry.verseNotes = session.progress.verseNotes
+        entry.postedNotes = session.progress.postedNotes
         _entry = State(initialValue: entry)
         _step = State(initialValue: startStep)
     }
@@ -111,6 +112,7 @@ struct ReflectionView: View {
             guard mode == .new, result == nil, !isSubmitting, var incoming = draft, incoming.chapterID == entry.chapterID else { return }
             incoming.highlights = entry.highlights
             incoming.verseNotes = entry.verseNotes
+            incoming.postedNotes = entry.postedNotes
             var current = entry
             current.updatedAt = incoming.updatedAt
             if incoming != current { entry = incoming }
@@ -310,11 +312,12 @@ struct ReflectionView: View {
     }
 
     /// Notes written under verse cards, in reading order.
-    private var verseNotes: [(verse: Int, text: String)] {
-        entry.verseNotes
+    private var verseNotes: [(id: String, verse: Int, text: String)] {
+        let legacy = entry.verseNotes
             .filter { !$0.value.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
-            .sorted { $0.key < $1.key }
-            .map { ($0.key, $0.value) }
+            .map { (id: "v\($0.key)", verse: $0.key, text: $0.value) }
+        let posted = entry.postedNotes.map { (id: $0.id.uuidString, verse: $0.verse, text: $0.text) }
+        return (legacy + posted).sorted { $0.verse < $1.verse }
     }
 
     /// Everything the reader jotted while reading: notes under verse cards and on pause cards.
@@ -328,7 +331,7 @@ struct ReflectionView: View {
                     .foregroundStyle(palette.secondaryForeground)
                 ScrollView(.horizontal) {
                     HStack(alignment: .top, spacing: 10) {
-                        ForEach(verseNotes, id: \.verse) { note in
+                        ForEach(verseNotes, id: \.id) { note in
                             aidCard(label: "Note · v. \(note.verse)", text: note.text, symbol: "text.bubble.fill", lines: 3) { insert(note.text) }
                         }
                         ForEach(notes, id: \.throughVerse) { note in
