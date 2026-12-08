@@ -8,7 +8,7 @@ import json, sys, pathlib, hashlib, datetime, fcntl
 R = pathlib.Path(__file__).resolve().parents[1]; cmd, b = sys.argv[1], sys.argv[2]
 _lock = open(R / "generated" / ".lock", "w"); fcntl.flock(_lock, fcntl.LOCK_EX)
 ap = R / "accuracy" / f"{b}.json"; acc = json.load(open(ap)); gp = R / "generated" / f"{b}.json"; gen = json.load(open(gp))
-def chash(ch): return hashlib.sha1(json.dumps([ch["mainIdeas"], ch["keyTakeaways"], ch["themes"]], sort_keys=True).encode()).hexdigest()[:12]
+def chash(ch): return hashlib.sha1(json.dumps([ch["mainIdeas"], ch["keyTakeaways"], ch["themes"]] + [ch[k] for k in ("intro", "reflectionQuestion", "feelingOptions") if k in ch], sort_keys=True).encode()).hexdigest()[:12]
 if cmd == "list":
     for c, v in acc.items():
         if v["status"] != "issues": continue

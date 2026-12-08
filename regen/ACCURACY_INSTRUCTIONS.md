@@ -21,3 +21,8 @@ JSON` (field is mainIdeas, keyTakeaways or themes).
 Note: a theme whose summary prints as "None" is intentionally empty (the app schema stores null there).
 Do NOT report missing theme descriptions. Check counts and numbers carefully against the KJV before
 reporting (e.g. add up lists yourself).
+
+For Genesis, Exodus and Leviticus the content also has `intro`, `reflectionQuestion` and `feelingOptions`
+(shown by show_gen.py). Review them too: report problems with field "intro" or "reflectionQuestion"
+(index 0) or "feelingOptions" (index 0) — e.g. inaccurate intro, presumptuous or leading question,
+feelings that don't fit the chapter.

@@ -7,6 +7,8 @@ for c in range(a, z + 1):
     ch = g.get(str(c))
     if not ch: print(f"## {c}: MISSING"); continue
     print(f"## {sys.argv[1]} {c}")
+    for f in ("intro", "reflectionQuestion", "feelingOptions"):
+        if f in ch: print(f"{f}: {ch[f]}")
     for f in ("mainIdeas", "keyTakeaways"):
         for i, x in enumerate(ch[f]): print(f"{f}[{i}] ({x['refs']}): {x['text']}")
     for i, x in enumerate(ch["themes"]): print(f"themes[{i}] ({x['refs']}): {x['title']} — {x['summary']}")

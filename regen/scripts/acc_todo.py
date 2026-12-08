@@ -7,7 +7,7 @@ for b in sys.argv[1:]:
     acc = json.load(open(ap)) if ap.exists() else {}
     todo = []
     for c, ch in gen.items():
-        hsh = hashlib.sha1(json.dumps([ch["mainIdeas"], ch["keyTakeaways"], ch["themes"]], sort_keys=True).encode()).hexdigest()[:12]
+        hsh = hashlib.sha1(json.dumps([ch["mainIdeas"], ch["keyTakeaways"], ch["themes"]] + [ch[k] for k in ("intro", "reflectionQuestion", "feelingOptions") if k in ch], sort_keys=True).encode()).hexdigest()[:12]
         a = acc.get(c)
         if not a or (a.get("contentHash") != hsh and a["status"] == "ok"): todo.append(int(c))
     print(b, " ".join(map(str, sorted(todo))) or "none")

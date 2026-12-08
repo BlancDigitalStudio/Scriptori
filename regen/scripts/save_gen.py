@@ -30,6 +30,12 @@ for c, ch in new.items():
         if not t.get("title", "").strip() or wc(t["title"]) > 3: errs.append(f"{c}: theme {i+1} title bad")
         if want_null and t.get("summary") is not None: errs.append(f"{c}: theme {i+1} summary must be null")
         if not want_null and not (t.get("summary") or "").strip(): errs.append(f"{c}: theme {i+1} summary required")
+    if s.get("newEntry"):
+        it = ch.get("intro", ""); rq = ch.get("reflectionQuestion", ""); fo = ch.get("feelingOptions")
+        if not isinstance(it, str) or not 10 <= wc(it) <= 32: errs.append(f"{c}: intro must be one sentence of ~14-26 words")
+        if not isinstance(rq, str) or not rq.strip().endswith("?") or not 6 <= wc(rq) <= 26: errs.append(f"{c}: reflectionQuestion must be one question of ~8-20 words")
+        if not (isinstance(fo, list) and len(fo) == 4 and len(set(fo)) == 4 and all(isinstance(x, str) and re.fullmatch(r"[A-Z][a-z]+", x) for x in fo)):
+            errs.append(f"{c}: feelingOptions must be 4 distinct single capitalized words")
     titles = [t["title"].lower() for t in ch["themes"]]
     if len(set(titles)) != len(titles): errs.append(f"{c}: duplicate theme titles")
 if errs:

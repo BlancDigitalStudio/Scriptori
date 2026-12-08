@@ -59,6 +59,8 @@ for b in sys.argv[1:]:
         for fld in ("mainIdeas", "keyTakeaways"):
             for i, x in enumerate(ch[fld]):
                 (rep.append({"field": fld, "index": i, "refs": x["refs"]}) if (fld, i) in slots else keep[fld].append(x["text"]))
+        for f1 in ("intro", "reflectionQuestion"):
+            if (f1, 0) in slots: rep.append({"field": f1, "index": 0, "refs": "whole chapter"})
         for i, x in enumerate(ch["themes"]):
             if ("themes.summary", i) in slots:
                 rep.append({"field": "themes", "index": i, "refs": x["refs"], "summary": "sentence"})

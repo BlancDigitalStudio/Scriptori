@@ -22,7 +22,12 @@ if errs: print("REJECTED:\n" + "\n".join(errs)); sys.exit(1)
 with open(R / "history" / f"{b}.jsonl", "a") as h:
     for c, items in new.items():
         for it in items:
-            f, i = it["field"], it["index"]; old = gen[str(c)][f][i]
+            f, i = it["field"], it["index"]
+            if f in ("intro", "reflectionQuestion"):
+                old = gen[str(c)][f]; gen[str(c)][f] = it["text"]
+                h.write(json.dumps({"chapter": f"{b}.{c}", "field": f, "index": 0, "old": old, "at": datetime.datetime.now(datetime.timezone.utc).isoformat()}, ensure_ascii=False) + "\n")
+                continue
+            old = gen[str(c)][f][i]
             h.write(json.dumps({"chapter": f"{b}.{c}", "field": f, "index": i, "old": old,
                                 "at": datetime.datetime.now(datetime.timezone.utc).isoformat()}, ensure_ascii=False) + "\n")
             gen[str(c)][f][i] = ({"title": it["title"], "summary": it["summary"], "refs": it["refs"]} if f == "themes"

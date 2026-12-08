@@ -13,7 +13,7 @@ STOP = set("""a an the and or but of to in on at by for with from as is are was 
 he she they them his her their him we us our you your i me my not no so if then than when who whom which what how all
 into out up down over about after before through do does did done have has had will would shall can could may might
 must just also there here one own more most very""".split())
-ES = {"NUM":"NUMBERS","DEU":"DEUTERONOMY","JOS":"JOSHUA","JDG":"JUDGES","RUT":"RUTH","1SA":"1_and_2_SAMUEL","2SA":"1_and_2_SAMUEL",
+ES = {"GEN":"GENESIS","EXO":"EXODUS","LEV":"LEVITICUS","NUM":"NUMBERS","DEU":"DEUTERONOMY","JOS":"JOSHUA","JDG":"JUDGES","RUT":"RUTH","1SA":"1_and_2_SAMUEL","2SA":"1_and_2_SAMUEL",
  "1KI":"1_and_2_KINGS","2KI":"1_and_2_KINGS","1CH":"1_and_2_CHRONICLES","2CH":"1_and_2_CHRONICLES","EZR":"EZRA","NEH":"NEHEMIAH",
  "EST":"ESTHER","JOB":"JOB","PSA":"PSALMS","PRO":"PROVERBS","ECC":"ECCLESIASTES","SNG":"SONG_OF_SOLOMON","ISA":"ISAIAH",
  "JER":"JEREMIAH","LAM":"LAMENTATIONS","EZK":"EZEKIEL","DAN":"DANIEL","HOS":"HOSEA","JOL":"JOEL","AMO":"AMOS","OBA":"OBADIAH",
@@ -48,15 +48,16 @@ for b in books:
     es = gramsets(open(RD / "es" / f"{ES[b]}.txt").read(), 4, 12) if ES.get(b) else None
     res = {}
     for c, ch in gen.items():
-        cid = f"{b}.{c}"; orig = baseline[cid]
-        otexts = orig["mainIdeas"] + orig["keyTakeaways"] + [x for t in orig["themes"] for k, v in t.items() for x in (k, v) if x]
-        og = gramsets(" ".join(otexts), 4, 12)
+        cid = f"{b}.{c}"; orig = baseline.get(cid)
+        otexts = (orig["mainIdeas"] + orig["keyTakeaways"] + [x for t in orig["themes"] for k, v in t.items() for x in (k, v) if x]) if orig else []
+        og = gramsets(" ".join(otexts), 4, 12) if otexts else None
         kj = gramsets(" ".join(kjv_all[b]["chapters"][int(c) - 1]), 4, 14)
         kjv_words = set(toks(" ".join(kjv_all[b]["chapters"][int(c) - 1])))
-        otitles = {k.lower() for t in orig["themes"] for k in t}
+        otitles = {k.lower() for t in orig["themes"] for k in t} if orig else set()
         items = [("mainIdeas", i, x["text"]) for i, x in enumerate(ch["mainIdeas"])] + \
                 [("keyTakeaways", i, x["text"]) for i, x in enumerate(ch["keyTakeaways"])] + \
-                [("themes.summary", i, x["summary"]) for i, x in enumerate(ch["themes"]) if x["summary"]]
+                [("themes.summary", i, x["summary"]) for i, x in enumerate(ch["themes"]) if x["summary"]] + \
+                [(f, 0, ch[f]) for f in ("intro", "reflectionQuestion") if ch.get(f)]
         flags = []
         for fld, i, text in items:
             t = toks(text); f = {}
@@ -79,7 +80,7 @@ for b in books:
                               "maxSeqSimToOriginal": round(best, 2), "kjvQuote": q})
         same_titles = [x["title"] for x in ch["themes"] if x["title"].lower() in otitles]
         res[c] = {"flags": flags, "themeTitlesSameAsOriginal": same_titles,
-                  "sources": ["NIV PDF (book text)"] + (["Everyday Scripture page"] if es else []) + ["Original study guide"]}
+                  "sources": ["NIV PDF (book text)"] + (["Everyday Scripture page"] if es else []) + (["Original study guide"] if orig else [])}
     (R / "screening" / f"{b}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
     with open(R / "screening" / f"{b}.runs.jsonl", "a") as log:
         log.write(json.dumps({"at": __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat(), "results": res}, ensure_ascii=False) + "\n")

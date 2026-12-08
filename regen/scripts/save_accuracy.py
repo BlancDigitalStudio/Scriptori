@@ -10,6 +10,6 @@ import hashlib
 gen = json.load(open(R / "generated" / f"{b}.json"))
 for c, v in new.items():
     ch = gen[str(c)]
-    v["contentHash"] = hashlib.sha1(json.dumps([ch["mainIdeas"], ch["keyTakeaways"], ch["themes"]], sort_keys=True).encode()).hexdigest()[:12]
+    v["contentHash"] = hashlib.sha1(json.dumps([ch["mainIdeas"], ch["keyTakeaways"], ch["themes"]] + [ch[k] for k in ("intro", "reflectionQuestion", "feelingOptions") if k in ch], sort_keys=True).encode()).hexdigest()[:12]
 d.update(new); p.write_text(json.dumps(dict(sorted(d.items(), key=lambda kv: int(kv[0]))), indent=1, ensure_ascii=False))
 print("recorded", len(new), "; total", len(d))
