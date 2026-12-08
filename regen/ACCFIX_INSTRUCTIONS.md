@@ -10,3 +10,9 @@ Read regen/INSTRUCTIONS.md first (all writing rules apply). For each book you ar
  "3": [{"field": "mainIdeas", "index": 0, "action": "reject", "note": "vv5-8: 4 + 9 = 13 sons"}]}
 JSON`
 Do not open study_guide/, other translations, regen/screening/ or regen/history/.
+
+Guidance on "modern wording" complaints: the content is SUPPOSED to use plain modern English. Replacing an
+archaic KJV word with its ordinary modern equivalent (ass -> donkey, raiment -> clothes, money/silver,
+butler -> cupbearer or wine steward) is fine — reject such complaints, noting that it is ordinary English.
+Accept the complaint (and rewrite) only when the wording is a distinctive multi-word rendering or
+interpretive gloss that sounds lifted from a particular modern translation, or when it changes the meaning.
