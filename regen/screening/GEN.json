@@ -26,21 +26,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The LORD God shapes the man from dust, breathes life into him, places him in a well-watered garden in Eden to tend it, and forbids him only the tree of the knowledge of good and evil.",
-    "risk": "elevated",
+    "text": "The LORD God shapes the first man from the soil and gives him life by breathing into him, then settles him in the garden of Eden, which is full of trees and watered by a river, with work to do and one tree off limits.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the tree of the knowledge of good and evil"
-     ],
-     "EverydayScripture": [
-      "the tree of the knowledge of good and evil",
-      "breathes life into him"
+      "him in the garden of eden"
      ]
     },
     "maxSeqSimToOriginal": 0,
-    "kjvQuote": [
-     "the tree of the knowledge of good and evil"
-    ]
+    "kjvQuote": []
    },
    {
     "field": "themes.summary",
@@ -74,21 +68,7 @@
   ]
  },
  "4": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "After Seth's son Enos is born, people start to call on the name of the LORD.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "to call on the name of the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -126,21 +106,7 @@
   ]
  },
  "7": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The waters burst from below and pour from above, lifting the ark and covering the highest hills, so every breathing creature on dry land dies, and only those in the ark survive for a hundred and fifty days.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "for a hundred and fifty days"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -150,19 +116,6 @@
  "8": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "God remembers Noah and the animals, sends a wind, and stops the waters, so the ark comes to rest on the mountains of Ararat as the water gradually goes down.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to rest on the mountains of ararat"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "God promises that as long as the earth lasts, planting and harvest, cold and heat, and day and night will keep coming.",
@@ -171,19 +124,6 @@
      "NIV": [
       "as long as the earth",
       "and harvest cold and heat"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Leaving the ark, Noah builds an altar to the LORD and offers clean animals and birds as burnt offerings.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "an altar to the lord and"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -219,21 +159,7 @@
   ]
  },
  "10": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Nimrod becomes a powerful figure on the earth, remembered in a saying as a mighty hunter before the LORD.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a mighty hunter before the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -241,64 +167,7 @@
   ]
  },
  "11": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Humanity, speaking one language, settles on a plain in Shinar and decides to build a city with a tower reaching the heavens to make a name for themselves and avoid being scattered.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a city with a tower",
-      "a plain in shinar and"
-     ],
-     "EverydayScripture": [
-      "to make a name for themselves"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Shem's family line is traced down to Terah, whose son Abram marries Sarai, who is unable to have children, and Terah sets out from Ur toward Canaan but settles in Haran.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "abram marries sarai who is unable to have children"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "The builders' goal was to make a name for themselves, showing how pride can drive even impressive human projects that leave God out.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "to make a name for themselves"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "intro",
-    "index": 0,
-    "text": "People unite to build a city and tower to make a name for themselves, but God scatters them, and the family line narrows toward Abram.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "to make a name for themselves"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -307,22 +176,6 @@
  },
  "12": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "The LORD tells Abram to leave his country and family for an unnamed land, promising to make him a great nation, bless him, and bless all the families of the earth through him.",
-    "risk": "elevated",
-    "matches": {
-     "EverydayScripture": [
-      "make him a great nation bless him and",
-      "to make him a great nation",
-      "the families of the earth",
-      "tells abram to leave his"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -347,38 +200,7 @@
   ]
  },
  "13": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Abram returns from Egypt very wealthy, goes back to his earlier altar near Bethel, and again calls on the name of the LORD.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "on the name of the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "God tells Abram that his offspring will be as impossible to count as the dust of the earth.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the dust of the earth"
-     ],
-     "EverydayScripture": [
-      "god tells abram that his offspring will be",
-      "as the dust of the earth"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -394,35 +216,7 @@
   ]
  },
  "15": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "As darkness falls a smoking furnace and a burning torch move between the divided animals, and God makes a covenant with Abram.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "god makes a covenant with abram"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Abram's descendants will return to the land in the fourth generation, because the Amorites' sin has not yet reached its full measure.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "has not yet reached its full measure",
-      "return to the land"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -458,35 +252,6 @@
  "17": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "God appears to Abram as God Almighty, calls him to live blamelessly, renames him Abraham, and promises he will be the father of many nations with an everlasting covenant and the land of Canaan.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "will be the father of many nations"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God changes Abram's name to Abraham because he has made him the father of many nations.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the father of many nations"
-     ],
-     "EverydayScripture": [
-      "god changes abrams name to abraham"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "That very day Abraham circumcises Ishmael and every male in his household, just as God instructed.",
@@ -510,19 +275,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "In the heat of the day the LORD appears to Abraham at Mamre as three visitors, and Abraham eagerly serves them water, bread and a freshly prepared meal.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "in the heat of the day"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "The LORD reveals that he is investigating the outcry against Sodom, and Abraham repeatedly asks him to spare the city for the sake of the righteous, bargaining from fifty down to ten.",
     "risk": "needs_review",
@@ -542,24 +294,7 @@
   ]
  },
  "19": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The LORD rains burning sulfur on Sodom and Gomorrah, Lot's wife looks back and becomes a pillar of salt, and later Lot's daughters get him drunk and conceive the ancestors of Moab and Ammon.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "burning sulfur on sodom and gomorrah"
-     ],
-     "EverydayScripture": [
-      "wife looks back and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -602,27 +337,11 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Abraham binds Isaac on the altar and raises the knife, but the angel of the LORD stops him, and Abraham sacrifices a ram caught in a thicket in Isaac's place.",
+    "text": "At the appointed mountain Abraham builds an altar, binds Isaac and raises the knife until the LORD's angel calls out and stops him, and a ram caught in a thicket is offered in the boy's place.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "but the angel of the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "God tells Abraham to take Isaac, the only son he loves, to Moriah and offer him there as a burnt offering.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "him there as a burnt offering"
-     ],
      "EverydayScripture": [
-      "god tells abraham to"
+      "mountain abraham builds an altar"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -636,22 +355,7 @@
   ]
  },
  "23": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "In the hearing of the Hittites, Abraham weighs out the four hundred shekels of silver Ephron had named.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "in the hearing of the hittites",
-      "four hundred shekels of silver"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -661,26 +365,13 @@
  "24": {
   "flags": [
    {
-    "field": "mainIdeas",
+    "field": "intro",
     "index": 0,
-    "text": "Aging Abraham makes his chief servant swear to find a wife for Isaac from his own relatives, not the Canaanites, and never to take Isaac back to the old homeland.",
+    "text": "A trusted servant is sent far from home to find a wife for Isaac, and the journey shows God quietly steering ordinary events toward his promise.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
       "to find a wife for isaac"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "intro",
-    "index": 0,
-    "text": "Abraham sends his trusted servant to find a wife for Isaac among his relatives, and the servant's prayer leads him straight to Rebekah.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "servant to find a wife for isaac"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -694,21 +385,7 @@
   ]
  },
  "25": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Isaac prays to the LORD on behalf of his childless wife, the LORD responds, and Rebekah becomes pregnant.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to the lord on behalf of his"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -735,28 +412,16 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Isaac blesses Jacob, tells him not to marry a Canaanite woman, and sends him to Rebekah's family in Paddan-aram, while Esau responds by marrying a daughter of Ishmael.",
+    "index": 1,
+    "text": "Sleeping outdoors with a stone for a pillow, Jacob dreams of a stairway joining earth and heaven, where the LORD names himself the God of Abraham and Isaac and renews the promises of land, descendants and blessing.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "marry a canaanite woman"
+      "the god of abraham and"
      ],
      "EverydayScripture": [
-      "not to marry a canaanite woman"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "On the road to Haran, Jacob dreams of a ladder reaching heaven with angels on it, and the LORD promises him land, countless descendants, and constant protection until he returns.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "jacob dreams of a ladder reaching"
+      "stone for a pillow jacob",
+      "jacob dreams of a"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -780,19 +445,6 @@
      "EverydayScripture": [
       "seven years to marry rachel",
       "jacob agrees to work"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Seeing that Leah is unloved, the LORD lets her bear four sons, Reuben, Simeon, Levi and Judah, whose names voice her longing for her husband and finally her praise.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "four sons reuben simeon levi and judah"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -888,47 +540,7 @@
   ]
  },
  "33": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "As Esau approaches with four hundred men, Jacob arranges his family in groups and walks ahead, bowing to the ground seven times as he nears his brother.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to the ground seven times as he"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Esau runs to meet Jacob, throws his arms around his neck and kisses him, and both brothers weep.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "his arms around his neck and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Jacob goes ahead of his family and bows to the ground seven times as he approaches his brother.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to the ground seven times as he"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -965,19 +577,6 @@
     },
     "maxSeqSimToOriginal": 0,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The chapter names the kings who reigned in Edom before any king ruled over the Israelites.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the kings who reigned in edom before any"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -995,8 +594,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "in his old age and",
-      "his other sons because he"
+      "his other sons because he",
+      "in his old age and"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -1041,19 +640,6 @@
     "matches": {
      "NIV": [
       "in charge of the whole"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Joseph tells his master's wife that he cannot do such a wicked thing and sin against God, since his master has trusted him with everything.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "do such a wicked thing and sin against god"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -1125,20 +711,6 @@
     "kjvQuote": []
    },
    {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Joseph's brothers arrive and bow before him with their faces to the ground, since he is the one selling grain.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "him with their faces to the ground",
-      "to the ground since"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
     "field": "intro",
     "index": 0,
     "text": "Famine drives Joseph's brothers to Egypt to buy grain, where they bow before the brother they sold, not recognizing him.",
@@ -1200,39 +772,7 @@
   ]
  },
  "46": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "At Beersheba Jacob offers sacrifices, and God tells him not to fear going to Egypt, promising to make him a great nation there and to bring his family back again.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "to make him a great nation",
-      "and god tells him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "God tells Jacob not to be afraid to go down to Egypt, because there he will make him into a great nation.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "be afraid to go down to egypt",
-      "will make him into a great nation"
-     ],
-     "EverydayScripture": [
-      "tells jacob not to be afraid to go"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -1244,11 +784,12 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Joseph supplies his father, his brothers, and their whole household with food according to the size of their families.",
+    "text": "Joseph settles his father and brothers in the best part of Egypt, the district of Rameses, and keeps every household supplied with bread according to its size.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "household with food according to the"
+      "brothers in the best part of",
+      "the district of rameses"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -1270,21 +811,7 @@
   ]
  },
  "49": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "Joseph was attacked and hated, yet his strength came from the hands of the Mighty One of Jacob, showing where real resilience comes from.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "of the mighty one of jacob"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -1294,31 +821,11 @@
  "50": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Joseph weeps over his father, has him embalmed, and after seventy days of Egyptian mourning leads a great procession to bury Jacob in the cave of Machpelah in Canaan.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "in the cave of machpelah"
-     ],
-     "EverydayScripture": [
-      "the cave of machpelah in canaan",
-      "in the cave of machpelah"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "Joseph tells his brothers that they intended evil against him, but God intended it for good, to keep many people alive.",
+    "text": "Joseph tells his brothers that the harm they intended was turned by God into a means of rescuing many lives from famine.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "but god intended it for good to"
-     ],
      "EverydayScripture": [
       "joseph tells his brothers that"
      ]
