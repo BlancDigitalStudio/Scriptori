@@ -598,6 +598,7 @@ final class AppModel {
         // The account's copy is already this one most launches: sending it back is a wasted write.
         await persistProfile(pushing: profile != remote)
         audio.setSound(resolved.preferences.ambientSound)
+        audio.setNarration(resolved.preferences.narration)
         await loadToday(cloud: account.map { Cloud.fetched($0.reading) } ?? .unavailable)
         followCloudReading(userID: session.userID)
         checkWeeklyRecap()
@@ -1007,6 +1008,9 @@ final class AppModel {
         }
         if prefs.ambientSound != before.ambientSound {
             audio.setSound(prefs.ambientSound)
+        }
+        if prefs.narration != before.narration {
+            audio.setNarration(prefs.narration)
         }
         if prefs.translation != before.translation {
             showToday(in: prefs.translation)

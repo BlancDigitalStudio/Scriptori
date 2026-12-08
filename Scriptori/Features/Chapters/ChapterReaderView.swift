@@ -72,7 +72,7 @@ struct ChapterReaderView: View {
         Button {
             model.updatePreferences { $0.typeface = $0.typeface == .serif ? .sans : .serif }
         } label: {
-            Text("Aa").font(.system(size: 17, weight: .semibold, design: typeface == .serif ? .default : .serif))
+            Text("Aa").font(.system(size: 19, weight: .regular, design: typeface == .serif ? .default : .serif))
         }
         .foregroundStyle(palette.foreground)
         .accessibilityLabel("Switch to \(typeface == .serif ? "sans-serif" : "serif") font")

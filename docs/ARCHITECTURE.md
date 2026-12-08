@@ -219,7 +219,7 @@ users/{uid}                         UserProfile
   streak { current, longest, lastCompletedDay "YYYY-MM-DD", lastRepairDay, recentDays[] }
   totalChaptersRead, reflectionCount
   subscription { tier, isInTrial, expiresAt, willAutoRenew }   // mirrored; the store is source of truth, written by Cloud Functions once added (see 3a)
-  preferences { versesPerCard, typeface, ambientSound, remindersEnabled, reminderHour, reminderMinute }
+  preferences { versesPerCard, typeface, ambientSound, narration, remindersEnabled, reminderHour, reminderMinute }
   plan { planID, bookID, position, lastCompletedDay, lastCompletedChapterID, savedPositions{bookID: position} }
   onboarding { intent, familiarity, bookID, cue }
   chapterProgress { chapterID, day, anchorVerse, furthestVerse, reachedReflection, completedAt,

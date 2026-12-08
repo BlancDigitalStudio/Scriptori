@@ -24,7 +24,7 @@ struct VerifyEmailView: View {
                 Image(systemName: "envelope.badge")
                     .font(.system(size: 48))
                     .symbolEffect(.pulse, options: .repeating)
-                Text("Check your inbox").font(Typography.display(34))
+                Text("Check your inbox").font(Typography.title(34))
                 Text("We sent a confirmation link to \(model.auth.session?.email ?? "your email"). Open it, then come back here.")
                     .multilineTextAlignment(.center)
                     .opacity(0.75)

@@ -82,7 +82,7 @@ struct ProfileView: View {
             .listRowBackground(Color.clear)
             .listRowInsets(EdgeInsets())
         } header: {
-            Text("Appearance")
+            sectionHeader("Appearance")
         } footer: {
             Text("Light or dark for the whole app, in any palette. System follows your iPhone's setting.")
         }
@@ -103,7 +103,7 @@ struct ProfileView: View {
                 .accessibilityAddTraits(option == model.theme ? .isSelected : [])
             }
         } header: {
-            Text("Color palette")
+            sectionHeader("Color palette")
         } footer: {
             Text("Colors the whole app: your Today feed, the monthly grid on Progress, your study boards and your wrap.")
         }
@@ -117,7 +117,7 @@ struct ProfileView: View {
                 DatePicker("Time", selection: reminderTime(prefs), displayedComponents: .hourAndMinute)
             }
         } header: {
-            Text("Reminders")
+            sectionHeader("Reminders")
         } footer: {
             Text("Missed a day? Complete the next day's chapter within 24 hours to repair your streak.")
         }
@@ -138,7 +138,7 @@ struct ProfileView: View {
             }
             Button("Restore purchases") { Task { await restore() } }
         } header: {
-            Text("Subscription")
+            sectionHeader("Subscription")
         } footer: {
             // Friendly and short: where to write if something about billing looks off.
             Text("Questions about a charge or your plan? We're happy to help — email us at [\(Self.supportEmail)](mailto:\(Self.supportEmail)).")
@@ -146,10 +146,20 @@ struct ProfileView: View {
     }
 
     private func accountSection(_ profile: UserProfile) -> some View {
-        Section("Account") {
+        Section {
             if let email = profile.email { LabeledContent("Email", value: email) }
             LabeledContent("Signed in with", value: profile.authProvider.rawValue.capitalized)
+        } header: {
+            sectionHeader("Account")
         }
+    }
+
+    /// A section's title in the serif, as written rather than in capitals.
+    private func sectionHeader(_ title: String) -> some View {
+        Text(title)
+            .font(Typography.heading(20))
+            .foregroundStyle(Color.primary)
+            .textCase(nil)
     }
 
     private func restore() async {

@@ -69,7 +69,7 @@ struct ScriptoriFeedView: View {
 
             // Fixed under the verses: only the verses move when swiping.
             if let page = session.focusedPage {
-                dock(for: page, today: today, palette: palette, prefs: prefs)
+                dock(for: page, today: today, palette: palette)
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
                     .transition(.opacity)
             }
@@ -134,6 +134,7 @@ struct ScriptoriFeedView: View {
                 palette: palette,
                 isMarked: today.session.isMarked(page),
                 onToggleMark: { today.session.toggleMark(page) },
+                options: options(for: page, today: today, prefs: prefs),
                 bottomInset: dockHeight + 36
             )
         case .reflection:
@@ -156,18 +157,38 @@ struct ScriptoriFeedView: View {
         }
     }
 
-    private func dock(for page: VersePage, today: TodayContext, palette: Palette, prefs: ReadingPreferences) -> some View {
-        let session = today.session
+    /// The "⋯" on a verse card: Listen and its voice, ambient sound, share, font and verses per card.
+    private func options(for page: VersePage, today: TodayContext, prefs: ReadingPreferences) -> CardOptions {
         let reference = today.chapter.reference(for: page.verses)
+        return CardOptions(
+            typeface: prefs.typeface,
+            // Listen stays on from card to card, so it shows Stop until it's tapped.
+            isSpeaking: model.audio.isListening,
+            ambientSound: prefs.ambientSound,
+            narration: prefs.narration,
+            versesPerCard: today.session.versesPerCard,
+            onListen: { next in
+                guard let next else { return model.audio.stopListening() }
+                // Switching voice while listening reads the card again in the new one.
+                model.updatePreferences { $0.narration = next }
+                model.audio.listen(page.verses, reference: reference)
+            },
+            onSelectAmbient: { sound in model.updatePreferences { $0.ambientSound = sound } },
+            onShare: { sharePage = page },
+            onToggleTypeface: { model.updatePreferences { $0.typeface = $0.typeface == .serif ? .sans : .serif } },
+            onCycleVersesPerCard: {
+                let range = ReadingPreferences.versesPerCardRange
+                model.updatePreferences { $0.versesPerCard = $0.versesPerCard >= range.upperBound ? range.lowerBound : $0.versesPerCard + 1 }
+            }
+        )
+    }
+
+    private func dock(for page: VersePage, today: TodayContext, palette: Palette) -> some View {
+        let session = today.session
         return VerseDock(
             pageID: page.id,
             palette: palette,
-            typeface: prefs.typeface,
             isMarked: session.isMarked(page),
-            // Listen stays on from card to card, so the dock shows Stop until it's tapped.
-            isSpeaking: model.audio.isListening,
-            ambientSound: prefs.ambientSound,
-            versesPerCard: session.versesPerCard,
             note: session.verseNote(for: page),
             otherNotes: session.otherVerseNotes(on: page),
             // A chapter read again after finishing its book: what was written here last time.
@@ -179,14 +200,6 @@ struct ScriptoriFeedView: View {
             ),
             onNoteChange: { session.setVerseNote($0, for: page) },
             onToggleMark: { session.toggleMark(page) },
-            onShare: { sharePage = page },
-            onListen: { model.audio.toggleSpeaking(page.verses, reference: reference) },
-            onSelectAmbient: { sound in model.updatePreferences { $0.ambientSound = sound } },
-            onToggleTypeface: { model.updatePreferences { $0.typeface = $0.typeface == .serif ? .sans : .serif } },
-            onCycleVersesPerCard: {
-                let range = ReadingPreferences.versesPerCardRange
-                model.updatePreferences { $0.versesPerCard = $0.versesPerCard >= range.upperBound ? range.lowerBound : $0.versesPerCard + 1 }
-            },
             onRestingHeight: { dockHeight = $0 }
         )
     }

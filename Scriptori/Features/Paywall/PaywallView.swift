@@ -61,7 +61,7 @@ struct PaywallView: View {
                             .font(.system(size: 40))
                             .foregroundStyle(palette.accent)
                         Text("This Apple ID already has Scriptori, on another account")
-                            .font(Typography.display(32))
+                            .font(Typography.title(32))
                             .multilineTextAlignment(.center)
                         Text("Until \(when). A subscription stays with the account that started it.\(hasAccount ? " You can subscribe with this account after that." : "")")
                             .multilineTextAlignment(.center)
@@ -235,7 +235,7 @@ struct PaywallView: View {
                     .foregroundStyle(palette.accent)
                     .symbolEffect(.pulse, options: .repeating, isActive: true)
                 Text(showsTrial ? "Starting your trial…" : "Unlocking Scriptori…")
-                    .font(Typography.display(24))
+                    .font(Typography.title(24))
             }
         }
         .transition(.opacity)
@@ -250,7 +250,7 @@ struct PaywallView: View {
                 .foregroundStyle(palette.accent)
                 .symbolEffect(.pulse)
             Text(showsTrial ? "Start your 3-day\nfree trial" : "Unlock Scriptori")
-                .font(Typography.display(34))
+                .font(Typography.title(34))
                 .multilineTextAlignment(.center)
             Text("Turn doomscrolling into bloomscrolling.")
                 .foregroundStyle(.white.opacity(0.7))

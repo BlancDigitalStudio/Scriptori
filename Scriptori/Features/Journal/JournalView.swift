@@ -145,7 +145,7 @@ struct JournalEntryContent: View {
                 if let feeling = entry.feelingLabel {
                     // A plain row: a `Label` inside `LabeledContent` left a large empty gap here.
                     HStack(spacing: 8) {
-                        Text("Feeling").bold().foregroundStyle(.tint)
+                        Text("Feeling").font(Typography.heading(19)).foregroundStyle(.tint)
                         Spacer()
                         Image(systemName: entry.feelingSymbol ?? "heart.text.square").foregroundStyle(.tint)
                         Text(feeling).foregroundStyle(.secondary)
@@ -153,7 +153,7 @@ struct JournalEntryContent: View {
                 }
                 if !entry.takeaways.isEmpty {
                     VStack(alignment: .leading, spacing: 8) {
-                        Text("Key takeaways").bold().foregroundStyle(.tint)
+                        Text("Key takeaways").font(Typography.heading(19)).foregroundStyle(.tint)
                         // One per line, so each reads on its own.
                         ForEach(entry.takeaways, id: \.self) { takeaway in
                             Label(takeaway, systemImage: "sparkle")
@@ -192,7 +192,7 @@ struct JournalEntryContent: View {
                 } header: {
                     // The question, in the palette's colour like the labels above.
                     Text(answer.prompt)
-                        .font(.headline)
+                        .font(Typography.heading(20))
                         .foregroundStyle(.tint)
                         .textCase(nil)
                 }

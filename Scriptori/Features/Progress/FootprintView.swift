@@ -22,18 +22,19 @@ struct FootprintView: View {
                                     .strokeBorder(theme.tint.opacity(0.35), lineWidth: 1)
                             }
                         VStack(alignment: .leading, spacing: 10) {
-                            Text("Your stats").font(.headline).padding(.leading, 4)
+                            Text("Your stats").font(Typography.heading()).padding(.leading, 4)
                             stats(profile)
                         }
                         books(profile.plan)
                     }
                     .padding(.horizontal, 16)
+                    .padding(.top, 8)
                     .padding(.bottom, 24)
                 }
             }
             .themedBackground(theme)
-            .navigationTitle("Your Spiritual Footprint")
-            .navigationBarTitleDisplayMode(.large)
+            .navigationTitle("Progress")
+            .toolbar(.hidden, for: .navigationBar)
             .sheet(item: $streakInfo) { kind in
                 StreakInfoSheet(kind: kind, current: model.displayedStreak, longest: model.profile?.streak.longest ?? 0, days: model.weeklyRecap.daysRead)
             }
@@ -108,7 +109,7 @@ struct FootprintView: View {
             if !$0.contains($1) { $0.append($1) }
         }
         return VStack(alignment: .leading, spacing: 10) {
-            Text(started.count > 1 ? "Your books" : "Your book").font(.headline).padding(.leading, 4)
+            Text(started.count > 1 ? "Your books" : "Your book").font(Typography.heading()).padding(.leading, 4)
             card {
                 VStack(alignment: .leading, spacing: 14) {
                     ForEach(started, id: \.self) { bookID in

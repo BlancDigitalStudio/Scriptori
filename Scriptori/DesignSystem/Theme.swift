@@ -76,6 +76,16 @@ enum Typography {
         .system(size: size, weight: .semibold, design: .serif)
     }
 
+    /// Titles on the sign-in, onboarding, paywall and chapter-intro screens: the system sans.
+    static func title(_ size: CGFloat) -> Font {
+        .system(size: size, weight: .semibold)
+    }
+
+    /// Section headings (Progress, Journal): the serif the My Journey headings use.
+    static func heading(_ size: CGFloat = 22) -> Font {
+        .system(size: size, weight: .regular, design: .serif)
+    }
+
     /// Scales verse text down as more (or longer) verses share one card.
     static func verseSize(forCharacterCount count: Int) -> CGFloat {
         switch count {

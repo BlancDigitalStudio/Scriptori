@@ -37,6 +37,12 @@ public enum AmbientSound: String, Codable, CaseIterable, Identifiable, Sendable 
 
     public var id: String { rawValue }
 
+    /// The sound a tap moves to: Off, Soft rain, Waves, Wind, then Off again.
+    public var next: AmbientSound {
+        let all = Self.allCases
+        return all[(all.firstIndex(of: self)! + 1) % all.count]
+    }
+
     /// Retired modes (lo-fi, voiceover) decode as `.off`.
     public init(from decoder: Decoder) throws {
         self = AmbientSound(rawValue: try decoder.singleValueContainer().decode(String.self)) ?? .off
@@ -61,6 +67,42 @@ public enum AmbientSound: String, Codable, CaseIterable, Identifiable, Sendable 
     }
 }
 
+/// How Listen reads the verses aloud: a voice, a pace and how long it rests between sentences.
+public enum NarrationMode: String, Codable, CaseIterable, Identifiable, Sendable {
+    case gentle, conversational
+
+    public var id: String { rawValue }
+
+    /// An unknown saved value falls back to the default. Storyteller, retired for sounding the
+    /// same as Conversational, decodes as Conversational.
+    public init(from decoder: Decoder) throws {
+        let raw = try decoder.singleValueContainer().decode(String.self)
+        self = raw == "storyteller" ? .conversational : NarrationMode(rawValue: raw) ?? .gentle
+    }
+
+    public var label: String {
+        switch self {
+        case .gentle: "Gentle"
+        case .conversational: "Conversational"
+        }
+    }
+
+    /// One line on how it sounds.
+    public var blurb: String {
+        switch self {
+        case .gentle: "Soft, slow and warm"
+        case .conversational: "Natural, like a friend reading"
+        }
+    }
+
+    public var symbol: String {
+        switch self {
+        case .gentle: "leaf"
+        case .conversational: "bubble.left.and.text.bubble.right"
+        }
+    }
+}
+
 public struct ReadingPreferences: Codable, Hashable, Sendable {
     public static let versesPerCardRange = 1...3
 
@@ -71,6 +113,8 @@ public struct ReadingPreferences: Codable, Hashable, Sendable {
     /// Which bundled Bible the verses are shown in.
     public var translation: BibleTranslation
     public var ambientSound: AmbientSound
+    /// How Listen sounds.
+    public var narration: NarrationMode
     public var remindersEnabled: Bool
     public var reminderHour: Int
     public var reminderMinute: Int
@@ -80,6 +124,7 @@ public struct ReadingPreferences: Codable, Hashable, Sendable {
         typeface: Typeface = .serif,
         translation: BibleTranslation = .default,
         ambientSound: AmbientSound = .off,
+        narration: NarrationMode = .gentle,
         remindersEnabled: Bool = true,
         reminderHour: Int = 8,
         reminderMinute: Int = 0
@@ -88,6 +133,7 @@ public struct ReadingPreferences: Codable, Hashable, Sendable {
         self.typeface = typeface
         self.translation = translation
         self.ambientSound = ambientSound
+        self.narration = narration
         self.remindersEnabled = remindersEnabled
         self.reminderHour = reminderHour
         self.reminderMinute = reminderMinute
@@ -102,6 +148,7 @@ public struct ReadingPreferences: Codable, Hashable, Sendable {
             typeface: try container.decodeIfPresent(Typeface.self, forKey: .typeface) ?? defaults.typeface,
             translation: try container.decodeIfPresent(BibleTranslation.self, forKey: .translation) ?? defaults.translation,
             ambientSound: try container.decodeIfPresent(AmbientSound.self, forKey: .ambientSound) ?? defaults.ambientSound,
+            narration: try container.decodeIfPresent(NarrationMode.self, forKey: .narration) ?? defaults.narration,
             remindersEnabled: try container.decodeIfPresent(Bool.self, forKey: .remindersEnabled) ?? defaults.remindersEnabled,
             reminderHour: try container.decodeIfPresent(Int.self, forKey: .reminderHour) ?? defaults.reminderHour,
             reminderMinute: try container.decodeIfPresent(Int.self, forKey: .reminderMinute) ?? defaults.reminderMinute

@@ -56,7 +56,7 @@ struct MonthGrid: View {
     private func header(today: DayKey) -> some View {
         HStack {
             Text(month.startDate(), format: .dateTime.month(.wide).year())
-                .font(.headline)
+                .font(Typography.heading())
                 .contentTransition(.opacity)
             Spacer()
             Button { step(-1, today: today) } label: { Image(systemName: "chevron.left") }

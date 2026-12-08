@@ -80,7 +80,7 @@ struct SignInView: View {
                 .font(.system(size: 48))
                 .symbolEffect(.pulse, options: .repeating)
             Text("From doomscroll\nto bloomscroll")
-                .font(Typography.display(40))
+                .font(Typography.title(40))
                 .multilineTextAlignment(.center)
             Text("One chapter a day from a book you choose.")
                 .multilineTextAlignment(.center)
@@ -99,7 +99,7 @@ struct SignInView: View {
             Image(systemName: "leaf.fill")
                 .font(.system(size: 48))
                 .symbolEffect(.pulse, options: .repeating)
-            Text("Scriptori").font(Typography.display(42))
+            Text("Scriptori").font(Typography.title(42))
             Text("One chapter a day from a book you choose.")
                 .multilineTextAlignment(.center)
                 .opacity(0.75)
@@ -139,7 +139,7 @@ struct SignInView: View {
             }
             .padding(.top, 12)
             Spacer()
-            Text(mode.title).font(Typography.display(34))
+            Text(mode.title).font(Typography.title(34))
             Text(mode.subtitle)
                 .multilineTextAlignment(.center)
                 .opacity(0.75)
@@ -271,7 +271,7 @@ private struct EmailSignInSheet: View {
             VStack(spacing: 20) {
                 HStack {
                     Text(isCreating ? "Create account" : "Log in")
-                        .font(Typography.display(28))
+                        .font(Typography.title(28))
                     Spacer()
                     Button { Task { await closeWithoutSaving() } } label: {
                         Image(systemName: "xmark")
