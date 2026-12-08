@@ -1,14 +1,17 @@
 {
  "1": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a3509c628ddb",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'hovered' is borrowed from modern translations; KJV says the Spirit of God 'moved upon the face of the waters'."
+    "action": "rewrite",
+    "note": "replaced 'hovered' (modern-translation wording)",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "6540d12c0cc3"
+  ]
  },
  "2": {
   "status": "ok",
@@ -19,45 +22,57 @@
   "contentHash": "cbf23aa6b153"
  },
  "4": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "fd04587f87a4",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'sin is crouching at his door' is modern-translation wording; KJV says 'sin lieth at the door'."
+    "action": "rewrite",
+    "note": "removed modern-translation 'crouching' and 'mastered' wording",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'lures Abel into a field' is unsupported; text says only that Cain talked with Abel and, when they were in the field, rose up against him."
+    "action": "rewrite",
+    "note": "removed unsupported 'lures'; v8 says only that Cain talked with Abel and rose against him in the field",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    },
    {
     "field": "themes",
     "index": 0,
-    "problem": "'like a predator wanting him' and 'must overcome it' are modern-translation imagery/wording not in KJV (sin lieth at the door; unto thee shall be his desire, thou shalt rule over him)."
+    "action": "rewrite",
+    "note": "removed predator imagery and 'overcome' wording; avoided taking a side on the debated second half of v7",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "44fa3f3cf1d3"
+  ]
  },
  "5": {
   "status": "ok",
   "contentHash": "99606e968412"
  },
  "6": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "11e304cf9d10",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "States as settled that the 120 years is 'a limit on human life'; KJV only says 'his days shall be an hundred and twenty years', which is disputed (lifespan vs. time until the flood)."
+    "action": "rewrite",
+    "note": "no longer states as settled whether the 120 years is a lifespan or time until the flood",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'favor' (also themes[1]) is modern-translation wording; KJV says Noah 'found grace in the eyes of the LORD'."
+    "action": "rewrite",
+    "note": "replaced 'finds favor' (modern-translation phrase) with grace per v8",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "5588f89bbc25"
+  ]
  },
  "7": {
   "status": "ok",
@@ -72,83 +87,106 @@
   "contentHash": "daf91655bfc1"
  },
  "10": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "problem": "Says Nimrod is linked to building Nineveh; in KJV v11 it is Asshur who went forth out of that land and builded Nineveh, Rehoboth and Calah."
-   },
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1f715c4f64e1",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'coastland peoples' is modern-translation wording; KJV has 'isles of the Gentiles'."
+    "action": "rewrite",
+    "note": "replaced 'coastland peoples'",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "v11: Asshur, not Nimrod, builds Nineveh",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Calls Nimrod's rule 'empire-building' showing 'ambition' and claims it sets the stage for cities that later oppose God's people; the chapter says only that he was a mighty hunter before the LORD and began a kingdom at Babel etc., and gives no such judgment or forward claim."
+    "action": "rewrite",
+    "note": "removed unsupported 'empire-building/ambition' judgment and forward claim",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    },
    {
     "field": "themes",
     "index": 1,
-    "problem": "'Ambition' as a theme for Nimrod is not stated in the text (mighty one, mighty hunter before the LORD, kingdom beginning in Babel...); also Asshur is a person who went out and built Nineveh, not 'Asshur's people'."
+    "action": "rewrite",
+    "note": "dropped 'Ambition' (not stated) and the 'Asshur's people' error",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "6c8db8578b2b"
+  ]
  },
  "11": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e0f7fe48d5ef",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Claims the tower was 'so small that God had to come down to look at it'; the text says only that the LORD came down to see the city and tower. This irony is the writer's invention stated as the text's point."
+    "action": "rewrite",
+    "note": "removed invented claim that the tower was 'so small'",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "898473e75a09"
+  ]
  },
  "12": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b7ff9e79aed2",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Calls Abram's statement a 'half-truth'; Genesis 12 gives no such information (Sarai being his half-sister is not stated until ch. 20). In this chapter the text only reports that he told her to say she was his sister."
+    "action": "rewrite",
+    "note": "removed 'half-truth' (half-sister detail only appears in ch. 20)",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "1ccc4fa27d46"
+  ]
  },
  "13": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "81382b09b223",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Frames Abram's return to the first altar as 'after a failure' and a healthy model for starting again; the text only reports he went back to the place and called on the LORD, and does not present it as a restoration pattern."
+    "action": "rewrite",
+    "note": "removed unsupported 'after a failure' restoration framing",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Generalizes that God's purposes are 'not lost when we act with open hands', implying a promise of reward for generosity that the text does not make; it only reports God's promise to Abram."
+    "action": "rewrite",
+    "note": "limited to Abram; removed implied general promise to the reader",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "051501b2e702"
+  ]
  },
  "14": {
   "status": "ok",
   "contentHash": "664a7ff2ae15"
  },
  "15": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "975d68d09890",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'smoking pot and torch' (and 'flaming torch' in themes[1]) is modern-translation wording; KJV has 'a smoking furnace, and a burning lamp'."
+    "action": "rewrite",
+    "note": "replaced 'smoking pot and torch' with KJV-faithful furnace and lamp",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "a6e793b5478f"
+  ]
  },
  "16": {
   "status": "ok",
@@ -163,15 +201,18 @@
   "contentHash": "4f989b6561b0"
  },
  "19": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "4af265191003",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'burning sulfur' (also themes[0]) is modern-translation wording; KJV has 'brimstone and fire from the LORD out of heaven'."
+    "action": "rewrite",
+    "note": "replaced 'burning sulfur'",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "f1490270fc58"
+  ]
  },
  "20": {
   "status": "ok",
@@ -182,15 +223,18 @@
   "contentHash": "acf3d0a5d0ad"
  },
  "22": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f35505b091f1",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Adds an unsupported historical/cultural claim that this sets God apart 'from gods who demanded child sacrifice'; the chapter says nothing of other gods or practices, and only that God stopped Abraham and a ram was provided (God's stated reason in v12 is that Abraham fears God)."
+    "action": "rewrite",
+    "note": "removed unsupported claim about other gods and child sacrifice",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "0217ec5f685a"
+  ]
  },
  "23": {
   "status": "ok",
@@ -245,99 +289,124 @@
   "contentHash": "936f433a769d"
  },
  "36": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "6b9fa8633b1b",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Claims the separation shows the reconciliation of chapter 33 held. Chapter 36 says nothing about this; it only says their riches were too great for them to dwell together and that Esau went 'from the face of his brother Jacob'. The takeaway reads an unstated conclusion into the text."
+    "action": "rewrite",
+    "note": "removed unstated conclusion about the ch. 33 reconciliation",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "9c0df6118662"
+  ]
  },
  "37": {
   "status": "ok",
   "contentHash": "9aa19b58af1c"
  },
  "38": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "48255c0539f3",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Says Judah left his 'seal, cord and staff' as a pledge. The KJV says 'signet, and bracelets, and staff' (vv. 18, 25). 'Seal' and 'cord' look borrowed from a modern translation."
+    "action": "rewrite",
+    "note": "replaced 'seal, cord' with signet and bracelets per vv18, 25",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    },
    {
     "field": "themes",
     "index": 0,
-    "problem": "Says Judah is shown the 'seal, cord and staff'. The KJV has 'signet, and bracelets, and staff' (v. 25). 'Seal' and 'cord' look borrowed from a modern translation."
+    "action": "rewrite",
+    "note": "replaced 'seal, cord'",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "04cb13f987ae"
+  ]
  },
  "39": {
   "status": "ok",
   "contentHash": "b91ba838487e"
  },
  "40": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "0cc426481cfe",
+  "resolutions": [
    {
     "field": "intro",
     "index": 0,
-    "problem": "Uses 'cupbearer'. The KJV says 'butler' (chief butler). 'Cupbearer' looks borrowed from a modern translation. The same wording appears in mainIdeas 0, 1 and 2, keyTakeaways 3 and themes 2."
+    "action": "reject",
+    "note": "'cupbearer' is the ordinary modern English for KJV 'butler' (v21: he gave the cup into Pharaoh's hand); ACCFIX guidance lists butler -> cupbearer as acceptable",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "0cc426481cfe"
+  ]
  },
  "41": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1e82b0b03fee",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Uses 'cupbearer'. The KJV says 'chief butler' (vv. 9-13). 'Cupbearer' looks borrowed from a modern translation."
+    "action": "reject",
+    "note": "'cupbearer' is ordinary modern English for 'chief butler' (vv9-13); acceptable per guidance",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "1e82b0b03fee"
+  ]
  },
  "42": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "946e217d490c",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Says 'silver' was found in the sacks. The KJV says 'money' (vv. 25, 27, 28, 35). 'Silver' looks borrowed from a modern translation."
+    "action": "reject",
+    "note": "'silver' is the ordinary modern equivalent of KJV 'money' (vv25-35); acceptable per guidance (money/silver)",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "946e217d490c"
+  ]
  },
  "43": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "2b74653b7eb3",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Says 'double silver'. The KJV says 'double money' (vv. 12, 15). 'Silver' looks borrowed from a modern translation."
+    "action": "reject",
+    "note": "'double silver' for 'double money' (vv12, 15) is ordinary modern English; acceptable per guidance",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "2b74653b7eb3"
+  ]
  },
  "44": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a049091e491f",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Says Joseph has the steward return the brothers' 'silver'. The KJV says 'money' (v. 1; 'silver or gold' occurs only in the brothers' protest in v. 8). 'Silver' looks borrowed from a modern translation."
+    "action": "reject",
+    "note": "'silver' for 'money' (v1) is ordinary modern English per guidance; the cup itself is called silver in v2",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    },
    {
     "field": "themes",
     "index": 1,
-    "problem": "Says the brothers 'reload their donkeys'. The KJV says 'asses' (v. 13). 'Donkeys' looks borrowed from a modern translation."
+    "action": "reject",
+    "note": "'donkeys' is the ordinary modern word for 'asses' (v13); acceptable per guidance",
+    "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "contentHash": "a049091e491f"
+  ]
  },
  "45": {
   "status": "ok",

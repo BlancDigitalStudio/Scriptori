@@ -153,5 +153,173 @@
  "24": {
   "status": "ok",
   "contentHash": "a2a47330cf6e"
+ },
+ "25": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "Uses 'bread of the presence' and 'lampstand'; the KJV says 'shewbread' and 'candlestick' (v30, v31), so this wording looks borrowed from modern translations. The intro repeats 'lampstand'."
+   }
+  ],
+  "contentHash": "112342b2a454"
+ },
+ "26": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "'acacia boards' is not KJV; the text says shittim wood (v15). Looks borrowed from modern translations."
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "'Fifty gold clasps' uses modern wording; KJV says taches of gold (v6)."
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'lampstand' where the KJV has candlestick (v35)."
+   }
+  ],
+  "contentHash": "41eb0348b188"
+ },
+ "27": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "'acacia wood' and 'bronze' are not KJV wording (shittim wood, brass, vv1-2); same in themes[0] and the intro. Looks borrowed from modern translations."
+   }
+  ],
+  "contentHash": "59b78122e65d"
+ },
+ "28": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "'breastpiece' where the KJV has 'breastplate of judgment' (v15); themes[0] repeats it."
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "'turban' where the KJV has 'mitre' (vv37-39); modern-translation wording."
+   }
+  ],
+  "contentHash": "8c59b2f1ded4"
+ },
+ "29": {
+  "status": "ok",
+  "contentHash": "006dfde8c099"
+ },
+ "30": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'bronze basin' where the KJV has a 'laver of brass' (v18); the intro and themes[1] repeat it. Modern-translation wording."
+   }
+  ],
+  "contentHash": "6d1071955043"
+ },
+ "31": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "Uses 'Bezalel' and 'Oholiab' (also in the intro) where the KJV has Bezaleel and Aholiab (vv2, 6), which looks borrowed from modern translations. Theme title 'Spiritual Gifts' brings in an NT category the chapter does not use."
+   }
+  ],
+  "contentHash": "7b4fc7b58467"
+ },
+ "32": {
+  "status": "ok",
+  "contentHash": "f2df6571f4e3"
+ },
+ "33": {
+  "status": "ok",
+  "contentHash": "9f0bf33fde6c"
+ },
+ "34": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "Says Moses wears the veil when talking with the people. Vv33-35 have him speak to Israel unveiled, whatever the LORD commanded, and veil his face afterward until he goes in before the LORD again."
+   }
+  ],
+  "contentHash": "0f77c1a72cee"
+ },
+ "35": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "Says the gifts came 'until all the work could be supplied'; the surplus and the order to stop giving are in ch. 36 (vv5-7), not here. Also 'Oholiab' is not the KJV spelling (Aholiab, v34)."
+   }
+  ],
+  "contentHash": "e0fecce663e7"
+ },
+ "36": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Claims the workers' 'honesty in reporting a surplus, instead of quietly keeping it' shows integrity; the text only says they told Moses the people had brought more than enough (v5) and never mentions a temptation to keep it. Also 'clasps' (kT[4]) is not KJV wording (taches)."
+   }
+  ],
+  "contentHash": "28c5502d6cb3"
+ },
+ "37": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "'acacia chest' where the KJV says shittim wood (v1); 'lampstand', 'cups, buds and blossoms' (themes[0], mainIdeas, intro) replace candlestick, bowls, knops and flowers (vv17-22). Modern-translation wording."
+   }
+  ],
+  "contentHash": "775beafbd4a6"
+ },
+ "38": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "'bronze', 'basin' and 'women who served at the tent's entrance' follow modern translations; the KJV has brass, laver, and women 'assembling' at the door (v8). The intro, themes[0], keyTakeaways[4] ('tent pegs' for pins) repeat this."
+   }
+  ],
+  "contentHash": "97ade2fdfdde"
+ },
+ "39": {
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Says Moses inspected the work 'before blessing it'; v43 says Moses blessed the people ('them'), not the work."
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "'tunics' and 'turbans' (also themes[2]) and 'breastpiece' (mainIdeas[0]) are not KJV wording (coats, mitre, breastplate, vv8, 27-28)."
+   }
+  ],
+  "contentHash": "11f1ce667cf1"
+ },
+ "40": {
+  "status": "ok",
+  "contentHash": "605784faf058"
  }
 }
