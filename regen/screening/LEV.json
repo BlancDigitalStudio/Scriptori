@@ -155,7 +155,22 @@
   ]
  },
  "7": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "From Israel's peace offerings the LORD takes the breast that is waved and the shoulder given as a heave offering, and assigns them to Aaron and his sons for all time.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the breast that is waved and the",
+      "to aaron and his sons"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -318,8 +333,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "entered the most holy place",
-      "the most holy place to"
+      "the most holy place to",
+      "entered the most holy place"
      ],
      "EverydayScripture": [
       "when the high priest"
@@ -462,6 +477,19 @@
  },
  "27": {
   "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "An animal given to the LORD may not be traded for another, better or worse; if someone tries, both animals belong to the LORD.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "an animal given to the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 1,

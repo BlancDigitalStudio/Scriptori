@@ -3,12 +3,16 @@
 and regen/REVIEW_THEOLOGY.md, from recorded pipeline data."""
 import json, pathlib, re, hashlib, csv
 R = pathlib.Path(__file__).resolve().parents[1]
+import sys
+ONLY = set(sys.argv[1:]); SUF = ("_" + "_".join(sorted(ONLY))) if ONLY else ""
 dec = json.load(open(R / "review_decisions.json"))
 names = {b["osis"]: b["book"] for b in json.load(open(R / "progress.json"))["books"]}
 def h(s): return hashlib.sha1(s.encode()).hexdigest()[:10]
 SRC = {"NIV": "NIV Bible", "EverydayScripture": "Everyday Scripture", "OriginalGuide": "old study guide"}
 def item(ch, field, i):
-    f = field.split(".")[0]; x = ch[f][i]
+    f = field.split(".")[0]
+    if f in ("intro", "reflectionQuestion"): return ch[f], "whole chapter"
+    x = ch[f][i]
     return (f"{x['title']} — {x['summary']}" if f == "themes" else x["text"]), x["refs"]
 rows = []; md = ["# Copyright review sheet", "",
  "For each item: read **Current text** and **Matched**. Ask: is the matched wording just ordinary words or a",
@@ -17,7 +21,9 @@ rows = []; md = ["# Copyright review sheet", "",
  "Record your choice in `regen/review_copyright.csv` (column `decision`: keep or rewrite).", ""]
 for p in sorted(R.glob("screening/*.json")):
     if p.name.endswith("runs.jsonl"): continue
-    b = p.stem; scr = json.load(open(p)); gen = json.load(open(R / "generated" / f"{b}.json"))
+    b = p.stem
+    if ONLY and b not in ONLY: continue
+    scr = json.load(open(p)); gen = json.load(open(R / "generated" / f"{b}.json"))
     for c in sorted(scr, key=int):
         for f in scr[c]["flags"]:
             d = dec.get(f"{b}.{c}", {}).get(f"{f['field']}:{f['index']}:{h(f['text'])}")
@@ -28,8 +34,8 @@ for p in sorted(R.glob("screening/*.json")):
                          "kjv_refs": refs, "current_text": text, "matched": m, "decision": "", "comment": ""})
             md += [f"### {len(rows)}. {names[b]} {c} — {f['field'].split('.')[0]} #{f['index']+1} (KJV v. {refs})",
                    f"- **Current text:** {text}", f"- **Matched:** {m}", ""]
-(R / "REVIEW_COPYRIGHT.md").write_text("\n".join(md) + "\n")
-with open(R / "review_copyright.csv", "w", newline="") as fh:
+(R / f"REVIEW_COPYRIGHT{SUF}.md").write_text("\n".join(md) + "\n")
+with open(R / f"review_copyright{SUF}.csv", "w", newline="") as fh:
     w = csv.DictWriter(fh, fieldnames=list(rows[0].keys())); w.writeheader(); w.writerows(rows)
 # theology sheet
 HIGH = re.compile(r"rape|sexual|same-sex|child|infant|suicide|slave|cannibal|kill|destr|violen|atrocit|women|wife|wives|Jew|antisemit|prosper|healing|divorce|hate|curse|revenge|vengeance", re.I)
@@ -39,7 +45,8 @@ for line in open(R / "generator_notes.md"):
     line = line.strip()
     if not line.startswith("- "): continue
     refs = re.findall(r"\b((?:[1-3])?[A-Z]{2,3}) (\d+)", line)
-    refs = [(b, c) for b, c in refs if b in names]
+    refs = [(b, c) for b, c in refs if b in names and (not ONLY or b in ONLY)]
+    if ONLY and not refs: continue
     notes.append((bool(HIGH.search(line)), line[2:], refs))
 out = ["# Theology review sheet", "",
  "Each note is a caution the writer recorded. Below each note is the chapter's CURRENT content.",
@@ -58,5 +65,5 @@ for prio, title in ((True, "## Part A — sensitive topics (read every one)"), (
             for x in g["keyTakeaways"]: out.append(f"    - Takeaway: {x['text']}")
             for x in g["themes"]: out.append(f"    - Theme: {x['title']}" + (f" — {x['summary']}" if x["summary"] else ""))
     out.append("")
-(R / "REVIEW_THEOLOGY.md").write_text("\n".join(out) + "\n")
+(R / f"REVIEW_THEOLOGY{SUF}.md").write_text("\n".join(out) + "\n")
 print(len(rows), "copyright items;", sum(1 for n in notes if n[0]), "high-priority and", sum(1 for n in notes if not n[0]), "other theology notes")

@@ -175,15 +175,9 @@
   "contentHash": "664a7ff2ae15"
  },
  "15": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 1,
-    "problem": "'flaming torch' is modern-translation wording (KJV: burning lamp) [added from corrector report]"
-   }
-  ],
-  "contentHash": "975d68d09890",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "77e84c34a702",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -191,6 +185,13 @@
     "action": "rewrite",
     "note": "replaced 'smoking pot and torch' with KJV-faithful furnace and lamp",
     "at": "2026-12-08T18:17:58.416321+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "replaced 'flaming torch' with KJV-accurate 'burning lamp'; dropped interpretive 'binds himself'",
+    "at": "2026-12-08T18:20:17.126990+00:00"
    }
   ]
  },

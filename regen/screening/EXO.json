@@ -16,7 +16,21 @@
   ]
  },
  "3": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "When Moses asks for a name, God answers I AM THAT I AM and ties it to the God of Abraham, Isaac and Jacob, a name meant to be remembered for all generations.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the god of abraham isaac and jacob"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -214,7 +228,21 @@
   ]
  },
  "18": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Jethro advised Moses to pick able men who feared God, loved truth and hated greed, and set them over thousands, hundreds, fifties and tens.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "over thousands hundreds fifties and tens"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -311,8 +339,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "saw the god of israel",
-      "and they ate and drank"
+      "and they ate and drank",
+      "saw the god of israel"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -326,23 +354,7 @@
   ]
  },
  "25": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Instructions follow for a gold-covered table to hold the bread of the presence and a lampstand of pure gold, all made exactly by the pattern shown on the mountain.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a lampstand of pure gold",
-      "the bread of the presence",
-      "shown on the mountain"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -541,11 +553,11 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Bezalel builds the bronze-covered altar for burnt offerings with its tools and grate, and a bronze basin made from mirrors of women who served at the tent's entrance.",
+    "text": "Bezaleel builds the brass-covered altar for burnt offerings with its tools and grate, and a brass laver made from the mirrors of the women who gathered at the tent's door.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "women who served at the"
+      "from the mirrors of the women who"
      ]
     },
     "maxSeqSimToOriginal": 0,

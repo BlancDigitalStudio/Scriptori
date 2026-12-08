@@ -4,7 +4,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Before anything else existed, God alone made the heavens and the earth, and his Spirit hovered over a world that was still dark, shapeless and empty.",
+    "text": "Before anything else existed, God alone made the heavens and the earth, and his Spirit moved over the waters of a world that was still dark, shapeless and empty.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -68,7 +68,21 @@
   ]
  },
  "4": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "God asks the angry, downcast Cain why he is upset and warns that if he does not do what is right, sin lies close by at the door.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "not do what is right sin"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -122,8 +136,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "and harvest cold and heat",
-      "as long as the earth"
+      "as long as the earth",
+      "and harvest cold and heat"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -167,7 +181,21 @@
   ]
  },
  "11": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "The builders aimed for a tower reaching heaven, yet the text says the LORD came down to see it, a contrast that suggests no human project is beyond God's view.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the lord came down to see"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -216,7 +244,19 @@
   ]
  },
  "15": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "After dark a smoking furnace and a burning lamp pass between the split animals, and that day the LORD makes a covenant giving Abram's descendants the land from Egypt's river to the Euphrates.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": [
+     "a smoking furnace and a burning lamp"
+    ]
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -318,8 +358,8 @@
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "sarah gives birth to isaac",
-      "promised sarah gives birth to"
+      "promised sarah gives birth to",
+      "sarah gives birth to isaac"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -577,21 +617,7 @@
   ]
  },
  "38": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Judah sends Tamar home with a promise about his son Shelah but does not keep it, so she disguises herself, and Judah sleeps with her, leaving his seal, cord and staff as a pledge.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "his seal cord and staff"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

@@ -236,15 +236,9 @@
   ]
  },
  "28": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 0,
-    "problem": "'breastpiece' is modern-translation wording (KJV: breastplate) [added from corrector report]"
-   }
-  ],
-  "contentHash": "0bfdb9428331",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "c3a4c7bb3021",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -259,6 +253,13 @@
     "action": "reject",
     "note": "turban is the ordinary modern equivalent of mitre (vv37-39), a linen head wrap; meaning unchanged",
     "at": "2026-12-08T18:19:15.378938+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "breastpiece -> breastplate (KJV v29)",
+    "at": "2026-12-08T18:20:17.152710+00:00"
    }
   ]
  },
@@ -281,15 +282,9 @@
   ]
  },
  "31": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 0,
-    "problem": "title 'Spiritual Gifts' imports a New Testament category; the chapter speaks of God filling craftsmen with wisdom and skill [added from corrector report]"
-   }
-  ],
-  "contentHash": "a4184575da3f",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a184b0f2305c",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -297,6 +292,13 @@
     "action": "rewrite",
     "note": "KJV spellings Bezaleel and Aholiab (vv2, 6); intro and theme title Spiritual Gifts not open issues, not changed",
     "at": "2026-12-08T18:19:11.091737+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "retitled to avoid importing the NT category; v3 speaks of wisdom and workmanship",
+    "at": "2026-12-08T18:20:17.152710+00:00"
    }
   ]
  },
@@ -379,20 +381,9 @@
   ]
  },
  "39": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "problem": "'headbands' — KJV bonnets (v28) are caps/headgear [added from corrector report]"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "problem": "'breastpiece' is modern-translation wording (KJV: breastplate) [added from corrector report]"
-   }
-  ],
-  "contentHash": "d6c8fee171f2",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "df494875125d",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -407,6 +398,20 @@
     "action": "rewrite",
     "note": "KJV coats, mitre, bonnets (vv27-28)",
     "at": "2026-12-08T18:19:11.091737+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "breastpiece -> breastplate (KJV vv8-21)",
+    "at": "2026-12-08T18:20:17.152710+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "headbands -> caps (KJV bonnets, v28)",
+    "at": "2026-12-08T18:20:17.152710+00:00"
    }
   ]
  },

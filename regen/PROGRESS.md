@@ -2,9 +2,9 @@
 
 | Book | Expected | In guide | Regenerated | Similarity reviewed | Accuracy reviewed | Validated | Remaining | Status |
 |---|---|---|---|---|---|---|---|---|
-| Genesis | 50 | 0 | 0 | 0 | 0 | 0 | 0 | n/a (no study guide data) |
-| Exodus | 40 | 0 | 0 | 0 | 0 | 0 | 0 | n/a (no study guide data) |
-| Leviticus | 27 | 0 | 0 | 0 | 0 | 0 | 0 | n/a (no study guide data) |
+| Genesis | 50 | 50 | 50 | 50 | 50 | 50 | 0 | complete |
+| Exodus | 40 | 40 | 40 | 40 | 40 | 40 | 0 | complete |
+| Leviticus | 27 | 27 | 27 | 27 | 27 | 27 | 0 | complete |
 | Numbers | 36 | 36 | 36 | 36 | 36 | 36 | 0 | complete |
 | Deuteronomy | 34 | 34 | 34 | 34 | 34 | 34 | 0 | complete |
 | Joshua | 24 | 24 | 24 | 24 | 24 | 24 | 0 | complete |

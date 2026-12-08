@@ -12,7 +12,8 @@ def load(p, default):
 decisions = load(R / "review_decisions.json", {})
 base_commit = open(R / "BASELINE_COMMIT").read().strip()
 def baseline_file(name):
-    return json.loads(subprocess.check_output(["git", "-C", str(ROOT), "show", f"{base_commit}:study_guide/{name}"]))
+    r = subprocess.run(["git", "-C", str(ROOT), "show", f"{base_commit}:study_guide/{name}"], capture_output=True, text=True)
+    return json.loads(r.stdout) if r.returncode == 0 else None
 def flag_state(b, c, scr):
     """returns (state, unresolved flags) state in clean|cleared|human"""
     un = []; human = []
@@ -76,6 +77,15 @@ for f in sorted(glob.glob(str(ROOT / "study_guide/*.json"))):
     raw = open(f, encoding="utf-8").read()
     if raw != json.dumps(cur, indent=2, ensure_ascii=False) + "\n": val["errors"].append(f"{name}: formatting drift")
     old = baseline_file(name); fe = []
+    if old is None:  # new file created in this project (validated by build_new_file.py); record status only
+        for n in cur:
+            seen[n["id"]] += 1
+            b, c = n["id"].split(".")
+            g = load(R / "generated" / f"{b}.json", {}).get(c)
+            if g and status.get(n["id"]) == "biblically_reviewed" and to_json_fields(g) == {k: n[k] for k in FIELDS}:
+                status[n["id"]] = "written"
+        val["files"][name] = {"chapters": len(cur), "errors": [], "newFile": True}
+        continue
     if len(old) != len(cur): fe.append("chapter count changed")
     for o, n in zip(old, cur):
         seen[n["id"]] += 1

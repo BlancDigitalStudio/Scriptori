@@ -1,0 +1,799 @@
+# Theology review sheet
+
+Each note is a caution the writer recorded. Below each note is the chapter's CURRENT content.
+Check only: (1) is it faithful to what the chapter says? (2) is the tone respectful for a hurting reader?
+(3) does it avoid taking sides on the debated point? If all yes, tick it. If not, note the chapter and item.
+
+## Part A — sensitive topics (read every one)
+
+- [ ] EXO 32 God relenting; Levites' killing — hard texts, not models. EXO 33 face to face vs face not seen kept as text has.
+  - **Exodus 32**
+    - Main idea: Impatient over Moses' long absence, the people ask Aaron for gods to lead them; he melts their gold earrings into a calf, and they celebrate it as their deliverer.
+    - Main idea: God tells Moses of the people's betrayal and threatens to destroy them, but Moses pleads on their behalf, appealing to God's reputation and his promises to Abraham, and God relents.
+    - Main idea: Moses comes down, smashes the tablets, destroys the calf and confronts Aaron; the Levites carry out judgment, and Moses offers to be blotted out to secure forgiveness.
+    - Takeaway: Waiting can expose the heart; when Moses seemed delayed, the people quickly reached for something they could see and control.
+    - Takeaway: Calling an idol a feast to the LORD did not make it acceptable; mixing true worship with false images is still a betrayal of God.
+    - Takeaway: Moses' bold prayer, grounded in God's own promises and honor, shows that intercession for others matters deeply in this story.
+    - Takeaway: Aaron's excuse, blaming the people and claiming the calf simply came out of the fire, shows how easily leaders avoid owning their failures.
+    - Takeaway: Sin brings real consequences even when mercy is shown; the people are spared destruction, yet judgment and a plague still follow.
+    - Theme: Idolatry — Aaron shaped the people's gold into a calf, and they declared it was the god who had brought them out of Egypt.
+    - Theme: Intercession — Moses asked God to forgive the people's sin, or else to blot his own name out of the book God had written.
+    - Theme: Divine Judgment — The LORD sent a plague on the people because they had made the calf that Aaron formed.
+  - **Exodus 33**
+    - Main idea: God tells Israel to go on to the promised land with an angel leading, but says he himself will not go among them; the people mourn and remove their ornaments.
+    - Main idea: Moses meets God in a tent outside the camp, where the cloud descends and the LORD speaks with him as a friend while the people worship from their tents.
+    - Main idea: Moses begs God to go with his people, God agrees, and when Moses asks to see his glory, God hides him in a rock and lets his goodness pass by.
+    - Takeaway: A good land without God's presence was not enough for Moses; he understood that God's nearness is what made Israel truly distinct.
+    - Takeaway: The people's grief at hearing God would not go with them was a fitting response; they began to feel the weight of their rebellion.
+    - Takeaway: God knows Moses by name and speaks with him like a friend, showing a relationship that is personal as well as holy.
+    - Takeaway: God reveals himself through his goodness and his name, yet protects Moses from seeing his face, holding together closeness and awe.
+    - Theme: God's Presence — God promised Moses that his presence would go with him and that he would give him rest.
+    - Theme: Friendship with God — The LORD spoke with Moses face to face, the way a person talks with a friend.
+    - Theme: God's Glory — God placed Moses in a gap in the rock and covered him with his hand while his glory passed by.
+- [ ] EXO 34:7 generations debated. EXO 38 mirrors of serving women kept literal. EXO 40 John 1:14 link omitted.
+  - **Exodus 34**
+    - Main idea: Moses cuts two new stone tablets and climbs Sinai, where the LORD passes by and proclaims his name as merciful, gracious, patient, faithful, forgiving and just.
+    - Main idea: God renews the covenant, warning Israel against agreements with Canaan's peoples and their gods, and restating laws on firstborn, Sabbath rest and the yearly feasts.
+    - Main idea: Moses comes down with the tablets, his face shining from speaking with God; he gives the people the LORD's commands and then veils his face until he goes back in before the LORD.
+    - Takeaway: After Israel's great failure, God describes himself first by his mercy and patience, showing that his heart toward his people had not changed.
+    - Takeaway: God's forgiveness does not erase his justice; he forgives wrongdoing yet will not pretend the guilty are innocent.
+    - Takeaway: A second set of tablets shows that God was willing to restore a broken covenant, giving his people another start.
+    - Takeaway: Warnings about intermarriage and treaties in Canaan were about protecting Israel's worship, because the gods of the land could quickly pull their hearts away.
+    - Takeaway: Moses did not know his face was shining; time with God changed him in ways he did not seek or display, a scene Paul later reflects on in 2 Corinthians.
+    - Theme: God's Character — When the LORD announced his own name, he paired patience and abundant kindness with a refusal to treat guilt as nothing, with effects reaching later generations.
+    - Theme: Renewal — After the first tablets were smashed, Moses cut fresh stones, climbed Sinai, and the LORD wrote the covenant words again, restoring what had been broken.
+    - Theme: Transformation — When Moses came down from Sinai, the skin of his face was shining after speaking with God, though he did not know it.
+  - **Exodus 38**
+    - Main idea: Bezaleel builds the brass-covered altar for burnt offerings with its tools and grate, and a brass laver made from the mirrors of the women who gathered at the tent's door.
+    - Main idea: The courtyard is enclosed with fine linen hangings on pillars with bronze bases and silver hooks, with an embroidered screen at its gate.
+    - Main idea: Ithamar oversees a record of the materials: large amounts of gold, silver from the half-shekel census of 603,550 men, and bronze for the altar and bases.
+    - Takeaway: Women gave their bronze mirrors, personal and practical possessions, to make the basin, an example of offering everyday things to God's service.
+    - Takeaway: Keeping an exact account of the gifts showed transparency; what the people entrusted to the work was counted and used as intended.
+    - Takeaway: Every counted man contributed the same half shekel, so the silver foundations of the sanctuary literally rested on the gifts of the whole community.
+    - Takeaway: Bezalel is credited with making all that the LORD commanded Moses, a short sentence that sums up a life of skilled, faithful work.
+    - Takeaway: Even the tent pegs are mentioned, suggesting that no part of serving God is too small to be done carefully.
+    - Theme: Offering — The bronze washing basin and its stand were fashioned from the mirrors of the women who served at the tabernacle entrance.
+    - Theme: Accountability — The materials of the tabernacle were counted at Moses' command by Ithamar, Aaron's son, for the Levites' service.
+    - Theme: Community — Each man counted in the census gave half a shekel, and their combined silver became the sockets of the sanctuary.
+  - **Exodus 40**
+    - Main idea: The LORD tells Moses to set up the tabernacle on the first day of the new year, arrange every piece inside, and anoint it along with Aaron and his sons.
+    - Main idea: Moses assembles the tabernacle and places each item exactly where commanded, repeatedly doing everything as the LORD commanded, until the work is finished.
+    - Main idea: A cloud covers the tent and God's glory fills the tabernacle, and from then on the cloud and fire guide when Israel travels and when they stay.
+    - Takeaway: Exodus ends with God living among his people, the purpose behind their rescue from Egypt finally visible in the camp.
+    - Takeaway: Even Moses, who spoke with God as a friend, could not enter when the glory filled the tent; God's nearness never cancels his holiness.
+    - Takeaway: Israel's journey was guided by God's presence; they moved when the cloud lifted and waited when it stayed.
+    - Takeaway: The cloud by day and fire by night were visible to the whole people throughout their travels, a constant reminder that God was with them.
+    - Takeaway: All the detailed instructions reach their goal when faithful obedience is met by God's own presence; the work was done, and God came to dwell.
+    - Theme: God's Glory — A cloud settled over the tent and the LORD's glory filled the tabernacle so completely that Moses himself could not go inside.
+    - Theme: Guidance — Whenever the cloud lifted from the tabernacle, Israel set out on the next stage of their journey.
+    - Theme: Obedience — Again and again the chapter notes that Moses set each item in place just as the LORD had directed, from the first board to the court's hanging.
+- [ ] LEV 18, 20 sexual laws (incl. 18:22, 20:13) and penalties stated factually as covenant law; Christian application not settled.
+  - **Leviticus 18**
+    - Main idea: The LORD tells Israel not to copy the practices of Egypt or Canaan but to follow his decrees, through which a person will live.
+    - Main idea: Sexual relations with close relatives, with a neighbor's wife, between males, and with animals are forbidden, along with offering children to Molech.
+    - Main idea: The nations before Israel defiled the land by these practices, and the land vomited them out; Israel is warned that the same will happen to them if they follow suit.
+    - Takeaway: God's people were called to be different from surrounding cultures, with his commands rather than local custom shaping how they lived.
+    - Takeaway: Keeping God's decrees is linked with life, presenting his law as good for his people rather than arbitrary.
+    - Takeaway: Sexual behavior is treated as a serious matter of holiness that affects families, neighbors and the wider community, not merely a private choice.
+    - Takeaway: Sacrificing children to Molech is named alongside these sins as profaning God's name, showing his concern to protect the most vulnerable.
+    - Takeaway: The same standard applied to Israel as to the nations before them; God did not exempt his own people from accountability.
+    - Theme: Distinctiveness — Israel must not imitate what was done in Egypt where they lived or in Canaan where God is bringing them.
+    - Theme: Life in Obedience — A person who keeps the LORD's statutes and judgments will find life in doing them.
+    - Theme: Accountability — The land itself was made unclean by what earlier nations did there, so it expelled them, and Israel is cautioned that the same could happen to them.
+- [ ] LEV 23 feast–Christ typology omitted. LEV 24 eye for eye not tied to Matt 5. LEV 25:44-46 slavery stated factually, called troubling.
+  - **Leviticus 23**
+    - Main idea: The LORD names his appointed festivals, beginning with the weekly Sabbath rest, then Passover and the seven-day Feast of Unleavened Bread in the first month.
+    - Main idea: At harvest Israel offers the first sheaf, then counts fifty days to a festival of new grain with leavened loaves, while leaving field edges for the poor and foreigner.
+    - Main idea: In the seventh month come the day of trumpet blasts, the Day of Atonement, and the joyful Feast of Tabernacles when Israel lives in shelters to remember the exodus.
+    - Takeaway: God built regular rest into Israel's week, showing that stopping work was a holy gift and not merely a pause.
+    - Takeaway: By presenting the first sheaf before eating anything from the new crop, Israel acknowledged the LORD as the source of the harvest before enjoying it themselves.
+    - Takeaway: Celebrating harvest included making room for the poor and foreigners, so gratitude was linked with generosity.
+    - Takeaway: The calendar held both serious humility on the Day of Atonement and seven days of rejoicing at Tabernacles, making room for both in worship.
+    - Takeaway: Living in temporary shelters helped each generation remember how God cared for their ancestors after bringing them out of Egypt.
+    - Theme: Sabbath Rest — Six days are for work, but the seventh is the LORD's Sabbath, a day of complete rest and holy gathering.
+    - Theme: Remembrance — Israel lives in shelters for seven days so future generations know God housed their ancestors this way after the exodus.
+    - Theme: Joyful Celebration — At the Feast of Tabernacles, the people gather branches of palm and leafy trees and rejoice before the LORD seven days.
+  - **Leviticus 24**
+    - Main idea: Israel supplies pure olive oil so the lamps burn continually in the tabernacle, and twelve loaves are set before the LORD every Sabbath for the priests.
+    - Main idea: A fight in the camp ends with a man of mixed Israelite and Egyptian parentage cursing the LORD's name, and the people hold him in custody until God's ruling is known.
+    - Main idea: The LORD orders the man stoned outside the camp and sets laws of equal justice for murder, killing livestock and injury, for native and foreigner alike.
+    - Takeaway: The bread set before the LORD each Sabbath is linked to an everlasting covenant, so a simple weekly routine expressed Israel's lasting bond with God.
+    - Takeaway: Moses did not act on his own judgment in a hard case but waited to learn the LORD's will.
+    - Takeaway: Misusing God's name is treated as a grave offense against the whole community, not a careless slip of the tongue.
+    - Takeaway: The rule of matching penalty to harm aimed at fairness, limiting punishment to the injury done and applying one law to native and foreigner.
+    - Theme: Holy Name — Cursing the LORD's name is punishable by death for citizen and foreigner alike, with the whole assembly taking part in the stoning.
+    - Theme: Equal Justice — Israel must have one standard of law for the foreigner and the native-born alike.
+    - Theme: Continual Presence — Aaron keeps the lamps on the pure lampstand burning before the LORD from evening until morning.
+  - **Leviticus 25**
+    - Main idea: Every seventh year the land must rest from sowing and pruning, with whatever grows on its own shared by owners, servants, foreigners and animals, and God promises enough food.
+    - Main idea: In the fiftieth year, the Jubilee announced on the Day of Atonement, liberty is proclaimed, land returns to its original families, and sale prices are set by years remaining.
+    - Main idea: Israelites must help a poor relative without charging interest, treat a fellow Israelite who sells himself as a hired worker, and release him at Jubilee, though foreign slaves are treated differently.
+    - Takeaway: The land belonged to God, and Israel lived on it as his guests, which limited anyone's ability to build permanent wealth at others' expense.
+    - Takeaway: Resting the land required trust that God would provide; the law directly addresses the worry about what to eat.
+    - Takeaway: Lending to a struggling neighbor without profit was framed as reverence for God, linking faith with economic kindness.
+    - Takeaway: Because God had freed Israel from Egypt, no Israelite was to be ruled harshly or permanently enslaved by another.
+    - Takeaway: The protections against harsh rule and permanent bondage are given to fellow Israelites, while foreigners bought as slaves could be kept for life and passed to children, a distinction the text states without softening.
+    - Theme: Freedom — The fiftieth year is made holy with liberty announced across the land and everyone returning to family and property.
+    - Theme: Divine Ownership — Land may never be sold outright, because it is the LORD's and the Israelites are only guests and sojourners, so a right of redemption must be granted.
+    - Theme: Compassion — When a fellow Israelite becomes poor and cannot support himself, others must help him so he can keep living among them.
+- [ ] LEV 26 blessings/curses = covenant terms for Israel. LEV 27 valuations not human worth; v29 cautious; tithe not applied today.
+  - **Leviticus 26**
+    - Main idea: If Israel rejects idols and keeps God's commands, he promises rain, harvests, peace, victory and, above all, his presence living among them as their God.
+    - Main idea: If Israel refuses to listen, God warns of increasing disasters, including disease, defeat, famine, ruined cities and exile, while the land enjoys its missed Sabbaths.
+    - Main idea: Yet if the people confess their sin and humble themselves, God will remember his covenant with Abraham, Isaac and Jacob and will not reject them completely.
+    - Takeaway: The greatest blessing promised is not material but relational: God walking among his people as their God.
+    - Takeaway: These blessings and curses were covenant terms for ancient Israel in the land, so they should not be read as personal prosperity guarantees.
+    - Takeaway: Repeated warnings show God's discipline was meant to turn his people back to him, not only to punish.
+    - Takeaway: Even in exile, honest confession and humility open the door to restoration, because God remembers his covenant.
+    - Takeaway: God's faithfulness outlasts his people's unfaithfulness; he refuses to destroy them utterly or break his covenant.
+    - Theme: God's Presence — God promises to walk among his people, to be their God, and to have them as his people.
+    - Theme: Covenant Faithfulness — Even when Israel is in enemy lands, the LORD will not reject them so completely that he breaks his covenant with them.
+    - Theme: Repentance — If the people confess their own sins and their ancestors' sins and humble their hearts, God will remember his covenant.
+  - **Leviticus 27**
+    - Main idea: When someone vows a person to the LORD, a priest sets a value in silver based on age and sex, adjusting the amount for those too poor to pay.
+    - Main idea: A clean animal vowed to the LORD stays holy and cannot be swapped, while an unclean animal, a house or a field is valued by the priest and may be bought back by adding a fifth, with Jubilee shaping field values.
+    - Main idea: Firstborn animals already belong to the LORD, devoted things cannot be redeemed, and a tenth of crops and herds is holy to the LORD.
+    - Takeaway: Vows to God were serious commitments, so the law gave clear ways to fulfill them rather than leaving them vague.
+    - Takeaway: Allowing the priest to set a lower value for a poor person shows that God's law took ability to pay into account.
+    - Takeaway: Forbidding any exchange of an animal once it was given to the LORD kept people from quietly scaling back a gift after they had committed it.
+    - Takeaway: Some things already belonged to God, like firstborn animals and the tithe, so they could not be offered as if they were a special gift.
+    - Takeaway: Ending the book here connects worship with practical daily possessions, reminding Israel that land, animals and harvests all stood under God's ownership.
+    - Theme: Keeping Vows — An animal given to the LORD may not be traded for another, better or worse; if someone tries, both animals belong to the LORD.
+    - Theme: Stewardship — A tenth of the land's produce, whether grain or fruit from trees, belongs to the LORD and is holy.
+    - Theme: Fairness — If a person who made a vow cannot afford the standard silver amount, the priest sets a lower value matched to what that person is able to pay.
+- [ ] GEN 4 offering acceptance reason not guessed; Lamech's wives described. GEN 5 lifespans reported, no dating.
+  - **Genesis 4**
+    - Main idea: Cain and Abel, the sons of Adam and Eve, bring offerings to the LORD, who accepts Abel's but not Cain's, and God warns the furious Cain that sin lies near the door if he does not do right.
+    - Main idea: Cain talks with Abel and then attacks and kills him out in the field; questioned by God, he denies knowing where Abel is, so God curses him to wander yet sets a mark on him for protection.
+    - Main idea: Cain's line builds a city and develops herding, music and metalwork, but also produces Lamech's violent boast, while a new son, Seth, is born and people begin calling on the LORD.
+    - Takeaway: God speaks to Cain before the murder, showing that he sees our anger early and offers a chance to choose differently before it turns destructive.
+    - Takeaway: We are responsible for how we treat those around us; Cain's shrugging question about being his brother's keeper is exposed by God's concern for Abel's spilled blood.
+    - Takeaway: Even a murderer receives protection from God, a sobering sign that divine justice and mercy can operate together in the same moment.
+    - Takeaway: Human skill and culture can flourish alongside growing pride and violence, so progress in tools and arts does not by itself make people better.
+    - Theme: Anger — God asks the angry, downcast Cain why he is upset and warns that if he does not do what is right, sin lies close by at the door.
+    - Theme: Responsibility — When asked where Abel is, Cain claims not to know and asks whether looking after his brother is really his job.
+    - Theme: Worship — The birth of Enos to Seth marks the moment when people start to call on the LORD by name, a note of hope after Cain's violence.
+  - **Genesis 5**
+    - Main idea: The record of Adam's family begins by recalling that God made humans in his likeness, and that Adam passed his own likeness on to his son Seth.
+    - Main idea: Generation after generation, from Seth through Methuselah, each man lives, has children and then dies, with the repeated closing words showing death reaching everyone.
+    - Main idea: Enoch stands out because he walked with God and was taken by God instead of dying, and the list ends with Lamech naming his son Noah as one who will bring relief from cursed ground.
+    - Takeaway: Genealogies remind us that real people and families sit at the center of God's story; ordinary lives are recorded and remembered.
+    - Takeaway: The steady refrain that each man died shows the consequence announced in Eden working itself out in human history, however long a life may be.
+    - Takeaway: Enoch's walk with God shows that a close relationship with God was possible even in a world marked by sin and death.
+    - Takeaway: The image of God was not erased after the fall; it continues to be passed down through human generations.
+    - Takeaway: Lamech's hope for comfort from the hard, cursed ground reflects a longing for rest that the story will go on to address through Noah.
+    - Theme: Mortality — Adam's life ends after nine hundred and thirty years, and the record states simply that he died.
+    - Theme: Walking with God — Enoch walks with God and then is no longer seen, because God took him away.
+    - Theme: Hope — Lamech names his son Noah, expecting him to bring comfort from the painful labor on ground the LORD had cursed.
+- [ ] GEN 9:25-27 curse of Canaan — historic racist misuse avoided; 9:6 not applied to modern capital punishment.
+  - **Genesis 9**
+    - Main idea: God blesses Noah and his sons to fill the earth, allows them to eat animals but not blood, and declares that he will demand an accounting for human life because people bear his image.
+    - Main idea: God makes a lasting covenant with Noah, his descendants and every living creature never again to destroy the earth by flood, and sets the rainbow in the clouds as its sign.
+    - Main idea: Noah plants a vineyard, gets drunk and lies uncovered; Ham sees and tells his brothers, Shem and Japheth cover their father respectfully, and Noah curses Canaan and blesses Shem and Japheth.
+    - Takeaway: Human life is precious because people are made in God's image, and he holds everyone accountable for taking it.
+    - Takeaway: God's covenant here includes animals and the whole earth, showing his care extends beyond humanity to all living things.
+    - Takeaway: The rainbow is described as a sign God himself will look at to remember his promise, giving his people a visible reason for confidence in his word.
+    - Takeaway: Even the man God rescued could fall into shameful behavior; the story honestly shows that a fresh start did not remove human weakness.
+    - Theme: Sanctity of Life — God says that whoever sheds human blood will answer for it, because humans were made in God's image.
+    - Theme: Covenant — God places his bow in the clouds as the sign of his promise with the earth and every living thing.
+    - Theme: Honor — Shem and Japheth lay a garment across their shoulders and walk backward to cover their father without looking at him.
+- [ ] GEN 32 wrestler identity debated. GEN 34 sexual assault handled with care; violence condemned (49:5-7) — sensitive.
+  - **Genesis 32**
+    - Main idea: After meeting God's angels at Mahanaim, Jacob sends a humble message to Esau and learns that his brother is coming with four hundred men.
+    - Main idea: Terrified, Jacob splits his camp into two groups, prays a humble prayer reminding God of his promises, and sends waves of animals ahead as gifts to calm Esau.
+    - Main idea: Alone at the Jabbok, Jacob wrestles a man until dawn, is injured in the hip, refuses to let go without a blessing, and is renamed Israel at Peniel.
+    - Takeaway: Jacob's prayer admits he is unworthy of all God's kindness, showing that real prayer can combine honest fear with remembering what God has promised.
+    - Takeaway: Jacob both prayed and planned carefully, and the story allows that faith and practical wisdom can work side by side.
+    - Takeaway: Jacob's new name came in the dark, after a struggle, and left him limping, suggesting that encounters with God can change and humble us at the same time.
+    - Takeaway: Before blessing him, the man asked Jacob his name, and Jacob had to say who he really was, which contrasts with the time he falsely claimed to be Esau.
+    - Takeaway: Jacob marveled that he had seen God face to face and survived, a sign of both the danger and the grace of being near the holy God.
+    - Theme: Humble Prayer — Jacob tells God he does not deserve the kindness and faithfulness shown to him, since he crossed the Jordan with only a staff and now has two camps.
+    - Theme: Struggle — Left alone at night, Jacob wrestles with a man until daybreak and will not release him until he is blessed.
+    - Theme: New Identity — The man tells Jacob he will now be called Israel because he has struggled with God and with people and has won.
+  - **Genesis 34**
+    - Main idea: Shechem, son of the local ruler Hamor, seizes Dinah, Jacob's daughter, and violates her, then asks his father to arrange a marriage, while Jacob waits silently for his sons.
+    - Main idea: Hamor and Shechem propose intermarriage and shared land, and Jacob's sons answer deceptively, insisting every man of the city be circumcised first, which the city agrees to.
+    - Main idea: While the men are still in pain, Simeon and Levi kill them all and the brothers plunder the city; Jacob fears for the family, but the sons defend their revenge.
+    - Takeaway: Scripture names what was done to Dinah as a serious wrong and does not hide it; sexual violence is treated here as an outrage, not as a minor matter.
+    - Takeaway: Dinah never speaks in this chapter while men negotiate around her, which can prompt us to notice and listen to those whose voices are often ignored after abuse.
+    - Takeaway: The brothers used a sacred sign, circumcision, as a tool for trickery and slaughter, a sobering example of religion being misused to serve revenge.
+    - Takeaway: The response to one man's crime fell on a whole city, including wives and children taken captive, showing how revenge multiplies harm instead of setting things right.
+    - Takeaway: Jacob seems more worried about his family's safety and reputation than about Dinah, a reminder that this story shows a broken family rather than models to follow.
+    - Theme: Violation — Shechem, the prince of the region, sees Dinah, takes her by force, and violates her.
+    - Theme: Revenge — On the third day, while the men are still sore, Simeon and Levi take swords and kill every male in the city.
+    - Theme: Moral Anger — Jacob's sons are deeply grieved and furious because Shechem did something disgraceful in Israel that should never be done.
+
+## Part B — debated or technical points (skim)
+
+- [ ] EXO 3:14 "I AM" kept general. EXO 4:24-26 obscure; cautious. EXO 6:3 name JEHOVAH — unsettled.
+  - **Exodus 3**
+    - Main idea: Moses sees a bush burning without being destroyed, and when he comes closer, God calls him by name, tells him the ground is holy, and identifies himself as the God of his ancestors.
+    - Main idea: God says he has seen Israel's misery and will rescue them into a good land, and he sends Moses to Pharaoh, answering Moses' doubt with the promise of his presence.
+    - Main idea: God reveals his name as I AM, gives Moses a message for Israel's elders, and predicts Pharaoh's refusal, the wonders that will follow, and Israel leaving with Egyptian goods.
+    - Takeaway: God's holiness is real and weighty; Moses had to remove his sandals and hid his face, showing that meeting God is not casual.
+    - Takeaway: God is not distant from suffering; he describes himself as seeing the affliction, hearing the cries, and knowing the pain of his people.
+    - Takeaway: When Moses asked who he was to do this, God did not build up his self-confidence but answered by promising to be with him.
+    - Takeaway: When Moses asks for a name, God answers I AM THAT I AM and ties it to the God of Abraham, Isaac and Jacob, a name meant to be remembered for all generations.
+    - Theme: God's Holiness — God told Moses not to come closer and to take off his sandals, because the ground where he stood had been made holy.
+    - Theme: Divine Compassion — The LORD said he had truly seen how his people were suffering in Egypt, had heard them cry because of their slave masters, and knew their pain.
+    - Theme: Calling — Moses asked who he was to go before Pharaoh, and God replied that he would be with him and that Israel would worship on this mountain.
+  - **Exodus 4**
+    - Main idea: When Moses worries no one will believe him, God gives him three signs: his staff becomes a snake, his hand turns diseased and is healed, and Nile water will turn to blood.
+    - Main idea: Moses protests that he is a poor speaker and finally asks God to send someone else, so God, though angry, appoints his brother Aaron to speak for him.
+    - Main idea: Moses heads back to Egypt with his family, survives a mysterious encounter resolved by Zipporah circumcising their son, and with Aaron persuades Israel's elders, who believe and worship.
+    - Takeaway: God answered Moses' fears with patience and practical help, giving him signs to show and a partner to stand beside him.
+    - Takeaway: God reminded Moses that he made human mouths, eyes, and ears; our limitations are not outside his knowledge or his ability to work through them.
+    - Takeaway: There is a difference between honest fear and outright refusal; God helped Moses through his doubts but was angered when he simply asked to be excused.
+    - Takeaway: God called Israel his firstborn son, showing that his concern for them was like a parent's claim on a child being held captive.
+    - Takeaway: When the people heard that God had noticed their suffering, their first response was to bow down and worship.
+    - Theme: Human Weakness — When Moses said he was slow with words, God asked who gives people mouths or makes them deaf or blind, if not the LORD himself.
+    - Theme: God's Provision — Because Moses kept refusing, God's anger flared, yet he still met the need by pointing to Aaron, who could speak well and was already coming out to meet him.
+    - Theme: Worship — Hearing that the LORD had seen their misery, Israel's people believed and bowed their heads in worship.
+  - **Exodus 6**
+    - Main idea: The LORD assures Moses that Pharaoh will be forced by a strong hand to release Israel, and recalls the covenant he made with the patriarchs about Canaan.
+    - Main idea: God gives Moses a series of promises to rescue, redeem, adopt, and settle Israel, but the people are too crushed by slavery to listen, and Moses again doubts himself.
+    - Main idea: A genealogy lists the families of Reuben, Simeon, and especially Levi, tracing the line to Moses and Aaron before returning to Moses' objection about his speech.
+    - Takeaway: God's answer to Moses' complaint was not an explanation of the delay but a fresh reminder of who he is and what he had already promised.
+    - Takeaway: God's purpose was relational as well as political; he intended not only to free Israel but to take them as his own people and be their God.
+    - Takeaway: Deep pain and exhaustion can make it hard to receive good news; Israel's failure to listen was tied to their anguish, not just stubbornness.
+    - Takeaway: The genealogy roots Moses and Aaron in a real family history, presenting them as ordinary descendants of Levi rather than heroes from nowhere.
+    - Takeaway: Even after strong reassurance, Moses still felt inadequate, a reminder that God's servants often carry lingering self-doubt.
+    - Theme: Redemption — God promised to free Israel from Egyptian labor and slavery and to rescue them with a stretched-out arm and mighty acts of judgment.
+    - Theme: Covenant — God said he would take Israel as his own people and be their God, so they would know he was the LORD who freed them.
+    - Theme: Discouragement — When Moses repeated God's message, the Israelites would not listen because their spirits were broken by harsh slavery.
+- [ ] EXO 7-11, 14 hardening (God/Pharaoh) — both presented; EXO 9:16 (Rom 9) no position.
+  - **Exodus 7**
+    - Main idea: God tells Moses he will speak to Pharaoh through Aaron and says Pharaoh's heart will be hardened, so that Egypt will come to know the LORD through his acts of judgment.
+    - Main idea: Aaron's staff becomes a snake before Pharaoh, and though Egypt's magicians copy the trick, Aaron's staff swallows theirs, yet Pharaoh will not listen.
+    - Main idea: At God's command Aaron strikes the Nile, turning Egypt's water to blood so that fish die and people must dig for water, but Pharaoh shrugs it off.
+    - Takeaway: The plagues had a stated purpose beyond punishment: that the Egyptians would come to know the LORD as the true God.
+    - Takeaway: Imitation of a sign is not the same as real power; the magicians could copy, but Aaron's staff overcame theirs.
+    - Takeaway: The text speaks both of God hardening Pharaoh's heart and of Pharaoh refusing; it holds these together without fully explaining how they fit.
+    - Takeaway: Pharaoh simply walked back into his palace after the Nile turned to blood, a picture of how people can ignore serious warnings while others suffer.
+    - Theme: Knowing God — God said the Egyptians would recognize that he is the LORD when he stretched out his hand against Egypt and brought Israel out.
+    - Theme: Stubbornness — After the Nile turned red, Pharaoh simply walked back into his palace, unmoved, while his own magicians matched the sign and gave him reason to ignore it.
+    - Theme: Divine Judgment — The Nile, the source of Egypt's water, was struck so that its fish died, it stank, and blood filled even the household containers across the land.
+  - **Exodus 9**
+    - Main idea: A deadly disease kills Egypt's livestock while Israel's animals are untouched, and then soot tossed into the air brings painful boils on Egyptians, including the magicians.
+    - Main idea: God warns Pharaoh of an unprecedented hailstorm and urges people to shelter their servants and animals; some Egyptian officials heed the warning while others ignore it.
+    - Main idea: Hail and lightning wreck Egypt except Goshen; Pharaoh confesses he has sinned and promises release, but once the storm stops he and his officials harden their hearts again.
+    - Takeaway: Even in judgment God gave a warning and a way to escape the hail, and some Egyptians who took his word seriously protected their workers and animals.
+    - Takeaway: God said he allowed Pharaoh to remain so that his power would be displayed and his name made known across the whole earth.
+    - Takeaway: Pharaoh's confession sounded right, but Moses saw that it did not come from real reverence, and the quick return to stubbornness proved it.
+    - Takeaway: Moses' purpose in praying for the storm to end was that Pharaoh would understand the earth belongs to the LORD, not to any king.
+    - Takeaway: The plagues kept marking a difference between Egypt and Israel, showing God's watchful care over his people in the midst of judgment.
+    - Theme: God's Sovereignty — Moses told Pharaoh he would pray and the thunder and hail would stop, so Pharaoh would learn that the earth belongs to the LORD.
+    - Theme: Shallow Repentance — Once the rain, hail, and thunder stopped, Pharaoh sinned again and hardened his heart along with his officials.
+    - Theme: Fear of God — Pharaoh's officials who took the LORD's warning seriously hurried their servants and livestock indoors before the hail fell.
+- [ ] EXO 11-12 firstborn deaths described honestly. EXO 12 Passover–Christ only via NT (1 Cor 5:7; John 19:36).
+  - **Exodus 11**
+    - Main idea: God tells Moses that one more plague will make Pharaoh drive Israel out, and he makes the Egyptians look favorably on Israel so they give silver and gold.
+    - Main idea: Moses announces that at midnight every firstborn in Egypt will die, from Pharaoh's son to a servant's, bringing an unmatched outcry, while Israel will be untouched.
+    - Main idea: The LORD warns Moses that Pharaoh will keep refusing, so that more wonders will follow, and the chapter closes with Pharaoh's heart remaining hard despite everything Moses and Aaron have done.
+    - Takeaway: This judgment fell on every level of Egyptian society, from the throne to the mill, showing that no one stands above God's justice.
+    - Takeaway: The announced cry across Egypt is a sober reminder that the cost of persistent defiance can be devastating and reaches many lives.
+    - Takeaway: God made a clear distinction between Egypt and Israel so that everyone would know he treats his covenant people differently.
+    - Takeaway: Moses left Pharaoh in hot anger, showing that a person can stand for God's purposes while feeling deep emotion over injustice and stubbornness.
+    - Theme: Divine Justice — Moses announced that every firstborn in Egypt would die, from Pharaoh's heir to the son of a slave woman grinding at the mill.
+    - Theme: Distinction — Not even a dog would bark at any Israelite person or animal, showing how the LORD separates Israel from Egypt.
+    - Theme: God's Favor — The LORD caused the Egyptians to look kindly on Israel, and Moses came to be highly respected by Pharaoh's officials and people.
+  - **Exodus 12**
+    - Main idea: God tells each Israelite household to sacrifice a flawless lamb, mark their doorframes with its blood, and eat it in haste with flat bread and bitter herbs, promising to pass over marked homes.
+    - Main idea: Passover and a seven-day festival without yeast are set as permanent yearly observances, with instructions for explaining their meaning to children and rules about who may share the meal.
+    - Main idea: At midnight the LORD strikes every firstborn of Egypt, and Pharaoh urgently sends Israel away; about 600,000 men plus families and a mixed crowd leave with Egyptian goods.
+    - Takeaway: Israel's safety that night did not depend on their merit but on the blood God told them to put on their doors, which he promised to see and pass over.
+    - Takeaway: God built remembrance into the life of his people, giving them a meal and a story to tell children who would ask what it all meant.
+    - Takeaway: The judgment fell on Egypt's gods as well as its people, showing the LORD's claim to stand above every power people worship.
+    - Takeaway: The Passover was open to foreigners who joined Israel's covenant through circumcision, with one law for native and newcomer alike.
+    - Takeaway: The New Testament later calls Christ our Passover and links the unbroken bones of the lamb to his death, so Christians read this night as pointing toward him.
+    - Theme: Deliverance — God said the blood on the houses would be a sign, and when he saw it he would pass over those homes and spare them from the plague.
+    - Theme: Remembrance — When children ask what the ceremony means, parents are to explain it is the LORD's Passover sacrifice, when he spared Israel's homes in Egypt.
+    - Theme: Divine Judgment — At midnight every Egyptian household lost its firstborn, from the throne room to the prison cell, and a cry rose from houses where someone lay dead.
+- [ ] EXO 15:26 conditional promise to Israel, not health guarantee. EXO 17:14-16 Amalek as history.
+  - **Exodus 15**
+    - Main idea: Moses and Israel sing about the LORD throwing Pharaoh's army into the sea, praising his unmatched power, holiness, and steady love for the people he has rescued.
+    - Main idea: The song looks ahead to surrounding nations trembling as Israel is brought into God's chosen place, and Miriam leads the women in dancing and answering song.
+    - Main idea: Three days into the desert, the people complain about bitter water at Marah; God shows Moses a piece of wood that sweetens it and calls Israel to listen to him.
+    - Takeaway: Worship in this song comes from personal experience; Israel praises God as their own strength and rescue, not as a distant idea.
+    - Takeaway: The song's question about who is like the LORD points to his uniqueness in holiness and wonders, setting him apart from every other so-called god.
+    - Takeaway: Praise and complaint can sit very close together; only days after singing, the people grumbled when water ran out.
+    - Takeaway: God tested Israel at Marah and revealed himself as the LORD who heals, inviting them to trust and obey him in the wilderness.
+    - Theme: Praise — Israel sang that the LORD had become their strength, their song, and their salvation, and that they would honor him as their God.
+    - Theme: God's Uniqueness — The song asks which god could compare with the LORD, who is majestic in holiness, awe-inspiring in praise, and does wonders.
+    - Theme: Healing — At Marah God told Israel that if they listened and obeyed, he would not bring Egypt's diseases on them, for he is the LORD who heals.
+  - **Exodus 17**
+    - Main idea: At Rephidim there is no water, and the people argue with Moses so fiercely he fears being stoned; God tells him to strike a rock at Horeb, and water flows out.
+    - Main idea: Moses gives the site two names, Massah and Meribah, as a lasting reminder that the people quarreled and questioned whether the LORD was really with them.
+    - Main idea: When Amalek attacks, Joshua leads the fight while Moses holds up God's staff on a hill; when his arms tire, Aaron and Hur support them until Israel wins, and Moses builds an altar.
+    - Takeaway: Thirst is a real need, but the people's demand turned into doubting whether God was with them at all, despite everything they had seen.
+    - Takeaway: God met the people's need even while they were quarreling, standing by the rock and providing water in front of the elders.
+    - Takeaway: Even strong leaders get tired; Moses needed a stone to sit on and friends to steady his hands until sunset.
+    - Takeaway: After the battle Moses built an altar and named it Jehovah-nissi, giving the credit for Israel's victory over Amalek to the LORD rather than to the army.
+    - Theme: Testing God — Thirst drove the people to quarrel with Moses and to ask openly whether the LORD was truly among them, which the place name Massah came to record.
+    - Theme: Mutual Support — When Moses' hands grew heavy, Aaron and Hur sat him on a stone and held up his hands on each side until sunset.
+    - Theme: God's Provision — God said he would stand before Moses on the rock at Horeb, and when Moses struck it, water would come out for the people.
+- [ ] EXO 20 commandments unnumbered (traditions differ); Sabbath application debated; v5 generations interpreted variously.
+  - **Exodus 20**
+    - Main idea: God introduces himself as the LORD who freed Israel from slavery and then gives commands about worshiping him alone, rejecting idols, honoring his name, and keeping the Sabbath holy.
+    - Main idea: The commands then turn to relationships with others: honoring parents, and refusing murder, adultery, theft, lying against a neighbor, and craving what belongs to someone else.
+    - Main idea: Frightened by the thunder and smoke, the people ask Moses to speak for God; Moses explains the fear is meant to keep them from sin, and God gives rules for altars.
+    - Takeaway: The commandments begin with what God had already done, freeing Israel from slavery; obedience was meant as a response to grace, not a way to earn rescue.
+    - Takeaway: Loving God and treating people rightly belong together; the commands move from loyalty to God straight into honesty, faithfulness, and respect for others.
+    - Takeaway: The final command reaches past actions to desires, showing that God cares about what happens in the heart, not only outward behavior.
+    - Takeaway: Moses distinguished between terror that keeps people away and a healthy reverence for God that helps them avoid sin.
+    - Theme: Exclusive Worship — The LORD, who brought Israel out of slavery in Egypt, commanded that they have no other gods besides him.
+    - Theme: Sabbath Rest — Every seventh day was set apart for the LORD with no work by family, servants, animals, or foreigners, because God rested after six days of creating.
+    - Theme: Reverence — Moses told the frightened people not to panic, since God came to test them so that awe of him would keep them from sinning.
+- [ ] EXO 21 servant laws described in ancient setting; 22-25 (pregnant woman) disputed, kept general.
+  - **Exodus 21**
+    - Main idea: Moses receives rulings about Hebrew servants, setting a limit of six years of service, offering a way to stay by choice, and protecting a daughter sold into a household.
+    - Main idea: Laws on killing and injury separate deliberate murder from accidental death, forbid kidnapping for sale, and require harsh penalties for striking or cursing parents.
+    - Main idea: Further cases deal with injured servants, harm during a fight, and dangerous oxen or open pits, setting penalties that match the harm and the owner's carelessness.
+    - Takeaway: These laws regulate servitude as it existed in the ancient world rather than praising it, yet they place real limits on masters, such as release in the seventh year.
+    - Takeaway: Scripture treats intent as morally important: a planned killing and an accidental one are not judged the same, and a place of refuge is provided for the second.
+    - Takeaway: Stealing a person to sell is treated as a capital crime, showing how seriously God regards treating human beings as merchandise.
+    - Takeaway: In the case of the injured pregnant woman, the penalty is tied to the actual harm done, life for life and eye for eye, so the law links punishment to the injury itself.
+    - Takeaway: Responsibility does not stop at what we do directly; an owner who ignores a known danger, like a goring ox or an uncovered pit, is held accountable.
+    - Theme: Justice — The rule of eye for eye and tooth for tooth tells judges that a penalty should fit the injury, no more and no less.
+    - Theme: Human Dignity — A master who knocks out a servant's eye or tooth must set that servant free, so even servants had protection from abuse.
+    - Theme: Accountability — An owner who knew his ox had a habit of goring yet failed to pen it is held responsible when it kills someone.
+- [ ] EXO 22:18-20 penalties as Israel's covenant law. EXO 23 Angel unidentified; blessings to Israel; conquest as text gives it.
+  - **Exodus 22**
+    - Main idea: Laws about stolen animals, break-ins, grazing in another's field, fires and goods left in someone's care require the guilty party to repay, sometimes several times over.
+    - Main idea: The chapter addresses seducing an unbetrothed young woman, sorcery, sex with animals and sacrifice to other gods, treating these as serious offenses within the covenant community.
+    - Main idea: God warns against mistreating foreigners, widows, orphans and poor borrowers, promising to hear their cries, and then calls Israel to give him their firstfruits and live as holy people.
+    - Takeaway: Biblical justice aims at restoring what was lost; repayment, often more than the original value, puts the burden of wrongdoing on the one who caused it.
+    - Takeaway: Trust between neighbors mattered enough to have rules for borrowed or entrusted property, and an oath before the LORD was used when no one saw what happened.
+    - Takeaway: Israel's own memory of being foreigners in Egypt became a reason to treat outsiders with fairness and kindness rather than suspicion.
+    - Takeaway: The LORD presents himself as the defender of widows, orphans and the poor; he listens when they cry out, and mistreating them invites his anger.
+    - Takeaway: Small details like returning a poor man's cloak before night reveal a God who cares whether people have something to keep them warm while they sleep.
+    - Theme: Restitution — Someone who steals and kills or sells an ox must repay five oxen, and four sheep for a sheep, making theft costly.
+    - Theme: Care for Vulnerable — Israel must not oppress a foreigner, because they themselves had once lived as outsiders in Egypt.
+    - Theme: Compassion — A cloak taken as a pledge must be returned by sunset, since it is a poor man's only covering for sleeping.
+  - **Exodus 23**
+    - Main idea: God forbids false testimony, following the crowd into wrongdoing, bribery and bias in court, and even commands helping an enemy's straying or overloaded animal.
+    - Main idea: Israel is to let the land rest every seventh year, rest every seventh day, and gather three times a year for festivals that remember the exodus and celebrate harvest.
+    - Main idea: God promises to send his Angel ahead to guard Israel and gradually drive out the peoples of Canaan, warning them to make no covenant with those nations or their gods.
+    - Takeaway: Honesty in court is a matter of faithfulness to God; joining a majority in a lie or accepting a gift that blinds judgment corrupts justice for everyone.
+    - Takeaway: Fairness cuts both ways: the poor are not to be favored unfairly, nor are they to be denied justice, because truth should decide a case.
+    - Takeaway: Kindness toward an enemy is not optional here; helping his animal turns hostility into a chance to do good.
+    - Takeaway: The rhythms of rest for land, animals, servants and foreigners show that God's care reaches beyond productivity to the weary and the poor.
+    - Takeaway: God's plan to drive out the nations gradually, so the land would not become wild, shows a patient and practical care for his people's future.
+    - Theme: Integrity — No one should go along with a crowd to do evil or twist testimony in a court case just because many others do.
+    - Theme: Love for Enemies — If an enemy's donkey has collapsed under its load, an Israelite must help him lift it instead of walking past.
+    - Theme: Sabbath Rest — The seventh day of rest exists so that oxen, donkeys, a servant's son and the foreigner can all be refreshed.
+- [ ] EXO 24, 25, 26, 34: Heb 9, Heb 8:5, Heb veil, 2 Cor 3 noted; no symbolic meanings invented for objects/colours.
+  - **Exodus 24**
+    - Main idea: Moses tells the people God's words, and they promise to obey; he writes them down, builds an altar with twelve pillars and offers sacrifices.
+    - Main idea: Moses reads the book of the covenant, sprinkles blood on the altar and the people, and the leaders go up the mountain where they see God and eat in his presence.
+    - Main idea: The LORD summons Moses further up Sinai to receive the stone tablets, so Moses leaves Aaron and Hur to settle disputes and enters the glory cloud for forty days.
+    - Takeaway: The covenant was not a vague feeling but a public, spoken commitment, read aloud and answered by the whole community together.
+    - Takeaway: Blood marked the covenant as a matter of life and death, and the New Testament letter to the Hebrews later recalls this scene when speaking of Christ's covenant.
+    - Takeaway: Israel's leaders saw a vision of God and ate a meal without being harmed, a surprising picture of fellowship between a holy God and people.
+    - Takeaway: God's glory is both welcoming and overwhelming; it rests on the mountain like consuming fire, and only the one he calls goes into the cloud.
+    - Theme: Covenant — Moses sprinkled blood on the people and named it the blood of the covenant the LORD had made with them.
+    - Theme: Fellowship with God — The elders saw the God of Israel, with something like clear blue sapphire beneath his feet, and they ate and drank there.
+    - Theme: God's Glory — To the Israelites below, the glory of the LORD on the mountaintop looked like a fire that consumes everything.
+- [ ] EXO 28 Urim/Thummim unexplained. EXO 29 ear/thumb/toe not symbolized.
+  - **Exodus 28**
+    - Main idea: God sets apart Aaron and his four sons as priests and orders skilled, God-gifted workers to make special garments for them that express dignity and beauty.
+    - Main idea: Two onyx stones on the ephod's shoulders and twelve stones in the breastplate of judgment bear the names of Israel's tribes, so Aaron carries them before the LORD on his shoulders and heart.
+    - Main idea: A blue robe with bells, a gold plate reading holiness to the LORD, and linen garments for Aaron's sons complete their clothing so they can serve without bearing guilt.
+    - Takeaway: The priest did not approach God only for himself; he went in carrying the names of all twelve tribes, representing the whole people before the LORD.
+    - Takeaway: Skill in craftsmanship is credited to God's gift of wisdom, giving ordinary creative work a place in God's purposes.
+    - Takeaway: The gold plate on Aaron's forehead declared that the priest belonged wholly to the LORD and helped the people's gifts be accepted.
+    - Takeaway: The garments were for glory and beauty, yet they also carried a serious warning; approaching a holy God was a matter of life and death.
+    - Takeaway: Being set apart for God's service involved both a public calling and personal preparation, through clothing, anointing and consecration.
+    - Theme: Representation — Each time Aaron entered the holy place he was to wear the names of Israel's sons on the breastplate of judgment over his heart, as a reminder before the LORD.
+    - Theme: Holiness — A plate of pure gold on Aaron's turban was engraved with the words holiness to the LORD.
+    - Theme: Calling — God told Moses to bring Aaron and his sons near so they could serve him as priests.
+  - **Exodus 29**
+    - Main idea: Aaron and his sons are washed, dressed in their priestly garments and anointed with oil at the entrance of the tabernacle to begin their service.
+    - Main idea: A bull and two rams are sacrificed; their blood is applied to the altar and to the priests, and portions are waved, burned or eaten during seven days of consecration.
+    - Main idea: Two lambs are to be offered every morning and evening, and God promises to meet Israel at the tabernacle, make it holy by his glory, and live among them.
+    - Takeaway: Even those chosen to lead worship needed to be cleansed and have atonement made for them; no one approached God on their own merit.
+    - Takeaway: The priests laid their hands on the animals before they were killed, connecting the offering personally to the ones being consecrated.
+    - Takeaway: Morning and evening offerings gave Israel a steady daily rhythm of worship, not just occasional moments of devotion.
+    - Takeaway: What makes the tabernacle holy is not its gold or craftsmanship but God's own glory meeting his people there.
+    - Takeaway: The goal of the exodus is stated here: God freed Israel from Egypt so that he could dwell among them and be their God.
+    - Theme: God's Presence — The purpose behind all these rituals was that the LORD would live among the Israelites as their God, the same one who rescued them from Egypt.
+    - Theme: Consecration — Moses was to consecrate Aaron and his sons over seven days, doing everything exactly as God commanded.
+    - Theme: Atonement — A sin-offering bull was sacrificed on each of the seven days to cleanse the altar, so that it became most holy and made whatever touched it holy.
+- [ ] LEV 2 KJV "meat offering" = grain offering. LEV 10 strange fire unexplained. LEV 11 food-law rationale and Christian application open.
+  - **Leviticus 2**
+    - Main idea: A grain offering of fine flour with oil and frankincense is brought to the priests, who burn a handful as a memorial portion and keep the rest as most holy food.
+    - Main idea: Grain offerings may also be baked in an oven, cooked on a griddle, or prepared in a pan, but all must be unleavened and mixed with oil.
+    - Main idea: No yeast or honey may be burned on the altar, every grain offering must be seasoned with salt, and firstfruits of roasted grain are offered with oil and frankincense.
+    - Takeaway: Worship in Israel was not only about blood sacrifice; offering flour and grain acknowledged that daily bread and the harvest came from the LORD.
+    - Takeaway: Part of the offering went to Aaron's sons, showing that the gifts people brought to God also sustained those who served at his altar.
+    - Takeaway: Calling salt the salt of the covenant tied each ordinary offering to the lasting relationship God had made with his people.
+    - Takeaway: The careful rules about what could and could not go on the altar remind readers that God defines how he is to be approached, not the worshiper.
+    - Theme: Covenant Relationship — Every grain offering had to be seasoned with salt, which the LORD calls the salt of his covenant, never to be left out.
+    - Theme: Gratitude — Israelites brought green ears of grain, roasted and crushed, as a firstfruits gift to the LORD with oil and frankincense.
+    - Theme: Provision for Priests — After a memorial handful was burned, the remaining grain offering belonged to Aaron and his sons as a most holy portion.
+  - **Leviticus 10**
+    - Main idea: Nadab and Abihu offer unauthorized fire before the LORD that he had not commanded, and fire from the LORD consumes them; Aaron remains silent.
+    - Main idea: The LORD tells Aaron that priests must not drink wine or strong drink when entering the tabernacle, so they can distinguish holy from common and teach Israel.
+    - Main idea: Moses is angry that the sin offering goat was burned instead of eaten, but he accepts Aaron's explanation given the grief of that day.
+    - Takeaway: Coming near to God carries great responsibility; the LORD declares he will be treated as holy by those who approach him.
+    - Takeaway: Aaron's silence after his sons' deaths shows how overwhelming and sobering this moment was, and the text does not hide its pain.
+    - Takeaway: Priests needed clear minds to tell the difference between holy and common and to teach God's ways, linking self-control with faithful leadership.
+    - Takeaway: Aaron's honest answer, pointing to what had befallen him that day and asking whether the LORD would accept the meal, satisfied Moses and settled a tense disagreement between leaders.
+    - Theme: God's Holiness — Moses reminds Aaron that the LORD will be shown holy by those who draw near and honored before everyone.
+    - Theme: Discernment — Priests are kept from wine so they can tell apart the holy and the common, the clean and the unclean.
+    - Theme: Grief — After the loss of his sons, Aaron asks whether eating the sin offering that day would have pleased the LORD.
+  - **Leviticus 11**
+    - Main idea: Israel may eat land animals that both have split hooves and chew the cud, and water creatures with fins and scales; others such as the camel, the hare and the pig are unclean.
+    - Main idea: Certain birds, most winged insects except types of locusts and grasshoppers, and various creeping creatures are forbidden, and touching their carcasses makes a person unclean until evening.
+    - Main idea: The LORD grounds these food laws in his own holiness and in rescuing Israel from Egypt, calling his people to be holy because he is holy.
+    - Takeaway: Holiness reached into the kitchen; Israel's diet was one daily way they lived as a people set apart for the LORD.
+    - Takeaway: The reason given is relational: the God who brought Israel out of Egypt to be their God asked them to reflect his holiness.
+    - Takeaway: Uncleanness from touching a carcass usually lasted only until evening and was handled by washing, showing these rules marked ritual status rather than moral guilt.
+    - Takeaway: The law's purpose is stated plainly: to help Israel tell the difference between clean and unclean, training them in careful distinctions.
+    - Takeaway: Christians differ on how these food laws apply today, but the chapter's core call to holiness rooted in who God is remains a lasting idea.
+    - Theme: Holiness — Because the LORD is holy, his people are to set themselves apart and not defile themselves with creeping creatures.
+    - Theme: Redemption — The LORD reminds Israel that he brought them up from Egypt to be their God, so they must be holy.
+    - Theme: Discernment — These animal laws exist so Israel can distinguish clean from unclean and edible creatures from forbidden ones.
+- [ ] LEV 12 longer purification after a daughter — no reason guessed. LEV 13 "leprosy" covers various skin conditions/mould; handled with care.
+  - **Leviticus 12**
+    - Main idea: After giving birth to a son, a mother is ritually unclean for seven days, the boy is circumcised on the eighth day, and she waits thirty-three more days of purification.
+    - Main idea: After the birth of a daughter, the periods are doubled to two weeks and sixty-six days, during which the mother does not touch holy things or enter the sanctuary.
+    - Main idea: When her purification period ends, the mother brings a year-old lamb and a young pigeon or dove to the priest, or two birds if a lamb is beyond her means, and is then declared clean.
+    - Takeaway: The text ties the mother's uncleanness to her bleeding after birth, and the closing offerings make atonement and cleanse her from that flow of blood.
+    - Takeaway: The law built in a time of separation after birth, during which the mother was not expected to take part in sanctuary worship.
+    - Takeaway: The option of two birds instead of a lamb again shows God's law making room for families with little money.
+    - Takeaway: Circumcision on the eighth day places the newborn son within the covenant identity of Israel from the start of life.
+    - Theme: Purification — When her days of purifying end, a mother brings a year-old lamb and a pigeon or dove to the priest at the tabernacle.
+    - Theme: Covenant Identity — A baby boy is to be circumcised on his eighth day of life.
+    - Theme: Compassion — A mother too poor to afford a lamb may bring two birds instead, and the priest still declares her clean.
+  - **Leviticus 13**
+    - Main idea: When someone has a swelling, rash or bright spot, the priest examines it, sometimes isolating the person for seven days, before declaring them clean or unclean.
+    - Main idea: Detailed tests cover sores on the head or beard, harmless white spots and baldness, while a person the priest pronounces leprous must live alone outside the camp.
+    - Main idea: Garments and leather items showing spreading greenish or reddish marks are examined, washed and either declared clean or burned.
+    - Takeaway: Priests were careful not to rush to judgment; waiting periods and repeated checks protected people from being wrongly declared unclean.
+    - Takeaway: Many conditions, like fading spots or baldness, were explicitly declared clean, showing the law distinguished carefully rather than excluding everyone with a blemish.
+    - Takeaway: The person with an unclean disease had to live apart and call out a warning, a painful reality the text describes honestly.
+    - Takeaway: Being unclean meant being separated from the camp where God dwelt among Israel, which helps explain why later healing and restoration mattered so much.
+    - Takeaway: Concern for clean and unclean extended even to clothing, showing that holiness touched the physical details of community life.
+    - Theme: Careful Judgment — If a bright spot is not deeper than the skin, the priest isolates the person seven days before deciding.
+    - Theme: Isolation — Someone with the disease must tear their clothes, cover the upper lip, cry out that they are unclean, and live outside the camp.
+    - Theme: Contamination — A garment or leather item whose greenish or reddish mark keeps spreading after a week's waiting is condemned and burned in the fire.
+- [ ] LEV 15 discharges = ritual uncleanness, not sin. LEV 16 Hebrews link carefully; Azazel unsettled.
+  - **Leviticus 15**
+    - Main idea: A man with an abnormal bodily discharge is unclean, and whatever he lies or sits on, or anyone he touches, becomes unclean until evening after washing.
+    - Main idea: A man's emission of semen and sexual relations between a husband and wife make them unclean until evening, and they must bathe.
+    - Main idea: A woman's regular bleeding keeps her apart for a week, with the uncleanness passing to what she touches, and prolonged bleeding extends the status until a week after it stops, when she brings two birds.
+    - Takeaway: Ritual uncleanness in these cases came from normal or unavoidable bodily processes, so the law is about approaching holy space, not about personal guilt.
+    - Takeaway: The rules apply to both men and women in parallel ways, showing that ritual purity was a shared concern across the whole community.
+    - Takeaway: Most uncleanness ended by washing and waiting until evening, so these laws marked temporary states rather than permanent exclusion.
+    - Takeaway: The stated purpose is protective: to keep Israel from defiling the tabernacle where God lived among them.
+    - Takeaway: For prolonged conditions, an offering and atonement marked a clear end to the time of separation and a return to normal life.
+    - Theme: God's Presence — Israel is to be kept separate from uncleanness so they do not die by defiling the tabernacle among them.
+    - Theme: Ritual Purity — Anyone who touches the bed of a man with a discharge washes clothes, bathes, and stays unclean until evening.
+    - Theme: Restoration — When a woman's prolonged bleeding stops, she counts seven days and then brings two birds to the priest for atonement.
+  - **Leviticus 16**
+    - Main idea: After the death of Aaron's two sons, the LORD warns that Aaron may not enter behind the veil at any time he chooses, but only in the prescribed way with offerings and linen garments.
+    - Main idea: Aaron sprinkles the blood of a bull for himself and a goat for the people on and before the mercy seat, making atonement for the sanctuary, the tabernacle and the altar.
+    - Main idea: With the sanctuary cleansed, Aaron confesses Israel's sins over a live goat sent into the wilderness, and the day becomes a lasting yearly rest of self-denial for citizens and foreigners alike.
+    - Takeaway: God's presence was real and dangerous to approach carelessly; even the high priest could enter the inner room only once a year and on God's terms.
+    - Takeaway: Sin affected not only individuals but the very place where God dwelt among his people, which needed cleansing as well.
+    - Takeaway: After Aaron confesses all Israel's sins over the live goat, it carries them off to a land where no one lives, a vivid picture of wrongdoing being sent far away.
+    - Takeaway: The whole community, including foreigners living among them, joined in humbling themselves and resting from work, showing atonement was received rather than earned.
+    - Takeaway: The New Testament letter to the Hebrews draws on this day to explain Christ's work, though readers should first understand what it meant for Israel.
+    - Theme: Atonement — On that day the priest makes atonement to cleanse the people so they are clean from all their sins before the LORD.
+    - Theme: Removal of Guilt — Aaron lays both hands on the live goat, confesses all Israel's wrongdoing over it, and sends it into the wilderness.
+    - Theme: God's Holiness — Aaron must not enter behind the veil before the mercy seat whenever he likes, or he will die.
+- [ ] LEV 19:18 quoted by Jesus; mixed-seed/fabric application open. LEV 21 priestly defects = altar rules, not human worth.
+  - **Leviticus 19**
+    - Main idea: The LORD calls all Israel to be holy as he is holy, which includes honoring parents, keeping Sabbaths, rejecting idols and offering sacrifices properly.
+    - Main idea: Holiness shows up in leaving harvest edges for the poor, paying workers promptly, protecting the deaf and blind, judging fairly, and loving one's neighbor instead of holding grudges.
+    - Main idea: Further laws cover mixtures, fruit trees, pagan practices, respect for the elderly, loving foreigners as oneself, and using honest weights and measures.
+    - Takeaway: Holiness here is not only ritual; it is lived out in how people treat workers, the disabled, the poor and their neighbors.
+    - Takeaway: Love of neighbor is set against revenge and grudges; Jesus later quoted this command as central to God's law.
+    - Takeaway: Fair justice means showing favoritism to neither the poor nor the powerful, but judging every person rightly.
+    - Takeaway: Israel's own memory of being foreigners in Egypt was meant to shape their compassion toward immigrants living among them.
+    - Takeaway: The repeated reminder I am the LORD grounds each command in God's own character, so ethics flow from knowing who he is.
+    - Theme: Love of Neighbor — Instead of seeking revenge or nursing a grudge against fellow Israelites, each person must love their neighbor as themselves.
+    - Theme: Generosity — Farmers must not harvest to the very edges of their fields or pick up every fallen grape, leaving some for the poor and foreigner.
+    - Theme: Welcoming Foreigners — A foreigner living in the land is to be treated like a native and loved as oneself, since Israel once lived as foreigners in Egypt.
+  - **Leviticus 21**
+    - Main idea: Priests may become unclean through contact with the dead only for close family, and they must avoid certain mourning customs and marriages because they are holy to God.
+    - Main idea: The high priest faces stricter limits than other priests: no mourning customs, no contact with any corpse even for his parents, no leaving the sanctuary, and marriage only to a virgin of his own people.
+    - Main idea: Descendants of Aaron with physical defects may not offer sacrifices at the altar, yet they may still eat the holy and most holy food.
+    - Takeaway: Greater closeness to holy service brought stricter standards, showing that leadership among God's people carried added responsibility.
+    - Takeaway: The priests' holiness was meant to protect God's name from being treated as common.
+    - Takeaway: Priests with physical defects remained part of the priestly family and shared in the holy food, so they were not cut off from God's provision.
+    - Takeaway: The stated reason for keeping blemished priests from the vail and the altar is to keep the LORD's sanctuaries from being profaned, showing how carefully that holy space was guarded.
+    - Theme: Holy Service — Priests must be holy and not dishonor God's name, because they offer the LORD's food offerings.
+    - Theme: Inclusion — A priest with a defect may still eat the bread of his God, from both the holy and most holy portions.
+    - Theme: Greater Responsibility — The high priest, anointed with oil and dressed in sacred garments, must not uncover his head or tear his clothes in mourning.
+- [ ] GEN 1-3: no side on earth's age, day length, ch 1/2 relation, literal vs figurative Eden. 3:15 hint cautious.
+  - **Genesis 1**
+    - Main idea: Before anything else existed, God alone made the heavens and the earth, and his Spirit moved over the waters of a world that was still dark, shapeless and empty.
+    - Main idea: Over six days God speaks and things happen: he separates light from darkness, sky from sea, land from water, and then fills each space with plants, lights, fish, birds and animals.
+    - Main idea: On the sixth day God makes humanity, male and female, in his own image, blesses them, gives them care over the creatures and food to eat, and judges everything very good.
+    - Takeaway: The universe is not an accident or a battlefield of rival gods; it exists because one God chose to make it and is clearly in charge of it.
+    - Takeaway: God's word is powerful enough to bring things into being, which gives good reason to take seriously what he says to us now.
+    - Takeaway: Because every person bears God's image, both men and women have a dignity that no one has the right to erase or treat as cheap.
+    - Takeaway: The repeated verdict that creation is good pushes back against the idea that the physical world, our bodies, or ordinary life are worthless or unspiritual.
+    - Takeaway: People are given authority over the earth as a trust from the Creator who blessed it, which suggests our use of the world should reflect his care rather than mere appetite.
+    - Theme: Creation — The opening verse says the whole of heaven and earth had a beginning, and that God himself was the one who made it.
+    - Theme: Human Dignity — Verse 27 stresses that God made human beings, both male and female, to bear his own image and likeness.
+    - Theme: Goodness of Creation — After the sixth day God looks over everything he has made and declares the whole of it very good.
+- [ ] GEN 6:2-4 sons of God/giants open. GEN 7 global vs regional flood open.
+  - **Genesis 6**
+    - Main idea: As humanity multiplies, the sons of God take wives from among human daughters, mighty men of renown appear, and God says his spirit will not strive with people forever, setting their days at a hundred and twenty years.
+    - Main idea: God sees that every thought of the human heart is only evil and the earth is full of violence, and grieving that he made people, he resolves to destroy life on earth, yet Noah receives grace in his sight.
+    - Main idea: God tells Noah to build a large wooden ark, promises a covenant with him, and instructs him to bring his family, pairs of animals and food, and Noah does everything God commands.
+    - Takeaway: God's judgment is not cold or careless; the text says human evil grieved his heart, showing that sin wounds a God who cares.
+    - Takeaway: Violence is singled out as a reason for judgment, which shows how seriously God takes the harm people do to one another.
+    - Takeaway: In a corrupt world, one person can still live in a way that pleases God; Noah's standing came from God's favor and showed in a life that walked with him.
+    - Takeaway: Noah's careful, complete obedience to detailed instructions models trust that acts even when the reason is not yet visible.
+    - Theme: Human Sinfulness — God observes that human wickedness has grown huge and that every plan of the heart is constantly evil.
+    - Theme: Grace — Set against the coming destruction, verse 8 says Noah received favor in the LORD's sight.
+    - Theme: Obedience — Noah follows through on every instruction God has given him about building and filling the ark.
+  - **Genesis 7**
+    - Main idea: God calls Noah, whom he regards as righteous, into the ark with his household and tells him to take clean animals by sevens and others by pairs, giving a seven-day warning before forty days of rain.
+    - Main idea: When Noah is six hundred years old, he, his wife, his three sons, their wives and all the animals go into the ark, and the LORD himself shuts the door.
+    - Main idea: The flood swells for forty days until the ark floats above drowned mountains, every breathing creature on dry land perishes, and only Noah and those aboard survive through the long months of rising water.
+    - Takeaway: The seven-day pause before the rain shows that even when judgment is certain, God's timing is deliberate rather than impulsive.
+    - Takeaway: Noah's safety rests not only on his own effort in building but on God's action in shutting him in, a picture of protection that comes from God.
+    - Takeaway: The repeated stress on all creatures dying is meant to weigh on the reader; it shows how real and total the consequences of human corruption became.
+    - Takeaway: Noah's obedience appears twice in this chapter, suggesting that faithfulness is shown in steady follow-through, not a single moment of agreement.
+    - Theme: Divine Judgment — Every land creature that breathed was wiped out in the flood, including all people, except Noah and those with him.
+    - Theme: Protection — After the people and animals have gone into the ark as commanded, the LORD closes the door behind Noah.
+    - Theme: Righteousness — God tells Noah to enter the ark because, in that generation, he sees Noah as right with him.
+- [ ] GEN 10:25 open; peoples not linked to modern groups. GEN 11:7 "us" not interpreted.
+  - **Genesis 10**
+    - Main idea: The descendants of Japheth, Noah's son, spread out across the islands and lands of the nations, each group settling in its own territory with its own language.
+    - Main idea: Ham's line includes Cush, Mizraim, Phut and Canaan, as well as Nimrod, a famous mighty hunter whose kingdom began at Babel in Shinar, the land from which Asshur went out to build Nineveh.
+    - Main idea: Shem's descendants include Eber and his sons Peleg and Joktan, and the chapter closes by saying the nations of the world came from Noah's family after the flood.
+    - Takeaway: Every nation listed traces back to one family, a strong reminder that all peoples share a common origin and belong to one human story.
+    - Takeaway: The spread of peoples across the earth fulfills the blessing to be fruitful and fill the earth that God gave after the flood.
+    - Takeaway: Even a famous figure like Nimrod appears as one name among many families in this list, which keeps human fame in perspective within the larger story of the nations.
+    - Takeaway: Lists of names that seem dry to modern readers can show that God's story is grounded in real geography and real families, not detached from the world.
+    - Takeaway: Different languages, lands and families are described matter-of-factly, suggesting human diversity is part of how the world came to be after the flood.
+    - Theme: Nations — The closing verse says that the nations of the earth after the flood spread out from the families of Noah's sons.
+    - Theme: Human Power — Nimrod, a son of Cush, becomes a mighty figure on the earth and a famous hunter, and his kingdom starts with Babel and other cities in Shinar.
+    - Theme: Diversity — Ham's descendants are grouped by their families, languages, lands and nations.
+  - **Genesis 11**
+    - Main idea: Humanity, still sharing one language, settles on a plain in Shinar and sets about making bricks for a city and tower meant to win them renown and keep them together.
+    - Main idea: The LORD comes down to see the city, confuses their language so they cannot understand each other, and scatters them across the earth, so the place is called Babel.
+    - Main idea: A genealogy follows Shem's line down through Eber to Terah, whose household, including Abram, Sarai and Lot, sets out from Ur toward Canaan but stops and stays in Haran, where Terah dies.
+    - Takeaway: The builders wanted security and a reputation they could create themselves, which exposes how easily human projects become a way of relying on our own achievement instead of trusting God.
+    - Takeaway: The builders aimed for a tower reaching heaven, yet the text says the LORD came down to see it, a contrast that suggests no human project is beyond God's view.
+    - Takeaway: Human unity is not automatically good; when people unite around self-glory and defiance, God may disrupt their plans.
+    - Takeaway: Scattering was both judgment and a push toward filling the earth, the very thing the builders were trying to avoid.
+    - Takeaway: The chapter ends with a childless couple, Abram and Sarai, setting the stage for God to work through human weakness rather than human achievement.
+    - Theme: Pride — The people plan a city and a tower reaching to the sky so they can make themselves famous and stay together.
+    - Theme: God's Sovereignty — At Babel the LORD mixes up the language of the whole earth and spreads the people out across every land.
+    - Theme: Barrenness — Abram's wife Sarai cannot have children and remains childless.
+- [ ] GEN 12-13, 15, 17 promises kept to Abram's line; not modern land politics. GEN 12, 20 lies described.
+  - **Genesis 12**
+    - Main idea: God breaks into Abram's settled life with a summons to leave home for an unnamed land, attaching promises of a great nation, a respected name, and blessing that will reach every family on earth.
+    - Main idea: At seventy-five, Abram sets out with Sarai, Lot and their household to Canaan, where God promises the land to his offspring and Abram builds altars and calls on the LORD.
+    - Main idea: During a famine Abram goes to Egypt and, afraid for his life, has Sarai say she is his sister, so Pharaoh takes her until God strikes his household and Pharaoh sends Abram away.
+    - Takeaway: God's call to Abram came with a promise but without a map; following God often means taking the next step before seeing the whole route.
+    - Takeaway: From the start, God's plan for Abram's family reached beyond them to every family on earth, showing his concern for all peoples.
+    - Takeaway: Building altars as he travelled shows Abram making worship part of the journey, marking new places with God's name rather than his own.
+    - Takeaway: Abram had Sarai say she was his sister to protect himself, which put her at real risk and brought plagues on Pharaoh's house, an honest reminder that people of faith can act out of fear.
+    - Theme: Calling — The LORD instructs Abram to leave his homeland, his relatives and his father's household and go to a land God will show him.
+    - Theme: Blessing — God promises that through Abram every family of the earth will receive blessing.
+    - Theme: Fear — Worried the Egyptians will kill him to take his beautiful wife, Abram asks Sarai to claim she is his sister.
+- [ ] GEN 14 Melchizedek/tithing not developed. GEN 15:6 avoids justification debates.
+  - **Genesis 14**
+    - Main idea: Four eastern kings led by Chedorlaomer defeat a rebellious alliance of five kings, including those of Sodom and Gomorrah, and carry off goods and captives, among them Abram's nephew Lot.
+    - Main idea: Hearing the news, Abram arms three hundred eighteen trained men, attacks by night, and brings back Lot, the people and all the stolen goods.
+    - Main idea: Melchizedek, king of Salem and priest of the Most High God, blesses Abram and receives a tenth of everything, while Abram refuses to keep anything from the king of Sodom.
+    - Takeaway: Abram risked his own safety for a relative who had earlier taken the better land, showing loyalty that does not keep score.
+    - Takeaway: Melchizedek credits the victory to the Most High God, a reminder that success should lead to thanking God rather than praising ourselves.
+    - Takeaway: Abram's refusal to take Sodom's wealth shows a desire that God alone, not a corrupt king, would be seen as the source of his blessing.
+    - Takeaway: Even while refusing reward for himself, Abram made sure his allies received their fair share, combining personal integrity with fairness to others.
+    - Theme: Loyalty — When Abram learns his relative Lot has been captured, he arms his trained servants and chases the invaders as far as Dan.
+    - Theme: Gratitude — Melchizedek praises the Most High God for handing Abram's enemies over to him, and Abram gives him a tenth.
+    - Theme: Integrity — Abram swears he will take nothing from Sodom's king, not even a thread or sandal strap, so the king cannot claim he made Abram rich.
+  - **Genesis 15**
+    - Main idea: In a vision God tells Abram not to fear, and when Abram complains that a servant will inherit his estate, God shows him the stars and promises offspring just as numerous.
+    - Main idea: Abram believes the LORD, who counts his trust as righteousness, and when Abram asks how he can be sure of the land, God has him prepare animals for a covenant ceremony.
+    - Main idea: In a deep sleep and a dreadful darkness, Abram hears that his descendants will suffer four hundred years in a foreign land, then a smoking furnace and a flaming lamp pass between the pieces as God seals his land promise.
+    - Takeaway: Abram's honest complaint did not offend God; faith in Scripture can include direct questions about why promises seem delayed.
+    - Takeaway: Being right with God is linked here to trusting what God says, not to Abram's achievements, a point the New Testament later develops.
+    - Takeaway: God alone passes between the pieces, suggesting that the keeping of this covenant rests on him rather than on Abram.
+    - Takeaway: God reveals ahead of time that his people will suffer before the promise is fulfilled, showing that hardship does not mean his plan has failed.
+    - Theme: Faith — Abram trusts the LORD's promise, and God credits that trust to him as righteousness.
+    - Theme: Covenant Commitment — After dark a smoking furnace and a burning lamp pass between the split animals, and that day the LORD makes a covenant giving Abram's descendants the land from Egypt's river to the Euphrates.
+    - Theme: Timing — Abram's descendants will return to the land only in the fourth generation, because the Amorites' wrongdoing has not yet run its course and the nation oppressing Israel will be judged.
+- [ ] GEN 16 Hagar surrogacy described; v9 not to counsel staying in abuse. GEN 17 circumcision not compared to baptism.
+  - **Genesis 16**
+    - Main idea: After ten years in Canaan without children, Sarai gives her Egyptian servant Hagar to Abram as a wife, and Hagar becomes pregnant and begins to look down on Sarai.
+    - Main idea: Sarai blames Abram, who leaves Hagar in her hands, and Sarai treats Hagar so harshly that she runs away into the wilderness.
+    - Main idea: The angel of the LORD finds Hagar by a spring, tells her to return, promises many descendants and a son named Ishmael, and Hagar names the LORD as the God who sees her.
+    - Takeaway: Trying to force God's promise through human schemes created pain for everyone involved, a caution against taking shortcuts around God's timing.
+    - Takeaway: Abram's passive response to the conflict left a vulnerable woman exposed to mistreatment, showing how failing to act justly can be its own wrong.
+    - Takeaway: God personally sought out Hagar, a foreign servant with no power, showing that his care reaches those whom others use and discard.
+    - Takeaway: The name Ishmael carries the message that the LORD heard Hagar's suffering, so even her child's name became a reminder that God listens.
+    - Theme: Impatience — Believing the LORD has kept her from having children, Sarai urges Abram to sleep with her servant so she might have a family through her.
+    - Theme: God Sees — Hagar names the LORD who spoke with her as a God who sees, amazed that she has seen the one who watches over her.
+    - Theme: Compassion — The angel tells Hagar to name her son Ishmael because the LORD has heard her misery.
+  - **Genesis 17**
+    - Main idea: When Abram is ninety-nine, God Almighty appears and gives him a new name, Abraham, backing it with promises of many nations, kings among his line, and Canaan as a permanent home, all resting on God being their God.
+    - Main idea: God makes circumcision of every male, including those born in the household or bought, the lasting sign of the covenant, warning that anyone left uncircumcised has broken it.
+    - Main idea: God renames Sarai as Sarah and promises she will bear Isaac, which makes Abraham laugh; God blesses Ishmael too, and Abraham circumcises his household that same day.
+    - Takeaway: God's covenant is at its heart relational: he promises to be God to Abraham and his descendants, not merely to give them things.
+    - Takeaway: New names mark new identities; God reshapes how Abram and Sarai see themselves based on his promise rather than their present circumstances.
+    - Takeaway: Abraham's laughter shows that even a man of faith can find God's promises hard to believe, yet God patiently repeats and clarifies them.
+    - Takeaway: God hears Abraham's plea for Ishmael and blesses him too, showing that being outside the main covenant line does not place someone outside God's care.
+    - Theme: Covenant — God promises an everlasting covenant with Abraham and his descendants, pledging to be their God.
+    - Theme: Identity — God renames Abram as Abraham and Sarai as Sarah, calling them father and mother of nations long before any child of promise exists.
+    - Theme: Obedience — That very day Abraham circumcises Ishmael and every male in his household, just as God instructed.
+- [ ] GEN 19 Lot's offer and incest described; Sodom's sin wording — check. GEN 21 NT Hagar allegory not developed.
+  - **Genesis 19**
+    - Main idea: Lot takes two angelic visitors into his home in Sodom, but the men of the city surround the house demanding to assault them, and Lot shockingly offers his daughters instead before the angels strike the mob blind.
+    - Main idea: The angels warn Lot that the city will be destroyed; his sons-in-law laugh it off, Lot hesitates, and the angels pull his family out by the hand because the LORD is merciful to him.
+    - Main idea: Fire and brimstone from the LORD fall on Sodom, Gomorrah and the whole plain, Lot's wife looks back and becomes a pillar of salt, and Lot ends up afraid in a cave, where his daughters' scheme produces Moab and Ammon.
+    - Takeaway: The mob's violence against vulnerable guests shows the kind of evil that had been crying out to God, and it reveals how corrupt the city had become.
+    - Takeaway: Lot's offer of his own daughters is horrifying; the story records it honestly without approving it, showing how deeply living in Sodom had warped him.
+    - Takeaway: Lot was rescued while still dragging his feet, not because he was impressive, but because God was merciful and remembered Abraham.
+    - Takeaway: Lot's wife looking back is a sober warning about clinging to what God has called us to leave behind.
+    - Takeaway: The sad ending in the cave shows that escaping disaster does not automatically heal a family shaped by fear and a corrupt environment.
+    - Theme: Divine Judgment — The LORD sends burning sulfur and fire from heaven down on Sodom and Gomorrah.
+    - Theme: Mercy — As Lot lingers, the angels take hold of his hand and his family's hands and lead them out, because the LORD has compassion on him.
+    - Theme: Looking Back — Lot's wife, walking behind him, turns to look back and is turned into a pillar of salt.
+  - **Genesis 21**
+    - Main idea: Exactly as promised, Sarah gives birth to Isaac when Abraham is a hundred, Abraham circumcises him on the eighth day, and Sarah says God has brought her laughter.
+    - Main idea: At Isaac's weaning feast Sarah sees Ishmael mocking and demands Hagar and her son be sent away; God tells the distressed Abraham to agree, and in the desert God hears the boy and shows Hagar a well.
+    - Main idea: Abimelech asks Abraham for a sworn treaty, Abraham raises a dispute about a seized well, and they make a covenant at Beersheba, where Abraham calls on the everlasting God.
+    - Takeaway: Isaac's birth at the exact time God named shows that God's promises, however delayed, are fulfilled on his schedule.
+    - Takeaway: Sarah's laughter changes from disbelief to joy, showing how God's faithfulness can transform the way we respond to his promises.
+    - Takeaway: Abraham's grief over sending Ishmael away is real, reminding us that even God-guided decisions in a broken family can carry deep pain.
+    - Takeaway: God heard the cry of a boy left under a bush and gave water to a despairing mother, showing his care for those cast out from the main story.
+    - Takeaway: Abraham settled a conflict over a well by open conversation and a formal agreement, a practical example of resolving disputes honestly.
+    - Theme: Fulfillment — The LORD visits Sarah and does for her exactly what he had said he would do.
+    - Theme: Provision — God opens Hagar's eyes to see a well, and she fills her water skin and gives her son a drink.
+    - Theme: Joy — Sarah says God has made her laugh, and everyone who hears her news will laugh along with her.
+- [ ] GEN 22 one-time test God stopped, never a model. GEN 24 sign request not a decision method. GEN 25:23 election unsettled.
+  - **Genesis 22**
+    - Main idea: God tests Abraham by telling him to take his beloved only son Isaac to a mountain in Moriah and offer him as a burnt offering, and Abraham sets out early the next morning.
+    - Main idea: At the altar Abraham binds Isaac and raises the knife, but the LORD's angel halts him from heaven, and Abraham offers a nearby ram instead and names the place for the LORD's provision.
+    - Main idea: Swearing by himself, the LORD renews his promise of countless descendants and blessing for all nations through Abraham's offspring, and news arrives of Nahor's family, including Rebekah.
+    - Takeaway: Abraham's reply that God would see to the lamb shows trust that God would act, even when Abraham could not see how.
+    - Takeaway: God stopped Abraham before he harmed Isaac, and a ram was offered in the boy's place, so the test ended with the son alive and a substitute on the altar.
+    - Takeaway: The test revealed that Abraham held nothing back from God, not even the gift God had promised, which suggests that our deepest loyalty belongs to the Giver.
+    - Takeaway: The place name Abraham chose points to the LORD as the one who sees and supplies what is needed, a truth Abraham learned on the mountain itself.
+    - Theme: Testing — The command to take Isaac, Abraham's cherished only son, to a mountain in Moriah is framed from the very start as a test that God sets for him.
+    - Theme: Provision — Looking up, Abraham spots a ram trapped by its horns in a thicket and offers it in place of his son.
+    - Theme: Faith — Abraham tells his servants to wait while he and the boy go to worship and then come back to them.
+  - **Genesis 24**
+    - Main idea: Old and richly blessed, Abraham binds his chief servant by oath to find Isaac a wife among his own relatives, not the Canaanites, and insists that Isaac himself must never move back to the old homeland.
+    - Main idea: At a well near Nahor's town the servant prays for a specific sign, and before he finishes Rebekah arrives and offers water to him and all his camels, so he worships the LORD.
+    - Main idea: The servant retells the story to Laban and Bethuel, they recognize God's hand, Rebekah willingly agrees to go, and Isaac marries her, loves her and is comforted after his mother's death.
+    - Takeaway: Abraham's confidence that God would send his angel ahead shows faith grounded in God's past faithfulness to him.
+    - Takeaway: The servant prayed before acting and praised God immediately when the answer came, showing that prayer and thanksgiving belong together.
+    - Takeaway: Rebekah's offer to water ten thirsty camels shows a generous, hardworking character that goes beyond what was asked.
+    - Takeaway: Rebekah's family asked for her own consent, and she chose to go, so her willing decision matters in the story.
+    - Takeaway: Isaac's love for Rebekah brought comfort in his grief, a reminder that God can bring healing through new relationships after loss.
+    - Theme: Guidance — The servant praises the LORD for staying kind and faithful to Abraham and for leading him right to his master's relatives.
+    - Theme: Generosity — After giving the servant a drink, Rebekah offers to keep drawing water until his camels have had enough.
+    - Theme: Comfort — Isaac brings Rebekah into Sarah's tent, marries her and loves her, finding comfort after his mother's death.
+  - **Genesis 25**
+    - Main idea: Abraham has more sons through Keturah, gives everything to Isaac, dies at a ripe old age, and is buried by Isaac and Ishmael beside Sarah at Machpelah.
+    - Main idea: Ishmael's twelve sons become princes of tribes, just as God promised, and Ishmael dies at a hundred thirty-seven.
+    - Main idea: After Isaac prays for barren Rebekah, she bears twins who struggle even before birth; Esau grows into a hunter, Jacob a quiet tent-dweller, and the hungry Esau sells Jacob his birthright for stew.
+    - Takeaway: Isaac and Ishmael burying their father together suggests that shared grief can bring separated family members side by side.
+    - Takeaway: Ishmael's twelve princes show that God kept his word to Hagar's son, even though the covenant line ran through Isaac.
+    - Takeaway: Isaac's prayer for his wife and Rebekah's own seeking of the LORD both show people bringing personal struggles directly to God.
+    - Takeaway: Parental favoritism, with Isaac preferring Esau and Rebekah preferring Jacob, plants seeds of division the story will later reveal.
+    - Takeaway: Esau traded something of lasting value for a single meal, a warning about letting immediate cravings override what truly matters.
+    - Theme: Full Life — Abraham dies at a good old age, satisfied with his years, and is gathered to his people.
+    - Theme: Prayer — Isaac pleads with the LORD for his childless wife, and when Rebekah's pregnancy troubles her, she goes to ask the LORD, who explains that two nations are inside her.
+    - Theme: Short-Sightedness — Claiming he is about to die of hunger, Esau asks what good his birthright will do him and sells it to Jacob.
+- [ ] GEN 27, 30, 31 deceptions/surrogacy described, not endorsed; peeled rods not a method (31:9-12 credits God).
+  - **Genesis 27**
+    - Main idea: Aging and nearly blind, Isaac asks Esau to hunt and cook for him so he can bless him, but Rebekah overhears and plans for Jacob to take Esau's place.
+    - Main idea: Disguised in Esau's clothes and goatskins, Jacob lies repeatedly to his father, even invoking the LORD, and receives the blessing of abundance and authority over his brothers.
+    - Main idea: When Esau returns, he weeps bitterly at the stolen blessing, receives a lesser word from Isaac, and plans to kill Jacob, so Rebekah arranges for Jacob to flee to Laban.
+    - Takeaway: Favoritism runs through this family, with each parent backing a different son, and the result is suspicion, scheming and a household split down the middle.
+    - Takeaway: Jacob's lie included using the LORD's name to cover his deceit, a warning about how easily religious language can be bent to serve selfish aims.
+    - Takeaway: Esau's loud grief is treated seriously in the story; the pain of the one who was wronged matters and is not brushed aside.
+    - Takeaway: Deception brought Jacob what he wanted but also forced him to run from home, showing that sinful shortcuts carry costs that the schemers did not plan for.
+    - Takeaway: Isaac could not take back the spoken blessing, a reminder that words have weight and that families must live with the consequences of what they set in motion.
+    - Theme: Deception — Jacob tells his blind father that he is Esau the firstborn and claims the meal came quickly because the LORD helped him.
+    - Theme: Grief — Esau cries out with a loud, bitter cry and begs his father to bless him too after learning the blessing is gone.
+    - Theme: Consequences — Rebekah, hearing that Esau plans to kill Jacob, sends her younger son away to her brother Laban in Haran.
+- [ ] GEN 35:22 consent unclear. GEN 38 Tamar/Judah described; Onan = refusing duty; Matt 1:3.
+  - **Genesis 35**
+    - Main idea: God sends Jacob to Bethel, so Jacob tells his household to give up their foreign gods and purify themselves, and they travel safely as fear of God falls on nearby towns.
+    - Main idea: At Bethel God appears again, confirms the name Israel, and promises nations, kings and the land, and Jacob marks the place with a pillar and offerings.
+    - Main idea: Rachel dies giving birth to Benjamin near Bethlehem, Reuben sleeps with Bilhah, Jacob's twelve sons are listed, and Isaac dies and is buried by Esau and Jacob.
+    - Takeaway: Returning to God involved letting go of other gods and preparing in a practical way, which suggests that renewal often includes turning away from competing loyalties.
+    - Takeaway: Jacob remembered God as the one who answered him in distress and stayed with him on the road, showing how past faithfulness can fuel present worship.
+    - Takeaway: God repeated Jacob's new name and promises, reassuring him after the chaos of Shechem that the covenant still stood.
+    - Takeaway: Promise and pain sit side by side here: new birth comes with Rachel's death, and a family of twelve sons includes betrayal and grief.
+    - Theme: Renewal — Jacob tells his household to get rid of their foreign gods, wash, and put on fresh clothing before going up to Bethel.
+    - Theme: Covenant Promise — God introduces himself as God Almighty and promises that a nation, many nations, and kings will come from Jacob.
+    - Theme: Loss — Dying in a hard childbirth, Rachel names her son Ben-oni, but Jacob renames him Benjamin, and she is buried on the road to Bethlehem.
+  - **Genesis 38**
+    - Main idea: Judah leaves his brothers, marries a Canaanite woman, and has three sons; the LORD takes the lives of Er and Onan for their wickedness, leaving Tamar a widow twice over.
+    - Main idea: Judah sends Tamar home to wait for his son Shelah but never gives him to her, so she disguises herself by the road, and Judah sleeps with her, handing over his signet, bracelets and staff as a pledge.
+    - Main idea: When Tamar is found pregnant, Judah orders her burned until she produces his belongings, and he confesses she is more in the right; she gives birth to twins, Perez and Zerah.
+    - Takeaway: Judah's broken promise left Tamar stuck with no future in her community, showing how those in power can harm vulnerable people simply by neglecting their obligations.
+    - Takeaway: Judah was ready to punish Tamar harshly for what he himself had done, a sharp example of how easily we judge others more severely than ourselves.
+    - Takeaway: Judah's admission that Tamar was more righteous than he was marks a turning point, showing that honest confession is possible even after serious failure.
+    - Takeaway: The text does not praise every choice in this story, but God still works through a messy, broken family line, as the birth of Perez and Zerah shows.
+    - Takeaway: The LORD's judgment on Er and Onan shows that God takes wickedness and selfish refusal to care for others seriously, even inside the chosen family.
+    - Theme: Confession — When Tamar sends him the signet, bracelets and staff, Judah admits they are his and says she has acted more rightly than he, since he withheld Shelah.
+    - Theme: Injustice — Tamar disguises herself by the road to Timnah after seeing that Shelah is grown and she still has not been given to him in marriage.
+    - Theme: Hypocrisy — Told that Tamar is pregnant through prostitution, Judah orders that she be brought out and burned.
+- [ ] GEN 39 false accusation — no implication that accusations are generally false. GEN 42, 44 Joseph's test not over-explained; divining not approved.
+  - **Genesis 39**
+    - Main idea: Bought by Potiphar, an Egyptian officer, Joseph succeeds because the LORD is with him, and he is put in charge of the whole household, which God blesses for his sake.
+    - Main idea: Potiphar's wife repeatedly pressures Joseph to sleep with her; he refuses, calling it a great wrong and a sin against God, and finally flees, leaving his garment in her grasp.
+    - Main idea: She falsely accuses Joseph of assault, Potiphar throws him into the king's prison, and there the LORD again shows him kindness so the jailer puts him in charge.
+    - Takeaway: The LORD was with Joseph as a slave and as a prisoner, showing that God's presence does not depend on a person's status or circumstances.
+    - Takeaway: Joseph saw that betraying his master would be a sin against God, reminding us that wrongs against people are also wrongs before God.
+    - Takeaway: Sometimes faithfulness means leaving quickly; Joseph did not argue or linger but ran from the situation, even at personal cost.
+    - Takeaway: Doing right did not shield Joseph from injustice; the chapter honestly shows that integrity can lead to suffering in the short term.
+    - Theme: God With Us — In prison the LORD stays with Joseph, shows him kindness, and makes the jailer look on him with favor.
+    - Theme: Integrity — Joseph turns down his master's wife because Potiphar has withheld nothing from him except her, and he labels the act a great wickedness against God.
+    - Theme: False Accusation — Using the garment Joseph left behind, Potiphar's wife tells her husband that his Hebrew slave tried to assault her.
+  - **Genesis 42**
+    - Main idea: Because of the famine, Jacob sends ten sons to Egypt for grain but keeps Benjamin home, and the brothers bow before Joseph, the governor, without knowing who he is.
+    - Main idea: Joseph accuses them of spying, jails them three days, then keeps Simeon and demands they return with Benjamin, while the brothers admit their guilt over Joseph and he secretly weeps.
+    - Main idea: Their silver is found returned in their sacks, terrifying them, and back home Jacob refuses to let Benjamin go, grieving that he has already lost Joseph and Simeon.
+    - Takeaway: Joseph's boyhood dreams came true as his brothers bowed to him, showing that God's purposes can unfold quietly over many years.
+    - Takeaway: Under pressure the brothers immediately remembered Joseph's distress and their refusal to listen, showing how unconfessed guilt can stay alive for decades.
+    - Takeaway: Joseph turned away to weep, revealing that beneath his stern manner was deep emotion; tough exteriors can hide tender hearts.
+    - Takeaway: When the brothers found their money, they wondered what God was doing to them, showing how a troubled conscience reads events through fear.
+    - Takeaway: Jacob's lament that everything is against him is understandable but limited; the reader knows more is happening than he can see.
+    - Theme: Guilt — The brothers tell each other they are truly guilty for ignoring Joseph's anguish when he begged them, and that this is why trouble has come.
+    - Theme: Fulfillment — The brothers bow low to the governor of Egypt, and Joseph, who knows them at once, remembers the dreams of his youth now coming true.
+    - Theme: Hidden Tears — Overhearing his brothers' confession, Joseph turns away from them and weeps before returning to bind Simeon.
+- [ ] GEN 45, 50 providence not excusing sin. GEN 47 famine policy fairness debated. GEN 49:10 Shiloh debated; messianic reading careful (Rev 5:5).
+  - **Genesis 45**
+    - Main idea: Sending everyone else out, Joseph weeps loudly and tells his terrified brothers who he is, urging them not to be angry with themselves because God sent him ahead to save lives.
+    - Main idea: Joseph invites his father and family to live near him in Goshen during the remaining famine years, embraces Benjamin, and kisses and weeps over all his brothers.
+    - Main idea: Pharaoh generously supports the move, Joseph sends wagons and gifts, and Jacob, at first unable to believe the news, revives and decides to go see his son.
+    - Takeaway: Joseph saw God's hand at work even in his brothers' cruelty, showing that God can bring life-saving good out of evil without making the evil good.
+    - Takeaway: Forgiveness here is warm and personal: Joseph draws his brothers near, embraces them, and weeps, rather than offering a cold or distant pardon.
+    - Takeaway: Joseph's reminder not to quarrel on the way home shows realistic wisdom; reconciled families still need to guard their peace.
+    - Takeaway: Jacob's numb disbelief turning into revived hope reflects how hard it can be to believe good news after long grief.
+    - Theme: Providence — Joseph tells his brothers that God sent him ahead of them to keep their family alive through a great rescue.
+    - Theme: Forgiveness — Joseph asks his brothers to come close and tells them not to be distressed or angry with themselves for selling him.
+    - Theme: Restored Hope — When Jacob sees the wagons Joseph sent, his spirit revives and he declares that he will go see his living son before he dies.
+  - **Genesis 47**
+    - Main idea: Joseph presents five brothers and then Jacob to Pharaoh, who gives them Goshen; Jacob blesses Pharaoh and calls his 130 years few and full of hardship.
+    - Main idea: As famine deepens, the Egyptians trade money, then livestock, then land and themselves to Pharaoh for food, and Joseph sets a permanent tax of one fifth of the harvest.
+    - Main idea: Israel's family thrives in Goshen, and after seventeen years there, Jacob makes Joseph swear to bury him with his ancestors rather than in Egypt.
+    - Takeaway: An aging shepherd blessed the most powerful king of his day, a quiet reminder that God's blessing does not depend on worldly status.
+    - Takeaway: Jacob described his life as a pilgrimage marked by hard days, showing that people of faith can be honest about pain and disappointment.
+    - Takeaway: Desperate Egyptians thanked Joseph for saving their lives, yet they ended up dependent on Pharaoh; the chapter invites careful thought about power during crisis.
+    - Takeaway: Jacob's request to be buried in Canaan shows that his hope rested on God's promise of the land, not on comfort in Egypt.
+    - Takeaway: Israel's family grew and multiplied even in a foreign land, showing God's promise moving forward in an unexpected setting.
+    - Theme: Pilgrimage — Jacob tells Pharaoh that his 130 years of wandering have been few and hard compared with the lives of his fathers.
+    - Theme: Provision — Joseph settles his father and brothers in the best part of Egypt and keeps every member of the household supplied with food through the famine.
+    - Theme: Hope — Near death, Israel asks Joseph to promise that he will carry him out of Egypt and bury him with his fathers.
+  - **Genesis 49**
+    - Main idea: Jacob tells his sons what lies ahead, rebuking Reuben for sleeping with his father's concubine and cursing the violent anger of Simeon and Levi, who will be scattered.
+    - Main idea: Judah is pictured as a lion whose brothers will bow to him and from whom the ruler's scepter will not depart, while the other sons receive short, vivid sayings about their futures.
+    - Main idea: Joseph receives a rich blessing from the Mighty One of Jacob, and after asking to be buried in the cave of Machpelah, Jacob dies and is gathered to his people.
+    - Takeaway: Reuben, Simeon and Levi learn that past actions have lasting consequences, a sobering reminder that choices made in passion can shape a family's future.
+    - Takeaway: Jacob condemned the cruelty of Simeon and Levi rather than celebrating it, making clear that the massacre at Shechem was not a righteous act.
+    - Takeaway: Judah, who once failed badly, receives a royal future, showing that God's purposes can rest on people who have known failure and change.
+    - Takeaway: In the middle of his words, Jacob pauses to say he has waited for the LORD's salvation, showing that his ultimate hope was in God, not in his sons.
+    - Takeaway: Jacob credits Joseph's endurance under hostility to the hands of God, a hint that steadiness in the face of hatred is more often received than self-made.
+    - Theme: Consequences — Jacob condemns Simeon and Levi's fierce, cruel anger and says their descendants will be divided and scattered in Israel.
+    - Theme: Kingship — Jacob says the ruler's scepter will stay with Judah until the one called Shiloh comes, whom the peoples will obey.
+    - Theme: Waiting on God — In the midst of blessing his sons, Jacob declares that he has been waiting for the LORD to bring salvation.
+- [ ] GEN 50:16-17 reported instruction not verified.
+  - **Genesis 50**
+    - Main idea: Joseph weeps over his father and has him embalmed, then with Pharaoh's permission leads a large Egyptian and family procession to Canaan, mourns a week at Atad, and buries Jacob in Abraham's cave at Machpelah.
+    - Main idea: Fearing revenge now that Jacob is dead, the brothers ask forgiveness and offer to be slaves, but Joseph weeps, says he is not in God's place, and promises to care for them.
+    - Main idea: Joseph lives to 110, sees his great-grandchildren, and before dying assures his brothers that God will bring them to the promised land and asks that his bones be carried there.
+    - Takeaway: Joseph's tears and long mourning show that grief is a fitting response to losing someone we love, even for people of strong faith.
+    - Takeaway: The brothers still feared punishment years after being forgiven, showing how hard it can be to fully believe forgiveness is real.
+    - Takeaway: Joseph refused to take God's place as judge; he chose to leave final justice with God and to offer kindness instead of revenge.
+    - Takeaway: Joseph's last words look beyond Egypt to God keeping his promise to Abraham, Isaac and Jacob, ending Genesis with forward-looking hope.
+    - Theme: Providence — Joseph explains that the harm his brothers planned was turned by God toward a good result, the rescue of many lives, so he will not take revenge.
+    - Theme: Forgiveness — Joseph tells his brothers not to be afraid, promises to provide for them and their children, and speaks gently to them.
+    - Theme: Hope — Joseph assures his brothers that God will surely come to them and lead them up to the land promised to their fathers.
+
