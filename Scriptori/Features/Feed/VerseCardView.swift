@@ -253,6 +253,12 @@ struct VerseDock: View {
                         onEdit: beginEditing,
                         onDelete: { deleting = $0 }
                     )
+                    // Out of the way while typing, so a long note has the room. It keeps its
+                    // place, so the dock doesn't change height and the card behind doesn't move.
+                    .opacity(isEditingNote ? 0 : 1)
+                    .allowsHitTesting(!isEditingNote)
+                    .accessibilityHidden(isEditingNote)
+                    .animation(.smooth(duration: 0.2), value: isEditingNote)
                 }
                 if let editing {
                     HStack(spacing: 6) {
@@ -291,6 +297,9 @@ struct VerseDock: View {
             // Swiped on with something in the box: it's kept, on the card it was written under.
             commitDraft()
             isShowingThread = false
+        }
+        .onChange(of: isEditingNote) { _, typing in
+            if typing { isShowingThread = false }
         }
         .onChange(of: noteDraft) { _, text in
             if draftVerse == nil, editing == nil, !text.isEmpty { draftVerse = verse }
@@ -426,8 +435,10 @@ struct VerseDock: View {
     }
 }
 
-/// The notes on a card's verses, like the comments under a post: the newest shows in full,
-/// the rest fold behind "View all", and each can be edited or deleted from its menu.
+/// The notes on a card's verses, like the comments under a post. At rest it's the newest note,
+/// cut to two lines. Tapping that note (when it's cut short, or there are older ones), or "View
+/// all", opens every note in full in a panel that floats over the verses, so the dock keeps
+/// its height and the card behind doesn't move. Each note can be edited or deleted from its menu.
 private struct NoteThread: View {
     let notes: [VerseNotes.Note]
     let authorName: String
@@ -437,45 +448,84 @@ private struct NoteThread: View {
     let onEdit: (VerseNotes.Note) -> Void
     let onDelete: (VerseNotes.Note) -> Void
 
+    /// The newest note's height as shown (two lines at most) and in full, to tell whether it's
+    /// cut short.
+    @State private var shownHeight: CGFloat = 0
+    @State private var fullHeight: CGFloat = 0
+    private var isCutShort: Bool { fullHeight > shownHeight + 1 }
+    /// There's more to see: older notes, or the rest of the one note.
+    private var canOpen: Bool { notes.count > 1 || isCutShort }
+
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            if notes.count > 1 {
-                Button {
-                    withAnimation(.spring(duration: 0.3)) { isExpanded.toggle() }
-                } label: {
-                    HStack(spacing: 6) {
-                        Text(isExpanded ? "Hide notes" : "View all \(notes.count) notes")
-                        Image(systemName: "chevron.down")
-                            .font(.caption2.weight(.bold))
-                            .rotationEffect(.degrees(isExpanded ? 180 : 0))
-                    }
-                    .font(.footnote.weight(.semibold))
-                    .foregroundStyle(palette.secondaryForeground)
-                    .contentShape(.rect)
+        resting
+            .opacity(isExpanded ? 0 : 1)
+            .allowsHitTesting(!isExpanded)
+            .accessibilityHidden(isExpanded)
+            .overlay(alignment: .bottom) {
+                if isExpanded {
+                    opened.transition(.opacity.combined(with: .scale(scale: 0.96, anchor: .bottom)))
                 }
-                .buttonStyle(.plain)
             }
-            if isExpanded {
-                ScrollView {
-                    VStack(alignment: .leading, spacing: 14) {
-                        ForEach(notes) { post($0, lineLimit: nil) }
-                    }
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                }
-                .frame(maxHeight: 240)
-                .fixedSize(horizontal: false, vertical: true)
-                .scrollIndicators(.hidden)
-                .transition(.opacity.combined(with: .move(edge: .bottom)))
-            } else if let newest = notes.first {
-                post(newest, lineLimit: 2)
-                    .transition(.opacity)
+            .animation(.smooth(duration: 0.3), value: isExpanded)
+    }
+
+    private var resting: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            if notes.count > 1 { header(isOpen: false) }
+            if let newest = notes.first {
+                post(newest, lineLimit: 2, measuring: true, onTap: canOpen ? { isExpanded = true } : nil)
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, 4)
     }
 
-    private func post(_ note: VerseNotes.Note, lineLimit: Int?) -> some View {
+    /// Every note in full, newest first. One note closes on a tap, since it has no "Hide notes".
+    private var opened: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            if notes.count > 1 { header(isOpen: true) }
+            ScrollView {
+                VStack(alignment: .leading, spacing: 14) {
+                    ForEach(notes) { post($0, lineLimit: nil, onTap: notes.count == 1 ? { isExpanded = false } : nil) }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .frame(maxHeight: 240)
+            .fixedSize(horizontal: false, vertical: true)
+            .scrollIndicators(.hidden)
+        }
+        .padding(.horizontal, 4)
+        .padding(.horizontal, 8)
+        .padding(.top, 10)
+        .padding(.bottom, 6)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background {
+            // Opaque enough that the verses behind don't show through the notes.
+            ZStack {
+                RoundedRectangle(cornerRadius: 20, style: .continuous).fill(.regularMaterial)
+                RoundedRectangle(cornerRadius: 20, style: .continuous).fill(palette.colors[0].opacity(0.75))
+            }
+        }
+        .overlay { RoundedRectangle(cornerRadius: 20, style: .continuous).strokeBorder(palette.foreground.opacity(0.12)) }
+        .shadow(color: .black.opacity(0.18), radius: 12, y: 6)
+    }
+
+    private func header(isOpen: Bool) -> some View {
+        Button { isExpanded.toggle() } label: {
+            HStack(spacing: 6) {
+                Text(isOpen ? "Hide notes" : "View all \(notes.count) notes")
+                Image(systemName: "chevron.down")
+                    .font(.caption2.weight(.bold))
+                    .rotationEffect(.degrees(isOpen ? 180 : 0))
+            }
+            .font(.footnote.weight(.semibold))
+            .foregroundStyle(palette.secondaryForeground)
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+    }
+
+    private func post(_ note: VerseNotes.Note, lineLimit: Int?, measuring: Bool = false, onTap: (() -> Void)? = nil) -> some View {
         HStack(alignment: .top, spacing: 10) {
             Text(String(authorName.prefix(1)).uppercased())
                 .font(.caption.weight(.bold))
@@ -499,6 +549,17 @@ private struct NoteThread: View {
                     .foregroundStyle(palette.foreground)
                     .lineLimit(lineLimit)
                     .fixedSize(horizontal: false, vertical: true)
+                    .background(alignment: .topLeading) {
+                        if measuring {
+                            // The same text without a limit, unseen, to tell if two lines cut it short.
+                            Text(note.text)
+                                .font(.footnote)
+                                .fixedSize(horizontal: false, vertical: true)
+                                .hidden()
+                                .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { fullHeight = $0 }
+                        }
+                    }
+                    .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { if measuring { shownHeight = $0 } }
             }
             Spacer(minLength: 0)
             Menu {
@@ -514,6 +575,8 @@ private struct NoteThread: View {
             .accessibilityLabel("Note options")
         }
         .opacity(editingID == nil || editingID == note.id ? 1 : 0.5)
+        .contentShape(.rect)
+        .onTapGesture { onTap?() }
         .contextMenu {
             Button { onEdit(note) } label: { Label("Edit", systemImage: "pencil") }
             Button(role: .destructive) { onDelete(note) } label: { Label("Delete", systemImage: "trash") }
