@@ -116,8 +116,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "cannot afford a lamb",
-      "bring two doves or"
+      "bring two doves or",
+      "cannot afford a lamb"
      ],
      "EverydayScripture": [
       "who cannot afford a lamb"
@@ -262,22 +262,6 @@
     },
     "maxSeqSimToOriginal": 0,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "A woman who cannot afford a lamb may bring two turtledoves or two young pigeons instead, and the priest's atonement still leaves her clean.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "cannot afford a lamb"
-     ],
-     "EverydayScripture": [
-      "who cannot afford a lamb"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -334,8 +318,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the most holy place to",
-      "entered the most holy place"
+      "entered the most holy place",
+      "the most holy place to"
      ],
      "EverydayScripture": [
       "when the high priest"
@@ -356,12 +340,11 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Because the life of a creature is in its blood, the LORD has assigned that blood to the altar for atonement and forbids anyone to eat it.",
+    "text": "Blood may not be eaten because it carries the life of every creature, and God has appointed it for the altar as the means of atonement.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the life of a creature is in",
-      "because the life of"
+      "the life of every creature"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -437,22 +420,7 @@
   ]
  },
  "24": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "A fight in the camp involving a man with an Israelite mother and an Egyptian father ends with him misusing the LORD's name in a curse, and he is held in custody until the LORD's ruling is known.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "an israelite mother and an egyptian father",
-      "in custody until the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

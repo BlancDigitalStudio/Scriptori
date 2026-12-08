@@ -113,19 +113,6 @@
  "11": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The LORD tells Moses that Pharaoh will keep refusing so that more wonders can happen, and the chapter closes with the king's heart still firmly set against letting Israel leave.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "tells moses that pharaoh will"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 2,
     "text": "God made a clear distinction between Egypt and Israel so that everyone would know he treats his covenant people differently.",
@@ -219,21 +206,7 @@
   ]
  },
  "17": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Moses gives the place two names, Massah and Meribah, to mark how the people quarreled and put the LORD to the test by doubting whether he was with them.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "put the lord to the test"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -338,8 +311,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "and they ate and drank",
-      "saw the god of israel"
+      "saw the god of israel",
+      "and they ate and drank"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -381,12 +354,11 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "A woven veil hung to separate the holy place from the most holy place, where the ark of the testimony sat beneath the mercy seat.",
+    "text": "A woven veil hung on four pillars separates the holy place from the most holy place, where the ark with its mercy seat is kept.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "separate the holy place from the most holy place",
-      "the ark of the testimony"
+      "the holy place from the most holy place"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -545,7 +517,7 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The incense altar is built from gold-covered acacia wood with horns and carrying rings, and the craftsman also prepares the holy anointing oil and the pure fragrant incense.",
+    "text": "Bezalel also builds the small gold-covered incense altar with its carrying poles, and prepares the holy anointing oil and the pure fragrant incense.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -582,16 +554,12 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The bronze washing basin and its stand were made from the mirrors of the women who served at the entrance of the tent of meeting.",
+    "text": "The bronze washing basin and its stand were fashioned from the mirrors of the women who served at the tabernacle entrance.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "from the mirrors of the women who served at the entrance",
-      "of the tent of meeting",
+      "from the mirrors of the women who served at the",
       "basin and its stand"
-     ],
-     "EverydayScripture": [
-      "the tent of meeting"
      ]
     },
     "maxSeqSimToOriginal": 0,

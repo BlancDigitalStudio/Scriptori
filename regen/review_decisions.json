@@ -8950,6 +8950,17 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:0:cfb3bca5f9": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "from the mirrors of the women who served at the",
+     "basin and its stand"
+    ]
+   }
   }
  },
  "EXO.39": {
@@ -9243,6 +9254,61 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  }
+ },
+ "EXO.26": {
+  "themes.summary:0:4cb0d60aa1": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "GEN.24": {
+  "intro:0:5f45982fdc": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "servant to find a wife for isaac"
+    ]
+   }
+  }
+ },
+ "GEN.47": {
+  "themes.summary:1:95dff68166": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "brothers in the best part of"
+    ]
+   }
+  }
+ },
+ "EXO.37": {
+  "mainIdeas:2:eae1e342d6": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "anointing oil and the pure fragrant incense"
+    ]
+   }
+  }
+ },
+ "LEV.17": {
+  "themes.summary:0:4304c11583": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "the life of every creature"
+    ]
+   }
   }
  }
 }
