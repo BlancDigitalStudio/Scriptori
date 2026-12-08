@@ -431,3 +431,30 @@
 - EXO 28 Urim/Thummim unexplained. EXO 29 ear/thumb/toe not symbolized.
 - EXO 32 God relenting; Levites' killing — hard texts, not models. EXO 33 face to face vs face not seen kept as text has.
 - EXO 34:7 generations debated. EXO 38 mirrors of serving women kept literal. EXO 40 John 1:14 link omitted.
+
+## Leviticus
+- LEV 2 KJV "meat offering" = grain offering. LEV 10 strange fire unexplained. LEV 11 food-law rationale and Christian application open.
+- LEV 12 longer purification after a daughter — no reason guessed. LEV 13 "leprosy" covers various skin conditions/mould; handled with care.
+- LEV 15 discharges = ritual uncleanness, not sin. LEV 16 Hebrews link carefully; Azazel unsettled.
+- LEV 18, 20 sexual laws (incl. 18:22, 20:13) and penalties stated factually as covenant law; Christian application not settled.
+- LEV 19:18 quoted by Jesus; mixed-seed/fabric application open. LEV 21 priestly defects = altar rules, not human worth.
+- LEV 23 feast–Christ typology omitted. LEV 24 eye for eye not tied to Matt 5. LEV 25:44-46 slavery stated factually, called troubling.
+- LEV 26 blessings/curses = covenant terms for Israel. LEV 27 valuations not human worth; v29 cautious; tithe not applied today.
+
+## Genesis
+- GEN 1-3: no side on earth's age, day length, ch 1/2 relation, literal vs figurative Eden. 3:15 hint cautious.
+- GEN 4 offering acceptance reason not guessed; Lamech's wives described. GEN 5 lifespans reported, no dating.
+- GEN 6:2-4 sons of God/giants open. GEN 7 global vs regional flood open.
+- GEN 9:25-27 curse of Canaan — historic racist misuse avoided; 9:6 not applied to modern capital punishment.
+- GEN 10:25 open; peoples not linked to modern groups. GEN 11:7 "us" not interpreted.
+- GEN 12-13, 15, 17 promises kept to Abram's line; not modern land politics. GEN 12, 20 lies described.
+- GEN 14 Melchizedek/tithing not developed. GEN 15:6 avoids justification debates.
+- GEN 16 Hagar surrogacy described; v9 not to counsel staying in abuse. GEN 17 circumcision not compared to baptism.
+- GEN 19 Lot's offer and incest described; Sodom's sin wording — check. GEN 21 NT Hagar allegory not developed.
+- GEN 22 one-time test God stopped, never a model. GEN 24 sign request not a decision method. GEN 25:23 election unsettled.
+- GEN 27, 30, 31 deceptions/surrogacy described, not endorsed; peeled rods not a method (31:9-12 credits God).
+- GEN 32 wrestler identity debated. GEN 34 sexual assault handled with care; violence condemned (49:5-7) — sensitive.
+- GEN 35:22 consent unclear. GEN 38 Tamar/Judah described; Onan = refusing duty; Matt 1:3.
+- GEN 39 false accusation — no implication that accusations are generally false. GEN 42, 44 Joseph's test not over-explained; divining not approved.
+- GEN 45, 50 providence not excusing sin. GEN 47 famine policy fairness debated. GEN 49:10 Shiloh debated; messianic reading careful (Rev 5:5).
+- GEN 50:16-17 reported instruction not verified.
