@@ -266,6 +266,29 @@ public struct UserProfile: Codable, Hashable, Identifiable, Sendable {
         self.onboarding = onboarding
         self.updatedAt = updatedAt
     }
+
+    /// Only `id` is required. Everything else falls back to its default when it is missing or
+    /// can't be read (a field added later, an enum case this build doesn't know): an account
+    /// that fails to decode looks like no account at all, and must never be replaced by a blank one.
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        func value<T: Decodable>(_ key: CodingKeys) -> T? { (try? container.decodeIfPresent(T.self, forKey: key)) ?? nil }
+        self.init(
+            id: try container.decode(String.self, forKey: .id),
+            displayName: value(.displayName),
+            email: value(.email),
+            authProvider: value(.authProvider) ?? .email,
+            createdAt: value(.createdAt) ?? .distantPast,
+            streak: value(.streak) ?? StreakState(),
+            totalChaptersRead: value(.totalChaptersRead) ?? 0,
+            reflectionCount: value(.reflectionCount) ?? 0,
+            subscription: value(.subscription) ?? .free,
+            preferences: value(.preferences) ?? ReadingPreferences(),
+            plan: value(.plan) ?? PlanProgress(),
+            onboarding: value(.onboarding),
+            updatedAt: value(.updatedAt) ?? .distantPast
+        )
+    }
 }
 
 extension UserProfile {

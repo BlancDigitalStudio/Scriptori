@@ -345,6 +345,14 @@ final class AppModel {
         } catch {
             errorMessage = "Couldn't load today's reading. Please reinstall the app."
         }
+        if !AuthService.isFirebaseConfigured {
+            // Without GoogleService-Info.plist in the bundle, Sign in with Apple still works but
+            // only on this device, and nothing reaches Firestore: deleting the app loses it all.
+            syncLog.fault("Firebase is not configured: GoogleService-Info.plist is missing from the app bundle. Accounts and data are local only.")
+            #if DEBUG
+            errorMessage = "Firebase isn't configured (GoogleService-Info.plist is missing), so nothing is saved to your account. Deleting the app will erase all data."
+            #endif
+        }
         subscriptions.onStatusChange = { [weak self] status in self?.subscriptionChanged(status) }
         followStorefront()
         await subscriptions.start()
@@ -588,9 +596,18 @@ final class AppModel {
         if let fetched {
             account = fetched
         } else {
-            account = try? await sync.fetchAccount(userID: session.userID)
+            account = await fetchAccount(userID: session.userID)
         }
         let remote = account?.profile
+        // Without a copy on this device (a fresh install), a blank profile may only be made
+        // once the account is known to have none. A read that failed, or a document that
+        // couldn't be decoded, would otherwise be overwritten with an empty profile.
+        if local == nil, remote == nil, account?.exists != false, session.provider != .guest {
+            syncLog.error("Sign-in stopped: the account's profile couldn't be read (fetched: \(account != nil, privacy: .public))")
+            signOut()
+            errorMessage = "We couldn't load your account just now, so nothing was changed. Check your connection and sign in again."
+            return
+        }
         // Answers saved before sign-in: the `-demo` launch arguments, or onboarding finished on a
         // build where it came first.
         let pendingAnswers = Self.consumePending(OnboardingAnswers.self, key: PendingKey.answers)
@@ -637,13 +654,25 @@ final class AppModel {
         }
 
         // The account's copy is already this one most launches: sending it back is a wasted write.
-        await persistProfile(pushing: profile != remote)
+        // Only when the account's copy was read (or is known not to exist): one that couldn't
+        // be read may be newer than this device's, and pushing would overwrite it.
+        await persistProfile(pushing: remote.map { profile != $0 } ?? (account?.exists == false))
         audio.setSound(resolved.preferences.ambientSound)
         await loadToday(cloud: account.map { Cloud.fetched($0.reading) } ?? .unavailable)
         followCloudReading(userID: session.userID)
         checkWeeklyRecap()
         await notifications.refresh(for: resolved, engine: streakEngine)
         await retryPendingSync()
+    }
+
+    /// The account's document, tried twice: on a fresh install it is the only copy there is.
+    /// `nil` when it couldn't be read.
+    private func fetchAccount(userID: String) async -> CloudAccount? {
+        for attempt in 0..<2 {
+            if attempt > 0 { try? await Task.sleep(for: .seconds(1)) }
+            if let account = try? await sync.fetchAccount(userID: userID) { return account }
+        }
+        return nil
     }
 
     // MARK: Weekly recap

@@ -1,5 +1,8 @@
 import Foundation
+import OSLog
 import ScriptoriKit
+
+let syncLog = Logger(subsystem: "Scriptori", category: "sync")
 #if canImport(FirebaseFirestore)
 import FirebaseCore
 import FirebaseFirestore
@@ -30,6 +33,9 @@ struct CloudAccount: Sendable {
     /// `nil` when the document doesn't exist or isn't a readable profile.
     var profile: UserProfile?
     var reading: CloudReading
+    /// Whether the account has a document at all. One that exists without a readable
+    /// `profile` is not a new account: its data must not be replaced by a blank profile.
+    var exists = false
 }
 
 /// Several changes to the account's own document, sent as one write (a billed write each
@@ -89,14 +95,25 @@ struct FirestoreSync: ProfileSyncing {
     private var db: Firestore { Firestore.firestore() }
 
     func fetchAccount(userID: String) async throws -> CloudAccount {
-        Self.account(from: try await db.collection("users").document(userID).getDocument())
+        do {
+            return Self.account(from: try await db.collection("users").document(userID).getDocument())
+        } catch {
+            syncLog.error("Account fetch failed: \(String(describing: error), privacy: .public)")
+            throw error
+        }
     }
 
     private static func account(from snapshot: DocumentSnapshot) -> CloudAccount {
         // A profile that can't be read is treated as absent, as is one reading field that can't.
         var profile: UserProfile?
-        if snapshot.exists { profile = try? snapshot.data(as: UserProfile.self) }
-        return CloudAccount(profile: profile, reading: reading(from: snapshot.data() ?? [:]))
+        if snapshot.exists {
+            do {
+                profile = try snapshot.data(as: UserProfile.self)
+            } catch {
+                syncLog.error("Account profile couldn't be read: \(String(describing: error), privacy: .public)")
+            }
+        }
+        return CloudAccount(profile: profile, reading: reading(from: snapshot.data() ?? [:]), exists: snapshot.exists)
     }
 
     func push(profile: UserProfile) async throws {
