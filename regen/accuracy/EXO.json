@@ -4,26 +4,32 @@
   "contentHash": "1968d49f4771"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "7f5c2f76af98",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Says Moses is 'tending sheep' in Exodus 2; the chapter only has him watering the priest's daughters' flock (v17) and dwelling in Midian. Shepherding Jethro's flock first appears in ch. 3."
+    "action": "rewrite",
+    "note": "removed shepherding detail not in ch. 2 (v17 only waters the flock)",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "32a44fec9124"
+  ]
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "937b88c96890",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "States as settled that 'I AM' means God exists by himself and is not defined or limited by anyone else; the text only gives the name (vv14-15) and its meaning is debated, so this is a philosophical gloss presented as the text's teaching."
+    "action": "rewrite",
+    "note": "dropped philosophical gloss; states only what vv13-15 give",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "3e1ee6d8559b"
+  ]
  },
  "4": {
   "status": "ok",
@@ -42,20 +48,25 @@
   "contentHash": "14e379f9de28"
  },
  "8": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "8d7be36e94bb",
+  "resolutions": [
    {
     "field": "themes",
     "index": 0,
-    "problem": "Reverses the exchange: in vv9-10 Moses lets Pharaoh choose when the frogs go ('Glory over me: when shall I intreat?') and Pharaoh says 'To morrow'; the summary says Pharaoh let Moses name the day."
+    "action": "rewrite",
+    "note": "corrected: Moses gave Pharaoh the choice (vv9-10)",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    },
    {
     "field": "intro",
     "index": 0,
-    "problem": "Calls the third plague 'gnats'; the KJV says lice (vv16-18), and gnats looks borrowed from modern translations."
+    "action": "rewrite",
+    "note": "lice per KJV vv16-18",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "0a08872ec8bb"
+  ]
  },
  "9": {
   "status": "ok",
@@ -90,31 +101,39 @@
   "contentHash": "8d538a026a0e"
  },
  "17": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ffb784d74d85",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Says the altar name Jehovah-nissi means 'the LORD as his banner'; the KJV gives no meaning for the name (v15), so 'banner' is wording borrowed from modern translations."
+    "action": "rewrite",
+    "note": "removed name meaning not given in KJV v15",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "d7fac7977489"
+  ]
  },
  "18": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1fd6918aef2e",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "'hatred of bribes' is not in the KJV; v21 says 'hating covetousness' (borrowed modern wording)."
+    "action": "rewrite",
+    "note": "follows v21 hating covetousness",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    },
    {
     "field": "themes",
     "index": 1,
-    "problem": "'hated dishonest gain' paraphrases v21's 'hating covetousness' with modern-translation wording not in the KJV."
+    "action": "rewrite",
+    "note": "covetousness rendered as greed",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "81de1b058b1f"
+  ]
  },
  "19": {
   "status": "ok",
@@ -125,119 +144,161 @@
   "contentHash": "ced4f0663eb4"
  },
  "21": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "49175f77dac9",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Asserts the eye-for-eye rule 'was meant for judges and set a limit on punishment'; the text (vv22-25) does not say this, and the purpose/application of the lex talionis is interpreted differently, yet it is stated as fact."
+    "action": "rewrite",
+    "note": "removed contested claim about purpose and application of the rule",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "987677e68013"
+  ]
  },
  "22": {
   "status": "ok",
   "contentHash": "952bcf815b61"
  },
  "23": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "718b9b7537ba",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'bribery' glosses v8 'thou shalt take no gift'; KJV wording is 'gift', and 'bribery' looks borrowed from modern translations."
+    "action": "reject",
+    "note": "v8: a gift that blinds the wise and twists the words of the righteous in a court setting is what ordinary English calls a bribe; plain modern wording, not a translation borrowing",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "718b9b7537ba"
+  ]
  },
  "24": {
   "status": "ok",
   "contentHash": "a2a47330cf6e"
  },
  "25": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "05dac6eae346",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Uses 'bread of the presence' and 'lampstand'; the KJV says 'shewbread' and 'candlestick' (v30, v31), so this wording looks borrowed from modern translations. The intro repeats 'lampstand'."
+    "action": "rewrite",
+    "note": "replaced bread of the presence with KJV shewbread (vv23-30); lamp stand of vv31-37",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "112342b2a454"
+  ]
  },
  "26": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "41eb0348b188",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'acacia boards' is not KJV; the text says shittim wood (v15). Looks borrowed from modern translations."
+    "action": "reject",
+    "note": "acacia is the ordinary modern name for the shittim tree of v15; plain modern English, meaning unchanged",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    },
    {
     "field": "themes",
     "index": 1,
-    "problem": "'Fifty gold clasps' uses modern wording; KJV says taches of gold (v6)."
+    "action": "reject",
+    "note": "clasps is the ordinary modern word for the archaic taches of v6; meaning unchanged",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'lampstand' where the KJV has candlestick (v35)."
+    "action": "reject",
+    "note": "lampstand is the ordinary modern equivalent of candlestick (v35), an oil-lamp stand; meaning unchanged",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "41eb0348b188"
+  ]
  },
  "27": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "59b78122e65d",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'acacia wood' and 'bronze' are not KJV wording (shittim wood, brass, vv1-2); same in themes[0] and the intro. Looks borrowed from modern translations."
+    "action": "reject",
+    "note": "acacia (shittim) and bronze (brass) are ordinary modern equivalents for vv1-2; meaning unchanged",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "59b78122e65d"
+  ]
  },
  "28": {
   "status": "issues",
   "issues": [
    {
+    "field": "themes",
+    "index": 0,
+    "problem": "'breastpiece' is modern-translation wording (KJV: breastplate) [added from corrector report]"
+   }
+  ],
+  "contentHash": "0bfdb9428331",
+  "resolutions": [
+   {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'breastpiece' where the KJV has 'breastplate of judgment' (v15); themes[0] repeats it."
+    "action": "rewrite",
+    "note": "breastplate per KJV v15",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    },
    {
     "field": "themes",
     "index": 1,
-    "problem": "'turban' where the KJV has 'mitre' (vv37-39); modern-translation wording."
+    "action": "reject",
+    "note": "turban is the ordinary modern equivalent of mitre (vv37-39), a linen head wrap; meaning unchanged",
+    "at": "2026-12-08T18:19:15.378938+00:00"
    }
-  ],
-  "contentHash": "8c59b2f1ded4"
+  ]
  },
  "29": {
   "status": "ok",
   "contentHash": "006dfde8c099"
  },
  "30": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "6d1071955043",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "'bronze basin' where the KJV has a 'laver of brass' (v18); the intro and themes[1] repeat it. Modern-translation wording."
+    "action": "reject",
+    "note": "bronze basin is the ordinary modern equivalent of laver of brass (v18); meaning unchanged",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "6d1071955043"
+  ]
  },
  "31": {
   "status": "issues",
   "issues": [
    {
-    "field": "mainIdeas",
+    "field": "themes",
     "index": 0,
-    "problem": "Uses 'Bezalel' and 'Oholiab' (also in the intro) where the KJV has Bezaleel and Aholiab (vv2, 6), which looks borrowed from modern translations. Theme title 'Spiritual Gifts' brings in an NT category the chapter does not use."
+    "problem": "title 'Spiritual Gifts' imports a New Testament category; the chapter speaks of God filling craftsmen with wisdom and skill [added from corrector report]"
    }
   ],
-  "contentHash": "7b4fc7b58467"
+  "contentHash": "a4184575da3f",
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "KJV spellings Bezaleel and Aholiab (vv2, 6); intro and theme title Spiritual Gifts not open issues, not changed",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ]
  },
  "32": {
   "status": "ok",
@@ -248,75 +309,106 @@
   "contentHash": "9f0bf33fde6c"
  },
  "34": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "dd151717ec6d",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "Says Moses wears the veil when talking with the people. Vv33-35 have him speak to Israel unveiled, whatever the LORD commanded, and veil his face afterward until he goes in before the LORD again."
+    "action": "rewrite",
+    "note": "per vv33-35 he speaks unveiled, then veils",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "0f77c1a72cee"
+  ]
  },
  "35": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e47bc9963a09",
+  "resolutions": [
    {
     "field": "themes",
     "index": 0,
-    "problem": "Says the gifts came 'until all the work could be supplied'; the surplus and the order to stop giving are in ch. 36 (vv5-7), not here. Also 'Oholiab' is not the KJV spelling (Aholiab, v34)."
+    "action": "rewrite",
+    "note": "removed surplus detail that belongs to ch. 36",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "e0fecce663e7"
+  ]
  },
  "36": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b5376c49b341",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Claims the workers' 'honesty in reporting a surplus, instead of quietly keeping it' shows integrity; the text only says they told Moses the people had brought more than enough (v5) and never mentions a temptation to keep it. Also 'clasps' (kT[4]) is not KJV wording (taches)."
+    "action": "rewrite",
+    "note": "removed unsupported claim about temptation to keep the surplus",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "28c5502d6cb3"
+  ]
  },
  "37": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "775beafbd4a6",
+  "resolutions": [
    {
     "field": "themes",
     "index": 1,
-    "problem": "'acacia chest' where the KJV says shittim wood (v1); 'lampstand', 'cups, buds and blossoms' (themes[0], mainIdeas, intro) replace candlestick, bowls, knops and flowers (vv17-22). Modern-translation wording."
+    "action": "reject",
+    "note": "acacia is the ordinary modern name for shittim wood (v1) and chest is a plain word for the ark; meaning unchanged",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "775beafbd4a6"
+  ]
  },
  "38": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "2bbf5eb1b1da",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "'bronze', 'basin' and 'women who served at the tent's entrance' follow modern translations; the KJV has brass, laver, and women 'assembling' at the door (v8). The intro, themes[0], keyTakeaways[4] ('tent pegs' for pins) repeat this."
+    "action": "rewrite",
+    "note": "v8 women assembling, not serving; intro/themes/kT4 not open issues",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "97ade2fdfdde"
+  ]
  },
  "39": {
   "status": "issues",
   "issues": [
    {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "'headbands' — KJV bonnets (v28) are caps/headgear [added from corrector report]"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "'breastpiece' is modern-translation wording (KJV: breastplate) [added from corrector report]"
+   }
+  ],
+  "contentHash": "d6c8fee171f2",
+  "resolutions": [
+   {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Says Moses inspected the work 'before blessing it'; v43 says Moses blessed the people ('them'), not the work."
+    "action": "rewrite",
+    "note": "v43: Moses blessed them, the people",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "'tunics' and 'turbans' (also themes[2]) and 'breastpiece' (mainIdeas[0]) are not KJV wording (coats, mitre, breastplate, vv8, 27-28)."
+    "action": "rewrite",
+    "note": "KJV coats, mitre, bonnets (vv27-28)",
+    "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "contentHash": "11f1ce667cf1"
+  ]
  },
  "40": {
   "status": "ok",
