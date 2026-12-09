@@ -67,6 +67,12 @@ for c, op in new.items():
         if not t or t["summary"] is not None or t["title"] in keep or len(ch["themes"]) <= 1: errs.append(f"{c}: theme {i} cannot be removed"); continue
         H.append(json.dumps({"chapter": f"{b}.{c}", "field": "themes", "index": i, "old": t, "at": now, "reason": "revision-removed"}, ensure_ascii=False) + "\n")
         ch["themes"].pop(i)
+    for i in sorted(op.get("removeTakeaway", []), reverse=True):
+        fixes = " ".join(dirs.get(f"{b}.{c}", {}).get("fix", [])).lower()
+        if "remove" not in fixes or not 0 <= i < len(ch["keyTakeaways"]) or len(ch["keyTakeaways"]) <= 3:
+            errs.append(f"{c}: takeaway {i} can only be removed when an OWNER FIX asks for removal (and at least 3 remain)"); continue
+        H.append(json.dumps({"chapter": f"{b}.{c}", "field": "keyTakeaways", "index": i, "old": ch["keyTakeaways"][i], "at": now, "reason": "revision-removed"}, ensure_ascii=False) + "\n")
+        ch["keyTakeaways"].pop(i)
     for a in op.get("addTakeaway", []):
         if len(ch["keyTakeaways"]) >= 5 or not a.get("text", "").strip(): errs.append(f"{c}: cannot add takeaway"); continue
         ch["keyTakeaways"].append({"text": a["text"].strip(), "refs": a.get("refs", "")})

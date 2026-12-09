@@ -14,7 +14,7 @@ apply (KJV is the only source; original modern wording; accuracy; neutrality; no
    {"5": {"kjvRead": true, "note": "short note",
           "set": [{"field": "mainIdeas", "index": 1, "text": "...", "refs": "4-9"},
                   {"field": "themes", "index": 2, "title": "Mercy", "summary": "One full sentence...", "refs": "12"}],
-          "removeTheme": [], "addTakeaway": [{"text": "...", "refs": "10-14"}]}}
+          "removeTheme": [], "removeTakeaway": [], "addTakeaway": [{"text": "...", "refs": "10-14"}]}}
    JSON`
    Save every 2-4 chapters. If REJECTED, fix and resave (nothing was saved).
 
@@ -56,3 +56,5 @@ G. **Copyright:** fresh wording; no distinctive modern-translation renderings (e
 H. **Accuracy:** every statement must be supported by this KJV chapter. Don't change what is already good.
 Do not open study_guide/, other translations, regen/screening/ or regen/history/. Keep temp files in your own
 folder under regen/tmp/.
+
+If an OWNER FIX says to REMOVE a takeaway, use "removeTakeaway": [index] — do not replace it with a new one.

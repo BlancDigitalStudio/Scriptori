@@ -6,3 +6,7 @@
 - DEU 2, 3, 7, 13, 20 takeaways frame killings/death penalties as not a model for today — interpretive framing.
 - DEU 21, 22 (approved) — one takeaway each rewritten to name the hardness of how women were treated; confirm.
 - DEU 9, 30 — new "For Christians ... points ahead to" mercy takeaways.
+- LUK 7: owner asked to REMOVE the "critics" takeaway; reviser replaced it with a new Simon-the-Pharisee takeaway instead -> remove that replacement.
+- GEN 9: new takeaway carries an inline "*Note:" (owner request); ~60 words. GEN 4 (approved) adds Abel→Jesus link via Heb 12; GEN 3, 22 modest Christ links.
+- MRK 16:9-20 longer ending treated as part of chapter (as before).
+- GEN 34: owner asked to REMOVE the Jacob/Dinah takeaway; reviser replaced it (keyTakeaways[4], anger→God) -> remove that replacement.

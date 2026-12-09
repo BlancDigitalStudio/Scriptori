@@ -102,7 +102,7 @@ for f in sorted(glob.glob(str(ROOT / "study_guide/*.json"))):
                 fe.append(f"{n['id']}: unauthorized change to {k}")
         # round-2 owner authorizations: null themes may be explained or removed; takeaways may grow (max 5)
         if len(n["mainIdeas"]) != len(o["mainIdeas"]): fe.append(f"{n['id']}: mainIdeas count changed")
-        if not len(o["keyTakeaways"]) <= len(n["keyTakeaways"]) <= 5: fe.append(f"{n['id']}: keyTakeaways count outside allowed range")
+        if not min(3, len(o["keyTakeaways"])) <= len(n["keyTakeaways"]) <= 5: fe.append(f"{n['id']}: keyTakeaways count outside allowed range")
         nulls = sum(1 for t in o["themes"] if list(t.values())[0] is None)
         if not len(o["themes"]) - nulls <= len(n["themes"]) <= len(o["themes"]) or not n["themes"]: fe.append(f"{n['id']}: themes count outside allowed range")
         for z in n["themes"]:
