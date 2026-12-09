@@ -10,3 +10,6 @@
 - GEN 9: new takeaway carries an inline "*Note:" (owner request); ~60 words. GEN 4 (approved) adds Abel→Jesus link via Heb 12; GEN 3, 22 modest Christ links.
 - MRK 16:9-20 longer ending treated as part of chapter (as before).
 - GEN 34: owner asked to REMOVE the Jacob/Dinah takeaway; reviser replaced it (keyTakeaways[4], anger→God) -> remove that replacement.
+- LEV 1, 4, 16, 17, 20: Christian pointer takeaways added/rewritten (check tone). LEV 21 defects takeaway points to wider Bible. LEV 23 Sabbath neutral.
+- LEV 19:20-22, 21:9, 27:3-7, 27:29 not covered by any item (hard texts left unaddressed).
+- NUM 16: families swallowed (v27) not addressed (5 takeaways already). NUM 21, 25: judgment framed as specific moment, not pattern. NUM 30 vows takeaway "hard to read today". NUM 16, 19 Christian pointers.
