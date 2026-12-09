@@ -22,6 +22,10 @@ def flag_state(b, c, scr):
         if not d: un.append(f)
         elif d["decision"] == "human_review": human.append(f)
     return un, human
+def TEXTFIX(t):
+    for a, z in (("The text", "This chapter"), ("the text", "this chapter"), ("This text", "This chapter"), ("this text", "this chapter")):
+        t = re.sub(r"\b" + a + r"\b", z, t)
+    return t
 def to_json_fields(ch):
     return {"mainIdeas": [x["text"] for x in ch["mainIdeas"]], "keyTakeaways": [x["text"] for x in ch["keyTakeaways"]],
             "themes": [{x["title"]: x["summary"]} for x in ch["themes"]]}
@@ -62,6 +66,9 @@ if "--merge" in sys.argv:
                 new = to_json_fields(load(R / "generated" / f"{b}.json", {})[c])
                 for k in FIELDS:
                     if o[k] != new[k]: o[k] = new[k]; changed = True
+                for k in ("intro", "reflectionQuestion"):
+                    t = TEXTFIX(o[k])
+                    if t != o[k]: o[k] = t; changed = True
                 merged += 1
         if changed:
             open(f, "w", encoding="utf-8").write(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
@@ -91,11 +98,15 @@ for f in sorted(glob.glob(str(ROOT / "study_guide/*.json"))):
         seen[n["id"]] += 1
         if list(o.keys()) != list(n.keys()): fe.append(f"{n['id']}: key order/set changed")
         for k in o:
-            if k not in FIELDS and o[k] != n.get(k): fe.append(f"{n['id']}: unauthorized change to {k}")
-        for k in FIELDS:
-            if len(o[k]) != len(n[k]): fe.append(f"{n['id']}: {k} count changed")
-        for a, z in zip(o["themes"], n["themes"]):
-            if len(z) != 1 or (list(a.values())[0] is None) != (list(z.values())[0] is None): fe.append(f"{n['id']}: theme shape changed")
+            if k not in FIELDS and o[k] != n.get(k) and not (k in ("intro", "reflectionQuestion") and TEXTFIX(o[k]) == n.get(k)):
+                fe.append(f"{n['id']}: unauthorized change to {k}")
+        # round-2 owner authorizations: null themes may be explained or removed; takeaways may grow (max 5)
+        if len(n["mainIdeas"]) != len(o["mainIdeas"]): fe.append(f"{n['id']}: mainIdeas count changed")
+        if not len(o["keyTakeaways"]) <= len(n["keyTakeaways"]) <= 5: fe.append(f"{n['id']}: keyTakeaways count outside allowed range")
+        nulls = sum(1 for t in o["themes"] if list(t.values())[0] is None)
+        if not len(o["themes"]) - nulls <= len(n["themes"]) <= len(o["themes"]) or not n["themes"]: fe.append(f"{n['id']}: themes count outside allowed range")
+        for z in n["themes"]:
+            if len(z) != 1: fe.append(f"{n['id']}: theme shape changed")
         for k in ("mainIdeas", "keyTakeaways"):
             if any(not isinstance(x, str) or not x.strip() or placeholder.search(x) for x in n[k]): fe.append(f"{n['id']}: empty/placeholder {k}")
         if any(not list(t.keys())[0].strip() or (list(t.values())[0] is not None and (not list(t.values())[0].strip() or placeholder.search(list(t.values())[0]))) for t in n["themes"]):
