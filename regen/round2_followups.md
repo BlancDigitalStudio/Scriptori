@@ -1,0 +1,2 @@
+# Round-2 follow-ups (to handle after the revision pass)
+- MAT 19 keyTakeaways[0] (and MRK 10 equivalent): wording "concession ... brought some order to a society that had drifted from God's purpose" closely follows the commentary sentence the owner pasted from Bible Gateway ("accommodation to human weakness ... bring order in a society that had disregarded God's will"). Rewrite so the idea is expressed independently from the KJV text (Moses permitted it "because of the hardness of your hearts"; "from the beginning it was not so").
