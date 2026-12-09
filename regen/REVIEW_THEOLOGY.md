@@ -6,7 +6,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
 
 ## Part A — sensitive topics (read every one)
 
-- [ ] JAS 5: anointing/healing (5:14-16) read differently across traditions; no practice prescribed, no healing promised.
+- [x] JAS 5: anointing/healing (5:14-16) read differently across traditions; no practice prescribed, no healing promised.
   - **James 5**
     - Main idea: James warns wealthy oppressors that their hoarded riches are rotting and that the withheld wages of their field workers cry out to the Lord, who has heard.
     - Main idea: Believers are urged to wait patiently for the Lord's coming like a farmer awaiting rain, not grumbling against each other and following the example of the prophets and Job.
@@ -32,6 +32,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: God's People — Peter applies titles once tied to Israel, a chosen generation and royal priesthood, to scattered believers so that their lives would broadcast the praises of the God who called them.
     - Theme: Christ's Example — When insulted, Christ did not insult in return or threaten while suffering, but entrusted himself to the God who judges justly.
     - Theme: Atonement — Peter points to the tree where Jesus took the weight of our sins on himself as the reason believers can leave sin behind and live rightly, with his stripes bringing their healing.
+
+    - FIX: Cover slavery topic. Look up what pastor commentary is on bible-gateway and other reputable resources.
+
+
 - [ ] 1PE 3: wives/husbands (3:1-7) and spirits in prison/baptism (3:19-21) debated; cautious wording.
   - **1 Peter 3**
     - Main idea: Wives are encouraged to win unbelieving husbands through godly conduct and inner character rather than outward adornment, and husbands are told to honor their wives with understanding as fellow heirs of grace.
@@ -45,7 +49,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Inner Beauty — Peter moves the idea of adornment away from braided hair and gold to the hidden person of the heart, whose meek and quiet spirit God counts as very costly.
     - Theme: Blessing — Rather than trading evil for evil, believers are called to answer hostility with blessing, a calling that itself leads to inheriting a blessing.
     - Theme: Ready Witness — Believers should honor Christ as Lord in their hearts and always be ready to give a reason for their hope, gently and respectfully.
-- [ ] 2PE 3: 3:10-13 renewal vs destruction views; no end-times scheme presented.
+
+    - FIX: The main idea on wives is not clear - write more colloquially. 
+
+- [x] 2PE 3: 3:10-13 renewal vs destruction views; no end-times scheme presented.
   - **2 Peter 3**
     - Main idea: Peter writes to stir their memory of the prophets and apostles, warning that mockers will come in the last days, sneering that Christ's promised return has not happened.
     - Main idea: Peter explains that the Lord measures time differently and holds back judgment out of patience, wanting people to repent, yet the day of the Lord will still arrive unexpectedly, like a thief.
@@ -58,8 +65,8 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: God's Patience — Peter explains that what scoffers call slowness in keeping the promise is really the Lord's longsuffering, holding the door open for repentance.
     - Theme: New Creation — Beyond the fire that dissolves the present heavens, Peter says God's promise points to new heavens and a new earth where righteousness is at home.
     - Theme: Maturity — Peter's final instruction is that believers keep increasing in grace and in knowing Jesus Christ, the best protection against being swept away by error.
-- [ ] 3JN: v2 is a customary wish, not a prosperity promise.
-- [ ] JDG 5: violent victory song; Meroz curse and praise of Jael set in wartime context.
+- [x] 3JN: v2 is a customary wish, not a prosperity promise.
+- [x] JDG 5: violent victory song; Meroz curse and praise of Jael set in wartime context.
   - **Judges 5**
     - Main idea: Deborah and Barak sing praise to the LORD for Israel's victory, recalling how he marched out from Seir with earth and sky shaking before him.
     - Main idea: The song describes how dangerous life had become until Deborah arose, then honors the tribes who volunteered and questions those like Reuben, Dan and Asher who stayed home.
@@ -83,6 +90,9 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Revenge — Samson tells the Philistines that because of what they have done, he will take vengeance on them before he stops.
     - Theme: Complacency
     - Theme: Dependence — Desperately thirsty after the battle, Samson calls on the LORD, and God splits open a hollow place at Lehi so water flows out.
+
+    - FIX: Find a verse for complacency or replace with another theme with a verse
+
 - [ ] JDG 16: Samson's death/prayer mixed with revenge; narrated judgment, not a model.
   - **Judges 16**
     - Main idea: Samson visits a prostitute in Gaza, escapes an ambush at night by ripping out the city gate, and later falls in love with Delilah, whom Philistine rulers bribe to uncover his secret.
@@ -95,6 +105,9 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Temptation — Delilah kept pressing Samson with her words every day until his spirit was worn out almost to death.
     - Theme: Consequences — Waking up shaved, Samson expects to shake free as usual, unaware the LORD has left him, and the Philistines gouge out his eyes and set him grinding grain in a Gaza prison.
     - Theme: Prayer — Blind and mocked at Dagon's feast, Samson asks the Lord GOD to remember him and give him strength once more, and his final act kills more Philistines than his whole life had.
+
+    FIX: Change the takeaway "his hair growing back hints that failure was not the end of God's dealings with him" to "his hair growing back hints that God had not abandoned his imperfect servant.
+
 - [ ] JDG 19: rape and murder — sensitive for survivors; text condemns; v2 meaning debated.
   - **Judges 19**
     - Main idea: A Levite from Ephraim travels to Bethlehem to bring back his concubine, who had left him, and her father keeps delaying their departure with days of hospitality.
@@ -108,7 +121,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Hospitality — The old man welcomes the travelers, promises to meet all their needs, and urges them not to spend the night in the open square.
     - Theme: Moral Collapse — Worthless men of Gibeah surround the old man's house, pounding on the door and demanding the visiting man be brought out to them.
     - Theme: Injustice — Everyone who saw the pieces of the woman's body said nothing this evil had happened since Israel left Egypt and urged the nation to respond.
-- [ ] JOS 1: "prosperous/good success" (v8) = success in the mission, not wealth.
+
+    FIX: Rewrite the takeaway that says "which can comfort those whose own suffering has been ignored." I do not think that's the purpose of naming the evil. Look up for resources and fix this takeaway.
+
+- [x] JOS 1: "prosperous/good success" (v8) = success in the mission, not wealth.
   - **Joshua 1**
     - Main idea: After Moses dies, the LORD speaks to his assistant Joshua, ordering him to lead Israel across the Jordan into a land stretching from the desert and Lebanon to the Euphrates and the Mediterranean.
     - Main idea: The LORD assures Joshua of His lasting presence and repeatedly calls him to firm courage, tying his success to carefully keeping and constantly reflecting on the law Moses gave.
@@ -120,7 +136,8 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Courage — The LORD grounds His repeated call for Joshua to stand firm and not panic in one fact: wherever Joshua goes, his God goes along.
     - Theme: God's Word — The book of the law was meant to stay on Joshua's lips and in his thoughts day and night, because doing what it said was the route to a successful mission.
     - Theme: God's Presence — God promises Joshua that no enemy will be able to resist him for life, since the same God who stood by Moses will never walk away from him.
-- [ ] JOS 6, 8, 10: destruction of cities is a hard text; presented as a specific judgment, not a model.
+
+- [x] JOS 6, 8, 10: destruction of cities is a hard text; presented as a specific judgment, not a model.
   - **Joshua 6**
     - Main idea: The LORD tells Joshua that Jericho is already handed over and gives an unusual plan: march around the city once a day for six days with priests, trumpets and the ark.
     - Main idea: On the seventh day Israel circles the city seven times, the people shout at the trumpet blast, and the walls collapse so the army can go straight in.
@@ -146,7 +163,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: God's Purposes — Abner tells the elders that the LORD promised to rescue Israel from the Philistines through his servant David, so they should make David king.
     - Theme: Revenge — Joab draws Abner aside in Hebron's gate and stabs him in the belly to pay him back for killing Asahel.
     - Theme: Integrity — Because David fasts and grieves openly, all Israel recognizes that the king had not ordered Abner's death.
-- [ ] 2SA 6: Uzzah's death hard; Michal's childlessness not called a judgment.
+
+    - FIX: Replace "accuses Abner over Saul's concubine" to "accuses Abner sleeping with Saul's concubine"
+
+- [x] 2SA 6: Uzzah's death hard; Michal's childlessness not called a judgment.
   - **2 Samuel 6**
     - Main idea: David leads a joyful procession to bring the ark of God to Jerusalem on a new cart, but when the oxen stumble Uzzah grabs the ark and the LORD strikes him dead.
     - Main idea: Angry and afraid, David leaves the ark with Obed-edom for three months, and after hearing how the LORD blesses that household he brings it to Jerusalem with sacrifices and celebration.
@@ -172,7 +192,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Confrontation — After David's angry verdict on the rich man, Nathan tells him plainly that he is the man in the story.
     - Theme: Forgiveness — After David admits he sinned against the LORD, Nathan answers at once that the sin is taken away and that David himself will not be put to death.
     - Theme: Consequences of Sin — Nathan tells David that because he despised the LORD and took Uriah's wife, the sword will never leave his family.
-- [ ] 2SA 13: rape of Tamar — sensitive; Tamar blameless.
+
+    - FIX: Replace "the sword will never leave his family" with something more colloquial.
+
+- [x] 2SA 13: rape of Tamar — sensitive; Tamar blameless.
   - **2 Samuel 13**
     - Main idea: David's son Amnon becomes obsessed with his half-sister Tamar and, following his cousin Jonadab's scheme, pretends to be sick so she will be sent to him, then rapes her despite her pleas.
     - Main idea: Amnon's desire turns to hatred and he throws Tamar out; she mourns in torn robes, Absalom takes her in, and David is furious but does nothing.
@@ -198,7 +221,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Humility — David tells Abishai to leave Shimei alone and hopes the LORD will notice his misery and repay him with good for the cursing.
     - Theme: Hasty Judgment
     - Theme: Human Counsel — In those days Ahithophel's advice was treated as though someone had asked God directly, both by David and by Absalom.
-- [ ] 2SA 17: Ahithophel's suicide handled carefully.
+
+    - FIX: " humility under unfair criticism can be a form of trust." and "deeper pain can change how we weigh smaller offenses" need to be fixed more colloquially and need to be more simply stated.
+
+- [x] 2SA 17: Ahithophel's suicide handled carefully.
   - **2 Samuel 17**
     - Main idea: Ahithophel advises Absalom to strike David at once with twelve thousand men while he is tired, but Hushai persuades Absalom to wait and gather all Israel, because the LORD had planned to defeat Ahithophel's good advice.
     - Main idea: Hushai sends word through the priests' sons, who hide in a well in Bahurim to escape Absalom's men, and David crosses the Jordan safely; Ahithophel, rejected, goes home and takes his own life.
@@ -211,7 +237,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Pride
     - Theme: God's Sovereignty — Absalom and Israel's men prefer Hushai's advice because the LORD had determined to defeat Ahithophel's sound counsel and bring disaster on Absalom.
     - Theme: Generosity — Shobi, Machir and Barzillai bring food and supplies because they see that David's people are hungry, tired and thirsty in the wilderness.
-- [ ] 1SA 15: Amalekite destruction incl. children (v3) ethically difficult; God "repenting" (v11, 35) vs v29.
+- [x] 1SA 15: Amalekite destruction incl. children (v3) ethically difficult; God "repenting" (v11, 35) vs v29.
   - **1 Samuel 15**
     - Main idea: Samuel relays the LORD's order for Saul to wipe out Amalek completely; Saul warns the Kenites away and defeats the Amalekites, but keeps King Agag alive and holds back the best livestock.
     - Main idea: God tells Samuel he regrets making Saul king, and when Samuel confronts him, Saul claims obedience and blames the people, but Samuel declares that obeying matters more than sacrifice.
@@ -224,7 +250,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Obedience — Samuel asks whether the LORD prefers burnt offerings to obedience, declaring that listening to him is better than the finest sacrifice.
     - Theme: False Repentance — Saul's confession comes wrapped in excuses and requests, as he blames his fear of the people and then asks Samuel to protect his standing before the elders.
     - Theme: God's Constancy — Samuel calls the LORD the Strength of Israel, who does not lie or reverse himself the way a human does, so the kingdom torn from Saul will go to a better neighbor.
-- [ ] 1SA 31: Saul's suicide handled plainly and with care.
+- [x] 1SA 31: Saul's suicide handled plainly and with care.
   - **1 Samuel 31**
     - Main idea: The Philistines overpower Israel at Mount Gilboa, killing Jonathan and two other sons of Saul, and Saul is badly wounded by archers.
     - Main idea: When his armor-bearer refuses to kill him, Saul falls on his own sword, and his armor-bearer follows him in death; Israelites in nearby towns flee and the Philistines occupy them.
@@ -236,7 +262,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Tragic End — Saul, three of his sons and his armor-bearer all die on one day at Gilboa, closing the reign of Israel's first king in disaster.
     - Theme: Defeat — Seeing Israel's army flee and Saul and his sons dead, Israelites abandon their cities and the Philistines move in.
     - Theme: Loyalty — The brave men of Jabesh-gilead travel overnight to take down the bodies from the wall at Beth-shan, burn them and bury the bones, then fast for a week.
-- [ ] 1KI 18: killing of Baal prophets (v40) narrative within covenant law, not a model.
+- [x] 1KI 18: killing of Baal prophets (v40) narrative within covenant law, not a model.
   - **1 Kings 18**
     - Main idea: In the third year of drought, Elijah meets Obadiah, a God-fearing palace official who hid a hundred prophets from Jezebel, and sends him to bring Ahab.
     - Main idea: On Mount Carmel, Elijah challenges the people to stop wavering and proposes a test of fire, and Baal's prophets cry and cut themselves all day with no answer.
@@ -262,7 +288,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Inner Beauty — Peter moves the idea of adornment away from braided hair and gold to the hidden person of the heart, whose meek and quiet spirit God counts as very costly.
     - Theme: Blessing — Rather than trading evil for evil, believers are called to answer hostility with blessing, a calling that itself leads to inheriting a blessing.
     - Theme: Ready Witness — Believers should honor Christ as Lord in their hearts and always be ready to give a reason for their hope, gently and respectfully.
-- [ ] 2KI 1: fire on the soldiers (10-12) — God backing his word, not a model for revenge.
+
+    - FIX: The main idea on wives is not clear - write more colloquially. 
+
+- [x] 2KI 1: fire on the soldiers (10-12) — God backing his word, not a model for revenge.
   - **2 Kings 1**
     - Main idea: After King Ahaziah of Israel is injured in a fall, he sends messengers to ask Baal-zebub, the god of the Philistine city Ekron, whether he will recover.
     - Main idea: The angel of the LORD sends Elijah to intercept the messengers with a pointed question about why the king ignores Israel's God, and a verdict that Ahaziah will die.
@@ -274,7 +303,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: False Refuge — Elijah's challenge in verse 3 exposes how insulting it was for Israel's king to consult Ekron's god Baal-zebub as if Israel had no God to ask.
     - Theme: Humble Appeal — The third captain of fifty kneels before Elijah and asks for his men's lives, a sharp contrast to the two captains who barked orders.
     - Theme: Prophetic Authority — Ahaziah dies just as the LORD's word through Elijah had said, and Jehoram takes the throne because Ahaziah had no son.
-- [ ] 2KI 2:23-24: "little children" likely youths; bears passage handled carefully.
+- [x] 2KI 2:23-24: "little children" likely youths; bears passage handled carefully.
   - **2 Kings 2**
     - Main idea: As God prepares to take Elijah up in a whirlwind, the two prophets travel from Gilgal through Bethel and Jericho to the Jordan, and Elijah parts the river with his rolled-up cloak.
     - Main idea: Elisha asks for a double share of Elijah's spirit, sees Elijah taken up in a whirlwind with fiery chariot and horses, and parts the Jordan with Elijah's cloak.
@@ -287,7 +316,8 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Loyalty — Told three times to stay behind at Bethel, Jericho and the Jordan, Elisha swore by the LORD's life and his master's that he would not leave Elijah.
     - Theme: Passing Leadership — When Elisha strikes the Jordan with Elijah's fallen mantle and asks for Elijah's God, the river parts, showing the same LORD now works through him.
     - Theme: Restoration — Elisha throws salt into Jericho's spring and announces that the LORD has healed the waters so they bring no more death or barrenness.
-- [ ] 2KI 9-10: Jehu's violence/deceit not a model; 10:30 praise vs 10:29, 31.
+
+- [x] 2KI 9-10: Jehu's violence/deceit not a model; 10:30 praise vs 10:29, 31.
   - **2 Kings 9**
     - Main idea: Elisha sends a young prophet to secretly anoint the army commander Jehu as king of Israel and commission him to destroy Ahab's dynasty for Jezebel's murder of the prophets.
     - Main idea: Jehu races to Jezreel, kills King Joram of Israel with an arrow on Naboth's land, and has King Ahaziah of Judah struck down as he flees.
@@ -299,7 +329,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Divine Justice — Jehu orders Joram's body thrown onto Naboth's field, recalling the LORD's promise to repay Ahab there for Naboth's blood.
     - Theme: Fulfilled Prophecy — When only Jezebel's skull, feet and hands are found, Jehu recognizes Elijah's word that dogs would eat her in Jezreel.
     - Theme: Defiance — Jezebel paints her eyes, arranges her hair, and from the window taunts Jehu by comparing him to Zimri, who killed his master.
-- [ ] 2KI 16:3, 21:6: "pass through the fire" generally child sacrifice.
+- [x] 2KI 16:3, 21:6: "pass through the fire" generally child sacrifice.
   - **2 Kings 16**
     - Main idea: Ahaz becomes king of Judah and abandons David's example, following Israel's kings, offering his son in fire, and sacrificing at pagan shrines.
     - Main idea: When Syria and Israel attack Jerusalem, Ahaz declares himself Assyria's servant and pays its king with temple and palace silver and gold, and Assyria conquers Damascus.
@@ -311,7 +341,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Compromise
     - Theme: Misplaced Trust — Ahaz calls himself Assyria's servant, pays for help with silver and gold taken from the temple and palace, and Assyria then conquers Damascus and kills Rezin.
     - Theme: Corrupted Worship — Ahaz pushes the LORD's bronze altar off to the north side and orders Urijah to offer the daily sacrifices on his new Damascus-style altar.
-- [ ] NUM 12: identity of the Cushite wife left open.
+- [x] NUM 12: identity of the Cushite wife left open.
   - **Numbers 12**
     - Main idea: Miriam and Aaron criticize Moses over his Cushite wife and question whether the LORD speaks only through him, while the text notes Moses was the humblest man on earth.
     - Main idea: The LORD calls the three siblings to the tent and explains that he speaks to Moses directly and clearly, unlike other prophets, and asks why they were not afraid to criticize his servant.
@@ -336,7 +366,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Idolatry — Israel attached itself to Baal of Peor, eating sacrifices and bowing down to Moabite gods, and the LORD's anger burned.
     - Theme: Zeal — The LORD said Phinehas turned away his anger because Phinehas was jealous for God's honor among the people.
     - Theme: Priestly Covenant — The LORD rewarded Phinehas with his covenant of peace, a pledge that the priesthood would remain with him and his family line permanently.
-- [ ] NUM 31: killing of Midianite boys/women deeply troubling; presented as judgment tied to Peor.
+
+    - FIX: I don't understand the zeal theme. Rewrite the jealousy part.
+
+- [x] NUM 31: killing of Midianite boys/women deeply troubling; presented as judgment tied to Peor.
   - **Numbers 31**
     - Main idea: At the LORD's command, Moses sends twelve thousand men, a thousand from each tribe, with Phinehas the priest, to bring judgment on Midian; they kill its men, five kings and Balaam, and take captives and plunder.
     - Main idea: Moses is angry that the women were spared, since they had led Israel into sin at Peor on Balaam's advice, and he orders the killing of the boys and the women who had been with men, followed by seven days of purification.
@@ -349,7 +382,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Divine Judgment — Moses told the people to arm men to carry out the LORD's vengeance on Midian.
     - Theme: Ritual Purity — Returning soldiers must remain outside camp for a week and be cleansed on the third and seventh days, and captured goods are put through fire or water depending on the material.
     - Theme: Thanksgiving — When the count showed that not one soldier was missing, the officers gave gold jewelry to the LORD, and it was kept in the tabernacle as a reminder for Israel.
-- [ ] DEU 2, 3, 7, 20: destruction of Sihon/Og/Canaanite populations ethically hard; described, not commended.
+- [x] DEU 2, 3, 7, 20: destruction of Sihon/Og/Canaanite populations ethically hard; described, not commended.
   - **Deuteronomy 2**
     - Main idea: After long years circling Mount Seir, Israel is told to move north but not to fight Edom, Moab or Ammon, because God had already given those relatives their own lands.
     - Main idea: The thirty-eight years between Kadesh-barnea and the brook Zered end with the death of the entire generation of fighting men, just as God had sworn.
@@ -361,7 +394,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Faithful Provision — Moses points out that the LORD had watched over Israel's forty-year trek through the wilderness and blessed their work, which is why they could afford to pay Edom for food and water.
     - Theme: Divine Boundaries — Israel had to leave Moab alone because the Lord himself had assigned Ar to Lot's descendants, so other peoples' borders also rested on God's gift.
     - Theme: Judgment Fulfilled — Thirty-eight years passed from Kadesh-barnea to the brook Zered, until every fighting man of that generation had died as God had sworn.
-- [ ] DEU 7, 11, 28, 30: blessings/rain/restoration are covenant terms for Israel, not personal prosperity guarantees.
+- [x] DEU 7, 11, 28, 30: blessings/rain/restoration are covenant terms for Israel, not personal prosperity guarantees.
   - **Deuteronomy 7**
     - Main idea: Israel is commanded to destroy the seven nations of Canaan, avoid marrying them, and tear down their altars and idols so they will not be drawn into other gods.
     - Main idea: Moses explains that God chose Israel as his own people not because they were many, for they were the smallest, but simply because he loved them and kept his oath.
@@ -374,7 +407,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Gracious Choice — Israel's small numbers show that the Lord's choice of them sprang from his own love and his oath to their fathers, not from anything impressive about them.
     - Theme: Covenant Faithfulness — Moses describes the Lord as utterly reliable, a God whose covenant loyalty toward people who love and obey him stretches across a thousand generations.
     - Theme: Idolatry — Israel must burn the carved idols and not covet their silver or gold, since taking it would trap them in something God detests.
-- [ ] DEU 19: eye for eye limits judicial punishment; not personal revenge.
+- [x] DEU 19: eye for eye limits judicial punishment; not personal revenge.
   - **Deuteronomy 19**
     - Main idea: Israel must set apart three cities of refuge, with more later, where someone who killed a neighbor accidentally can flee from the avenger of blood.
     - Main idea: A deliberate murderer who runs to a refuge city must be handed back by the elders for justice, and no one may move a neighbor's ancient boundary marker.
@@ -386,7 +419,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Refuge — A man chopping wood whose axe head flies off and kills his neighbor may run to one of the refuge cities and live.
     - Theme: Innocent Blood
     - Theme: Truthfulness — If a witness is shown to have lied against his brother, the judges must do to him what he planned to do to the other man.
-- [ ] DEU 21: captive wife, rebellious son hard texts; v23 cited in Gal 3:13.
+- [x] DEU 21: captive wife, rebellious son hard texts; v23 cited in Gal 3:13.
   - **Deuteronomy 21**
     - Main idea: When an unsolved murder is found in a field, the elders of the nearest town must perform a ritual with a heifer and declare their innocence, asking God to forgive the land.
     - Main idea: Laws restrict how a man treats a captive woman he marries, protect the firstborn son of an unloved wife, and address a persistently rebellious son.
@@ -399,7 +432,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Innocent Blood — By washing their hands over the heifer, the nearest town's elders testified they had no part in the killing and asked the LORD not to charge the death against Israel.
     - Theme: Firstborn Rights — A man with two wives had to give the double share to his actual firstborn son, even when that son's mother was the wife he did not love.
     - Theme: Curse — A body hanged on a tree must not stay there overnight, since one who is hanged is cursed by God and would defile the land.
-- [ ] DEU 22: sexual-conduct laws sensitive (25-27 protects victim); v5 application debated.
+- [x] DEU 22: sexual-conduct laws sensitive (25-27 protects victim); v5 application debated.
   - **Deuteronomy 22**
     - Main idea: Israelites must return lost animals and property to their neighbors, help lift fallen animals, spare a mother bird, and build a railing around a flat roof.
     - Main idea: Several laws keep distinct categories apart, forbidding cross-dressing, mixed seed in vineyards, mixed plowing teams and mixed fabrics, and requiring tassels on clothing.
@@ -412,7 +445,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Neighborly Duty — Finding a neighbor's stray ox or sheep meant taking responsibility for it, even keeping it at home until the owner came looking, rather than acting as if it went unnoticed.
     - Theme: Safety — A new house needed a protective wall around its flat roof, so the owner would not carry guilt for a death if someone fell from it.
     - Theme: Protection of Victims — A betrothed woman attacked in the open country has done nothing deserving death, because she cried out and no one was there to rescue her.
-- [ ] DEU 24: divorce law discussed by Jesus (Matt 19, Mark 10); no settled position.
+- [x] DEU 24: divorce law discussed by Jesus (Matt 19, Mark 10); no settled position.
   - **Deuteronomy 24**
     - Main idea: A divorced woman who remarries may not later return to her first husband, and a newly married man is freed from war and duties for a year to bring his wife joy.
     - Main idea: Laws forbid taking a millstone as collateral or kidnapping a fellow Israelite, and require respecting the dignity of borrowers and paying poor workers the same day.
@@ -425,7 +458,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Workers' Rights — A poor hired worker must be paid his wages before sundown that same day, since he is counting on them.
     - Theme: Personal Responsibility — Parents are not to be executed for their children's crimes, nor children for their parents'; each dies for his own sin.
     - Theme: Gleaning — A forgotten sheaf in the field must be left for the foreigner, the orphan and the widow rather than collected.
-- [ ] DEU 28: siege cannibalism graphic.
+- [x] DEU 28: siege cannibalism graphic.
   - **Deuteronomy 28**
     - Main idea: If Israel faithfully obeys, God promises blessing in city and field, family, herds and harvests, victory over enemies, and a place of honor among the nations.
     - Main idea: If Israel disobeys, matching curses will follow: disease, drought, defeat, losing homes and families to others, and eventually exile to a foreign nation.
@@ -451,7 +484,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: God's Reliability — Moses opens the song by calling God the Rock, an image of unshakable dependability, and declares that nothing he does is crooked or unfair, so Israel should proclaim his greatness.
     - Theme: Ingratitude — Israel grew fat and rebellious, deserting the God who made them and treating the Rock of their salvation with contempt.
     - Theme: Divine Sovereignty — God declares there is no other god beside him; he puts to death and gives life, wounds and heals, and none can escape his hand.
-- [ ] 1CH 4: Jabez prayer (9-10) kept descriptive; no prosperity promise.
+
+    - FIX: Rewrite "Moses calls them the people's very life" more colloquially
+
+- [x] 1CH 4: Jabez prayer (9-10) kept descriptive; no prosperity promise.
   - **1 Chronicles 4**
     - Main idea: More of Judah's clans are listed, and in the middle the record pauses on Jabez, a man named for his mother's pain, who asked God for blessing and protection and was answered.
     - Main idea: Further Judah families are noted along with their trades, including craftsmen, linen workers and potters who worked for the king, plus Mered's marriage to Bithiah, Pharaoh's daughter.
@@ -463,7 +499,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Answered Prayer — The genealogy pauses to tell how Jabez, named for his mother's sorrow, brought his hopes for land and safety from harm to Israel's God and was answered.
     - Theme: Meaningful Work
     - Theme: Inheritance — Simeonites seeking pasture found wide, quiet, good land near Gedor and settled there, describing how the tribe gained room for its flocks.
-- [ ] 1CH 10: Saul's suicide described; "all his house died" (v6) vs genealogies in ch 8-9.
+- [x] 1CH 10: Saul's suicide described; "all his house died" (v6) vs genealogies in ch 8-9.
   - **1 Chronicles 10**
     - Main idea: Israel was routed by the Philistines on Mount Gilboa, where Saul's three sons died and the wounded Saul took his own life to avoid being abused by the enemy.
     - Main idea: The Philistines stripped Saul's body and displayed his armor and head in their temples, but brave men of Jabesh-gilead recovered the bodies, buried them and fasted seven days.
@@ -475,7 +511,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Seeking God — Saul consulted a medium and did not ask the LORD for guidance, which the text gives as a reason for his death.
     - Theme: Disobedience — Saul died for his unfaithfulness against the LORD, specifically for failing to keep the word the LORD had given.
     - Theme: Honor — When Jabesh-gilead hears what happened to Saul, its bravest men retrieve the royal bodies, bury the bones beneath an oak and fast for seven days.
-- [ ] 1CH 22, 28: prosperity/"not fail thee" promises applied to Solomon, not retargeted.
+- [x] 1CH 22, 28: prosperity/"not fail thee" promises applied to Solomon, not retargeted.
   - **1 Chronicles 22**
     - Main idea: David declared Ornan's site the place for the LORD's house and began gathering workers, stone, iron, bronze and cedar in huge quantities because Solomon was young.
     - Main idea: David tells Solomon he had hoped to build the temple himself but was refused because of the blood shed in war; Solomon, whose name suggests peace, would build it instead and be established as God's son.
@@ -487,7 +523,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Preparation — Knowing Solomon was young and the LORD's house had to be magnificent, David stockpiled materials before he died.
     - Theme: Peace — God promised David a son who would be a man of rest, named Solomon, under whom Israel would have peace and quiet.
     - Theme: Courage — David urged Solomon to keep the LORD's laws given through Moses and to be strong and brave without fear or discouragement.
-- [ ] PSA 129, 137 (7-9), 139 (19-22), 140 (9-11), 149 (6-9): imprecations/judgment presented as honest lament or historical setting, not license for revenge/violence.
+- [x] PSA 129, 137 (7-9), 139 (19-22), 140 (9-11), 149 (6-9): imprecations/judgment presented as honest lament or historical setting, not license for revenge/violence.
   - **Psalms 129**
     - Main idea: Israel is invited to recall how often enemies have attacked it since its earliest days, yet those enemies never finally won.
     - Main idea: The nation's suffering is pictured as plowmen cutting long furrows across its back, but the righteous LORD has cut the ropes of the wicked.
@@ -511,7 +547,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Prophetic Praise — Jeduthun directs his six sons as they prophesy with the harp, a ministry aimed at thanking and honoring the LORD, alongside Asaph's and Heman's families.
     - Theme: Equality — The musicians cast lots for their duties, small and great alike, teacher and pupil together.
     - Theme: Skill — Together with relatives trained in songs for the LORD, the skilled musicians numbered two hundred eighty-eight.
-- [ ] JOB 31: self-curse oaths are an ancient legal form.
+
+    FIX: For this main idea "Heman, the king's seer, had fourteen sons and three daughters who served in music under their father, and in all 288 trained musicians served." be safe and say something like all of his sons, and possibly daughters.
+
+- [x] JOB 31: self-curse oaths are an ancient legal form.
   - **Job 31**
     - Main idea: Job lists possible sins, including lust, deceit and adultery, and calls down curses on himself if he has done any of them, inviting God to weigh him fairly.
     - Main idea: He insists he treated servants as equals before their common Maker, fed the poor and orphans, clothed the needy, and refused to trust in wealth or worship the sun and moon.
@@ -524,7 +563,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Purity — Job says he bound his eyes by a covenant not to gaze at a young woman, and he accepts judgment if his heart ever followed his eyes or he lurked at a neighbor's door.
     - Theme: Human Dignity — Job asks whether the same God who formed him in the womb did not also form his servant there.
     - Theme: Generosity — Job claims that the poor were warmed by the fleece of his sheep and blessed him for it.
-- [ ] EST 9: violence presented as recorded; self-defense and no plunder stressed.
+- [x] EST 9: violence presented as recorded; self-defense and no plunder stressed.
   - **Esther 9**
     - Main idea: On the day the Jews' enemies hoped to destroy them, the situation is reversed; officials help the Jews, who defend themselves and defeat those who sought their harm.
     - Main idea: At Esther's request a second day is granted in Shushan and Haman's sons are hanged, while across the provinces the Jews refrain from taking any plunder.
@@ -537,7 +576,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Reversal — The thirteenth of Adar was the day enemies expected to overpower the Jews, and the later festival marks the month that sorrow and mourning flipped into celebration and gift-giving.
     - Theme: Remembrance — These days of Purim were to be remembered and kept by every generation, family, province and city, never fading from their descendants.
     - Theme: Generosity — Mordecai calls the Jews to mark the month that turned from mourning to joy with feasts, gifts to one another and gifts for the poor.
-- [ ] JER 48:47, 49:6, 39 no end-times applications. JER 51 battle axe identity debated; vengeance left to God.
+- [x] JER 48:47, 49:6, 39 no end-times applications. JER 51 battle axe identity debated; vengeance left to God.
   - **Jeremiah 48**
     - Main idea: Jeremiah announces the destruction of Moab town by town, saying its trust in its own works and wealth will fail and its god Chemosh will go into exile.
     - Main idea: Moab has lived undisturbed like wine left on its sediment, but its comfort will be shaken, its strength broken and its pride exposed for mocking Israel and exalting itself against God.
@@ -561,7 +600,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Creator's Power — Before announcing Babylon's fall, the prophet points to the LORD as the one whose strength and skill formed the earth and the heavens, and whose voice stirs up storms and rain.
     - Theme: Futility of Idols — Every metalworker is shamed by his carved image, because his cast idol is a lie with no breath in it.
     - Theme: God's Vindication — God tells Jerusalem he will plead her case, take vengeance for her, and dry up Babylon's sea and springs.
-- [ ] LAM 4:10 cannibalism handled carefully; v20 anointed = Judah's king. LAM 5 unresolved ending kept.
+- [x] LAM 4:10 cannibalism handled carefully; v20 anointed = Judah's king. LAM 5 unresolved ending kept.
   - **Lamentations 4**
     - Main idea: The poet contrasts Zion's former glory with its present ruin: precious people treated like cheap pottery, children begging for bread, and the once well-fed lying in garbage.
     - Main idea: The LORD's anger has burned Zion to its foundations, something the world's kings never thought possible, and the poet links it to prophets and priests who spilled innocent blood.
@@ -584,7 +623,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Remembrance — The prayer opens by asking the LORD to take notice of the shame his people carry, then names the inheritance and houses that strangers now hold.
     - Theme: God's Reign — The LORD remains forever, and his throne lasts from one generation to the next.
     - Theme: Renewal — The closing verses ask God to bring the people back to himself and refresh their days as in the past, yet the book ends on the fear that he may have utterly rejected them.
-- [ ] ISA 53: Christ link as NT's reading (Acts 8, 1 Pet 2, Matt 8:17, Luke 22:37, John 12:38); Jewish reading = Israel noted; v5 not a physical-healing promise.
+- [x] ISA 53: Christ link as NT's reading (Acts 8, 1 Pet 2, Matt 8:17, Luke 22:37, John 12:38); Jewish reading = Israel noted; v5 not a physical-healing promise.
   - **Isaiah 53**
     - Main idea: The servant grows up unimpressive and unwanted, a man familiar with grief whom people despised and turned away from, assuming God was punishing him.
     - Main idea: In fact he was crushed for the wrongs of others; while everyone wandered like lost sheep, the LORD laid their guilt on him, and he went silently like a lamb to slaughter.
@@ -597,7 +636,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Substitution — The servant was pierced for others' rebellion and crushed for their guilt, and his wounds bring them healing and peace.
     - Theme: Rejection — He was looked down on and turned away by people, a man of sorrow whom others refused even to look at.
     - Theme: Intercession — Because the servant poured out his life and was counted among lawbreakers, he carries the sin of many and pleads for those who rebelled.
-- [ ] EZR 10 themes[0] "Hope": covers Shechaniah's proposal to send away foreign wives and children — needs careful look.
+- [x] EZR 10 themes[0] "Hope": covers Shechaniah's proposal to send away foreign wives and children — needs careful look.
   - **Ezra 10**
     - Main idea: As Ezra weeps and prays before the temple, a large crowd gathers, and Shechaniah confesses the people's sin and proposes a covenant to send away the foreign wives and their children.
     - Main idea: Ezra fasts in mourning, and a summons calls all returned exiles to Jerusalem within three days, where they sit trembling in heavy rain as Ezra calls them to confess and separate.
@@ -609,7 +648,8 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Hope — Shechaniah from Elam's family owns the people's guilt in marrying foreign wives yet insists Israel still has hope, and he proposes a covenant to act on it by the law.
     - Theme: Repentance — Ezra tells the gathered men to confess to the LORD God of their fathers and do what pleases him by separating from the peoples of the land.
     - Theme: Accountability — Priests from Jeshua's family pledge to send away their wives and, admitting guilt, offer a ram as a guilt offering.
-- [ ] PSA 69: NT uses (v9 John 2:17/Rom 15:3; v21; vv22-23 Rom 11:9-10; v25 Acts 1:20); v5 confession; curses as honest prayer.
+
+- [x] PSA 69: NT uses (v9 John 2:17/Rom 15:3; v21; vv22-23 Rom 11:9-10; v25 Acts 1:20); v5 confession; curses as honest prayer.
   - **Psalms 69**
     - Main idea: The psalm opens as an emergency cry, with the speaker feeling like he is drowning in deep water and mud, worn out from praying while a huge number of people hate him for no reason.
     - Main idea: He admits his own failings to God, yet says much of his disgrace comes from devotion to God's house, which has made him a stranger to family and a joke to drunks.
@@ -622,7 +662,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Overwhelming Distress — The psalmist pictures his trouble as water rising to his neck and mud with no footing beneath him, showing how crushing his distress feels.
     - Theme: Zeal for God — His passion for God's house has consumed him, and the insults aimed at God have landed on him instead.
     - Theme: Thanksgiving — Praising God's name in song and thanks is said to please the LORD more than offering a full-grown ox or bull.
-- [ ] PSA 94: vengeance left to God; v11 in 1 Cor 3:20. PSA 95:7-11 in Heb 3-4. PSA 100:3 textual alternative.
+- [x] PSA 94: vengeance left to God; v11 in 1 Cor 3:20. PSA 95:7-11 in Heb 3-4. PSA 100:3 textual alternative.
   - **Psalms 94**
     - Main idea: The psalmist calls on God, the judge of the earth to whom vengeance belongs, to act against proud people who crush God's people and murder widows, foreigners and orphans.
     - Main idea: He rebukes those who think God does not notice, argues that the maker of ear and eye must hear and see, and calls blessed those whom God disciplines.
@@ -656,8 +696,8 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Identity — Since the LORD himself is God and made us, we did not make ourselves; we belong to him like sheep in his pasture.
     - Theme: Thanksgiving — Worshipers are invited to come through his gates with thanks and into his courts with praise.
     - Theme: Goodness — The reason for thanks is that the LORD is good, his mercy never runs out and his truth lasts through all generations.
-- [ ] ECC: Preacher's identity debated; "vanity" = breath; despairing statements part of the search; death passages not used for afterlife doctrine; 5:6 angel/messenger; 7:16-17 debated; 7:26-28 not verdict on women; 8:2-5 practical; 10:19 observation; 11:1 readings vary; 12:2-6 interpretive.
-- [ ] EZK 5:10, 9, 16, 22, 23: graphic siege/judgment/sexual allegory handled with restraint; female imagery = city.
+- [x] ECC: Preacher's identity debated; "vanity" = breath; despairing statements part of the search; death passages not used for afterlife doctrine; 5:6 angel/messenger; 7:16-17 debated; 7:26-28 not verdict on women; 8:2-5 practical; 10:19 observation; 11:1 readings vary; 12:2-6 interpretive.
+- [x] EZK 5:10, 9, 16, 22, 23: graphic siege/judgment/sexual allegory handled with restraint; female imagery = city.
   - **Ezekiel 5**
     - Main idea: Ezekiel shaves his head and beard, divides the hair into thirds to burn, strike with a sword and scatter, and saves a few strands, some of which are later burned.
     - Main idea: God explains that Jerusalem, placed among the nations, has rebelled against his laws even more than its neighbors and has defiled his sanctuary.
@@ -669,7 +709,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Divine Justice — The hair Ezekiel shaves is split in three to show that a third of Jerusalem dies by plague and famine, a third by the sword, and a third is scattered.
     - Theme: Accountability — Jerusalem, set by God among the nations, turned his laws into wickedness more than the countries around her.
     - Theme: Holiness — Because Jerusalem defiled God's sanctuary with detestable things, he declares he will not spare or pity the city.
-- [ ] EZK 20:25-26 difficult. EZK 21:27 messianic reading unsettled; vv10, 13 obscure. EZK 24 nothing added about his wife.
+- [x] EZK 20:25-26 difficult. EZK 21:27 messianic reading unsettled; vv10, 13 obscure. EZK 24 nothing added about his wife.
   - **Ezekiel 20**
     - Main idea: When Israel's elders come to consult God, he refuses to be consulted and instead has Ezekiel recount their nation's long history of rebellion from Egypt through the wilderness.
     - Main idea: God says their ancestors kept up idol worship in the promised land, the present generation does the same, and their plan to become like the nations serving wood and stone will fail.
@@ -717,6 +757,9 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Marriage — Jesus taught that since God joins a husband and wife together, people should not separate them.
     - Theme: Wealth — Jesus pictured a camel squeezing through a needle's eye to show how hard it is for people holding great riches to enter God's kingdom.
     - Theme: Sacrifice — Jesus described his own mission as serving rather than being served, ending with his life handed over as a ransom payment for many.
+
+    - FIX: The current marriage takeaway and theme is a good starting point. Add to the marriage takeaway and theme how divorce was an accomodation to human weakness and was used to bring order in a society that had disregarded God's will. I copied this from bible gateway, so do not copy these words. 
+
 - [ ] MAT 18:15-17 not prescribing a discipline form. MAT 19 divorce/eunuch saying not settling cases.
   - **Matthew 18**
     - Main idea: When the disciples ask who is greatest, Jesus places a child among them and teaches that humility like a child's is the way into the kingdom, warning sternly against causing little ones to stumble.
@@ -742,7 +785,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Marriage — Since husband and wife are now one body, Jesus says no human should pull apart what God has united.
     - Theme: Wealth's Grip — Hearing he must sell his possessions and follow Jesus, the young man walks away sad because he owns a great deal.
     - Theme: God's Power — When the disciples wonder who can be saved, Jesus says it is impossible for people but everything is possible for God.
-- [ ] MAT 23 woes aimed at specific leaders — not generalized to Jewish people.
+
+    - FIX: The current marriage takeaway and theme is a good starting point. Add to the marriage takeaway and theme how divorce was an accomodation to human weakness and was used to bring order in a society that had disregarded God's will. I copied this from bible gateway, so do not copy these words. 
+
+- [x] MAT 23 woes aimed at specific leaders — not generalized to Jewish people.
   - **Matthew 23**
     - Main idea: Jesus warns the crowds and disciples about the scribes and Pharisees, who teach but do not practice, load others with burdens, and seek titles and honor, while his followers are to serve one another.
     - Main idea: In a series of woes, Jesus condemns these leaders for hypocrisy: twisting oaths, tithing herbs while neglecting justice and mercy, and cleaning the outside while remaining corrupt within.
@@ -755,7 +801,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Hypocrisy — Jesus compares the leaders to whitewashed tombs that look lovely outside but are filled with bones and decay inside.
     - Theme: Justice and Mercy — Jesus says the leaders tithe even mint and cumin yet ignore the law's weightier demands of justice, mercy and faithfulness.
     - Theme: Lament — Jesus grieves over Jerusalem, wishing to shelter her people the way a hen covers her chicks, yet their unwillingness leaves their house empty.
-- [ ] MAT 26 bread/cup meaning not settled. MAT 27:25 deliberately unused (antisemitic misuse); 52-53, 46 not speculated.
+- [x] MAT 26 bread/cup meaning not settled. MAT 27:25 deliberately unused (antisemitic misuse); 52-53, 46 not speculated.
   - **Matthew 26**
     - Main idea: As Passover nears, the leaders plot to kill Jesus, a woman in Bethany anoints him with costly perfume for his burial, and Judas agrees to betray him for thirty silver coins.
     - Main idea: At the Passover meal Jesus foretells his betrayal, gives his disciples bread and cup as his body and blood for forgiveness, and predicts that they will scatter and Peter will deny him.
@@ -793,6 +839,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Willing Surrender — Verse 11 has Jesus telling Peter to sheathe his sword, asking whether he should refuse the cup the Father has handed him.
     - Theme: Denial — Verse 27 records Peter denying Jesus yet again and a rooster crowing at once, just as foretold.
     - Theme: Truth — Jesus tells Pilate he was born to testify to the truth and that those who belong to it listen to him, while Pilate waves the matter off with a question and declares Jesus not guilty.
+
+    - FIX: Replace "three times denies being his disciple" with "denies being his disciple three times"
+    - FIX: This part of the takeaway is confusing: "a picture of how people can brush aside the most important question without waiting for an answer". Rewrite it to be more colloquial.
+
   - **John 20**
     - Main idea: Early on the first day of the week Mary Magdalene finds the stone moved and runs to tell Peter and the other disciple; they race to the tomb and see the grave clothes, and the other disciple believes, though they did not yet understand the scripture.
     - Main idea: Weeping outside the tomb, Mary mistakes the risen Jesus for the gardener until he speaks her name, and he sends her to tell the disciples he is going up to his Father and theirs.
@@ -829,6 +879,9 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Salvation — The angel explains that Mary's son must be called Jesus because his purpose is to rescue his people from their sins.
     - Theme: God With Us — Matthew links the birth to Isaiah's sign of a virgin bearing a son named Emmanuel, a name meaning God has come to be with us.
     - Theme: God's Faithfulness — The opening line presents Jesus as son of David and of Abraham, and the three sets of fourteen generations portray a history moving purposefully toward Christ.
+
+    - FIX: I do not like the wording of "complicated stories" in the takeaway. 
+
 - [ ] LUK 6:38, 18:29-30 not prosperity promises. LUK 7:47 love as response (debated).
   - **Luke 6**
     - Main idea: Jesus clashes with Pharisees over the Sabbath, defending his hungry disciples and healing a man's withered hand, which makes his opponents furious and start plotting.
@@ -854,6 +907,9 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Faith — The centurion's confidence that Jesus need only speak, like a commander giving orders, leaves Jesus amazed, and the servant is found well.
     - Theme: Compassion — Seeing the widow of Nain walking behind her only son's body, Jesus is moved with pity and tells her to stop weeping.
     - Theme: Forgiveness — Jesus tells of two debtors, one with a large debt and one with a small one, both cancelled, and applies it to a sinful woman whose great love shows how much she has been forgiven.
+
+    - FIX: Remove the takeaway: "Critics complained that John was too strict and Jesus too friendly with sinners; people determined to reject God can always find an excuse."
+
 - [ ] LUK 14:26 "hate" = priority. LUK 16 manager's foresight; rich man/Lazarus not an afterlife map; v18 brief.
   - **Luke 14**
     - Main idea: At a Sabbath meal in the home of a leading Pharisee, Jesus heals a man with dropsy, then tells guests to take the lowest seat and hosts to invite people who cannot pay them back.
@@ -903,6 +959,9 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Salvation — Peter tells the rulers that the healed man stands whole because of Jesus of Nazareth, and that no other name among people carries salvation.
     - Theme: Boldness — After the threats, the believers ask for courage rather than safety, and once they pray the meeting place shakes and they proclaim God's message fearlessly.
     - Theme: Generosity — The believers were united in heart and soul, and none treated their possessions as only their own, but held everything in common.
+
+    - FIX: Modify the takeaway to be more colloquial "When told to stay silent, Peter and John asked the leaders to judge whether obeying people over God could be right. Some convictions cannot be bargained away."
+
   - **Acts 5**
     - Main idea: Ananias and Sapphira sell land but secretly keep part of the money while pretending to give it all; each falls dead after lying, and fear grips the church.
     - Main idea: Many are healed through the apostles and believers multiply, so the high priest and the Sadducees, full of indignation, throw them in prison, but an angel opens the doors at night and sends them back to teach in the temple.
@@ -915,6 +974,9 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Honesty — Peter confronts Ananias for staging a gift as if it were complete, pointing out that the land and its price were his to control, so the lie was the offense.
     - Theme: Obedience to God — Peter and the apostles reply to the high priest that they must obey God over human authorities.
     - Theme: Joy in Suffering — Leaving the council after being beaten, the apostles rejoiced that they had been considered worthy to bear shame for Jesus's name.
+
+    - FIX: Specify who "he is" in n this takeaway: "is presented as something he grants"
+
 - [ ] ACT 11, 21:9 prophecy debates open. ACT 12 prayer doesn't guarantee rescue. ACT 13:48 predestination open; Gentile turn not rejection of Jews (also 28).
   - **Acts 11**
     - Main idea: Jewish believers in Jerusalem criticize Peter for eating with Gentiles, but after he recounts his vision and the Spirit's coming on Cornelius's household, they praise God.
@@ -939,6 +1001,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Prayer — With Peter held under heavy guard, the church kept up earnest prayer for him, and afterward many were gathered at Mary's house praying.
     - Theme: Deliverance — An angel appeared, light filled the cell, he struck Peter's side to wake him, and the chains fell off his hands.
     - Theme: Pride — Herod was struck down by an angel because he did not give God the glory when the people hailed him as a god.
+
+    - FIX: Rewrite "Herod accepts the crowd's praise as a god" in the main idea.
+    - FIX: Remove takeaway "James died and Peter was spared. Acts does not explain why, and faithful people today still face outcomes that do not follow a neat pattern."
+
   - **Acts 13**
     - Main idea: The Spirit directs the Antioch church to send out Barnabas and Saul, who preach on Cyprus, where the sorcerer Elymas is blinded and the governor Sergius Paulus believes.
     - Main idea: In the synagogue at Pisidian Antioch, Paul traces Israel's story from Egypt to David and proclaims Jesus, raised from the dead, as the promised Savior offering forgiveness.
@@ -951,7 +1017,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Calling — As the leaders worshipped and fasted, the Holy Ghost told them to set Barnabas and Saul apart for the work he had called them to.
     - Theme: Forgiveness — Paul announces that pardon for sins comes through Jesus, and that everyone who trusts him is cleared of guilt that Moses' law was never able to remove.
     - Theme: Inclusion — When local leaders reject the message, Paul and Barnabas turn to the Gentiles, citing the Lord's charge to be a light bringing salvation to the ends of the earth.
-- [ ] ACT 16 household baptisms — infant-baptism debate open. ACT 17:26 not pressed; pagan poets not a theology of religions.
+- [x] ACT 16 household baptisms — infant-baptism debate open. ACT 17:26 not pressed; pagan poets not a theology of religions.
   - **Acts 16**
     - Main idea: Paul adds Timothy to his team, and after the Spirit blocks their plans in Asia and Bithynia, a vision of a man from Macedonia calls them across to Europe.
     - Main idea: In Philippi, Paul and his companions meet Lydia and others at a riverside place of prayer, and the Lord opens Lydia's heart, so she and her household are baptized and offer hospitality.
@@ -976,7 +1042,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Scripture — The Bereans listen eagerly and examine the Scriptures every day to test the message, much as Paul had reasoned from them that the Christ must suffer and rise.
     - Theme: Creation — Paul tells the Athenians that the Lord of heaven and earth, who made the world and gave all people life and one common origin, cannot be housed in shrines.
     - Theme: Judgment — Paul warns that the God who overlooked past ignorance now calls everyone to repent, because a day is set when the world will be judged by the man he raised.
-- [ ] HOS 7, 9 adultery metaphor; 9:14 and child imagery need care; 10:8 (Luke 23:30, Rev 6:16); 11:1 (Matt 2:15, Israel first); 11:12 uncertain; 12 Jacob warning/model debated; 13:14 (1 Cor 15:55) debated; 13:16 atrocities.
+- [x] HOS 7, 9 adultery metaphor; 9:14 and child imagery need care; 10:8 (Luke 23:30, Rev 6:16); 11:1 (Matt 2:15, Israel first); 11:12 uncertain; 12 Jacob warning/model debated; 13:14 (1 Cor 15:55) debated; 13:16 atrocities.
   - **Hosea 7**
     - Main idea: The Lord wants to heal Israel, but every attempt exposes more lying, theft and scheming in Samaria, the capital of the northern kingdom also called Ephraim.
     - Main idea: Using the picture of an overheated baker's oven, Hosea describes court plots, drunkenness and the murder of rulers, while no one turns to God for help.
@@ -989,7 +1055,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Spiritual Blindness — Foreigners have drained Ephraim's strength and gray hairs appear on him, yet he does not realize it.
     - Theme: Foreign Alliances — Ephraim is compared to a silly dove without sense, fluttering between Egypt and Assyria, and the LORD will spread his net over it as it goes.
     - Theme: Insincere Prayer — Their howling on their beds does not come from the heart; they gather for grain and wine, and their returning is not toward the Most High.
-- [ ] NAM 1 vengeance on Nineveh's cruelty; 1:15 ~ Isa 52:7; 2:7 Huzzab uncertain; 3:5-6 city imagery not for individuals.
+- [x] NAM 1 vengeance on Nineveh's cruelty; 1:15 ~ Isa 52:7; 2:7 Huzzab uncertain; 3:5-6 city imagery not for individuals.
   - **Nahum 1**
     - Main idea: Nahum's vision concerns Nineveh, the capital of Assyria, and opens by describing the Lord as jealous for his people and as a powerful judge who will not clear the guilty.
     - Main idea: Nahum describes the LORD as jealous, avenging and mighty, whose approach shakes mountains and dries up seas, while he remains a safe stronghold for those who rely on him.
@@ -1001,7 +1067,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Refuge — The LORD is described as a stronghold on the day of distress, and he recognizes the people who take shelter in him.
     - Theme: Divine Justice — The LORD is slow to anger yet will never declare the guilty innocent, and his fury pours out like fire so that rocks break apart.
     - Theme: Good News — A messenger's feet appear on the mountains announcing peace, and Judah is told to keep its feasts and vows.
-- [ ] ROM 1:26-27, 1CO 6:9-10 (same-sex behaviour) summarized plainly within lists — check tone.
+- [x] ROM 1:26-27, 1CO 6:9-10 (same-sex behaviour) summarized plainly within lists — check tone.
   - **Romans 1**
     - Main idea: Paul introduces himself to the believers in Rome as an apostle set apart for the good news about Jesus, the descendant of David shown to be God's Son by rising from the dead.
     - Main idea: Paul tells the Roman church he prays for them constantly, has long wanted to visit, and is eager to share the gospel there because it is God's saving power for everyone who trusts.
@@ -1026,7 +1092,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Transformation — Some of the Corinthians had lived in those sins, yet they were washed, set apart and made right in Jesus' name and by God's Spirit.
     - Theme: Christian Freedom — Paul agrees that all things may be permitted, but not all are beneficial, and he refuses to be mastered by anything.
     - Theme: Body as Temple — A believer's body is a temple where the Holy Spirit lives, and so they no longer belong to themselves.
-- [ ] 1CO 11 head coverings/headship/angels unsettled. 1CO 12-14 cessation, tongues, women's silence (14:34-35) unsettled; 13:10 "perfect" open.
+- [x] 1CO 11 head coverings/headship/angels unsettled. 1CO 12-14 cessation, tongues, women's silence (14:34-35) unsettled; 13:10 "perfect" open.
   - **1 Corinthians 11**
     - Main idea: Paul urges the Corinthians to imitate him as he imitates Christ, then addresses how men and women should present themselves, particularly regarding head coverings, when praying or prophesying.
     - Main idea: Paul rebukes the church because their gatherings for the Lord's Supper are marked by divisions, with some eating their fill or getting drunk while poorer members go hungry and are shamed.
@@ -1051,7 +1117,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Spiritual Gifts — The Spirit's work is displayed in each believer through gifts given for the benefit of everyone.
     - Theme: Diversity in Unity — Through one Spirit, Jews and Gentiles, slaves and free people were all baptized into a single body.
     - Theme: Shared Suffering — If one body part suffers, every part suffers along with it, and if one is honored, all share its joy.
-- [ ] 1TI 1:20 "delivered unto Satan" not over-defined. 1TI 2:9-15 women in worship, "saved in childbearing" — debated, described only.
+- [x] 1TI 1:20 "delivered unto Satan" not over-defined. 1TI 2:9-15 women in worship, "saved in childbearing" — debated, described only.
   - **1 Timothy 1**
     - Main idea: Paul reminds Timothy why he left him in Ephesus: to stop certain people from spreading different teaching and endless speculation that breeds arguments instead of faith and love.
     - Main idea: Paul explains that God's law is good when used rightly, exposing wrongdoing that clashes with the healthy teaching of the gospel entrusted to him.
@@ -1075,7 +1141,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Prayer for All — Paul asks that requests, prayers and thanks be offered for every person, including kings and everyone in authority.
     - Theme: One Mediator — Paul declares there is a single God and a single go-between for God and people, the human Christ Jesus.
     - Theme: Godly Character — Paul says women who claim to follow God should be adorned with good works rather than costly clothing and display.
-- [ ] 1TI 3 offices, "husband of one wife", v11 — no structure endorsed. 1TI 4:10 no universalism implied.
+- [x] 1TI 3 offices, "husband of one wife", v11 — no structure endorsed. 1TI 4:10 no universalism implied.
   - **1 Timothy 3**
     - Main idea: Paul describes what is required of a man who desires to be a bishop: blameless conduct, sobriety, hospitality, ability to teach, a well-ruled household, maturity in faith and a good report from outsiders.
     - Main idea: Deacons, too, must be serious, honest, not greedy, tested first, and faithful in family life, and those who serve well gain standing and confidence in their faith.
@@ -1099,7 +1165,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Gratitude — Marriage and foods that deceptive teachers forbid are creations of God, fit to be accepted with thankfulness and made holy through his word and prayer.
     - Theme: Spiritual Training — Physical training helps somewhat, Paul says, but godliness is useful in every way, holding promise for now and the future.
     - Theme: Example — Timothy's youth should not lessen his influence, because his speech, love and purity can set the pattern, and careful attention to himself and his teaching serves both him and his hearers.
-- [ ] 1TI 5 widows list first-century; v23 personal advice. 1TI 6, TIT 2:9-10, PHM: slavery described, not endorsed; 1TI 6 not prosperity teaching.
+
+    - FIX: Put some of the "things" you're referring to in the main idea: "He tells Timothy to teach these things"
+
+- [] 1TI 5 widows list first-century; v23 personal advice. 1TI 6, TIT 2:9-10, PHM: slavery described, not endorsed; 1TI 6 not prosperity teaching.
   - **1 Timothy 5**
     - Main idea: Paul tells Timothy to treat church members like family, with respect for older people and purity toward younger ones.
     - Main idea: He gives detailed guidance on caring for widows, stressing that families should support their own relatives so the church can help widows who truly have no one.
@@ -1136,6 +1205,9 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Grace — Paul says God's grace that brings salvation has shown up for all people and teaches believers to turn from ungodliness.
     - Theme: Christian Hope — Verse 13 describes believers as people waiting with joyful hope for the glorious appearing of Jesus Christ the Saviour, a future that gives their present self-control its purpose.
     - Theme: Redemption — Christ gave himself to redeem his people from all iniquity and to purify for himself a peculiar people zealous of good works.
+
+    FIX: This takeaway " Grace does not just forgive; it actively trains people to say no to what is wrong and live with self-control and devotion now." is confusing. I do not see how grace which is getting good things you don't deserve is related to saying to no to wrong.
+
 - [ ] PSA 49:15 "grave's grip" — afterlife vs early death debated. PSA 58:10-11, 137 violence described plainly, not modelled.
   - **Psalms 49**
     - Main idea: A teacher calls everyone, rich and poor, to listen to his wise reflection, asking why he should fear when wicked, wealthy people surround him.
