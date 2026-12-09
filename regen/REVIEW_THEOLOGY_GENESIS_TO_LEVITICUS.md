@@ -6,7 +6,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
 
 ## Part A — sensitive topics (read every one)
 
-- [ ] EXO 32 God relenting; Levites' killing — hard texts, not models. EXO 33 face to face vs face not seen kept as text has.
+- [x] EXO 32 God relenting; Levites' killing — hard texts, not models. EXO 33 face to face vs face not seen kept as text has.
   - **Exodus 32**
     - Main idea: Impatient over Moses' long absence, the people ask Aaron for gods to lead them; he melts their gold earrings into a calf, and they celebrate it as their deliverer.
     - Main idea: God tells Moses of the people's betrayal and threatens to destroy them, but Moses pleads on their behalf, appealing to God's reputation and his promises to Abraham, and God relents.
@@ -30,7 +30,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: God's Presence — God promised Moses that his presence would go with him and that he would give him rest.
     - Theme: Friendship with God — The LORD spoke with Moses face to face, the way a person talks with a friend.
     - Theme: God's Glory — God placed Moses in a gap in the rock and covered him with his hand while his glory passed by.
-- [ ] EXO 34:7 generations debated. EXO 38 mirrors of serving women kept literal. EXO 40 John 1:14 link omitted.
+- [x] EXO 34:7 generations debated. EXO 38 mirrors of serving women kept literal. EXO 40 John 1:14 link omitted.
   - **Exodus 34**
     - Main idea: Moses cuts two new stone tablets and climbs Sinai, where the LORD passes by and proclaims his name as merciful, gracious, patient, faithful, forgiving and just.
     - Main idea: God renews the covenant, warning Israel against agreements with Canaan's peoples and their gods, and restating laws on firstborn, Sabbath rest and the yearly feasts.
@@ -55,6 +55,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Offering — The bronze washing basin and its stand were fashioned from the mirrors of the women who served at the tabernacle entrance.
     - Theme: Accountability — The materials of the tabernacle were counted at Moses' command by Ithamar, Aaron's son, for the Levites' service.
     - Theme: Community — Each man counted in the census gave half a shekel, and their combined silver became the sockets of the sanctuary.
+
   - **Exodus 40**
     - Main idea: The LORD tells Moses to set up the tabernacle on the first day of the new year, arrange every piece inside, and anoint it along with Aaron and his sons.
     - Main idea: Moses assembles the tabernacle and places each item exactly where commanded, repeatedly doing everything as the LORD commanded, until the work is finished.
@@ -67,7 +68,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: God's Glory — A cloud settled over the tent and the LORD's glory filled the tabernacle so completely that Moses himself could not go inside.
     - Theme: Guidance — Whenever the cloud lifted from the tabernacle, Israel set out on the next stage of their journey.
     - Theme: Obedience — Again and again the chapter notes that Moses set each item in place just as the LORD had directed, from the first board to the court's hanging.
-- [ ] LEV 18, 20 sexual laws (incl. 18:22, 20:13) and penalties stated factually as covenant law; Christian application not settled.
+
+    - FIX: Rewrite "God's nearness never cancels his holiness" to be more colloquial.
+
+- [x] LEV 18, 20 sexual laws (incl. 18:22, 20:13) and penalties stated factually as covenant law; Christian application not settled.
   - **Leviticus 18**
     - Main idea: The LORD tells Israel not to copy the practices of Egypt or Canaan but to follow his decrees, through which a person will live.
     - Main idea: Sexual relations with close relatives, with a neighbor's wife, between males, and with animals are forbidden, along with offering children to Molech.
@@ -80,7 +84,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Distinctiveness — Israel must not imitate what was done in Egypt where they lived or in Canaan where God is bringing them.
     - Theme: Life in Obedience — A person who keeps the LORD's statutes and judgments will find life in doing them.
     - Theme: Accountability — The land itself was made unclean by what earlier nations did there, so it expelled them, and Israel is cautioned that the same could happen to them.
-- [ ] LEV 23 feast–Christ typology omitted. LEV 24 eye for eye not tied to Matt 5. LEV 25:44-46 slavery stated factually, called troubling.
+- [x] LEV 23 feast–Christ typology omitted. LEV 24 eye for eye not tied to Matt 5. LEV 25:44-46 slavery stated factually, called troubling.
   - **Leviticus 23**
     - Main idea: The LORD names his appointed festivals, beginning with the weekly Sabbath rest, then Passover and the seven-day Feast of Unleavened Bread in the first month.
     - Main idea: At harvest Israel offers the first sheaf, then counts fifty days to a festival of new grain with leavened loaves, while leaving field edges for the poor and foreigner.
@@ -104,6 +108,9 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Holy Name — Cursing the LORD's name is punishable by death for citizen and foreigner alike, with the whole assembly taking part in the stoning.
     - Theme: Equal Justice — Israel must have one standard of law for the foreigner and the native-born alike.
     - Theme: Continual Presence — Aaron keeps the lamps on the pure lampstand burning before the LORD from evening until morning.
+
+    - FIX: Run-on sentence and be more colloquial: "The rule of matching penalty to harm aimed at fairness, limiting punishment to the injury done and applying one law to native and foreigner."
+
   - **Leviticus 25**
     - Main idea: Every seventh year the land must rest from sowing and pruning, with whatever grows on its own shared by owners, servants, foreigners and animals, and God promises enough food.
     - Main idea: In the fiftieth year, the Jubilee announced on the Day of Atonement, liberty is proclaimed, land returns to its original families, and sale prices are set by years remaining.
@@ -116,7 +123,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Freedom — The fiftieth year is made holy with liberty announced across the land and everyone returning to family and property.
     - Theme: Divine Ownership — Land may never be sold outright, because it is the LORD's and the Israelites are only guests and sojourners, so a right of redemption must be granted.
     - Theme: Compassion — When a fellow Israelite becomes poor and cannot support himself, others must help him so he can keep living among them.
-- [ ] LEV 26 blessings/curses = covenant terms for Israel. LEV 27 valuations not human worth; v29 cautious; tithe not applied today.
+
+    - FIX: The takeaway "The protections against harsh rule and permanent bondage are given to fellow Israelites, while foreigners bought as slaves could be kept for life and passed to children, a distinction the text states without softening." needs to be shortened and include how while foreigners can be brought as slaves they were still to love foreigners as oneself (Leviticus 19:34). Having power over others, doesn't mean exploiting their vulnerability but rather we're still called to extend compassion and recognize the worth of every person. 
+
+- [x] LEV 26 blessings/curses = covenant terms for Israel. LEV 27 valuations not human worth; v29 cautious; tithe not applied today.
   - **Leviticus 26**
     - Main idea: If Israel rejects idols and keeps God's commands, he promises rain, harvests, peace, victory and, above all, his presence living among them as their God.
     - Main idea: If Israel refuses to listen, God warns of increasing disasters, including disease, defeat, famine, ruined cities and exile, while the land enjoys its missed Sabbaths.
@@ -141,7 +151,7 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Keeping Vows — An animal given to the LORD may not be traded for another, better or worse; if someone tries, both animals belong to the LORD.
     - Theme: Stewardship — A tenth of the land's produce, whether grain or fruit from trees, belongs to the LORD and is holy.
     - Theme: Fairness — If a person who made a vow cannot afford the standard silver amount, the priest sets a lower value matched to what that person is able to pay.
-- [ ] GEN 4 offering acceptance reason not guessed; Lamech's wives described. GEN 5 lifespans reported, no dating.
+- [x] GEN 4 offering acceptance reason not guessed; Lamech's wives described. GEN 5 lifespans reported, no dating.
   - **Genesis 4**
     - Main idea: Cain and Abel, the sons of Adam and Eve, bring offerings to the LORD, who accepts Abel's but not Cain's, and God warns the furious Cain that sin lies near the door if he does not do right.
     - Main idea: Cain talks with Abel and then attacks and kills him out in the field; questioned by God, he denies knowing where Abel is, so God curses him to wander yet sets a mark on him for protection.
@@ -177,6 +187,10 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Sanctity of Life — God says that whoever sheds human blood will answer for it, because humans were made in God's image.
     - Theme: Covenant — God places his bow in the clouds as the sign of his promise with the earth and every living thing.
     - Theme: Honor — Shem and Japheth lay a garment across their shoulders and walk backward to cover their father without looking at him.
+
+    - FIX: Add a takeaway of how Noah's curse on Canaan foreshadow the future subjugation of the Canaanites, who descended from Canaan. Add a little `*` for a note to mention how Historically, people misused this passage to justify the enslavement of African people, calling it the "Curse of Ham." That interpretation is unsupported by the passage: The passage makes no reference to skin color. It does not command future generations to enslave any racial or ethnic group.
+    - FIX: Add on to the takeaway "Even the man God rescued could fall into shameful behavior; the story honestly shows that a fresh start did not remove human weakness." how this points towards the need for redemption and inner transformation through Christ.
+
 - [ ] GEN 32 wrestler identity debated. GEN 34 sexual assault handled with care; violence condemned (49:5-7) — sensitive.
   - **Genesis 32**
     - Main idea: After meeting God's angels at Mahanaim, Jacob sends a humble message to Esau and learns that his brother is coming with four hundred men.
@@ -202,6 +216,8 @@ Check only: (1) is it faithful to what the chapter says? (2) is the tone respect
     - Theme: Violation — Shechem, the prince of the region, sees Dinah, takes her by force, and violates her.
     - Theme: Revenge — On the third day, while the men are still sore, Simeon and Levi take swords and kill every male in the city.
     - Theme: Moral Anger — Jacob's sons are deeply grieved and furious because Shechem did something disgraceful in Israel that should never be done.
+
+    - FIX: Remove this takeaway: "Jacob seems more worried about his family's safety and reputation than about Dinah, a reminder that this story shows a broken family rather than models to follow."
 
 ## Part B — debated or technical points (skim)
 
