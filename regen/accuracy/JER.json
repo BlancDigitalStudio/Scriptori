@@ -116,19 +116,22 @@
   "round2IndependentReview": "done"
  },
  "16": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "Says Judah was 'honestly puzzled' about why trouble came; the text only records the people asking 'what is our iniquity?' (v10), and God's answer shows they were unrepentant. 'Honestly' is an unsupported characterization of their motive."
-   }
-  ],
-  "contentHash": "97935cf2c028",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "6b1ab39532cb",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "removed unsupported 'honestly puzzled'; vv10-12 give only the question and God's answer",
+    "at": "2026-12-10T13:36:56.903835+00:00"
+   }
+  ]
  },
  "17": {
   "status": "ok",

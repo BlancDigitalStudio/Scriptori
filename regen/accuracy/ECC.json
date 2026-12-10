@@ -25,19 +25,22 @@
   "round2IndependentReview": "done"
  },
  "3": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 1,
-    "problem": "States as settled that God 'placed in human hearts a sense of something beyond this world'; KJV v.11 says he 'set the world in their heart' and the Hebrew word is debated (eternity, world, duration, ignorance). Disputed reading presented as fact, and the explanation drops that the verse's point is that no one can find out God's work from beginning to end."
-   }
-  ],
-  "contentHash": "d9b27e29d71a",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1595ba7c7507",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "dropped the debated 'beyond this world' reading; kept KJV 'world' and restored the verse's point that God's work cannot be traced out",
+    "at": "2026-12-10T13:36:56.804317+00:00"
+   }
+  ]
  },
  "4": {
   "status": "ok",

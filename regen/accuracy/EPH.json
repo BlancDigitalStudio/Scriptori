@@ -48,19 +48,22 @@
   "round2IndependentReview": "done"
  },
  "5": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "problem": "Says wives 'respond to their husbands as to the Lord', softening the text. Verses 22-24 say wives 'submit' to their own husbands as to the Lord (and be subject 'in every thing'), with the husband called head of the wife. The summary drops 'submit/head' while stating the husband's duty plainly, so it blurs what the passage actually commands."
-   }
-  ],
-  "contentHash": "f69910180176",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "28557a98c7d9",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "vv22-24 say 'submit'; restored the actual command, stated descriptively",
+    "at": "2026-12-10T13:36:56.828620+00:00"
+   }
+  ]
  },
  "6": {
   "status": "ok",

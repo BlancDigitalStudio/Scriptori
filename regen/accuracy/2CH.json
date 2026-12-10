@@ -1,18 +1,21 @@
 {
  "1": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "problem": "Says abundance 'becomes a test of its own'; chapter 1 presents the wealth, chariots and horses only as description/blessing and never frames it as a test or warning. Unsupported claim."
-   }
-  ],
-  "contentHash": "e2a54471cd26",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ff747aa5542c",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "removed unsupported 'test' framing",
+    "at": "2026-12-10T13:36:47.384288+00:00"
+   }
+  ]
  },
  "2": {
   "status": "ok",
@@ -63,19 +66,22 @@
   "round2IndependentReview": "done"
  },
  "8": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "problem": "Says Solomon builds the cities 'over twenty years'; v1 says the building happened at the END of the twenty years in which he built the temple and his house, i.e. after them. It also omits that these were cities Huram had restored to him (v2)."
-   }
-  ],
-  "contentHash": "9ef6b9d57c29",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "2011864db7a5",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "v1: building came after the twenty years; v2 Huram's cities added",
+    "at": "2026-12-10T13:36:47.384288+00:00"
+   }
+  ]
  },
  "9": {
   "status": "ok",
@@ -122,19 +128,22 @@
   "round2IndependentReview": "done"
  },
  "15": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "problem": "Calls Maachah Asa's 'grandmother' and 'queen mother'; the chapter (v16) says only 'Maachah the mother of Asa the king' and that he removed her from being queen. The grandmother relationship is not stated here."
-   }
-  ],
-  "contentHash": "baee4aa421b2",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1d5d5080f4b7",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v16 calls Maachah Asa's mother; 'grandmother' removed",
+    "at": "2026-12-10T13:36:47.384288+00:00"
+   }
+  ]
  },
  "16": {
   "status": "ok",

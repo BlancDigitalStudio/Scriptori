@@ -4,19 +4,22 @@
   "contentHash": "60037987ab92"
  },
  "2": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "problem": "'Wisdom rarely falls into a passive life' is confusing/unclear wording; the point (vv.1-4) is that wisdom requires active seeking (receiving, inclining the ear, crying out, searching like for silver)."
-   }
-  ],
-  "contentHash": "5ac56cd16540",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "6ad447489fc2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "clarified wording per vv1-4",
+    "at": "2026-12-10T13:36:56.928287+00:00"
+   }
+  ]
  },
  "3": {
   "status": "ok",
@@ -171,19 +174,22 @@
   "round2IndependentReview": "done"
  },
  "23": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 2,
-    "problem": "Says drunkenness leaves a person 'hallucinating'; the KJV (vv.29-35) lists woe, sorrow, strife, wounds, red eyes, perverse speech, insensibility to beating and craving more, but nothing about hallucinations. Unsupported detail."
-   }
-  ],
-  "contentHash": "0cdfd35445d3",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a25dfe5788aa",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed 'hallucinating'; vv34-35 give dizziness, numbness and craving",
+    "at": "2026-12-10T13:36:56.928287+00:00"
+   }
+  ]
  },
  "24": {
   "status": "ok",
@@ -226,19 +232,22 @@
   "round2IndependentReview": "done"
  },
  "29": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 2,
-    "problem": "States as settled that v.18 means people perish where there is 'no vision from God'; the KJV just says 'no vision' (meaning is debated: prophetic revelation, guidance, or leadership). 'Revelation' title and 'from God' add an interpretation the verse does not state."
-   }
-  ],
-  "contentHash": "4de00a47fe52",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a34578a6c2ff",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v18 says only 'no vision'; removed 'from God' and the 'Revelation' title",
+    "at": "2026-12-10T13:36:56.928287+00:00"
+   }
+  ]
  },
  "30": {
   "status": "ok",
