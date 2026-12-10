@@ -20,3 +20,4 @@
 - PSA 69 (approved): John 2:17 link added to Zeal theme — confirm. PSA 37:25 as observation, not promise. PSA 8, 38, 51 Christ pointers.
 - ISA 53 (approved): 'pierced/crushed' reworded (NIV-close) — confirm.
 - ECC 7:26-28 remarks about women not covered — owner to decide. PRO 20, 28 Christ pointers. SNG 5:7 beating named as wrong.
+- LAM 5 (approved): new takeaway on rape of women (v11) — sensitive, check. JER 3, 18, 33 Christ links. JER 29:11 framed as promise to exiles.
