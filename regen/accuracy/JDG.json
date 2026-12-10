@@ -8,17 +8,20 @@
   "round2IndependentReview": "done"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "770c1d845572",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "The 'For Christians' line says the LORD's mercy toward a repeatedly failing people 'points ahead to Jesus, the rescuer who deals with sin itself'. Judges 2 only says the LORD raised up judges to deliver from enemies because of Israel's groaning; the judges did not deal with sin (the very next verses say Israel relapsed after each judge). Linking this to Jesus is forced typology stated as fact, not grounded in a New Testament use of this passage."
+    "action": "rewrite",
+    "note": "no longer implies the judges dealt with sin; link labelled as a Christian reading",
+    "at": "2026-12-10T13:35:22.742181+00:00"
    }
-  ],
-  "contentHash": "e2057e27399e",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {

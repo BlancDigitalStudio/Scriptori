@@ -61,19 +61,22 @@
   "contentHash": "162d8a76fa3d"
  },
  "9": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "problem": "Asserts as fact that Moses' intercession 'points ahead to Jesus, who stands for guilty people.' Deuteronomy 9 only says Moses fell down and prayed for Israel and Aaron (9:18-20, 25-29); it does not present this as a foreshadowing of Christ, and no specific New Testament passage ties this event to Jesus. This is a debated typology stated as settled and forced onto the text."
-   }
-  ],
-  "contentHash": "869938a586c0",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "62edc405217a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "link now labelled as a Christian reading, not a claim about the text",
+    "at": "2026-12-10T13:35:22.705877+00:00"
+   }
+  ]
  },
  "10": {
   "status": "ok",
@@ -100,19 +103,22 @@
   "round2IndependentReview": "done"
  },
  "13": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "problem": "Softens the command. Deut 13:6-10 says a relative or friend who secretly urges worship of other gods must be killed, with the accuser's hand first on him, and stoned. 'Bring them to judgment' hides what the passage actually requires, while mainIdea 2 and takeaway 4 state the severity plainly, so this item misrepresents the chapter by omission."
-   }
-  ],
-  "contentHash": "9b675545070c",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5499a4981ca0",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "now states the penalty of vv8-10 plainly",
+    "at": "2026-12-10T13:35:22.705877+00:00"
+   }
+  ]
  },
  "14": {
   "status": "ok",
@@ -215,19 +221,22 @@
   "round2IndependentReview": "done"
  },
  "30": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "problem": "Says the promise of restoration for returning exiles 'points ahead to the mercy fully shown in Jesus' death on the cross.' Deut 30:1-10 speaks of Israel's return from exile and God's regathering; it says nothing about a sacrificial death, and the New Testament does not cite this passage that way (Paul uses 30:11-14 in Romans 10 for a different point). This is a forced, debated typology."
-   }
-  ],
-  "contentHash": "6cef4dbe96c1",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "250d28e52916",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "removed cross typology claim; now a labelled Christian echo of the repentance-and-mercy theme in vv1-3",
+    "at": "2026-12-10T13:35:22.705877+00:00"
+   }
+  ]
  },
  "31": {
   "status": "ok",
@@ -242,29 +251,36 @@
   "round2IndependentReview": "done"
  },
  "33": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "82182e5e2808",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done",
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Says Moses blesses 'each tribe'. Deut 33:6-25 blesses Reuben, Judah, Levi, Benjamin, Joseph, Zebulun/Issachar, Gad, Dan, Naphtali and Asher, but Simeon is not mentioned at all."
+    "action": "rewrite",
+    "note": "Simeon is not named, so no longer says 'each tribe'",
+    "at": "2026-12-10T13:35:22.705877+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "States 'Each tribe received a different blessing'; Simeon receives none in Deut 33, and Zebulun and Issachar are blessed together (v18-19). The inference about God's attention to each group's character rests on an inaccurate premise."
+    "action": "rewrite",
+    "note": "dropped 'each tribe' (Simeon absent, Zebulun and Issachar share v18-19)",
+    "at": "2026-12-10T13:35:22.705877+00:00"
    },
    {
     "field": "themes",
     "index": 1,
-    "problem": "Says Moses speaks 'a different blessing over each tribe'; Simeon is omitted from the chapter and Zebulun and Issachar share one blessing."
+    "action": "rewrite",
+    "note": "dropped 'a different blessing over each tribe'",
+    "at": "2026-12-10T13:35:22.705877+00:00"
    }
-  ],
-  "contentHash": "1513d886ec83",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "34": {
   "status": "ok",
