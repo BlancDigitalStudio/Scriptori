@@ -23,3 +23,12 @@ To find remaining generation work: compare regen/specs/<OSIS>.json keys against 
 
 ## Status
 COMPLETE as of this commit: all 1,072 study-guide chapters regenerated, screened, accuracy-reviewed, merged and validated. See regen/FINAL_REPORT.md.
+
+## Round 2 (owner feedback, Dec 2026) — in progress
+Directives: regen/revision_directives.json (built by scripts/build_directives.py from the owner's review sheets/CSVs).
+Revision agents follow regen/REVISION_INSTRUCTIONS.md and save with scripts/revise.py (show/save). Progress:
+regen/revision_progress.json (chapters revised). To find remaining chapters, compare specs against that file.
+Follow-ups to handle after the pass: regen/round2_followups.md (e.g. remove LUK 7 and GEN 34 replacement takeaways).
+After the pass: rescreen all books, fix/escalate flags, sync accuracy hashes for revised chapters, independent check of
+OT Christ-link takeaways, build_new_file.py --write + finalize.py --merge, regenerate review sheet for unlisted Part A
+chapters, update reports.
