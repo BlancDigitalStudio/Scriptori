@@ -14,3 +14,4 @@
 - LEV 19:20-22, 21:9, 27:3-7, 27:29 not covered by any item (hard texts left unaddressed).
 - NUM 16: families swallowed (v27) not addressed (5 takeaways already). NUM 21, 25: judgment framed as specific moment, not pattern. NUM 30 vows takeaway "hard to read today". NUM 16, 19 Christian pointers.
 - EXO 29, 32, 34: new Christ-pointing takeaways (32, 34 approved chapters — confirm). EXO 11, 21, 32 name hard parts. EXO 23, 34 conquest only neutral.
+- 1KI 13 man of God's death framed as disobedience taken seriously (maybe soften). 1KI 21 Christ pointer. 1KI 9 forced labour named.
