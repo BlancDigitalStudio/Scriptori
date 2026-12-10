@@ -26,14 +26,17 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "Grace does not just forgive; it actively trains people to say no to what is wrong and live with self-control and devotion now.",
+    "text": "Grace is undeserved kindness, and Paul says it changes people. Those who have been given salvation freely are taught to turn from wrongdoing and to live self-controlled, upright lives, as a thankful response rather than a way to earn anything.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "live with self control and"
+     "NIV": [
+      "and to live self controlled upright"
+     ],
+     "OriginalGuide": [
+      "and to live self controlled upright"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    },
    {

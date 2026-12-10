@@ -4,14 +4,30 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "On the island of Patmos, John hears a trumpet-like voice telling him to write to seven churches, sees a radiant figure among seven lampstands, and is steadied and commissioned after falling in fear.",
+    "text": "On the island of Patmos, John hears a loud voice telling him to write to seven churches, sees a radiant figure among seven golden lamp holders, and is steadied after falling in fear.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "on the island of patmos"
+     ],
+     "EverydayScripture": [
+      "john hears a loud voice"
      ]
     },
-    "maxSeqSimToOriginal": 0.21,
+    "maxSeqSimToOriginal": 0.17,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Jesus is called the faithful witness, and John, who suffers on Patmos because of the word of God and Jesus' testimony, passes on what he saw.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "patmos because of the word of god and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    }
   ],
@@ -163,6 +179,20 @@
     },
     "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Rich and poor, kings and slaves alike hide among the rocks and beg to be shielded from the one on the throne and the Lamb's anger, asking who could stand.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "from the one on the throne and the lambs",
+      "and slaves alike hide"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -239,14 +269,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Another angel at the golden altar adds incense to the prayers of God's people, then hurls his censer filled with altar fire to earth, setting off thunder and an earthquake as the trumpets get ready.",
+    "text": "Another angel at the golden altar adds incense to the prayers of God's people, then throws his censer full of altar fire to earth, causing thunder and an earthquake as the trumpets get ready.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "the prayers of gods people"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    },
    {
@@ -310,31 +340,43 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "A towering angel wrapped in cloud, with a rainbow over his head, stands over sea and land holding a small open scroll, and when his shout is answered by seven thunders John is told not to write down what they said.",
-    "risk": "needs_review",
+    "text": "A towering angel wrapped in cloud stands over sea and land holding a small open scroll, and John is told not to write down what seven thunders say.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "a small open scroll and"
+      "a small open scroll and john is told"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "A heavenly voice sends John to take the little scroll and eat it, and afterward he is told he must prophesy again about many peoples, nations, languages and kings.",
-    "risk": "elevated",
+    "text": "A heavenly voice tells John to take the little scroll and eat it, and afterward he is told he must speak God's message again before many peoples, nations, languages and kings.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "must prophesy again about many peoples nations languages and kings"
+      "many peoples nations languages and kings"
      ],
      "OriginalGuide": [
-      "is told he must prophesy again about many peoples nations languages and",
-      "told he must prophesy again about many peoples nations languages and kings"
+      "many peoples nations languages and kings"
      ]
     },
-    "maxSeqSimToOriginal": 0.65,
+    "maxSeqSimToOriginal": 0.53,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "After John eats the scroll, he is told his work is not finished and he must speak God's message again to many peoples and rulers.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "john eats the scroll"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -369,14 +411,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Two witnesses prophesy in sackcloth with miraculous power, are killed by the beast from the abyss, lie unburied while the world celebrates, then are raised by God and taken up to heaven.",
+    "text": "Two witnesses prophesy in sackcloth with miraculous power, are killed by the beast from the abyss and left unburied while the world celebrates, then God raises them and takes them up to heaven.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "the beast from the abyss"
      ]
     },
-    "maxSeqSimToOriginal": 0.24,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    },
    {
@@ -390,27 +432,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "After lying dead for three and a half days, the two witnesses are revived by the breath of life from God and summoned up into heaven while their enemies look on in fear.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "for three and a half days",
-      "breath of life from god"
-     ],
-     "EverydayScripture": [
-      "three and a half days"
-     ],
-     "OriginalGuide": [
-      "three and a half days the",
-      "the breath of life from god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -429,7 +450,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "John sees a woman clothed with the sun giving birth while a huge red dragon waits to devour the child, who is taken up to God while she flees to a place prepared in the wilderness.",
+    "text": "John sees a woman clothed with the sun giving birth while a huge red dragon waits to devour the child, who is taken up to God as she flees to a place prepared in the wilderness.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -440,19 +461,32 @@
     "kjvQuote": []
    },
    {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Michael and his angels fight the dragon and his forces in heaven, and the serpent called the Devil, who leads the whole world astray, loses his place there.",
-    "risk": "elevated",
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Furious, the dragon pursues the woman, but she is carried to safety in the wilderness, so he turns to make war on her other children, who keep God's commandments and hold to Jesus' testimony.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "who leads the whole world astray"
+      "gods commandments and hold to"
      ],
      "OriginalGuide": [
-      "michael and his angels fight the dragon and"
+      "the dragon pursues the"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.2,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "The archangel Michael and his angels battle the dragon and his forces, and the ancient serpent, called the Devil and Satan, who has deceived people everywhere, is thrown out of heaven.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "ancient serpent called the devil"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    },
    {
@@ -496,7 +530,7 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "People bow to the dragon and ask who can match the beast or fight it, and the second beast makes the earth worship the first beast whose deadly wound healed.",
+    "text": "People bow to the dragon and ask who could match the beast or fight it, and the second beast makes the earth worship the first beast whose deadly wound was healed.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -506,9 +540,9 @@
       "the beast or fight"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": [
-     "worship the first beast whose deadly wound"
+     "worship the first beast whose deadly wound was healed"
     ]
    }
   ],
@@ -574,14 +608,20 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "An angel flying in mid-heaven carries the everlasting gospel to every nation and tells people to fear God and honor the Creator of heaven, earth, sea and springs, because his judgment hour has come.",
-    "risk": "needs_review",
+    "text": "An angel flying overhead carries the everlasting gospel to every nation and tells people to fear God and honor the Creator, because the hour of his judgment has come.",
+    "risk": "elevated",
     "matches": {
+     "NIV": [
+      "because the hour of his judgment has come"
+     ],
+     "EverydayScripture": [
+      "because the hour of his judgment has come"
+     ],
      "OriginalGuide": [
       "people to fear god and"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
@@ -636,14 +676,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "In the middle of the plagues, Christ announces that he comes like a thief, and calls those who stay awake and keep their clothing a happy people, spared public shame.",
+    "text": "Right in the middle of the plagues, Christ warns that he is coming when no one expects it, and says the person who stays awake and keeps their clothes on is blessed.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "he comes like a thief and"
+     "NIV": [
+      "who stays awake and keeps"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    }
   ],
@@ -713,8 +753,8 @@
       "piled up to heaven"
      ],
      "OriginalGuide": [
-      "her sins or her plagues",
-      "people to come out of"
+      "people to come out of",
+      "her sins or her plagues"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -857,11 +897,27 @@
       "on the throne declares"
      ],
      "OriginalGuide": [
-      "face the second death",
-      "freely to the thirsty"
+      "freely to the thirsty",
+      "face the second death"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "An angel shows John the bride, the holy city, glowing with God's glory, with gates named for Israel's tribes, apostles' names on its foundations, and entry only for those in the Lamb's book of life.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "in the lambs book of life"
+     ],
+     "EverydayScripture": [
+      "angel shows john the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.19,
     "kjvQuote": []
    },
    {
@@ -929,14 +985,15 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "John is shown the river of life flowing from God's throne, the tree of life that heals the nations, and a city free of curse, where God's servants serve him, see his face and reign in his light.",
+    "text": "John sees the river of life flowing from God's throne and the tree of life that heals the nations, in a city with no curse, where God's servants see his face.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "john is shown the river of life"
+     "OriginalGuide": [
+      "gods servants see his face",
+      "and the tree of life"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    },
    {

@@ -17,6 +17,19 @@
     },
     "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Jude reminds believers that the apostles predicted scoffers, then tells them to build up their faith, pray, stay in God's love and help the wavering, ending with praise to the God who keeps them.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "to build up their faith pray"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],

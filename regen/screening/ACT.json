@@ -1,6 +1,39 @@
 {
  "1": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Before leaving, Jesus tells his followers to wait in Jerusalem for the Spirit and to be his witnesses worldwide, then rises into a cloud while two men promise he will return.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "jesus tells his followers to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.41,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 8 has Jesus telling his followers they will receive power from the Spirit and be his witnesses, starting in Jerusalem and reaching the ends of the earth.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the ends of the earth"
+     ],
+     "EverydayScripture": [
+      "the ends of the earth"
+     ],
+     "OriginalGuide": [
+      "the ends of the earth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Witness"
   ],
@@ -11,7 +44,21 @@
   ]
  },
  "2": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Asked by the troubled crowd what to do, Peter tells each person to turn from sin and be baptized in Jesus' name for forgiveness.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "and be baptized in jesus name"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Holy Spirit",
    "Repentance"
@@ -65,7 +112,21 @@
   ]
  },
  "5": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Peter tells Ananias that the land and its price were always his to control, so his offense was lying about the gift, not keeping part of it.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "ananias that the land and its"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -74,21 +135,7 @@
   ]
  },
  "6": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "As the church grows, Greek-speaking believers complain that their widows are overlooked in daily food distribution, so the apostles have the community pick seven respected, Spirit-filled men to oversee it while they stay devoted to prayer and teaching.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "greek speaking believers complain that their widows are overlooked in daily"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "False Accusation"
   ],
@@ -123,8 +170,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "joseph and moses were both",
-      "rejected by their own people"
+      "rejected by their own people",
+      "joseph and moses were both"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
@@ -214,6 +261,19 @@
     },
     "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Believers from Cyprus and Cyrene tell the Greeks in Antioch about the Lord Jesus, and a great number turn to him, carrying the message beyond Jewish listeners.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "believers from cyprus and cyrene"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.39,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -278,8 +338,8 @@
       "lame from birth and"
      ],
      "EverydayScripture": [
-      "lystra paul heals a man",
-      "to worship paul and barnabas"
+      "to worship paul and barnabas",
+      "lystra paul heals a man"
      ],
      "OriginalGuide": [
       "to the living creator"
@@ -322,23 +382,6 @@
  },
  "15": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Visitors from Judea insist that non-Jewish believers must be circumcised to be saved, so after sharp debate in Antioch, Paul and Barnabas travel to Jerusalem, where church leaders meet to settle the dispute.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "in antioch paul and barnabas",
-      "paul and barnabas travel to"
-     ],
-     "OriginalGuide": [
-      "believers must be circumcised"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 0,
@@ -410,7 +453,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "In Thessalonica Paul spends three Sabbaths showing from Scripture that the Messiah had to suffer and rise, winning some believers, until jealous opponents stir up a mob and accuse the group of serving a rival king to Caesar.",
+    "text": "In Thessalonica Paul shows from Scripture for three Sabbaths that the Messiah had to suffer and rise, winning some believers until jealous opponents start a mob against the group.",
     "risk": "elevated",
     "matches": {
      "NIV": [
@@ -420,7 +463,7 @@
       "that the messiah had to suffer and rise"
      ]
     },
-    "maxSeqSimToOriginal": 0.34,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    },
    {
@@ -450,6 +493,22 @@
  "18": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Paul travels on through Ephesus and Jerusalem to Antioch and then strengthens churches in Galatia, while Priscilla and Aquila explain the way of God more fully to the gifted teacher Apollos.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the way of god more"
+     ],
+     "OriginalGuide": [
+      "priscilla and aquila explain the way"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.41,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 1,
     "text": "In a night vision the Lord assured Paul he had many people in Corinth, which turned Paul's fear into a long stay. Knowing God is already at work can steady a nervous servant.",
@@ -465,20 +524,19 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "When Apollos wanted to cross to Achaia, the believers in Ephesus wrote ahead urging the disciples there to welcome him; he became a great help to those who had believed and publicly proved from Scripture to the Jews that Jesus was the Christ.",
+    "text": "When Apollos wanted to go to Achaia, the believers in Ephesus encouraged him and wrote ahead so he would be welcomed. There he strengthened the believers and showed from Scripture that Jesus is the Christ.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "to the jews that jesus was the christ",
-      "a great help to those who",
-      "the disciples there to welcome him",
-      "when apollos wanted to"
+      "when apollos wanted to go to achaia the",
+      "that jesus is the christ",
+      "encouraged him and wrote"
      ],
      "EverydayScripture": [
       "the believers in ephesus"
      ]
     },
-    "maxSeqSimToOriginal": 0.1,
+    "maxSeqSimToOriginal": 0.12,
     "kjvQuote": []
    }
   ],
@@ -561,6 +619,19 @@
    },
    {
     "field": "themes.summary",
+    "index": 0,
+    "text": "When friends beg him not to go to Jerusalem, Paul says he is ready to be bound and even die for Jesus, and they finally say the Lord's will be done.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "not to go to jerusalem paul"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
     "index": 1,
     "text": "Agabus ties his own hands and feet with Paul's girdle to act out the Holy Ghost's warning that Paul will be bound in Jerusalem, echoing what the disciples at Tyre had said through the Spirit.",
     "risk": "needs_review",
@@ -582,19 +653,6 @@
  },
  "22": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "At the mention of Gentiles the crowd erupts again; the commander orders Paul flogged, but Paul's Roman citizenship stops it, and he is brought before the Jewish council.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "at the mention of gentiles"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 3,
@@ -647,19 +705,16 @@
  "24": {
   "flags": [
    {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Felix already knows something of the Way and trembles when Paul speaks of righteousness, self-control and judgment, yet he dismisses Paul until some more convenient time arrives.",
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Paul calmly answers that the charges cannot be proven, saying he worships Israel's God as a follower of the Way, as he calls the Jesus movement, and shares the hope of resurrection.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "righteousness self control and"
-     ],
-     "OriginalGuide": [
-      "righteousness self control and judgment"
+      "as a follower of the way"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.19,
     "kjvQuote": []
    }
   ],

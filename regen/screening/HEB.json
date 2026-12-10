@@ -32,17 +32,34 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Readers are warned not to drift away from the message of salvation, since it was first spoken by the Lord, passed on by eyewitnesses, and confirmed by God through miracles and gifts of the Spirit.",
+    "text": "The writer warns readers not to drift from the message of salvation, which the Lord first spoke, eyewitnesses passed on, and God confirmed with miracles and gifts of the Spirit.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "miracles and gifts of the"
      ],
+     "EverydayScripture": [
+      "warns readers not to"
+     ],
      "OriginalGuide": [
       "from the message of salvation"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Because God's children share flesh and blood, Jesus became fully human too, so that by dying he could break the devil's power over death.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "could break the devils power over death",
+      "flesh and blood jesus became"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.8,
     "kjvQuote": []
    },
    {
@@ -69,33 +86,17 @@
  "3": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Readers are urged to fix their minds on Jesus, who was faithful like Moses, but as a Son over God's household rather than a servant within it, and so deserves greater honor.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "as a son over gods"
-     ],
-     "OriginalGuide": [
-      "readers are urged to",
-      "son over gods household"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
-    "text": "Moses served faithfully as a servant inside God's house, while Christ is faithful as a Son over the house, and believers belong to it if they keep their hope firm.",
+    "text": "Moses was faithful as a servant inside God's house, while Christ is faithful as a Son over it, and believers are that house if they hold their hope firm.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "christ is faithful as a son over"
+      "christ is faithful as a son over",
+      "moses was faithful as a servant"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    }
   ],
@@ -113,14 +114,15 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Because Jesus has passed into heaven as high priest and knows weakness from experience, believers can approach the throne of grace expecting mercy and help when they need it.",
+    "text": "Because Jesus has gone into heaven as high priest and knows human weakness firsthand, believers can approach God's throne of grace expecting mercy and help.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "approach the throne of grace"
+     "OriginalGuide": [
+      "believers can approach gods throne",
+      "gods throne of grace"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -133,19 +135,6 @@
  },
  "5": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Christ was named a priest in the line of Melchizedek by the one who called him Son, and after praying through tears and suffering, he became the source of eternal salvation for those who obey him.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "he became the source of eternal salvation for"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.23,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 1,
@@ -183,7 +172,24 @@
   ]
  },
  "6": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "God's promise and his oath give refugees strong comfort, and hope becomes an anchor for the soul that reaches into God's presence, where Jesus has gone ahead.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "an anchor for the soul"
+     ],
+     "OriginalGuide": [
+      "jesus has gone ahead"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Perseverance"
   ],
@@ -198,17 +204,30 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The writer introduces Melchizedek, king of Salem and priest of the most high God, who blessed Abraham and received a tenth from him, showing that his priesthood outranks that of Levi's descendants.",
+    "text": "The writer introduces Melchizedek, king of Salem and priest of the most high God, who blessed Abraham and received a tenth from him, showing his priesthood outranks that of Levi's descendants.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "king of salem and priest of"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": [
      "priest of the most high god who"
     ]
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Since Jesus lives forever, his priesthood never passes to a successor, so he can fully save anyone who comes to God through him and speak for them.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "anyone who comes to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -225,14 +244,15 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Jesus mediates a better covenant, and Jeremiah's prophecy of a new covenant, with laws written on hearts and sins forgotten, shows the first covenant was growing old.",
+    "text": "Jesus mediates a better covenant, and Jeremiah's promise of a new covenant, with God's laws written on hearts and sins forgotten, shows the first covenant was growing old.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "jesus mediates a better covenant"
+      "jesus mediates a better covenant",
+      "promise of a new covenant"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    },
    {
@@ -280,14 +300,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Because earthly sanctuaries were only copies of heavenly realities, Christ went into heaven itself to stand before God for us, offering himself a single time rather than repeatedly, and he will appear again to bring salvation.",
+    "text": "Because earthly sanctuaries were only copies, Christ went into heaven itself to stand before God for us, offering himself once rather than repeatedly, and he will appear again to bring salvation.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
       "and he will appear again to bring salvation"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    },
    {
@@ -366,14 +386,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The patriarchs died without receiving the promises, living as strangers and pilgrims on earth because they were looking ahead to a better country and a city God prepared.",
+    "text": "The patriarchs died without receiving the promises, living as strangers on earth because they looked ahead to a better country and a city God prepared.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "country and a city god"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    }
   ],
@@ -391,14 +411,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Believers have come not to the terrifying Mount Sinai but to the heavenly Jerusalem and Jesus, so they must not refuse God's voice but worship him with reverence in an unshakable kingdom.",
+    "text": "Believers have come not to terrifying Mount Sinai but to the heavenly Jerusalem and Jesus, so they must not refuse God's voice but worship him with reverence in an unshakable kingdom.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "believers have come not to"
+      "believers have come not to terrifying"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    },
    {
@@ -432,15 +452,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Readers are told to remember their leaders and copy their faith, to stay anchored in grace rather than food rules, to follow Jesus outside the camp, and to offer praise and good deeds while respecting those who watch over them.",
+    "text": "Readers are told to remember their leaders and copy their faith, stay anchored in grace rather than food rules, follow Jesus outside the camp, and offer praise and good deeds while respecting those who watch over them.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "follow jesus outside the camp",
-      "readers are told to remember"
+      "readers are told to remember",
+      "follow jesus outside the camp"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    },
    {
@@ -454,20 +474,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Readers are told to live without greed and be satisfied with what they have, because the Lord has promised never to leave them, so they can call him their helper and not fear people.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "has promised never to leave",
-      "readers are told to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],

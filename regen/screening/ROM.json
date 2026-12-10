@@ -3,18 +3,35 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Paul introduces himself to the believers in Rome as an apostle set apart for the good news about Jesus, the descendant of David shown to be God's Son by rising from the dead.",
+    "index": 1,
+    "text": "Paul tells the Roman church he prays for them, longs to visit, and is eager to share the gospel because it is God's saving power for everyone who trusts.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "set apart for the"
+      "the gospel because it is"
      ],
-     "EverydayScripture": [
-      "to the believers in rome"
+     "OriginalGuide": [
+      "the gospel because it is gods",
+      "gods saving power for"
      ]
     },
-    "maxSeqSimToOriginal": 0.24,
+    "maxSeqSimToOriginal": 0.42,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Paul explains that God's anger falls on people who suppress the truth about him that creation makes plain, trade worship of God for idols, and are given over to deepening corruption.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "who suppress the truth"
+     ],
+     "EverydayScripture": [
+      "who suppress the truth about"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    },
    {
@@ -54,7 +71,7 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Paul announces that God now makes people right with himself as a free gift through faith in Jesus, whose death deals with sin and shows God is both just and the one who justifies.",
+    "text": "Paul announces that God now makes people right with himself as a free gift through faith in Jesus, whose death deals with sin and shows God is both just and merciful.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
@@ -62,7 +79,7 @@
       "as a free gift"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    },
    {
@@ -218,28 +235,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Paul insists God's word has not failed, since true Israel is defined by promise, not bloodline, as the stories of Isaac, Jacob and Pharaoh show that God's mercy rests on his own free purpose.",
+    "text": "Paul insists God's word has not failed, because true Israel is defined by promise, not bloodline, as the stories of Isaac, Jacob and Pharaoh show God's mercy resting on his own purpose.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "gods word has not failed",
+      "gods word has not failed because",
       "is defined by promise"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Answering objections with the image of a potter and clay, Paul says God has called people from Jews and Gentiles, while Israel stumbled by pursuing righteousness through works instead of faith.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "israel stumbled by pursuing righteousness"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],
@@ -252,6 +256,19 @@
  },
  "10": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Paul contrasts living by the law's demands with a message of faith that is already near, and says salvation is open to anyone who calls on the Lord.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "paul contrasts living by the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": []
+   },
    {
     "field": "mainIdeas",
     "index": 2,
@@ -358,6 +375,22 @@
  "13": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Paul closes with an urgent reminder that the night is nearly over, so believers should leave behind drunkenness, immorality and quarreling and live as people who belong to Jesus.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the night is nearly over"
+     ],
+     "OriginalGuide": [
+      "the night is nearly over"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.25,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "Love never harms a neighbor, which is why love completes everything the law requires.",
@@ -380,6 +413,19 @@
  },
  "14": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Paul grounds his plea for patience in the fact that everyone belongs to Christ, who is Lord of the living and the dead, so each person answers to God personally.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "each person answers to god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": []
+   },
    {
     "field": "keyTakeaways",
     "index": 2,
@@ -420,8 +466,8 @@
       "by the holy spirit"
      ],
      "OriginalGuide": [
-      "about righteousness peace and joy",
-      "not about eating and drinking"
+      "not about eating and drinking",
+      "about righteousness peace and joy"
      ]
     },
     "maxSeqSimToOriginal": 0.44,

@@ -4,15 +4,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul greets the Philippians warmly, thanks God for their partnership in spreading the gospel, and prays that their love will mature with insight so they are pure and fruitful when Christ returns.",
+    "text": "Paul greets the Philippians warmly, thanks God for their partnership in the gospel, and prays that their love will grow wiser and keep them pure and fruitful until Christ returns.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "partnership in the gospel"
+     ],
      "OriginalGuide": [
-      "and prays that their love will",
-      "in spreading the gospel"
+      "and prays that their love will grow"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    }
   ],
@@ -41,14 +43,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Paul calls believers to live out their salvation without grumbling as lights in a twisted world, and he commends Timothy and Epaphroditus as faithful, selfless coworkers.",
+    "text": "Paul urges the Philippians to live out their salvation without grumbling, shining like lights in a crooked world, and he praises Timothy and Epaphroditus as selfless coworkers.",
     "risk": "needs_review",
     "matches": {
+     "EverydayScripture": [
+      "paul urges the philippians to live"
+     ],
      "OriginalGuide": [
       "to live out their salvation"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    },
    {
@@ -75,7 +80,21 @@
   ]
  },
  "3": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Weeping, Paul contrasts people who live for their appetites with believers whose citizenship is in heaven and who wait for Christ to transform their weak bodies.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "citizenship is in heaven and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Perseverance",
    "Heavenly Citizenship"

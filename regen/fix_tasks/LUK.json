@@ -1,1 +1,363 @@
-{}
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-7"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "38, 48",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The angel Gabriel tells Zechariah in the temple that Elizabeth will have a son named John who will prepare people for the Lord, and Zechariah loses his speech because he doubts.",
+    "Gabriel tells the young virgin Mary that she will give birth to God's Son by the Holy Spirit, and after her visit with Elizabeth, John is born and Zechariah praises God in a song."
+   ],
+   "keyTakeaways": [
+    "Christian faith is rooted in events people actually saw and reported, and Luke invites honest investigation rather than asking readers to switch off their minds.",
+    "Faithful people can carry long, quiet disappointments; Zechariah and Elizabeth lived blamelessly for years without the child they wanted, and their sorrow did not mean God had forgotten them.",
+    "Mary asks a sincere question about how this can happen and then offers herself fully to God's plan, showing that honest questions and wholehearted trust can live side by side.",
+    "In Mary's song, God's attention goes to the overlooked and the hungry, while the proud and powerful lose their footing, which turns the world's usual ranking of people upside down.",
+    "Zechariah's song shows that God's new work through John and Jesus is the keeping of very old promises made to Abraham and David, not a random change of direction."
+   ],
+   "themes": [
+    {
+     "title": "God's Faithfulness",
+     "summary": "Zechariah praises God for remembering the sworn promise to Abraham by rescuing his people so they can serve him without fear."
+    },
+    {
+     "title": "God's Power",
+     "summary": "Gabriel points Mary to her once-barren relative Elizabeth, now six months pregnant, as proof that nothing is beyond God's ability."
+    }
+   ]
+  }
+ },
+ "3": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "21-38"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "At a clearly dated moment in Roman and Jewish history, John the son of Zechariah begins calling people to be baptized as a sign of turning from sin, just as Isaiah said a voice in the wilderness would.",
+    "John warns the crowds that descent from Abraham cannot save them, gives practical instructions to ordinary people, tax collectors, and soldiers, and points to someone greater coming, before Herod jails him."
+   ],
+   "keyTakeaways": [
+    "Real repentance shows up in daily choices like sharing clothes and food, charging fairly and refusing to bully or lie, not just in religious ceremony.",
+    "Spiritual heritage cannot be inherited like a family name; John insists that each person must respond to God personally rather than lean on their ancestors.",
+    "John knew his role and refused to inflate it, gladly pointing people away from himself toward the one who was mightier, a healthy model for anyone in ministry.",
+    "By tracing Jesus back to Adam rather than only to Abraham, Luke hints that Jesus belongs to the whole human family and not to one nation alone."
+   ],
+   "themes": [
+    {
+     "title": "Repentance",
+     "summary": "John tells the crowds to produce lives that match a changed heart instead of trusting that Abraham is their ancestor."
+    },
+    {
+     "title": "Humility",
+     "summary": "John says he baptizes only with water, while one stronger is coming whose sandal strap he is not worthy to untie."
+    },
+    {
+     "title": "Sonship",
+     "summary": "As Jesus prays after his baptism, the Holy Spirit descends like a dove and heaven's voice declares delight in him as the beloved Son."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "14-30"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Led by the Spirit into the wilderness, a hungry Jesus faces the devil's three tests, to make bread from stones, to gain all kingdoms by worship, and to jump from the temple, and he answers each with Scripture.",
+    "In Capernaum Jesus teaches with authority, drives out demons, and heals Simon's mother-in-law and many others, and then leaves for other towns because he was sent to preach there too."
+   ],
+   "keyTakeaways": [
+    "Temptation often aims at real needs and good goals, offering shortcuts to bread, power or proof; Jesus shows that knowing and trusting God's word helps a person refuse the shortcut.",
+    "Even the devil quotes Scripture, so verses pulled out of context can be used to manipulate; the answer is to read them in light of the rest of God's word.",
+    "Jesus defines his mission around the poor, the broken, the captive and the blind, which says a lot about the kind of people God moves toward.",
+    "Familiarity can block faith; the people of Nazareth admired Jesus' words but could not get past seeing him as Joseph's son, and their pride turned to rage.",
+    "Jesus did not stay where he was most wanted but followed his calling, showing that popularity is not the same as purpose."
+   ],
+   "themes": [
+    {
+     "title": "Temptation",
+     "summary": "When the devil offers him every kingdom of the world in exchange for worship, Jesus replies that only God deserves worship and service."
+    },
+    {
+     "title": "Mission",
+     "summary": "Reading from Isaiah, Jesus announces that the Spirit has anointed him to bring good news to the poor and freedom to captives and the oppressed."
+    },
+    {
+     "title": "Authority",
+     "summary": "People in Capernaum are amazed that Jesus simply gives orders to unclean spirits with power and they leave."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "12-26"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "After a fruitless night of fishing, Simon lets down his nets at Jesus' word and catches a huge load of fish, and then Simon and his partners leave everything to follow Jesus.",
+    "Jesus calls Levi the tax collector, eats with Levi's guests, and answers his critics about fasting with pictures of a wedding, new cloth, and new wine."
+   ],
+   "keyTakeaways": [
+    "Simon obeyed even though Jesus' instruction made little sense to an experienced fisherman; trust sometimes means acting on Jesus' word when our own expertise says it will not work.",
+    "Peter's reaction to the huge catch is to feel unfit and ask Jesus to leave, yet Jesus answers by giving him a calling, showing that a sense of unworthiness does not disqualify anyone.",
+    "Jesus reached out and touched a man most people would avoid, healing his dignity along with his body and showing that no one is too unclean for his compassion.",
+    "Jesus compares himself to a doctor who goes where the sick are; people who think they are fine may miss him, while those who know their need find a welcome."
+   ],
+   "themes": [
+    {
+     "title": "Discipleship",
+     "summary": "After pulling their boats onto the shore, Simon, James and John leave everything behind and follow Jesus."
+    },
+    {
+     "title": "Authority",
+     "summary": "Jesus tells the paralyzed man his sins are forgiven, then heals him so that the scribes, who said only God can forgive, see that the Son of Man holds that power on earth."
+    },
+    {
+     "title": "Grace",
+     "summary": "Jesus tells the grumbling Pharisees that he came to call sinners, not people who consider themselves righteous, to turn back to God."
+    }
+   ]
+  }
+ },
+ "7": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "36-50"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "A Roman centurion trusts Jesus to heal his sick servant with only a word from a distance, and Jesus raises a widow's only son from the dead at Nain.",
+    "John the Baptist, in prison, sends messengers to ask if Jesus is the promised one, and Jesus points to his works and then praises John and criticizes people who rejected them both."
+   ],
+   "keyTakeaways": [
+    "The centurion, a Gentile with power and money, felt unworthy for Jesus to enter his house, and Jesus praised his faith above any he had seen in Israel.",
+    "Jesus is moved by a widow burying her only son, and he acts before she asks for anything, which shows that his care notices grief and loss without waiting for a request.",
+    "Even John the Baptist had doubts while in prison, and Jesus answered him with evidence rather than scolding, so honest questions can be brought to him.",
+    "In the story of two debtors, the one forgiven more loves more, so the woman's extravagant tenderness shows how deeply she knows she has been pardoned, while Simon's cold hospitality shows how little he recognizes his own need."
+   ],
+   "themes": [
+    {
+     "title": "Faith",
+     "summary": "The centurion's confidence that Jesus need only speak, like a commander giving orders, leaves Jesus amazed, and the servant is found well."
+    },
+    {
+     "title": "Compassion",
+     "summary": "Seeing the widow of Nain walking behind her only son's body, Jesus is moved with pity and tells her to stop weeping."
+    },
+    {
+     "title": "Forgiveness",
+     "summary": "Jesus tells of two debtors, one with a large debt and one with a small one, both cancelled, and applies it to a sinful woman whose great love shows how much she has been forgiven."
+    }
+   ]
+  }
+ },
+ "13": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-9"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "22-35"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Jesus heals a woman who had been bent over for eighteen years, answers the angry synagogue leader, and compares God's kingdom to a growing mustard seed and to yeast spreading through dough."
+   ],
+   "keyTakeaways": [
+    "Tragedies are not a simple scorecard of who deserves punishment; rather than judging victims, Jesus tells his hearers to examine their own need to repent.",
+    "Placed right after Jesus' double call to repent, the story of a fruitless fig tree spared for one more year of digging and manure shows that time to respond is a gift, though even the vinedresser agrees it will not last indefinitely.",
+    "Jesus valued a suffering woman more than a rule about timing, calling her a daughter of Abraham; people are never an interruption to God's work.",
+    "God's kingdom often starts small and hidden and grows in ways that are easy to underestimate.",
+    "Being near Jesus or familiar with his teaching is not the same as knowing him; Jesus warns that some who assume they are in will find themselves outside."
+   ],
+   "themes": [
+    {
+     "title": "Repentance",
+     "summary": "Responding to Pilate's victims and a collapsed tower, Jesus denies that those who died were worse sinners and warns that everyone needs to change direction or face ruin."
+    },
+    {
+     "title": "God's Kingdom",
+     "summary": "Jesus compares God's kingdom to a mustard seed planted in a garden that becomes a tree where birds settle, and to leaven a woman works into a large quantity of meal until it spreads through all of it."
+    },
+    {
+     "title": "Longing Love",
+     "summary": "Jesus mourns that he often wanted to gather Jerusalem's children like a hen gathers chicks under her wings, but they refused."
+    }
+   ]
+  }
+ },
+ "17": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "20-37"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Jesus warns against causing others to stumble, tells his disciples to keep forgiving a brother who repents, and teaches that small faith can do great things and that servants simply do their duty.",
+    "On the road to Jerusalem Jesus heals ten men with leprosy, but only one, a Samaritan, returns to thank him, and Jesus tells him his faith has made him well."
+   ],
+   "keyTakeaways": [
+    "Forgiveness in Jesus' community is meant to be repeated, not rationed; when someone keeps coming back sincerely sorry, the door stays open.",
+    "Faith's power does not depend on its size but on the God it trusts; even a seed-sized faith is enough to start with.",
+    "The master and servant picture warns against expecting applause for doing what is expected; obedience is a duty owed to God, not a favor that earns him credit.",
+    "Ten were healed but only one returned to give thanks, and it was the outsider; gratitude is a mark of faith that should not be taken for granted.",
+    "Ordinary routines like eating, buying and building can lull people into ignoring God; Jesus calls for readiness rather than speculation about times and places."
+   ],
+   "themes": [
+    {
+     "title": "Forgiveness",
+     "summary": "Jesus tells disciples to correct a wrongdoing brother and to forgive him when he repents, even if he wrongs them seven times in one day and returns each time."
+    },
+    {
+     "title": "Gratitude",
+     "summary": "Seeing that he is healed, one of the ten lepers, a Samaritan, turns back, praises God loudly and falls at Jesus' feet to thank him."
+    },
+    {
+     "title": "Watchfulness",
+     "summary": "Jesus said that in Noah's and Lot's days people kept eating, buying, and building until the flood and the fire suddenly came, and the day of the Son of Man will be like that."
+    }
+   ]
+  }
+ },
+ "19": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "38, 35-37, 40",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "In Jericho the wealthy chief tax collector Zacchaeus climbs a tree to see Jesus, Jesus invites himself to his house, and Zacchaeus promises to give generously and repay anyone he cheated.",
+    "Because people expect God's kingdom to appear at once, Jesus tells of a nobleman who leaves money with his servants, then rewards those who used it and condemns the fearful servant and his enemies.",
+    "Jesus rides into Jerusalem on a colt while his disciples praise him as king, weeps over the city's coming destruction, and drives the sellers out of the temple."
+   ],
+   "keyTakeaways": [
+    "Jesus went to the house of a man everyone despised, and that welcome sparked real change; acceptance by Jesus often comes before transformation, not after.",
+    "Zacchaeus' repentance reached his wallet, as he made generous, concrete repair to those he had wronged.",
+    "The servant who wrapped up his pound blamed his fear of a demanding master, but the master judged him by his own words: if he believed that, he could at least have banked the money. Fear did not excuse doing nothing.",
+    "Jesus wept over Jerusalem even as he warned of its judgment, showing that God's warnings come from a heart that grieves, not one that gloats.",
+    "Jesus drove out the sellers and buyers, quoting Scripture that God's house is a house of prayer which they had made a den of thieves; he would not let worship space be turned to other ends."
+   ],
+   "themes": [
+    {
+     "title": "Salvation",
+     "summary": "Jesus announces that rescue has arrived at Zacchaeus's home, because he too is a descendant of Abraham, and that the Son of Man came to look for lost people."
+    },
+    {
+     "title": "Faithful Service",
+     "summary": "The nobleman praises the servant whose single coin earned ten more and puts him in charge of ten cities for being faithful in little."
+    }
+   ]
+  }
+ },
+ "21": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "5-19"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Watching people give at the temple, Jesus says a poor widow who put in two tiny coins gave more than all the rich donors, because she gave everything she had to live on.",
+    "Jesus foretells Jerusalem surrounded by armies, signs in the sky, and the Son of Man coming in a cloud, and he urges his followers to stay alert while he keeps teaching in the temple each day."
+   ],
+   "keyTakeaways": [
+    "God measures giving by the heart and the cost to the giver, not by the size of the gift, so a small offering can be worth more than a large one.",
+    "Even the most impressive human structures are temporary; only Jesus' words outlast heaven and earth.",
+    "Jesus warned that many would claim to speak for him and announce that the time is near; his followers should be careful about anyone who claims special knowledge of the end.",
+    "Jesus did not promise his followers an easy road; he spoke plainly about hatred and betrayal, and called them to hold on with patient endurance.",
+    "Heavy partying and constant worry can both dull a person spiritually; Jesus calls for steady alertness and prayer in ordinary life."
+   ],
+   "themes": [
+    {
+     "title": "Generosity",
+     "summary": "Jesus observes wealthy donors giving from their surplus while a poor widow drops in two small coins, and says she gave more because she put in everything she had to live on."
+    },
+    {
+     "title": "Endurance",
+     "summary": "Jesus tells his followers that by standing firm with patience they will gain their lives."
+    },
+    {
+     "title": "Readiness",
+     "summary": "Hearts weighed down by partying and worldly anxiety are caught off guard, so Jesus urges steady prayer and alertness and tells believers to lift their heads when redemption nears."
+    }
+   ]
+  }
+ },
+ "24": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "36-53"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Women who come to the tomb at dawn with spices find the stone rolled away and the body gone, hear two shining men remind them of Jesus' words, and report it, but the apostles dismiss it until Peter runs to look.",
+    "On the road to Emmaus the risen Jesus walks unrecognized with two grieving disciples, explains from the Scriptures that the Christ had to suffer and enter his glory, and is recognized when he breaks bread."
+   ],
+   "keyTakeaways": [
+    "The first people entrusted with the news of the resurrection were women whose report was not believed, showing that God often chooses unexpected messengers.",
+    "The Emmaus disciples had all the facts and still felt hopeless until Jesus explained what they meant; understanding Scripture in light of Jesus can turn grief into burning hope.",
+    "Jesus met his frightened friends with peace and let them touch him, showing that he welcomes doubters and that his resurrection was physical, not a ghostly vision.",
+    "Jesus reads the whole Old Testament as pointing to him, which invites readers to treat the Law, Prophets and Psalms as one story whose center is a Messiah who suffers and then rises.",
+    "The message of forgiveness is meant for every nation, and ordinary witnesses are sent to share it, but only with the power the Father promised."
+   ],
+   "themes": [
+    {
+     "title": "Resurrection",
+     "summary": "The two shining figures ask the frightened women why they are looking among the dead for someone who is alive, since he has risen."
+    },
+    {
+     "title": "Fulfillment",
+     "summary": "Jesus explains from Moses, the Prophets and the Psalms that the Messiah had to suffer and rise on the third day, and opens his disciples' minds to grasp it."
+    },
+    {
+     "title": "Witness",
+     "summary": "Jesus says forgiveness and a call to repent will be announced to every nation starting from Jerusalem, with the disciples as eyewitnesses, once they are clothed with power from above."
+    }
+   ]
+  }
+ }
+}

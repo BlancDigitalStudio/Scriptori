@@ -1,1 +1,146 @@
-{}
+{
+ "1": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "9, 8, 10",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "After greeting the Corinthians, Paul praises God as the source of every comfort and explains that the relief he receives in hardship is meant to overflow to others who suffer.",
+    "Paul tells about a crushing ordeal in Asia that brought him close to death, and he credits God's rescue and the Corinthians' prayers for bringing him through.",
+    "Defending himself against charges of unreliability for changing his travel plans, Paul points to God's faithfulness in Christ and says he stayed away only to spare them."
+   ],
+   "keyTakeaways": [
+    "Comfort received from God is not meant to stop with us; our own experiences of being comforted can equip us to support others.",
+    "Even mature believers sometimes reach the end of their strength; Paul admits he despaired of life itself.",
+    "Paul reads his brush with death as a lesson: hitting the limit of his own resources taught him to rest everything on the God who is able to raise the dead.",
+    "Prayer for others is real participation in their lives and leads many people to thank God together.",
+    "Leaders are meant to work alongside people for their joy, not to control their faith."
+   ],
+   "themes": [
+    {
+     "title": "Comfort",
+     "summary": "The comfort Paul receives from the Father of mercies in his troubles is meant to flow on, equipping him to console others in their own hardships."
+    },
+    {
+     "title": "God's Promises",
+     "summary": "Every one of God's promises finds its yes in Christ, and through him believers say amen to God's glory."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "5-11"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul explains that he avoided another painful visit and instead wrote a letter with many tears, not to hurt the Corinthians but to show how much he loved them.",
+    "Paul recalls his restlessness at Troas when he could not find Titus, then thanks God who always leads him in triumph in Christ and spreads Christ's fragrance through him."
+   ],
+   "keyTakeaways": [
+    "Hard words can come from deep love; Paul's tears show that confronting someone can be an act of care.",
+    "Discipline in a church should have an end point; once it has done its work, forgiveness and warm restoration should follow.",
+    "Refusing to forgive can open the door to the enemy's schemes, making a community vulnerable in ways it may not notice.",
+    "The same message about Christ can be life to some and offensive to others; Paul knew no one is adequate for such a task in their own strength."
+   ],
+   "themes": [
+    {
+     "title": "Forgiveness",
+     "summary": "Paul asks the church to pardon and comfort the offender, and says he does the same on their behalf, so that Satan cannot exploit an unforgiving atmosphere."
+    },
+    {
+     "title": "Spiritual Warfare",
+     "summary": "Forgiving one another keeps Satan from outwitting believers, since they are aware of his schemes."
+    },
+    {
+     "title": "Fragrance of Christ",
+     "summary": "Paul thanks God for always making him triumph in Christ and for spreading the sweet smell of knowing Christ through him in every place."
+    }
+   ]
+  }
+ },
+ "8": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "8-15"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "12"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul tells the Corinthians how the Macedonian churches, despite severe trials and deep poverty, gave joyfully and beyond their means, first giving themselves to the Lord.",
+    "Paul explains that Titus and two trusted brothers chosen by the churches will handle the gift, so that everything is done honorably before both the Lord and people."
+   ],
+   "keyTakeaways": [
+    "Generosity is not limited to the well-off; the Macedonians gave richly out of hardship and poverty.",
+    "Real generosity starts with giving ourselves to the Lord before giving our money.",
+    "Christian giving aims at fairness, where one group's surplus meets another's need, knowing roles may someday reverse.",
+    "Handling shared money with transparency and accountability is part of honoring God in public life."
+   ],
+   "themes": [
+    {
+     "title": "Grace of Giving",
+     "summary": "Though in severe hardship and extreme poverty, the Macedonian churches overflowed with joy and generous giving."
+    },
+    {
+     "title": "Christ's Example",
+     "summary": "Paul holds up Jesus, who was wealthy yet took on poverty for the Corinthians' sake, so that they could share in his riches."
+    },
+    {
+     "title": "Integrity",
+     "summary": "Paul takes care to do what is honorable not only in the Lord's sight but also in the eyes of people."
+    }
+   ]
+  }
+ },
+ "13": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "11-14"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Announcing his third visit, Paul warns that he will deal firmly with those who have kept on sinning, since Christ, though crucified in weakness, lives by God's power.",
+    "Paul challenges the Corinthians to test whether they are truly living in the faith, hopes they will pass, and prays that they do right regardless of how Paul himself appears."
+   ],
+   "keyTakeaways": [
+    "Christ's crucifixion in weakness and resurrection in power is a pattern for how God works through weak people.",
+    "Before evaluating others, believers are invited to honestly examine their own faith and whether Christ is living in them.",
+    "A good leader cares more about people doing right than about looking successful himself.",
+    "Paul's closing blessing names the Father, the Son and the Holy Spirit together, each giving something to the church."
+   ],
+   "themes": [
+    {
+     "title": "Self-Examination",
+     "summary": "Instead of demanding proof from Paul, the Corinthians are told to check whether they themselves are in the faith, since Jesus Christ is present in them unless they fail the test."
+    },
+    {
+     "title": "Strength in Weakness",
+     "summary": "Paul is happy to look weak so long as the Corinthians grow strong, and he wants them restored and complete rather than needing a show of his authority."
+    },
+    {
+     "title": "Peace",
+     "summary": "Paul's farewell calls for restoration, shared mind and a peaceful life together, promising that the God of love and peace will be among them."
+    }
+   ]
+  }
+ }
+}

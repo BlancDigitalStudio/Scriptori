@@ -2,6 +2,19 @@
  "1": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Luke tells his reader Theophilus that he has carefully traced the story from eyewitnesses, then introduces the elderly priest Zechariah and his wife Elizabeth, who have no children.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "priest zechariah and his wife elizabeth who"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.17,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "Zechariah praises God for remembering the sworn promise to Abraham by rescuing his people so they can serve him without fear.",
@@ -13,6 +26,19 @@
     },
     "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Mary answered the angel by calling herself the Lord's servant and asking that his word to her come true, even though the news would upend her plans.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "by calling herself the lords servant and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -23,7 +49,23 @@
   ]
  },
  "2": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "A Roman census sends Joseph and his pregnant wife Mary to Bethlehem, where Jesus is born and laid in a feeding trough because there was no room for them at the inn.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "because there was no room for them"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.22,
+    "kjvQuote": [
+     "because there was no room for them"
+    ]
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Good News"
   ],
@@ -35,6 +77,22 @@
  },
  "3": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Jesus is baptized and prays, the Holy Spirit comes down like a dove and a voice from heaven affirms him, and Luke then lists his ancestors all the way back to Adam.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "like a dove and a voice"
+     ],
+     "EverydayScripture": [
+      "all the way back to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": []
+   },
    {
     "field": "keyTakeaways",
     "index": 0,
@@ -62,17 +120,28 @@
   "flags": [
    {
     "field": "mainIdeas",
+    "index": 0,
+    "text": "Led by the Spirit into the wilderness, a hungry Jesus faces the devil's three tests, to make bread from stones, to gain all kingdoms by worship, and to jump from the temple, and he answers each with Scripture.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.19,
+    "kjvQuote": [
+     "led by the spirit into the wilderness"
+    ]
+   },
+   {
+    "field": "mainIdeas",
     "index": 1,
-    "text": "In his hometown synagogue at Nazareth, Jesus reads Isaiah's promise of good news for the poor and says it is being fulfilled, but the crowd turns violent when he mentions God's kindness to foreigners.",
+    "text": "In the synagogue at Nazareth, Jesus reads Isaiah's promise of good news for the poor and says it is being fulfilled, but the crowd turns violent when he mentions God's kindness to foreigners.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "good news for the poor",
-      "promise of good news",
-      "but the crowd turns"
+      "but the crowd turns",
+      "promise of good news"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    },
    {
@@ -99,7 +168,24 @@
   ]
  },
  "5": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Jesus touches and cleans a man with leprosy, then forgives and heals a paralyzed man whose friends lowered him through a roof, while Pharisees and teachers of the law look on doubting.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "pharisees and teachers of the law"
+     ],
+     "OriginalGuide": [
+      "forgives and heals a paralyzed man"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -120,7 +206,21 @@
   ]
  },
  "7": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "At a Pharisee's dinner, a woman known as a sinner weeps over Jesus' feet and anoints them, and Jesus tells a story of two debtors to explain her great love and forgives her.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "jesus tells a story of"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.27,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Faith",
    "Compassion",
@@ -171,6 +271,19 @@
  },
  "10": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "A lawyer asks how to gain eternal life and who his neighbor is, and Jesus answers with the story of a Samaritan who helps a wounded man, then praises Mary for listening to him rather than being busy like Martha.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the story of a samaritan who"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -262,6 +375,32 @@
  "13": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Asked about Galileans killed by Pilate and people crushed by a tower, Jesus says they were no worse sinners than others and calls everyone to repent, then tells of a fig tree given one more year.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "tells of a fig tree given"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.27,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Asked whether only a few will be saved, Jesus urges people to strive to enter through the narrow door, refuses to be scared off by Herod, and grieves over Jerusalem's refusal of him.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to enter through the narrow door"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.27,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "Jesus mourns that he often wanted to gather Jerusalem's children like a hen gathers chicks under her wings, but they refused.",
@@ -323,24 +462,7 @@
   ]
  },
  "15": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The older son, who always stayed and obeyed, refuses to join the celebration, and the father goes out to plead with him, reminding him that the lost brother has come back to life.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "has come back to life"
-     ],
-     "OriginalGuide": [
-      "the celebration and the father"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Repentance"
   ],
@@ -367,18 +489,22 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Asked when the kingdom arrives, Jesus says it will not come with visible signs, that the Son of Man will appear suddenly like lightning after suffering, and that people must stay alert, as in Noah's and Lot's days.",
-    "risk": "needs_review",
+    "text": "Asked when God's kingdom will come, Jesus says it will not come with visible signs, that the Son of Man will appear suddenly after suffering, and that people must be ready, as in the days of Noah and Lot.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
+      "in the days of noah",
       "that the son of man",
       "the son of man will"
      ],
      "EverydayScripture": [
       "that the son of man will"
+     ],
+     "OriginalGuide": [
+      "as in the days of noah and lot"
      ]
     },
-    "maxSeqSimToOriginal": 0.23,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    },
    {
@@ -392,6 +518,23 @@
      ]
     },
     "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Jesus said that in Noah's and Lot's days people kept eating, buying, and building until the flood and the fire suddenly came, and the day of the Son of Man will be like that.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the son of man will be",
+      "of the son of man"
+     ],
+     "EverydayScripture": [
+      "the son of man will be"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    }
   ],
@@ -407,7 +550,21 @@
   ]
  },
  "18": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Jesus welcomes little children, then tells a rich ruler to sell everything and follow him, and when the man leaves sad, says that what is impossible for people is possible for God.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "that what is impossible for people is possible"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Humility"
   ],
@@ -420,6 +577,15 @@
  "19": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Jesus rides into Jerusalem on a colt while his disciples praise him as king, weeps over the city's coming destruction, and drives the sellers out of the temple.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "Jesus announces that rescue has arrived at Zacchaeus's home, because he too is a descendant of Abraham, and that the Son of Man came to look for lost people.",
@@ -431,6 +597,24 @@
      ],
      "EverydayScripture": [
       "that the son of man"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.18,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "As Jesus rode down the Mount of Olives, his disciples shouted praise to the King who comes in the Lord's name, and he said the very stones would cry out if they stopped.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the king who comes in the",
+      "down the mount of olives"
+     ],
+     "EverydayScripture": [
+      "the king who comes in the",
+      "down the mount of olives"
      ]
     },
     "maxSeqSimToOriginal": 0.18,
@@ -460,7 +644,7 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "When some admire the temple's beauty, Jesus predicts it will be torn down, warns against false messiahs, and tells his followers to expect wars, disasters, persecution and betrayal, promising them wisdom to answer.",
+    "text": "When people admire the temple's beauty, Jesus says it will be torn down, warns against false messiahs, and tells his followers to expect wars, persecution, and betrayal, promising to give them words to answer.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
@@ -470,8 +654,23 @@
       "tells his followers to"
      ]
     },
-    "maxSeqSimToOriginal": 0.25,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Jesus foretells Jerusalem surrounded by armies, signs in the sky, and the Son of Man coming in a cloud, and he urges his followers to stay alert while he keeps teaching in the temple each day.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the son of man coming in a cloud"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.18,
+    "kjvQuote": [
+     "the son of man coming in a cloud"
+    ]
    },
    {
     "field": "themes.summary",
@@ -534,6 +733,22 @@
  },
  "24": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Jesus appears to the gathered disciples, shows them his hands and feet and eats fish, opens their minds to the Scriptures, tells them to be his witnesses, and is carried up into heaven as he blesses them.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "them his hands and feet"
+     ],
+     "EverydayScripture": [
+      "shows them his hands and feet"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 1,

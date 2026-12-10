@@ -51,21 +51,18 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "Paul grounds his message in a simple confession: there is one God and one mediator between God and men, Christ Jesus, who gave himself as a ransom for all.",
+    "text": "Paul rests his message on a simple confession: there is one God and one go-between for God and people, Christ Jesus, who gave himself as a ransom for all.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "there is one god and one mediator between god and men",
       "who gave himself as a ransom for all"
      ],
      "OriginalGuide": [
       "gave himself as a ransom for all"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": [
-     "there is one god and one mediator between god and men"
-    ]
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -142,22 +139,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "He tells Timothy to teach these things, avoid silly myths, and train himself in godliness, which benefits this life and the next, because his hope is in the living God.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "train himself in godliness"
-     ],
-     "OriginalGuide": [
-      "this life and the next"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "Physical training helps somewhat, Paul says, but godliness is useful in every way, holding promise for now and the future.",
@@ -191,14 +172,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Paul says anyone who fails to provide for relatives, above all those in his own household, has in effect walked away from the faith, and he ties this to widows who have children or grandchildren to care for them.",
+    "text": "Anyone who will not provide for relatives, especially those in his own household, has denied the faith, and Paul applies this to widows who have children or grandchildren able to help.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "away from the faith and"
+     "NIV": [
+      "has denied the faith and"
+     ],
+     "OriginalGuide": [
+      "own household has denied the faith and"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    }
   ],
@@ -229,14 +213,30 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Paul explains that wanting to get rich pulls people into temptation and ruinous desires, and that craving money has led some away from the faith and left them pierced with many griefs.",
+    "text": "Paul warns that wanting to get rich drags people into temptation and ruinous desires, and that craving money has led some away from the faith and pierced them with many sorrows.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "from the faith and pierced"
+     ],
      "EverydayScripture": [
-      "away from the faith and"
+      "away from the faith and pierced"
      ]
     },
     "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Wealthy believers are told to count their riches in good works, to give freely and to share, and so to build a solid foundation for the future.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "wealthy believers are told to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    }
   ],

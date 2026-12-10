@@ -3,6 +3,22 @@
   "flags": [
    {
     "field": "themes.summary",
+    "index": 1,
+    "text": "Facing what felt like a death sentence in Asia stripped Paul of trust in himself and taught him to depend on the God who raises the dead.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "god who raises the dead"
+     ],
+     "OriginalGuide": [
+      "the god who raises the dead"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.41,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
     "index": 2,
     "text": "Every one of God's promises finds its yes in Christ, and through him believers say amen to God's glory.",
     "risk": "needs_review",
@@ -11,8 +27,8 @@
       "yes in christ and"
      ],
      "OriginalGuide": [
-      "finds its yes in christ",
-      "say amen to gods glory"
+      "say amen to gods glory",
+      "finds its yes in christ"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
@@ -29,7 +45,24 @@
   ]
  },
  "2": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Since the church has already disciplined the man who caused grief, Paul urges them to forgive and comfort him so he is not overwhelmed and Satan gains no advantage.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to forgive and comfort him so"
+     ],
+     "EverydayScripture": [
+      "paul urges them to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Forgiveness"
   ],
@@ -168,7 +201,7 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Pointing to Jesus, who was rich yet became poor for their sake, Paul encourages the Corinthians to finish the gift they had eagerly started, giving according to what they have so that needs are balanced.",
+    "text": "Pointing to Jesus, who gave up his riches for their sake, Paul encourages the Corinthians to finish the gift they began, giving according to what they have so that needs are evened out.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
@@ -179,6 +212,15 @@
      ]
     },
     "maxSeqSimToOriginal": 0.24,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "God values a gift by the willingness behind it, not by its size; what counts is what a person has, not what they lack.",
+    "risk": "elevated",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.6,
     "kjvQuote": []
    }
   ],
@@ -261,17 +303,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Paul ends the letter with parting encouragements to restore their unity and live peaceably, a note that God of love and peace will be with them, and a blessing involving Father, Son and Spirit.",
+    "text": "Paul ends the letter by urging them to restore unity and live in peace, promising that the God of love and peace will be with them, and offering a blessing naming Father, Son and Spirit.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "god of love and peace will be with"
+      "the god of love and peace will be with"
      ],
      "OriginalGuide": [
-      "god of love and peace will be with them"
+      "the god of love and peace will be with them"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    },
    {

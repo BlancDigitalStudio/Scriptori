@@ -1,1 +1,72 @@
-{}
+{
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "14-26"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul urges Timothy to draw strength from Christ's grace, pass on what he learned to trustworthy people who can teach others, and accept hardship like a soldier, athlete and farmer.",
+    "Paul points to the risen Jesus, noting that though he is chained God's word is not, and cites a trustworthy saying about dying, enduring and Christ's faithfulness."
+   ],
+   "keyTakeaways": [
+    "Faith is handed on through chains of trusted people; each generation of believers carries a responsibility to invest in others who can in turn teach those who come after them.",
+    "Following Jesus involves endurance and focus, like a soldier, athlete or farmer who accepts hard work for a worthwhile result.",
+    "Circumstances can restrict a messenger but cannot imprison God's message.",
+    "Christ stays faithful even when we falter, because being faithful is part of who he is.",
+    "Winning arguments is not the goal; patient, gentle teaching gives room for God to change hearts and free people from the devil's trap."
+   ],
+   "themes": [
+    {
+     "title": "Endurance",
+     "summary": "Paul calls Timothy to accept hardship and suffering as a dedicated soldier serving Christ Jesus."
+    },
+    {
+     "title": "Truth",
+     "summary": "A worker who wants God's approval handles the message of truth carefully and steers clear of worldly chatter, which spreads and leads people further into ungodliness."
+    },
+    {
+     "title": "Gentleness",
+     "summary": "The Lord's servant should avoid quarrels, be kind to everyone, teach well and remain patient with people who oppose him."
+    }
+   ]
+  }
+ },
+ "4": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "17, 16, 18",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Before God and Christ the coming judge, Paul solemnly charges Timothy to preach the word at all times, because people will seek teachers who only say what they want to hear.",
+    "Sensing his death is near, Paul looks back on a life of faithful struggle and looks ahead to a crown of righteousness for all who long for Christ's appearing.",
+    "Paul shares personal news and requests, telling of desertion and opposition but also of the Lord standing with him, and closes with greetings and a blessing."
+   ],
+   "keyTakeaways": [
+    "Faithful ministry speaks truth whether it is convenient or not, combining correction and encouragement with great patience.",
+    "People are drawn to messages that suit their own desires; loving others sometimes means offering truth they would rather avoid.",
+    "A life lived for God can end with peace rather than regret; Paul faced death with confidence in what the righteous judge would give.",
+    "Even great servants of God feel loneliness and practical needs; Paul wanted friends, his coat and his books.",
+    "When people abandon us, the Lord can still stand close and give strength, and forgiveness can be offered to those who failed us."
+   ],
+   "themes": [
+    {
+     "title": "Faithful Preaching",
+     "summary": "Paul commands Timothy to proclaim the word and be ready whether the timing feels right or not, correcting and encouraging patiently."
+    },
+    {
+     "title": "Finishing Well",
+     "summary": "Facing death, Paul looks back like a soldier and runner whose contest is over, confident that he has kept the faith entrusted to him."
+    }
+   ]
+  }
+ }
+}

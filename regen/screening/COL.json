@@ -13,6 +13,19 @@
     },
     "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Paul presents Christ as the visible likeness of the unseen God, Creator of everything and head of the church, whose death brings peace and reconciles former enemies to God.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "of the unseen god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -27,19 +40,19 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Believers should not let anyone judge them over food, festivals or Sabbaths, or impose rules and angel worship, since such regulations look wise but cannot restrain sinful desires.",
+    "text": "Paul says believers should not let anyone judge them over food, festivals or Sabbaths, or push angel worship and strict rules, because such rules look wise but cannot tame sinful desires.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "not let anyone judge"
      ],
      "OriginalGuide": [
-      "look wise but cannot",
       "let anyone judge them",
-      "not let anyone judge"
+      "not let anyone judge",
+      "look wise but cannot"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    }
   ],

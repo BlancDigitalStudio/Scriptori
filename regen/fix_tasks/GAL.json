@@ -1,1 +1,42 @@
-{}
+{
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-10"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "15-21"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "At Antioch Paul publicly confronted Peter for pulling away from table fellowship with Gentile believers out of fear of a group insisting on Jewish customs."
+   ],
+   "keyTakeaways": [
+    "Even respected leaders can slip into hypocrisy under social pressure, and Peter's example shows how one person's retreat can quietly pull others, even Barnabas, along with them.",
+    "Shared meals were a test of the gospel in Antioch; who we are willing to sit with can reveal whether we truly believe everyone stands on equal footing before God.",
+    "Christian unity does not require everyone to have the same assignment; Peter and Paul had different fields of work yet recognized the same grace at work in both.",
+    "The Christian life is pictured as a union in which the old self-driven existence is gone and Christ is the one at work inside, motivated by his personal love for each believer.",
+    "If people could earn right standing with God through rule-keeping, the death of Christ would have been pointless, which shows how central his cross is to salvation."
+   ],
+   "themes": [
+    {
+     "title": "Justification by Faith",
+     "summary": "Paul states that no one is declared righteous by doing what the law requires, but only through faith in Jesus Christ, which is why even Jewish believers trusted him."
+    },
+    {
+     "title": "Union with Christ",
+     "summary": "Paul describes himself as having died with Christ on the cross, so that the life he now lives is really Christ living in him through faith."
+    },
+    {
+     "title": "Courageous Correction",
+     "summary": "When Peter withdrew from eating with Gentiles in Antioch, Paul challenged him openly because his behavior contradicted the truth of the gospel."
+    }
+   ]
+  }
+ }
+}

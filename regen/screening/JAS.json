@@ -2,6 +2,19 @@
  "1": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "James points confused believers to a generous God who answers trusting prayer, warns that wealth fades like wild grass, and says temptation comes from our own desires, not from God.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "own desires not from god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 3,
     "text": "God's goodness does not rise and fall with our circumstances. Every good thing we enjoy traces back to him, including the new life he chose to give us through his truth.",
@@ -52,22 +65,6 @@
  "3": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Real wisdom shows up in a humble, good life, while envy and selfish rivalry reveal an earthly counterfeit; the wisdom that comes from God is marked by purity, peace, mercy and sincerity.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the wisdom that comes from"
-     ],
-     "OriginalGuide": [
-      "while envy and selfish"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "Wisdom from above is recognized less by cleverness than by its fruit, a character shaped by purity, peace, mercy and freedom from pretense.",
@@ -95,7 +92,7 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Calling friendship with the world unfaithfulness toward God, James promises more grace to the humble and urges readers to submit to God, resist the devil and grieve honestly over their sin.",
+    "text": "James calls friendship with the world unfaithfulness toward God, promises more grace to the humble, and urges readers to submit to God, resist the devil and grieve honestly over their sin.",
     "risk": "needs_review",
     "matches": {
      "NIV": [

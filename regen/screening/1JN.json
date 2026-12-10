@@ -2,20 +2,6 @@
  "1": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "John's core message is that God is pure light, so claiming fellowship with him while living in darkness is a lie, but walking in the light brings fellowship and cleansing through Jesus' blood.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "in darkness is a lie",
-      "claiming fellowship with him while"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.49,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "John passes on his eyewitness report about Jesus so readers can share in fellowship with the apostles, a fellowship that is ultimately with the Father and his Son.",
@@ -69,15 +55,28 @@
   "flags": [
    {
     "field": "mainIdeas",
+    "index": 0,
+    "text": "John marvels that the Father's love makes believers his children, which the world does not grasp, and says this means a future likeness to Christ and a present pursuit of purity.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "love makes believers his children"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
     "index": 2,
-    "text": "Love for one another, unlike Cain's hatred, shows believers have passed from death to life; Christ's self-giving defines love, which must be practical, and obeying God brings confidence and the Spirit's assurance.",
+    "text": "Unlike Cain's hatred, love for fellow believers shows they have passed from death to life, and that love is modeled on Christ's self-giving and shown in practical help.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "have passed from death to life"
      ]
     },
-    "maxSeqSimToOriginal": 0.16,
+    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
    }
   ],
@@ -92,6 +91,19 @@
  },
  "4": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Because many false prophets are around, John tells believers to test the spirits, looking for those who confess that Jesus Christ came in the flesh, and assures them God in them is stronger than the world.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "many false prophets are around"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": []
+   },
    {
     "field": "mainIdeas",
     "index": 1,

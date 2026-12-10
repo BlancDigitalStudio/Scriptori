@@ -4,14 +4,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Paul reminds Timothy to stir up the gift of God he received through the laying on of Paul's hands, not to be ashamed of the gospel or of Paul the prisoner, and to hold fast what he was taught.",
+    "text": "Paul reminds Timothy to stir up the gift God gave him, not to be ashamed of the gospel or of Paul in prison, and to hold firmly to what he was taught.",
     "risk": "elevated",
     "matches": {
      "EverydayScripture": [
       "not to be ashamed of the gospel or"
      ]
     },
-    "maxSeqSimToOriginal": 0.18,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    },
    {
@@ -38,7 +38,21 @@
   ]
  },
  "2": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Timothy is told to handle the truth carefully, avoid empty quarrels like those of Hymenaeus and Philetus, pursue purity, and gently correct opponents in hope that they will recover.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "timothy is told to handle the truth carefully avoid"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.59,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Endurance",
    "Gentleness"
@@ -103,6 +117,22 @@
      ]
     },
     "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "When every human supporter left him at his first hearing, the Lord stood beside him and strengthened him, so the message reached the nations and Paul was saved from the lion's mouth.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "from the lions mouth"
+     ],
+     "OriginalGuide": [
+      "the lord stood beside him and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    }
   ],

@@ -8,8 +8,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "boast in the lord",
-      "righteousness holiness and redemption"
+      "righteousness holiness and redemption",
+      "boast in the lord"
      ],
      "OriginalGuide": [
       "should boast in the lord"
@@ -29,7 +29,21 @@
   ]
  },
  "2": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Among mature believers Paul does speak a deeper wisdom, God's long-hidden plan, which the rulers who crucified Jesus never grasped and which exceeds what people could imagine.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the rulers who crucified jesus"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -42,15 +56,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Paul and Apollos are only servants, one planting and one watering, while God makes things grow; everyone must build carefully on the one foundation, Jesus Christ, because each person's work will be tested.",
+    "text": "Paul and Apollos are only servants, one planting and one watering while God makes things grow, and everyone must build carefully on Jesus Christ, the one foundation, because each person's work will be tested.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "each persons work will be",
-      "grow everyone must build"
+      "each persons work will be"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -74,6 +87,19 @@
  },
  "5": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Paul is shocked that a man in the church is living with his father's wife while the congregation is proud instead of grieving, and he tells them to remove the man.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "living with his fathers wife"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   },
    {
     "field": "mainIdeas",
     "index": 1,
@@ -128,19 +154,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Because the time is short and the world's present form is passing, Paul counsels that remaining unmarried can allow undivided devotion to the Lord, though marrying is not a sin.",
+    "text": "Because the time is short, Paul counsels that staying unmarried can allow undivided devotion to the Lord, though he says marrying is not a sin.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "undivided devotion to the lord",
-      "present form is passing"
+      "undivided devotion to the lord"
      ],
      "OriginalGuide": [
-      "undivided devotion to the lord",
-      "present form is passing"
+      "undivided devotion to the lord"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -182,15 +206,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Even so, Paul has chosen not to use that right, preaching free of charge and becoming a servant to all kinds of people, Jews, Gentiles and the weak, so that he might win some.",
+    "text": "Even so, Paul chose not to use that right, preaching free of charge and becoming a servant to all kinds of people so that he might win some.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "to all kinds of people",
-      "jews gentiles and the weak"
+      "to all kinds of people so that"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    },
    {
@@ -273,20 +296,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Paul passes on Jesus' words from the night he was betrayed about the bread and cup, and he calls believers to examine themselves and wait for one another when they gather.",
+    "text": "Paul passes on Jesus' words about the bread and cup on the night he was betrayed, and calls believers to examine themselves and wait for one another.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the night he was betrayed"
+      "on the night he was betrayed"
      ],
      "EverydayScripture": [
       "believers to examine themselves and"
-     ],
-     "OriginalGuide": [
-      "the bread and cup and"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    }
   ],
@@ -352,7 +372,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul encourages the Corinthians to pursue love and spiritual gifts, especially prophecy, because understandable speech strengthens the church, while uninterpreted tongues benefit only the speaker.",
+    "text": "Paul encourages the Corinthians to pursue love and spiritual gifts, especially prophecy, because understandable speech strengthens the church while uninterpreted tongues benefit mainly the speaker.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [

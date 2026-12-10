@@ -38,6 +38,22 @@
     },
     "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Other people reported that the Thessalonians had turned from idols to serve the living God and now wait for his Son to come from heaven and rescue them.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "from idols to serve the living"
+     ],
+     "OriginalGuide": [
+      "from idols to serve the living"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -77,14 +93,17 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Paul asks the Lord to make the Thessalonians' love for one another and for everyone increase and overflow, so that their hearts are firmly established in holiness at Christ's coming.",
+    "text": "Paul asks the Lord to make the Thessalonians' love for one another and for everyone grow and overflow, so their hearts are strong and holy when Christ comes.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
       "love for one another and"
+     ],
+     "OriginalGuide": [
+      "and for everyone grow and overflow"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    }
   ],

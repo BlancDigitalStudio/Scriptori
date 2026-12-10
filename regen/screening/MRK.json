@@ -11,6 +11,26 @@
  "2": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "When his disciples pick grain on the Sabbath, Jesus defends them by pointing to David eating the holy bread, and he declares that the Son of Man is Lord of the Sabbath.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the son of man is lord",
+      "that the son of man"
+     ],
+     "EverydayScripture": [
+      "that the son of man"
+     ],
+     "OriginalGuide": [
+      "son of man is lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "Seeing the faith of the friends, Jesus told the paralyzed man his sins were forgiven, which the scribes considered something only God could do.",
@@ -34,14 +54,27 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Jesus heals a man's withered hand in the synagogue on the Sabbath, grieving over hard hearts, and the Pharisees begin plotting with the Herodians to destroy him.",
+    "text": "Jesus heals a man's withered hand in the synagogue on the Sabbath, grieved by his critics' hard hearts, and the Pharisees begin plotting with the Herodians to destroy him.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "begin plotting with the herodians"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Jesus looked around at the synagogue crowd with anger and sorrow because they cared more about catching him breaking the Sabbath than about a man with a withered hand.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "a man with a withered hand"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
    }
   ],
@@ -76,7 +109,21 @@
   ]
  },
  "5": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "When messengers say Jairus' daughter has died, Jesus tells Jairus to keep believing, then takes the girl by the hand and raises her to life.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "takes the girl by the hand and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Faith"
   ],
@@ -87,7 +134,21 @@
   ]
  },
  "6": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "People in Jesus' hometown cannot see past his ordinary family, so he heals only a few there, and then he sends the twelve out in pairs with authority and almost no supplies.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "sends the twelve out in pairs"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.4,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Provision"
   ],
@@ -112,21 +173,8 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Jesus feeds four thousand with seven loaves, refuses the Pharisees' demand for a sign, and then scolds his disciples for misreading a warning about leaven despite what they had seen.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "jesus feeds four thousand"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
-    "text": "A blind man at Bethsaida is healed in two stages, and then at Caesarea Philippi Peter declares that Jesus is the Christ.",
+    "text": "Jesus heals a blind man at Bethsaida in two stages, and then at Caesarea Philippi Peter answers that Jesus is the Christ.",
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.46,
@@ -135,10 +183,15 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Jesus openly predicts his suffering, death, and rising, rebukes Peter for resisting it, and calls anyone who follows him to deny themselves and take up their cross.",
+    "text": "Jesus openly predicts that he will suffer, be killed, and rise again, rebukes Peter for resisting this, and tells anyone who wants to follow him to deny themselves and take up their cross.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.49,
+    "matches": {
+     "OriginalGuide": [
+      "suffer be killed and rise again",
+      "anyone who wants to follow him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    },
    {
@@ -160,6 +213,19 @@
  },
  "9": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "On a high mountain Jesus is transfigured before Peter, James, and John, Moses and Elijah appear with him, and a voice from a cloud tells the disciples to listen to Jesus, God's beloved Son.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the disciples to listen to jesus"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.39,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -248,18 +314,21 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "As they leave the temple, Jesus predicts its stones will all be torn down, and on the Mount of Olives four disciples ask when this will happen and what sign will precede it.",
+    "index": 2,
+    "text": "Jesus says the Son of Man will come in the clouds and gather his chosen people, that no one knows the day or hour, and that everyone should stay awake.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "on the mount of olives"
+      "the son of man will"
      ],
      "EverydayScripture": [
-      "disciples ask when this will"
+      "the son of man will"
+     ],
+     "OriginalGuide": [
+      "knows the day or hour"
      ]
     },
-    "maxSeqSimToOriginal": 0.22,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    },
    {
@@ -295,26 +364,6 @@
  "14": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "At the Passover meal Jesus foretells his betrayal, shares bread and cup as his body and blood of the covenant, and predicts Peter's denial; then he prays in anguish in Gethsemane.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "blood of the covenant"
-     ],
-     "EverydayScripture": [
-      "the passover meal jesus foretells"
-     ],
-     "OriginalGuide": [
-      "blood of the covenant",
-      "the passover meal jesus"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 3,
     "text": "Good intentions are not enough on their own. The disciples wanted to stay alert, but weariness won, and Jesus urged them to watch and pray against temptation.",
@@ -342,30 +391,30 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Midday darkness covers the land, Jesus cries out and dies, the temple curtain tears, a centurion names him God's Son, and Joseph of Arimathea buries him in a rock tomb as women observe.",
+    "text": "Darkness covers the land at midday, Jesus cries out and dies, and the curtain in the temple splits in two from top to bottom. A Roman centurion calls him God's Son, and Joseph, a respected council member from Arimathea, lays his body in a rock tomb while women watch.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "in two from top to bottom"
+     ],
      "OriginalGuide": [
-      "the temple curtain tears",
-      "and joseph of arimathea",
-      "joseph of arimathea buries",
       "cries out and dies"
      ]
     },
-    "maxSeqSimToOriginal": 0.53,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The temple curtain ripped in two from top to bottom when Jesus died, a striking sign connected with his death.",
+    "text": "At the moment Jesus died, the curtain in the temple split in two from top to bottom, a striking sign that the death of Jesus carried deep meaning.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "in two from top to bottom"
      ]
     },
-    "maxSeqSimToOriginal": 0.21,
+    "maxSeqSimToOriginal": 0.22,
     "kjvQuote": []
    }
   ],
@@ -383,9 +432,15 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Jesus sends the disciples into all the world with the good news, is taken up to heaven, and the disciples go out preaching while the Lord works with them.",
+    "text": "Jesus sends his disciples into all the world to preach the good news, is taken up to heaven, and the disciples go out preaching while the Lord works with them.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "preach the good news"
+     ],
+     "EverydayScripture": [
+      "jesus sends his disciples into"
+     ],
      "OriginalGuide": [
       "the lord works with them"
      ]
