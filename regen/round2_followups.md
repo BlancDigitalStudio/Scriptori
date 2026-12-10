@@ -16,3 +16,4 @@
 - EXO 29, 32, 34: new Christ-pointing takeaways (32, 34 approved chapters — confirm). EXO 11, 21, 32 name hard parts. EXO 23, 34 conquest only neutral.
 - 1KI 13 man of God's death framed as disobedience taken seriously (maybe soften). 1KI 21 Christ pointer. 1KI 9 forced labour named.
 - 1PE 2: slavery takeaway replaced takeaway 3 (freedom/honour all, v16-17) because 5 takeaways already — owner may want the freedom point restored elsewhere.
+- 2CH 26 theme title 'Prosperity' — check it doesn't read as prosperity teaching. 1CH 10 suicide stated plainly. 1CH 21, 2CH 29, 33 Christ pointers.
