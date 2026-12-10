@@ -19,3 +19,4 @@
 - 2CH 26 theme title 'Prosperity' — check it doesn't read as prosperity teaching. 1CH 10 suicide stated plainly. 1CH 21, 2CH 29, 33 Christ pointers.
 - PSA 69 (approved): John 2:17 link added to Zeal theme — confirm. PSA 37:25 as observation, not promise. PSA 8, 38, 51 Christ pointers.
 - ISA 53 (approved): 'pierced/crushed' reworded (NIV-close) — confirm.
+- ECC 7:26-28 remarks about women not covered — owner to decide. PRO 20, 28 Christ pointers. SNG 5:7 beating named as wrong.
