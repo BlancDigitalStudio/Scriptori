@@ -1,0 +1,1 @@
+- MAT 21 (v43 'kingdom taken from you'): not a screening candidate; check for anti-Jewish misreading in the follow-up sweep.
