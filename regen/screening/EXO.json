@@ -38,7 +38,21 @@
   ]
  },
  "4": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Though angry at Moses' refusals, God still provided his brother Aaron, who spoke well and was already on his way to meet him.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "already on his way to meet"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -388,11 +402,11 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The courtyard around the tabernacle measured a hundred cubits by fifty, enclosed by fine linen hangings five cubits high.",
+    "text": "Linen walls around a courtyard a hundred cubits long and fifty wide gave the place of worship clear boundaries around God's dwelling.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the courtyard around the tabernacle"
+      "a hundred cubits long and fifty"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -452,7 +466,24 @@
   ]
  },
  "30": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Aaron and his sons had to wash their hands and feet at the bronze washbasin before entering the tent or approaching the altar, or they would die.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to wash their hands and feet"
+     ],
+     "EverydayScripture": [
+      "to wash their hands and feet"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -529,16 +560,16 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Bezalel also builds the small gold-covered incense altar with its carrying poles, and prepares the holy anointing oil and the pure fragrant incense.",
+    "text": "Bezalel also builds the small gold-covered incense altar with its carrying poles, and he mixes the holy anointing oil and the pure incense of sweet spices.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "anointing oil and the pure fragrant incense"
+      "anointing oil and the pure"
      ]
     },
     "maxSeqSimToOriginal": 0,
     "kjvQuote": [
-     "the holy anointing oil and the pure"
+     "the holy anointing oil and the pure incense of sweet spices"
     ]
    }
   ],
@@ -549,35 +580,7 @@
   ]
  },
  "38": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Bezaleel builds the brass-covered altar for burnt offerings with its tools and grate, and a brass laver made from the mirrors of the women who gathered at the tent's door.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "from the mirrors of the women who"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The bronze washing basin and its stand were fashioned from the mirrors of the women who served at the tabernacle entrance.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "from the mirrors of the women who served at the",
-      "basin and its stand"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -586,6 +589,19 @@
  },
  "39": {
   "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Once everything was finished, Moses inspected the work and found every part made exactly as the LORD had ordered.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "moses inspected the work and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   },
    {
     "field": "intro",
     "index": 0,
@@ -616,6 +632,19 @@
     "matches": {
      "NIV": [
       "on the first day of the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Moses assembles the tabernacle and puts each item in its place, doing everything just as the LORD commanded, until the work is finished.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "everything just as the lord commanded"
      ]
     },
     "maxSeqSimToOriginal": 0,

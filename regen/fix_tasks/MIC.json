@@ -1,1 +1,68 @@
-{}
+{
+ "3": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "12, 11",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Micah confronts Israel's rulers, who should know justice but instead hate good and devour the people as if butchering meat for a pot, so God will not answer their cries.",
+    "Prophets who announce peace when fed and declare war on those who do not pay them will be left in darkness, while Micah is filled with power by the Spirit to name Israel's sin.",
+    "Judges, priests and prophets sell their services, build Jerusalem on bloodshed and still presume the LORD protects them, so Zion will be plowed like a field and reduced to rubble."
+   ],
+   "keyTakeaways": [
+    "Leadership is meant to serve justice. When those in power use people for their own gain, Micah describes it in shocking terms as eating them alive.",
+    "Spiritual leaders who shape their message to whoever pays them have lost their calling; truth that is for sale is no longer truth.",
+    "Courage to speak hard truths comes from God's Spirit, not personal boldness. Micah says the Spirit filled him with power and justice to expose sin.",
+    "Saying God is on our side does not make it true while we live unjustly. Jerusalem's leaders felt safe in their corruption, which is a warning to look honestly at our own lives."
+   ],
+   "themes": [
+    {
+     "title": "Corrupt Leadership",
+     "summary": "Jerusalem's rulers take bribes, its priests charge for teaching and its prophets sell predictions, yet they all claim the LORD is with them."
+    },
+    {
+     "title": "Spirit's Empowerment",
+     "summary": "Micah says he is filled with power by the LORD's Spirit, and with justice and strength, to declare Israel's sin."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "13, 10-14",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Though Jerusalem is under siege and Israel's ruler is humiliated, a future ruler will come from small Bethlehem Ephrathah, one whose origins reach back to ancient days.",
+    "The ruler from Bethlehem will tend his flock in the LORD's strength, be their peace when Assyria invades, and raise up capable shepherds to push the invader back out.",
+    "The surviving remnant of Jacob will be like refreshing dew and like a strong lion among nations, while God removes Israel's horses, fortresses, sorcery and idols."
+   ],
+   "keyTakeaways": [
+    "God often works through what seems small and overlooked; the promised ruler comes from a town considered insignificant among Judah's clans.",
+    "The coming ruler leads like a shepherd, caring for the flock in God's strength rather than his own, which reshapes what true leadership looks like.",
+    "God removes what his people lean on instead of him: weapons, fortresses, fortune-telling and idols. It is worth asking what we rely on for security in place of God.",
+    "Matthew's Gospel later points to this Bethlehem promise when describing where Jesus was born, connecting the hope of Micah to the Christmas story."
+   ],
+   "themes": [
+    {
+     "title": "Messianic Hope",
+     "summary": "From little Bethlehem Ephrathah will come a ruler for Israel whose beginnings are from long ago."
+    },
+    {
+     "title": "Peace",
+     "summary": "This ruler will himself be their peace when Assyria invades their land and marches into their fortresses."
+    }
+   ]
+  }
+ }
+}

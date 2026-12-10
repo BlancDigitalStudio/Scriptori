@@ -34,14 +34,27 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "The chapter closes by noting that Israel did everything the LORD commanded. Careful obedience in ordinary, practical matters is part of faithfulness, not separate from it.",
+    "text": "This chapter closes by noting that Israel did everything the LORD commanded. Doing the ordinary, practical things God asks, carefully and completely, is part of faithfulness, not separate from it.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "did everything the lord commanded"
      ]
     },
-    "maxSeqSimToOriginal": 0.23,
+    "maxSeqSimToOriginal": 0.17,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "The Levites camped all around the tabernacle so that God's anger would not break out against the rest of the Israelite community.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the rest of the israelite community"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.25,
     "kjvQuote": []
    }
   ],
@@ -66,14 +79,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The LORD gives the Levites to Aaron as helpers and claims them as his own in place of Israel's firstborn, then counts the three Levite clans and assigns each a side of the tabernacle and specific duties.",
+    "text": "The LORD gives the Levites to Aaron as helpers and claims them in place of Israel's firstborn, then counts their three clans and gives each a place and duties.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "in place of israels firstborn"
      ]
     },
-    "maxSeqSimToOriginal": 0.25,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    },
    {
@@ -209,26 +222,6 @@
  "7": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "When the tabernacle is finished and anointed, the tribal leaders give six carts and twelve oxen, which Moses hands to the Gershonites and Merarites, but not to the Kohathites, who carry holy things on their shoulders.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the gershonites and merarites"
-     ],
-     "EverydayScripture": [
-      "the gershonites and merarites"
-     ],
-     "OriginalGuide": [
-      "holy things on their shoulders",
-      "carts and twelve oxen"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 2,
     "text": "Some holy work could not be made easier by wagons. The Kohathites still carried the sacred objects themselves, reflecting the care required in handling what belongs to God.",
@@ -251,6 +244,22 @@
  },
  "8": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The Levites are cleansed and presented before the whole nation, who lay hands on them, and sacrifices are offered to make atonement for them before they start serving.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to make atonement for them"
+     ],
+     "OriginalGuide": [
+      "the levites are cleansed and presented"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": []
+   },
    {
     "field": "keyTakeaways",
     "index": 1,
@@ -341,26 +350,6 @@
  },
  "12": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Miriam is struck with a skin disease as the cloud lifts, Aaron pleads for her, Moses prays for her healing, and she is confined outside the camp for a week while Israel waits.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "confined outside the camp for"
-     ],
-     "EverydayScripture": [
-      "outside the camp for"
-     ],
-     "OriginalGuide": [
-      "miriam is struck with a skin disease",
-      "moses prays for her healing and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 3,
@@ -469,6 +458,23 @@
     },
     "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Fringes with a blue cord on their clothes would remind the Israelites to recall and keep the LORD's commands instead of chasing their own desires.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "with a blue cord on"
+     ],
+     "OriginalGuide": [
+      "on their clothes would remind the israelites",
+      "instead of chasing their own desires"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.58,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -510,6 +516,17 @@
     "kjvQuote": []
    },
    {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Aaron ran into the crowd with incense to make atonement and stood between the dead and the living. For Christians, this scene points ahead to Jesus, who stands between guilty people and judgment.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": [
+     "stood between the dead and the living"
+    ]
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "The ground split open under the rebels and swallowed them along with their tents and belongings.",
@@ -521,6 +538,17 @@
     },
     "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Aaron stood with his burning incense between the dead and the living, and the plague that was sweeping the camp stopped right there.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": [
+     "between the dead and the living and the plague"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -645,17 +673,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "When the people complain against God and Moses about food and water, venomous snakes bite and kill many, and after they confess, God has Moses set a bronze snake on a pole so those who look at it live.",
+    "text": "When the people complain about the food, deadly snakes bite many, and after they confess, God has Moses put a bronze snake on a pole so anyone who looks lives.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "bite and kill many"
-     ],
      "OriginalGuide": [
       "snake on a pole so"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],
@@ -669,17 +694,26 @@
  "22": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Balak sends higher officials with bigger promises; Balaam says he cannot go beyond the LORD's word, yet asks again, and God lets him go on the condition that he speak only what God says.",
-    "risk": "needs_review",
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Balaam's donkey saw the angel of the LORD standing in the road with a drawn sword, while Balaam saw nothing until the LORD opened his eyes.",
+    "risk": "elevated",
     "matches": {
+     "NIV": [
+      "saw the angel of the lord standing in the road with a",
+      "angel of the lord standing in the road with a drawn sword",
+      "donkey saw the angel of the lord standing in the road with",
+      "the angel of the lord standing in the road with a drawn"
+     ],
      "OriginalGuide": [
-      "speak only what god says"
+      "saw the angel of the lord standing in the road with",
+      "donkey saw the angel of the lord"
      ]
     },
-    "maxSeqSimToOriginal": 0.23,
-    "kjvQuote": []
+    "maxSeqSimToOriginal": 0.54,
+    "kjvQuote": [
+     "saw the angel of the lord standing in the"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -743,14 +777,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "As the people weep at the tabernacle, an Israelite leader brazenly brings a Midianite woman into his tent; Phinehas the priest kills them both, and a plague that killed 24,000 stops.",
+    "text": "While the people weep at the tabernacle, an Israelite leader openly brings a Midianite woman into his tent, and Phinehas the priest kills them both, ending a plague that killed 24,000.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
       "brings a midianite woman into"
      ]
     },
-    "maxSeqSimToOriginal": 0.31,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
@@ -829,10 +863,17 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Facing his death, Moses asked God to appoint someone to lead the people out and bring them home, so they would not be left like a flock with no shepherd.",
+    "text": "Facing his death, Moses asked God to appoint someone to lead the people out and bring them in, so they would not be like sheep with no shepherd.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.51,
+    "matches": {
+     "NIV": [
+      "not be like sheep"
+     ],
+     "OriginalGuide": [
+      "would not be like sheep"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    }
   ],
@@ -886,6 +927,24 @@
     },
     "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "From the fifteenth day of the seventh month, Israel kept a seven-day feast to the LORD, starting with thirteen young bulls offered on the first day.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the fifteenth day of the seventh month"
+     ],
+     "OriginalGuide": [
+      "day of the seventh month"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": [
+     "the fifteenth day of the seventh month"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -921,19 +980,6 @@
  },
  "31": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "At the LORD's command, Moses sends twelve thousand men, a thousand from each tribe, with Phinehas the priest, to bring judgment on Midian; they kill its men, five kings and Balaam, and take captives and plunder.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a thousand from each tribe"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.15,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -1044,6 +1090,19 @@
     },
     "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "The LORD traced Israel's southern border from the wilderness of Zin along the edge of Edom to the end of the Salt Sea, giving the promised land clear edges.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the end of the salt sea"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.22,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -1068,22 +1127,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The law distinguishes deliberate murder, which requires death on the testimony of more than one witness, from accidental killing, whose perpetrator must stay in the refuge city until the high priest dies, because shed blood pollutes the land where God lives.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "death on the testimony of"
-     ],
-     "OriginalGuide": [
-      "pollutes the land where"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.21,
     "kjvQuote": []
    }
   ],

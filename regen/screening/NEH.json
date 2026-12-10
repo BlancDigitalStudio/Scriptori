@@ -11,7 +11,21 @@
   ]
  },
  "2": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Though badly frightened when the king notices his sad face, Nehemiah tells him plainly that the city where his fathers are buried lies in ruins.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "fathers are buried lies in ruins"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.18,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Courage"
   ],
@@ -22,7 +36,25 @@
   ]
  },
  "3": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Eliashib the high priest and his fellow priests rebuild the Sheep Gate, hang its doors, and set it apart as holy to God.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the high priest and his fellow priests"
+     ],
+     "OriginalGuide": [
+      "eliashib the high priest and his fellow priests",
+      "priests rebuild the sheep gate"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -93,6 +125,20 @@
     },
     "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Nehemiah realizes God had not sent Shemaiah; Tobiah and Sanballat had paid him to frighten Nehemiah into sinning and ruining his name.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "tobiah and sanballat had paid him",
+      "god had not sent shemaiah"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.57,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -118,14 +164,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "On the first day of the seventh month the people gather at the Water Gate and ask Ezra to bring Moses' law; he reads from early morning until noon, and the crowd responds in worship.",
+    "text": "On the first day of the seventh month the people gather at the Water Gate and ask Ezra to read Moses' law, and they listen from morning until noon and worship.",
     "risk": "elevated",
     "matches": {
      "NIV": [
       "on the first day of the seventh month"
      ]
     },
-    "maxSeqSimToOriginal": 0.24,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": [
      "the first day of the seventh month"
     ]
@@ -167,7 +213,22 @@
   ]
  },
  "9": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "On the twenty-fourth day of the month, the Israelites gather fasting in sackcloth, read God's law and confess their sins, and the Levites call them to stand and praise God.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the twenty fourth day of the",
+      "day of the month the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -206,18 +267,30 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The leaders settle in Jerusalem, and the rest of the people draw lots so that one family in ten moves into the holy city, while volunteers are praised.",
-    "risk": "elevated",
+    "text": "Judah's leaders settle in Jerusalem, the rest of the people cast lots so that one in ten will move into the holy city, and volunteers are publicly thanked.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "in jerusalem and the rest of the people",
-      "the holy city while"
+      "the rest of the people cast lots"
      ],
      "OriginalGuide": [
-      "leaders settle in jerusalem and"
+      "leaders settle in jerusalem"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.39,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "The people cast lots so that one in every ten would leave home to live in Jerusalem, the thinly populated holy city.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to live in jerusalem the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    },
    {
@@ -274,7 +347,22 @@
   ]
  },
  "13": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Nehemiah confronts Jewish men who married women from Ashdod, Ammon and Moab, whose children cannot speak the Jews' language, and recalls how Solomon was led into sin.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "married women from ashdod ammon and moab",
+      "was led into sin"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.15,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

@@ -46,25 +46,7 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "The deliverers here are surprising: a left-handed man with a homemade dagger, and Shamgar, who struck down six hundred Philistines with an ox goad. Rescue comes through unexpected people and ordinary tools.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "who struck down six hundred philistines with an",
-      "a left handed man"
-     ],
-     "OriginalGuide": [
-      "people and ordinary tools"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -94,6 +76,22 @@
   "flags": [
    {
     "field": "mainIdeas",
+    "index": 0,
+    "text": "Israel's sin leads to seven years of Midianite raids that strip the land bare, and when Israel cries out, God first sends a prophet to name their disobedience.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "first sends a prophet to"
+     ],
+     "OriginalGuide": [
+      "sends a prophet to name"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
     "index": 2,
     "text": "Gideon tears down his father's Baal altar by night, survives the town's anger, gathers tribes when the Spirit comes on him, and twice tests God with a fleece.",
     "risk": "needs_review",
@@ -103,6 +101,19 @@
      ]
     },
     "maxSeqSimToOriginal": 0.4,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "When the townspeople demand Gideon's death for tearing down Baal's altar, his father Joash replies that if Baal is a god, he can defend himself.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "is a god he can defend himself"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
    }
   ],
@@ -132,7 +143,7 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Gideon's three hundred surround the camp with trumpets, jars and torches; the enemy panics and turns on itself, and Ephraim joins in capturing the princes Oreb and Zeeb.",
+    "text": "Gideon's three hundred surround the Midianite camp with trumpets, jars and torches, and the panicked enemy turns on itself while Ephraim helps capture the princes Oreb and Zeeb.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
@@ -151,21 +162,7 @@
   ]
  },
  "8": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Gideon makes a gold ephod from the spoils that becomes an object of idolatry; after his death Israel turns to Baal-berith and forgets both God and Gideon's family.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "after his death israel turns"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -226,6 +223,19 @@
     },
     "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Jephthah promises to offer the LORD whatever first comes out of his house to meet him, a vow that later brings him to tear his clothes.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "comes out of his house to meet him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.42,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -239,7 +249,34 @@
   ]
  },
  "12": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "The men of Ephraim threaten to burn Jephthah's house because he fought Ammon without them, and Jephthah answers that they ignored his call for help.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "of ephraim threaten to burn"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The quarrel becomes civil war, and Gilead's men guard the Jordan crossings, killing forty-two thousand Ephraimites who could not pronounce the word Shibboleth.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "could not pronounce the word"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.32,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -257,25 +294,7 @@
   ]
  },
  "14": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Samson sees a Philistine woman in Timnah and insists his parents arrange the marriage despite their objection, though the narrator says God was using it to confront the Philistines who ruled Israel.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a philistine woman in timnah",
-      "to confront the philistines"
-     ],
-     "OriginalGuide": [
-      "to confront the philistines who ruled israel"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -284,7 +303,21 @@
   ]
  },
  "15": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "The men of Judah ask Samson whether he knows the Philistines rule over them, showing they would rather keep quiet under their oppressors than resist them.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "men of judah ask samson"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Dependence"
   ],
@@ -295,7 +328,50 @@
   ]
  },
  "16": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Samson escapes a night ambush in Gaza by carrying off the city gate, then falls for Delilah, whom the Philistine rulers bribe to learn the secret of his strength.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the secret of his strength"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Waking up shaved, Samson expects to shake himself free as before, not knowing the LORD has left him, and the Philistines take his eyes and imprison him in Gaza.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "eyes and imprison him"
+     ],
+     "OriginalGuide": [
+      "not knowing the lord has left him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Blind and mocked at the feast for Dagon, Samson asks the Lord GOD to remember him and strengthen him just one more time.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "to remember him and strengthen him just"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.4,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -331,7 +407,21 @@
   ]
  },
  "18": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "In days when Israel had no king, the Danites strike the quiet, unsuspecting people of Laish with the sword and burn their city.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "with the sword and burn"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -380,7 +470,22 @@
   ]
  },
  "20": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "From Dan to Beersheba, all Israel gathers before the LORD at Mizpah as one man, united in outrage over the crime at Gibeah.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "before the lord at mizpah",
+      "from dan to beersheba"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.19,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

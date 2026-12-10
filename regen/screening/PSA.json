@@ -2,6 +2,42 @@
  "1": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The happy person instead finds joy in the LORD's instruction and thinks it over day and night, growing like a well-watered tree that bears fruit and stays green.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "finds joy in the lords",
+      "a well watered tree"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.58,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The wicked, by contrast, blow away like chaff and will not stand in the judgment, because the LORD watches over the way of the righteous while the way of the wicked ends in ruin.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the lord watches over the way of the righteous",
+      "will not stand in the judgment",
+      "the way of the wicked"
+     ],
+     "EverydayScripture": [
+      "the way of the righteous",
+      "the way of the wicked"
+     ],
+     "OriginalGuide": [
+      "the lord watches over the way of the righteous"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "Verse 2 locates this person's happiness in the law of the LORD, something they enjoy and keep pondering at every hour rather than merely obey.",
@@ -30,19 +66,18 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "From heaven the LORD laughs at their scheming, speaks in anger, and announces that he has already installed his king on Zion and named him his Son with the nations as his inheritance.",
+    "text": "From heaven the LORD laughs at their plotting and announces that he has already installed his king on Zion, naming him his Son and promising him the nations.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the lord laughs at",
-      "from heaven the lord"
+      "from heaven the lord",
+      "the lord laughs at"
      ],
      "OriginalGuide": [
-      "installed his king on zion",
-      "his king on zion and"
+      "installed his king on zion"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
@@ -56,6 +91,22 @@
  "3": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Turning to the LORD, the psalmist calls him his shield and the one who lifts his head, then says he slept safely and no longer fears huge armies.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the lord the psalmist"
+     ],
+     "OriginalGuide": [
+      "and the one who lifts his head"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 1,
     "text": "Being able to lie down and sleep in the middle of danger is presented as a quiet sign of trust, since it is the LORD who keeps us through the night.",
@@ -67,19 +118,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Rescue belongs to the LORD, and his blessing rests on his people.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "belongs to the lord and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    }
   ],
@@ -104,20 +142,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Asking to be led straight because of deceitful enemies, he prays that they fall by their own schemes and that all who take refuge in God would rejoice under his protection.",
+    "text": "Surrounded by deceitful enemies, the psalmist asks God to lead him straight, prays that they fall by their own schemes, and calls everyone who trusts God to rejoice.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "all who take refuge in"
-     ],
      "EverydayScripture": [
-      "who take refuge in god"
-     ],
-     "OriginalGuide": [
-      "all who take refuge in"
+      "the psalmist asks god to"
      ]
     },
-    "maxSeqSimToOriginal": 0.28,
+    "maxSeqSimToOriginal": 0.2,
     "kjvQuote": []
    }
   ],
@@ -131,33 +163,7 @@
   ]
  },
  "6": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Suddenly confident, he tells evildoers to leave because the LORD has heard his weeping and will accept his prayer, and his enemies will be put to shame.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "will be put to shame"
-     ],
-     "OriginalGuide": [
-      "the lord has heard his"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The LORD has listened to the sound of his weeping and will accept his prayer.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -216,28 +222,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The eternal LORD has set up his throne for judgment and will judge the world fairly and the peoples with uprightness.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The needy will not stay forgotten, and the hope of the afflicted will not perish forever.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the hope of the afflicted"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -312,24 +296,7 @@
   ]
  },
  "12": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The LORD's words are pure like silver refined in a clay furnace and purified seven times over.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "like silver refined in a"
-     ],
-     "EverydayScripture": [
-      "like silver refined in a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Deceptive Speech"
   ],
@@ -352,28 +319,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "In a sudden turn he declares his trust in God's steadfast love, expects to rejoice in rescue and promises to sing because the LORD has been generous to him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "trust in gods steadfast love"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "He has trusted in God's mercy and expects his heart to rejoice in God's salvation.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    }
   ],
@@ -521,6 +466,19 @@
     "kjvQuote": []
    },
    {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The psalmist asks God to show his wonderful love, guard him like the pupil of an eye, and shelter him from enemies who stalk him like a lion.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the psalmist asks god to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 1,
     "text": "Staying on God's path is not only our effort; the psalmist asks God to hold up his steps so he does not slip.",
@@ -536,10 +494,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "He expects to behold God's face in righteousness and to be satisfied with God's likeness when he wakes.",
+    "text": "Verse 15 contrasts the enemies' full bellies with the psalmist's hope of seeing God's face and being fully content with him on waking.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.45,
+    "matches": {
+     "OriginalGuide": [
+      "hope of seeing gods face"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
@@ -552,6 +514,22 @@
  },
  "18": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "God answers David's cry like a mighty storm, shaking the earth and flashing lightning, then reaches down to pull him out of deep waters into open space.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "out of deep waters"
+     ],
+     "OriginalGuide": [
+      "him out of deep waters"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -584,22 +562,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The heavens announce God's glory and the sky displays the work of his hands.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the work of his hands"
-     ],
-     "OriginalGuide": [
-      "the work of his hands"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -702,7 +664,24 @@
   ]
  },
  "24": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 1 claims that the whole planet, everything in it and every person living on it belong to the LORD, not to anyone else.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "belong to the lord"
+     ],
+     "OriginalGuide": [
+      "it belong to the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.4,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Divine Kingship"
   ],
@@ -713,7 +692,24 @@
   ]
  },
  "25": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Appealing to God's long mercy, the psalmist asks God to forget the sins of his youth and reflects that the LORD guides humble, God-fearing people.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the psalmist asks god to"
+     ],
+     "OriginalGuide": [
+      "the sins of his youth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Forgiveness"
   ],
@@ -724,21 +720,7 @@
   ]
  },
  "26": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "He describes refusing to sit with deceitful and wicked people, and instead coming to God's altar with clean hands to give thanks and tell of God's wonders.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "refusing to sit with deceitful"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Integrity",
    "Worship"
@@ -751,6 +733,19 @@
  },
  "27": {
   "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 1 answers its own question about fear: with the LORD as his light and strength, the psalmist cannot name anyone who should frighten him.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "with the lord as his light"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -796,17 +791,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The psalmist asks God to repay evildoers according to their deeds and the work of their hands.",
+    "text": "In verse 4 the psalmist hands the wicked over to God, asking him to give them what their actions and schemes have earned.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the work of their hands"
-     ],
      "EverydayScripture": [
-      "the psalmist asks god to"
+      "to god asking him to"
      ]
     },
-    "maxSeqSimToOriginal": 0.34,
+    "maxSeqSimToOriginal": 0.19,
     "kjvQuote": []
    }
   ],
@@ -845,14 +837,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "He invites God's faithful people to sing, explaining that God's anger is brief while his favor brings life, and that grief in the night gives way to morning joy.",
+    "text": "The psalmist invites God's faithful people to sing, explaining that God's anger is brief, his favor brings life, and night grief gives way to morning joy.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "gives way to morning joy"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
@@ -899,21 +891,7 @@
   ]
  },
  "33": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The heavens and all their stars came into being through the LORD's word and the breath of his mouth.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the breath of his mouth"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Creation"
   ],
@@ -950,21 +928,7 @@
   ]
  },
  "35": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The psalmist asks God to arm himself with shield and buckler and rise up to help him against those fighting him.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "the psalmist asks god to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -1047,15 +1011,6 @@
  "39": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "He asks the LORD to show him how short his life is, reflecting that human life is a mere breath and people anxiously pile up wealth they cannot keep.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 3,
     "text": "When everything else proves fragile, the writer asks what he is waiting for and concludes that his hope can rest only in the Lord.",
@@ -1092,14 +1047,27 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "He says God wants a listening, obedient heart more than sacrifices, declares his delight in doing God's will, and describes telling the gathered people about God's faithfulness.",
+    "text": "The psalmist says God wants an obedient heart more than sacrifices, declares his joy in doing God's will, and tells the gathered people about God's faithfulness.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "in doing gods will and"
+      "in doing gods will and tells the"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Surrounded again by troubles and his own sins, the psalmist asks God to hurry to rescue him, confessing he is poor and needy yet remembered by God.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the psalmist asks god to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
     "kjvQuote": []
    }
   ],
@@ -1113,7 +1081,34 @@
   ]
  },
  "41": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The psalmist asks God to raise him up, sees his enemy's failure as a sign of God's favor, and the psalm closes by blessing the everlasting God of Israel.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the psalmist asks god to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "In verse 9 the psalmist's deepest hurt comes from a trusted friend who ate at his table and then turned against him.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "who ate at his table"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.54,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Compassion",
    "Betrayal"
@@ -1127,30 +1122,29 @@
  "42": {
   "flags": [
    {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The image of a deer panting for streams captures how the writer's whole being aches to stand once more in the presence of the living God.",
-    "risk": "needs_review",
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Far away in the north and swamped by trouble, the psalmist recalls God's love by day and his song by night, yet still asks why God seems to have forgotten him.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "a deer panting for streams"
+      "gods love by day and his song by night"
      ]
     },
-    "maxSeqSimToOriginal": 0.28,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "In a refrain he returns to, the writer questions his own downcast soul and steers it toward hope in God, expecting a day when he will praise again.",
-    "risk": "needs_review",
+    "text": "In verse 5 the psalmist asks himself why he feels so low and churned up inside, then tells himself to keep hoping in God because he will thank God again.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "his own downcast soul and",
-      "he will praise again"
+      "asks himself why he feels so low and"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.59,
     "kjvQuote": []
    }
   ],
@@ -1166,14 +1160,18 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Puzzled that the God of his strength seems to have rejected him, he asks God to send light and truth to guide him back to the holy hill and the altar.",
-    "risk": "needs_review",
+    "text": "Puzzled that the God of his strength seems to have rejected him, the psalmist asks God to send light and truth to lead him back to the altar.",
+    "risk": "elevated",
     "matches": {
+     "EverydayScripture": [
+      "the psalmist asks god to"
+     ],
      "OriginalGuide": [
-      "he asks god to send"
+      "light and truth to lead him back to",
+      "asks god to send"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    },
    {
@@ -1221,19 +1219,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Because the king loves what is right and hates evil, God anoints him with the oil of joy above his companions.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "with the oil of joy"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    }
   ],
@@ -1411,7 +1396,7 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "He states with confidence that God is his helper and supporter, and he expects the harm planned against him to rebound on his enemies.",
+    "text": "The psalmist states with confidence that God is his helper, and he expects the harm planned against him to come back on his enemies.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
@@ -1419,6 +1404,35 @@
      ]
     },
     "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "In verse 2 the psalmist, under threat, simply asks God to listen to the words he is saying, showing that a plain cry for help is real prayer.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "listen to the words"
+     ],
+     "EverydayScripture": [
+      "asks god to listen to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.22,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "In verse 6 the psalmist promises a freely given offering and praise for God's good name, because God has rescued him from every trouble.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "a freely given offering and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    }
   ],
@@ -1432,7 +1446,17 @@
   ]
  },
  "55": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 22 urges readers to hand their heavy loads over to the LORD, who will hold them up and keep the righteous from falling.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Betrayal",
    "Trust"
@@ -1481,15 +1505,6 @@
     },
     "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "His heart is fixed and settled on God, so he chooses to sing and give praise.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -1525,30 +1540,7 @@
   ]
  },
  "59": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "He closes by promising to sing of God's strength and mercy in the morning, because God has been his fortress in trouble.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The LORD laughs at the threats of the nations and holds them in scorn.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the lord laughs at the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.16,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -1565,15 +1557,6 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Speaking in holiness, God claims Gilead, Manasseh, Ephraim and Judah as his own.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -1616,27 +1599,41 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Turning to the crowd, he urges everyone to trust God at all times and empty their hearts before him, since God alone is a safe shelter and the source of his honor.",
-    "risk": "needs_review",
+    "text": "Turning to the people, the psalmist urges everyone to trust God at all times and pour out their hearts to him, since God alone is a safe shelter.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "to trust god at all times and"
+      "trust god at all times and pour out their hearts to him",
+      "to trust god at all times and pour out their hearts to"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.6,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "He warns that human status, violence and riches weigh almost nothing, and he concludes that power and mercy both belong to God, who repays each person's deeds.",
+    "text": "The psalmist warns that status, violence and riches weigh almost nothing, and concludes that power and mercy both belong to God, who repays each person's deeds.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "both belong to god who"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verses 11-12 say the psalmist has learned that God holds all power and also all mercy, and that he deals with each person according to what they do.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "each person according to what"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    }
   ],
@@ -1678,14 +1675,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "They urge each other on in wrongdoing and plan concealed snares, asking who could possibly see them.",
+    "text": "Verse 5 shows the psalmist's enemies egging each other on, setting hidden traps and assuming no one will ever see what they are doing.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "urge each other on in"
+      "traps and assuming no one will"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    }
   ],
@@ -1758,6 +1755,19 @@
   "flags": [
    {
     "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 2 explains why God's people ask for blessing: so that people everywhere would learn God's ways and his power to save.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "gods people ask for"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
     "index": 2,
     "text": "The nations are urged to be glad and sing because God judges people fairly and leads the nations on earth.",
     "risk": "needs_review",
@@ -1792,32 +1802,41 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 2,
-    "text": "After asking God to bring judgment on his persecutors, he turns to praise, saying grateful song pleases the LORD more than sacrifice and that God hears the poor and will rebuild Zion.",
+    "index": 1,
+    "text": "The psalmist admits his own failings to God, yet says much of his disgrace comes from devotion to God's house, which has made him a stranger to his family and a joke to drunks.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "asking god to bring"
-     ],
+     "OriginalGuide": [
+      "the psalmist admits his own"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.27,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "After asking God to judge his persecutors, the psalmist turns to praise, saying grateful song pleases the LORD more than sacrifice and that God hears the poor.",
+    "risk": "needs_review",
+    "matches": {
      "OriginalGuide": [
       "pleases the lord more than"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Praising God's name in song and thanks is said to please the LORD more than offering a full-grown ox or bull.",
+    "text": "Verse 31 says a song of praise and thanks pleases the LORD more than the gift of a full-grown bull.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "please the lord more than",
-      "gods name in song and"
+     "OriginalGuide": [
+      "pleases the lord more than"
      ]
     },
-    "maxSeqSimToOriginal": 0.22,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
@@ -1833,23 +1852,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "He asks that those who want to hurt him and who laugh at his misfortune be turned back and humiliated.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.53,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "He widens his prayer so that everyone seeking God may find joy in him, then returns to his own poverty and need, asking God not to delay his rescue.",
+    "text": "The psalmist asks that people who want to hurt him and who laugh at his trouble be turned back and put to shame.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "his own poverty and need"
+      "asks that people who"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    },
    {
@@ -1878,7 +1888,7 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "He resolves to keep hoping and to tell the next generation about God's power, trusting God to restore him after hard trials and praising him with harp and song.",
+    "text": "The psalmist resolves to keep hoping and to tell the next generation about God's power, trusting God to restore him and praising him with harp and song.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -1888,7 +1898,7 @@
       "to tell the next generation"
      ]
     },
-    "maxSeqSimToOriginal": 0.34,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    }
   ],
@@ -1917,7 +1927,7 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "He felt his clean living had been pointless, but the thought was painful until he went into God's sanctuary and saw where the wicked end up.",
+    "text": "The psalmist felt his clean living had been pointless, and the question hurt until he went into God's sanctuary and saw where the wicked end up.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
@@ -1939,21 +1949,7 @@
   ]
  },
  "74": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Enemies have set fire to God's sanctuary and torn down the place where his name dwelled, leaving it ruined.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the place where his name"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -1975,15 +1971,6 @@
  },
  "76": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "God is known in Judah and lives in Salem, also called Zion, where he shattered arrows, shields and swords and ended the battle.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
    {
     "field": "mainIdeas",
     "index": 2,
@@ -2012,24 +1999,15 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "In Zion God broke the bow's flashing arrows along with shield, sword and the whole battle.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God alone is to be feared, and no one can stand before him once his anger is roused.",
+    "index": 2,
+    "text": "Verse 9 says that when God rose up to judge, his aim was to rescue the meek and lowly people of the earth.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "god alone is to be"
+     "NIV": [
+      "god rose up to judge"
      ]
     },
-    "maxSeqSimToOriginal": 0.39,
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    }
   ],
@@ -2041,7 +2019,22 @@
   ]
  },
  "77": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "During a night of deep distress, the psalmist cries out to God, refuses to be comforted, cannot sleep or speak, and thinks back over earlier years.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the psalmist cries out to god",
+      "refuses to be comforted"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.15,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Remembrance"
   ],
@@ -2068,15 +2061,16 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "The fathers are told not to hide God's praises, power and wonders from their children but to show them to the next generation.",
+    "index": 2,
+    "text": "Verse 38 shows God, full of compassion, forgiving Israel's sin and often holding back his anger instead of destroying them.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "them to the next generation"
+     "OriginalGuide": [
+      "holding back his anger",
+      "instead of destroying them"
      ]
     },
-    "maxSeqSimToOriginal": 0.24,
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    }
   ],
@@ -2106,12 +2100,38 @@
     "kjvQuote": []
    },
    {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "The calls for payback in verses 6 and 12 are raw and uncomfortable. They show that anger at injustice can be brought honestly to God and left in his hands instead of acted out ourselves.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "can be brought honestly to god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "The opening lament describes foreign nations invading God's inheritance, polluting his holy temple and reducing Jerusalem to piles of rubble.",
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "In verse 9 the people ask God to wipe away their sins for the sake of his name, admitting their guilt while pleading for rescue.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the people ask god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    }
   ],
@@ -2151,6 +2171,19 @@
     },
     "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 1 calls on God as the Shepherd of Israel who leads Joseph's people like a flock, asking him to shine out from his throne above the cherubim.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "as the shepherd of israel who leads"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -2167,14 +2200,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "God describes what listening would have brought Israel: swift victory over enemies and a table of the finest wheat and honey from the rock.",
-    "risk": "elevated",
+    "text": "Verse 16 describes what Israel lost by not listening: God would have fed them the best wheat and honey from the rock.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "the finest wheat and honey from the rock"
+      "wheat and honey from the rock"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    }
   ],
@@ -2211,28 +2244,37 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "He asks God to treat them as he treated Midian, Sisera and Jabin, driving them off like stubble in a storm so they are shamed and everyone learns the LORD alone is Most High.",
+    "text": "The psalmist asks God to deal with these nations as he once dealt with Midian, Sisera and Jabin, driving them off like straw in a storm so everyone learns the LORD alone is Most High.",
     "risk": "needs_review",
     "matches": {
+     "EverydayScripture": [
+      "the psalmist asks god to"
+     ],
      "OriginalGuide": [
       "the lord alone is most high",
       "midian sisera and jabin"
      ]
     },
-    "maxSeqSimToOriginal": 0.25,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The psalm's final goal is recognition: through the enemies' shame, people everywhere are meant to grasp that the one named JEHOVAH alone rules as most high over the whole earth.",
-    "risk": "needs_review",
+    "text": "Verse 18 says the point of the enemies' defeat is that people everywhere would know the LORD alone is Most High over all the earth.",
+    "risk": "elevated",
     "matches": {
+     "NIV": [
+      "most high over all the earth"
+     ],
+     "EverydayScripture": [
+      "most high over all the earth"
+     ],
      "OriginalGuide": [
-      "most high over the whole earth"
+      "would know the lord alone is most high over all the earth"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.65,
     "kjvQuote": []
    }
   ],
@@ -2286,6 +2328,22 @@
     },
     "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 10 says one day in God's courts is better than a thousand anywhere else, so being near him outweighs any comfort among the wicked.",
+    "risk": "elevated",
+    "matches": {
+     "EverydayScripture": [
+      "is better than a thousand"
+     ],
+     "OriginalGuide": [
+      "one day in gods courts is better than a thousand"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.6,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -2318,6 +2376,35 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "In verse 6 the people ask God to bring them back to life again so that their joy can be found in him.",
+    "risk": "elevated",
+    "matches": {
+     "EverydayScripture": [
+      "god to bring them"
+     ],
+     "OriginalGuide": [
+      "the people ask god to bring them back to life again so"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.78,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 2 looks back on a time when God forgave his people's wrongdoing and covered over all their sin.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "forgave his peoples wrongdoing and covered over"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -2332,17 +2419,31 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The Lord is described as full of compassion and grace, slow to anger and abundant in mercy and truth.",
+    "text": "Verse 15 answers the threat of violent enemies by recalling that the Lord is compassionate, gracious, patient and overflowing with mercy and faithfulness.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "slow to anger and"
-     ],
-     "EverydayScripture": [
-      "slow to anger and"
+      "the lord is compassionate"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "In verse 11 the psalmist asks God to teach him his way and to unite his divided heart so he can honor God completely.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the psalmist asks god to",
+      "asks god to teach him"
+     ],
+     "OriginalGuide": [
+      "to teach him his way and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    }
   ],
@@ -2371,6 +2472,19 @@
     },
     "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 4 surprisingly lists Egypt (Rahab), Babylon, Philistia, Tyre and Ethiopia among those who know God, counting foreigners as if born in Zion.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "rahab babylon philistia tyre and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -2397,6 +2511,22 @@
     },
     "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "In verse 6 the psalmist says God has put him in the lowest pit, in darkness and deep water, showing how complete his despair feels.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "in the lowest pit in"
+     ],
+     "OriginalGuide": [
+      "the psalmist says god has put him in the lowest pit"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.59,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -2418,7 +2548,21 @@
   ]
  },
  "90": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 6 compares human life to grass that springs up in the morning and is cut down and withered by evening.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "grass that springs up in the morning and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.65,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Mortality",
    "Wisdom"
@@ -2433,24 +2577,28 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 1,
-    "text": "God covers his people with his feathers, gives shelter under his wings, and his truth acts as their shield.",
+    "index": 0,
+    "text": "Verse 1 says whoever lives close to the Most High rests safely in the Almighty's shadow, and verse 2 claims the LORD as a fortress.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "under his wings and his"
+      "safely in the almightys shadow"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "When the one who loves God calls, God will answer and be with him in trouble, rescuing and honoring him.",
+    "text": "In verse 15 God promises that when the one who loves him calls, he will answer and stay with that person in trouble.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.48,
+    "matches": {
+     "EverydayScripture": [
+      "15 god promises that"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -2489,6 +2637,27 @@
     },
     "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 4 says the LORD on high is mightier than the roar of many waters and the pounding waves of the sea.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the lord on high is"
+     ],
+     "EverydayScripture": [
+      "the lord on high is"
+     ],
+     "OriginalGuide": [
+      "the lord on high is mightier than"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": [
+     "the lord on high is mightier than the"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -2510,6 +2679,21 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 9 argues that the God who made the ear can surely hear and the one who shaped the eye can surely see.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "hear and the one who shaped",
+      "who made the ear",
+      "the god who made"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.67,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -2522,19 +2706,6 @@
  "95": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "It calls them to bow and kneel before the LORD their maker, since they are the people he shepherds and the sheep under his care.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "sheep under his care"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Worshipers are invited to come in with thanksgiving and song, then to bow and kneel before the LORD who made them.",
@@ -2546,15 +2717,6 @@
     },
     "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "If they hear God's voice today, they are told not to harden their hearts as Israel did in the wilderness.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -2565,7 +2727,23 @@
   ]
  },
  "96": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 9 calls the whole earth to worship the LORD in the beauty of his holiness and to tremble in awe before him.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "worship the lord in the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": [
+     "worship the lord in the beauty of"
+    ]
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -2574,7 +2752,21 @@
   ]
  },
  "97": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 1 calls the whole earth and even distant islands to celebrate, because the LORD reigns over everything.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the whole earth and even"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -2599,6 +2791,43 @@
      ]
     },
     "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 3 says the ends of the earth have seen God's rescue, because he remembered his mercy and faithfulness to Israel.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the ends of the earth have seen"
+     ],
+     "EverydayScripture": [
+      "the ends of the earth"
+     ],
+     "OriginalGuide": [
+      "the ends of the earth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
+    "kjvQuote": [
+     "the ends of the earth have seen"
+    ]
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 8 pictures the rivers clapping their hands and the hills singing together for joy before the LORD.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "for joy before the lord"
+     ],
+     "EverydayScripture": [
+      "joy before the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    }
   ],
@@ -2630,29 +2859,47 @@
    },
    {
     "field": "themes.summary",
-    "index": 1,
-    "text": "Moses, Aaron and Samuel are remembered as people who called on the LORD and received a reply, as God spoke to them from the pillar of cloud while they kept his commands.",
+    "index": 0,
+    "text": "Verse 9 calls the people to honor the LORD and worship at his holy hill, because the LORD their God is holy.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "spoke to them from the pillar of cloud",
+      "and worship at his holy"
+     ],
+     "OriginalGuide": [
+      "honor the lord and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.7,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 6 remembers Moses, Aaron and Samuel as people who called on the LORD and heard him answer.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
       "called on the lord and"
      ],
      "OriginalGuide": [
-      "moses aaron and samuel are remembered as people who called",
       "called on the lord and"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.62,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The King's strength loves justice, and God has set up fairness and righteousness in Jacob.",
+    "text": "Verse 4 says the mighty King loves justice and has set up fairness and righteousness among Jacob's people.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.48,
+    "matches": {
+     "OriginalGuide": [
+      "the mighty king loves justice"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],
@@ -2681,10 +2928,27 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Since the LORD himself is God and made us, we did not make ourselves; we belong to him like sheep in his pasture.",
+    "text": "Verse 3 says the LORD is God and made us, so we are not self-made but belong to him like sheep in his pasture.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.45,
+    "matches": {
+     "NIV": [
+      "the lord is god and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 5 gives the reason for thanks: the LORD is good, and his mercy and faithfulness last through every generation.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the lord is good and his"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -2714,28 +2978,31 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Even the earth and heavens will wear out like old clothes and be changed, but God remains the same with years that never end.",
-    "risk": "needs_review",
+    "text": "Verses 26-27 say heaven and earth will wear out like old clothes, but God stays the same and his years never run out.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "but god remains the same",
-      "will wear out like"
+      "heaven and earth will wear out like"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.62,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The LORD looks down from his holy place to hear prisoners groaning and to free those sentenced to die.",
+    "text": "Verse 20 says the LORD looks down from heaven to hear the groans of prisoners and to free people condemned to die.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the lord looks down from"
+      "the lord looks down from heaven",
+      "to hear the groans of"
+     ],
+     "OriginalGuide": [
+      "the groans of prisoners"
      ]
     },
-    "maxSeqSimToOriginal": 0.21,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    }
   ],
@@ -2774,6 +3041,22 @@
     },
     "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 24 marvels at how many and varied God's works are, all made with wisdom, so that the earth is full of his riches.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the earth is full of his"
+     ],
+     "EverydayScripture": [
+      "the earth is full of"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -2786,7 +3069,21 @@
   ]
  },
  "105": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 8 says God never forgets his covenant, the promise first made to Abraham, which holds for a thousand generations.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "god never forgets his covenant the promise"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.74,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -2817,6 +3114,19 @@
     },
     "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "The refrain in verse 8, repeated after each rescue story, longs for people to thank the LORD for his goodness and his wonders.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the lord for his goodness and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -2832,16 +3142,29 @@
  "108": {
   "flags": [
    {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The psalmist asks God for help in trouble because the help that humans offer is worthless.",
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The psalmist asks God to rescue his beloved people and recalls God's holy promise that Israel's lands are his and that Moab, Edom and Philistia will be brought low.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "the psalmist asks god"
+      "the psalmist asks god to"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.22,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 4 says God's mercy is greater than the heavens and his faithfulness reaches the clouds, far beyond anything people can measure.",
+    "risk": "elevated",
+    "matches": {
+     "EverydayScripture": [
+      "is greater than the heavens and his faithfulness"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    }
   ],
@@ -2872,20 +3195,11 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The final verse pictures the LORD taking his place at the right hand of the poor man, like a defender in court, to save him from those condemning him.",
+    "text": "Verse 31 pictures the LORD standing at the right side of the poor, like a defender in court, to save them from those who condemn them.",
     "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "at the right hand of the"
-     ],
-     "OriginalGuide": [
-      "at the right hand of the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": [
-     "at the right hand of the poor"
-    ]
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -2913,10 +3227,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "In verse 4 the LORD binds himself with an oath he will never retract, naming this king a permanent priest in the line of Melchizedek.",
+    "text": "In verse 4 the LORD swears an oath he will never take back, naming this king a priest forever like Melchizedek.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.49,
+    "matches": {
+     "OriginalGuide": [
+      "this king a priest forever"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    }
   ],
@@ -2931,21 +3249,7 @@
   ]
  },
  "111": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "He notes that God made his deeds memorable, showed kindness and compassion, fed those who revere him, kept his covenant in mind, and handed his people the lands of other nations.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the lands of other nations"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -2958,14 +3262,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The righteous person does not fear bad news because his heart stands firm, trusting the LORD.",
+    "text": "Verse 7 says the person who trusts the LORD is not afraid of bad news, because his heart stands firm.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "not fear bad news because"
+     "EverydayScripture": [
+      "is not afraid of bad news"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -2982,15 +3286,28 @@
   "flags": [
    {
     "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 4 says the LORD is high above every nation and his glory is above the heavens, so no one compares with him.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "and his glory is above the heavens"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.53,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
     "index": 2,
-    "text": "Verses 7-8 show the LORD lifting the poor from the dust and the needy from the dunghill and giving them seats among the princes of his people.",
+    "text": "Verses 7-8 show the LORD lifting the poor from the dust and the needy from the trash heap to seat them among princes.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "the poor from the dust and"
      ]
     },
-    "maxSeqSimToOriginal": 0.19,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    }
   ],
@@ -3017,7 +3334,7 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Verse 7 answers the poem's playful questions: the whole earth ought to shake in the presence of the Lord, the God of Jacob.",
+    "text": "Verse 7 answers the poem's playful questions: the whole earth should tremble in the presence of the Lord, the God of Jacob.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -3028,10 +3345,11 @@
       "the presence of the lord"
      ],
      "OriginalGuide": [
-      "the lord the god of jacob"
+      "the lord the god of jacob",
+      "the whole earth should tremble"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
@@ -3051,9 +3369,9 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
+      "israel the priests and",
       "blessing and the living",
-      "and receive his blessing",
-      "israel the priests and"
+      "and receive his blessing"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
@@ -3098,15 +3416,42 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Israel, the priests and all who revere God are called to keep repeating that his love never ends, as the psalmist recalls being freed from distress and concludes that relying on the LORD beats relying on any human ruler.",
+    "text": "The psalm calls Israel, the priests and all who honor God to declare that his love never ends, and the rescued psalmist says trusting the LORD beats trusting any ruler.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "israel the priests and all who",
+      "to declare that his love",
       "his love never ends"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "At the temple gates the rescued psalmist gives thanks, celebrates a rejected stone becoming the cornerstone, and joins a festive procession praising God's lasting love.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "rejected stone becoming the cornerstone"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verses 1 and 29 open and close the psalm with the same call to thank the LORD, because he is good and his mercy never ends.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "the lord because he is good and his"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],
@@ -3122,14 +3467,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "He celebrates God's word as sweet, true, everlasting and a light for his path, pleading for rescue and understanding, and ends admitting he has strayed like a lost sheep needing God to seek him.",
+    "text": "The psalmist celebrates God's word as sweet, true, lasting and a light for his path, pleads for rescue and understanding, and ends admitting he has strayed like a lost sheep.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "strayed like a lost sheep"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    },
    {
@@ -3146,19 +3491,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "A young person can keep his life pure by living according to God's word, which the psalmist has stored in his heart to avoid sin.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "pure by living according to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    }
   ],
@@ -3212,6 +3544,19 @@
     },
     "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 4 promises that the one who guards Israel never gets drowsy or falls asleep, so his watch has no gaps.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the one who guards israel never"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.56,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -3226,14 +3571,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "He describes Jerusalem as a tightly built city where the tribes go up to thank the LORD and where David's royal courts give justice.",
+    "text": "The psalmist describes Jerusalem as a tightly built city where the tribes go up to thank the LORD and where David's royal courts give justice.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "where the tribes go up"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    },
    {
@@ -3243,8 +3588,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "companions and gods house",
-      "pray for jerusalems peace"
+      "pray for jerusalems peace",
+      "companions and gods house"
      ]
     },
     "maxSeqSimToOriginal": 0.52,
@@ -3272,14 +3617,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "People are urged to pray for Jerusalem's peace, with those who love the city enjoying security.",
+    "text": "Verse 6 urges people to pray for Jerusalem's peace and says those who love the city will be secure.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "pray for jerusalems peace"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],
@@ -3306,6 +3651,22 @@
  },
  "124": {
   "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 7 says the people escaped like a bird from a hunter's trap when the snare broke.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "escaped like a bird"
+     ],
+     "OriginalGuide": [
+      "escaped like a bird from"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -3351,6 +3712,22 @@
     "kjvQuote": []
    },
    {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Just as hills surround Jerusalem, the LORD surrounds his people, and the wicked will not rule the righteous forever, so the righteous are not pushed into wrongdoing.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the lord surrounds his people"
+     ],
+     "EverydayScripture": [
+      "the lord surrounds his people"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.22,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 2,
     "text": "Prolonged oppression can tempt even good people toward wrongdoing; God limits the power of the wicked partly to protect the righteous from that pressure.",
@@ -3369,20 +3746,24 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Trust in the LORD gives people the same rock-solid permanence as mount Zion, a mountain no force can dislodge and one that outlasts every age.",
-    "risk": "needs_review",
+    "text": "Verse 1 says people who trust the LORD are as steady as Mount Zion, which cannot be moved and lasts forever.",
+    "risk": "elevated",
     "matches": {
+     "NIV": [
+      "mount zion which cannot be"
+     ],
      "OriginalGuide": [
-      "trust in the lord gives"
+      "people who trust the lord are",
+      "mount zion which cannot be"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.7,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Just as mountains ring Jerusalem, the LORD surrounds his people now and always.",
+    "text": "Verse 2 says that just as mountains surround Jerusalem, the LORD surrounds his people now and always.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -3390,9 +3771,12 @@
      ],
      "EverydayScripture": [
       "the lord surrounds his people"
+     ],
+     "OriginalGuide": [
+      "as mountains surround jerusalem the"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    },
    {
@@ -3437,28 +3821,15 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "When the LORD brought Zion's captives home, the people felt as if they were dreaming.",
+    "index": 2,
+    "text": "Verse 5 pictures people who plant their seed in tears later gathering the harvest with joy, so present sorrow is not the end of the story.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "when the lord brought"
+     "OriginalGuide": [
+      "people who plant their seed"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Their mouths were filled with laughter and their tongues with songs as even the nations noticed God's great deeds.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "mouths were filled with laughter"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.23,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
@@ -3504,6 +3875,31 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 2 says rising early, staying up late and anxious toil achieve nothing extra, because the LORD gives sleep to those he loves.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "sleep to those he loves"
+     ],
+     "OriginalGuide": [
+      "sleep to those he loves"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 3 calls children an inheritance and reward from the LORD, a gift rather than something people simply produce.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -3517,7 +3913,30 @@
   ]
  },
  "128": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 3 pictures a reverent man's wife as a fruitful vine beside the house and his children like young olive trees around the table.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 6 hopes the blessed person will live long enough to see grandchildren and peace resting on Israel.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "live long enough to see"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.61,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -3574,7 +3993,45 @@
   ]
  },
  "130": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 4 says forgiveness is found with the LORD, even though verse 3 admits no one could stand if he kept a record of every wrong.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "kept a record of"
+     ],
+     "OriginalGuide": [
+      "if he kept a record of"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "In verse 6 the psalmist says he waits for the Lord more eagerly than night watchmen wait for the morning.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "waits for the lord more",
+      "watchmen wait for the morning"
+     ],
+     "EverydayScripture": [
+      "waits for the lord"
+     ],
+     "OriginalGuide": [
+      "waits for the lord more",
+      "watchmen wait for the morning"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.79,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Forgiveness"
   ],
@@ -3585,7 +4042,34 @@
   ]
  },
  "131": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 2 pictures the psalmist's soul as calm and settled as a weaned child resting quietly with its mother.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "a weaned child resting"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.52,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 3 urges all of Israel to put its hope in the LORD, both now and for all time.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "hope in the lord both now and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.32,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Humility",
    "Contentment"
@@ -3601,14 +4085,30 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "David swore he would not sleep in his own bed until he found a dwelling for the mighty God of Jacob.",
-    "risk": "needs_review",
+    "text": "Verses 4-5 recall David's vow not to rest until he had found a dwelling place for the mighty God of Jacob.",
+    "risk": "elevated",
     "matches": {
-     "NIV": [
-      "a dwelling for the mighty"
+     "EverydayScripture": [
+      "a dwelling place for the"
+     ],
+     "OriginalGuide": [
+      "to rest until he had found a dwelling place for the"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.6,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "In verse 11 the LORD swears a firm oath to put one of David's own descendants on his throne, and verse 12 calls those heirs to keep his covenant.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "one of davids own descendants"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -3620,7 +4120,30 @@
   ]
  },
  "133": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 1 calls it good and pleasant when brothers and sisters in God's family live together in harmony.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "live together in harmony"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.6,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 3 compares unity to the dew of Hermon falling on Zion's hills, the place where the LORD commands blessing and life forever.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Unity",
    "Blessing"
@@ -3657,21 +4180,32 @@
    },
    {
     "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 1 calls on the LORD's servants who stand in his house through the night to praise him there.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "servants who stand in his house",
+      "the lords servants who"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.67,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
     "index": 2,
-    "text": "The closing line asks the LORD, maker of heaven and earth, to send blessing out of Zion, tying God's creative power to his care for his people.",
+    "text": "Verse 3 asks the LORD, maker of heaven and earth, to bless his people from Zion, joining his creative power to his care.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "maker of heaven and earth"
      ],
-     "EverydayScripture": [
-      "care for his people"
-     ],
      "OriginalGuide": [
       "maker of heaven and earth"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    }
   ],
@@ -3696,6 +4230,37 @@
      ]
     },
     "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 6 says the LORD does whatever he pleases in heaven, on earth and in the seas, and verse 7 adds the clouds, lightning and wind.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the lord does whatever"
+     ],
+     "OriginalGuide": [
+      "the lord does whatever he"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.56,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verses 15-18 mock idols of silver and gold that cannot speak, see or hear, and warn that those who trust them become just as empty.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "those who trust them become just as",
+      "cannot speak see or hear and",
+      "idols of silver and gold"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.8,
     "kjvQuote": []
    }
   ],
@@ -3722,6 +4287,22 @@
     },
     "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 1 calls for thanks to the LORD because he is good, and every verse that follows repeats that his mercy lasts forever.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "thanks to the lord because"
+     ],
+     "OriginalGuide": [
+      "the lord because he is good and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -3732,7 +4313,21 @@
   ]
  },
  "137": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "In bitter grief the psalmist asks God to remember Edom's cheering at Jerusalem's fall and calls down shocking revenge on Babylon, even against its children.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the psalmist asks god to remember"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.15,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Exile"
   ],
@@ -3743,7 +4338,21 @@
   ]
  },
  "138": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 6 says that although the LORD is high above all, he pays close attention to the lowly, while he knows the proud only from a distance.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the lord is high above all he"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -3753,6 +4362,23 @@
  },
  "139": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The psalmist praises God for forming him in the womb, then asks God to destroy the wicked, declares hatred for God's enemies, and finally asks God to search his own heart.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the psalmist praises god"
+     ],
+     "OriginalGuide": [
+      "praises god for forming him",
+      "asks god to search"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": []
+   },
    {
     "field": "keyTakeaways",
     "index": 0,
@@ -3801,32 +4427,6 @@
     },
     "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God the Lord is called the strength of his salvation who covered his head on the day of battle.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "on the day of battle"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The psalmist ends on settled knowledge that the LORD takes up the case of the afflicted and the poor, so that the upright end up thanking him and living in his presence.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the lord takes up the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -3843,15 +4443,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "He asks God to guard his speech and keep his heart from joining wrongdoers, says he would welcome rebuke from good people, and laments bones scattered at the grave as the wicked's leaders fall.",
+    "text": "The psalmist asks God to keep a check on what comes out of his mouth and stop him being pulled into evil, and says he would welcome correction from a good person.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "he asks god to guard his",
-      "and keep his heart from"
+     "EverydayScripture": [
+      "the psalmist asks god to"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    },
    {
@@ -3911,6 +4510,19 @@
  },
  "143": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Feeling his strength give out, the psalmist asks God to answer quickly, show him each morning the way to go, and rescue him because he belongs to God.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the psalmist asks god to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -3988,7 +4600,17 @@
   ]
  },
  "145": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The LORD holds up people who fall, feeds every living creature and stays close to all who honestly call on him, while the wicked face destruction.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -4070,6 +4692,20 @@
      ]
     },
     "maxSeqSimToOriginal": 0.4,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Sun, moon, stars and the heavens are called to praise the LORD's name because they exist only because he gave the command and they were made.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "praise the lords name because they",
+      "heavens are called to praise the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],

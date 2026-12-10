@@ -11,24 +11,7 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The LORD pledges to assemble the remnant of Israel like sheep in a pen, with a breaker going ahead and the LORD himself leading.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "like sheep in a pen"
-     ],
-     "OriginalGuide": [
-      "like sheep in a pen"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Regathering"
   ],
@@ -50,8 +33,8 @@
       "zion will be plowed like a field"
      ],
      "OriginalGuide": [
-      "so zion will be plowed like a field",
-      "zion will be plowed like a field and"
+      "zion will be plowed like a field and",
+      "so zion will be plowed like a field"
      ]
     },
     "maxSeqSimToOriginal": 0.49,
@@ -59,15 +42,18 @@
    },
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "Heads judge for gifts, priests teach for pay and prophets foretell for silver, yet all insist that the LORD is among them and no harm can come.",
+    "index": 2,
+    "text": "Because the leaders assumed the LORD would shield them while they did wrong, Zion would be plowed like a field and Jerusalem turned into heaps of ruins.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "be plowed like a field"
+     ],
      "OriginalGuide": [
-      "priests teach for pay and prophets"
+      "be plowed like a field and jerusalem"
      ]
     },
-    "maxSeqSimToOriginal": 0.37,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],
@@ -102,7 +88,21 @@
   ]
  },
  "5": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "The LORD says he will cut off Israel's carved idols and sacred stones so the people will no longer bow down to things their own hands have made.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "will no longer bow down to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.19,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -134,7 +134,25 @@
   ]
  },
  "7": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "God deals with sin completely, picturing it hurled into the depths of the sea, and keeps the mercy he swore to Abraham. In Luke's Gospel, Zechariah echoes that promise to Abraham as he celebrates the rescue coming through Jesus.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "into the depths of the sea"
+     ],
+     "OriginalGuide": [
+      "into the depths of the sea",
+      "he swore to abraham"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Forgiveness"
   ],

@@ -157,7 +157,21 @@
   ]
  },
  "11": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "After the prophet Ahijah tears a new cloak into twelve pieces and promises Jeroboam ten tribes, Solomon tries to kill Jeroboam, who hides in Egypt until Solomon dies.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "hides in egypt until solomon"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -285,19 +299,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The widow's jar of flour does not run out and her jug of oil does not run dry, just as the LORD promised through Elijah.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "just as the lord promised"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.2,
     "kjvQuote": []
    }
   ],

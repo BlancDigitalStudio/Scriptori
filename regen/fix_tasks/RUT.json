@@ -1,1 +1,37 @@
-{}
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "19-22"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "During a famine in the time of the judges, Elimelech moves his family from Bethlehem to Moab, where he and both his sons die, leaving Naomi with two Moabite daughters-in-law.",
+    "After hearing that the LORD has given his people food again, Naomi heads home and urges her daughters-in-law to go back, but only Orpah leaves while Ruth refuses."
+   ],
+   "keyTakeaways": [
+    "The book opens with loss upon loss and does not rush past it. Scripture makes room for people whose lives have been emptied by grief.",
+    "Naomi spoke her bitterness honestly to God and to her neighbors. Faith does not always sound cheerful, and you can bring your real pain to God instead of hiding it.",
+    "Ruth chose loyalty when it offered her nothing in return: no husband, no security, a foreign land. Love sometimes means sticking with someone when walking away would be easier.",
+    "Ruth's commitment was not only to Naomi but to Naomi's God. Choosing to belong to God's people can begin with choosing to stand beside one of them."
+   ],
+   "themes": [
+    {
+     "title": "Loyalty",
+     "summary": "Ruth tells Naomi to stop urging her to leave, because wherever Naomi goes and stays, Ruth will go and stay too."
+    },
+    {
+     "title": "Grief",
+     "summary": "Naomi asks the women of Bethlehem to call her Mara, saying the Almighty has made her life very bitter."
+    },
+    {
+     "title": "Conversion",
+     "summary": "Ruth declares that Naomi's people will become her people, and Naomi's God will become her God."
+    }
+   ]
+  }
+ }
+}

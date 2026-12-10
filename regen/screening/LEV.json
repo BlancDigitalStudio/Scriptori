@@ -59,7 +59,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "When the anointed priest sins unintentionally and brings guilt on the people, he offers a young bull, sprinkles its blood before the veil, and burns the carcass outside the camp.",
+    "text": "When the anointed priest sins without realizing it and brings guilt on the people, he offers a young bull, sprinkles its blood before the sanctuary curtain, and burns the rest outside the camp.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -93,8 +93,8 @@
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "in each case the priest",
-      "a female goat or lamb"
+      "a female goat or lamb",
+      "in each case the priest"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -116,8 +116,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "bring two doves or",
-      "cannot afford a lamb"
+      "cannot afford a lamb",
+      "bring two doves or"
      ],
      "EverydayScripture": [
       "who cannot afford a lamb"
@@ -186,7 +186,21 @@
   ]
  },
  "9": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "When God's presence was revealed, the people both shouted for joy and fell on their faces. Worship today can also hold gladness and deep respect together.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "shouted for joy and fell"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -198,11 +212,11 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Nadab and Abihu offer unauthorized fire before the LORD that he had not commanded, and fire from the LORD consumes them; Aaron remains silent.",
+    "text": "Aaron's sons Nadab and Abihu offer fire before the LORD that he had not commanded, fire from the LORD kills them, and Aaron stays silent.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "unauthorized fire before the lord"
+      "aarons sons nadab and abihu"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -255,7 +269,7 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "The option of two birds instead of a lamb again shows God's law making room for families with little money.",
+    "text": "Allowing two birds instead of a lamb again made room for families with little money. Communities of faith today can likewise make sure poorer families are not left on the edges.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
@@ -325,25 +339,7 @@
   ]
  },
  "16": {
-  "flags": [
-   {
-    "field": "intro",
-    "index": 0,
-    "text": "Leviticus 16 describes the yearly Day of Atonement, when the high priest entered the Most Holy Place to cleanse the sanctuary and the people from sin.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the most holy place to",
-      "entered the most holy place"
-     ],
-     "EverydayScripture": [
-      "when the high priest"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -351,21 +347,7 @@
   ]
  },
  "17": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Blood may not be eaten because it carries the life of every creature, and God has appointed it for the altar as the means of atonement.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the life of every creature"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -411,7 +393,24 @@
   ]
  },
  "21": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Priests must be holy and not dishonor God's name, because they present the offerings made by fire and the bread of their God.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "because they present the offerings made",
+      "the offerings made by fire"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": [
+     "made by fire and the bread of their god"
+    ]
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -445,6 +444,19 @@
  "25": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Israelites must help a poor relative without charging interest, and one who sells himself must be treated as a hired worker and freed at Jubilee, unlike foreign slaves.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "be treated as a hired worker"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   },
+   {
     "field": "intro",
     "index": 0,
     "text": "Leviticus 25 introduces the Sabbath year and the Year of Jubilee, laws meant to rest the land, restore family property and protect the poor.",
@@ -477,19 +489,6 @@
  },
  "27": {
   "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "An animal given to the LORD may not be traded for another, better or worse; if someone tries, both animals belong to the LORD.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "an animal given to the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,

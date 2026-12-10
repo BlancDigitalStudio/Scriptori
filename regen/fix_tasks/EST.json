@@ -1,1 +1,103 @@
-{}
+{
+ "1": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "22, 19-21",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "King Ahasuerus of Persia, ruling 127 provinces, displays his wealth for 180 days and then throws a lavish seven-day feast for everyone in the citadel of Shushan.",
+    "On the seventh day, merry with wine, the king orders Queen Vashti to come wearing her crown so he can show off her beauty, but she refuses and he becomes furious.",
+    "On Memucan's advice, the king removes Vashti from her position and sends a decree to every province that husbands should rule their own households."
+   ],
+   "keyTakeaways": [
+    "Enormous wealth and power can sit alongside fragile pride; the most powerful man in the empire was undone by a single refusal.",
+    "Decisions made in anger and shaped by flattering advisers can turn a private conflict into a public law. When you are angry, it is wise to wait and listen to people who will tell you the truth.",
+    "Vashti is summoned like a trophy to show off her beauty to a drunken court. It is hard to read, and it stands against the wider Bible's teaching that every person is made in God's image and deserves respect.",
+    "Although the story never mentions God here, it sets up the opening through which later events unfold, inviting readers to watch for providence in ordinary politics."
+   ],
+   "themes": [
+    {
+     "title": "Pride",
+     "summary": "Ahasuerus displays the riches and splendor of his kingdom to his nobles for a hundred and eighty days."
+    },
+    {
+     "title": "Anger",
+     "summary": "When Vashti will not come at the king's command, his anger burns hot within him."
+    }
+   ]
+  }
+ },
+ "5": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "13, 11-12",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "On the third day Esther stands in the inner court in royal robes, and the king extends his golden scepter, sparing her and offering her up to half his kingdom.",
+    "Instead of revealing her request immediately, Esther invites the king and Haman to a banquet, and then to a second banquet the next day.",
+    "Haman leaves elated but is enraged when Mordecai will not stand for him, and on his wife's advice he builds a huge gallows to hang Mordecai."
+   ],
+   "keyTakeaways": [
+    "Esther's patience shows that wise timing can matter as much as bold action. She waits for the right setting instead of blurting out her plea.",
+    "Pride can make blessings feel worthless. Haman lists his riches, children and honors, yet one man's refusal to bow ruins his joy.",
+    "Bitterness quickly looks for allies and escalates. Haman's wife and friends feed his rage with a plan for murder rather than calming him.",
+    "Esther risked her life by approaching the king uninvited, yet she did it only after a time of preparation. Courage in the story is shown as a step taken with a plan behind it."
+   ],
+   "themes": [
+    {
+     "title": "Favor",
+     "summary": "When the king saw Queen Esther in the court, she won his favor, and he held out the golden scepter for her to touch."
+    },
+    {
+     "title": "Patience",
+     "summary": "Instead of stating her request at the first banquet, Esther asks the king and Haman to come back for another banquet the next day, deliberately delaying her plea."
+    }
+   ]
+  }
+ },
+ "7": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "6, 5",
+    "summary": "sentence"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "10, 9",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "At the second banquet the king again asks Esther her request, and she pleads for her own life and her people's, revealing that they have been sold to be destroyed.",
+    "When the furious king asks who is behind the plot, Esther names Haman, and the king returns from the garden to find Haman fallen on the queen's couch.",
+    "A servant mentions the gallows Haman built for Mordecai, and the king orders Haman hanged on it, after which the king's anger subsides."
+   ],
+   "keyTakeaways": [
+    "Speaking up for others sometimes means revealing who we really are. Esther identifies herself with her endangered people at great personal risk.",
+    "Evil plans can come back on those who make them. Haman dies on the very gallows he prepared for Mordecai, a sobering picture of justice in this story.",
+    "Naming wrongdoing clearly can be necessary. Esther does not soften her accusation but calls Haman the enemy and adversary to his face.",
+    "Overconfidence can collapse in a moment. Haman entered the banquet as a favored guest and left condemned, showing how fragile prideful security is."
+   ],
+   "themes": [
+    {
+     "title": "Advocacy",
+     "summary": "Esther asks the king to spare her life and her people, since they have been sold to be killed and wiped out."
+    }
+   ]
+  }
+ }
+}

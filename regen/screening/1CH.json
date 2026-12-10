@@ -114,6 +114,25 @@
  "5": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The tribes living east of the Jordan, Reuben, Gad and half of Manasseh, cried out to God in battle against the Hagarites and won because they trusted him.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "east of the jordan"
+     ],
+     "EverydayScripture": [
+      "cried out to god in"
+     ],
+     "OriginalGuide": [
+      "because they trusted him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "The leaders of half-Manasseh, though famous warriors, sinned against their fathers' God by following the gods of the peoples God had removed.",
@@ -156,6 +175,22 @@
    },
    {
     "field": "themes.summary",
+    "index": 0,
+    "text": "After the ark came to rest, David put certain Levites in charge of singing in the LORD's house, and they served there until Solomon's temple was built.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "after the ark came to rest"
+     ],
+     "OriginalGuide": [
+      "in the lords house"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
     "index": 2,
     "text": "The Israelites gave the Levites cities with surrounding pasturelands, supplying homes for the tribe that received no land of its own.",
     "risk": "needs_review",
@@ -179,7 +214,21 @@
   ]
  },
  "7": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Each family counted its men fit for battle, such as Jediael's seventeen thousand two hundred soldiers ready to go out to war.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "ready to go out to war"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.11,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -197,21 +246,7 @@
   ]
  },
  "9": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The chronicler notes that Israel's family records sit in the book of the kings, then explains Judah's removal to Babylon for unfaithfulness before naming the first resettlers.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "in the book of the kings"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.2,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -263,7 +298,7 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The chronicler credits David's steadily growing power in Jerusalem to one cause: the LORD of hosts was with him.",
+    "text": "This chapter traces David's steadily growing power in Jerusalem to one cause: the LORD of hosts was with him.",
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.29,
@@ -293,18 +328,18 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Neighbors from as far as Issachar, Zebulun and Naphtali hauled in flour, figs, wine, oil and livestock on donkeys and camels, because gladness filled Israel.",
-    "risk": "elevated",
+    "text": "Donkeys, camels, mules and oxen carried bread, raisin cakes, wine, oil and livestock to Hebron in great supply, because Israel was full of joy.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "as issachar zebulun and naphtali",
-      "neighbors from as far"
+      "donkeys camels mules and oxen",
+      "raisin cakes wine oil"
      ],
      "OriginalGuide": [
-      "neighbors from as far as issachar zebulun and naphtali"
+      "donkeys camels mules and oxen"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    }
   ],
@@ -350,18 +385,18 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Hiram of Tyre sent cedar and builders for David's palace, and David recognized that the LORD had established his kingdom for the sake of Israel; his family in Jerusalem grew.",
-    "risk": "needs_review",
+    "text": "Hiram king of Tyre sent cedar and builders for David's palace, and David understood that the LORD had made him king for the good of Israel.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "that the lord had established"
+      "hiram king of tyre sent"
      ],
      "OriginalGuide": [
-      "for the sake of israel",
-      "of tyre sent cedar"
+      "david understood that the lord had made him king",
+      "hiram king of tyre sent cedar"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    },
    {
@@ -371,8 +406,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "to strike the philistine army",
-      "sound of marching in the"
+      "sound of marching in the",
+      "to strike the philistine army"
      ]
     },
     "maxSeqSimToOriginal": 0.18,
@@ -387,22 +422,7 @@
   ]
  },
  "15": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The Levites hoisted the ark on poles over their shoulders just as Moses had directed, correcting the careless handling that earlier brought a breach.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "their shoulders just as moses had",
-      "the ark on poles"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.6,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -411,7 +431,21 @@
   ]
  },
  "16": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Once the ark was set in the tent David had prepared, he offered sacrifices, blessed the people and gave every man and woman bread, meat and wine.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "blessed the people and gave"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Thanksgiving"
   ],
@@ -470,6 +504,19 @@
   "flags": [
    {
     "field": "keyTakeaways",
+    "index": 1,
+    "text": "David met his envoys' shame with practical compassion, letting them stay at Jericho until their beards grew back. Leaders can protect people's dignity, not just their safety.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "letting them stay at jericho until their beards grew back"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.6,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
     "index": 2,
     "text": "Joab and Abishai agreed to help whichever brother was struggling. Facing pressure together, with a plan to support one another, is wiser than standing alone.",
     "risk": "needs_review",
@@ -513,14 +560,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Joab ravaged Ammon's land and besieged and destroyed Rabbah, and its king's gold crown was placed on David's head.",
-    "risk": "needs_review",
+    "text": "This chapter reports without softening that the people of Rabbah and the other Ammonite cities were put to saws, iron harrows and axes.",
+    "risk": "elevated",
     "matches": {
-     "NIV": [
-      "was placed on davids head"
+     "OriginalGuide": [
+      "the people of rabbah and the other ammonite"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    }
   ],
@@ -544,6 +591,19 @@
      ]
     },
     "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "David trusted God's great mercy even under discipline, and the plague stopped where an altar and sacrifice were offered. For Christians, this points ahead to Jesus' death, where God's mercy meets human guilt.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "david trusted gods great mercy"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    }
   ],
@@ -615,6 +675,25 @@
  },
  "25": {
   "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Heman's fourteen sons and three daughters are described as God's gift, and his sons, perhaps his daughters too, made music in the temple under his guidance. A family can serve God together.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "fourteen sons and three daughters"
+     ],
+     "EverydayScripture": [
+      "the temple under his"
+     ],
+     "OriginalGuide": [
+      "hemans fourteen sons and three daughters are described as gods gift"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -741,6 +820,19 @@
      ]
     },
     "maxSeqSimToOriginal": 0.41,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "David explained that the LORD chose Judah, then his father's family, then David himself, and finally Solomon out of all David's many sons.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "of all davids many sons"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    }
   ],

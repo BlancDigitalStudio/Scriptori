@@ -120,6 +120,17 @@
     },
     "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Solomon decorates the house with precious stones for beauty and covers its beams, posts, walls and doors with gold.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": [
+     "the house with precious stones for beauty and"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -132,26 +143,7 @@
   ]
  },
  "4": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Solomon made ten lampstands of pure gold, set to burn in front of the inner sanctuary in keeping with the prescribed design.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "to burn in front of the inner sanctuary",
-      "lampstands of pure gold"
-     ],
-     "OriginalGuide": [
-      "to burn in front of the inner sanctuary",
-      "lampstands of pure gold"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.63,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -160,7 +152,21 @@
   ]
  },
  "5": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "The song that filled the temple was simple: the LORD is good and His mercy lasts forever. Those same words can become a short, honest prayer of thanks on any ordinary day.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the lord is good and his"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Praise"
   ],
@@ -198,6 +204,19 @@
   "flags": [
    {
     "field": "themes.summary",
+    "index": 0,
+    "text": "At night God tells Solomon that if His people humble themselves, pray, seek Him and turn from evil, He will forgive them and heal their land.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "people humble themselves pray seek him and turn from"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.75,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
     "index": 1,
     "text": "Fire falls from heaven onto the sacrifices and the LORD's glory fills the temple so the priests cannot enter.",
     "risk": "needs_review",
@@ -215,20 +234,6 @@
  },
  "8": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Solomon conscripts the remaining non-Israelite peoples as forced labor while Israelites serve as soldiers and officers, and he moves Pharaoh's daughter out of David's city because of the ark.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "pharaohs daughter out of davids",
-      "he moves pharaohs daughter"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -277,10 +282,18 @@
   ]
  },
  "10": {
-  "flags": [],
-  "themeTitlesSameAsOriginal": [
-   "Pride"
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "This chapter traces the king's refusal to listen back to God, who was bringing about what Ahijah the Shilonite had told Jeroboam.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   }
   ],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -325,6 +338,19 @@
  "12": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Shishak carries off the treasures of the temple and palace, including Solomon's gold shields, and Rehoboam makes bronze ones to replace them.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "off the treasures of the temple"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 2,
     "text": "God let Judah taste serving a foreign king so they would learn the difference between serving Him and serving earthly powers.",
@@ -338,6 +364,35 @@
      ]
     },
     "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "After Shishak takes the gold shields Solomon had made, Rehoboam replaces them with bronze shields kept by the palace guard.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the gold shields solomon had made"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.17,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Rehoboam does evil because he never set his heart on seeking the LORD, after leaving God's law once his kingdom felt secure.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "set his heart on seeking the lord"
+     ],
+     "OriginalGuide": [
+      "on seeking the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -368,8 +423,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the lord and keep his",
-      "judah to seek the lord"
+      "judah to seek the lord",
+      "the lord and keep his"
      ]
     },
     "maxSeqSimToOriginal": 0.31,
@@ -387,7 +442,37 @@
   ]
  },
  "15": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Encouraged, Asa removes idols and repairs the LORD's altar, then gathers Judah and many northerners in Jerusalem to make a covenant to seek God wholeheartedly.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to make a covenant"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "All Judah rejoices over the covenant oath because they swore it wholeheartedly, and God lets them find Him and gives them rest on every side.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "them rest on every side"
+     ],
+     "OriginalGuide": [
+      "them rest on every side"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Courage"
   ],
@@ -402,14 +487,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Hanani the seer rebukes Asa for relying on Syria instead of the LORD, who had earlier given him victory over a huge army, and announces wars ahead; Asa jails him and oppresses some people.",
+    "text": "Hanani the seer rebukes Asa for relying on Syria instead of the LORD and warns of coming wars, so the angry king throws him in prison.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "rebukes asa for relying on"
      ]
     },
-    "maxSeqSimToOriginal": 0.31,
+    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    }
   ],
@@ -499,6 +584,25 @@
     },
     "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Jehoshaphat charges the Jerusalem judges to serve in the fear of the LORD, faithfully and with a whole heart, and to act with courage.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "in the fear of the lord"
+     ],
+     "EverydayScripture": [
+      "in the fear of the lord",
+      "and with a whole heart"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": [
+     "in the fear of the lord faithfully and with a"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -616,6 +720,19 @@
  "24": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Joash ordered the stoning of Zechariah, Jehoiada's son, for rebuking the people, and soon a small Syrian army defeated Judah and Joash's own servants killed him in his bed.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "killed him in his bed"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.23,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "Joash forgets the kindness Jehoiada showed him and kills his son, who asks the LORD to see it and hold him accountable.",
@@ -694,7 +811,26 @@
   ]
  },
  "27": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "This chapter credits Jotham's growing power to the steady, deliberate way he set his ways before the LORD his God.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "before the lord his god"
+     ],
+     "OriginalGuide": [
+      "before the lord his god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": [
+     "his ways before the lord his god"
+    ]
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -703,7 +839,23 @@
   ]
  },
  "28": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Ahaz made metal images for the Baals and even burned his own children in the fire in the valley of the son of Hinnom.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "in the fire in the valley of"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.19,
+    "kjvQuote": [
+     "in the valley of the son of hinnom"
+    ]
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Compassion"
   ],
@@ -715,6 +867,32 @@
  },
  "29": {
   "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Hezekiah opened the temple in the very first month of his reign. Turning back to God is urgent, not something to put off until later.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "first month of his reign"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Sin offerings were made to bring reconciliation for all Israel, and the people rejoiced at what God had done. The New Testament uses that same language of reconciliation for Jesus' death, offered to all who turn back to God.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the people rejoiced at what god had"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.28,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -731,8 +909,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "their blood on the altar",
-      "to atone for all israel"
+      "to atone for all israel",
+      "their blood on the altar"
      ]
     },
     "maxSeqSimToOriginal": 0.26,
@@ -806,6 +984,22 @@
  "31": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Hezekiah told Jerusalem to supply the priests' and Levites' share so they could devote themselves to the LORD's law. Supporting those who serve frees them to do their work well.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "so they could devote themselves to the"
+     ],
+     "OriginalGuide": [
+      "devote themselves to the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.39,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "In every work Hezekiah began for God's house, law and commands, he sought his God with all his heart and prospered.",
@@ -833,7 +1027,22 @@
   ]
  },
  "32": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Sennacherib's mistake was lumping the LORD in with idols made by human hands. Treating the living God as one more option among many badly misjudges who he is.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "idols made by human hands",
+      "treating the living god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Courage"
   ],
@@ -844,21 +1053,7 @@
   ]
  },
  "33": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "After he ignores God's warnings, Assyria takes Manasseh to Babylon in chains, where he humbles himself and prays; God hears, restores him, and he removes the idols and restores the LORD's altar.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "he humbles himself and prays"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Repentance"
   ],
@@ -900,6 +1095,22 @@
  },
  "36": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "God sent messengers again and again out of compassion, but the people mocked them until no remedy remained, and the Babylonians burned the temple and exiled the survivors.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "messengers again and again"
+     ],
+     "OriginalGuide": [
+      "sent messengers again and again"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 2,

@@ -54,6 +54,26 @@
  "5": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Amos warns that the day of the LORD Israel longs for will bring darkness, and that God rejects their festivals because justice is missing.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the day of the lord"
+     ],
+     "EverydayScripture": [
+      "warns that the day of the lord"
+     ],
+     "OriginalGuide": [
+      "warns that the day of",
+      "the day of the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.39,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "God says he hates and despises their feast days and will take no delight in their solemn gatherings.",
@@ -211,6 +231,19 @@
  },
  "9": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "God reminds Israel that he guided other nations' journeys too, and says he will destroy the sinful kingdom yet not wipe out Jacob's family completely.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "will destroy the sinful kingdom yet"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   },
    {
     "field": "keyTakeaways",
     "index": 1,

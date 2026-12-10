@@ -24,6 +24,23 @@
     },
     "maxSeqSimToOriginal": 0.25,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 17 describes the strange woman as someone who has walked away from the partner of her youth and forgotten the covenant she made before God.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the partner of her youth and",
+      "the covenant she made before god"
+     ],
+     "EverydayScripture": [
+      "woman as someone who"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.19,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -59,6 +76,22 @@
      ]
     },
     "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verses 11-12 tell the son not to resent the LORD's correction, because God corrects the people he loves, like a father with a son he delights in.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "son he delights in"
+     ],
+     "OriginalGuide": [
+      "a son he delights in"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
@@ -130,14 +163,27 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Verse 27 puts Wisdom on the scene when the LORD prepared the heavens and marked out a boundary on the face of the deep, so the created order carries her imprint.",
+    "text": "Verse 27 says Wisdom was already there when the LORD set the heavens in place and marked out a circle over the deep waters.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "on the face of the deep"
+      "set the heavens in place"
      ]
     },
-    "maxSeqSimToOriginal": 0.2,
+    "maxSeqSimToOriginal": 0.57,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 35 says whoever finds Wisdom finds life and gains the LORD's favor, while verse 36 says hating her amounts to loving death.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "whoever finds wisdom finds life and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.16,
     "kjvQuote": []
    }
   ],
@@ -234,7 +280,24 @@
   ]
  },
  "13": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 12 says hope that keeps getting put off makes the heart sick, but a longing finally fulfilled feels like new life.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "makes the heart sick but a longing"
+     ],
+     "OriginalGuide": [
+      "makes the heart sick but a longing"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Companionship"
   ],
@@ -316,6 +379,15 @@
     },
     "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 1 says a calm, kind reply can cool someone's anger, while harsh, hurtful words only stir it up.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.53,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -384,14 +456,14 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "No one can honestly claim to have made their own heart completely pure, a humbling truth that leaves every person in need of God's mercy.",
+    "text": "No one can honestly claim to have made their own heart pure. That humbling truth leaves every person needing God's mercy, which Christians see fully offered in Jesus.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "no one can honestly claim"
      ]
     },
-    "maxSeqSimToOriginal": 0.31,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    },
    {
@@ -448,10 +520,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Verse 1 says a good name and being well regarded are worth choosing over great riches, silver and gold.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.48,
+    "text": "Verse 1 says a good reputation and the respect of others are worth more than piles of silver and gold.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "and the respect of others are worth more than"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.65,
     "kjvQuote": []
    }
   ],
@@ -481,6 +557,35 @@
      ]
     },
     "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 18 reassures people who keep revering the LORD that a real future lies ahead and their hope will not be cut off.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "hope will not be cut off"
+     ],
+     "OriginalGuide": [
+      "their hope will not be cut off"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 32 warns that wine may look inviting at first, but in the end it bites like a poisonous snake.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "in the end it bites like a"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
    }
   ],
@@ -525,6 +630,19 @@
     },
     "maxSeqSimToOriginal": 0.21,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 20 says that just as a fire goes out without wood, quarrels die down when nobody keeps spreading gossip.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "a fire goes out without"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.15,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -568,14 +686,14 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Hiding our sins does not lead anywhere good, but admitting them and turning away from them opens the door to mercy.",
+    "text": "Covering up our sins leads nowhere good, but admitting them and actually leaving them behind opens the door to mercy. Honest confession to God is a step anyone can take today, however long something has been hidden.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "opens the door to mercy"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    },
    {
@@ -585,6 +703,22 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 1 pictures guilty people running away when no one is chasing them, while the righteous stand as bold as a lion.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "as bold as a lion"
+     ],
+     "OriginalGuide": [
+      "while the righteous stand"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.59,
     "kjvQuote": []
    }
   ],
@@ -598,7 +732,21 @@
   ]
  },
  "29": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 25 says being controlled by what people think sets a trap, but trusting the LORD keeps a person safe.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "but trusting the lord keeps a person safe"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.67,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -607,22 +755,7 @@
   ]
  },
  "30": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Verse 8 asks God for neither poverty nor riches, only the bread that is enough.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "neither poverty nor riches only",
-      "for neither poverty nor riches"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Contentment",
    "Humility"
@@ -642,6 +775,23 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verses 8-9 urge King Lemuel to speak up and judge fairly for people who cannot speak for themselves, especially the poor and needy.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "who cannot speak for themselves",
+      "speak up and judge fairly"
+     ],
+     "OriginalGuide": [
+      "for people who cannot speak for themselves"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    }
   ],

@@ -1,1 +1,68 @@
-{}
+{
+ "2": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "2, 3-5",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "When King Artaxerxes notices Nehemiah's sad face, Nehemiah is frightened but explains Jerusalem's ruin, prays silently, and asks to be sent to rebuild the city.",
+    "The king grants him time off, letters of safe passage and timber for the work, and Nehemiah credits God's good hand while Sanballat and Tobiah grow upset.",
+    "After secretly inspecting the broken walls at night, Nehemiah urges the leaders to rebuild, they agree, and he answers mocking opponents by declaring that God will give success."
+   ],
+   "keyTakeaways": [
+    "Nehemiah spoke honestly to a powerful king while afraid; courage often looks like telling the truth with a racing heart.",
+    "A quick, silent prayer in the middle of a conversation shows that talking to God can happen anywhere, even between a question and an answer.",
+    "Nehemiah came prepared with a timeline and specific requests, showing that trusting God and careful planning work together.",
+    "He inspected the problem quietly before announcing a plan, a reminder that wise leaders understand the situation before asking others to commit.",
+    "Shared vision grew when Nehemiah told others what God had done for him; testimony helped turn discouraged people into willing builders."
+   ],
+   "themes": [
+    {
+     "title": "Prayer",
+     "summary": "When the king asks what he wants, Nehemiah prays to the God of heaven before making his request."
+    },
+    {
+     "title": "Perseverance",
+     "summary": "Answering the scorn of Sanballat, Tobiah and Geshem, Nehemiah says the God of heaven will prosper his servants as they build."
+    }
+   ]
+  }
+ },
+ "11": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "1, 2",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Judah's leaders settle in Jerusalem, the rest of the people cast lots so that one in ten will move into the holy city, and volunteers are publicly thanked.",
+    "This chapter names the leaders from Judah and Benjamin and the priests, Levites, singers and gatekeepers who settle in Jerusalem, with their numbers and duties.",
+    "Other people of Judah settle in towns and villages from Beersheba to the Hinnom Valley, Benjamin's descendants live in places from Geba to Ono, and Levite divisions are placed in both regions."
+   ],
+   "keyTakeaways": [
+    "Moving into a vulnerable, underpopulated city was a real sacrifice, and the community openly blessed those who chose it. Noticing and thanking people who take on hard, unglamorous roles is still a good habit.",
+    "A healthy community needs people in many roles, from overseers and warriors to those who lead thanksgiving and guard gates.",
+    "Both city dwellers and village farmers were part of the restored people; faithfulness was not limited to those living near the temple."
+   ],
+   "themes": [
+    {
+     "title": "Willing Service",
+     "summary": "The people bless every man who freely offers himself to live in Jerusalem."
+    },
+    {
+     "title": "Thanksgiving",
+     "summary": "Mattaniah, a descendant of Asaph, is the leader who begins the thanksgiving in prayer."
+    }
+   ]
+  }
+ }
+}

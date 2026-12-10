@@ -84,14 +84,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The astonished king sees four men walking loose and unhurt in the middle of the fire, the fourth looking like a divine being.",
+    "text": "The astonished king sees four men walking free and unhurt inside the fire, and he later says God sent his angel to rescue them.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "king sees four men walking"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -123,7 +123,21 @@
   ]
  },
  "6": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Daniel tells Darius that God sent his angel to shut the lions' mouths because Daniel was innocent, and he comes out without a scratch.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "that god sent his angel to shut the lions mouths"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.61,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Deliverance"
   ],
@@ -138,17 +152,34 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The scene shifts to heaven, where the Ancient of days takes his throne, the books are opened, the boastful horn's beast is destroyed, and a figure like a son of man receives an everlasting kingdom.",
-    "risk": "elevated",
+    "text": "The vision moves to heaven, where the Ancient of days sits in judgment and one like a son of man receives a kingdom that will never end.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "like a son of man"
+      "one like a son of man",
+      "a kingdom that will never"
      ],
      "OriginalGuide": [
-      "like a son of man receives an everlasting kingdom"
+      "one like a son of man receives"
      ]
     },
-    "maxSeqSimToOriginal": 0.34,
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "The everlasting kingdom given to the one like a son of man outlasts every empire in the vision. In the Gospels Jesus calls himself the Son of Man, so Christians read this scene in light of him.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "one like a son of man"
+     ],
+     "OriginalGuide": [
+      "the one like a son of man"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    },
    {
@@ -200,8 +231,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "against the prince of princes",
-      "the prince of the host"
+      "the prince of the host",
+      "against the prince of princes"
      ],
      "OriginalGuide": [
       "against the prince of princes"
@@ -223,7 +254,21 @@
   ]
  },
  "9": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Daniel admits aloud that his people sinned, did wrong and rebelled by turning away from God's commands and laws.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "away from gods commands"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.69,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Confession"
   ],
@@ -251,15 +296,17 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "An unseen power tied to the Persian kingdom blocked the messenger for twenty-one days until Michael, a chief prince, came alongside, and further struggle with Persia and Greece lies ahead.",
-    "risk": "needs_review",
+    "text": "The messenger says the prince of the kingdom of Persia held him back for twenty-one days until Michael, a chief prince, came to help.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
       "for twenty one days until michael"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
+    "maxSeqSimToOriginal": 0.73,
+    "kjvQuote": [
+     "the prince of the kingdom of persia"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -272,9 +319,26 @@
  "11": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The vision ends with a king who exalts himself above every god and wins great power, yet comes to his end with no one to help him.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "himself above every god and"
+     ],
+     "OriginalGuide": [
+      "to his end with no one to help him",
+      "a king who exalts himself above every god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.72,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "Faithful teachers may suffer and fall, yet the text says their trials refine and purify, which honestly admits suffering while giving it meaning.",
+    "text": "Faithful teachers may suffer and fall, yet this chapter says their trials refine and purify, which honestly admits suffering while giving it meaning.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [

@@ -18,6 +18,24 @@
     "kjvQuote": [
      "the fifth year of king jehoiachins captivity"
     ]
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Above the creatures Ezekiel sees a throne like sapphire with a fiery, rainbow-bright human-like figure on it, and recognizing the glory of the LORD, he falls on his face.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the glory of the lord"
+     ],
+     "EverydayScripture": [
+      "above the creatures ezekiel sees a",
+      "the glory of the lord",
+      "falls on his face"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.27,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -173,15 +191,14 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Greater privilege brings greater accountability: Jerusalem is judged for falling below even the standards of nations that did not know God's law.",
+    "text": "Greater privilege brings greater accountability: Jerusalem fell below even nations without God's law. Those who know God's ways do well to ask whether their lives match what they know.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "greater privilege brings greater accountability",
-      "standards of nations that"
+      "greater privilege brings greater accountability"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    }
   ],
@@ -280,6 +297,19 @@
     },
     "maxSeqSimToOriginal": 0.21,
     "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Left alone among the dead, Ezekiel falls down and asks whether God will destroy everyone left in Israel, and God answers that the land's guilt and bloodshed are enormous.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "will destroy everyone left in israel"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.58,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -292,7 +322,22 @@
   ]
  },
  "10": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Above the cherubim Ezekiel sees what looks like a sapphire throne, and the sound of their wings carries like the voice of the Almighty speaking.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "like the voice of the almighty",
+      "the sound of their wings"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.19,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -313,6 +358,19 @@
      ]
     },
     "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Jerusalem's leaders say the city is a cooking pot that keeps them safe like meat inside, but God says he will drag them out and judge them.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "city is a cooking pot"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
    },
    {
@@ -458,6 +516,20 @@
  "18": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Wicked people who change course will live and righteous people who turn to evil will die, and when Israel calls this unfair, God urges them to turn back and live.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "to turn back and live",
+      "urges them to turn"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.25,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 1,
     "text": "The righteous man's description joins worship with feeding the hungry, clothing the poor and lending fairly, showing that faithfulness to God reaches everyday treatment of others.",
@@ -501,8 +573,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "house of israel will serve",
-      "the whole house of israel"
+      "the whole house of israel",
+      "house of israel will serve"
      ]
     },
     "maxSeqSimToOriginal": 0.21,
@@ -533,13 +605,15 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The land is called uncleansed, and prophets, priests, princes and ordinary people all exploit and deceive; God looked for someone to repair the hedge and stand in the gap, found no one, and pours out his anger.",
+    "text": "Prophets, priests, princes and ordinary people all exploit others, and when God looks for someone to stand in the gap for the land, he finds no one.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": [
-     "the hedge and stand in the gap"
-    ]
+    "matches": {
+     "OriginalGuide": [
+      "for someone to stand in the gap"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.42,
+    "kjvQuote": []
    },
    {
     "field": "themes.summary",
@@ -783,7 +857,24 @@
   ]
  },
  "31": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Assyria is pictured as a towering cedar of Lebanon, fed by deep waters and so beautiful that even the trees of Eden in God's garden envied it.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the trees of eden in"
+     ],
+     "OriginalGuide": [
+      "is pictured as a towering cedar"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Mortality"
   ],
@@ -822,21 +913,7 @@
   ]
  },
  "33": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "News of Jerusalem's fall arrives and Ezekiel's speech is restored; he rebukes survivors claiming the land despite their sins and exiles who enjoy his words like a song but ignore them.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "and ezekiels speech is restored"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Repentance"
   ],
@@ -847,7 +924,21 @@
   ]
  },
  "34": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "When the sheep were scattered and no one searched, God said he would search for them himself. Christians hear this echoed when Jesus calls himself the good shepherd who seeks the lost.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "jesus calls himself the good shepherd"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.16,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Divine Care"
   ],
@@ -939,6 +1030,22 @@
     },
     "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "When Israel says its bones are dried up and its hope is lost, God answers by promising to open their graves and bring them home.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "bones are dried up and"
+     ],
+     "OriginalGuide": [
+      "open their graves and bring them home"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -951,7 +1058,24 @@
   ]
  },
  "38": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Ezekiel is told to denounce Gog of the land of Magog, whom God will lead out 'in the latter years' with many nations to invade Israel's regathered land like a storm cloud.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "gog of the land of magog"
+     ],
+     "EverydayScripture": [
+      "ezekiel is told to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -1014,7 +1138,7 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Ezekiel is told to look, listen and set his heart on what he sees, a reminder that receiving God's revelation calls for full attention, not a casual glance.",
+    "text": "Ezekiel is told to look, listen and set his heart on everything he is shown. Reading Scripture slowly and attentively, rather than with a quick glance, is a fitting response to God's word.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
@@ -1024,7 +1148,21 @@
       "ezekiel is told to look"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "The north and south gates of the outer court are measured to match the east gate exactly, each fifty cubits long and twenty-five wide.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "fifty cubits long and twenty five",
+      "of the outer court"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
    }
   ],
@@ -1059,6 +1197,20 @@
      ]
     },
     "maxSeqSimToOriginal": 0.17,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Priests must leave their holy service garments in these rooms and put on other clothes before going out to the people.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "rooms and put on other clothes",
+      "put on other clothes before"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],
@@ -1162,16 +1314,16 @@
     "kjvQuote": []
    },
    {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "On the first day of the first month and again on its seventh day, blood of a sin offering is put on the temple posts, the altar's corners and the inner gate posts to reconcile the house, including for anyone who erred in simpleness.",
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Honest scales and standard measures are part of God's design for restored worship. Being fair with money and in our work is not separate from devotion to God.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "on the first day of the"
+     "OriginalGuide": [
+      "honest scales and standard measures"
      ]
     },
-    "maxSeqSimToOriginal": 0.14,
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    }
   ],
@@ -1232,10 +1384,14 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "The sanctuary sits in the middle of the land, a picture of a life and community arranged around God's presence.",
+    "text": "The sanctuary sits in the middle of the land, a picture of a community arranged around God's presence. It is worth asking what sits at the center of our own lives.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.47,
+    "matches": {
+     "OriginalGuide": [
+      "sits at the center of"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    },
    {

@@ -20,14 +20,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Two visions, an almond branch and a boiling pot tipped from the north, show God watching over his word and invaders gathering against Jerusalem, and Jeremiah is told to speak boldly because he will be made unbreakable.",
+    "text": "God shows Jeremiah an almond branch and a boiling pot leaning from the north, warning that he will carry out his word and that armies from the north will come against Jerusalem.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "an almond branch and a boiling pot"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
    },
    {
@@ -44,9 +44,9 @@
       "god tells jeremiah that he"
      ],
      "OriginalGuide": [
-      "god tells jeremiah that he knew",
+      "and set him apart before birth",
       "as a prophet to the nations",
-      "and set him apart before birth"
+      "god tells jeremiah that he knew"
      ]
     },
     "maxSeqSimToOriginal": 0.64,
@@ -84,6 +84,24 @@
      ]
     },
     "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "God says his people made two mistakes: they left him, the spring of living water, and dug cracked cisterns that cannot hold water.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the spring of living water and",
+      "cisterns that cannot hold water"
+     ],
+     "OriginalGuide": [
+      "cisterns that cannot hold water",
+      "the spring of living water"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
@@ -276,7 +294,28 @@
   ]
  },
  "9": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Instead of bragging about wisdom, strength or riches, people should take pride only in knowing the LORD, who delights in kindness, justice and righteousness.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "kindness justice and righteousness"
+     ],
+     "EverydayScripture": [
+      "in knowing the lord"
+     ],
+     "OriginalGuide": [
+      "knowing the lord who delights in kindness",
+      "kindness justice and righteousness"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Lament"
   ],
@@ -309,14 +348,27 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "God says he will uproot the hostile neighbors who plundered Israel, yet he also offers them a future among his people if they learn to honor his name.",
+    "text": "God says he will uproot the hostile neighbors who plundered Israel, then show them compassion and give them a place among his people if they learn to honor his name.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "a place among his people if they learn"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.42,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "God asks Jeremiah how, if racing men on foot has worn him out, he will ever keep up with horses or survive the swelling Jordan.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "among his people if they learn"
+      "if racing men on foot"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],
@@ -375,7 +427,21 @@
   ]
  },
  "15": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "God answers Jeremiah's complaint by calling him to come back and speak what is valuable, promising to make him a bronze wall that his enemies cannot break.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "promising to make him a bronze wall"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.61,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -401,14 +467,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Verses 14-15 say people will one day swear by the LORD who brought Israel back from the northern lands rather than by the one who led them out of Egypt.",
+    "text": "God says a day will come when people swear by the LORD who brought Israel home from the north, not only by the one who led them out of Egypt.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "swear by the lord who brought israel"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    },
    {
@@ -437,10 +503,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Jeremiah warns that the heart is more twisted and sick than anything else, so no one can fully see through it, yet the LORD examines it and repays each person's ways.",
+    "text": "Jeremiah warns that the human heart deceives more than anything else, so no one can truly read it, but the LORD searches it and repays each person.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.46,
+    "matches": {
+     "OriginalGuide": [
+      "but the lord searches it and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    },
    {
@@ -579,6 +649,24 @@
     },
     "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Pointing to Josiah, who took up the cause of the poor and needy, the LORD says that kind of justice is what knowing him really means.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the cause of the poor and needy"
+     ],
+     "OriginalGuide": [
+      "the cause of the poor and needy"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": [
+     "the cause of the poor and needy"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -630,18 +718,16 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Real renewal starts with God giving people a heart to know him, leading them to return to him wholeheartedly.",
-    "risk": "needs_review",
+    "field": "themes.summary",
+    "index": 0,
+    "text": "God promises to give the exiles a heart to know that he is the LORD, so they will be his people and return to him completely.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "people a heart to know",
-      "a heart to know him",
-      "return to him wholeheartedly"
+      "god promises to give the exiles a heart to know"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.67,
     "kjvQuote": []
    }
   ],
@@ -653,7 +739,40 @@
   ]
  },
  "25": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Judah heard the same warning for twenty-three years and kept putting off a response. When God keeps pressing the same point on us, the wise thing is to listen now rather than assume there will always be more time.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "for twenty three years"
+     ],
+     "EverydayScripture": [
+      "for twenty three years"
+     ],
+     "OriginalGuide": [
+      "warning for twenty three years"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.2,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "God hands Jeremiah a cup filled with the wine of his anger and sends him to make every nation drink from it.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "cup filled with the wine of"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -697,20 +816,6 @@
  },
  "28": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Jeremiah says he wishes it were true, but reminds everyone that a prophet who predicts peace is proven genuine only when it actually happens; Hananiah then breaks Jeremiah's wooden yoke.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "a prophet who predicts peace",
-      "breaks jeremiahs wooden yoke"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -771,12 +876,12 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "back to the land",
-      "israel and judah back"
+      "israel and judah back",
+      "back to the land"
      ],
      "EverydayScripture": [
-      "back to the land",
-      "god tells jeremiah to"
+      "god tells jeremiah to",
+      "back to the land"
      ],
      "OriginalGuide": [
       "god tells jeremiah to write"
@@ -797,7 +902,21 @@
   ]
  },
  "31": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Rachel, pictured as a mother of the nation, weeps for her lost children and God answers with hope, while Ephraim's honest repentance meets a father's tender compassion.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "ephraims honest repentance meets a"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.23,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Enduring Love",
    "New Covenant"
@@ -950,7 +1069,25 @@
   ]
  },
  "40": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Jews scattered in Moab, Ammon, Edom and beyond return to Gedaliah at Mizpah and bring in a large harvest of wine and summer fruit.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "in moab ammon edom and",
+      "of wine and summer fruit"
+     ],
+     "OriginalGuide": [
+      "of wine and summer fruit"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Rebuilding"
   ],
@@ -983,11 +1120,27 @@
       "ask jeremiah to pray for"
      ],
      "OriginalGuide": [
-      "ask jeremiah to pray",
-      "to obey whatever god"
+      "to obey whatever god",
+      "ask jeremiah to pray"
      ]
     },
     "maxSeqSimToOriginal": 0.4,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Johanan and the surviving remnant ask Jeremiah to pray that the LORD will show them which way to go and what to do.",
+    "risk": "elevated",
+    "matches": {
+     "EverydayScripture": [
+      "ask jeremiah to pray"
+     ],
+     "OriginalGuide": [
+      "ask jeremiah to pray that"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.73,
     "kjvQuote": []
    }
   ],
@@ -1127,6 +1280,22 @@
      ]
     },
     "maxSeqSimToOriginal": 0.2,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "The cry for the sword of the LORD to rest gives voice to a deep longing for violence to end. People today can bring that same honest longing to God in prayer.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "for the sword of the lord"
+     ],
+     "OriginalGuide": [
+      "the sword of the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    }
   ],

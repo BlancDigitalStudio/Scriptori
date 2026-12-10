@@ -52,17 +52,18 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Verse 4 explains that the Lord scrubs away the filth of Zion's women and the bloodshed within Jerusalem, using a spirit of judgment and burning as the cleansing agent.",
+    "text": "Verse 4 says the Lord will wash the stains from Zion's women and scour the bloodshed out of Jerusalem through judgment that burns like fire.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "a spirit of judgment and"
+      "says the lord will",
+      "the lord will wash"
      ],
      "OriginalGuide": [
-      "away the filth of zions women and"
+      "the lord will wash"
      ]
     },
-    "maxSeqSimToOriginal": 0.53,
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
@@ -77,19 +78,6 @@
  },
  "5": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "A series of woes condemns land-grabbing, all-day drinking, mocking God's plans, twisting moral truth, self-made wisdom, and judges who acquit the guilty for bribes.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "who acquit the guilty for"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 1,
@@ -133,6 +121,19 @@
  },
  "7": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "King Ahaz piously refuses to ask God for a sign, so the Lord gives one anyway: a virgin will bear a son named Immanuel, meaning God is with us.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "a son named immanuel meaning god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -180,6 +181,19 @@
  "10": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "A remnant of Israel will return to the mighty God, and although Assyria's army marches town by town toward Jerusalem, the LORD will cut it down like a forest.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "will return to the mighty god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 4,
     "text": "God's word to frightened people under threat is that his anger toward them will soon end and the burden will be lifted from their shoulders.",
@@ -214,7 +228,27 @@
   ]
  },
  "11": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "This root of Jesse will stand as a banner for the nations, as the LORD gathers his scattered people from many lands and ends the old rivalry between Ephraim and Judah.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "root of jesse will stand as a banner for the",
+      "a banner for the nations"
+     ],
+     "OriginalGuide": [
+      "a banner for the nations",
+      "gathers his scattered people",
+      "between ephraim and judah"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -491,21 +525,7 @@
   ]
  },
  "23": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "After seventy years of obscurity Tyre will go back to trading and bargaining with the nations, but her profits will end up set apart for the LORD and used to feed and clothe his people.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "set apart for the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -729,7 +749,7 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "When Judah's officials ask him to switch languages, Rabshakeh shouts louder to the people on the wall, urging surrender, but they stay silent and the officials report to Hezekiah in torn clothes.",
+    "text": "When Judah's officials ask Rabshakeh to speak in the Syrian language, he shouts to the people on the wall to surrender, but they stay silent as King Hezekiah ordered.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -739,7 +759,7 @@
       "to the people on the wall"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    }
   ],
@@ -767,19 +787,6 @@
  "38": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "As a sign, God makes the shadow on the stairway of Ahaz move back ten steps, and Isaiah prescribes a fig poultice for the king's boil.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "on the stairway of ahaz"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.21,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "After Hezekiah prays and weeps, the LORD says he has listened and seen the tears, and adds fifteen years to the king's life.",
@@ -805,6 +812,19 @@
  },
  "39": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Isaiah announces that Hezekiah's treasures and some of his descendants will be carried off to Babylon, and the king is relieved that peace will last through his own lifetime.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "will be carried off to babylon"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.32,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -926,18 +946,21 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The LORD calls his servant in righteousness to be a covenant for the people and a light for the Gentiles, opening blind eyes and freeing prisoners from dark cells.",
-    "risk": "elevated",
+    "text": "In verse 6 the LORD calls his servant in righteousness and gives him as a covenant of the people and a light to the nations, so blind eyes open and prisoners leave the dark.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "be a covenant for the people and a light for the gentiles",
-      "to be a covenant for the people and a light for the"
+      "the people and a light",
+      "a light to the nations"
+     ],
+     "EverydayScripture": [
+      "a light to the nations"
      ],
      "OriginalGuide": [
-      "a light for the gentiles opening blind eyes and freeing"
+      "a light to the nations"
      ]
     },
-    "maxSeqSimToOriginal": 0.61,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    }
   ],
@@ -1341,7 +1364,34 @@
   ]
  },
  "58": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Verse 6 says the fast God chooses is loosening the bonds of wickedness, lifting heavy burdens and letting oppressed people go free.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the fast god chooses"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.54,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 10 promises that when people give of themselves to the hungry and meet the needs of the afflicted, their light will rise in the darkness.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "light will rise in the darkness"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Justice"
   ],
@@ -1445,6 +1495,22 @@
  "62": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Instead of Forsaken and Desolate, Zion will be called Hephzibah and her land Beulah, because the LORD delights in her and rejoices over her like a groom over his bride.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "will be called hephzibah and"
+     ],
+     "OriginalGuide": [
+      "because the lord delights in her"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.41,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "Zion's people will be called the holy people and the LORD's redeemed, and the city will be named Sought Out, not abandoned.",
@@ -1544,7 +1610,25 @@
   ]
  },
  "66": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "In verse 13 the LORD promises to comfort his people the way a mother comforts her child, and says they will find that comfort in Jerusalem.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "a mother comforts her child"
+     ],
+     "OriginalGuide": [
+      "a mother comforts her child",
+      "promises to comfort his people"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Humility"
   ],

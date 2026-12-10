@@ -109,6 +109,19 @@
     },
     "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "The angel explains that the two olive trees supplying golden oil stand for two anointed ones who stand beside the Lord of all the earth.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the lord of all the earth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.18,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -246,7 +259,24 @@
   ]
  },
  "7": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Through earlier prophets, the LORD told his people to judge fairly and to show kindness and compassion to one another.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "and compassion to one another"
+     ],
+     "OriginalGuide": [
+      "his people to judge fairly and to show"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.67,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -290,9 +320,9 @@
      ],
      "OriginalGuide": [
       "humble and riding on a",
-      "peace to the nations",
       "weapons of war and",
-      "jerusalem is told to"
+      "jerusalem is told to",
+      "peace to the nations"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
@@ -394,21 +424,7 @@
   ]
  },
  "11": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "Leaders who profit from the people in their care while calling it a blessing from God show how faith language can be used to cover exploitation.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "leaders who profit from the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -441,8 +457,8 @@
      ],
      "OriginalGuide": [
       "god pours out a spirit of grace and",
-      "people look on the one they pierced",
-      "look on the one they pierced and"
+      "look on the one they pierced and",
+      "people look on the one they pierced"
      ]
     },
     "maxSeqSimToOriginal": 0.44,

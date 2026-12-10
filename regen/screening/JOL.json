@@ -29,6 +29,19 @@
  "2": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The LORD then takes pity on his land, promising to restore the crops lost to the locusts and later to pour out his Spirit on all kinds of people.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "to pour out his spirit on all"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "God says that afterward his Spirit will come on sons, daughters, old and young, even servants, so prophecy, dreams and visions reach every class of people.",
@@ -63,24 +76,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The nations are mockingly summoned to battle in the valley of decision, where God roars from Zion in judgment yet remains a refuge for his people, whose land will overflow with blessing.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a refuge for his people",
-      "in the valley of decision"
-     ],
-     "OriginalGuide": [
-      "a refuge for his people",
-      "in the valley of decision"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    },
    {

@@ -1,6 +1,20 @@
 {
  "1": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "In verse 5 the woman tells the women of Jerusalem that although the sun has darkened her skin, she is still lovely.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the woman tells the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -13,14 +27,26 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Verse 7 charges the daughters of Jerusalem, by the gazelles and does, not to stir up love until it is ready.",
-    "risk": "needs_review",
+    "text": "In verse 7 the woman urges the young women of Jerusalem not to awaken love before the right time comes.",
+    "risk": "elevated",
     "matches": {
+     "EverydayScripture": [
+      "awaken love before the"
+     ],
      "OriginalGuide": [
-      "not to stir up love"
+      "the woman urges the"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.61,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "In verse 16 the woman says that she and her beloved belong completely to each other.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -32,7 +58,24 @@
   ]
  },
  "3": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 11 calls the women of Zion to come and see King Solomon wearing the crown his mother gave him on his wedding day.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "king solomon wearing the crown"
+     ],
+     "OriginalGuide": [
+      "see king solomon wearing the crown his mother gave him on his"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.78,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Celebration"
   ],
@@ -65,19 +108,6 @@
     },
     "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "After losing her beloved, the woman begs the daughters of Jerusalem to tell him, if they find him, that she is faint with love.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "she is faint with love"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.65,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -88,7 +118,21 @@
   ]
  },
  "6": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "In verse 3 the woman says she belongs to her beloved and he belongs to her, even while he is away in his garden.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "she belongs to her beloved and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.62,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Mutual Belonging",
    "Beauty"
@@ -117,23 +161,27 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The woman declares that she belongs to her beloved and that his desire is directed toward her.",
+    "text": "In verse 10 the woman says she belongs to her beloved and is confident that his desire is for her.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "that she belongs to her beloved and"
+      "she belongs to her beloved and"
      ]
     },
-    "maxSeqSimToOriginal": 0.7,
+    "maxSeqSimToOriginal": 0.65,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "She asks him to head out to the countryside, rise early to check the vineyards for buds and blossoms, and there she will offer her love, with choice fruits saved for him.",
+    "text": "In verse 12 the woman invites her beloved to rise early and visit the vineyards with her, promising to give him her love there.",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.46,
+    "matches": {
+     "OriginalGuide": [
+      "the woman invites her beloved to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    }
   ],

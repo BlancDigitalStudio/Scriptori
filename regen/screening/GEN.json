@@ -26,11 +26,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The LORD God shapes the first man from the soil and gives him life by breathing into him, then settles him in the garden of Eden, which is full of trees and watered by a river, with work to do and one tree off limits.",
-    "risk": "needs_review",
+    "text": "The LORD God forms the first man from dust, breathes life into him, and places him in the garden of Eden to work it, with one tree forbidden.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "him in the garden of eden"
+      "him in the garden of eden to work it"
+     ],
+     "EverydayScripture": [
+      "breathes life into him"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -130,6 +133,19 @@
  "8": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "God remembers Noah and sends a wind, so the floodwaters slowly go down and the ark comes to rest on the mountains of Ararat.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to rest on the mountains of ararat"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "God promises that as long as the earth lasts, planting and harvest, cold and heat, and day and night will keep coming.",
@@ -138,6 +154,20 @@
      "NIV": [
       "as long as the earth",
       "and harvest cold and heat"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Once on dry ground, Noah builds an altar to the LORD and burns offerings from the clean animals and birds, and the LORD is pleased.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "an altar to the lord and",
+      "the clean animals and"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -185,7 +215,7 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "The builders aimed for a tower reaching heaven, yet the text says the LORD came down to see it, a contrast that suggests no human project is beyond God's view.",
+    "text": "The builders aimed for a tower reaching heaven, yet this chapter says the LORD came down to see it, a contrast that suggests no human project is beyond God's view.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -204,6 +234,20 @@
  },
  "12": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "The LORD tells Abram to leave his homeland for a land he will be shown, promising to make him a great nation and bless every family on earth through him.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "to make him a great nation and",
+      "tells abram to leave his"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -228,7 +272,38 @@
   ]
  },
  "13": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "After Lot leaves, God promises Abram all the land he can see and countless descendants, and Abram settles at Mamre near Hebron and builds an altar.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "all the land he can see"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "After Lot leaves, the LORD promises Abram all the land he can see and descendants as countless as the dust of the earth.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the dust of the earth"
+     ],
+     "EverydayScripture": [
+      "all the land he can see",
+      "as the dust of the earth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -248,13 +323,27 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "After dark a smoking furnace and a burning lamp pass between the split animals, and that day the LORD makes a covenant giving Abram's descendants the land from Egypt's river to the Euphrates.",
+    "text": "After dark a smoking furnace and a burning lamp pass between the split animals as the LORD makes a covenant giving Abram's descendants the land.",
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0,
     "kjvQuote": [
      "a smoking furnace and a burning lamp"
     ]
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "God tells Abram his descendants will return to the land in the fourth generation, because the Amorites' wrongdoing has not yet reached its full measure.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "has not yet reached its full measure",
+      "return to the land"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -358,8 +447,8 @@
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "promised sarah gives birth to",
-      "sarah gives birth to isaac"
+      "sarah gives birth to isaac",
+      "promised sarah gives birth to"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -435,7 +524,35 @@
   ]
  },
  "28": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "On his way to Haran, Jacob sleeps outdoors and dreams of a ladder reaching heaven, where the LORD repeats the promises made to Abraham and pledges to stay with him.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "on his way to haran jacob sleeps",
+      "dreams of a ladder reaching"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   },
+   {
+    "field": "intro",
+    "index": 0,
+    "text": "Running from home, Jacob sleeps alone in the open and dreams of a ladder reaching up to heaven, where God meets him with astonishing promises.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "dreams of a ladder reaching"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -548,7 +665,21 @@
   ]
  },
  "33": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Esau runs to hug and kiss Jacob, and the brothers weep together before Jacob persuades Esau to accept his gift, saying his kind welcome is like seeing God's face.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "esau to accept his gift"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -598,12 +729,12 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Israel loves Joseph more than his other sons because he was born in his old age, and makes him a richly colored coat.",
+    "text": "Israel loves Joseph more than his other sons because he was born in his old age, and makes him a coat of many colors.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "in his old age and",
-      "his other sons because he"
+      "his other sons because he",
+      "in his old age and"
      ]
     },
     "maxSeqSimToOriginal": 0,

@@ -1,6 +1,24 @@
 {
  "1": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The angel of the LORD sends Elijah to meet the king's messengers and ask why Ahaziah ignores Israel's God, and to announce that the king will die.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the angel of the lord"
+     ],
+     "OriginalGuide": [
+      "elijah to meet the kings messengers and ask",
+      "the angel of the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -20,8 +38,8 @@
       "elisha asks for a double"
      ],
      "OriginalGuide": [
-      "taken up in a whirlwind",
-      "the jordan with elijahs cloak"
+      "the jordan with elijahs cloak",
+      "taken up in a whirlwind"
      ]
     },
     "maxSeqSimToOriginal": 0.35,
@@ -58,31 +76,27 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Jehoram son of Ahab becomes king of Israel; he removes his father's Baal pillar but still clings to the sins of Jeroboam, and Moab rebels against him.",
+    "text": "Jehoram son of Ahab becomes king of Israel and removes his father's Baal pillar, but he still holds onto Jeroboam's sins, and Moab rebels against him.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the sins of jeroboam and",
-      "to the sins of jeroboam"
-     ],
      "EverydayScripture": [
       "ahab becomes king of israel"
      ]
     },
-    "maxSeqSimToOriginal": 0.13,
+    "maxSeqSimToOriginal": 0.14,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Water fills the valley, the Moabites mistake its red glow for blood and are routed, and the war ends grimly when Moab's king sacrifices his son on the wall.",
+    "text": "Water fills the valley, the Moabites mistake its red glow for blood and are beaten, and the war ends grimly when Moab's king sacrifices his son on the city wall.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "moabs king sacrifices his son"
      ]
     },
-    "maxSeqSimToOriginal": 0.28,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    },
    {
@@ -161,6 +175,20 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Through his messenger at Elisha's door, the king says this disaster is from the LORD and asks why he should wait for the LORD any longer.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "wait for the lord any longer",
+      "this disaster is from the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
    }
   ],
@@ -333,6 +361,19 @@
    },
    {
     "field": "themes.summary",
+    "index": 1,
+    "text": "King Joash strikes the ground only three times, and the dying Elisha is angry, saying five or six strikes would have meant Syria's complete defeat.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the ground only three times and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
     "index": 2,
     "text": "The LORD holds back from destroying Israel because of his covenant with Abraham, Isaac and Jacob, and Joash regains the lost cities.",
     "risk": "elevated",
@@ -358,7 +399,34 @@
   ]
  },
  "14": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Amaziah of Judah does right but leaves the high places standing, executes his father's killers while sparing their children, and defeats Edom.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "while sparing their children"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Proud after beating Edom, Amaziah challenges Jehoash of Israel, ignores his story of the thistle and the cedar, and is captured as Jerusalem's wall is broken and its treasures taken.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "of the thistle and the cedar"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Pride"
   ],
@@ -392,7 +460,17 @@
   ]
  },
  "16": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "To keep the king of Assyria happy, Ahaz removes the covered Sabbath walkway and the king's private entrance from the LORD's house.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.52,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Compromise",
    "Misplaced Trust"
@@ -436,7 +514,24 @@
   ]
  },
  "19": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "The night after the LORD promises to defend Jerusalem, his angel strikes 185,000 in the Assyrian camp, and Sennacherib returns to Nineveh.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "in the assyrian camp"
+     ],
+     "OriginalGuide": [
+      "in the assyrian camp and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Prayer",
    "Deliverance"
@@ -450,13 +545,13 @@
  "20": {
   "flags": [
    {
-    "field": "themes.summary",
+    "field": "mainIdeas",
     "index": 1,
-    "text": "When Isaiah calls on the LORD, the shadow on the stairway of Ahaz moves backward ten steps.",
+    "text": "As a sign that he will recover, Hezekiah asks for the shadow on Ahaz's sundial to go back ten steps, and the LORD makes it happen.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "on the stairway of ahaz"
+      "go back ten steps and"
      ]
     },
     "maxSeqSimToOriginal": 0.23,
@@ -483,6 +578,28 @@
  },
  "22": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "The high priest Hilkiah finds the book of the law in the temple, Shaphan reads it to Josiah, and the king tears his clothes and sends officials to ask the LORD about it.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the book of the law in the temple"
+     ],
+     "EverydayScripture": [
+      "finds the book of the law"
+     ],
+     "OriginalGuide": [
+      "hilkiah finds the book of the law",
+      "the book of the law in the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": [
+     "the book of the law in the"
+    ]
+   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -532,17 +649,10 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Josiah read the whole rediscovered book aloud to everyone, from the least to the greatest, so that God's word was handed to ordinary people and not kept by officials.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "from the least to the greatest"
-     ],
-     "OriginalGuide": [
-      "to everyone from the least to the greatest"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.61,
+    "text": "Josiah read the rediscovered covenant book aloud to everyone, the ordinary and the powerful alike, so God's word belonged to the whole people. Make room to hear Scripture for yourself, not only secondhand.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    },
    {
@@ -557,6 +667,17 @@
     },
     "maxSeqSimToOriginal": 0.54,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "This chapter ranks Josiah as unmatched among Judah's kings for turning to the LORD with all his heart, soul and strength, as Moses' law required.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": [
+     "to the lord with all his heart"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -599,16 +720,25 @@
  "25": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Gedaliah is made governor but murdered, the survivors flee to Egypt, and decades later Babylon's new king releases Jehoiachin from prison and provides for him for life.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
-    "text": "Thirty-seven years into exile, Babylon's new king freed Jehoiachin from prison, spoke kindly to him, and gave him a seat above the other captive kings.",
-    "risk": "elevated",
+    "text": "In the thirty-seventh year of his captivity, Babylon's new king Evil-merodach brings Jehoiachin out of prison, treats him kindly, and honors him above the other captive kings.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "spoke kindly to him and gave him a seat"
+      "in the thirty seventh year of"
      ]
     },
-    "maxSeqSimToOriginal": 0.28,
+    "maxSeqSimToOriginal": 0.21,
     "kjvQuote": []
    }
   ],

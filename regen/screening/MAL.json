@@ -96,14 +96,10 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "For people who revere the LORD's name a different outcome waits: a rising sun of righteousness brings healing, they grow joyfully like stall-fed calves, and the wicked become ashes beneath their feet.",
+    "text": "For people who honor the LORD's name a different future waits: righteousness will dawn on them like the sun and bring healing, and they will grow strong like well-tended young calves.",
     "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "who revere the lords name"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    },
    {
@@ -118,19 +114,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "For those who respect the LORD's name, the Sun of righteousness will rise with healing in its wings, and they will go out leaping like calves.",
+    "text": "For those who honor the LORD's name, righteousness will come up like the morning sun with healing in its rays, and they will grow like young calves kept safe in the barn.",
     "risk": "elevated",
     "matches": {
-     "NIV": [
-      "name the sun of righteousness will rise with healing in its wings",
-      "the sun of righteousness will rise with healing in its wings and"
-     ],
      "OriginalGuide": [
-      "the lords name the sun of righteousness will rise with healing in",
-      "lords name the sun of righteousness will rise with healing in its"
+      "with healing in its rays and they will"
      ]
     },
-    "maxSeqSimToOriginal": 0.81,
+    "maxSeqSimToOriginal": 0.62,
     "kjvQuote": []
    },
    {

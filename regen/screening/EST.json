@@ -1,6 +1,20 @@
 {
  "1": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Ahasuerus sends letters to every province in its own language ordering that every man should rule his own household.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "man should rule his own household"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -114,6 +128,23 @@
     },
     "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Haman boasts of his riches, his many sons and his honors, yet says none of it satisfies him while Mordecai the Jew sits at the king's gate.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "sits at the kings gate",
+      "his many sons and"
+     ],
+     "OriginalGuide": [
+      "his many sons and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.31,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -151,7 +182,33 @@
   ]
  },
  "7": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Asked who dared plan such a thing, Esther names wicked Haman as the enemy, and Haman is struck with fear before the king and queen.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "before the king and queen"
+     ],
+     "OriginalGuide": [
+      "before the king and queen"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.55,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Haman is hanged on the very gallows he had built for Mordecai, and only then does the king's anger cool.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.56,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Advocacy",
    "Exposure"
@@ -163,7 +220,21 @@
   ]
  },
  "8": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "The king explains that a decree written in his name and sealed with his ring can never be reversed, so a second decree must be written instead.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "name and sealed with his ring can"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.15,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Advocacy"
   ],
@@ -174,7 +245,21 @@
   ]
  },
  "9": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "On the very day their enemies hoped to destroy them, the Jews gather to defend themselves, and the king's officials, afraid of Mordecai, help them defeat those who sought their harm.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "day their enemies hoped to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Remembrance"
   ],

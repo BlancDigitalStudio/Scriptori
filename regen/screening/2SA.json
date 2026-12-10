@@ -4,7 +4,7 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "David mourns the man who hunted him for years instead of celebrating his rival's fall, showing that grief for an enemy can be more honest than relief.",
+    "text": "David mourns Saul, the man who hunted him for years, instead of celebrating his rival's fall. It is possible to grieve honestly even for someone who hurt us.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
@@ -64,15 +64,15 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "text": "After Ish-bosheth accuses Abner over Saul's concubine, Abner angrily switches sides, returns Michal to David, and persuades Israel's elders and Benjamin to accept David as king.",
+    "index": 2,
+    "text": "Joab secretly lures Abner back and murders him to avenge his brother Asahel, while David publicly mourns Abner and calls down a curse on Joab's family.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "to accept david as king"
+     "OriginalGuide": [
+      "to avenge his brother asahel"
      ]
     },
-    "maxSeqSimToOriginal": 0.22,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],
@@ -86,7 +86,25 @@
   ]
  },
  "4": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "David has Rechab and Baanah executed for murdering an innocent man in his own bed, and Ish-bosheth's head is buried in Abner's tomb at Hebron.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "an innocent man in his own",
+      "in abners tomb at hebron"
+     ],
+     "OriginalGuide": [
+      "an innocent man in his own bed"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Justice"
   ],
@@ -133,10 +151,10 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Wearing a simple linen ephod, David dances before the LORD with every bit of his strength, and later tells Michal his celebration was aimed at the LORD who chose him.",
-    "risk": "needs_review",
+    "text": "Wearing a simple linen ephod, David dances before the LORD with all his strength, unconcerned about how he looks to others.",
+    "risk": "elevated",
     "matches": {},
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.65,
     "kjvQuote": []
    }
   ],
@@ -217,7 +235,21 @@
   ]
  },
  "11": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Though David's plot stays hidden from most people, this chapter ends by saying that what David had done displeased the LORD.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "david had done displeased the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -327,19 +359,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Ahithophel advises Absalom to strike David at once with twelve thousand men while he is tired, but Hushai persuades Absalom to wait and gather all Israel, because the LORD had planned to defeat Ahithophel's good advice.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "but hushai persuades absalom to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "Absalom crosses the Jordan with Amasa as commander, while at Mahanaim Shobi, Machir and Barzillai bring beds, food and supplies for David's tired and hungry people.",
     "risk": "needs_review",
@@ -407,14 +426,31 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "David's men defeat Israel in the forest of Ephraim; Absalom's head catches in an oak, and Joab kills him despite the king's order, burying him under a pile of stones.",
+    "text": "David's men defeat Absalom's army in the forest of Ephraim, and when Absalom's head catches in an oak tree, Joab kills him against the king's orders.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "in the forest of ephraim"
+      "in the forest of ephraim",
+      "in an oak tree"
      ]
     },
-    "maxSeqSimToOriginal": 0.18,
+    "maxSeqSimToOriginal": 0.19,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "When runners bring news of the victory and Absalom's death, David goes up to the room above the city gate, weeping and wishing he had died instead of his son.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "had died instead of"
+     ],
+     "OriginalGuide": [
+      "he had died instead of his son"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    },
    {
@@ -501,6 +537,21 @@
     },
     "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Rizpah spreads sackcloth on a rock and guards her sons' bodies from birds and wild animals from harvest time until the rain falls.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "rizpah spreads sackcloth on a rock and",
+      "birds and wild animals",
+      "until the rain falls"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.57,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -539,6 +590,25 @@
      ]
     },
     "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Surrounded by danger, David cries out to the LORD, and God hears his voice from his temple and pulls him out of deep waters.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "out of deep waters"
+     ],
+     "EverydayScripture": [
+      "david cries out to"
+     ],
+     "OriginalGuide": [
+      "him out of deep waters"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    }
   ],
