@@ -17,3 +17,5 @@
 - 1KI 13 man of God's death framed as disobedience taken seriously (maybe soften). 1KI 21 Christ pointer. 1KI 9 forced labour named.
 - 1PE 2: slavery takeaway replaced takeaway 3 (freedom/honour all, v16-17) because 5 takeaways already — owner may want the freedom point restored elsewhere.
 - 2CH 26 theme title 'Prosperity' — check it doesn't read as prosperity teaching. 1CH 10 suicide stated plainly. 1CH 21, 2CH 29, 33 Christ pointers.
+- PSA 69 (approved): John 2:17 link added to Zeal theme — confirm. PSA 37:25 as observation, not promise. PSA 8, 38, 51 Christ pointers.
+- ISA 53 (approved): 'pierced/crushed' reworded (NIV-close) — confirm.
