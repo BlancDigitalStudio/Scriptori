@@ -1,16 +1,18 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "d58a57a3df3b",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "2": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "7c7242d97441",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -20,15 +22,14 @@
     "at": "2026-12-07T06:49:33.585587+00:00"
    }
   ],
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "3": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "790accd31839",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -45,39 +46,52 @@
     "at": "2026-12-07T06:49:33.585587+00:00"
    }
   ],
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "4": {
-  "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "Presents the Simeonites' move to Gedor as simply finding good land and settling. Verses 40-41 say they struck the Hamite inhabitants' tents and destroyed them utterly to take the pasture, which this softens or omits."
+   }
+  ],
+  "contentHash": "2c5065e95e38",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "5": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "6f76367ce6f8",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "6": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "f954569bb598",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "7": {
-  "status": "ok",
-  "issues": [],
-  "contentHash": "pending-round2-independent-review",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Says 'raiders from Gath killed Ephraim's sons'. Verse 21 says the men of Gath killed Ezer and Elead because they (Ephraim's sons) came down to take away the Gath men's cattle; Ephraim's sons were the raiders, not Gath's men."
+   }
+  ],
+  "contentHash": "82885734f76a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -94,79 +108,92 @@
     "at": "2026-12-07T06:49:33.585587+00:00"
    }
   ],
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "8": {
-  "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Calls Benjamin 'a small tribe' (and theme 0 repeats 'this small tribe'). Nothing in this chapter says Benjamin was small, so this is an unsupported claim attached to vv.12-13, 28."
+   }
+  ],
+  "contentHash": "1a7902a0feb1",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "9": {
-  "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "Says verses 2-9 list 'the first people who returned' (also keyTakeaways 0 'people returning home' and theme 'Exile and Return'). The KJV only says 'the first inhabitants that dwelt in their possessions'; it does not say they returned from exile, so this reading is stated as fact."
+   }
+  ],
+  "contentHash": "c23a136e2072",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "10": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "ec5855c77d53",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "11": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "3066123d7c37",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "12": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "8f6cb1378908",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "13": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "ec037b28d763",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "14": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "de9cd68b67ea",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "15": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "73fb200fe108",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "16": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "ea53c402368d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -176,39 +203,45 @@
     "at": "2026-12-07T06:49:33.585587+00:00"
    }
   ],
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "17": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "5859ef9dfe52",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "18": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "eed5b9db3ecd",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "19": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "cacd9ef3e905",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "20": {
-  "status": "ok",
-  "issues": [],
-  "contentHash": "pending-round2-independent-review",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Draws the lesson that opposing God's people is 'a fight against God's purposes that will not ultimately succeed' from the giant's death in v.7. The verse only says he defied Israel and Jonathan killed him; the broader claim is not made by the chapter."
+   }
+  ],
+  "contentHash": "d732157633db",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -218,75 +251,86 @@
     "at": "2026-12-07T06:49:33.585587+00:00"
    }
   ],
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "21": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "3f08345f95f3",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "22": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "94904d97aee3",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "23": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "c1489c163480",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "24": {
-  "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "Says Eleazar's and Ithamar's families were 'on equal terms'. Verse 4 says more chief men were found among Eleazar's sons (sixteen versus eight for Ithamar), so the shares were not equal; the lots only mixed the families together."
+   }
+  ],
+  "contentHash": "fb1c0cd569cf",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "25": {
-  "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "States as fact that Heman's 'sons and daughters sang together'. Verse 6 says 'all these' were under their father's hands for song, which most plausibly refers to the fourteen sons listed; the daughters' participation is not stated (the main idea itself hedges with 'possibly')."
+   }
+  ],
+  "contentHash": "63e3a2f77b8f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "26": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "e55d82be7bd0",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "27": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "80ebcd8234d5",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "28": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "528d8bc8028d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "29": {
   "status": "ok",

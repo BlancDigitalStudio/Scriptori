@@ -16,3 +16,9 @@ archaic KJV word with its ordinary modern equivalent (ass -> donkey, raiment -> 
 butler -> cupbearer or wine steward) is fine — reject such complaints, noting that it is ordinary English.
 Accept the complaint (and rewrite) only when the wording is a distinctive multi-word rendering or
 interpretive gloss that sounds lifted from a particular modern translation, or when it changes the meaning.
+
+Round-2 guidance on Old Testament "points ahead to Jesus/the cross" complaints: the OWNER explicitly asked for modest
+links from guilt/repentance to God's mercy in Jesus where natural. So don't simply delete them. If the complaint is
+that the link overclaims, rewrite it as a clearly labelled Christian reading ("Christians see in this a picture of..."
+/ "For Christians, this echoes...") tied to what the chapter actually shows, or, if the chapter really gives no natural
+connection, turn it into a plain today-application. Reject only if the link is already modest and clearly labelled.
