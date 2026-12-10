@@ -14,7 +14,7 @@ for sheet in ["REVIEW_THEOLOGY.md", "REVIEW_THEOLOGY_GENESIS_TO_LEVITICUS.md"]:
         m = re.match(r"\s*- \*\*(.+?) (\d+)\*\*", ln)
         if m and part == "A":
             cur = f"{names[m.group(1)]}.{m.group(2)}"; d[cur]["shownInPartA"] = True
-        elif re.match(r"\s*- \[[ xX]\]", ln): cur = None if part == "A" else cur
+        elif re.match(r"\s*- \[[ xX]?\]", ln): cur = None if part == "A" else cur
         elif "FIX:" in ln and cur:
             d[cur]["fix"].append(ln.split("FIX:", 1)[1].strip())
 for f in ["review_copyright.csv", "review_copyright_genesis_to_leviticus.csv"]:
