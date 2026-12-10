@@ -86,15 +86,9 @@
   "round2IndependentReview": "done"
  },
  "11": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 0,
-    "problem": "The Prayer theme says Jesus promises 'the one who asks will receive' with no qualification. In context (vv. 11-13) the assurance is that the Father gives good gifts, culminating in the Holy Spirit, not that every request is granted; as worded it could be read as an unconditional promise that prayer gets whatever is asked."
-   }
-  ],
-  "contentHash": "d0db9a666e3a",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "bcbbbd46bb3c",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -105,6 +99,13 @@
     "action": "rewrite",
     "note": "closer to v39 wording and fresh",
     "at": "2026-12-07T12:23:19.913009+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "promise now framed by vv11-13 (good gifts, the Holy Spirit)",
+    "at": "2026-12-10T13:38:02.383422+00:00"
    }
   ],
   "round2IndependentReview": "done"

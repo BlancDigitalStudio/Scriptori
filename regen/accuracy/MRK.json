@@ -139,20 +139,9 @@
   "round2IndependentReview": "done"
  },
  "15": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "Asserts 'In truth he stayed on the cross by choice, not weakness.' Mark 15 does not say this; it is an inference/theological gloss added to the mockers' words and stated as fact about the scene."
-   },
-   {
-    "field": "themes",
-    "index": 2,
-    "problem": "Title 'Access' does not match the explanation, which only describes the curtain splitting and says it was a 'sign that the death of Jesus carried deep meaning'. Mark 15:38 does not say what the torn veil means, and nothing in the chapter speaks of access."
-   }
-  ],
-  "contentHash": "611be41be7be",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5658991cdbd2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -163,6 +152,20 @@
     "action": "rewrite",
     "note": "limited to what vv40-47 state",
     "at": "2026-12-07T12:23:02.240285+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "gloss now labelled as Christian belief rather than stated as fact",
+    "at": "2026-12-10T13:38:02.351541+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "Mark gives no explanation; meaning now labelled as a Christian reading that fits the title",
+    "at": "2026-12-10T13:38:02.351541+00:00"
    }
   ],
   "round2IndependentReview": "done"
