@@ -66,8 +66,8 @@
       "warns that the day of the lord"
      ],
      "OriginalGuide": [
-      "warns that the day of",
-      "the day of the lord"
+      "the day of the lord",
+      "warns that the day of"
      ]
     },
     "maxSeqSimToOriginal": 0.39,
@@ -231,19 +231,6 @@
  },
  "9": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "God reminds Israel that he guided other nations' journeys too, and says he will destroy the sinful kingdom yet not wipe out Jacob's family completely.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "will destroy the sinful kingdom yet"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.55,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 1,

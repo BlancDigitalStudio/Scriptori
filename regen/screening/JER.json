@@ -40,13 +40,13 @@
       "as a prophet to the nations"
      ],
      "EverydayScripture": [
-      "a prophet to the nations",
-      "god tells jeremiah that he"
+      "god tells jeremiah that he",
+      "a prophet to the nations"
      ],
      "OriginalGuide": [
-      "and set him apart before birth",
+      "god tells jeremiah that he knew",
       "as a prophet to the nations",
-      "god tells jeremiah that he knew"
+      "and set him apart before birth"
      ]
     },
     "maxSeqSimToOriginal": 0.64,
@@ -160,8 +160,8 @@
       "the people of judah and"
      ],
      "EverydayScripture": [
-      "tells the people of judah",
-      "the people of judah and"
+      "the people of judah and",
+      "tells the people of judah"
      ]
     },
     "maxSeqSimToOriginal": 0.2,
@@ -344,37 +344,8 @@
   ]
  },
  "12": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "God says he will uproot the hostile neighbors who plundered Israel, then show them compassion and give them a place among his people if they learn to honor his name.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "a place among his people if they learn"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God asks Jeremiah how, if racing men on foot has worn him out, he will ever keep up with horses or survive the swelling Jordan.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "if racing men on foot"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   }
-  ],
-  "themeTitlesSameAsOriginal": [
-   "Endurance"
-  ],
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -500,19 +471,6 @@
  },
  "17": {
   "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Jeremiah warns that the human heart deceives more than anything else, so no one can truly read it, but the LORD searches it and repays each person.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "but the lord searches it and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -720,14 +678,10 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "God promises to give the exiles a heart to know that he is the LORD, so they will be his people and return to him completely.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "god promises to give the exiles a heart to know"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.67,
+    "text": "God promises to bring the exiles home, build them up, and give them hearts that truly know him, so that they come back to him wholeheartedly.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -739,40 +693,7 @@
   ]
  },
  "25": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "Judah heard the same warning for twenty-three years and kept putting off a response. When God keeps pressing the same point on us, the wise thing is to listen now rather than assume there will always be more time.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "for twenty three years"
-     ],
-     "EverydayScripture": [
-      "for twenty three years"
-     ],
-     "OriginalGuide": [
-      "warning for twenty three years"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.2,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "God hands Jeremiah a cup filled with the wine of his anger and sends him to make every nation drink from it.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "cup filled with the wine of"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.21,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -876,12 +797,12 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "israel and judah back",
-      "back to the land"
+      "back to the land",
+      "israel and judah back"
      ],
      "EverydayScripture": [
-      "god tells jeremiah to",
-      "back to the land"
+      "back to the land",
+      "god tells jeremiah to"
      ],
      "OriginalGuide": [
       "god tells jeremiah to write"
@@ -902,21 +823,7 @@
   ]
  },
  "31": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Rachel, pictured as a mother of the nation, weeps for her lost children and God answers with hope, while Ephraim's honest repentance meets a father's tender compassion.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "ephraims honest repentance meets a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.23,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Enduring Love",
    "New Covenant"
@@ -1069,28 +976,8 @@
   ]
  },
  "40": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Jews scattered in Moab, Ammon, Edom and beyond return to Gedaliah at Mizpah and bring in a large harvest of wine and summer fruit.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "in moab ammon edom and",
-      "of wine and summer fruit"
-     ],
-     "OriginalGuide": [
-      "of wine and summer fruit"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   }
-  ],
-  "themeTitlesSameAsOriginal": [
-   "Rebuilding"
-  ],
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -1120,8 +1007,8 @@
       "ask jeremiah to pray for"
      ],
      "OriginalGuide": [
-      "to obey whatever god",
-      "ask jeremiah to pray"
+      "ask jeremiah to pray",
+      "to obey whatever god"
      ]
     },
     "maxSeqSimToOriginal": 0.4,
@@ -1130,17 +1017,15 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Johanan and the surviving remnant ask Jeremiah to pray that the LORD will show them which way to go and what to do.",
+    "text": "The remnant asks Jeremiah to pray that the LORD will show them where to go and what to do, and they swear to obey whatever he says.",
     "risk": "elevated",
     "matches": {
-     "EverydayScripture": [
-      "ask jeremiah to pray"
-     ],
      "OriginalGuide": [
-      "ask jeremiah to pray that"
+      "will show them where to go and what to do",
+      "the remnant asks jeremiah to"
      ]
     },
-    "maxSeqSimToOriginal": 0.73,
+    "maxSeqSimToOriginal": 0.67,
     "kjvQuote": []
    }
   ],

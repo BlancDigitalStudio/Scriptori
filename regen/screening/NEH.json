@@ -11,21 +11,7 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Though badly frightened when the king notices his sad face, Nehemiah tells him plainly that the city where his fathers are buried lies in ruins.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "fathers are buried lies in ruins"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.18,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Courage"
   ],
@@ -278,19 +264,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The people cast lots so that one in every ten would leave home to live in Jerusalem, the thinly populated holy city.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to live in jerusalem the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    },
    {

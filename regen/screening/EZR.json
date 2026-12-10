@@ -28,19 +28,6 @@
  "2": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "This chapter lists the first group of exiles who came home with Zerubbabel, recorded by family and by hometown, each person returning to their own town in Judah.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "each person returning to their own"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 2,
     "text": "When the leaders lacked clarity on the priests' records, they chose to wait for God's guidance rather than guess, a sign of humility in uncertain decisions.",
@@ -72,8 +59,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "offerings despite fear of",
-      "of the surrounding peoples"
+      "of the surrounding peoples",
+      "offerings despite fear of"
      ]
     },
     "maxSeqSimToOriginal": 0.45,
@@ -149,19 +136,6 @@
     "kjvQuote": [
      "servants of the god of heaven and earth and"
     ]
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The Jewish elders tell Tatnai openly that their fathers angered the God of heaven, which is why Nebuchadnezzar destroyed the temple and exiled the people.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "fathers angered the god of heaven"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -252,21 +226,7 @@
   ]
  },
  "9": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "The princes tell Ezra that Israel's people, priests and Levites have not kept themselves separate from the surrounding peoples and their abominations.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "levites have not kept themselves separate from the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Mercy"
   ],

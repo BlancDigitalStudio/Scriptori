@@ -56,8 +56,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "says the lord will",
-      "the lord will wash"
+      "the lord will wash",
+      "says the lord will"
      ],
      "OriginalGuide": [
       "the lord will wash"
@@ -121,19 +121,6 @@
  },
  "7": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "King Ahaz piously refuses to ask God for a sign, so the Lord gives one anyway: a virgin will bear a son named Immanuel, meaning God is with us.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "a son named immanuel meaning god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -232,20 +219,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "This root of Jesse will stand as a banner for the nations, as the LORD gathers his scattered people from many lands and ends the old rivalry between Ephraim and Judah.",
+    "text": "In that day the root of Jesse will draw the nations, and God will gather his scattered people from many lands, end the rivalry between Ephraim and Judah, and open a road for their return.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "root of jesse will stand as a banner for the",
-      "a banner for the nations"
+      "in that day the root of jesse will"
      ],
      "OriginalGuide": [
-      "a banner for the nations",
-      "gathers his scattered people",
       "between ephraim and judah"
      ]
     },
-    "maxSeqSimToOriginal": 0.37,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    }
   ],
@@ -1497,17 +1481,17 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Instead of Forsaken and Desolate, Zion will be called Hephzibah and her land Beulah, because the LORD delights in her and rejoices over her like a groom over his bride.",
+    "text": "God promises that Jerusalem will no longer be called Forsaken or Desolate and will instead be named for his delight in her, as a bridegroom delights in his bride.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "will be called hephzibah and"
+     "EverydayScripture": [
+      "delights in his bride"
      ],
      "OriginalGuide": [
-      "because the lord delights in her"
+      "will no longer be called"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    },
    {
@@ -1614,18 +1598,17 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "In verse 13 the LORD promises to comfort his people the way a mother comforts her child, and says they will find that comfort in Jerusalem.",
+    "text": "God says he will comfort his people the way a mother comforts her child, and invites those who mourn Jerusalem to rejoice with her.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "a mother comforts her child"
      ],
      "OriginalGuide": [
-      "a mother comforts her child",
-      "promises to comfort his people"
+      "a mother comforts her child"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    }
   ],

@@ -4,17 +4,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "God promises Joshua that no one will be able to stand against him all his life, because the God who was with Moses will never leave him.",
+    "text": "The LORD promises Joshua that no one will be able to stand against him and that, just as with Moses, he will never leave him.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "no one will be able to stand"
-     ],
-     "OriginalGuide": [
-      "god promises joshua that"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],
@@ -28,24 +25,7 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Having heard what Israel's God did at the Red Sea and to Sihon and Og, Rahab confesses that the LORD is God of heaven and earth.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "that the lord is god"
-     ],
-     "OriginalGuide": [
-      "confesses that the lord is god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -292,10 +272,11 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Joshua builds an altar of uncut stones on Mount Ebal, as Moses had commanded, and Israel offers burnt offerings and peace offerings there.",
+    "text": "Right after the victory, Joshua builds an altar of uncut stones on Mount Ebal, offers sacrifices, and has the people stand on both sides of the ark.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
+      "on both sides of the ark",
       "an altar of uncut stones on"
      ],
      "EverydayScripture": [
@@ -305,7 +286,7 @@
       "joshua builds an altar"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    }
   ],
@@ -318,19 +299,6 @@
  },
  "9": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Three days later Israel learns the Gibeonites are close neighbors, but it keeps its oath, sparing them and making them woodcutters and water carriers for the LORD's altar.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "woodcutters and water carriers for the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -664,8 +632,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "devoted to the lord",
-      "east of the jordan"
+      "east of the jordan",
+      "devoted to the lord"
      ],
      "EverydayScripture": [
       "reuben gad and half of manasseh",
@@ -701,15 +669,10 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Joshua urges Israel's leaders to keep clinging to the LORD their God, just as they have done up to this day.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "keep clinging to the lord their god just as they have done",
-      "to keep clinging to the lord their god just as they have"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.75,
+    "text": "Joshua tells the people to hold tightly to the LORD, as they have until now, and to be careful to love him.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.59,
     "kjvQuote": []
    }
   ],
@@ -725,14 +688,10 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The LORD reminds Israel that they now live in towns others built and eat from vineyards and olive groves others planted.",
+    "text": "Joshua recalls God's words that Israel now lives in cities it did not build and eats from vineyards it did not plant.",
     "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "and eat from vineyards and olive groves"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.2,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    }
   ],

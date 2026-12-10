@@ -26,11 +26,11 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "The LORD God forms the first man from dust, breathes life into him, and places him in the garden of Eden to work it, with one tree forbidden.",
-    "risk": "elevated",
+    "text": "God shapes the first man from the dust, breathes life into him, and places him in the garden of Eden to tend it, with one tree off limits.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "him in the garden of eden to work it"
+      "him in the garden of eden to"
      ],
      "EverydayScripture": [
       "breathes life into him"
@@ -237,7 +237,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The LORD tells Abram to leave his homeland for a land he will be shown, promising to make him a great nation and bless every family on earth through him.",
+    "text": "The LORD tells Abram to leave his homeland and family and promises to make him a great nation and a blessing to every people on earth.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
@@ -272,38 +272,7 @@
   ]
  },
  "13": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "After Lot leaves, God promises Abram all the land he can see and countless descendants, and Abram settles at Mamre near Hebron and builds an altar.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "all the land he can see"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "After Lot leaves, the LORD promises Abram all the land he can see and descendants as countless as the dust of the earth.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the dust of the earth"
-     ],
-     "EverydayScripture": [
-      "all the land he can see",
-      "as the dust of the earth"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -334,11 +303,11 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "God tells Abram his descendants will return to the land in the fourth generation, because the Amorites' wrongdoing has not yet reached its full measure.",
-    "risk": "needs_review",
+    "text": "God explains that Abram's descendants will not return to the land for four generations because the wrongdoing of the Amorites has not yet reached its limit.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "has not yet reached its full measure",
+      "of the amorites has not yet reached its",
       "return to the land"
      ]
     },
@@ -447,8 +416,8 @@
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "sarah gives birth to isaac",
-      "promised sarah gives birth to"
+      "promised sarah gives birth to",
+      "sarah gives birth to isaac"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -533,19 +502,6 @@
     "matches": {
      "EverydayScripture": [
       "on his way to haran jacob sleeps",
-      "dreams of a ladder reaching"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "intro",
-    "index": 0,
-    "text": "Running from home, Jacob sleeps alone in the open and dreams of a ladder reaching up to heaven, where God meets him with astonishing promises.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
       "dreams of a ladder reaching"
      ]
     },
@@ -665,21 +621,7 @@
   ]
  },
  "33": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Esau runs to hug and kiss Jacob, and the brothers weep together before Jacob persuades Esau to accept his gift, saying his kind welcome is like seeing God's face.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "esau to accept his gift"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -725,22 +667,7 @@
   ]
  },
  "37": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Israel loves Joseph more than his other sons because he was born in his old age, and makes him a coat of many colors.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "his other sons because he",
-      "in his old age and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

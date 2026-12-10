@@ -29,21 +29,26 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Hannah sings that the LORD lifts the poor from the dust and the beggar from the garbage pile to sit among princes, since the earth's pillars are his.",
+    "text": "Hannah's song says God lifts the poor out of the dust and seats them with princes, while the strong are brought low and the hungry are filled.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the poor from the dust and"
+      "seats them with princes"
      ],
      "OriginalGuide": [
-      "lifts the poor from the dust"
+      "out of the dust and seats them",
+      "god lifts the poor"
      ]
     },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
+    "maxSeqSimToOriginal": 0.52,
+    "kjvQuote": [
+     "the poor out of the dust and"
+    ]
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Reversal"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -78,8 +83,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the ark of the covenant",
-      "bring the ark of the"
+      "bring the ark of the",
+      "the ark of the covenant"
      ],
      "EverydayScripture": [
       "the ark of the covenant from"
@@ -120,8 +125,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "before the ark of the lord",
-      "the ark of the lord and"
+      "the ark of the lord and",
+      "before the ark of the lord"
      ],
      "OriginalGuide": [
       "before the ark of the lord"
@@ -143,25 +148,7 @@
   ]
  },
  "6": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Grieving their dead, the people of Beth-shemesh asked who could stand before such a holy God. For Christians, that honest question points ahead to Jesus, through whom guilty people are brought near to God.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the people of beth shemesh",
-      "of beth shemesh asked who"
-     ],
-     "OriginalGuide": [
-      "the people of beth shemesh asked who could stand"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -327,19 +314,6 @@
  "15": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Samuel relays the LORD's order to destroy Amalek completely, but after warning the Kenites away and defeating the Amalekites, Saul spares King Agag and the best livestock.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "agag and the best livestock"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
     "text": "Partial obedience that keeps the parts we like is still disobedience. Saul followed the instructions only where it cost him nothing.",
@@ -481,26 +455,7 @@
   ]
  },
  "21": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "When the servants of Achish king of Gath recognize him, David grows very afraid and pretends to be insane, letting saliva run down his beard.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "letting saliva run down his beard",
-      "of achish king of gath"
-     ],
-     "OriginalGuide": [
-      "and pretends to be insane",
-      "of achish king of gath"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Fear"
   ],
@@ -523,19 +478,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.26,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "When Saul's guards refuse to kill the LORD's priests, Doeg kills eighty-five priests and the people of Nob, and only Abiathar escapes to David, who promises him protection.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "doeg kills eighty five priests and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    }
   ],
@@ -727,18 +669,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "David and his men return to find Ziklag burned and their families taken by Amalekites, and when the grieving men talk of stoning David, he finds strength in the LORD.",
+    "text": "David and his men return to Ziklag to find it burned and their families taken, and in his grief David draws strength from the LORD while his men talk of stoning him.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "strength in the lord"
-     ],
      "OriginalGuide": [
-      "burned and their families taken",
-      "strength in the lord"
+      "burned and their families taken"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    },
    {

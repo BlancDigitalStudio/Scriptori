@@ -259,25 +259,10 @@
   ]
  },
  "7": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Through earlier prophets, the LORD told his people to judge fairly and to show kindness and compassion to one another.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "and compassion to one another"
-     ],
-     "OriginalGuide": [
-      "his people to judge fairly and to show"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.67,
-    "kjvQuote": []
-   }
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Compassion"
   ],
-  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Original study guide"
@@ -320,9 +305,9 @@
      ],
      "OriginalGuide": [
       "humble and riding on a",
-      "weapons of war and",
+      "peace to the nations",
       "jerusalem is told to",
-      "peace to the nations"
+      "weapons of war and"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
@@ -335,8 +320,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "like jewels in a crown",
-      "because of the blood of"
+      "because of the blood of",
+      "like jewels in a crown"
      ]
     },
     "maxSeqSimToOriginal": 0.14,
@@ -457,8 +442,8 @@
      ],
      "OriginalGuide": [
       "god pours out a spirit of grace and",
-      "look on the one they pierced and",
-      "people look on the one they pierced"
+      "people look on the one they pierced",
+      "look on the one they pierced and"
      ]
     },
     "maxSeqSimToOriginal": 0.44,

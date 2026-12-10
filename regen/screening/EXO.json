@@ -42,11 +42,11 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Though angry at Moses' refusals, God still provided his brother Aaron, who spoke well and was already on his way to meet him.",
+    "text": "When Moses keeps refusing, God grows angry but still supplies his brother Aaron, who is already on the way and will speak to the people for him.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "already on his way to meet"
+      "will speak to the people for"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -353,8 +353,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "and they ate and drank",
-      "saw the god of israel"
+      "saw the god of israel",
+      "and they ate and drank"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -590,19 +590,6 @@
  "39": {
   "flags": [
    {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Once everything was finished, Moses inspected the work and found every part made exactly as the LORD had ordered.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "moses inspected the work and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
     "field": "intro",
     "index": 0,
     "text": "The priestly garments are made, the finished tabernacle parts are brought to Moses, and he inspects the work and blesses the people.",
@@ -632,19 +619,6 @@
     "matches": {
      "NIV": [
       "on the first day of the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Moses assembles the tabernacle and puts each item in its place, doing everything just as the LORD commanded, until the work is finished.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "everything just as the lord commanded"
      ]
     },
     "maxSeqSimToOriginal": 0,

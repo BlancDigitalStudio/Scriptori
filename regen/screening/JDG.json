@@ -77,17 +77,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Israel's sin leads to seven years of Midianite raids that strip the land bare, and when Israel cries out, God first sends a prophet to name their disobedience.",
+    "text": "Because Israel does evil, the LORD lets Midian raid the land for seven years until the people hide in caves, and then he sends a prophet to remind them of what he did for them.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "first sends a prophet to"
+      "sends a prophet to remind them of"
      ],
      "OriginalGuide": [
-      "sends a prophet to name"
+      "sends a prophet to"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.21,
     "kjvQuote": []
    },
    {
@@ -106,14 +106,17 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "When the townspeople demand Gideon's death for tearing down Baal's altar, his father Joash replies that if Baal is a god, he can defend himself.",
+    "text": "Gideon obeys God by tearing down his father's altar to Baal and cutting down the wooden pole beside it, and his father then says Baal must defend himself.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "is a god he can defend himself"
+      "fathers altar to baal and"
+     ],
+     "OriginalGuide": [
+      "down his fathers altar to baal"
      ]
     },
-    "maxSeqSimToOriginal": 0.17,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    }
   ],
@@ -138,19 +141,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Gideon's three hundred surround the Midianite camp with trumpets, jars and torches, and the panicked enemy turns on itself while Ephraim helps capture the princes Oreb and Zeeb.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "with trumpets jars and torches"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    }
   ],
@@ -252,28 +242,15 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "The men of Ephraim threaten to burn Jephthah's house because he fought Ammon without them, and Jephthah answers that they ignored his call for help.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "of ephraim threaten to burn"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
-    "text": "The quarrel becomes civil war, and Gilead's men guard the Jordan crossings, killing forty-two thousand Ephraimites who could not pronounce the word Shibboleth.",
+    "text": "Jephthah's men of Gilead fight Ephraim, block the Jordan crossings, and kill anyone who cannot pronounce the password word correctly, leaving forty-two thousand Ephraimites dead.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "could not pronounce the word"
+     "OriginalGuide": [
+      "the jordan crossings and kill"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    }
   ],
@@ -303,21 +280,7 @@
   ]
  },
  "15": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The men of Judah ask Samson whether he knows the Philistines rule over them, showing they would rather keep quiet under their oppressors than resist them.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "men of judah ask samson"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Dependence"
   ],
@@ -332,14 +295,15 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Samson escapes a night ambush in Gaza by carrying off the city gate, then falls for Delilah, whom the Philistine rulers bribe to learn the secret of his strength.",
+    "text": "Samson survives a trap at Gaza by carrying off the city gates, and then he falls for Delilah, whom the Philistine rulers bribe to find out the secret of his strength.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the secret of his strength"
+      "the secret of his strength",
+      "the city gates and"
      ]
     },
-    "maxSeqSimToOriginal": 0.24,
+    "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
    },
    {
@@ -407,21 +371,7 @@
   ]
  },
  "18": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "In days when Israel had no king, the Danites strike the quiet, unsuspecting people of Laish with the sword and burn their city.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "with the sword and burn"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -470,22 +420,7 @@
   ]
  },
  "20": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "From Dan to Beersheba, all Israel gathers before the LORD at Mizpah as one man, united in outrage over the crime at Gibeah.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "before the lord at mizpah",
-      "from dan to beersheba"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.19,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

@@ -59,11 +59,11 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "When the anointed priest sins without realizing it and brings guilt on the people, he offers a young bull, sprinkles its blood before the sanctuary curtain, and burns the rest outside the camp.",
+    "text": "When the anointed priest sins without realizing it, he must bring a young bull, and its blood and fat are handled in careful steps at the tabernacle.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "guilt on the people he",
+      "must bring a young bull",
       "the anointed priest sins"
      ]
     },
@@ -116,8 +116,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "cannot afford a lamb",
-      "bring two doves or"
+      "bring two doves or",
+      "cannot afford a lamb"
      ],
      "EverydayScripture": [
       "who cannot afford a lamb"
@@ -186,21 +186,7 @@
   ]
  },
  "9": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "When God's presence was revealed, the people both shouted for joy and fell on their faces. Worship today can also hold gladness and deep respect together.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "shouted for joy and fell"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -212,7 +198,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Aaron's sons Nadab and Abihu offer fire before the LORD that he had not commanded, fire from the LORD kills them, and Aaron stays silent.",
+    "text": "Aaron's sons Nadab and Abihu offer fire the LORD never asked for and are killed, and Aaron stays silent while relatives carry the bodies out of camp.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -266,19 +252,6 @@
  },
  "12": {
   "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Allowing two birds instead of a lamb again made room for families with little money. Communities of faith today can likewise make sure poorer families are not left on the edges.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "birds instead of a lamb"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -393,24 +366,7 @@
   ]
  },
  "21": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Priests must be holy and not dishonor God's name, because they present the offerings made by fire and the bread of their God.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "because they present the offerings made",
-      "the offerings made by fire"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": [
-     "made by fire and the bread of their god"
-    ]
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -443,19 +399,6 @@
  },
  "25": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Israelites must help a poor relative without charging interest, and one who sells himself must be treated as a hired worker and freed at Jubilee, unlike foreign slaves.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "be treated as a hired worker"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
    {
     "field": "intro",
     "index": 0,

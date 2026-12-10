@@ -1,24 +1,6 @@
 {
  "1": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The angel of the LORD sends Elijah to meet the king's messengers and ask why Ahaziah ignores Israel's God, and to announce that the king will die.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the angel of the lord"
-     ],
-     "OriginalGuide": [
-      "elijah to meet the kings messengers and ask",
-      "the angel of the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -38,8 +20,8 @@
       "elisha asks for a double"
      ],
      "OriginalGuide": [
-      "the jordan with elijahs cloak",
-      "taken up in a whirlwind"
+      "taken up in a whirlwind",
+      "the jordan with elijahs cloak"
      ]
     },
     "maxSeqSimToOriginal": 0.35,
@@ -73,32 +55,6 @@
  },
  "3": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Jehoram son of Ahab becomes king of Israel and removes his father's Baal pillar, but he still holds onto Jeroboam's sins, and Moab rebels against him.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "ahab becomes king of israel"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.14,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Water fills the valley, the Moabites mistake its red glow for blood and are beaten, and the war ends grimly when Moab's king sacrifices his son on the city wall.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "moabs king sacrifices his son"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,
@@ -175,20 +131,6 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Through his messenger at Elisha's door, the king says this disaster is from the LORD and asks why he should wait for the LORD any longer.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "wait for the lord any longer",
-      "this disaster is from the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
    }
   ],
@@ -402,19 +344,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Amaziah of Judah does right but leaves the high places standing, executes his father's killers while sparing their children, and defeats Edom.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "while sparing their children"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "text": "Proud after beating Edom, Amaziah challenges Jehoash of Israel, ignores his story of the thistle and the cedar, and is captured as Jerusalem's wall is broken and its treasures taken.",
     "risk": "needs_review",
@@ -543,21 +472,7 @@
   ]
  },
  "20": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "As a sign that he will recover, Hezekiah asks for the shadow on Ahaz's sundial to go back ten steps, and the LORD makes it happen.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "go back ten steps and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.23,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Answered Prayer"
   ],

@@ -176,17 +176,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "After the ark came to rest, David put certain Levites in charge of singing in the LORD's house, and they served there until Solomon's temple was built.",
-    "risk": "needs_review",
+    "text": "David puts certain Levite families in charge of singing in the LORD's house once the ark has a resting place, and they serve there in turn.",
+    "risk": "elevated",
     "matches": {
-     "NIV": [
-      "after the ark came to rest"
-     ],
      "OriginalGuide": [
-      "in the lords house"
+      "in the lords house once the ark"
      ]
     },
-    "maxSeqSimToOriginal": 0.45,
+    "maxSeqSimToOriginal": 0.62,
     "kjvQuote": []
    },
    {
@@ -214,21 +211,7 @@
   ]
  },
  "7": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Each family counted its men fit for battle, such as Jediael's seventeen thousand two hundred soldiers ready to go out to war.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "ready to go out to war"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.11,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -383,23 +366,6 @@
  "14": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Hiram king of Tyre sent cedar and builders for David's palace, and David understood that the LORD had made him king for the good of Israel.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "hiram king of tyre sent"
-     ],
-     "OriginalGuide": [
-      "david understood that the lord had made him king",
-      "hiram king of tyre sent cedar"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "God told David that a sound of marching in the mulberry treetops would show God had gone ahead to strike the Philistine army.",
@@ -431,21 +397,7 @@
   ]
  },
  "16": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Once the ark was set in the tent David had prepared, he offered sacrifices, blessed the people and gave every man and woman bread, meat and wine.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "blessed the people and gave"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Thanksgiving"
   ],
@@ -556,19 +508,6 @@
     },
     "maxSeqSimToOriginal": 0.13,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "This chapter reports without softening that the people of Rabbah and the other Ammonite cities were put to saws, iron harrows and axes.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "the people of rabbah and the other ammonite"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.52,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -596,14 +535,14 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "David trusted God's great mercy even under discipline, and the plague stopped where an altar and sacrifice were offered. For Christians, this points ahead to Jesus' death, where God's mercy meets human guilt.",
+    "text": "Given a hard choice, David preferred to fall into the LORD's hands rather than human hands, trusting his mercy, and God answered his worship by fire and stopped the plague.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "david trusted gods great mercy"
+      "to fall into the lords hands"
      ]
     },
-    "maxSeqSimToOriginal": 0.24,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],
@@ -675,25 +614,6 @@
  },
  "25": {
   "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Heman's fourteen sons and three daughters are described as God's gift, and his sons, perhaps his daughters too, made music in the temple under his guidance. A family can serve God together.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "fourteen sons and three daughters"
-     ],
-     "EverydayScripture": [
-      "the temple under his"
-     ],
-     "OriginalGuide": [
-      "hemans fourteen sons and three daughters are described as gods gift"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.51,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,

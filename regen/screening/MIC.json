@@ -33,8 +33,8 @@
       "zion will be plowed like a field"
      ],
      "OriginalGuide": [
-      "zion will be plowed like a field and",
-      "so zion will be plowed like a field"
+      "so zion will be plowed like a field",
+      "zion will be plowed like a field and"
      ]
     },
     "maxSeqSimToOriginal": 0.49,
@@ -43,14 +43,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Because the leaders assumed the LORD would shield them while they did wrong, Zion would be plowed like a field and Jerusalem turned into heaps of ruins.",
+    "text": "The leaders judge for bribes and teach for pay yet claim the LORD is with them, so Micah says Zion will be plowed like a field.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "be plowed like a field"
+      "zion will be plowed like a field"
      ],
      "OriginalGuide": [
-      "be plowed like a field and jerusalem"
+      "zion will be plowed like a field"
      ]
     },
     "maxSeqSimToOriginal": 0.49,
@@ -88,21 +88,7 @@
   ]
  },
  "5": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The LORD says he will cut off Israel's carved idols and sacred stones so the people will no longer bow down to things their own hands have made.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "will no longer bow down to"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.19,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

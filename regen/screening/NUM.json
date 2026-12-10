@@ -32,29 +32,16 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "This chapter closes by noting that Israel did everything the LORD commanded. Doing the ordinary, practical things God asks, carefully and completely, is part of faithfulness, not separate from it.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "did everything the lord commanded"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
-    "text": "The Levites camped all around the tabernacle so that God's anger would not break out against the rest of the Israelite community.",
+    "text": "The Levites camp around the tabernacle as a ring of protection, so that God's anger does not break out against the rest of the community.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the rest of the israelite community"
+      "the rest of the community"
      ]
     },
-    "maxSeqSimToOriginal": 0.25,
+    "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
    }
   ],
@@ -76,19 +63,6 @@
  },
  "3": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The LORD gives the Levites to Aaron as helpers and claims them in place of Israel's firstborn, then counts their three clans and gives each a place and duties.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "in place of israels firstborn"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   },
    {
     "field": "mainIdeas",
     "index": 2,
@@ -244,22 +218,6 @@
  },
  "8": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The Levites are cleansed and presented before the whole nation, who lay hands on them, and sacrifices are offered to make atonement for them before they start serving.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to make atonement for them"
-     ],
-     "OriginalGuide": [
-      "the levites are cleansed and presented"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 1,
@@ -462,22 +420,20 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Fringes with a blue cord on their clothes would remind the Israelites to recall and keep the LORD's commands instead of chasing their own desires.",
+    "text": "Israelites are told to sew blue-corded tassels on their clothes so that the sight of them would remind them to follow God's commands instead of their own wandering desires.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "with a blue cord on"
-     ],
      "OriginalGuide": [
-      "on their clothes would remind the israelites",
-      "instead of chasing their own desires"
+      "tassels on their clothes"
      ]
     },
-    "maxSeqSimToOriginal": 0.58,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Remembrance"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -669,21 +625,7 @@
   ]
  },
  "21": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "When the people complain about the food, deadly snakes bite many, and after they confess, God has Moses put a bronze snake on a pole so anyone who looks lives.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "snake on a pole so"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.42,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -692,30 +634,7 @@
   ]
  },
  "22": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Balaam's donkey saw the angel of the LORD standing in the road with a drawn sword, while Balaam saw nothing until the LORD opened his eyes.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "saw the angel of the lord standing in the road with a",
-      "angel of the lord standing in the road with a drawn sword",
-      "donkey saw the angel of the lord standing in the road with",
-      "the angel of the lord standing in the road with a drawn"
-     ],
-     "OriginalGuide": [
-      "saw the angel of the lord standing in the road with",
-      "donkey saw the angel of the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.54,
-    "kjvQuote": [
-     "saw the angel of the lord standing in the"
-    ]
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -777,14 +696,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "While the people weep at the tabernacle, an Israelite leader openly brings a Midianite woman into his tent, and Phinehas the priest kills them both, ending a plague that killed 24,000.",
+    "text": "While the people weep at the tabernacle, an Israelite man openly brings a Midianite woman into camp, and Phinehas kills them both, which ends the plague that had killed 24,000.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
       "brings a midianite woman into"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    },
    {
@@ -863,23 +782,22 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Facing his death, Moses asked God to appoint someone to lead the people out and bring them in, so they would not be like sheep with no shepherd.",
-    "risk": "needs_review",
+    "text": "Moses asks God to name a successor so the community will not be like sheep without a shepherd, and God points him to Joshua.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "not be like sheep"
+      "will not be like sheep without a shepherd"
      ],
      "OriginalGuide": [
-      "would not be like sheep"
+      "not be like sheep without a shepherd"
      ]
     },
-    "maxSeqSimToOriginal": 0.53,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Justice",
-   "Succession"
+   "Justice"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -1068,8 +986,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "eleazar the priest and joshua",
-      "one leader from each tribe"
+      "one leader from each tribe",
+      "eleazar the priest and joshua"
      ],
      "OriginalGuide": [
       "one leader from each tribe"
@@ -1089,19 +1007,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The LORD traced Israel's southern border from the wilderness of Zin along the edge of Edom to the end of the Salt Sea, giving the promised land clear edges.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the end of the salt sea"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
     "kjvQuote": []
    }
   ],

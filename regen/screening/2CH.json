@@ -205,14 +205,10 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "At night God tells Solomon that if His people humble themselves, pray, seek Him and turn from evil, He will forgive them and heal their land.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "people humble themselves pray seek him and turn from"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.75,
+    "text": "God tells Solomon that if his people suffer drought or plague and then humble themselves, pray and turn from wrong, he will hear and forgive them.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    },
    {
@@ -225,7 +221,9 @@
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Repentance"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -340,11 +338,11 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Shishak carries off the treasures of the temple and palace, including Solomon's gold shields, and Rehoboam makes bronze ones to replace them.",
+    "text": "Shishak takes the treasures of the temple and palace, including Solomon's gold shields, and Rehoboam has bronze ones made to replace them.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "off the treasures of the temple"
+      "the treasures of the temple"
      ]
     },
     "maxSeqSimToOriginal": 0.21,
@@ -459,17 +457,17 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "All Judah rejoices over the covenant oath because they swore it wholeheartedly, and God lets them find Him and gives them rest on every side.",
+    "text": "The people of Judah swear together to seek the LORD with all their heart, and they celebrate, and God gives them peace on every side.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "them rest on every side"
+      "the people of judah"
      ],
-     "OriginalGuide": [
-      "them rest on every side"
+     "EverydayScripture": [
+      "the people of judah"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
@@ -483,21 +481,7 @@
   ]
  },
  "16": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Hanani the seer rebukes Asa for relying on Syria instead of the LORD and warns of coming wars, so the angry king throws him in prison.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "rebukes asa for relying on"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -584,25 +568,6 @@
     },
     "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Jehoshaphat charges the Jerusalem judges to serve in the fear of the LORD, faithfully and with a whole heart, and to act with courage.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "in the fear of the lord"
-     ],
-     "EverydayScripture": [
-      "in the fear of the lord",
-      "and with a whole heart"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": [
-     "in the fear of the lord faithfully and with a"
-    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -719,19 +684,6 @@
  },
  "24": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Joash ordered the stoning of Zechariah, Jehoiada's son, for rebuking the people, and soon a small Syrian army defeated Judah and Joash's own servants killed him in his bed.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "killed him in his bed"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.23,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -881,19 +833,6 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "Sin offerings were made to bring reconciliation for all Israel, and the people rejoiced at what God had done. The New Testament uses that same language of reconciliation for Jesus' death, offered to all who turn back to God.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the people rejoiced at what god had"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Hezekiah tells the Levites to consecrate themselves and the LORD's house and carry the filth out of the holy place.",
@@ -909,8 +848,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "to atone for all israel",
-      "their blood on the altar"
+      "their blood on the altar",
+      "to atone for all israel"
      ]
     },
     "maxSeqSimToOriginal": 0.26,
@@ -1027,22 +966,7 @@
   ]
  },
  "32": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Sennacherib's mistake was lumping the LORD in with idols made by human hands. Treating the living God as one more option among many badly misjudges who he is.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "idols made by human hands",
-      "treating the living god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Courage"
   ],
@@ -1095,22 +1019,6 @@
  },
  "36": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "God sent messengers again and again out of compassion, but the people mocked them until no remedy remained, and the Babylonians burned the temple and exiled the survivors.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "messengers again and again"
-     ],
-     "OriginalGuide": [
-      "sent messengers again and again"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.21,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,

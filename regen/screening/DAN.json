@@ -84,14 +84,17 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The astonished king sees four men walking free and unhurt inside the fire, and he later says God sent his angel to rescue them.",
+    "text": "The king is astonished to see four figures walking unhurt in the fire, one looking like a son of the gods, and he orders the three men to come out.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "like a son of the gods"
+     ],
      "OriginalGuide": [
-      "king sees four men walking"
+      "like a son of the gods"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],
@@ -231,8 +234,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the prince of the host",
-      "against the prince of princes"
+      "against the prince of princes",
+      "the prince of the host"
      ],
      "OriginalGuide": [
       "against the prince of princes"
@@ -254,21 +257,7 @@
   ]
  },
  "9": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Daniel admits aloud that his people sinned, did wrong and rebelled by turning away from God's commands and laws.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "away from gods commands"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.69,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Confession"
   ],

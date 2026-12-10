@@ -36,17 +36,10 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Moses tells Joshua not to fear the kingdoms ahead, because the Lord their God is the one who fights for Israel.",
+    "text": "Moses tells Joshua and the people not to be afraid of the kingdoms ahead, because the LORD is the one who will do the fighting for them.",
     "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "moses tells joshua not to fear"
-     ],
-     "OriginalGuide": [
-      "because the lord their god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
+    "matches": {},
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],
@@ -139,14 +132,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Parents are to talk about God's words with their children at home, on the road, at bedtime and on waking, so faith fills ordinary days.",
-    "risk": "elevated",
+    "text": "Parents are to talk about God's commands all through the day and, when a child asks what they mean, to answer by telling the story of the escape from Egypt.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "at home on the road at bedtime and"
+      "answer by telling the story of"
      ]
     },
-    "maxSeqSimToOriginal": 0.53,
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    }
   ],
@@ -415,8 +408,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "daughters servants levites foreigners",
-      "foreigners orphans and widows"
+      "foreigners orphans and widows",
+      "daughters servants levites foreigners"
      ]
     },
     "maxSeqSimToOriginal": 0.49,
@@ -621,8 +614,8 @@
       "and the lord has declared"
      ],
      "OriginalGuide": [
-      "his treasured holy people",
-      "the lord has declared"
+      "the lord has declared",
+      "his treasured holy people"
      ]
     },
     "maxSeqSimToOriginal": 0.48,
