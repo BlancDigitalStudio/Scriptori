@@ -121,41 +121,55 @@
   "round2IndependentReview": "done"
  },
  "13": {
-  "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "States as fact that evil powers 'imitate God, even mimicking death and recovery'; the chapter only reports that a head of the beast was wounded to death and healed and the world wondered. The 'imitation of God/resurrection' reading is an interpretation not stated in the text."
+   },
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "'survive a deadly-looking wound' softens the text: Rev 13:3 says one head was 'wounded to death' and the 'deadly wound was healed'."
+   }
+  ],
+  "contentHash": "6db768d54fda",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "14": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "10335d47c2a1",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "15": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "e7fc1bc772b4",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "16": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "804b755c8486",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "17": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "57dee30d8fc2",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -165,31 +179,30 @@
     "at": "2026-12-07T12:14:03.089883+00:00"
    }
   ],
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "18": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "e424bf801cbe",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "19": {
   "status": "ok",
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "8327489de91b",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "20": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "0b1d2cf310e5",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -199,15 +212,14 @@
     "at": "2026-12-07T12:14:03.089883+00:00"
    }
   ],
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "21": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "267c73c8d23d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -224,15 +236,14 @@
     "at": "2026-12-07T12:14:03.089883+00:00"
    }
   ],
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  },
  "22": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "pending-round2-independent-review",
+  "contentHash": "f63564692c98",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -242,9 +253,6 @@
     "at": "2026-12-07T12:21:32.778188+00:00"
    }
   ],
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "pending"
+  "round2IndependentReview": "done"
  }
 }
