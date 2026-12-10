@@ -2487,6 +2487,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:4:c2fc21aa6f": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "longs for someone who could stand between himself and god"
+    ]
+   }
   }
  },
  "JOB.10": {
@@ -2518,6 +2528,18 @@
      "job asks his friends whether they"
     ]
    }
+  },
+  "themes.summary:1:ee26239a99": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "job says he will keep hoping in god",
+     "even if god kills him",
+     "in god even if"
+    ]
+   }
   }
  },
  "JOB.17": {
@@ -2525,6 +2547,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:2:dc11c19cfc": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "who could possibly see any hope"
+    ]
+   }
   }
  },
  "JOB.18": {
@@ -2708,6 +2740,22 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:88db48557a": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "no one is fierce enough to rouse"
+    ],
+    "OriginalGuide": [
+     "no one is fierce enough to rouse leviathan",
+     "no one can stand against",
+     "because everything under heaven",
+     "god says no one"
+    ]
+   }
   }
  },
  "JOB.42": {
@@ -3586,6 +3634,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:2:312da8f574": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "a straight path because of"
+    ]
+   }
   }
  },
  "PSA.6": {
@@ -3761,6 +3819,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:1:b3e40b4425": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "the psalmist asks god to"
+    ]
+   }
   }
  },
  "PSA.30": {
@@ -3839,6 +3907,17 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:b9773e7656": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "gods will and tells the",
+     "assembly about gods faithfulness"
+    ]
+   }
   }
  },
  "PSA.43": {
@@ -3856,6 +3935,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "mainIdeas:1:df1284f34f": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "he asks god to send"
+    ]
+   }
   }
  },
  "PSA.45": {
@@ -3966,6 +4055,26 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "mainIdeas:1:6836230804": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "god at all times and pour out their hearts to him"
+    ]
+   }
+  },
+  "mainIdeas:2:f952ff00c1": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "both belong to god who"
+    ]
+   }
   }
  },
  "PSA.64": {
@@ -4020,6 +4129,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:6679068314": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "god to pull him out of the"
+    ]
+   }
   }
  },
  "PSA.70": {
@@ -4040,6 +4159,19 @@
    "matches": {
     "OriginalGuide": [
      "his own poverty and need"
+    ]
+   }
+  },
+  "mainIdeas:1:3ac95459da": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "be turned back in disgrace"
+    ],
+    "OriginalGuide": [
+     "mock him be turned back"
     ]
    }
   }
@@ -4112,6 +4244,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:2:84fac2837f": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "PSA.79": {
@@ -4277,6 +4414,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:2:54b5985901": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "the lord looks down from"
+    ],
+    "OriginalGuide": [
+     "the prayers of the destitute"
+    ]
+   }
   }
  },
  "PSA.107": {
@@ -4329,6 +4479,11 @@
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
   },
   "themes.summary:0:2ceb0e2a9c": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:0:cb9f642ae9": {
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
@@ -4563,6 +4718,16 @@
      "idols of silver and gold"
     ]
    }
+  },
+  "themes.summary:1:87b7f3fa24": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "does whatever he wants in"
+    ]
+   }
   }
  },
  "PSA.136": {
@@ -4577,6 +4742,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:2:d63b5c4cc8": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "the psalmist thanks god for"
+    ]
+   }
   }
  },
  "PSA.140": {
@@ -4690,6 +4865,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:1:cfcd3828ec": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "a boundary they cannot cross"
+    ]
+   }
   }
  },
  "PSA.149": {
@@ -4863,6 +5048,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:1:e3b83a7e5e": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "it opens the door to"
+    ]
+   }
   }
  },
  "PRO.30": {
@@ -4913,6 +5108,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:0:c26bc3634c": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "the woman warns the"
+    ],
+    "OriginalGuide": [
+     "of jerusalem not to stir up"
+    ]
+   }
   }
  },
  "SNG.5": {
@@ -5583,6 +5791,17 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:0:b225a4914c": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "job says he made a pact with his own eyes not to",
+     "at a young woman"
+    ]
+   }
   }
  },
  "JOL.1": {
@@ -5818,6 +6037,22 @@
      "a well watered tree"
     ]
    }
+  },
+  "mainIdeas:2:be50c5fcf7": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "the lord watches over the way of the righteous"
+    ],
+    "EverydayScripture": [
+     "the way of the righteous"
+    ],
+    "OriginalGuide": [
+     "while the lord watches over the way of the righteous"
+    ]
+   }
   }
  },
  "PSA.18": {
@@ -5894,6 +6129,16 @@
      "would know the lord alone is most high over all the earth"
     ]
    }
+  },
+  "mainIdeas:2:0b9113b4c6": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "the psalmist asks god to"
+    ]
+   }
   }
  },
  "PSA.91": {
@@ -5947,6 +6192,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:2:4a591e8eba": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "the lord is coming to"
+    ]
+   }
   }
  },
  "PSA.99": {
@@ -6004,6 +6259,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:1:7e364d612c": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "PSA.113": {
@@ -6057,6 +6317,16 @@
     "OriginalGuide": [
      "the lord the maker of heaven and earth",
      "toward the hills and"
+    ]
+   }
+  },
+  "themes.summary:2:8af71dc322": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "the one who guards israel never dozes"
     ]
    }
   }
@@ -9284,6 +9554,11 @@
      "it belong to the lord"
     ]
    }
+  },
+  "themes.summary:0:8d90b46f08": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "PSA.92": {
@@ -9372,6 +9647,11 @@
      "rejected stone becoming the cornerstone"
     ]
    }
+  },
+  "themes.summary:0:cacd548bc0": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "PSA.123": {
@@ -10283,6 +10563,16 @@
     "OriginalGuide": [
      "life or what will happen after",
      "good for a person"
+    ]
+   }
+  },
+  "mainIdeas:2:a38eaad61d": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "know what is best or what"
     ]
    }
   }
@@ -11847,6 +12137,109 @@
      "to handle the truth carefully"
     ]
    }
+  }
+ },
+ "PSA.41": {
+  "themes.summary:1:fd27ba3c19": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "a trusted friend who shared",
+     "has turned against him"
+    ]
+   }
+  }
+ },
+ "PSA.90": {
+  "themes.summary:1:76c4ac6ed4": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "PSA.137": {
+  "mainIdeas:2:4036429f66": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "the psalm ends with a"
+    ]
+   }
+  }
+ },
+ "PSA.145": {
+  "mainIdeas:2:cc2f68efb6": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "to those who call sincerely and"
+    ]
+   }
+  }
+ },
+ "PRO.29": {
+  "themes.summary:0:4b1c7da472": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {}
+  }
+ },
+ "SNG.3": {
+  "themes.summary:2:5a8769928c": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "marriage as a joyful public"
+    ]
+   }
+  }
+ },
+ "SNG.6": {
+  "themes.summary:0:14f9fe07cd": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "that she and her beloved belong to each other"
+    ]
+   }
+  }
+ },
+ "JOB.15": {
+  "themes.summary:0:1e3345d032": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "eliphaz tells job that his own mouth"
+    ]
+   }
+  }
+ },
+ "JOB.22": {
+  "themes.summary:2:71e82b4743": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "JOB.28": {
+  "themes.summary:2:abb2c54014": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {}
   }
  }
 }

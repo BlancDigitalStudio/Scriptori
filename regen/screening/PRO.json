@@ -24,23 +24,6 @@
     },
     "maxSeqSimToOriginal": 0.25,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Verse 17 describes the strange woman as someone who has walked away from the partner of her youth and forgotten the covenant she made before God.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the partner of her youth and",
-      "the covenant she made before god"
-     ],
-     "EverydayScripture": [
-      "woman as someone who"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.19,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -76,22 +59,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Verses 11-12 tell the son not to resent the LORD's correction, because God corrects the people he loves, like a father with a son he delights in.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "son he delights in"
-     ],
-     "OriginalGuide": [
-      "a son he delights in"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
@@ -159,34 +126,7 @@
   ]
  },
  "8": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Verse 27 says Wisdom was already there when the LORD set the heavens in place and marked out a circle over the deep waters.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "set the heavens in place"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.57,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Verse 35 says whoever finds Wisdom finds life and gains the LORD's favor, while verse 36 says hating her amounts to loving death.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "whoever finds wisdom finds life and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.16,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Creation"
   ],
@@ -455,19 +395,6 @@
   "flags": [
    {
     "field": "keyTakeaways",
-    "index": 1,
-    "text": "No one can honestly claim to have made their own heart pure. That humbling truth leaves every person needing God's mercy, which Christians see fully offered in Jesus.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "no one can honestly claim"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
     "index": 2,
     "text": "Things gained through deceit may taste sweet at first but turn bitter later, like a mouthful that ends up full of gravel.",
     "risk": "needs_review",
@@ -516,24 +443,8 @@
   ]
  },
  "22": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Verse 1 says a good reputation and the respect of others are worth more than piles of silver and gold.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "and the respect of others are worth more than"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.65,
-    "kjvQuote": []
-   }
-  ],
-  "themeTitlesSameAsOriginal": [
-   "Reputation"
-  ],
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -552,44 +463,17 @@
       "sprout wings and fly off"
      ],
      "OriginalGuide": [
-      "exhausting oneself for wealth",
-      "sprout wings and fly"
+      "sprout wings and fly",
+      "exhausting oneself for wealth"
      ]
     },
     "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Verse 18 reassures people who keep revering the LORD that a real future lies ahead and their hope will not be cut off.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "hope will not be cut off"
-     ],
-     "OriginalGuide": [
-      "their hope will not be cut off"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Verse 32 warns that wine may look inviting at first, but in the end it bites like a poisonous snake.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "in the end it bites like a"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.54,
-    "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Envy"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",
@@ -629,19 +513,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.21,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Verse 20 says that just as a fire goes out without wood, quarrels die down when nobody keeps spreading gossip.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a fire goes out without"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.15,
     "kjvQuote": []
    }
   ],
@@ -686,14 +557,14 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Covering up our sins leads nowhere good, but admitting them and actually leaving them behind opens the door to mercy. Honest confession to God is a step anyone can take today, however long something has been hidden.",
+    "text": "Hiding wrongdoing keeps a person stuck, while owning up to it and turning away from it opens the door to compassion, which makes honest confession a practical step and not just a painful one.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "opens the door to mercy"
+      "it opens the door to"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    },
    {
@@ -703,22 +574,6 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Verse 1 pictures guilty people running away when no one is chasing them, while the righteous stand as bold as a lion.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "as bold as a lion"
-     ],
-     "OriginalGuide": [
-      "while the righteous stand"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.59,
     "kjvQuote": []
    }
   ],
@@ -736,14 +591,10 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Verse 25 says being controlled by what people think sets a trap, but trusting the LORD keeps a person safe.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "but trusting the lord keeps a person safe"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.67,
+    "text": "Being terrified of what other people think sets a trap for us, but leaning on the LORD puts a person somewhere safe.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.58,
     "kjvQuote": []
    }
   ],
@@ -775,23 +626,6 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Verses 8-9 urge King Lemuel to speak up and judge fairly for people who cannot speak for themselves, especially the poor and needy.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "who cannot speak for themselves",
-      "speak up and judge fairly"
-     ],
-     "OriginalGuide": [
-      "for people who cannot speak for themselves"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.52,
     "kjvQuote": []
    }
   ],

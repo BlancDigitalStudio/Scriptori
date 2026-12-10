@@ -24,3 +24,4 @@
 - DAN 6:24, HOS 2, 9, 13:16, JOL 3:8, AMO 7:17: new takeaways name hard content. NT links: HOS 1:10, 11:1, AMO 9:11-12, JON 2-3.
 - EZK 9, 16, 23 hard-imagery takeaways; EZK 38-39 neutral note on readings; EZK 34, 36, 43, 47 NT links.
 - PSA 143 Paul echo + cross link; PSA 149 sword passage tone; MAT 19 v9 exception not mentioned.
+- PSA 79 takeaway (Jesus: pray for enemies); JOB 9 takeaway (Jesus as the go-between) — theological glance.

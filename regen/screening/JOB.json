@@ -109,42 +109,13 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Job answers Eliphaz that his grief would outweigh the sand of the sea, which is why his words have been so rash and wild.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "outweigh the sand of the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Job begs God to end his life, taking comfort only in knowing he has never denied the words of the Holy One.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "denied the words of the holy one"
-     ],
-     "OriginalGuide": [
-      "denied the words of the holy one"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "Job compares his friends to streams that dry up when travelers need them most, and he challenges them to show him exactly where he has done wrong.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "streams that dry up",
-      "friends to streams that"
+      "friends to streams that",
+      "streams that dry up"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -212,17 +183,14 @@
    {
     "field": "keyTakeaways",
     "index": 4,
-    "text": "Job longs for a go-between who could stand between him and God and lay a hand on both. For Christians, that ache points ahead to Jesus, whom the New Testament calls the one mediator between God and people.",
+    "text": "Job longs for someone who could stand between himself and God and make the meeting fair. The Bible later shows Jesus as that go-between, so Christians see an answer to Job's longing there.",
     "risk": "elevated",
     "matches": {
-     "EverydayScripture": [
-      "stand between him and god"
-     ],
      "OriginalGuide": [
-      "who could stand between him and god and"
+      "longs for someone who could stand between himself and god"
      ]
     },
-    "maxSeqSimToOriginal": 0.34,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
@@ -339,14 +307,16 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Job declares that even if God kills him he will still trust him, while continuing to defend his own ways before him.",
-    "risk": "needs_review",
+    "text": "Job says he will keep hoping in God even if God kills him, and he is sure he can face God because he is no fraud.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "even if god kills him"
+      "job says he will keep hoping in god",
+      "even if god kills him",
+      "in god even if"
      ]
     },
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.38,
     "kjvQuote": []
    }
   ],
@@ -387,14 +357,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Eliphaz tells Job that he does not need to condemn him, because Job's own mouth and lips already testify against him.",
+    "text": "Eliphaz tells Job that his own mouth gives him away, arguing that the sly, foolish things he says are proof enough against him.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "eliphaz tells job that"
+      "eliphaz tells job that his own mouth"
      ]
     },
-    "maxSeqSimToOriginal": 0.56,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],
@@ -430,14 +400,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Job asks where his hope could possibly be when the grave is the only house he expects and darkness is his bed.",
+    "text": "Job feels his future shrinking to the grave and the worm, and he asks who could possibly see any hope left in his situation.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "job asks where his hope could"
+      "who could possibly see any hope"
      ]
     },
-    "maxSeqSimToOriginal": 0.37,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    }
   ],
@@ -553,19 +523,6 @@
     },
     "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Zophar claims the triumph of the wicked is short and their joy lasts only a moment, even if their pride reaches the clouds.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the triumph of the wicked is"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -608,14 +565,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Eliphaz urges Job to get to know God and be at peace with him, promising that good will come to him as a result.",
-    "risk": "elevated",
+    "text": "Eliphaz urges Job to get to know God and be at peace with him, to take in his teaching, and to turn back and clear wrongdoing out of his home.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
       "god and be at peace with him"
      ]
     },
-    "maxSeqSimToOriginal": 0.6,
+    "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
    }
   ],
@@ -653,24 +610,7 @@
   ]
  },
  "24": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Job describes people who drive off the orphan's donkey and take a widow's ox as security for a debt.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the orphans donkey and take"
-     ],
-     "OriginalGuide": [
-      "the orphans donkey and take"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.65,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -728,23 +668,6 @@
     },
     "maxSeqSimToOriginal": 0.59,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Job says all these wonders are only the edges of God's ways, and asks who could ever understand the thunder of his power.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "understand the thunder of his power"
-     ],
-     "OriginalGuide": [
-      "only the edges of",
-      "wonders are only the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.62,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -787,14 +710,10 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The poem ends with God telling people that fearing the Lord is wisdom and turning away from evil is understanding.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "the lord is wisdom and turning away from evil is understanding"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.68,
+    "text": "Only God knows where wisdom lives, and he tells people that honoring him is wisdom itself and that turning from evil is what understanding looks like.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],
@@ -888,18 +807,15 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Job says he made a covenant with his eyes not to look with desire at a young woman.",
+    "text": "Job says he made a pact with his own eyes not to stare at a young woman, and he calls curses on himself if his heart ever wandered or he betrayed a neighbor.",
     "risk": "elevated",
     "matches": {
-     "NIV": [
-      "eyes not to look"
-     ],
      "OriginalGuide": [
-      "job says he made a",
+      "job says he made a pact with his own eyes not to",
       "at a young woman"
      ]
     },
-    "maxSeqSimToOriginal": 0.81,
+    "maxSeqSimToOriginal": 0.62,
     "kjvQuote": []
    }
   ],
@@ -997,22 +913,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Elihu says God is mighty yet despises no one, refusing to keep the wicked alive while giving the poor what is rightfully theirs.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "keep the wicked alive"
-     ],
-     "OriginalGuide": [
-      "god is mighty yet despises no one"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
     "kjvQuote": []
    }
   ],
@@ -1116,19 +1016,6 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Defending ourselves does not require accusing God. The LORD asks Job whether he would condemn God just so he could look right.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "asks job whether he would"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Job admits he is of little account, wonders how he could answer, and puts his hand over his mouth.",
@@ -1157,14 +1044,20 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "God says that if no one dares to stir up Leviathan, no one can stand against its Maker, who owns everything under heaven.",
-    "risk": "needs_review",
+    "text": "God says no one is fierce enough to rouse Leviathan, so no one can stand against God himself, who owes nothing to anyone because everything under heaven is his.",
+    "risk": "elevated",
     "matches": {
+     "NIV": [
+      "no one is fierce enough to rouse"
+     ],
      "OriginalGuide": [
-      "leviathan no one can stand against"
+      "no one is fierce enough to rouse leviathan",
+      "no one can stand against",
+      "because everything under heaven",
+      "god says no one"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.62,
     "kjvQuote": []
    },
    {

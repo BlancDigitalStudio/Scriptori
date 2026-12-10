@@ -1,20 +1,6 @@
 {
  "1": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "In verse 5 the woman tells the women of Jerusalem that although the sun has darkened her skin, she is still lovely.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the woman tells the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -27,17 +13,17 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "In verse 7 the woman urges the young women of Jerusalem not to awaken love before the right time comes.",
-    "risk": "elevated",
+    "text": "The woman warns the young women of Jerusalem not to stir up romance until the right moment, as if love should be allowed to wake on its own.",
+    "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "awaken love before the"
+      "the woman warns the"
      ],
      "OriginalGuide": [
-      "the woman urges the"
+      "of jerusalem not to stir up"
      ]
     },
-    "maxSeqSimToOriginal": 0.61,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    },
    {
@@ -62,17 +48,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Verse 11 calls the women of Zion to come and see King Solomon wearing the crown his mother gave him on his wedding day.",
-    "risk": "elevated",
+    "text": "The wedding procession of King Solomon, with its costly carriage and a crown from his mother, shows marriage as a joyful public occasion.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "king solomon wearing the crown"
-     ],
      "OriginalGuide": [
-      "see king solomon wearing the crown his mother gave him on his"
+      "marriage as a joyful public"
      ]
     },
-    "maxSeqSimToOriginal": 0.78,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],
@@ -122,19 +105,18 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "In verse 3 the woman says she belongs to her beloved and he belongs to her, even while he is away in his garden.",
+    "text": "The woman states that she and her beloved belong to each other, and she describes him as someone who spends his time among the lilies.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "she belongs to her beloved and"
+      "that she and her beloved belong to each other"
      ]
     },
-    "maxSeqSimToOriginal": 0.62,
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Mutual Belonging",
    "Beauty"
   ],
   "sources": [
