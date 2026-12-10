@@ -52,19 +52,6 @@
  "3": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Jesus heals a man's withered hand in the synagogue on the Sabbath, grieved by his critics' hard hearts, and the Pharisees begin plotting with the Herodians to destroy him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "begin plotting with the herodians"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Jesus looked around at the synagogue crowd with anger and sorrow because they cared more about catching him breaking the Sabbath than about a man with a withered hand.",
@@ -109,21 +96,7 @@
   ]
  },
  "5": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "When messengers say Jairus' daughter has died, Jesus tells Jairus to keep believing, then takes the girl by the hand and raises her to life.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "takes the girl by the hand and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Faith"
   ],
@@ -181,20 +154,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Jesus openly predicts that he will suffer, be killed, and rise again, rebukes Peter for resisting this, and tells anyone who wants to follow him to deny themselves and take up their cross.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "suffer be killed and rise again",
-      "anyone who wants to follow him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "When Jesus asked his followers who they believed he was, Peter answered that he is the Christ, the long-awaited anointed one.",
@@ -213,19 +172,6 @@
  },
  "9": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "On a high mountain Jesus is transfigured before Peter, James, and John, Moses and Elijah appear with him, and a voice from a cloud tells the disciples to listen to Jesus, God's beloved Son.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "the disciples to listen to jesus"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -261,8 +207,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "through a needles eye",
-      "to enter gods kingdom"
+      "to enter gods kingdom",
+      "through a needles eye"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -432,20 +378,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Jesus sends his disciples into all the world to preach the good news, is taken up to heaven, and the disciples go out preaching while the Lord works with them.",
+    "text": "In the longer ending, Jesus tells the eleven to take the good news to everyone, then is taken up to heaven, and the disciples go out and preach everywhere.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "preach the good news"
-     ],
-     "EverydayScripture": [
-      "jesus sends his disciples into"
+      "the good news to"
      ],
      "OriginalGuide": [
-      "the lord works with them"
+      "the disciples go out and preach everywhere"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    }
   ],

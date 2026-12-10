@@ -52,21 +52,7 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Paul and Apollos are only servants, one planting and one watering while God makes things grow, and everyone must build carefully on Jesus Christ, the one foundation, because each person's work will be tested.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "each persons work will be"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -90,14 +76,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul is shocked that a man in the church is living with his father's wife while the congregation is proud instead of grieving, and he tells them to remove the man.",
+    "text": "Paul is shocked that the Corinthian church is proud instead of grieving over a man living with his father's wife, and he tells them to deal with him decisively.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "living with his fathers wife"
+      "a man living with his fathers wife"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    },
    {
@@ -150,24 +136,7 @@
   ]
  },
  "7": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Because the time is short, Paul counsels that staying unmarried can allow undivided devotion to the Lord, though he says marrying is not a sin.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "undivided devotion to the lord"
-     ],
-     "OriginalGuide": [
-      "undivided devotion to the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.5,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Marriage",
    "Undivided Devotion"
@@ -206,14 +175,17 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Even so, Paul chose not to use that right, preaching free of charge and becoming a servant to all kinds of people so that he might win some.",
+    "text": "Paul says he gave up his right to be paid and made himself a servant to everyone, fitting in with Jews, those under the law, outsiders and the weak, so that he could win as many as possible.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "win as many as possible"
+     ],
      "OriginalGuide": [
-      "to all kinds of people so that"
+      "win as many as possible"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    },
    {
@@ -296,17 +268,21 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Paul passes on Jesus' words about the bread and cup on the night he was betrayed, and calls believers to examine themselves and wait for one another.",
+    "text": "Paul reminds the church what Jesus did on the night he was betrayed with the bread and cup, and warns them to examine themselves and wait for each other when they share the meal.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "on the night he was betrayed"
+      "on the night he was betrayed",
+      "wait for each other"
      ],
      "EverydayScripture": [
-      "believers to examine themselves and"
+      "to examine themselves and"
+     ],
+     "OriginalGuide": [
+      "the bread and cup and"
      ]
     },
-    "maxSeqSimToOriginal": 0.52,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    }
   ],
@@ -372,14 +348,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul encourages the Corinthians to pursue love and spiritual gifts, especially prophecy, because understandable speech strengthens the church while uninterpreted tongues benefit mainly the speaker.",
+    "text": "Paul urges the Corinthians to pursue love and to value speech that everyone can understand, since a message in an unknown language helps the church only if someone explains it.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "paul encourages the corinthians to"
+      "paul urges the corinthians to"
+     ],
+     "OriginalGuide": [
+      "in an unknown language"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    }
   ],

@@ -40,19 +40,18 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Paul says believers should not let anyone judge them over food, festivals or Sabbaths, or push angel worship and strict rules, because such rules look wise but cannot tame sinful desires.",
+    "text": "Paul tells the Colossians not to let anyone pressure them over food, festivals or humble-looking rituals, because these were only shadows of Christ and cannot change the heart.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "not let anyone judge"
+     "EverydayScripture": [
+      "not to let anyone"
      ],
      "OriginalGuide": [
-      "let anyone judge them",
-      "not let anyone judge",
-      "look wise but cannot"
+      "not to let anyone",
+      "cannot change the heart"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    }
   ],

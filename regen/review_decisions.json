@@ -583,6 +583,24 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage: overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "mainIdeas:1:97a6f3cd37": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "should ask god who gives generously",
+     "to take pride in"
+    ],
+    "EverydayScripture": [
+     "ask god who gives generously"
+    ],
+    "OriginalGuide": [
+     "own desires not from god",
+     "ask god who gives"
+    ]
+   }
   }
  },
  "JAS.3": {
@@ -6445,6 +6463,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:2:c0ffb04d04": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "the good news to"
+    ],
+    "OriginalGuide": [
+     "the disciples go out and preach everywhere"
+    ]
+   }
   }
  },
  "PSA.29": {
@@ -6930,6 +6961,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:546093759e": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "JHN.4": {
@@ -7003,6 +7039,16 @@
     ],
     "OriginalGuide": [
      "jesus calls himself the light of the world and"
+    ]
+   }
+  },
+  "mainIdeas:0:e4fe8d2e3d": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "a woman caught in adultery"
     ]
    }
   }
@@ -7227,6 +7273,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:1:f0d19c8310": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "at the end of the age"
+    ],
+    "EverydayScripture": [
+     "end of the age"
+    ]
+   }
   }
  },
  "MAT.14": {
@@ -7368,6 +7427,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "mainIdeas:2:5314b35877": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "of all nations and promises"
+    ]
+   }
   }
  },
  "LUK.1": {
@@ -7375,6 +7444,29 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:0:e8fcac5c38": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "an orderly account for"
+    ],
+    "EverydayScripture": [
+     "priest zechariah and his wife elizabeth"
+    ]
+   }
+  },
+  "themes.summary:1:e861052790": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "herself the lords servant and"
+    ]
+   }
   }
  },
  "LUK.3": {
@@ -7382,6 +7474,20 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:2:ccd6223171": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "on him like a dove",
+     "all the way back to"
+    ],
+    "OriginalGuide": [
+     "the spirit comes down on"
+    ]
+   }
   }
  },
  "LUK.4": {
@@ -7430,6 +7536,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:2:d686ae4565": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "to enter the narrow door"
+    ]
+   }
   }
  },
  "LUK.14": {
@@ -7814,6 +7930,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:0:a03c92a031": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "to pay close attention to"
+    ]
+   }
   }
  },
  "HEB.3": {
@@ -7860,6 +7986,17 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:2:687650d225": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "the soul because jesus has",
+     "gone ahead into gods presence"
+    ]
+   }
   }
  },
  "HEB.8": {
@@ -8053,6 +8190,12 @@
      "the fifth seal reveals"
     ]
    }
+  },
+  "themes.summary:0:474d79ebc1": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {}
   }
  },
  "REV.8": {
@@ -8182,6 +8325,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:0:0e54cf3294": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "REV.15": {
@@ -8308,6 +8456,22 @@
    "matches": {
     "OriginalGuide": [
      "the names of israels twelve tribes and"
+    ]
+   }
+  },
+  "mainIdeas:2:f58d331ae4": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "in the lambs book of life"
+    ],
+    "EverydayScripture": [
+     "angel shows john the"
+    ],
+    "OriginalGuide": [
+     "needs no temple or sun"
     ]
    }
   }
@@ -8536,6 +8700,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "mainIdeas:2:8bdf851203": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "of the son of man"
+    ],
+    "EverydayScripture": [
+     "then warns his disciples about the"
+    ]
+   }
   }
  },
  "LUK.19": {
@@ -8614,6 +8791,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:0:fa5c539205": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "a man living with his fathers wife"
+    ]
+   }
   }
  },
  "1CO.7": {
@@ -8640,6 +8827,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:7cf63b76e6": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "win as many as possible"
+    ],
+    "OriginalGuide": [
+     "win as many as possible"
+    ]
+   }
   }
  },
  "1CO.10": {
@@ -8664,6 +8864,23 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:2:acd4b8ba09": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "on the night he was betrayed",
+     "wait for each other"
+    ],
+    "EverydayScripture": [
+     "to examine themselves and"
+    ],
+    "OriginalGuide": [
+     "the bread and cup and"
+    ]
+   }
   }
  },
  "1CO.12": {
@@ -8683,6 +8900,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:0:7eb80b4e0f": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "paul urges the corinthians to"
+    ],
+    "OriginalGuide": [
+     "in an unknown language"
+    ]
+   }
   }
  },
  "1CO.16": {
@@ -8748,6 +8978,20 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:1:b9c8b11804": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "god who raises the dead"
+    ],
+    "OriginalGuide": [
+     "the god who raises the dead",
+     "to stop relying on himself and"
+    ]
+   }
   }
  },
  "2CO.2": {
@@ -8755,6 +8999,17 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:5823fae9c5": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "the church to forgive and comfort",
+     "forgive and comfort the man"
+    ]
+   }
   }
  },
  "2CO.3": {
@@ -8798,6 +9053,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:8fb3263738": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "paul encourages the corinthians to"
+    ],
+    "OriginalGuide": [
+     "the corinthians to finish"
+    ]
+   }
   }
  },
  "2CO.9": {
@@ -8829,6 +9097,20 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:2:268b058eae": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "not to let anyone"
+    ],
+    "OriginalGuide": [
+     "not to let anyone",
+     "cannot change the heart"
+    ]
+   }
   }
  },
  "COL.3": {
@@ -8969,6 +9251,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "mainIdeas:2:bc6cc01ee0": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "paul urges the philippians to live"
+    ]
+   }
   }
  },
  "PHP.4": {
@@ -9220,6 +9512,20 @@
      "many peoples nations languages and kings"
     ]
    }
+  },
+  "themes.summary:2:ddf3ecf726": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "many peoples nations languages and kings"
+    ],
+    "OriginalGuide": [
+     "many peoples nations languages and kings",
+     "john is told he must"
+    ]
+   }
   }
  },
  "REV.12": {
@@ -9277,6 +9583,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:951e33c96a": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "thanks god for their"
+    ],
+    "OriginalGuide": [
+     "it is gods power to save"
+    ]
+   }
   }
  },
  "ROM.3": {
@@ -9429,6 +9748,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "mainIdeas:1:e7898a8dc8": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "belong to the lord"
+    ],
+    "EverydayScripture": [
+     "paul reminds the romans that"
+    ]
+   }
   }
  },
  "ROM.15": {
@@ -9644,6 +9976,18 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "themes.summary:2:d2a482ce8b": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "beside him and gave him strength",
+     "and gave him strength so",
+     "when everyone deserted paul"
+    ]
+   }
   }
  },
  "TIT.1": {
@@ -9663,6 +10007,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "keyTakeaways:3:a5ef36be8f": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "believers to say no to"
+    ]
+   }
   }
  },
  "TIT.3": {
@@ -10049,6 +10403,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "mainIdeas:2:68530277f3": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "over everything for the church"
+    ]
+   }
   }
  },
  "PSA.104": {
@@ -11407,6 +11771,82 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "MAT.19": {
+  "themes.summary:0:c1f60502df": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "apart what god has joined"
+    ]
+   }
+  }
+ },
+ "LUK.5": {
+  "mainIdeas:1:c3ea9197e1": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "jesus heals a man"
+    ],
+    "OriginalGuide": [
+     "a man covered with leprosy",
+     "him his sins are forgiven",
+     "heals a paralyzed man"
+    ]
+   }
+  }
+ },
+ "JHN.14": {
+  "mainIdeas:1:ce361ad1e8": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "he himself is the way"
+    ]
+   }
+  }
+ },
+ "GAL.2": {
+  "mainIdeas:2:ed92338734": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "the son of god who loved"
+    ],
+    "EverydayScripture": [
+     "the son of god who loved"
+    ],
+    "OriginalGuide": [
+     "is lived by trusting the son of god who loved",
+     "the son of god who loved him",
+     "made right with god"
+    ]
+   }
+  }
+ },
+ "2TI.2": {
+  "mainIdeas:2:d1876009d5": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "paul tells timothy to"
+    ],
+    "OriginalGuide": [
+     "to handle the truth carefully"
+    ]
+   }
   }
  }
 }

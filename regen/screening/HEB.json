@@ -32,34 +32,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The writer warns readers not to drift from the message of salvation, which the Lord first spoke, eyewitnesses passed on, and God confirmed with miracles and gifts of the Spirit.",
+    "text": "The writer urges readers to pay close attention to the message about Jesus, since it was first spoken by the Lord and backed up by God with miracles, so neglecting it would be foolish.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "miracles and gifts of the"
-     ],
      "EverydayScripture": [
-      "warns readers not to"
-     ],
-     "OriginalGuide": [
-      "from the message of salvation"
+      "to pay close attention to"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Because God's children share flesh and blood, Jesus became fully human too, so that by dying he could break the devil's power over death.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "could break the devils power over death",
-      "flesh and blood jesus became"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.8,
+    "maxSeqSimToOriginal": 0.15,
     "kjvQuote": []
    },
    {
@@ -176,17 +156,15 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "God's promise and his oath give refugees strong comfort, and hope becomes an anchor for the soul that reaches into God's presence, where Jesus has gone ahead.",
+    "text": "Believers who have run to God for safety can hold his promise as a steady anchor for the soul, because Jesus has already gone ahead into God's presence as priest.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "an anchor for the soul"
-     ],
      "OriginalGuide": [
-      "jesus has gone ahead"
+      "the soul because jesus has",
+      "gone ahead into gods presence"
      ]
     },
-    "maxSeqSimToOriginal": 0.47,
+    "maxSeqSimToOriginal": 0.44,
     "kjvQuote": []
    }
   ],
@@ -241,20 +219,6 @@
  },
  "8": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Jesus mediates a better covenant, and Jeremiah's promise of a new covenant, with God's laws written on hearts and sins forgotten, shows the first covenant was growing old.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "jesus mediates a better covenant",
-      "promise of a new covenant"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -382,19 +346,6 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The patriarchs died without receiving the promises, living as strangers on earth because they looked ahead to a better country and a city God prepared.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "country and a city god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -408,19 +359,6 @@
  },
  "12": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Believers have come not to terrifying Mount Sinai but to the heavenly Jerusalem and Jesus, so they must not refuse God's voice but worship him with reverence in an unshakable kingdom.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "believers have come not to terrifying"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 2,

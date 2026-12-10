@@ -51,21 +51,7 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "John says the coming one will clear his threshing floor, storing the wheat in his barn and burning the chaff in a fire that cannot be put out.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "will clear his threshing floor"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.14,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Repentance"
   ],
@@ -325,7 +311,7 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Jesus explains that at the end of the age his angels will gather everything evil out of his kingdom, like weeds burned in a fire, while the righteous shine like the sun.",
+    "text": "Jesus explains that at the end of the age his angels will pull out everything evil from his kingdom, while the righteous shine in the Father's kingdom.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -335,7 +321,7 @@
       "end of the age"
      ]
     },
-    "maxSeqSimToOriginal": 0.22,
+    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
    },
    {
@@ -372,19 +358,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Seeing the huge crowd that followed him, Jesus is moved with compassion and heals their sick, then feeds them when his disciples want to send them away.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "want to send them away"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.16,
     "kjvQuote": []
    }
   ],
@@ -535,17 +508,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Because a husband and wife become one, Jesus says no one should split apart what God has joined, explaining that Moses permitted divorce because of hard hearts.",
+    "text": "Jesus says that from creation God made two people into one flesh, so no human should split apart what God has joined.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "a husband and wife"
-     ],
      "OriginalGuide": [
       "apart what god has joined"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    }
   ],
@@ -559,24 +529,7 @@
   ]
  },
  "20": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "On the road to Jerusalem Jesus again predicts his betrayal, crucifixion and resurrection, then corrects the mother of James and John when she asks for places of honor for her sons.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the mother of james and"
-     ],
-     "EverydayScripture": [
-      "the mother of james and john"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Servant Leadership"
   ],
@@ -792,20 +745,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "On a mountain in Galilee the risen Jesus, who has all authority, sends the eleven to teach all nations and promises to be with them always, to the end of the age.",
+    "text": "The eleven disciples meet Jesus on a mountain in Galilee, where some worship and some doubt, and he sends them to make followers of all nations and promises to stay with them.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the end of the age"
-     ],
-     "EverydayScripture": [
-      "end of the age"
-     ],
      "OriginalGuide": [
-      "all nations and promises"
+      "of all nations and promises"
      ]
     },
-    "maxSeqSimToOriginal": 0.27,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {

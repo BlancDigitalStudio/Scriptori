@@ -42,14 +42,17 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Timothy is told to handle the truth carefully, avoid empty quarrels like those of Hymenaeus and Philetus, pursue purity, and gently correct opponents in hope that they will recover.",
-    "risk": "elevated",
+    "text": "Paul tells Timothy to remind the church to avoid pointless word battles, to handle the truth carefully, to keep away from harmful talk, and to correct opponents with gentleness.",
+    "risk": "needs_review",
     "matches": {
+     "EverydayScripture": [
+      "paul tells timothy to"
+     ],
      "OriginalGuide": [
-      "timothy is told to handle the truth carefully avoid"
+      "to handle the truth carefully"
      ]
     },
-    "maxSeqSimToOriginal": 0.59,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    }
   ],
@@ -122,17 +125,16 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "When every human supporter left him at his first hearing, the Lord stood beside him and strengthened him, so the message reached the nations and Paul was saved from the lion's mouth.",
+    "text": "When everyone deserted Paul at his first hearing, the Lord stayed beside him and gave him strength so the message reached the nations, and Paul trusts him for safe rescue.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "from the lions mouth"
-     ],
      "OriginalGuide": [
-      "the lord stood beside him and"
+      "beside him and gave him strength",
+      "and gave him strength so",
+      "when everyone deserted paul"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    }
   ],

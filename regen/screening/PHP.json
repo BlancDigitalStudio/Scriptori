@@ -43,17 +43,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Paul urges the Philippians to live out their salvation without grumbling, shining like lights in a crooked world, and he praises Timothy and Epaphroditus as selfless coworkers.",
+    "text": "Paul urges the Philippians to live out their faith without grumbling, and tells them he plans to send Timothy and has already sent Epaphroditus, who nearly died serving Christ's work.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
       "paul urges the philippians to live"
-     ],
-     "OriginalGuide": [
-      "to live out their salvation"
      ]
     },
-    "maxSeqSimToOriginal": 0.27,
+    "maxSeqSimToOriginal": 0.21,
     "kjvQuote": []
    },
    {
@@ -80,21 +77,7 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Weeping, Paul contrasts people who live for their appetites with believers whose citizenship is in heaven and who wait for Christ to transform their weak bodies.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "citizenship is in heaven and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Perseverance",
    "Heavenly Citizenship"

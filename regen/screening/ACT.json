@@ -13,25 +13,6 @@
     },
     "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Verse 8 has Jesus telling his followers they will receive power from the Spirit and be his witnesses, starting in Jerusalem and reaching the ends of the earth.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the ends of the earth"
-     ],
-     "EverydayScripture": [
-      "the ends of the earth"
-     ],
-     "OriginalGuide": [
-      "the ends of the earth"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -261,19 +242,6 @@
     },
     "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Believers from Cyprus and Cyrene tell the Greeks in Antioch about the Lord Jesus, and a great number turn to him, carrying the message beyond Jewish listeners.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "believers from cyprus and cyrene"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -338,8 +306,8 @@
       "lame from birth and"
      ],
      "EverydayScripture": [
-      "to worship paul and barnabas",
-      "lystra paul heals a man"
+      "lystra paul heals a man",
+      "to worship paul and barnabas"
      ],
      "OriginalGuide": [
       "to the living creator"
@@ -492,22 +460,6 @@
  },
  "18": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul travels on through Ephesus and Jerusalem to Antioch and then strengthens churches in Galatia, while Priscilla and Aquila explain the way of God more fully to the gifted teacher Apollos.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the way of god more"
-     ],
-     "OriginalGuide": [
-      "priscilla and aquila explain the way"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 1,
@@ -703,21 +655,7 @@
   ]
  },
  "24": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Paul calmly answers that the charges cannot be proven, saying he worships Israel's God as a follower of the Way, as he calls the Jesus movement, and shares the hope of resurrection.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "as a follower of the way"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.19,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Integrity"
   ],

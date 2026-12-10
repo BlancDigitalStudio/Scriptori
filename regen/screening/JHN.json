@@ -29,22 +29,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Asked for a sign, Jesus tells the Jewish leaders that if this temple is destroyed he will raise it in three days, which his disciples later understood to mean his own body.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "raise it in three days"
-     ],
-     "EverydayScripture": [
-      "is destroyed he will raise it"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Verse 11 calls the water turned into wine the beginning of Jesus' signs, where he showed his glory and his disciples came to believe in him.",
@@ -73,18 +57,17 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Jesus says he must be lifted up like the serpent Moses raised, because God so loved the world that everyone who believes in his Son may have eternal life.",
-    "risk": "needs_review",
+    "text": "Jesus tells Nicodemus that the Son of Man must be lifted up and that God sent his Son out of love to rescue the world, and that people turn from the light when their actions are bad.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "god so loved the world that",
-      "that everyone who believes in"
+      "the son of man must be lifted up"
      ],
      "EverydayScripture": [
-      "god so loved the world that"
+      "the son of man must be lifted up"
      ]
     },
-    "maxSeqSimToOriginal": 0.4,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    },
    {
@@ -268,14 +251,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Religious leaders bring a woman caught in adultery to Jesus to trap him, but he tells the one without sin to throw the first stone, and she leaves uncondemned.",
+    "text": "Religious leaders drag a woman caught in adultery before Jesus to trap him, but he challenges the sinless among them to start the stone throwing, and they all slip away.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "a woman caught in adultery"
      ]
     },
-    "maxSeqSimToOriginal": 0.19,
+    "maxSeqSimToOriginal": 0.2,
     "kjvQuote": []
    },
    {
@@ -453,21 +436,7 @@
   ]
  },
  "12": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "At a dinner in Bethany, Mary pours costly perfume on Jesus' feet, Judas complains, and Jesus defends her act as preparation for his burial.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "costly perfume on jesus feet"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Devotion"
   ],
@@ -521,15 +490,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "When Thomas asks about the way, Jesus says he himself is the way to the Father, and he tells Philip that seeing him is seeing the Father.",
+    "text": "When Thomas and Philip ask for directions and a look at the Father, Jesus says that he himself is the way and that knowing him is knowing the Father.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "the way to the father and",
       "he himself is the way"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    }
   ],
@@ -734,8 +702,8 @@
       "jesus appears to the"
      ],
      "OriginalGuide": [
-      "jesus appears to the",
-      "disciples behind locked doors"
+      "disciples behind locked doors",
+      "jesus appears to the"
      ]
     },
     "maxSeqSimToOriginal": 0.46,

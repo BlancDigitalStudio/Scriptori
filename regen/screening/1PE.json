@@ -2,25 +2,6 @@
  "1": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Peter writes to believers scattered as outsiders across several regions and praises God, whose mercy gave them new life, a living hope through Jesus' resurrection and a safe inheritance.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a living hope through"
-     ],
-     "EverydayScripture": [
-      "peter writes to believers"
-     ],
-     "OriginalGuide": [
-      "a living hope through jesus resurrection and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.44,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Peter traces the believer's new beginning to God's abundant mercy and anchors their hope in the resurrection of Jesus Christ from the dead.",
@@ -67,21 +48,7 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Peter tells wives to win over husbands who do not believe through a respectful, pure way of life and inner gentleness, and tells husbands to treat their wives with understanding and honor.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "husbands who do not believe"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.24,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

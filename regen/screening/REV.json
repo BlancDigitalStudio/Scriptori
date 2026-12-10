@@ -183,15 +183,10 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Rich and poor, kings and slaves alike hide among the rocks and beg to be shielded from the one on the throne and the Lamb's anger, asking who could stand.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "from the one on the throne and the lambs",
-      "and slaves alike hide"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
+    "text": "Terrified people of every rank, from kings to slaves, beg the mountains to cover them from the One on the throne and the Lamb, asking who can stand.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],
@@ -369,14 +364,18 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "After John eats the scroll, he is told his work is not finished and he must speak God's message again to many peoples and rulers.",
-    "risk": "needs_review",
+    "text": "After the scroll is eaten, John is told he must again speak God's message to many peoples, nations, languages and kings.",
+    "risk": "elevated",
     "matches": {
+     "NIV": [
+      "many peoples nations languages and kings"
+     ],
      "OriginalGuide": [
-      "john eats the scroll"
+      "many peoples nations languages and kings",
+      "john is told he must"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.69,
     "kjvQuote": []
    }
   ],
@@ -406,19 +405,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Two witnesses prophesy in sackcloth with miraculous power, are killed by the beast from the abyss and left unburied while the world celebrates, then God raises them and takes them up to heaven.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the beast from the abyss"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    },
    {
@@ -458,22 +444,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Furious, the dragon pursues the woman, but she is carried to safety in the wilderness, so he turns to make war on her other children, who keep God's commandments and hold to Jesus' testimony.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "gods commandments and hold to"
-     ],
-     "OriginalGuide": [
-      "the dragon pursues the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.2,
     "kjvQuote": []
    },
    {
@@ -608,20 +578,10 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "An angel flying overhead carries the everlasting gospel to every nation and tells people to fear God and honor the Creator, because the hour of his judgment has come.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "because the hour of his judgment has come"
-     ],
-     "EverydayScripture": [
-      "because the hour of his judgment has come"
-     ],
-     "OriginalGuide": [
-      "people to fear god and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
+    "text": "An angel flying overhead carries the everlasting good news to every nation and tells people to honor God and worship the maker of sky, earth and sea, since his judging has begun.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -820,8 +780,8 @@
       "into the fiery lake"
      ],
      "OriginalGuide": [
-      "and the beast and false prophet",
-      "the rider called faithful and true"
+      "the rider called faithful and true",
+      "and the beast and false prophet"
      ]
     },
     "maxSeqSimToOriginal": 0.52,
@@ -897,8 +857,8 @@
       "on the throne declares"
      ],
      "OriginalGuide": [
-      "freely to the thirsty",
-      "face the second death"
+      "face the second death",
+      "freely to the thirsty"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -907,7 +867,7 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "An angel shows John the bride, the holy city, glowing with God's glory, with gates named for Israel's tribes, apostles' names on its foundations, and entry only for those in the Lamb's book of life.",
+    "text": "An angel shows John the new Jerusalem as the Lamb's bride, a vast, glowing city of gold and gems that needs no temple or sun, where only those in the Lamb's book of life enter.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -915,9 +875,12 @@
      ],
      "EverydayScripture": [
       "angel shows john the"
+     ],
+     "OriginalGuide": [
+      "needs no temple or sun"
      ]
     },
-    "maxSeqSimToOriginal": 0.19,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    },
    {
@@ -989,8 +952,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "gods servants see his face",
-      "and the tree of life"
+      "and the tree of life",
+      "gods servants see his face"
      ]
     },
     "maxSeqSimToOriginal": 0.44,

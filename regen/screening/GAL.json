@@ -12,29 +12,23 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "Fourteen years later Paul went to Jerusalem, where the leaders did not require Titus, a Greek believer, to be circumcised and welcomed Paul's mission to the Gentiles.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "pauls mission to the gentiles"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
-    "text": "Paul explains that no one is made right with God by keeping the law, and that he now lives by trusting Christ, who loved him and gave himself for him.",
-    "risk": "needs_review",
+    "text": "Paul explains that even Jewish believers had to trust Christ to be made right with God, and says the life he now lives is lived by trusting the Son of God, who loved him.",
+    "risk": "elevated",
     "matches": {
+     "NIV": [
+      "the son of god who loved"
+     ],
+     "EverydayScripture": [
+      "the son of god who loved"
+     ],
      "OriginalGuide": [
-      "is made right with god",
-      "by keeping the law"
+      "is lived by trusting the son of god who loved",
+      "the son of god who loved him",
+      "made right with god"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    }
   ],
