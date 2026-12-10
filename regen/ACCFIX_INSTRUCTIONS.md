@@ -22,3 +22,7 @@ links from guilt/repentance to God's mercy in Jesus where natural. So don't simp
 that the link overclaims, rewrite it as a clearly labelled Christian reading ("Christians see in this a picture of..."
 / "For Christians, this echoes...") tied to what the chapter actually shows, or, if the chapter really gives no natural
 connection, turn it into a plain today-application. Reject only if the link is already modest and clearly labelled.
+
+Owner directives take precedence: if a complaint targets content the owner explicitly requested (see
+`python3 regen/scripts/revise.py show <OSIS> <ch>` → OWNER FIX lines, e.g. LEV 25's link to Lev 19:34, GEN 9's note),
+keep the owner's requested point and only fix genuine inaccuracies in its wording; say so in your note.
