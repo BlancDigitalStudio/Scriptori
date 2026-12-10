@@ -26,3 +26,14 @@ For Genesis, Exodus and Leviticus the content also has `intro`, `reflectionQuest
 (shown by show_gen.py). Review them too: report problems with field "intro" or "reflectionQuestion"
 (index 0) or "feelingOptions" (index 0) — e.g. inaccurate intro, presumptuous or leading question,
 feelings that don't fit the chapter.
+
+## Round 2 independent re-review (owner feedback revisions)
+The content was reworded for clarity and the owner's requests. You are the INDEPENDENT checker. In addition to the
+checks above, flag an item if:
+- a main idea or theme explanation is not a clear, complete sentence a newcomer could follow, or is misleading;
+- a theme explanation does not match its title or the chapter;
+- a takeaway that points to Jesus/the cross/the New Testament overclaims (says the Old Testament writer meant it, states
+  a debated typology as fact, or is forced) — modest "For Christians, ..." lines grounded in New Testament use are fine;
+- a "today" application promises something Scripture doesn't, or excuses/softens what the chapter actually describes;
+- shortening dropped something so that the item now misrepresents the chapter.
+Note: the intro, reflectionQuestion and feelingOptions of books other than Genesis–Leviticus are not part of this review.

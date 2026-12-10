@@ -1,22 +1,24 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "f6c5ddb7d3f8",
+  "contentHash": "pending-round2-independent-review",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "2": {
   "status": "ok",
-  "contentHash": "fd9fc6698717",
+  "contentHash": "pending-round2-independent-review",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "3": {
   "status": "ok",
   "issues": [],
-  "contentHash": "ddee20342e52",
+  "contentHash": "pending-round2-independent-review",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -28,19 +30,21 @@
   ],
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "4": {
   "status": "ok",
-  "contentHash": "7b6d2921f146",
+  "contentHash": "pending-round2-independent-review",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "5": {
   "status": "ok",
   "issues": [],
-  "contentHash": "d10b7839e06b",
+  "contentHash": "pending-round2-independent-review",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -52,6 +56,7 @@
   ],
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  }
 }

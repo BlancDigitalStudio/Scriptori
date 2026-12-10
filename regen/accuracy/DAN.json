@@ -1,10 +1,11 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "7b1684ec2a1a",
+  "contentHash": "pending-round2-independent-review",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "2": {
   "status": "ok",
@@ -12,22 +13,24 @@
  },
  "3": {
   "status": "ok",
-  "contentHash": "877de2c0144e",
+  "contentHash": "pending-round2-independent-review",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "4": {
   "status": "ok",
-  "contentHash": "b946eaa25e01",
+  "contentHash": "pending-round2-independent-review",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "5": {
   "status": "ok",
   "issues": [],
-  "contentHash": "e1f7c46e13c1",
+  "contentHash": "pending-round2-independent-review",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -39,26 +42,29 @@
   ],
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "6": {
   "status": "ok",
-  "contentHash": "65d77dcc30a5",
+  "contentHash": "pending-round2-independent-review",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "7": {
   "status": "ok",
-  "contentHash": "95cb6e2b1f5b",
+  "contentHash": "pending-round2-independent-review",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "8": {
   "status": "ok",
   "issues": [],
-  "contentHash": "7a5c901a4991",
+  "contentHash": "pending-round2-independent-review",
   "resolutions": [
    {
     "field": "themes",
@@ -70,26 +76,29 @@
   ],
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "9": {
   "status": "ok",
-  "contentHash": "bf112ba32e19",
+  "contentHash": "pending-round2-independent-review",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "10": {
   "status": "ok",
-  "contentHash": "47cafdffca17",
+  "contentHash": "pending-round2-independent-review",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "11": {
   "status": "ok",
   "issues": [],
-  "contentHash": "8918b4cdcdcd",
+  "contentHash": "pending-round2-independent-review",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -101,12 +110,13 @@
   ],
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  },
  "12": {
   "status": "ok",
   "issues": [],
-  "contentHash": "e710cdf64d9d",
+  "contentHash": "pending-round2-independent-review",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -118,6 +128,7 @@
   ],
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ]
+  ],
+  "round2IndependentReview": "pending"
  }
 }
