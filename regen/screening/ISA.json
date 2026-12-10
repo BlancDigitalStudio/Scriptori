@@ -56,8 +56,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "says the lord will",
-      "the lord will wash"
+      "the lord will wash",
+      "says the lord will"
      ],
      "OriginalGuide": [
       "the lord will wash"
@@ -416,8 +416,8 @@
     "matches": {
      "NIV": [
       "the shoots with pruning knives",
-      "becomes a ripening grape",
-      "harvest when the blossom"
+      "harvest when the blossom",
+      "becomes a ripening grape"
      ],
      "OriginalGuide": [
       "before harvest when the blossom"
@@ -997,25 +997,6 @@
  "45": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "The LORD names Cyrus, a foreign king who does not know him, as his chosen tool to free Israel, so that everyone learns there is no other God.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "there is no other god"
-     ],
-     "EverydayScripture": [
-      "there is no other god"
-     ],
-     "OriginalGuide": [
-      "there is no other god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "Everyone at the ends of the earth is invited to turn toward God for rescue, and he vows that every knee will bow and every tongue pledge loyalty to him alone.",
@@ -1476,22 +1457,6 @@
  "62": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "God promises that Jerusalem will no longer be called Forsaken or Desolate and will instead be named for his delight in her, as a bridegroom delights in his bride.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "delights in his bride"
-     ],
-     "OriginalGuide": [
-      "will no longer be called"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "Zion's people will be called the holy people and the LORD's redeemed, and the city will be named Sought Out, not abandoned.",
@@ -1591,24 +1556,7 @@
   ]
  },
  "66": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "God says he will comfort his people the way a mother comforts her child, and invites those who mourn Jerusalem to rejoice with her.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a mother comforts her child"
-     ],
-     "OriginalGuide": [
-      "a mother comforts her child"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Humility"
   ],

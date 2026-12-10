@@ -30,19 +30,6 @@
     },
     "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "The Levites camp around the tabernacle as a ring of protection, so that God's anger does not break out against the rest of the community.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the rest of the community"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.23,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -146,8 +133,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "loss plus a fifth",
-      "anyone who wrongs another"
+      "anyone who wrongs another",
+      "loss plus a fifth"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -434,14 +421,14 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Israelites are told to sew blue-corded tassels on their clothes so that the sight of them would remind them to follow God's commands instead of their own wandering desires.",
+    "text": "Israelites sew tassels with a blue cord on their clothing so that seeing them will remind them to follow the LORD's commands instead of chasing what their eyes and hearts crave.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "tassels on their clothes"
+     "NIV": [
+      "with a blue cord on"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    }
   ],
@@ -710,14 +697,17 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "While the people weep at the tabernacle, an Israelite man openly brings a Midianite woman into camp, and Phinehas kills them both, which ends the plague that had killed 24,000.",
+    "text": "While Israel wept at the tabernacle, an Israelite man brought a Midianite woman into the camp, and Phinehas speared them both, ending a plague that had already killed twenty-four thousand.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "brings a midianite woman into"
+      "a midianite woman into the camp and"
+     ],
+     "OriginalGuide": [
+      "plague that had already killed"
      ]
     },
-    "maxSeqSimToOriginal": 0.41,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
@@ -850,8 +840,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "day of the seventh month",
-      "on the tenth day of"
+      "on the tenth day of",
+      "day of the seventh month"
      ],
      "OriginalGuide": [
       "day of the seventh month"
@@ -912,19 +902,6 @@
  },
  "31": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The plunder is split between the soldiers and the rest of Israel, with set shares for the priest and Levites, and the officers bring gold because no soldier is missing.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "and the officers bring gold"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,

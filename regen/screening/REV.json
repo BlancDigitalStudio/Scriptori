@@ -364,24 +364,22 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "After the scroll is eaten, John is told he must again speak God's message to many peoples, nations, languages and kings.",
+    "text": "After eating the scroll from the angel, John is told that he must prophesy again to many peoples, nations, languages and kings.",
     "risk": "elevated",
     "matches": {
      "NIV": [
       "many peoples nations languages and kings"
      ],
      "OriginalGuide": [
-      "many peoples nations languages and kings",
-      "john is told he must"
+      "many peoples nations languages and kings"
      ]
     },
-    "maxSeqSimToOriginal": 0.69,
+    "maxSeqSimToOriginal": 0.72,
     "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Divine Timing",
-   "Prophetic Calling"
+   "Divine Timing"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -726,8 +724,8 @@
       "piled up to heaven"
      ],
      "OriginalGuide": [
-      "her sins or her plagues",
-      "people to come out of"
+      "people to come out of",
+      "her sins or her plagues"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -846,8 +844,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "into the lake of fire",
-      "in the book of life"
+      "in the book of life",
+      "into the lake of fire"
      ],
      "OriginalGuide": [
       "into the lake of fire",

@@ -43,17 +43,18 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The leaders judge for bribes and teach for pay yet claim the LORD is with them, so Micah says Zion will be plowed like a field.",
+    "text": "Leaders, priests and prophets work for bribes and pay yet claim the LORD is among them so no harm can come, but Zion will be plowed like a field.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "zion will be plowed like a field"
      ],
      "OriginalGuide": [
-      "zion will be plowed like a field"
+      "zion will be plowed like a field",
+      "leaders priests and prophets"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.59,
     "kjvQuote": []
    }
   ],

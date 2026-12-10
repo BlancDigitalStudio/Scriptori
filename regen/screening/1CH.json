@@ -372,8 +372,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "sound of marching in the",
-      "to strike the philistine army"
+      "to strike the philistine army",
+      "sound of marching in the"
      ]
     },
     "maxSeqSimToOriginal": 0.18,
@@ -530,19 +530,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Given a hard choice, David preferred to fall into the LORD's hands rather than human hands, trusting his mercy, and God answered his worship by fire and stopped the plague.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "to fall into the lords hands"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": []
    }
   ],

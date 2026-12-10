@@ -2,22 +2,6 @@
  "1": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Paul tells the Romans he thanks God for their well-known faith, longs to visit them, and is eager to bring the good news to Rome, since it is God's power to save believers.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "thanks god for their"
-     ],
-     "OriginalGuide": [
-      "it is gods power to save"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "Since the world began, God's unseen strength and divine nature have been on display in the things he made, leaving people without an excuse.",
@@ -287,8 +271,8 @@
       "remnant chosen by grace"
      ],
      "OriginalGuide": [
-      "remnant chosen by grace",
-      "god has not rejected"
+      "god has not rejected",
+      "remnant chosen by grace"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -418,8 +402,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "by the holy spirit",
-      "eating and drinking but"
+      "eating and drinking but",
+      "by the holy spirit"
      ],
      "EverydayScripture": [
       "by the holy spirit"

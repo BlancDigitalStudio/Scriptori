@@ -371,24 +371,7 @@
   ]
  },
  "16": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "In the longer ending, Jesus tells the eleven to take the good news to everyone, then is taken up to heaven, and the disciples go out and preach everywhere.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the good news to"
-     ],
-     "OriginalGuide": [
-      "the disciples go out and preach everywhere"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.27,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Resurrection"
   ],

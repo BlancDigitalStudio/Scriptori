@@ -13,17 +13,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The woman warns the young women of Jerusalem not to stir up romance until the right moment, as if love should be allowed to wake on its own.",
-    "risk": "needs_review",
+    "text": "The bride warns the young women of Jerusalem not to stir up love before it is ready, swearing by the gazelles and deer of the field.",
+    "risk": "elevated",
     "matches": {
-     "EverydayScripture": [
-      "the woman warns the"
-     ],
      "OriginalGuide": [
-      "of jerusalem not to stir up"
+      "of jerusalem not to stir up love before"
      ]
     },
-    "maxSeqSimToOriginal": 0.5,
+    "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
    },
    {
@@ -36,7 +33,9 @@
     "kjvQuote": []
    }
   ],
-  "themeTitlesSameAsOriginal": [],
+  "themeTitlesSameAsOriginal": [
+   "Patient Love"
+  ],
   "sources": [
    "NIV PDF (book text)",
    "Everyday Scripture page",

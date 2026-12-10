@@ -58,20 +58,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "When the anointed priest sins without realizing it, he must bring a young bull, and its blood and fat are handled in careful steps at the tabernacle.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "must bring a young bull",
-      "the anointed priest sins"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 1,
     "text": "If the whole community of Israel sins without realizing it, the elders lay their hands on a bull, and the priest makes atonement so the people are forgiven.",
     "risk": "needs_review",
@@ -93,8 +79,8 @@
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "in each case the priest",
-      "a female goat or lamb"
+      "a female goat or lamb",
+      "in each case the priest"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -198,11 +184,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Aaron's sons Nadab and Abihu offer fire the LORD never asked for and are killed, and Aaron stays silent while relatives carry the bodies out of camp.",
+    "text": "Aaron's sons Nadab and Abihu brought fire the LORD had not commanded and were killed by fire from him; Aaron stayed silent, and relatives carried the bodies out of the camp.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "aarons sons nadab and abihu"
+     ],
+     "EverydayScripture": [
+      "the lord had not commanded"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -252,22 +241,6 @@
  },
  "12": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "When her purification period ends, the mother brings a lamb and a bird to the priest, or two birds if she cannot afford a lamb, and is declared clean.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "if she cannot afford a lamb"
-     ],
-     "EverydayScripture": [
-      "cannot afford a lamb"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,

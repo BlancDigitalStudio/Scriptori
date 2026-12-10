@@ -11,8 +11,8 @@
       "god who raises the dead"
      ],
      "OriginalGuide": [
-      "the god who raises the dead",
-      "to stop relying on himself and"
+      "to stop relying on himself and",
+      "the god who raises the dead"
      ]
     },
     "maxSeqSimToOriginal": 0.61,
@@ -28,8 +28,8 @@
       "yes in christ and"
      ],
      "OriginalGuide": [
-      "say amen to gods glory",
-      "finds its yes in christ"
+      "finds its yes in christ",
+      "say amen to gods glory"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
@@ -46,22 +46,7 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Paul urges the church to forgive and comfort the man they have already disciplined, so that he is not overwhelmed by sorrow and Satan gains no advantage.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the church to forgive and comfort",
-      "forgive and comfort the man"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Forgiveness"
   ],
@@ -196,24 +181,7 @@
   ]
  },
  "8": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Paul encourages the Corinthians to finish the collection they began, pointing to Christ's own self-giving and to the idea that people with plenty should help those in need.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "paul encourages the corinthians to"
-     ],
-     "OriginalGuide": [
-      "the corinthians to finish"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.4,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

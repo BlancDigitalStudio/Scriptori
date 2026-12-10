@@ -83,8 +83,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "bring the ark of the",
-      "the ark of the covenant"
+      "the ark of the covenant",
+      "bring the ark of the"
      ],
      "EverydayScripture": [
       "the ark of the covenant from"
@@ -293,8 +293,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "jonathan and his armor bearer",
-      "his armor bearer climb up"
+      "his armor bearer climb up",
+      "jonathan and his armor bearer"
      ],
      "OriginalGuide": [
       "jonathan and his armor bearer"
@@ -666,19 +666,6 @@
  },
  "30": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "David and his men return to Ziklag to find it burned and their families taken, and in his grief David draws strength from the LORD while his men talk of stoning him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "burned and their families taken"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   },
    {
     "field": "mainIdeas",
     "index": 2,

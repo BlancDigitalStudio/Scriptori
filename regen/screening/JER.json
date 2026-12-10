@@ -44,9 +44,9 @@
       "a prophet to the nations"
      ],
      "OriginalGuide": [
-      "as a prophet to the nations",
       "and set him apart before birth",
-      "god tells jeremiah that he knew"
+      "god tells jeremiah that he knew",
+      "as a prophet to the nations"
      ]
     },
     "maxSeqSimToOriginal": 0.64,
@@ -97,8 +97,8 @@
       "cisterns that cannot hold water"
      ],
      "OriginalGuide": [
-      "cisterns that cannot hold water",
-      "the spring of living water"
+      "the spring of living water",
+      "cisterns that cannot hold water"
      ]
     },
     "maxSeqSimToOriginal": 0.58,
@@ -160,8 +160,8 @@
       "the people of judah and"
      ],
      "EverydayScripture": [
-      "tells the people of judah",
-      "the people of judah and"
+      "the people of judah and",
+      "tells the people of judah"
      ]
     },
     "maxSeqSimToOriginal": 0.2,
@@ -1007,8 +1007,8 @@
       "ask jeremiah to pray for"
      ],
      "OriginalGuide": [
-      "to obey whatever god",
-      "ask jeremiah to pray"
+      "ask jeremiah to pray",
+      "to obey whatever god"
      ]
     },
     "maxSeqSimToOriginal": 0.4,
@@ -1017,12 +1017,11 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The remnant asks Jeremiah to pray that the LORD will show them where to go and what to do, and they swear to obey whatever he says.",
+    "text": "The few survivors beg Jeremiah to pray that the LORD will show them where to go and what to do, and swear to obey whatever he answers.",
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "will show them where to go and what to do",
-      "the remnant asks jeremiah to"
+      "will show them where to go and what to do"
      ]
     },
     "maxSeqSimToOriginal": 0.67,

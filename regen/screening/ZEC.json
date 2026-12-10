@@ -28,8 +28,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "because the lord is",
-      "the lord is coming"
+      "the lord is coming",
+      "because the lord is"
      ],
      "OriginalGuide": [
       "is coming to live among",
@@ -189,22 +189,6 @@
     "kjvQuote": []
    },
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Joshua is told about a man named the Branch who will build the LORD's temple and rule as a priest on his throne.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a priest on his throne"
-     ],
-     "OriginalGuide": [
-      "will build the lords temple"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 0,
     "text": "Heavenly messengers who stand before the Lord of all the earth are sent out in every direction, picturing God's rule as reaching north, south and everywhere, not limited to Jerusalem.",
@@ -304,9 +288,9 @@
      ],
      "OriginalGuide": [
       "humble and riding on a",
+      "weapons of war and",
       "jerusalem is told to",
-      "peace to the nations",
-      "weapons of war and"
+      "peace to the nations"
      ]
     },
     "maxSeqSimToOriginal": 0.46,
@@ -394,22 +378,7 @@
   ]
  },
  "11": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paid thirty pieces of silver, an insulting price, the prophet throws it to the potter in the LORD's house, then plays a worthless shepherd who abandons the flock.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "paid thirty pieces of silver",
-      "a worthless shepherd who"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -442,8 +411,8 @@
      ],
      "OriginalGuide": [
       "god pours out a spirit of grace and",
-      "people look on the one they pierced",
-      "look on the one they pierced and"
+      "look on the one they pierced and",
+      "people look on the one they pierced"
      ]
     },
     "maxSeqSimToOriginal": 0.44,

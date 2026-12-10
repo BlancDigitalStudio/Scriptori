@@ -26,7 +26,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Takeaway: The whole community, from leaders to children and outsiders, heard the entire law. God's word was meant for everyone, not just a religious elite.
     - Theme: Renewed Hope — After the disaster at Ai, the LORD tells Joshua to put fear aside and attack again, assuring him that Ai's king, people and land are already in his hand.
     - Theme: Shared Scripture — Joshua reads every single command of Moses aloud to the whole assembly, so that women, little children and resident foreigners hear it along with everyone else.
-    - Theme: Worship — Right after the victory, Joshua builds an altar of uncut stones on Mount Ebal, offers sacrifices, and has the people stand on both sides of the ark.
+    - Theme: Obedient Worship — After Ai, Joshua builds an altar of uncut stones on Mount Ebal exactly as Moses had ordered, and Israel brings burnt and peace offerings to the LORD.
   - **Joshua 10**
     - Main idea: Five Amorite kings led by the king of Jerusalem attack Gibeon for making peace with Israel, and Joshua marches all night to defend his new allies.
     - Main idea: The LORD throws the enemy into panic, sends deadly hailstones, and at Joshua's request the sun and moon stand still, a day unlike any other because the LORD fought for Israel.
@@ -190,7 +190,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
   - **Psalms 137**
     - Main idea: Exiled Israelites sit weeping by Babylon's rivers, hanging up their harps when their captors mockingly demand cheerful songs about Zion.
     - Main idea: The psalmist swears never to forget Jerusalem, wishing his hand and tongue would fail if he ever stopped treasuring it above every joy.
-    - Main idea: The psalm ends with a bitter prayer asking God to remember Edom's cheering for Jerusalem's fall and to repay Babylon in kind, a harsh cry that shows how raw the exiles' pain was.
+    - Main idea: The exiles ask God to remember how Edom cheered on Jerusalem's ruin, and in raw anger wish on Babylon the same cruelty it showed, even toward its infants.
     - Takeaway: Scripture makes room for grief so deep that singing feels impossible; faith here sounds like tears, not forced cheerfulness.
     - Takeaway: Being mocked in the middle of loss adds a second wound, and the psalm honestly records how cruel that demand felt.
     - Takeaway: Loyal memory is a form of faithfulness; the exiles refuse to let a foreign land erase their love for the place of God's worship.
@@ -552,7 +552,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
   - **Psalms 137**
     - Main idea: Exiled Israelites sit weeping by Babylon's rivers, hanging up their harps when their captors mockingly demand cheerful songs about Zion.
     - Main idea: The psalmist swears never to forget Jerusalem, wishing his hand and tongue would fail if he ever stopped treasuring it above every joy.
-    - Main idea: The psalm ends with a bitter prayer asking God to remember Edom's cheering for Jerusalem's fall and to repay Babylon in kind, a harsh cry that shows how raw the exiles' pain was.
+    - Main idea: The exiles ask God to remember how Edom cheered on Jerusalem's ruin, and in raw anger wish on Babylon the same cruelty it showed, even toward its infants.
     - Takeaway: Scripture makes room for grief so deep that singing feels impossible; faith here sounds like tears, not forced cheerfulness.
     - Takeaway: Being mocked in the middle of loss adds a second wound, and the psalm honestly records how cruel that demand felt.
     - Takeaway: Loyal memory is a form of faithfulness; the exiles refuse to let a foreign land erase their love for the place of God's worship.

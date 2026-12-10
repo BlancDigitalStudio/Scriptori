@@ -4,17 +4,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Luke explains that he carefully investigated the events and is writing an orderly account for Theophilus, then introduces the faithful but childless priest Zechariah and his wife Elizabeth.",
+    "text": "Luke explains that he carefully traced events back to eyewitnesses to write an orderly account for Theophilus, then introduces Zechariah and Elizabeth, a righteous, older, childless couple in Herod's day.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "an orderly account for"
-     ],
-     "EverydayScripture": [
-      "priest zechariah and his wife elizabeth"
+      "to write an orderly account for"
      ]
     },
-    "maxSeqSimToOriginal": 0.21,
+    "maxSeqSimToOriginal": 0.16,
     "kjvQuote": []
    },
    {
@@ -28,19 +25,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Mary calls herself the Lord's servant and accepts what the angel says, and later sings that God noticed her humble position.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "herself the lords servant and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    }
   ],

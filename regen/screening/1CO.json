@@ -8,8 +8,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "righteousness holiness and redemption",
-      "boast in the lord"
+      "boast in the lord",
+      "righteousness holiness and redemption"
      ],
      "OriginalGuide": [
       "should boast in the lord"
@@ -76,14 +76,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Paul is shocked that the Corinthian church is proud instead of grieving over a man living with his father's wife, and he tells them to deal with him decisively.",
+    "text": "Paul is shocked that the Corinthian church tolerates, and even feels proud about, a man living with his stepmother, something outsiders would not accept, and he insists the church must act.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "a man living with his fathers wife"
+      "a man living with his"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
@@ -264,26 +264,6 @@
     },
     "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul reminds the church what Jesus did on the night he was betrayed with the bread and cup, and warns them to examine themselves and wait for each other when they share the meal.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "on the night he was betrayed",
-      "wait for each other"
-     ],
-     "EverydayScripture": [
-      "to examine themselves and"
-     ],
-     "OriginalGuide": [
-      "the bread and cup and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.3,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -344,24 +324,7 @@
   ]
  },
  "14": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Paul urges the Corinthians to pursue love and to value speech that everyone can understand, since a message in an unknown language helps the church only if someone explains it.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "paul urges the corinthians to"
-     ],
-     "OriginalGuide": [
-      "in an unknown language"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.29,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Edification"
   ],

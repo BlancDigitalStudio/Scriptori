@@ -193,22 +193,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 1,
-    "text": "Teaching in the temple, Jesus says his message comes from the One who sent him and challenges leaders who want him dead for healing on the Sabbath.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "teaching in the temple"
-     ],
-     "EverydayScripture": [
-      "for healing on the sabbath"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.18,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "On the festival's last day Jesus invites the thirsty to come and drink, which divides the crowd, and Nicodemus asks that Jesus get a fair hearing before anyone condemns him.",
     "risk": "needs_review",
@@ -251,14 +235,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Religious leaders drag a woman caught in adultery before Jesus to trap him, but he challenges the sinless among them to start the stone throwing, and they all slip away.",
+    "text": "Scribes and Pharisees brought a woman caught in adultery to trap Jesus; he told the sinless to throw the first stone, and once they slipped away he told her he did not condemn her.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "a woman caught in adultery"
      ]
     },
-    "maxSeqSimToOriginal": 0.2,
+    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
    },
    {
@@ -715,8 +699,8 @@
       "jesus appears to the"
      ],
      "OriginalGuide": [
-      "jesus appears to the",
-      "disciples behind locked doors"
+      "disciples behind locked doors",
+      "jesus appears to the"
      ]
     },
     "maxSeqSimToOriginal": 0.46,

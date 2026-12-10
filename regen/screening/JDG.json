@@ -239,21 +239,7 @@
   ]
  },
  "12": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "Jephthah's men of Gilead fight Ephraim, block the Jordan crossings, and kill anyone who cannot pronounce the password word correctly, leaving forty-two thousand Ephraimites dead.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the jordan crossings and kill"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -292,20 +278,6 @@
  },
  "16": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Samson survives a trap at Gaza by carrying off the city gates, and then he falls for Delilah, whom the Philistine rulers bribe to find out the secret of his strength.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the secret of his strength",
-      "the city gates and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.23,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 1,

@@ -183,14 +183,17 @@
    {
     "field": "keyTakeaways",
     "index": 4,
-    "text": "Job longs for someone who could stand between himself and God and make the meeting fair. The Bible later shows Jesus as that go-between, so Christians see an answer to Job's longing there.",
-    "risk": "elevated",
+    "text": "Job longs for someone to stand between him and God, since he cannot take God to court as an equal. Christians see that deep human need for a go-between answered in Jesus.",
+    "risk": "needs_review",
     "matches": {
+     "EverydayScripture": [
+      "someone to stand between him and god"
+     ],
      "OriginalGuide": [
-      "longs for someone who could stand between himself and god"
+      "stand between him and god"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    }
   ],
@@ -395,19 +398,6 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Job feels his future shrinking to the grave and the worm, and he asks who could possibly see any hope left in his situation.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "who could possibly see any hope"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
    }
   ],
@@ -1044,20 +1034,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "God says no one is fierce enough to rouse Leviathan, so no one can stand against God himself, who owes nothing to anyone because everything under heaven is his.",
-    "risk": "elevated",
+    "text": "God argues that if no one dares even to stir up Leviathan, no one can stand against him, and he owes nothing to anyone because everything under heaven is his.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "no one is fierce enough to rouse"
-     ],
      "OriginalGuide": [
-      "no one is fierce enough to rouse leviathan",
-      "no one can stand against",
-      "god says no one",
+      "leviathan no one can stand against",
       "because everything under heaven"
      ]
     },
-    "maxSeqSimToOriginal": 0.62,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    },
    {

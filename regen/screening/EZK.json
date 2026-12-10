@@ -182,19 +182,6 @@
     },
     "maxSeqSimToOriginal": 0.18,
     "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Jerusalem was held to a higher standard because it sat at the center of the nations, so it was worse for her to ignore God's laws than for her neighbors who never had them.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the center of the nations"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.18,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -301,35 +288,7 @@
   ]
  },
  "10": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Ezekiel sees a sapphire throne above the cherubim, the man in linen takes burning coals from between them, and the LORD's glory moves to the threshold of the temple.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to the threshold of the temple",
-      "the cherubim the man"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.35,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "A sapphire throne appears over the cherubim, and the beating of their wings is heard as far as the outer court, like the voice of Almighty God.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "as the outer court like the voice of"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -589,8 +548,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "tin iron and lead left",
-      "israel has become dross to"
+      "israel has become dross to",
+      "tin iron and lead left"
      ]
     },
     "maxSeqSimToOriginal": 0.24,
@@ -732,19 +691,6 @@
  },
  "28": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "The proud ruler of Tyre claims to be a god, so the LORD announces that foreign armies will bring him down to a violent death as a mere man.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "claims to be a god"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
    {
     "field": "mainIdeas",
     "index": 2,
@@ -963,22 +909,6 @@
     },
     "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "When the people say their bones are dried up and their hope is gone, God replies that he will open their graves and bring them home with his Spirit in them.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "bones are dried up and"
-     ],
-     "OriginalGuide": [
-      "will open their graves and bring them home"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.56,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -1025,14 +955,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Fourteen years after Jerusalem's fall, Ezekiel is taken in visions to a high mountain in Israel, where a man shining like bronze tells him to observe everything and report it.",
+    "text": "In a vision twenty-five years into the exile, God carries Ezekiel to a high mountain in Israel, where a man with a measuring rod tells him to look and listen closely so he can report it all.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "fourteen years after jerusalems fall"
+     "EverydayScripture": [
+      "twenty five years into the exile god"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    },
    {

@@ -36,25 +36,7 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul tells the Colossians not to let anyone pressure them over food, festivals or humble-looking rituals, because these were only shadows of Christ and cannot change the heart.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "not to let anyone"
-     ],
-     "OriginalGuide": [
-      "cannot change the heart",
-      "not to let anyone"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

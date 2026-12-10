@@ -47,21 +47,7 @@
   ]
  },
  "3": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Joab, furious over his brother's death, lures Abner back and kills him, and David publicly mourns, fasts, and declares that he had no part in the murder.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "had no part in the murder"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.18,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Revenge"
   ],
@@ -474,8 +460,8 @@
     "matches": {
      "OriginalGuide": [
       "rizpah spreads sackcloth on a rock and",
-      "until the rain falls",
-      "birds and wild animals"
+      "birds and wild animals",
+      "until the rain falls"
      ]
     },
     "maxSeqSimToOriginal": 0.57,
@@ -519,22 +505,6 @@
     },
     "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "David says that when he was in distress he called out to the LORD, who heard him from his temple and pulled him out of deep waters.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "out of deep waters"
-     ],
-     "OriginalGuide": [
-      "him out of deep waters"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -545,21 +515,7 @@
   ]
  },
  "23": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "In his last words, David says God's Spirit spoke through him about a just ruler who fears God, and he rests his hope on God's everlasting covenant with his house.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "on gods everlasting covenant with his house"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.36,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Just Leadership"
   ],
