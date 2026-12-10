@@ -4,15 +4,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The elder writes to a chosen lady and her children, whom he loves along with all who know the truth, wishes them grace, mercy and peace, and is glad some of her children live faithfully.",
+    "text": "The elder writes to a chosen lady and her children, wishing them grace, mercy and peace and rejoicing that some of her children live faithfully.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "chosen lady and her children whom",
-      "all who know the truth"
+      "chosen lady and her children"
      ]
     },
-    "maxSeqSimToOriginal": 0.21,
+    "maxSeqSimToOriginal": 0.26,
     "kjvQuote": []
    },
    {

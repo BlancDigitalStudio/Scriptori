@@ -1,7 +1,10 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "f178a3a4a96f"
+  "contentHash": "6d932bf247db",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "2": {
   "status": "ok",
@@ -9,16 +12,22 @@
  },
  "3": {
   "status": "ok",
-  "contentHash": "ebdaaea43ccf"
+  "contentHash": "9c4acf281579",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "4": {
   "status": "ok",
-  "contentHash": "6120e2bb0ac7"
+  "contentHash": "2cb33c59f8f6",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "5": {
   "status": "ok",
   "issues": [],
-  "contentHash": "9f777a4625e9",
+  "contentHash": "b02dd1c55b87",
   "resolutions": [
    {
     "field": "themes",
@@ -27,6 +36,9 @@
     "note": "removed modern wording; no settled threefold anthropology",
     "at": "2026-12-07T12:14:30.087814+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  }
 }

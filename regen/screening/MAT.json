@@ -771,7 +771,7 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The eleven are sent to teach every nation, baptizing people in the name of the Father, Son and Holy Ghost and teaching them to keep all Jesus commanded, with him present to the world's end.",
+    "text": "The eleven are sent to teach every nation, baptizing in the name of the Father, Son and Holy Ghost, with Jesus promising to be with them to the world's end.",
     "risk": "elevated",
     "matches": {
      "NIV": [
@@ -781,7 +781,7 @@
       "in the name of the father son and holy"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.42,
     "kjvQuote": []
    }
   ],

@@ -93,8 +93,8 @@
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "a female goat or lamb",
-      "in each case the priest"
+      "in each case the priest",
+      "a female goat or lamb"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -252,6 +252,22 @@
  },
  "12": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "When her purification period ends, the mother brings a lamb and a bird to the priest, or two birds if she cannot afford a lamb, and is declared clean.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "if she cannot afford a lamb"
+     ],
+     "EverydayScripture": [
+      "cannot afford a lamb"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 1,

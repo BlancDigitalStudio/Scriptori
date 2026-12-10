@@ -2,7 +2,7 @@
  "1": {
   "status": "ok",
   "issues": [],
-  "contentHash": "fe223aae725c",
+  "contentHash": "8ccd74a8b7b7",
   "resolutions": [
    {
     "field": "themes",
@@ -11,16 +11,22 @@
     "note": "kept KJV 'bishop'; no settled office claim",
     "at": "2026-12-07T12:14:30.168987+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "2": {
   "status": "ok",
-  "contentHash": "41e7e07b3601"
+  "contentHash": "04a695da1ac3",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "3": {
   "status": "ok",
   "issues": [],
-  "contentHash": "15a766c964ac",
+  "contentHash": "fbab94111d96",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -29,6 +35,9 @@
     "note": "kept KJV 'heretick' rather than modern 'divisive'",
     "at": "2026-12-07T12:14:30.168987+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  }
 }

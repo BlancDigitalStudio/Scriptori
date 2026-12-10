@@ -87,8 +87,8 @@
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "on him like a dove",
-      "all the way back to"
+      "all the way back to",
+      "on him like a dove"
      ],
      "OriginalGuide": [
       "the spirit comes down on"
@@ -125,10 +125,10 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Led by the Spirit into the wilderness, a hungry Jesus faces the devil's three tests, to make bread from stones, to gain all kingdoms by worship, and to jump from the temple, and he answers each with Scripture.",
+    "text": "Led by the Spirit into the wilderness, a hungry Jesus faces the devil's three tests and answers each one with Scripture.",
     "risk": "needs_review",
     "matches": {},
-    "maxSeqSimToOriginal": 0.19,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": [
      "led by the spirit into the wilderness"
     ]
@@ -251,27 +251,27 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "A lawyer asks how to gain eternal life and who his neighbor is, and Jesus answers with the story of a Samaritan who helps a wounded man, then praises Mary for listening to him rather than being busy like Martha.",
+    "text": "A lawyer asks who his neighbor is, and Jesus answers with the story of a Samaritan who helps a wounded man, then praises Mary for listening to him.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "the story of a samaritan who"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.36,
     "kjvQuote": []
    },
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Asked how to gain eternal life, a lawyer sums up the law as loving the Lord with all heart, soul, strength and mind and loving his neighbor, and Jesus says to do this and live.",
-    "risk": "elevated",
+    "text": "A lawyer sums up the law as loving the Lord with all his heart, soul, strength and mind and loving his neighbor, and Jesus tells him to do this and live.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "with all heart soul strength and mind and"
+      "heart soul strength and mind and"
      ]
     },
-    "maxSeqSimToOriginal": 0.37,
+    "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
    }
   ],
@@ -585,14 +585,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Jesus foretells Jerusalem surrounded by armies, signs in the sky, and the Son of Man coming in a cloud, and he urges his followers to stay alert while he keeps teaching in the temple each day.",
+    "text": "Jesus foretells Jerusalem surrounded by armies and the Son of Man coming in a cloud, and he urges his followers to stay alert.",
     "risk": "elevated",
     "matches": {
      "NIV": [
       "the son of man coming in a cloud"
      ]
     },
-    "maxSeqSimToOriginal": 0.18,
+    "maxSeqSimToOriginal": 0.21,
     "kjvQuote": [
      "the son of man coming in a cloud"
     ]
@@ -658,6 +658,19 @@
  },
  "24": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Women find the tomb empty at dawn and hear two shining men remind them of Jesus' words, but the apostles doubt their report until Peter runs to look.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "women find the tomb empty"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 1,

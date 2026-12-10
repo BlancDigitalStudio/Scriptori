@@ -1,12 +1,15 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "43f9c920b72a"
+  "contentHash": "d58a57a3df3b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "2": {
   "status": "ok",
   "issues": [],
-  "contentHash": "0e392b0fb492",
+  "contentHash": "7c7242d97441",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -15,12 +18,15 @@
     "note": "Judah is the first tribe treated in detail, not the first listed",
     "at": "2026-12-07T06:49:33.585587+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {
   "status": "ok",
   "issues": [],
-  "contentHash": "03dfb57752cf",
+  "contentHash": "790accd31839",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -36,24 +42,36 @@
     "note": "removed claim that every generation on the throne is listed",
     "at": "2026-12-07T06:49:33.585587+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "4": {
   "status": "ok",
-  "contentHash": "bf24748ab267"
+  "contentHash": "2c5065e95e38",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "5": {
   "status": "ok",
-  "contentHash": "a0044f71ea1e"
+  "contentHash": "6f76367ce6f8",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "6": {
   "status": "ok",
-  "contentHash": "337c4109731f"
+  "contentHash": "f954569bb598",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "7": {
   "status": "ok",
   "issues": [],
-  "contentHash": "51ae60719bc8",
+  "contentHash": "82885734f76a",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -69,44 +87,71 @@
     "note": "no longer asserts Jehoshua came directly from the grieving household or identifies him beyond the text",
     "at": "2026-12-07T06:49:33.585587+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "8": {
   "status": "ok",
-  "contentHash": "d16357c16db6"
+  "contentHash": "1a7902a0feb1",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "9": {
   "status": "ok",
-  "contentHash": "d3460b406098"
+  "contentHash": "c23a136e2072",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "10": {
   "status": "ok",
-  "contentHash": "e33b8b5bd17c"
+  "contentHash": "ec5855c77d53",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "11": {
   "status": "ok",
-  "contentHash": "a7099eccd4fc"
+  "contentHash": "3066123d7c37",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "12": {
   "status": "ok",
-  "contentHash": "10e3ad6dc303"
+  "contentHash": "8f6cb1378908",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "13": {
   "status": "ok",
-  "contentHash": "de919e95e6a2"
+  "contentHash": "ec037b28d763",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "14": {
   "status": "ok",
-  "contentHash": "9ec4d750dd69"
+  "contentHash": "de9cd68b67ea",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "15": {
   "status": "ok",
-  "contentHash": "23fe4956cbba"
+  "contentHash": "73fb200fe108",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "16": {
   "status": "ok",
   "issues": [],
-  "contentHash": "5194ff75e08e",
+  "contentHash": "ea53c402368d",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -115,24 +160,36 @@
     "note": "v3 KJV: bread, flesh and a flagon of wine",
     "at": "2026-12-07T06:49:33.585587+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "17": {
   "status": "ok",
-  "contentHash": "d83b12328653"
+  "contentHash": "5859ef9dfe52",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "18": {
   "status": "ok",
-  "contentHash": "8e23acb687f1"
+  "contentHash": "eed5b9db3ecd",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "19": {
   "status": "ok",
-  "contentHash": "8a42d11368ab"
+  "contentHash": "cacd9ef3e905",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "20": {
   "status": "ok",
   "issues": [],
-  "contentHash": "03172612956e",
+  "contentHash": "d732157633db",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -141,39 +198,66 @@
     "note": "v3 KJV says David cut them with saws, harrows and axes; some read this as forced labor (cf. 2 Sam 12:31), so wording follows the KJV without deciding",
     "at": "2026-12-07T06:49:33.585587+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "21": {
   "status": "ok",
-  "contentHash": "3084a4eea2ad"
+  "contentHash": "9a29384293a8",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "22": {
   "status": "ok",
-  "contentHash": "376546603a16"
+  "contentHash": "94904d97aee3",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "23": {
   "status": "ok",
-  "contentHash": "c46b674409fa"
+  "contentHash": "c1489c163480",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "24": {
   "status": "ok",
-  "contentHash": "3498a5846298"
+  "contentHash": "fb1c0cd569cf",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "25": {
   "status": "ok",
-  "contentHash": "6908d05df44b"
+  "contentHash": "63e3a2f77b8f",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "26": {
   "status": "ok",
-  "contentHash": "246904ecb1af"
+  "contentHash": "e55d82be7bd0",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "27": {
   "status": "ok",
-  "contentHash": "c0e4c70bec39"
+  "contentHash": "80ebcd8234d5",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "28": {
   "status": "ok",
-  "contentHash": "cec8225f5ff5"
+  "contentHash": "528d8bc8028d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "29": {
   "status": "ok",

@@ -1,1 +1,38 @@
-{}
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "8-17"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul introduces himself to the Roman believers as an apostle set apart for the good news about Jesus, David's descendant, shown to be God's Son by rising from the dead.",
+    "Paul explains that God's anger is directed at people who push aside the truth about him, and that this rejection leads to worship of created things and a long list of damaging behavior."
+   ],
+   "keyTakeaways": [
+    "The message about Jesus is not a set of good ideas to be embarrassed about but God's own power at work to rescue anyone who believes, whatever their background.",
+    "Paul expected encouragement to flow both ways when he visited; even an apostle saw himself as someone who would be strengthened by the faith of ordinary believers.",
+    "The world around us is not silent about God; its order and power point to a Maker, which means no one can honestly claim there was nothing to notice.",
+    "Ingratitude is treated as a root problem: when people stop thanking God, their thinking goes dark, and they end up worshiping things God created instead of God himself.",
+    "One of the most sobering forms of judgment is God letting people have what they insist on, so that sin itself becomes the consequence of turning away from him."
+   ],
+   "themes": [
+    {
+     "title": "Gospel Power",
+     "summary": "Paul refuses to feel ashamed of the good news, because through it God rescues every believer, Jew first and Greek as well."
+    },
+    {
+     "title": "General Revelation",
+     "summary": "Since the world began, God's unseen strength and divine nature have been on display in the things he made, leaving people without an excuse."
+    },
+    {
+     "title": "Idolatry",
+     "summary": "Paul describes how people took the glory belonging to the undying God and gave it to carved likenesses of humans, birds, animals and crawling creatures."
+    }
+   ]
+  }
+ }
+}

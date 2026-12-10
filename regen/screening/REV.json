@@ -436,14 +436,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "John sees a woman clothed with the sun giving birth while a huge red dragon waits to devour the child, who is taken up to God as she flees to a place prepared in the wilderness.",
+    "text": "John sees a woman clothed with the sun giving birth while a huge red dragon waits to devour the child, who is taken up to God.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "a woman clothed with the sun"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    },
    {
@@ -596,6 +596,19 @@
   "flags": [
    {
     "field": "mainIdeas",
+    "index": 1,
+    "text": "Those who won the victory over the beast stand beside a fiery glass sea with harps, singing that God's works are great and his ways just.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "over the beast stand beside a"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.4,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
     "index": 2,
     "text": "The heavenly temple opens, the seven angels receive golden bowls of God's wrath, and the temple fills with smoke from God's glory so no one can enter until the plagues end.",
     "risk": "needs_review",
@@ -659,7 +672,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "An angel shows John the judgment of the great harlot: a richly dressed woman named Babylon the Great, sitting on a scarlet beast full of names of blasphemy, drunk with the blood of the saints.",
+    "text": "An angel shows John the judgment of the great harlot: a woman named Babylon the Great, sitting on a scarlet beast and drunk with the blood of the saints.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -675,7 +688,7 @@
       "an angel shows john"
      ]
     },
-    "maxSeqSimToOriginal": 0.43,
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    },
    {
@@ -713,8 +726,8 @@
       "piled up to heaven"
      ],
      "OriginalGuide": [
-      "people to come out of",
-      "her sins or her plagues"
+      "her sins or her plagues",
+      "people to come out of"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -746,14 +759,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "An angel summons the birds to feast on the fallen, the beast and earth's kings gather to fight the rider, and the beast and false prophet are seized and thrown into a fiery lake while the rest are killed.",
+    "text": "The beast and earth's kings gather to fight the rider on the white horse, but the beast and false prophet are seized and thrown into a fiery lake.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "and the beast and false prophet are"
+      "the beast and false prophet are"
      ]
     },
-    "maxSeqSimToOriginal": 0.32,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    },
    {
@@ -800,20 +813,20 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "In John's vision an angel with a key and a heavy chain locks the dragon, the old serpent, away for a thousand years, and martyred believers who refused the beast sit on thrones and reign with Christ.",
+    "text": "In John's vision an angel locks the dragon, the old serpent, away for a thousand years, and martyred believers who refused the beast reign with Christ.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "for a thousand years and"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    },
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "When the thousand years end, Satan is released and gathers a vast multitude from the nations to surround God's people, but fire from heaven consumes them and the devil is thrown into the lake of fire.",
+    "text": "When the thousand years end, Satan is released and gathers nations against God's people, but fire from heaven consumes them and he is thrown into the lake of fire.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -823,7 +836,25 @@
       "thrown into the lake of fire"
      ]
     },
-    "maxSeqSimToOriginal": 0.33,
+    "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Before a great white throne the dead are judged by their works, and anyone not found in the book of life is cast into the lake of fire.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "into the lake of fire",
+      "in the book of life"
+     ],
+     "OriginalGuide": [
+      "into the lake of fire",
+      "the book of life is"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.51,
     "kjvQuote": []
    }
   ],
@@ -867,7 +898,7 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "An angel shows John the new Jerusalem as the Lamb's bride, a vast, glowing city of gold and gems that needs no temple or sun, where only those in the Lamb's book of life enter.",
+    "text": "An angel shows John the new Jerusalem, the Lamb's bride, a glowing city that needs no temple or sun, where only those in the Lamb's book of life enter.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -880,7 +911,7 @@
       "needs no temple or sun"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.32,
     "kjvQuote": []
    },
    {
@@ -952,8 +983,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "and the tree of life",
-      "gods servants see his face"
+      "gods servants see his face",
+      "and the tree of life"
      ]
     },
     "maxSeqSimToOriginal": 0.44,
@@ -973,6 +1004,22 @@
      ]
     },
     "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Jesus names himself as the source of the message and the bright morning star, invites the thirsty to come, and the book closes with a prayer for him to come.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "and the bright morning star"
+     ],
+     "OriginalGuide": [
+      "thirsty to come and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
     "kjvQuote": []
    },
    {

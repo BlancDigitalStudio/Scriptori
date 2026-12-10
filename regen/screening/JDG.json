@@ -77,17 +77,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Because Israel does evil, the LORD lets Midian raid the land for seven years until the people hide in caves, and then he sends a prophet to remind them of what he did for them.",
+    "text": "Because Israel does evil, the LORD lets Midian raid the land for seven years until the people hide in caves, and then he sends a prophet to remind them.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "sends a prophet to remind them of"
+      "sends a prophet to remind them"
      ],
      "OriginalGuide": [
       "sends a prophet to"
      ]
     },
-    "maxSeqSimToOriginal": 0.21,
+    "maxSeqSimToOriginal": 0.24,
     "kjvQuote": []
    },
    {

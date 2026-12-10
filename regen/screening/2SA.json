@@ -545,7 +545,21 @@
   ]
  },
  "23": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "In his last words, David says God's Spirit spoke through him about a just ruler who fears God, and he rests his hope on God's everlasting covenant with his house.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "on gods everlasting covenant with his house"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Just Leadership"
   ],

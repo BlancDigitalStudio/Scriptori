@@ -4,12 +4,11 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "James says anyone lacking wisdom should ask God, who gives generously, tells the poor and the rich to take pride in their true standing, and explains that temptation comes from our own desires, not from God.",
+    "text": "James says anyone lacking wisdom should ask God, who gives generously, and explains that temptation comes from our own desires, not from God.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "should ask god who gives generously",
-      "to take pride in"
+      "should ask god who gives generously"
      ],
      "EverydayScripture": [
       "ask god who gives generously"
@@ -19,7 +18,7 @@
       "ask god who gives"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    },
    {

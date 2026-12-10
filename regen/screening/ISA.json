@@ -56,8 +56,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the lord will wash",
-      "says the lord will"
+      "says the lord will",
+      "the lord will wash"
      ],
      "OriginalGuide": [
       "the lord will wash"
@@ -219,14 +219,11 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "In that day the root of Jesse will draw the nations, and God will gather his scattered people from many lands, end the rivalry between Ephraim and Judah, and open a road for their return.",
+    "text": "In that day the root of Jesse will draw the nations, and God will gather his scattered people from many lands and open a road for their return.",
     "risk": "elevated",
     "matches": {
      "NIV": [
       "in that day the root of jesse will"
-     ],
-     "OriginalGuide": [
-      "between ephraim and judah"
      ]
     },
     "maxSeqSimToOriginal": 0.28,
@@ -419,8 +416,8 @@
     "matches": {
      "NIV": [
       "the shoots with pruning knives",
-      "harvest when the blossom",
-      "becomes a ripening grape"
+      "becomes a ripening grape",
+      "harvest when the blossom"
      ],
      "OriginalGuide": [
       "before harvest when the blossom"
@@ -1002,7 +999,7 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The LORD names Cyrus, a foreign king who does not know him, as the one he has chosen to conquer nations and free Israel, so that the whole world will learn there is no other God.",
+    "text": "The LORD names Cyrus, a foreign king who does not know him, as his chosen tool to free Israel, so that everyone learns there is no other God.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -1015,7 +1012,7 @@
       "there is no other god"
      ]
     },
-    "maxSeqSimToOriginal": 0.27,
+    "maxSeqSimToOriginal": 0.31,
     "kjvQuote": []
    },
    {

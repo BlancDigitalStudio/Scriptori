@@ -1,1 +1,35 @@
-{}
+{
+ "3": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 2,
+    "refs": "12, 11",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Micah confronts Israel's rulers, who should know justice but instead hate good and devour the people as if butchering meat for a pot, so God will not answer their cries.",
+    "Prophets who announce peace when fed and declare war on those who do not pay them will be left in darkness, while Micah is filled with power by the Spirit to name Israel's sin.",
+    "Judges, priests and prophets sell their services, build Jerusalem on bloodshed and still presume the LORD protects them, so Zion will be plowed like a field and reduced to rubble."
+   ],
+   "keyTakeaways": [
+    "Leadership is meant to serve justice. When those in power use people for their own gain, Micah describes it in shocking terms as eating them alive.",
+    "Spiritual leaders who shape their message to whoever pays them have lost their calling; truth that is for sale is no longer truth.",
+    "Courage to speak hard truths comes from God's Spirit, not personal boldness. Micah says the Spirit filled him with power and justice to expose sin.",
+    "Saying God is on our side does not make it true while we live unjustly. Jerusalem's leaders felt safe in their corruption, which is a warning to look honestly at our own lives."
+   ],
+   "themes": [
+    {
+     "title": "Corrupt Leadership",
+     "summary": "Jerusalem's rulers take bribes, its priests charge for teaching and its prophets sell predictions, yet they all claim the LORD is with them."
+    },
+    {
+     "title": "Spirit's Empowerment",
+     "summary": "Micah says he is filled with power by the LORD's Spirit, and with justice and strength, to declare Israel's sin."
+    }
+   ]
+  }
+ }
+}

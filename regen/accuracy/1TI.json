@@ -1,12 +1,15 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "554d7ae41715"
+  "contentHash": "168175597fcc",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "2": {
   "status": "ok",
   "issues": [],
-  "contentHash": "49a97756f9d5",
+  "contentHash": "a497ecb9a97b",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -22,12 +25,15 @@
     "note": "removed sweeping inference beyond the text",
     "at": "2026-12-07T12:14:30.116016+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {
   "status": "ok",
   "issues": [],
-  "contentHash": "a99164955f98",
+  "contentHash": "48a8301bbc13",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -43,12 +49,15 @@
     "note": "kept KJV terms; removed 'steady in habits'",
     "at": "2026-12-07T12:14:30.116016+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "4": {
   "status": "ok",
   "issues": [],
-  "contentHash": "b4cfbed0bdc9",
+  "contentHash": "5bf9b9ae87fc",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -57,14 +66,23 @@
     "note": "removed added 'Scripture'; follows v13",
     "at": "2026-12-07T12:14:30.116016+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "5": {
   "status": "ok",
-  "contentHash": "98d5b1811359"
+  "contentHash": "dd8727bc1ed0",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "6": {
   "status": "ok",
-  "contentHash": "70b9c726bbdf"
+  "contentHash": "05bb154cd4bc",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  }
 }

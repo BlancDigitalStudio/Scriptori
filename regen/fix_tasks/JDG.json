@@ -1,1 +1,71 @@
-{}
+{
+ "12": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "4-7"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The tribe of Ephraim threatens Jephthah for not calling them to fight Ammon, and he answers that he did call them and they never came to help.",
+    "Three minor judges, Ibzan, Elon and Abdon, lead Israel for short periods, with brief notes about their large families."
+   ],
+   "keyTakeaways": [
+    "Wounded pride and insults between tribes escalated into slaughter. Unchecked anger between people who should be on the same side can do terrible damage.",
+    "Jephthah met Ephraim's anger with his own complaint, and it ended in bloodshed. When others lash out at us, how we answer can calm a conflict or make it far worse.",
+    "A tiny difference in pronunciation became a reason to kill, a sobering picture of how small markers of identity can be turned into weapons of division."
+   ],
+   "themes": [
+    {
+     "title": "Wounded Pride",
+     "summary": "Ephraim's men march north angry at being left out of the Ammon war and threaten to burn Jephthah's house down with him inside it."
+    },
+    {
+     "title": "Division",
+     "summary": "At the Jordan crossings, Gilead tested fleeing men with the word Shibboleth and killed those who said Sibboleth."
+    },
+    {
+     "title": "Accountability",
+     "summary": "Jephthah answers that he called Ephraim during his struggle with Ammon but they did not come to save him."
+    }
+   ]
+  }
+ },
+ "16": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-5"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Worn down by Delilah's daily pressure, Samson tells her about his uncut hair, and once it is shaved the LORD leaves him and the Philistines blind and imprison him.",
+    "At a Philistine feast honoring Dagon, Samson prays for strength one last time and pulls down the pillars, killing the rulers and thousands of people along with himself."
+   ],
+   "keyTakeaways": [
+    "Samson treated his gift as if it were his own and kept walking closer to danger, a warning about assuming past strength will always be there.",
+    "Delilah repeatedly showed she would betray him, yet Samson kept returning. Ignoring obvious warning signs in a relationship can lead to devastating loss.",
+    "Samson did not realize the LORD had left him. Drifting from God can happen so gradually that a person only notices once the consequences arrive.",
+    "Even blind and humiliated, Samson called on the LORD and was heard; his hair growing back hints that God had not abandoned his imperfect servant."
+   ],
+   "themes": [
+    {
+     "title": "Temptation",
+     "summary": "Delilah kept pressing Samson with her words every day until his spirit was worn out almost to death."
+    },
+    {
+     "title": "Consequences",
+     "summary": "Waking up shaved, Samson expects to shake himself free as before, not knowing the LORD has left him, and the Philistines take his eyes and imprison him in Gaza."
+    },
+    {
+     "title": "Prayer",
+     "summary": "Blind and mocked at the feast for Dagon, Samson asks the Lord GOD to remember him and strengthen him just one more time."
+    }
+   ]
+  }
+ }
+}

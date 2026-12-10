@@ -2,7 +2,7 @@
  "1": {
   "status": "ok",
   "issues": [],
-  "contentHash": "89bb3ae6c92d",
+  "contentHash": "2ed2f0e4f6da",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -18,26 +18,44 @@
     "note": "replaced modern-translation phrase 'evil age' with own wording; v4 KJV reads 'evil world'",
     "at": "2026-12-07T12:21:32.754188+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "2": {
   "status": "ok",
-  "contentHash": "84f981ff9e86"
+  "contentHash": "7a7f9591a581",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "3": {
   "status": "ok",
-  "contentHash": "c3581a294c6d"
+  "contentHash": "73492ddc37f3",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "4": {
   "status": "ok",
-  "contentHash": "5ccffc85d59c"
+  "contentHash": "72d18b236a7e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "5": {
   "status": "ok",
-  "contentHash": "07d2141620b7"
+  "contentHash": "90b94f65a621",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "6": {
   "status": "ok",
-  "contentHash": "c18b295d9431"
+  "contentHash": "2dc6ae6e9b73",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  }
 }

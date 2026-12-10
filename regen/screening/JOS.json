@@ -25,7 +25,21 @@
   ]
  },
  "2": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The spies promise to spare Rahab's household if she ties a scarlet cord in her window, and they return to report that the land is theirs.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the spies promise to spare"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.22,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -276,8 +290,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "on both sides of the ark",
-      "an altar of uncut stones on"
+      "an altar of uncut stones on",
+      "on both sides of the ark"
      ],
      "EverydayScripture": [
       "joshua builds an altar"
@@ -632,8 +646,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "east of the jordan",
-      "devoted to the lord"
+      "devoted to the lord",
+      "east of the jordan"
      ],
      "EverydayScripture": [
       "reuben gad and half of manasseh",

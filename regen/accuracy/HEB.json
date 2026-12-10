@@ -1,12 +1,15 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "67cbe1a88194"
+  "contentHash": "e32a66b28253",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "2": {
   "status": "ok",
   "issues": [],
-  "contentHash": "57a4ad92ef84",
+  "contentHash": "fd4c50b5bd8e",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -22,28 +25,43 @@
     "note": "new title; v3 kept as the rhetorical question it is",
     "at": "2026-12-07T12:13:34.319599+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {
   "status": "ok",
-  "contentHash": "a93069ce1134"
+  "contentHash": "0ec72c1cd5de",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "4": {
   "status": "ok",
-  "contentHash": "f155148866bb"
+  "contentHash": "8d7c512148a1",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "5": {
   "status": "ok",
-  "contentHash": "b8c3c9563893"
+  "contentHash": "4f8835e0c280",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "6": {
   "status": "ok",
-  "contentHash": "0061bb7802e2"
+  "contentHash": "2aba237f1570",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "7": {
   "status": "ok",
   "issues": [],
-  "contentHash": "7628829cae88",
+  "contentHash": "650730e59fc5",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -59,20 +77,29 @@
     "note": "follows KJV 'perfection' in v11",
     "at": "2026-12-07T12:13:34.319599+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "8": {
   "status": "ok",
-  "contentHash": "3bc321a3bcd0"
+  "contentHash": "02298079c4a3",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "9": {
   "status": "ok",
-  "contentHash": "dfc8aaf891a9"
+  "contentHash": "e9a0afdef497",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "10": {
   "status": "ok",
   "issues": [],
-  "contentHash": "827656ccfdfc",
+  "contentHash": "66b729b4b0fd",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -81,12 +108,15 @@
     "note": "uses KJV 'draw back' (vv38-39)",
     "at": "2026-12-07T12:13:34.319599+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "11": {
   "status": "ok",
   "issues": [],
-  "contentHash": "b47ca5c44fa5",
+  "contentHash": "f2e00e95738d",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -102,12 +132,15 @@
     "note": "removed unsupported claims about flaws",
     "at": "2026-12-07T12:13:34.319599+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "12": {
   "status": "ok",
   "issues": [],
-  "contentHash": "e1b0b72d6319",
+  "contentHash": "b834778c08cd",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -116,12 +149,15 @@
     "note": "follows KJV 'lay aside every weight'",
     "at": "2026-12-07T12:13:34.319599+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "13": {
   "status": "ok",
   "issues": [],
-  "contentHash": "6052e39cfbd8",
+  "contentHash": "e31d9050c847",
   "resolutions": [
    {
     "field": "themes",
@@ -130,6 +166,9 @@
     "note": "explanatory wording of 'conversation without covetousness'",
     "at": "2026-12-07T12:13:34.319599+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  }
 }

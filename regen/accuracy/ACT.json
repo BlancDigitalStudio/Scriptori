@@ -1,12 +1,15 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "a784a79f9331"
+  "contentHash": "3d52f949065a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "2": {
   "status": "ok",
   "issues": [],
-  "contentHash": "93376121bd42",
+  "contentHash": "877a238f7faa",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -22,16 +25,22 @@
     "note": "v37 'pricked in their heart', v40 'untoward generation'; removed borrowed wording",
     "at": "2026-12-07T12:11:51.204606+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {
   "status": "ok",
-  "contentHash": "1ad5be108aa9"
+  "contentHash": "8a76cdb9ea21",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "4": {
   "status": "ok",
   "issues": [],
-  "contentHash": "5a14ea3bbb0f",
+  "contentHash": "762b0ba9f71a",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -40,12 +49,15 @@
     "note": "v36 'son of consolation'; dropped unsupported 'not from pressure' claim",
     "at": "2026-12-07T12:11:51.204606+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "5": {
   "status": "ok",
   "issues": [],
-  "contentHash": "534fb7f8ae26",
+  "contentHash": "9a617efe0908",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -61,12 +73,15 @@
     "note": "presented as Gamaliel's argument rather than a general principle endorsed by the text",
     "at": "2026-12-07T12:11:51.204606+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "6": {
   "status": "ok",
   "issues": [],
-  "contentHash": "3ce086a97db8",
+  "contentHash": "aa2d5a7ae1dc",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -75,24 +90,36 @@
     "note": "v8 'full of faith and power'",
     "at": "2026-12-07T12:13:54.239608+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "7": {
   "status": "ok",
-  "contentHash": "1012bc82be07"
+  "contentHash": "1072a093a0c6",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "8": {
   "status": "ok",
-  "contentHash": "7fa47fd922bd"
+  "contentHash": "62530dfad95e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "9": {
   "status": "ok",
-  "contentHash": "b85c8b2d1dc2"
+  "contentHash": "f2a12715da86",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "10": {
   "status": "ok",
   "issues": [],
-  "contentHash": "f294854037b7",
+  "contentHash": "72aebfe750fd",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -108,12 +135,15 @@
     "note": "removed modern 'favoritism/reveres' wording",
     "at": "2026-12-07T12:18:12.160413+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "11": {
   "status": "ok",
   "issues": [],
-  "contentHash": "7f8cb2b3e7f6",
+  "contentHash": "14be44e0167b",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -122,36 +152,57 @@
     "note": "removed unsupported 'mostly Gentile'; v19-20 Jews and Grecians",
     "at": "2026-12-07T12:13:54.239608+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "12": {
   "status": "ok",
-  "contentHash": "7892ef08afa3"
+  "contentHash": "7af0fa71a76b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "13": {
   "status": "ok",
-  "contentHash": "e4108c5ceca8"
+  "contentHash": "bf7782973968",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "14": {
   "status": "ok",
-  "contentHash": "3abec96d0296"
+  "contentHash": "86841a7a67f5",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "15": {
   "status": "ok",
-  "contentHash": "f31c3d78ea16"
+  "contentHash": "2b1ac9e145b0",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "16": {
   "status": "ok",
-  "contentHash": "d4eb1c18385a"
+  "contentHash": "978a95e8a289",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "17": {
   "status": "ok",
-  "contentHash": "26d2adea2aaf"
+  "contentHash": "d71f5d57ddd7",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "18": {
   "status": "ok",
   "issues": [],
-  "contentHash": "bf14d893f23e",
+  "contentHash": "8ff802b38d33",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -160,16 +211,22 @@
     "note": "v27 the brethren (at Ephesus) wrote; v27 helped believers, v28 convinced the Jews",
     "at": "2026-12-07T12:16:13.363164+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "19": {
   "status": "ok",
-  "contentHash": "2f0151e3307d"
+  "contentHash": "864cd78e4846",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "20": {
   "status": "ok",
   "issues": [],
-  "contentHash": "013eca1aa8cf",
+  "contentHash": "0cc56f5b98f8",
   "resolutions": [
    {
     "field": "themes",
@@ -178,12 +235,15 @@
     "note": "fresh wording for v29",
     "at": "2026-12-07T12:23:19.839629+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "21": {
   "status": "ok",
   "issues": [],
-  "contentHash": "b20352e3dcd1",
+  "contentHash": "4377882f54f4",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -199,16 +259,22 @@
     "note": "v9 daughters only said to prophesy; warnings from Tyre (v4) and Agabus (v11)",
     "at": "2026-12-07T12:16:13.363164+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "22": {
   "status": "ok",
-  "contentHash": "991ad3647d3c"
+  "contentHash": "384d12f5f46e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "23": {
   "status": "ok",
   "issues": [],
-  "contentHash": "ab3efe412317",
+  "contentHash": "150eb959520f",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -224,11 +290,17 @@
     "note": "v5: Paul pleads ignorance and cites the law; no explicit apology",
     "at": "2026-12-07T12:18:12.160413+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "24": {
   "status": "ok",
-  "contentHash": "5c689b3cb0bd"
+  "contentHash": "9d6e27173cde",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "25": {
   "status": "ok",
@@ -246,7 +318,10 @@
  },
  "26": {
   "status": "ok",
-  "contentHash": "7842cb56e033"
+  "contentHash": "03a1dc71d04a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "27": {
   "status": "ok",
@@ -254,6 +329,9 @@
  },
  "28": {
   "status": "ok",
-  "contentHash": "79778e4f7125"
+  "contentHash": "e380d755360b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  }
 }

@@ -1,1 +1,40 @@
-{}
+{
+ "1": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-7"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "refs": "38, 48",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The angel Gabriel tells Zechariah in the temple that Elizabeth will have a son named John who will prepare people for the Lord, and Zechariah loses his speech because he doubts.",
+    "Gabriel tells the young virgin Mary that she will give birth to God's Son by the Holy Spirit, and after her visit with Elizabeth, John is born and Zechariah praises God in a song."
+   ],
+   "keyTakeaways": [
+    "Christian faith is rooted in events people actually saw and reported, and Luke invites honest investigation rather than asking readers to switch off their minds.",
+    "Faithful people can carry long, quiet disappointments; Zechariah and Elizabeth lived blamelessly for years without the child they wanted, and their sorrow did not mean God had forgotten them.",
+    "Mary asks a sincere question about how this can happen and then offers herself fully to God's plan, showing that honest questions and wholehearted trust can live side by side.",
+    "In Mary's song, God's attention goes to the overlooked and the hungry, while the proud and powerful lose their footing, which turns the world's usual ranking of people upside down.",
+    "Zechariah's song shows that God's new work through John and Jesus is the keeping of very old promises made to Abraham and David, not a random change of direction."
+   ],
+   "themes": [
+    {
+     "title": "God's Faithfulness",
+     "summary": "Zechariah praises God for remembering the sworn promise to Abraham by rescuing his people so they can serve him without fear."
+    },
+    {
+     "title": "God's Power",
+     "summary": "Gabriel points Mary to her once-barren relative Elizabeth, now six months pregnant, as proof that nothing is beyond God's ability."
+    }
+   ]
+  }
+ }
+}

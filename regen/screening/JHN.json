@@ -57,7 +57,7 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Jesus tells Nicodemus that the Son of Man must be lifted up and that God sent his Son out of love to rescue the world, and that people turn from the light when their actions are bad.",
+    "text": "Jesus tells Nicodemus that the Son of Man must be lifted up and that God sent his Son out of love to rescue the world, not condemn it.",
     "risk": "elevated",
     "matches": {
      "NIV": [
@@ -67,7 +67,7 @@
       "the son of man must be lifted up"
      ]
     },
-    "maxSeqSimToOriginal": 0.28,
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    },
    {
@@ -194,7 +194,7 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Teaching in the temple, Jesus says his message comes from the One who sent him and challenges leaders who want him dead for healing on the Sabbath, while people debate whether he could be the Christ.",
+    "text": "Teaching in the temple, Jesus says his message comes from the One who sent him and challenges leaders who want him dead for healing on the Sabbath.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -204,7 +204,7 @@
       "for healing on the sabbath"
      ]
     },
-    "maxSeqSimToOriginal": 0.15,
+    "maxSeqSimToOriginal": 0.18,
     "kjvQuote": []
    },
    {
@@ -558,6 +558,19 @@
  "17": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Jesus also prays for all future believers, asking that they be one as he and the Father are one so the world will believe.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "so the world will believe"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.52,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 0,
     "text": "Eternal life is described here not mainly as endless time but as a relationship of truly knowing God and the Son he sent.",
@@ -642,7 +655,7 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Jesus tells Pilate he was born to testify to the truth and that those who belong to it listen to him, while Pilate waves the matter off with a question and declares Jesus not guilty.",
+    "text": "Jesus tells Pilate he was born to testify to the truth, but Pilate waves the matter off with a question and declares Jesus not guilty.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -650,10 +663,10 @@
      ],
      "OriginalGuide": [
       "jesus tells pilate he was born",
-      "to testify to the truth and"
+      "to testify to the truth"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
    }
   ],
@@ -702,8 +715,8 @@
       "jesus appears to the"
      ],
      "OriginalGuide": [
-      "disciples behind locked doors",
-      "jesus appears to the"
+      "jesus appears to the",
+      "disciples behind locked doors"
      ]
     },
     "maxSeqSimToOriginal": 0.46,

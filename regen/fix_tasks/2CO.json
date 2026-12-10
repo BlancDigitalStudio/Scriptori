@@ -1,1 +1,73 @@
-{}
+{
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "5-11"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul explains that he avoided another painful visit and instead wrote a letter with many tears, not to hurt the Corinthians but to show how much he loved them.",
+    "Paul recalls his restlessness at Troas when he could not find Titus, then thanks God who always leads him in triumph in Christ and spreads Christ's fragrance through him."
+   ],
+   "keyTakeaways": [
+    "Hard words can come from deep love; Paul's tears show that confronting someone can be an act of care.",
+    "Discipline in a church should have an end point; once it has done its work, forgiveness and warm restoration should follow.",
+    "Refusing to forgive can open the door to the enemy's schemes, making a community vulnerable in ways it may not notice.",
+    "The same message about Christ can be life to some and offensive to others; Paul knew no one is adequate for such a task in their own strength."
+   ],
+   "themes": [
+    {
+     "title": "Forgiveness",
+     "summary": "Paul asks the church to pardon and comfort the offender, and says he does the same on their behalf, so that Satan cannot exploit an unforgiving atmosphere."
+    },
+    {
+     "title": "Spiritual Warfare",
+     "summary": "Forgiving one another keeps Satan from outwitting believers, since they are aware of his schemes."
+    },
+    {
+     "title": "Fragrance of Christ",
+     "summary": "Paul thanks God for always making him triumph in Christ and for spreading the sweet smell of knowing Christ through him in every place."
+    }
+   ]
+  }
+ },
+ "8": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "refs": "8-15"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul tells the Corinthians how the Macedonian churches, despite severe trials and deep poverty, gave joyfully and beyond their means, first giving themselves to the Lord.",
+    "Paul explains that Titus and two trusted brothers chosen by the churches will handle the gift, so that everything is done honorably before both the Lord and people."
+   ],
+   "keyTakeaways": [
+    "Generosity is not limited to the well-off; the Macedonians gave richly out of hardship and poverty.",
+    "Real generosity starts with giving ourselves to the Lord before giving our money.",
+    "God does not ask anyone to give what they do not have. A willing heart counts for a lot, so nobody needs to feel ashamed that their gift is small.",
+    "Christian giving aims at fairness, where one group's surplus meets another's need, knowing roles may someday reverse.",
+    "Handling shared money with transparency and accountability is part of honoring God in public life."
+   ],
+   "themes": [
+    {
+     "title": "Grace of Giving",
+     "summary": "Though in severe hardship and extreme poverty, the Macedonian churches overflowed with joy and generous giving."
+    },
+    {
+     "title": "Christ's Example",
+     "summary": "Paul holds up Jesus, who was wealthy yet took on poverty for the Corinthians' sake, so that they could share in his riches."
+    },
+    {
+     "title": "Integrity",
+     "summary": "Paul takes care to do what is honorable not only in the Lord's sight but also in the eyes of people."
+    }
+   ]
+  }
+ }
+}

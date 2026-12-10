@@ -1,1 +1,37 @@
-{}
+{
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "refs": "16-23"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul explains how hard he struggles for believers he has never met, wanting them united in love and rooted in Christ, in whom all wisdom is stored up.",
+    "Paul warns against empty human philosophies, insisting that the full nature of God lives in Christ bodily, and that Christ forgave believers and triumphed over hostile powers through the cross."
+   ],
+   "keyTakeaways": [
+    "The Christian life continues the way it began: having received Christ, believers keep living in him, growing deeper roots and overflowing with gratitude.",
+    "Ideas can be impressive and persuasive yet still lead people away from Christ, so believers should test teachings by whether they are grounded in him.",
+    "The things that counted against us were not merely overlooked; the written record of our debt was removed and fixed to the cross, so forgiveness rests on something finished.",
+    "Strict self-denial and long lists of prohibitions can look very spiritual, yet Paul says they have no real power to change the heart."
+   ],
+   "themes": [
+    {
+     "title": "Fullness in Christ",
+     "summary": "Paul declares that the entire being of God lives in Christ in bodily form, and believers are made complete in him."
+    },
+    {
+     "title": "Victory of Cross",
+     "summary": "God wiped out the written record of charges against believers and nailed it to Christ's cross, publicly defeating the hostile powers."
+    },
+    {
+     "title": "Freedom from Legalism",
+     "summary": "Paul says rules about food, drink, festivals and Sabbaths were like a shadow cast ahead of time, while the solid thing that cast it is Christ himself."
+    }
+   ]
+  }
+ }
+}

@@ -1,20 +1,29 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "0f92f712e246"
+  "contentHash": "09432a3fc935",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "2": {
   "status": "ok",
-  "contentHash": "bdde0558c257"
+  "contentHash": "9a47704c0b42",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "3": {
   "status": "ok",
-  "contentHash": "4d7627b45531"
+  "contentHash": "b59941724636",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "4": {
   "status": "ok",
   "issues": [],
-  "contentHash": "f5b3874a5bfd",
+  "contentHash": "c2ebb969745b",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -23,6 +32,9 @@
     "note": "removed backstory not in the chapter",
     "at": "2026-12-07T12:14:07.123349+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  }
 }

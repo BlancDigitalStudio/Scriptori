@@ -1,16 +1,22 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "ae22913cb8ec"
+  "contentHash": "f6c5ddb7d3f8",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "2": {
   "status": "ok",
-  "contentHash": "ed3ec8c21aaa"
+  "contentHash": "fd9fc6698717",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "3": {
   "status": "ok",
   "issues": [],
-  "contentHash": "a1d33d91e005",
+  "contentHash": "ddee20342e52",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -19,16 +25,22 @@
     "note": "removed general claim that accusations collapse on their own",
     "at": "2026-12-07T06:49:33.641543+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "4": {
   "status": "ok",
-  "contentHash": "60843982693a"
+  "contentHash": "7b6d2921f146",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "5": {
   "status": "ok",
   "issues": [],
-  "contentHash": "e0c2776ae2d9",
+  "contentHash": "d10b7839e06b",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -37,6 +49,9 @@
     "note": "framed v10 as Peter's prayer and confident expectation, not a blanket promise",
     "at": "2026-12-07T06:49:33.641543+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  }
 }

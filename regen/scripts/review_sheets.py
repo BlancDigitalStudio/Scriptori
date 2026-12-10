@@ -4,7 +4,9 @@ and regen/REVIEW_THEOLOGY.md, from recorded pipeline data."""
 import json, pathlib, re, hashlib, csv
 R = pathlib.Path(__file__).resolve().parents[1]
 import sys
-ONLY = set(sys.argv[1:]); SUF = ("_" + "_".join(sorted(ONLY))) if ONLY else ""
+args = sys.argv[1:]; SUF = ""
+if "--suffix" in args: i = args.index("--suffix"); SUF = "_" + args[i + 1]; del args[i:i + 2]
+ONLY = set(args); SUF = SUF or (("_" + "_".join(sorted(ONLY))) if ONLY else "")
 dec = json.load(open(R / "review_decisions.json"))
 names = {b["osis"]: b["book"] for b in json.load(open(R / "progress.json"))["books"]}
 def h(s): return hashlib.sha1(s.encode()).hexdigest()[:10]

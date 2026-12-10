@@ -12,12 +12,12 @@
     "3": "validated",
     "4": "validated",
     "5": "validated",
-    "6": "similarity_reviewed",
+    "6": "validated",
     "7": "validated",
     "8": "validated",
     "9": "validated",
     "10": "validated",
-    "11": "similarity_reviewed",
+    "11": "validated",
     "12": "validated",
     "13": "validated",
     "14": "validated",
@@ -44,7 +44,7 @@
     "35": "validated",
     "36": "validated",
     "37": "validated",
-    "38": "similarity_reviewed",
+    "38": "validated",
     "39": "validated",
     "40": "validated",
     "41": "validated",
@@ -61,15 +61,18 @@
    "issues": [
     "GEN.1: 1 item(s) escalated for human copyright review",
     "GEN.4: 1 item(s) escalated for human copyright review",
+    "GEN.12: 1 item(s) escalated for human copyright review",
+    "GEN.15: 1 item(s) escalated for human copyright review",
     "GEN.24: 1 item(s) escalated for human copyright review",
+    "GEN.28: 1 item(s) escalated for human copyright review",
     "GEN.47: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 50,
    "similarityReviewed": 50,
-   "biblicallyReviewed": 47,
-   "technicallyValidated": 47,
-   "remaining": 3,
-   "completion": "in progress"
+   "biblicallyReviewed": 50,
+   "technicallyValidated": 50,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "EXO",
@@ -84,7 +87,7 @@
     "4": "validated",
     "5": "validated",
     "6": "validated",
-    "7": "similarity_reviewed",
+    "7": "validated",
     "8": "validated",
     "9": "validated",
     "10": "validated",
@@ -119,16 +122,13 @@
     "39": "validated",
     "40": "validated"
    },
-   "issues": [
-    "EXO.37: 1 item(s) escalated for human copyright review",
-    "EXO.38: 2 item(s) escalated for human copyright review"
-   ],
+   "issues": [],
    "regenerated": 40,
    "similarityReviewed": 40,
-   "biblicallyReviewed": 39,
-   "technicallyValidated": 39,
-   "remaining": 1,
-   "completion": "in progress"
+   "biblicallyReviewed": 40,
+   "technicallyValidated": 40,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "LEV",
@@ -137,19 +137,19 @@
    "expected": 27,
    "inStudyGuide": 27,
    "chapters": {
-    "1": "similarity_reviewed",
+    "1": "validated",
     "2": "validated",
-    "3": "similarity_reviewed",
+    "3": "validated",
     "4": "validated",
     "5": "validated",
     "6": "validated",
     "7": "validated",
     "8": "validated",
     "9": "validated",
-    "10": "similarity_reviewed",
+    "10": "validated",
     "11": "validated",
-    "12": "similarity_reviewed",
-    "13": "similarity_reviewed",
+    "12": "validated",
+    "13": "validated",
     "14": "validated",
     "15": "validated",
     "16": "validated",
@@ -161,20 +161,21 @@
     "22": "validated",
     "23": "validated",
     "24": "validated",
-    "25": "similarity_reviewed",
+    "25": "validated",
     "26": "validated",
     "27": "validated"
    },
    "issues": [
-    "LEV.17: 1 item(s) escalated for human copyright review",
-    "LEV.27: 1 item(s) escalated for human copyright review"
+    "LEV.4: 1 item(s) escalated for human copyright review",
+    "LEV.10: 1 item(s) escalated for human copyright review",
+    "LEV.12: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 27,
    "similarityReviewed": 27,
-   "biblicallyReviewed": 21,
-   "technicallyValidated": 21,
-   "remaining": 6,
-   "completion": "in progress"
+   "biblicallyReviewed": 27,
+   "technicallyValidated": 27,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "NUM",
@@ -194,7 +195,7 @@
     "9": "validated",
     "10": "validated",
     "11": "validated",
-    "12": "similarity_reviewed",
+    "12": "validated",
     "13": "validated",
     "14": "validated",
     "15": "validated",
@@ -207,7 +208,7 @@
     "22": "validated",
     "23": "validated",
     "24": "validated",
-    "25": "similarity_reviewed",
+    "25": "validated",
     "26": "validated",
     "27": "validated",
     "28": "validated",
@@ -221,14 +222,19 @@
     "36": "validated"
    },
    "issues": [
-    "NUM.12: 1 item(s) escalated for human copyright review"
+    "NUM.1: 1 item(s) escalated for human copyright review",
+    "NUM.5: 1 item(s) escalated for human copyright review",
+    "NUM.15: 1 item(s) escalated for human copyright review",
+    "NUM.25: 1 item(s) escalated for human copyright review",
+    "NUM.27: 1 item(s) escalated for human copyright review",
+    "NUM.31: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 36,
    "similarityReviewed": 36,
-   "biblicallyReviewed": 34,
-   "technicallyValidated": 34,
-   "remaining": 2,
-   "completion": "in progress"
+   "biblicallyReviewed": 36,
+   "technicallyValidated": 36,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "DEU",
@@ -238,7 +244,7 @@
    "inStudyGuide": 34,
    "chapters": {
     "1": "validated",
-    "2": "similarity_reviewed",
+    "2": "validated",
     "3": "validated",
     "4": "validated",
     "5": "validated",
@@ -247,11 +253,11 @@
     "8": "validated",
     "9": "validated",
     "10": "validated",
-    "11": "similarity_reviewed",
+    "11": "validated",
     "12": "validated",
-    "13": "similarity_reviewed",
+    "13": "validated",
     "14": "validated",
-    "15": "similarity_reviewed",
+    "15": "validated",
     "16": "validated",
     "17": "validated",
     "18": "validated",
@@ -273,15 +279,16 @@
     "34": "validated"
    },
    "issues": [
+    "DEU.6: 1 item(s) escalated for human copyright review",
     "DEU.20: 1 item(s) escalated for human copyright review",
     "DEU.31: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 34,
    "similarityReviewed": 34,
-   "biblicallyReviewed": 30,
-   "technicallyValidated": 30,
-   "remaining": 4,
-   "completion": "in progress"
+   "biblicallyReviewed": 34,
+   "technicallyValidated": 34,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "JOS",
@@ -294,15 +301,15 @@
     "2": "validated",
     "3": "validated",
     "4": "validated",
-    "5": "similarity_reviewed",
-    "6": "similarity_reviewed",
-    "7": "similarity_reviewed",
+    "5": "validated",
+    "6": "validated",
+    "7": "validated",
     "8": "validated",
     "9": "validated",
-    "10": "similarity_reviewed",
-    "11": "similarity_reviewed",
+    "10": "validated",
+    "11": "validated",
     "12": "validated",
-    "13": "similarity_reviewed",
+    "13": "validated",
     "14": "validated",
     "15": "validated",
     "16": "validated",
@@ -316,17 +323,20 @@
     "24": "validated"
    },
    "issues": [
+    "JOS.1: 1 item(s) escalated for human copyright review",
+    "JOS.2: 1 item(s) escalated for human copyright review",
     "JOS.4: 1 item(s) escalated for human copyright review",
     "JOS.5: 1 item(s) escalated for human copyright review",
+    "JOS.8: 1 item(s) escalated for human copyright review",
     "JOS.12: 1 item(s) escalated for human copyright review",
-    "JOS.22: 1 item(s) escalated for human copyright review"
+    "JOS.23: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 24,
    "similarityReviewed": 24,
-   "biblicallyReviewed": 18,
-   "technicallyValidated": 18,
-   "remaining": 6,
-   "completion": "in progress"
+   "biblicallyReviewed": 24,
+   "technicallyValidated": 24,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "JDG",
@@ -338,7 +348,7 @@
     "1": "validated",
     "2": "validated",
     "3": "validated",
-    "4": "similarity_reviewed",
+    "4": "validated",
     "5": "validated",
     "6": "validated",
     "7": "validated",
@@ -358,15 +368,17 @@
     "21": "validated"
    },
    "issues": [
-    "JDG.3: 1 item(s) escalated for human copyright review",
-    "JDG.14: 1 item(s) escalated for human copyright review"
+    "JDG.6: 1 item(s) escalated for human copyright review",
+    "JDG.11: 1 item(s) escalated for human copyright review",
+    "JDG.12: 1 item(s) escalated for human copyright review",
+    "JDG.16: 3 item(s) escalated for human copyright review"
    ],
    "regenerated": 21,
    "similarityReviewed": 21,
-   "biblicallyReviewed": 20,
-   "technicallyValidated": 20,
-   "remaining": 1,
-   "completion": "in progress"
+   "biblicallyReviewed": 21,
+   "technicallyValidated": 21,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "RUT",
@@ -376,17 +388,17 @@
    "inStudyGuide": 4,
    "chapters": {
     "1": "validated",
-    "2": "similarity_reviewed",
+    "2": "validated",
     "3": "validated",
     "4": "validated"
    },
    "issues": [],
    "regenerated": 4,
    "similarityReviewed": 4,
-   "biblicallyReviewed": 3,
-   "technicallyValidated": 3,
-   "remaining": 1,
-   "completion": "in progress"
+   "biblicallyReviewed": 4,
+   "technicallyValidated": 4,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "1SA",
@@ -428,7 +440,10 @@
     "31": "validated"
    },
    "issues": [
-    "1SA.10: 1 item(s) escalated for human copyright review",
+    "1SA.2: 1 item(s) escalated for human copyright review",
+    "1SA.17: 1 item(s) escalated for human copyright review",
+    "1SA.27: 1 item(s) escalated for human copyright review",
+    "1SA.30: 1 item(s) escalated for human copyright review",
     "1SA.31: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 31,
@@ -457,7 +472,7 @@
     "10": "validated",
     "11": "validated",
     "12": "validated",
-    "13": "similarity_reviewed",
+    "13": "validated",
     "14": "validated",
     "15": "validated",
     "16": "validated",
@@ -471,14 +486,18 @@
     "24": "validated"
    },
    "issues": [
+    "2SA.3: 1 item(s) escalated for human copyright review",
+    "2SA.21: 1 item(s) escalated for human copyright review",
+    "2SA.22: 1 item(s) escalated for human copyright review",
+    "2SA.23: 1 item(s) escalated for human copyright review",
     "2SA.24: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 24,
    "similarityReviewed": 24,
-   "biblicallyReviewed": 23,
-   "technicallyValidated": 23,
-   "remaining": 1,
-   "completion": "in progress"
+   "biblicallyReviewed": 24,
+   "technicallyValidated": 24,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "1KI",
@@ -490,7 +509,7 @@
     "1": "validated",
     "2": "validated",
     "3": "validated",
-    "4": "similarity_reviewed",
+    "4": "validated",
     "5": "validated",
     "6": "validated",
     "7": "validated",
@@ -498,7 +517,7 @@
     "9": "validated",
     "10": "validated",
     "11": "validated",
-    "12": "similarity_reviewed",
+    "12": "validated",
     "13": "validated",
     "14": "validated",
     "15": "validated",
@@ -513,10 +532,10 @@
    "issues": [],
    "regenerated": 22,
    "similarityReviewed": 22,
-   "biblicallyReviewed": 20,
-   "technicallyValidated": 20,
-   "remaining": 2,
-   "completion": "in progress"
+   "biblicallyReviewed": 22,
+   "technicallyValidated": 22,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "2KI",
@@ -526,7 +545,7 @@
    "inStudyGuide": 25,
    "chapters": {
     "1": "validated",
-    "2": "similarity_reviewed",
+    "2": "validated",
     "3": "validated",
     "4": "validated",
     "5": "validated",
@@ -542,27 +561,28 @@
     "15": "validated",
     "16": "validated",
     "17": "validated",
-    "18": "similarity_reviewed",
+    "18": "validated",
     "19": "validated",
     "20": "validated",
     "21": "validated",
     "22": "validated",
     "23": "validated",
-    "24": "similarity_reviewed",
+    "24": "validated",
     "25": "validated"
    },
    "issues": [
     "2KI.2: 1 item(s) escalated for human copyright review",
-    "2KI.22: 1 item(s) escalated for human copyright review",
-    "2KI.23: 1 item(s) escalated for human copyright review",
+    "2KI.13: 1 item(s) escalated for human copyright review",
+    "2KI.19: 1 item(s) escalated for human copyright review",
+    "2KI.22: 2 item(s) escalated for human copyright review",
     "2KI.25: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 25,
    "similarityReviewed": 25,
-   "biblicallyReviewed": 22,
-   "technicallyValidated": 22,
-   "remaining": 3,
-   "completion": "in progress"
+   "biblicallyReviewed": 25,
+   "technicallyValidated": 25,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "1CH",
@@ -575,20 +595,20 @@
     "2": "validated",
     "3": "validated",
     "4": "validated",
-    "5": "similarity_reviewed",
+    "5": "validated",
     "6": "validated",
     "7": "validated",
     "8": "validated",
     "9": "validated",
-    "10": "similarity_reviewed",
+    "10": "validated",
     "11": "validated",
     "12": "validated",
     "13": "validated",
     "14": "validated",
-    "15": "similarity_reviewed",
+    "15": "validated",
     "16": "validated",
     "17": "validated",
-    "18": "similarity_reviewed",
+    "18": "validated",
     "19": "validated",
     "20": "validated",
     "21": "validated",
@@ -596,22 +616,25 @@
     "23": "validated",
     "24": "validated",
     "25": "validated",
-    "26": "similarity_reviewed",
+    "26": "validated",
     "27": "validated",
     "28": "validated",
     "29": "validated"
    },
    "issues": [
     "1CH.3: 1 item(s) escalated for human copyright review",
+    "1CH.6: 1 item(s) escalated for human copyright review",
     "1CH.12: 1 item(s) escalated for human copyright review",
-    "1CH.15: 1 item(s) escalated for human copyright review"
+    "1CH.19: 1 item(s) escalated for human copyright review",
+    "1CH.21: 1 item(s) escalated for human copyright review",
+    "1CH.28: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 29,
    "similarityReviewed": 29,
-   "biblicallyReviewed": 24,
-   "technicallyValidated": 24,
-   "remaining": 5,
-   "completion": "in progress"
+   "biblicallyReviewed": 29,
+   "technicallyValidated": 29,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "2CH",
@@ -627,12 +650,12 @@
     "5": "validated",
     "6": "validated",
     "7": "validated",
-    "8": "similarity_reviewed",
+    "8": "validated",
     "9": "validated",
     "10": "validated",
     "11": "validated",
     "12": "validated",
-    "13": "similarity_reviewed",
+    "13": "validated",
     "14": "validated",
     "15": "validated",
     "16": "validated",
@@ -641,8 +664,8 @@
     "19": "validated",
     "20": "validated",
     "21": "validated",
-    "22": "similarity_reviewed",
-    "23": "similarity_reviewed",
+    "22": "validated",
+    "23": "validated",
     "24": "validated",
     "25": "validated",
     "26": "validated",
@@ -658,15 +681,16 @@
     "36": "validated"
    },
    "issues": [
-    "2CH.4: 1 item(s) escalated for human copyright review",
-    "2CH.8: 1 item(s) escalated for human copyright review"
+    "2CH.8: 1 item(s) escalated for human copyright review",
+    "2CH.12: 2 item(s) escalated for human copyright review",
+    "2CH.31: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 36,
    "similarityReviewed": 36,
-   "biblicallyReviewed": 32,
-   "technicallyValidated": 32,
-   "remaining": 4,
-   "completion": "in progress"
+   "biblicallyReviewed": 36,
+   "technicallyValidated": 36,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "EZR",
@@ -687,7 +711,6 @@
     "10": "validated"
    },
    "issues": [
-    "EZR.2: 1 item(s) escalated for human copyright review",
     "EZR.3: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 10,
@@ -719,6 +742,8 @@
     "13": "validated"
    },
    "issues": [
+    "NEH.3: 1 item(s) escalated for human copyright review",
+    "NEH.6: 1 item(s) escalated for human copyright review",
     "NEH.11: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 13,
@@ -746,7 +771,10 @@
     "9": "validated",
     "10": "validated"
    },
-   "issues": [],
+   "issues": [
+    "EST.5: 1 item(s) escalated for human copyright review",
+    "EST.7: 1 item(s) escalated for human copyright review"
+   ],
    "regenerated": 10,
    "similarityReviewed": 10,
    "biblicallyReviewed": 10,
@@ -805,9 +833,21 @@
     "42": "validated"
    },
    "issues": [
-    "JOB.13: 1 item(s) escalated for human copyright review",
+    "JOB.9: 1 item(s) escalated for human copyright review",
+    "JOB.13: 2 item(s) escalated for human copyright review",
+    "JOB.14: 1 item(s) escalated for human copyright review",
+    "JOB.15: 1 item(s) escalated for human copyright review",
+    "JOB.17: 1 item(s) escalated for human copyright review",
+    "JOB.18: 1 item(s) escalated for human copyright review",
+    "JOB.19: 1 item(s) escalated for human copyright review",
+    "JOB.21: 1 item(s) escalated for human copyright review",
+    "JOB.26: 1 item(s) escalated for human copyright review",
+    "JOB.28: 1 item(s) escalated for human copyright review",
     "JOB.30: 1 item(s) escalated for human copyright review",
-    "JOB.32: 1 item(s) escalated for human copyright review"
+    "JOB.31: 1 item(s) escalated for human copyright review",
+    "JOB.32: 1 item(s) escalated for human copyright review",
+    "JOB.38: 1 item(s) escalated for human copyright review",
+    "JOB.41: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 42,
    "similarityReviewed": 42,
@@ -975,22 +1015,43 @@
     "150": "validated"
    },
    "issues": [
-    "PSA.42: 2 item(s) escalated for human copyright review",
+    "PSA.1: 2 item(s) escalated for human copyright review",
+    "PSA.5: 1 item(s) escalated for human copyright review",
+    "PSA.7: 1 item(s) escalated for human copyright review",
+    "PSA.28: 1 item(s) escalated for human copyright review",
+    "PSA.40: 1 item(s) escalated for human copyright review",
+    "PSA.41: 1 item(s) escalated for human copyright review",
+    "PSA.42: 1 item(s) escalated for human copyright review",
+    "PSA.43: 1 item(s) escalated for human copyright review",
+    "PSA.45: 1 item(s) escalated for human copyright review",
     "PSA.57: 1 item(s) escalated for human copyright review",
+    "PSA.62: 2 item(s) escalated for human copyright review",
     "PSA.64: 1 item(s) escalated for human copyright review",
+    "PSA.69: 1 item(s) escalated for human copyright review",
     "PSA.70: 1 item(s) escalated for human copyright review",
-    "PSA.83: 1 item(s) escalated for human copyright review",
-    "PSA.85: 1 item(s) escalated for human copyright review",
+    "PSA.76: 1 item(s) escalated for human copyright review",
+    "PSA.77: 1 item(s) escalated for human copyright review",
+    "PSA.83: 2 item(s) escalated for human copyright review",
+    "PSA.84: 1 item(s) escalated for human copyright review",
+    "PSA.85: 2 item(s) escalated for human copyright review",
+    "PSA.97: 1 item(s) escalated for human copyright review",
+    "PSA.98: 1 item(s) escalated for human copyright review",
     "PSA.99: 1 item(s) escalated for human copyright review",
-    "PSA.111: 1 item(s) escalated for human copyright review",
+    "PSA.102: 1 item(s) escalated for human copyright review",
     "PSA.115: 1 item(s) escalated for human copyright review",
-    "PSA.118: 1 item(s) escalated for human copyright review",
-    "PSA.121: 1 item(s) escalated for human copyright review",
-    "PSA.125: 1 item(s) escalated for human copyright review",
-    "PSA.134: 1 item(s) escalated for human copyright review",
-    "PSA.140: 1 item(s) escalated for human copyright review",
+    "PSA.118: 2 item(s) escalated for human copyright review",
+    "PSA.121: 2 item(s) escalated for human copyright review",
+    "PSA.125: 2 item(s) escalated for human copyright review",
+    "PSA.127: 1 item(s) escalated for human copyright review",
+    "PSA.130: 1 item(s) escalated for human copyright review",
+    "PSA.132: 1 item(s) escalated for human copyright review",
+    "PSA.134: 2 item(s) escalated for human copyright review",
+    "PSA.135: 2 item(s) escalated for human copyright review",
+    "PSA.137: 1 item(s) escalated for human copyright review",
+    "PSA.139: 1 item(s) escalated for human copyright review",
     "PSA.141: 1 item(s) escalated for human copyright review",
-    "PSA.146: 1 item(s) escalated for human copyright review"
+    "PSA.146: 1 item(s) escalated for human copyright review",
+    "PSA.148: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 150,
    "similarityReviewed": 150,
@@ -1038,7 +1099,11 @@
     "30": "validated",
     "31": "validated"
    },
-   "issues": [],
+   "issues": [
+    "PRO.13: 1 item(s) escalated for human copyright review",
+    "PRO.28: 1 item(s) escalated for human copyright review",
+    "PRO.29: 1 item(s) escalated for human copyright review"
+   ],
    "regenerated": 31,
    "similarityReviewed": 31,
    "biblicallyReviewed": 31,
@@ -1093,8 +1158,10 @@
     "8": "validated"
    },
    "issues": [
-    "SNG.5: 1 item(s) escalated for human copyright review",
-    "SNG.7: 1 item(s) escalated for human copyright review"
+    "SNG.2: 1 item(s) escalated for human copyright review",
+    "SNG.3: 1 item(s) escalated for human copyright review",
+    "SNG.6: 1 item(s) escalated for human copyright review",
+    "SNG.7: 2 item(s) escalated for human copyright review"
    ],
    "regenerated": 8,
    "similarityReviewed": 8,
@@ -1133,7 +1200,7 @@
     "21": "validated",
     "22": "validated",
     "23": "validated",
-    "24": "similarity_reviewed",
+    "24": "validated",
     "25": "validated",
     "26": "validated",
     "27": "validated",
@@ -1180,16 +1247,20 @@
    "issues": [
     "ISA.4: 1 item(s) escalated for human copyright review",
     "ISA.10: 1 item(s) escalated for human copyright review",
+    "ISA.11: 1 item(s) escalated for human copyright review",
     "ISA.12: 1 item(s) escalated for human copyright review",
-    "ISA.23: 1 item(s) escalated for human copyright review",
-    "ISA.42: 1 item(s) escalated for human copyright review"
+    "ISA.39: 1 item(s) escalated for human copyright review",
+    "ISA.42: 1 item(s) escalated for human copyright review",
+    "ISA.45: 1 item(s) escalated for human copyright review",
+    "ISA.62: 1 item(s) escalated for human copyright review",
+    "ISA.66: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 66,
    "similarityReviewed": 66,
-   "biblicallyReviewed": 65,
-   "technicallyValidated": 65,
-   "remaining": 1,
-   "completion": "in progress"
+   "biblicallyReviewed": 66,
+   "technicallyValidated": 66,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "JER",
@@ -1214,7 +1285,7 @@
     "14": "validated",
     "15": "validated",
     "16": "validated",
-    "17": "similarity_reviewed",
+    "17": "validated",
     "18": "validated",
     "19": "validated",
     "20": "validated",
@@ -1253,14 +1324,18 @@
    },
    "issues": [
     "JER.1: 2 item(s) escalated for human copyright review",
-    "JER.16: 1 item(s) escalated for human copyright review"
+    "JER.2: 1 item(s) escalated for human copyright review",
+    "JER.9: 1 item(s) escalated for human copyright review",
+    "JER.15: 1 item(s) escalated for human copyright review",
+    "JER.16: 1 item(s) escalated for human copyright review",
+    "JER.42: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 52,
    "similarityReviewed": 52,
-   "biblicallyReviewed": 51,
-   "technicallyValidated": 51,
-   "remaining": 1,
-   "completion": "in progress"
+   "biblicallyReviewed": 52,
+   "technicallyValidated": 52,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "LAM",
@@ -1313,7 +1388,7 @@
     "21": "validated",
     "22": "validated",
     "23": "validated",
-    "24": "similarity_reviewed",
+    "24": "validated",
     "25": "validated",
     "26": "validated",
     "27": "validated",
@@ -1340,15 +1415,24 @@
     "48": "validated"
    },
    "issues": [
-    "EZK.40: 1 item(s) escalated for human copyright review",
+    "EZK.1: 2 item(s) escalated for human copyright review",
+    "EZK.5: 1 item(s) escalated for human copyright review",
+    "EZK.9: 1 item(s) escalated for human copyright review",
+    "EZK.10: 2 item(s) escalated for human copyright review",
+    "EZK.11: 1 item(s) escalated for human copyright review",
+    "EZK.22: 1 item(s) escalated for human copyright review",
+    "EZK.28: 1 item(s) escalated for human copyright review",
+    "EZK.37: 1 item(s) escalated for human copyright review",
+    "EZK.40: 2 item(s) escalated for human copyright review",
+    "EZK.42: 1 item(s) escalated for human copyright review",
     "EZK.43: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 48,
    "similarityReviewed": 48,
-   "biblicallyReviewed": 47,
-   "technicallyValidated": 47,
-   "remaining": 1,
-   "completion": "in progress"
+   "biblicallyReviewed": 48,
+   "technicallyValidated": 48,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "DAN",
@@ -1367,20 +1451,22 @@
     "8": "validated",
     "9": "validated",
     "10": "validated",
-    "11": "similarity_reviewed",
+    "11": "validated",
     "12": "validated"
    },
    "issues": [
     "DAN.2: 1 item(s) escalated for human copyright review",
+    "DAN.6: 1 item(s) escalated for human copyright review",
     "DAN.7: 1 item(s) escalated for human copyright review",
-    "DAN.10: 1 item(s) escalated for human copyright review"
+    "DAN.10: 1 item(s) escalated for human copyright review",
+    "DAN.11: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 12,
    "similarityReviewed": 12,
-   "biblicallyReviewed": 11,
-   "technicallyValidated": 11,
-   "remaining": 1,
-   "completion": "in progress"
+   "biblicallyReviewed": 12,
+   "technicallyValidated": 12,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "HOS",
@@ -1407,8 +1493,8 @@
    "issues": [
     "HOS.1: 1 item(s) escalated for human copyright review",
     "HOS.3: 1 item(s) escalated for human copyright review",
-    "HOS.6: 1 item(s) escalated for human copyright review",
-    "HOS.10: 1 item(s) escalated for human copyright review"
+    "HOS.6: 2 item(s) escalated for human copyright review",
+    "HOS.8: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 14,
    "similarityReviewed": 14,
@@ -1454,6 +1540,7 @@
     "9": "validated"
    },
    "issues": [
+    "AMO.5: 1 item(s) escalated for human copyright review",
     "AMO.6: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 9,
@@ -1520,7 +1607,6 @@
     "7": "validated"
    },
    "issues": [
-    "MIC.2: 1 item(s) escalated for human copyright review",
     "MIC.3: 2 item(s) escalated for human copyright review"
    ],
    "regenerated": 7,
@@ -1630,9 +1716,10 @@
    "issues": [
     "ZEC.1: 1 item(s) escalated for human copyright review",
     "ZEC.2: 1 item(s) escalated for human copyright review",
-    "ZEC.6: 2 item(s) escalated for human copyright review",
+    "ZEC.6: 3 item(s) escalated for human copyright review",
     "ZEC.9: 1 item(s) escalated for human copyright review",
     "ZEC.10: 1 item(s) escalated for human copyright review",
+    "ZEC.11: 1 item(s) escalated for human copyright review",
     "ZEC.12: 1 item(s) escalated for human copyright review",
     "ZEC.14: 1 item(s) escalated for human copyright review"
    ],
@@ -1656,7 +1743,7 @@
     "4": "validated"
    },
    "issues": [
-    "MAL.4: 2 item(s) escalated for human copyright review"
+    "MAL.4: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 4,
    "similarityReviewed": 4,
@@ -1680,7 +1767,7 @@
     "6": "validated",
     "7": "validated",
     "8": "validated",
-    "9": "similarity_reviewed",
+    "9": "validated",
     "10": "validated",
     "11": "validated",
     "12": "validated",
@@ -1702,17 +1789,20 @@
     "28": "validated"
    },
    "issues": [
-    "MAT.8: 1 item(s) escalated for human copyright review",
-    "MAT.9: 2 item(s) escalated for human copyright review",
-    "MAT.11: 2 item(s) escalated for human copyright review",
-    "MAT.17: 1 item(s) escalated for human copyright review"
+    "MAT.9: 3 item(s) escalated for human copyright review",
+    "MAT.11: 1 item(s) escalated for human copyright review",
+    "MAT.13: 1 item(s) escalated for human copyright review",
+    "MAT.16: 1 item(s) escalated for human copyright review",
+    "MAT.17: 1 item(s) escalated for human copyright review",
+    "MAT.19: 1 item(s) escalated for human copyright review",
+    "MAT.28: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 28,
    "similarityReviewed": 28,
-   "biblicallyReviewed": 27,
-   "technicallyValidated": 27,
-   "remaining": 1,
-   "completion": "in progress"
+   "biblicallyReviewed": 28,
+   "technicallyValidated": 28,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "MRK",
@@ -1739,7 +1829,9 @@
     "16": "validated"
    },
    "issues": [
-    "MRK.15: 1 item(s) escalated for human copyright review"
+    "MRK.6: 1 item(s) escalated for human copyright review",
+    "MRK.13: 1 item(s) escalated for human copyright review",
+    "MRK.16: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 16,
    "similarityReviewed": 16,
@@ -1781,7 +1873,14 @@
     "24": "validated"
    },
    "issues": [
-    "LUK.11: 1 item(s) escalated for human copyright review"
+    "LUK.1: 2 item(s) escalated for human copyright review",
+    "LUK.3: 1 item(s) escalated for human copyright review",
+    "LUK.5: 1 item(s) escalated for human copyright review",
+    "LUK.10: 1 item(s) escalated for human copyright review",
+    "LUK.11: 1 item(s) escalated for human copyright review",
+    "LUK.13: 1 item(s) escalated for human copyright review",
+    "LUK.17: 1 item(s) escalated for human copyright review",
+    "LUK.24: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 24,
    "similarityReviewed": 24,
@@ -1811,7 +1910,7 @@
     "12": "validated",
     "13": "validated",
     "14": "validated",
-    "15": "similarity_reviewed",
+    "15": "validated",
     "16": "validated",
     "17": "validated",
     "18": "validated",
@@ -1820,17 +1919,24 @@
     "21": "validated"
    },
    "issues": [
-    "JHN.11: 1 item(s) escalated for human copyright review",
-    "JHN.17: 1 item(s) escalated for human copyright review",
+    "JHN.7: 2 item(s) escalated for human copyright review",
+    "JHN.8: 2 item(s) escalated for human copyright review",
+    "JHN.10: 1 item(s) escalated for human copyright review",
+    "JHN.11: 2 item(s) escalated for human copyright review",
+    "JHN.13: 1 item(s) escalated for human copyright review",
+    "JHN.14: 1 item(s) escalated for human copyright review",
+    "JHN.16: 1 item(s) escalated for human copyright review",
+    "JHN.17: 2 item(s) escalated for human copyright review",
     "JHN.18: 1 item(s) escalated for human copyright review",
-    "JHN.19: 1 item(s) escalated for human copyright review"
+    "JHN.19: 1 item(s) escalated for human copyright review",
+    "JHN.21: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 21,
    "similarityReviewed": 21,
-   "biblicallyReviewed": 20,
-   "technicallyValidated": 20,
-   "remaining": 1,
-   "completion": "in progress"
+   "biblicallyReviewed": 21,
+   "technicallyValidated": 21,
+   "remaining": 0,
+   "completion": "complete"
   },
   {
    "osis": "ACT",
@@ -1869,11 +1975,10 @@
     "28": "validated"
    },
    "issues": [
-    "ACT.6: 1 item(s) escalated for human copyright review",
-    "ACT.15: 2 item(s) escalated for human copyright review",
+    "ACT.1: 1 item(s) escalated for human copyright review",
+    "ACT.15: 1 item(s) escalated for human copyright review",
     "ACT.17: 1 item(s) escalated for human copyright review",
-    "ACT.18: 1 item(s) escalated for human copyright review",
-    "ACT.24: 1 item(s) escalated for human copyright review"
+    "ACT.18: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 28,
    "similarityReviewed": 28,
@@ -1907,7 +2012,10 @@
     "16": "validated"
    },
    "issues": [
-    "ROM.9: 1 item(s) escalated for human copyright review"
+    "ROM.1: 1 item(s) escalated for human copyright review",
+    "ROM.9: 1 item(s) escalated for human copyright review",
+    "ROM.13: 1 item(s) escalated for human copyright review",
+    "ROM.14: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 16,
    "similarityReviewed": 16,
@@ -1940,7 +2048,13 @@
     "15": "validated",
     "16": "validated"
    },
-   "issues": [],
+   "issues": [
+    "1CO.2: 1 item(s) escalated for human copyright review",
+    "1CO.5: 1 item(s) escalated for human copyright review",
+    "1CO.9: 1 item(s) escalated for human copyright review",
+    "1CO.11: 1 item(s) escalated for human copyright review",
+    "1CO.14: 1 item(s) escalated for human copyright review"
+   ],
    "regenerated": 16,
    "similarityReviewed": 16,
    "biblicallyReviewed": 16,
@@ -1970,7 +2084,10 @@
     "13": "validated"
    },
    "issues": [
-    "2CO.3: 1 item(s) escalated for human copyright review"
+    "2CO.1: 1 item(s) escalated for human copyright review",
+    "2CO.2: 1 item(s) escalated for human copyright review",
+    "2CO.3: 1 item(s) escalated for human copyright review",
+    "2CO.8: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 13,
    "similarityReviewed": 13,
@@ -1993,7 +2110,9 @@
     "5": "validated",
     "6": "validated"
    },
-   "issues": [],
+   "issues": [
+    "GAL.2: 1 item(s) escalated for human copyright review"
+   ],
    "regenerated": 6,
    "similarityReviewed": 6,
    "biblicallyReviewed": 6,
@@ -2016,7 +2135,8 @@
     "6": "validated"
    },
    "issues": [
-    "EPH.2: 1 item(s) escalated for human copyright review"
+    "EPH.1: 1 item(s) escalated for human copyright review",
+    "EPH.4: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 6,
    "similarityReviewed": 6,
@@ -2038,7 +2158,8 @@
     "4": "validated"
    },
    "issues": [
-    "PHP.1: 1 item(s) escalated for human copyright review"
+    "PHP.1: 1 item(s) escalated for human copyright review",
+    "PHP.2: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 4,
    "similarityReviewed": 4,
@@ -2059,7 +2180,9 @@
     "3": "validated",
     "4": "validated"
    },
-   "issues": [],
+   "issues": [
+    "COL.2: 1 item(s) escalated for human copyright review"
+   ],
    "regenerated": 4,
    "similarityReviewed": 4,
    "biblicallyReviewed": 4,
@@ -2080,7 +2203,9 @@
     "4": "validated",
     "5": "validated"
    },
-   "issues": [],
+   "issues": [
+    "1TH.3: 1 item(s) escalated for human copyright review"
+   ],
    "regenerated": 5,
    "similarityReviewed": 5,
    "biblicallyReviewed": 5,
@@ -2123,7 +2248,7 @@
    },
    "issues": [
     "1TI.5: 1 item(s) escalated for human copyright review",
-    "1TI.6: 1 item(s) escalated for human copyright review"
+    "1TI.6: 2 item(s) escalated for human copyright review"
    ],
    "regenerated": 6,
    "similarityReviewed": 6,
@@ -2144,7 +2269,10 @@
     "3": "validated",
     "4": "validated"
    },
-   "issues": [],
+   "issues": [
+    "2TI.2: 1 item(s) escalated for human copyright review",
+    "2TI.4: 1 item(s) escalated for human copyright review"
+   ],
    "regenerated": 4,
    "similarityReviewed": 4,
    "biblicallyReviewed": 4,
@@ -2163,7 +2291,9 @@
     "2": "validated",
     "3": "validated"
    },
-   "issues": [],
+   "issues": [
+    "TIT.2: 1 item(s) escalated for human copyright review"
+   ],
    "regenerated": 3,
    "similarityReviewed": 3,
    "biblicallyReviewed": 3,
@@ -2210,10 +2340,13 @@
     "13": "validated"
    },
    "issues": [
+    "HEB.2: 1 item(s) escalated for human copyright review",
     "HEB.4: 1 item(s) escalated for human copyright review",
     "HEB.5: 1 item(s) escalated for human copyright review",
-    "HEB.9: 1 item(s) escalated for human copyright review",
-    "HEB.13: 2 item(s) escalated for human copyright review"
+    "HEB.6: 1 item(s) escalated for human copyright review",
+    "HEB.7: 1 item(s) escalated for human copyright review",
+    "HEB.9: 2 item(s) escalated for human copyright review",
+    "HEB.13: 1 item(s) escalated for human copyright review"
    ],
    "regenerated": 13,
    "similarityReviewed": 13,
@@ -2235,7 +2368,9 @@
     "4": "validated",
     "5": "validated"
    },
-   "issues": [],
+   "issues": [
+    "JAS.1: 1 item(s) escalated for human copyright review"
+   ],
    "regenerated": 5,
    "similarityReviewed": 5,
    "biblicallyReviewed": 5,
@@ -2298,7 +2433,10 @@
     "4": "validated",
     "5": "validated"
    },
-   "issues": [],
+   "issues": [
+    "1JN.3: 1 item(s) escalated for human copyright review",
+    "1JN.4: 1 item(s) escalated for human copyright review"
+   ],
    "regenerated": 5,
    "similarityReviewed": 5,
    "biblicallyReviewed": 5,
@@ -2315,7 +2453,9 @@
    "chapters": {
     "1": "validated"
    },
-   "issues": [],
+   "issues": [
+    "2JN.1: 1 item(s) escalated for human copyright review"
+   ],
    "regenerated": 1,
    "similarityReviewed": 1,
    "biblicallyReviewed": 1,
@@ -2349,7 +2489,9 @@
    "chapters": {
     "1": "validated"
    },
-   "issues": [],
+   "issues": [
+    "JUD.1: 1 item(s) escalated for human copyright review"
+   ],
    "regenerated": 1,
    "similarityReviewed": 1,
    "biblicallyReviewed": 1,
@@ -2390,17 +2532,17 @@
    "issues": [
     "REV.1: 1 item(s) escalated for human copyright review",
     "REV.5: 1 item(s) escalated for human copyright review",
-    "REV.6: 1 item(s) escalated for human copyright review",
+    "REV.6: 2 item(s) escalated for human copyright review",
     "REV.7: 1 item(s) escalated for human copyright review",
     "REV.8: 2 item(s) escalated for human copyright review",
-    "REV.10: 2 item(s) escalated for human copyright review",
-    "REV.11: 1 item(s) escalated for human copyright review",
+    "REV.10: 3 item(s) escalated for human copyright review",
     "REV.12: 2 item(s) escalated for human copyright review",
+    "REV.15: 1 item(s) escalated for human copyright review",
     "REV.16: 1 item(s) escalated for human copyright review",
     "REV.17: 1 item(s) escalated for human copyright review",
     "REV.19: 1 item(s) escalated for human copyright review",
     "REV.20: 1 item(s) escalated for human copyright review",
-    "REV.21: 1 item(s) escalated for human copyright review",
+    "REV.21: 2 item(s) escalated for human copyright review",
     "REV.22: 3 item(s) escalated for human copyright review"
    ],
    "regenerated": 22,

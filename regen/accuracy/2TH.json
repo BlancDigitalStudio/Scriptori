@@ -6,7 +6,7 @@
  "2": {
   "status": "ok",
   "issues": [],
-  "contentHash": "80155797ac0c",
+  "contentHash": "603acb954517",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -22,10 +22,16 @@
     "note": "removed borrowed 'rebellion'",
     "at": "2026-12-07T12:23:19.804137+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {
   "status": "ok",
-  "contentHash": "a9135d5a7f64"
+  "contentHash": "a5a3aea27c20",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  }
 }

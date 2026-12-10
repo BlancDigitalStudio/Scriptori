@@ -1,12 +1,15 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "7ceed883e846"
+  "contentHash": "a34fdc25ec81",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "2": {
   "status": "ok",
   "issues": [],
-  "contentHash": "b0b437b32af3",
+  "contentHash": "edd2f4ffaa3e",
   "resolutions": [
    {
     "field": "themes",
@@ -22,12 +25,15 @@
     "note": "v14 'always causeth us to triumph in Christ'",
     "at": "2026-12-07T12:15:51.588504+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {
   "status": "ok",
   "issues": [],
-  "contentHash": "ff11d9bce1e2",
+  "contentHash": "0a7b03b0a7bd",
   "resolutions": [
    {
     "field": "themes",
@@ -36,12 +42,15 @@
     "note": "fresh wording for v6-9",
     "at": "2026-12-07T12:23:19.772620+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "4": {
   "status": "ok",
   "issues": [],
-  "contentHash": "63592bdd75b0",
+  "contentHash": "a0715fa78756",
   "resolutions": [
    {
     "field": "themes",
@@ -50,20 +59,29 @@
     "note": "fresh wording for v7-9",
     "at": "2026-12-07T12:23:19.772620+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "5": {
   "status": "ok",
-  "contentHash": "e927c01998e2"
+  "contentHash": "219ba59fae1c",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "6": {
   "status": "ok",
-  "contentHash": "43327ad5f6ea"
+  "contentHash": "5a155738ff39",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "7": {
   "status": "ok",
   "issues": [],
-  "contentHash": "f3720719e78f",
+  "contentHash": "8b2f03643ec9",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -72,16 +90,22 @@
     "note": "follows the v11 list; removed 'concern for justice'",
     "at": "2026-12-07T12:15:51.588504+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "8": {
   "status": "ok",
-  "contentHash": "eaa75d9bae48"
+  "contentHash": "8660b5e9048e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "9": {
   "status": "ok",
   "issues": [],
-  "contentHash": "e2558b274c7a",
+  "contentHash": "1bb3b8efc881",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -90,12 +114,15 @@
     "note": "v15 'unspeakable gift'",
     "at": "2026-12-07T12:15:51.588504+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "10": {
   "status": "ok",
   "issues": [],
-  "contentHash": "23acfba36eba",
+  "contentHash": "877367e3e4bd",
   "resolutions": [
    {
     "field": "themes",
@@ -111,12 +138,15 @@
     "note": "vv13-16 'the measure of the rule which God hath distributed'",
     "at": "2026-12-07T12:15:51.588504+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "11": {
   "status": "ok",
   "issues": [],
-  "contentHash": "71384cb3546d",
+  "contentHash": "e00e763aec8a",
   "resolutions": [
    {
     "field": "themes",
@@ -125,14 +155,23 @@
     "note": "v25 'a night and a day I have been in the deep'; removed 'adrift'",
     "at": "2026-12-07T12:15:51.588504+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "12": {
   "status": "ok",
-  "contentHash": "cd25864b2f47"
+  "contentHash": "4e230ea67601",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "13": {
   "status": "ok",
-  "contentHash": "d07aad28f80d"
+  "contentHash": "c0b500469ef4",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  }
 }

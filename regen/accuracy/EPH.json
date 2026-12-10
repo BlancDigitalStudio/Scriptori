@@ -1,20 +1,29 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "0e9514463bc1"
+  "contentHash": "bbadf5adc6a7",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "2": {
   "status": "ok",
-  "contentHash": "a64a77396e4d"
+  "contentHash": "99ebf426c2e9",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "3": {
   "status": "ok",
-  "contentHash": "dcd239d0ae6d"
+  "contentHash": "51c8aef63f81",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "4": {
   "status": "ok",
   "issues": [],
-  "contentHash": "9ae7edf9af09",
+  "contentHash": "b55703bd75ba",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -30,16 +39,22 @@
     "note": "kept KJV list of gifts; no settled office claim or modern wording",
     "at": "2026-12-07T12:14:07.062484+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "5": {
   "status": "ok",
-  "contentHash": "2c95312bab1e"
+  "contentHash": "f69910180176",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "6": {
   "status": "ok",
   "issues": [],
-  "contentHash": "119722a6683a",
+  "contentHash": "4c29eac227cc",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -48,6 +63,9 @@
     "note": "removed unsupported historical claim",
     "at": "2026-12-07T12:14:07.062484+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  }
 }

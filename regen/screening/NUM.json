@@ -140,6 +140,20 @@
  "5": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Anyone who wrongs another person has broken faith with the LORD and must confess, repay the loss plus a fifth, and settle with the priest if no relative remains.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "loss plus a fifth",
+      "anyone who wrongs another"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 0,
     "text": "Wronging a neighbor is called unfaithfulness toward the LORD. How we treat people is never separate from how we stand with God.",
@@ -337,8 +351,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "descendants of anak there",
-      "the descendants of anak"
+      "the descendants of anak",
+      "descendants of anak there"
      ],
      "OriginalGuide": [
       "felt as small as grasshoppers",
@@ -836,8 +850,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "on the tenth day of",
-      "day of the seventh month"
+      "day of the seventh month",
+      "on the tenth day of"
      ],
      "OriginalGuide": [
       "day of the seventh month"
@@ -898,6 +912,19 @@
  },
  "31": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The plunder is split between the soldiers and the rest of Israel, with set shares for the priest and Levites, and the officers bring gold because no soldier is missing.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "and the officers bring gold"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 1,

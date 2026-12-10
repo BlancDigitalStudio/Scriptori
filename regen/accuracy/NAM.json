@@ -6,7 +6,7 @@
  "2": {
   "status": "ok",
   "issues": [],
-  "contentHash": "fdaa3cb556bb",
+  "contentHash": "9ca12fbadb4a",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -36,10 +36,16 @@
     "note": "removed near-quotation of v2",
     "at": "2026-12-07T12:17:51.041611+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {
   "status": "ok",
-  "contentHash": "496bee05a0db"
+  "contentHash": "be3e96df8aa4",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  }
 }

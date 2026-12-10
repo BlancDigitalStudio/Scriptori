@@ -139,14 +139,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Hunted by an enemy who could tear him apart like a lion, the psalmist takes refuge in God and offers to accept ruin if he is truly guilty of the wrong he is accused of.",
+    "text": "Hunted by an enemy who could tear him apart like a lion, the psalmist takes refuge in God and says he would accept ruin if he is truly guilty.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
       "takes refuge in god and"
      ]
     },
-    "maxSeqSimToOriginal": 0.17,
+    "maxSeqSimToOriginal": 0.15,
     "kjvQuote": []
    }
   ],
@@ -230,8 +230,8 @@
       "like a bird to"
      ],
      "OriginalGuide": [
-      "like a bird to the",
-      "foundations seem to be crumbling"
+      "foundations seem to be crumbling",
+      "like a bird to the"
      ]
     },
     "maxSeqSimToOriginal": 0.28,
@@ -1057,14 +1057,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "The bride is urged to leave her family and honor the king, and she is brought in splendor to the palace, with a promise that the king's sons will rule and his name be remembered.",
+    "text": "The bride is urged to leave her family and honor the king, and she is led in splendor to the palace, with a promise that his name will be remembered.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
       "to leave her family and"
      ]
     },
-    "maxSeqSimToOriginal": 0.37,
+    "maxSeqSimToOriginal": 0.41,
     "kjvQuote": []
    }
   ],
@@ -1580,14 +1580,15 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "He admits his own foolishness and describes being shamed and cut off from his family for God's sake, with no one to comfort him, and he begs God to pull him out of the flood.",
+    "text": "He admits his own foolishness and describes being shamed and cut off from his family for God's sake, and he begs God to pull him out of the flood.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "god to pull him out of the"
+      "god to pull him out of the",
+      "for gods sake and"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    }
   ],
@@ -1855,6 +1856,20 @@
  },
  "80": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "The people call on God as the Shepherd of Israel to wake up his strength and save them, repeating a refrain that asks him to restore them.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "as the shepherd of israel",
+      "the people call on god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   },
    {
     "field": "keyTakeaways",
     "index": 3,
@@ -2859,16 +2874,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Israel, the priests and all who revere the LORD are urged to rely on him as helper and shield and receive his blessing, and the living resolve to keep praising the Creator from now on.",
-    "risk": "needs_review",
+    "text": "Israel, the priests and all who revere the LORD are urged to trust him as their helper and shield, and the living resolve to keep praising him.",
+    "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "blessing and the living",
-      "and receive his blessing",
       "israel the priests and"
      ]
     },
-    "maxSeqSimToOriginal": 0.46,
+    "maxSeqSimToOriginal": 0.62,
     "kjvQuote": []
    }
   ],
@@ -3396,15 +3409,15 @@
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "watchmen wait for the morning",
-      "waits for the lord more"
+      "waits for the lord more",
+      "watchmen wait for the morning"
      ],
      "EverydayScripture": [
       "waits for the lord"
      ],
      "OriginalGuide": [
-      "watchmen wait for the morning",
-      "waits for the lord more"
+      "waits for the lord more",
+      "watchmen wait for the morning"
      ]
     },
     "maxSeqSimToOriginal": 0.79,
@@ -3901,21 +3914,7 @@
   ]
  },
  "145": {
-  "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "The psalmist describes God as one who lifts up the fallen, feeds every creature, stays close to those who call sincerely, and protects those who love him, and he ends with a call for all people to praise him.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "to those who call sincerely and"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.25,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

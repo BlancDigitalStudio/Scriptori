@@ -1,16 +1,22 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "3b4de7c1c2bc"
+  "contentHash": "c93d1cc06fba",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "2": {
   "status": "ok",
-  "contentHash": "d868aea65347"
+  "contentHash": "67d4ce10cd32",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "3": {
   "status": "ok",
   "issues": [],
-  "contentHash": "2521095631e0",
+  "contentHash": "c9151413f7f4",
   "resolutions": [
    {
     "field": "themes",
@@ -19,12 +25,15 @@
     "note": "replaced modern-translation title",
     "at": "2026-12-07T12:12:41.628354+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "4": {
   "status": "ok",
   "issues": [],
-  "contentHash": "1e459ccd06a0",
+  "contentHash": "ae836f4a007c",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -33,16 +42,22 @@
     "note": "v1 'truth, nor mercy, nor knowledge of God'",
     "at": "2026-12-07T12:12:41.628354+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "5": {
   "status": "ok",
-  "contentHash": "a740b166f82c"
+  "contentHash": "52a5d9dc13ba",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "6": {
   "status": "ok",
   "issues": [],
-  "contentHash": "361ca2f1b163",
+  "contentHash": "40912f29259b",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -65,40 +80,64 @@
     "note": "removed modern-translation echo",
     "at": "2026-12-07T12:18:12.003682+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "7": {
   "status": "ok",
-  "contentHash": "c424cbcdc7a5"
+  "contentHash": "99038d51bfef",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "8": {
   "status": "ok",
-  "contentHash": "69cc2a6c236f"
+  "contentHash": "b083e35afd4f",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "9": {
   "status": "ok",
-  "contentHash": "8e8329ab3d75"
+  "contentHash": "237a8e73d59c",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "10": {
   "status": "ok",
-  "contentHash": "ecf2bf3083c5"
+  "contentHash": "174fd2bc8eba",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "11": {
   "status": "ok",
-  "contentHash": "352d095f2918"
+  "contentHash": "4199d14775af",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "12": {
   "status": "ok",
-  "contentHash": "bee1ffe592e2"
+  "contentHash": "ca185f574638",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "13": {
   "status": "ok",
-  "contentHash": "0a51e8db1f07"
+  "contentHash": "ac8115d7be7d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "14": {
   "status": "ok",
   "issues": [],
-  "contentHash": "f20f4f5ead14",
+  "contentHash": "988219e207d5",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -107,6 +146,9 @@
     "note": "vv5-7: lily, roots as Lebanon, olive, corn, vine; no cedars",
     "at": "2026-12-07T12:12:41.628354+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  }
 }

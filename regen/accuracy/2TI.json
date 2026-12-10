@@ -2,7 +2,7 @@
  "1": {
   "status": "ok",
   "issues": [],
-  "contentHash": "de926726cb3f",
+  "contentHash": "6860a3ce7292",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -18,16 +18,22 @@
     "note": "kept KJV terms 'spirit of fear' and 'sound mind'",
     "at": "2026-12-07T12:14:30.142644+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "2": {
   "status": "ok",
-  "contentHash": "49976869f82a"
+  "contentHash": "f58248de42ea",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "3": {
   "status": "ok",
   "issues": [],
-  "contentHash": "b3d0e7c64ac6",
+  "contentHash": "d274ff316882",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -36,10 +42,16 @@
     "note": "removed 'magicians' (not in text); closer to v6",
     "at": "2026-12-07T12:14:30.142644+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "4": {
   "status": "ok",
-  "contentHash": "23c5af0ff2af"
+  "contentHash": "a8b86de34ded",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  }
 }

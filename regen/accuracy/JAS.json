@@ -1,26 +1,39 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "1f2dd35fca31"
+  "contentHash": "073682a06c55",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "2": {
   "status": "ok",
-  "contentHash": "90a38f40f2e3"
+  "contentHash": "295758ee682b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "3": {
   "status": "ok",
-  "contentHash": "07642e1bb285"
+  "contentHash": "e0b74d966647",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "4": {
   "status": "ok",
-  "contentHash": "69c240348e87"
+  "contentHash": "f19082a06e73",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "5": {
   "status": "ok",
   "issues": [],
-  "contentHash": "29d47e94c2a9",
+  "contentHash": "acdc386c0517",
   "auditNotes": [
-   "Removed false-positive issue(s) about intentionally null theme summaries."
+   "Removed false-positive issue(s) about intentionally null theme summaries.",
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  }
 }

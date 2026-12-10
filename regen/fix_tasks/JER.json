@@ -1,1 +1,35 @@
-{}
+{
+ "42": {
+  "replace": [
+   {
+    "field": "themes",
+    "index": 0,
+    "refs": "3, 2, 5-6",
+    "summary": "sentence"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Johanan and the whole remnant ask Jeremiah to pray for guidance and solemnly promise to obey whatever God says, whether pleasant or not.",
+    "Ten days later God answers that if they stay in Judah he will build them up, protect them from Babylon's king and show them mercy.",
+    "God warns that if they go to Egypt to escape war and hunger, those very dangers will catch them there; Jeremiah tells them they were not sincere in asking."
+   ],
+   "keyTakeaways": [
+    "Asking for God's direction while already set on a plan is not really asking. Jeremiah exposed that the people's request hid a decision already made.",
+    "God sometimes calls people to stay put in a hard place rather than run, and he pairs that call with his presence and care.",
+    "Running toward what looks safe without God can lead straight into what we fear; the sword and famine they fled would follow them to Egypt.",
+    "Waiting is part of seeking God. Jeremiah waited ten days for an answer rather than inventing one to satisfy anxious people."
+   ],
+   "themes": [
+    {
+     "title": "God's Presence",
+     "summary": "God tells the remnant not to fear Babylon's king because he is with them to save and rescue them from his power."
+    },
+    {
+     "title": "Insincerity",
+     "summary": "Jeremiah tells them they deceived themselves when they sent him to pray, promising to do whatever God said."
+    }
+   ]
+  }
+ }
+}

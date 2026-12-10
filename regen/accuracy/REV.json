@@ -1,15 +1,24 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "b203b4a07676"
+  "contentHash": "0cd2843a4323",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "2": {
   "status": "ok",
-  "contentHash": "559ef9770873"
+  "contentHash": "d6905e2a1f02",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "3": {
   "status": "ok",
-  "contentHash": "8c19917283e9"
+  "contentHash": "d5cc863b33d0",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "4": {
   "status": "ok",
@@ -21,16 +30,22 @@
  },
  "6": {
   "status": "ok",
-  "contentHash": "dfc475e42e0a"
+  "contentHash": "b83e83d6321f",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "7": {
   "status": "ok",
-  "contentHash": "bbfc2e2089f8"
+  "contentHash": "21f3d9dd646d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "8": {
   "status": "ok",
   "issues": [],
-  "contentHash": "6052c7bd14fe",
+  "contentHash": "6197070ca963",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -53,16 +68,22 @@
     "note": "removed unsupported cause; describes what the vision shows",
     "at": "2026-12-07T12:14:03.089883+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "9": {
   "status": "ok",
-  "contentHash": "5a35cb4fe216"
+  "contentHash": "010422fd1325",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "10": {
   "status": "ok",
   "issues": [],
-  "contentHash": "045f4d004efe",
+  "contentHash": "2f0b6cf123d2",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -71,36 +92,57 @@
     "note": "explanatory wording of 'time no longer' without a settled timing reading; themes[1] adjusted likewise",
     "at": "2026-12-07T12:14:03.089883+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "11": {
   "status": "ok",
-  "contentHash": "7d17333d7cda"
+  "contentHash": "d217f66d6188",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "12": {
   "status": "ok",
-  "contentHash": "4c2ed1c3dc22"
+  "contentHash": "0b07e2789544",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "13": {
   "status": "ok",
-  "contentHash": "316bb5380c35"
+  "contentHash": "6db768d54fda",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "14": {
   "status": "ok",
-  "contentHash": "bf957d56eb02"
+  "contentHash": "10335d47c2a1",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "15": {
   "status": "ok",
-  "contentHash": "571719caa2c9"
+  "contentHash": "e7fc1bc772b4",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "16": {
   "status": "ok",
-  "contentHash": "ec4959130fa1"
+  "contentHash": "804b755c8486",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "17": {
   "status": "ok",
   "issues": [],
-  "contentHash": "c9491fa617e9",
+  "contentHash": "57dee30d8fc2",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -109,20 +151,29 @@
     "note": "removed interpretive identification of the beast",
     "at": "2026-12-07T12:14:03.089883+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "18": {
   "status": "ok",
-  "contentHash": "6de53ce5480d"
+  "contentHash": "e424bf801cbe",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "19": {
   "status": "ok",
-  "contentHash": "a26a1b510334"
+  "contentHash": "8327489de91b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "20": {
   "status": "ok",
   "issues": [],
-  "contentHash": "7bb84d40d733",
+  "contentHash": "0b1d2cf310e5",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -131,12 +182,15 @@
     "note": "KJV 'death and hell'",
     "at": "2026-12-07T12:14:03.089883+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "21": {
   "status": "ok",
   "issues": [],
-  "contentHash": "763aefbfa364",
+  "contentHash": "267c73c8d23d",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -152,12 +206,15 @@
     "note": "removed contrast with an unnamed view",
     "at": "2026-12-07T12:14:03.089883+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "22": {
   "status": "ok",
   "issues": [],
-  "contentHash": "c1b2342e9c27",
+  "contentHash": "f63564692c98",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -166,6 +223,9 @@
     "note": "removed Eden comparison not found in ch. 22; vv1-3 only describe river, tree of life, healing leaves, no curse",
     "at": "2026-12-07T12:21:32.778188+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  }
 }

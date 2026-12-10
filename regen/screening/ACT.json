@@ -129,22 +129,6 @@
  "7": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Stephen accuses the council of resisting the Spirit as their ancestors did; enraged, they stone him while he sees Jesus in glory and prays for his killers, as a young man named Saul looks on.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a young man named saul"
-     ],
-     "OriginalGuide": [
-      "of resisting the spirit"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 1,
     "text": "Joseph and Moses were both first rejected by their own people and later shown to be the deliverers God had chosen. Stephen sees the same pattern repeating with Jesus.",
@@ -585,14 +569,14 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "Agabus ties his own hands and feet with Paul's girdle to act out the Holy Ghost's warning that Paul will be bound in Jerusalem, echoing what the disciples at Tyre had said through the Spirit.",
+    "text": "Agabus ties his own hands and feet with Paul's belt to act out the Holy Ghost's warning that Paul will be bound in Jerusalem.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "his own hands and feet with"
      ]
     },
-    "maxSeqSimToOriginal": 0.15,
+    "maxSeqSimToOriginal": 0.2,
     "kjvQuote": []
    }
   ],

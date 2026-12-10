@@ -337,17 +337,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "Darkness covers the land at midday, Jesus cries out and dies, and the curtain in the temple splits in two from top to bottom. A Roman centurion calls him God's Son, and Joseph, a respected council member from Arimathea, lays his body in a rock tomb while women watch.",
+    "text": "Jesus dies as darkness covers the land and the temple curtain splits, a centurion calls him God's Son, and Joseph of Arimathea lays his body in a tomb.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "in two from top to bottom"
-     ],
      "OriginalGuide": [
-      "cries out and dies"
+      "and joseph of arimathea"
      ]
     },
-    "maxSeqSimToOriginal": 0.35,
+    "maxSeqSimToOriginal": 0.46,
     "kjvQuote": []
    },
    {

@@ -1,7 +1,10 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "9653fea83346"
+  "contentHash": "7b1684ec2a1a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "2": {
   "status": "ok",
@@ -9,16 +12,22 @@
  },
  "3": {
   "status": "ok",
-  "contentHash": "e3661b7e5493"
+  "contentHash": "877de2c0144e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "4": {
   "status": "ok",
-  "contentHash": "af159a259d93"
+  "contentHash": "b946eaa25e01",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "5": {
   "status": "ok",
   "issues": [],
-  "contentHash": "1083827f1e6d",
+  "contentHash": "e1f7c46e13c1",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -27,20 +36,29 @@
     "note": "no age is given for Belshazzar; v22",
     "at": "2026-12-07T12:15:25.799949+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "6": {
   "status": "ok",
-  "contentHash": "fa262f30da56"
+  "contentHash": "65d77dcc30a5",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "7": {
   "status": "ok",
-  "contentHash": "54b25167c775"
+  "contentHash": "95cb6e2b1f5b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "8": {
   "status": "ok",
   "issues": [],
-  "contentHash": "ad2670361297",
+  "contentHash": "7a5c901a4991",
   "resolutions": [
    {
     "field": "themes",
@@ -49,20 +67,29 @@
     "note": "v14 'days', 'cleansed'",
     "at": "2026-12-07T12:15:25.799949+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "9": {
   "status": "ok",
-  "contentHash": "78dd2af91227"
+  "contentHash": "bf112ba32e19",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "10": {
   "status": "ok",
-  "contentHash": "aec81bdf2cc7"
+  "contentHash": "47cafdffca17",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
  },
  "11": {
   "status": "ok",
   "issues": [],
-  "contentHash": "63c27361c2b2",
+  "contentHash": "8918b4cdcdcd",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -71,12 +98,15 @@
     "note": "v21 'a vile person'",
     "at": "2026-12-07T12:15:25.799949+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "12": {
   "status": "ok",
   "issues": [],
-  "contentHash": "e4198adcec63",
+  "contentHash": "e710cdf64d9d",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -85,6 +115,9 @@
     "note": "v7 'a time, times, and an half'",
     "at": "2026-12-07T12:15:25.799949+00:00"
    }
+  ],
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  }
 }

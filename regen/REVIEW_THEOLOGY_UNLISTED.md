@@ -26,7 +26,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Takeaway: The whole community, from leaders to children and outsiders, heard the entire law. God's word was meant for everyone, not just a religious elite.
     - Theme: Renewed Hope — After the disaster at Ai, the LORD tells Joshua to put fear aside and attack again, assuring him that Ai's king, people and land are already in his hand.
     - Theme: Shared Scripture — Joshua reads every single command of Moses aloud to the whole assembly, so that women, little children and resident foreigners hear it along with everyone else.
-    - Theme: Worship — Joshua builds an altar of uncut stones on Mount Ebal, as Moses had commanded, and Israel offers burnt offerings and peace offerings there.
+    - Theme: Worship — Right after the victory, Joshua builds an altar of uncut stones on Mount Ebal, offers sacrifices, and has the people stand on both sides of the ark.
   - **Joshua 10**
     - Main idea: Five Amorite kings led by the king of Jerusalem attack Gibeon for making peace with Israel, and Joshua marches all night to defend his new allies.
     - Main idea: The LORD throws the enemy into panic, sends deadly hailstones, and at Joshua's request the sun and moon stand still, a day unlike any other because the LORD fought for Israel.
@@ -107,7 +107,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Takeaway: Moses was honest with God about his deep desire, and God answered no. Faithful people can bring real longing to God and still accept a hard answer.
     - Takeaway: When one leader's season ends, part of his job is to prepare and encourage the next one. Moses' final task was to build up Joshua.
     - Takeaway: This chapter records the destruction of whole cities, children included, and it is right to feel the weight of that. It is told as God's judgment on these particular kingdoms, not as permission for anyone to harm others in God's name.
-    - Theme: Courage — Moses tells Joshua not to fear the kingdoms ahead, because the Lord their God is the one who fights for Israel.
+    - Theme: Courage — Moses tells Joshua and the people not to be afraid of the kingdoms ahead, because the LORD is the one who will do the fighting for them.
     - Theme: Shared Responsibility — The men of Reuben and Gad must cross armed ahead of the other tribes, leaving families and cattle behind, until their brothers also receive rest.
     - Theme: Accepting No — When Moses begs to cross over, God tells him that is enough and to stop raising the matter, though he may look at the land from Pisgah.
   - **Deuteronomy 7**
@@ -190,37 +190,37 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
   - **Psalms 137**
     - Main idea: Exiled Israelites sit weeping by Babylon's rivers, hanging up their harps when their captors mockingly demand cheerful songs about Zion.
     - Main idea: The psalmist swears never to forget Jerusalem, wishing his hand and tongue would fail if he ever stopped treasuring it above every joy.
-    - Main idea: In bitter grief he asks God to remember Edom's cheering at Jerusalem's fall and calls down shocking retribution on Babylon for what it did.
+    - Main idea: The psalm ends with a bitter prayer asking God to remember Edom's cheering for Jerusalem's fall and to repay Babylon in kind, a harsh cry that shows how raw the exiles' pain was.
     - Takeaway: Scripture makes room for grief so deep that singing feels impossible; faith here sounds like tears, not forced cheerfulness.
     - Takeaway: Being mocked in the middle of loss adds a second wound, and the psalm honestly records how cruel that demand felt.
     - Takeaway: Loyal memory is a form of faithfulness; the exiles refuse to let a foreign land erase their love for the place of God's worship.
-    - Takeaway: The closing curse is painful to read; it shows raw rage handed to God in prayer and asks him to judge, rather than offering a model for how to treat enemies.
-    - Theme: Weeping — By the rivers of Babylon the exiles sat weeping over Zion and hung their harps on the willows.
+    - Takeaway: The closing curse, which wishes harm even on Babylon's children, is painful to read. It is raw rage handed to God in prayer, not a model; the wider Bible calls us to leave vengeance to God and protect the vulnerable.
+    - Theme: Weeping — Verse 1 pictures the exiles sitting beside the rivers of Babylon, weeping as they remember Zion.
     - Theme: Exile — The captors' taunting demand for a Zion song exposes the exiles' dilemma: songs that belong to the LORD's worship feel impossible to offer on foreign soil.
-    - Theme: Cry for Justice — The psalmist asks the LORD to remember how the Edomites urged that Jerusalem be torn down to its foundations.
+    - Theme: Cry for Justice — Verse 7 asks the LORD to remember how the Edomites cheered for Jerusalem to be torn down to its foundations.
   - **Psalms 139**
     - Main idea: The psalmist marvels that the LORD knows him completely: his movements, his thoughts and every word before he speaks it.
     - Main idea: There is nowhere to escape God's presence, whether the heights, the depths, the far sea or deep darkness, because his hand is there to guide.
-    - Main idea: Formed by God in the womb, he praises God's countless thoughts, then asks God to slay the wicked, declares his hatred for God's enemies, and finally asks God to search his own heart.
+    - Main idea: The psalmist thanks God for shaping him before birth and then angrily rejects God's enemies, closing with a request that God examine his heart and steer him onto the lasting path.
     - Takeaway: Being fully known by God could feel threatening, but here it leads to wonder, because the one who knows everything also lays a guiding hand on the person.
     - Takeaway: No place is too far or too dark for God; even when someone tries to hide in darkness, he still sees and leads.
     - Takeaway: Each human life is pictured as carefully shaped by God before birth, which gives every person dignity and worth.
     - Takeaway: The writer voices raw hatred toward God's enemies and asks God to slay the wicked, but he immediately turns the searchlight on himself, asking God to expose any wicked way in his own heart.
     - Takeaway: Inviting God to test our thoughts and point out harmful patterns is presented as the path toward life that lasts.
-    - Theme: Being Known — God has examined the psalmist and knows his sitting and rising, his paths, and every word before it reaches his tongue.
-    - Theme: God's Presence — Whether going up to heaven or lying down in the grave, the psalmist finds God already there.
-    - Theme: Human Worth — God wove the psalmist together in his mother's womb, and his body's making was marvelous work.
+    - Theme: Being Known — Verse 4 says the LORD knows every word on the psalmist's tongue before he speaks it, because God has searched him through and through.
+    - Theme: God's Presence — Verse 8 says that whether the psalmist climbs up to heaven or lies down in the grave, God is already there.
+    - Theme: Human Worth — Verse 13 says God shaped the psalmist's inner being and sheltered him in his mother's womb, so his life was God's careful work from the start.
   - **Psalms 140**
     - Main idea: The psalmist begs the LORD to rescue him from violent people who plot harm, stir up conflict and speak with venom like snakes.
-    - Main idea: He declares that the LORD is his God and the strength who shielded his head in battle, asking him not to let the wicked succeed.
-    - Main idea: He prays that the harm his enemies planned would fall back on them, and ends confident that the LORD defends the poor and afflicted.
+    - Main idea: The psalmist declares that the LORD is his God, the strength who protected his head in battle, and asks him not to let the wicked get what they want.
+    - Main idea: The psalmist prays that the harm his enemies planned would fall back on them, and ends confident that the LORD defends the poor and suffering.
     - Takeaway: Words can be weapons; the psalm treats harmful, scheming speech as seriously as physical violence.
     - Takeaway: Naming God personally as 'my God' in danger expresses a relationship, not just a belief about him.
     - Takeaway: Asking that evil plans fail is a prayer for justice; it leaves the outcome in God's hands rather than seeking personal revenge.
     - Takeaway: God is described as the defender of the poor and oppressed, which assures the vulnerable that their cause matters to him.
-    - Theme: Deliverance — The psalmist asks the LORD to rescue him from evil people and keep him safe from violent men.
-    - Theme: Protection — God the Lord is called the strength of his salvation who covered his head on the day of battle.
-    - Theme: God's Advocacy — The psalmist ends on settled knowledge that the LORD takes up the case of the afflicted and the poor, so that the upright end up thanking him and living in his presence.
+    - Theme: Deliverance — Verse 1 asks the LORD to rescue the psalmist from evil people and keep him safe from violent men.
+    - Theme: Protection — Verse 7 calls God the strength that saves the psalmist, the one who shielded his head on the day of battle.
+    - Theme: God's Advocacy — In verse 12 the psalmist says he is sure the LORD stands up for people who are suffering and poor, so good people will end up thanking him.
   - **Psalms 149**
     - Main idea: The psalm calls God's faithful people to sing a new song in their assembly and Israel to rejoice in its Maker and King.
     - Main idea: The people praise with dancing, drums and harps because the LORD delights in them and crowns the humble with salvation.
@@ -228,7 +228,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Takeaway: Worship can be loud, joyful and physical, involving music and dancing as well as words.
     - Takeaway: The LORD is said to take pleasure in his people, and his salvation is described as something that makes the humble beautiful.
     - Takeaway: Joy in God is not limited to public gatherings; the psalm pictures people singing even on their beds.
-    - Takeaway: Praise and judgment are not kept apart here: the closing verses picture the faithful, praise in their mouths and swords in hand, carrying out the judgment God has already written on nations and kings.
+    - Takeaway: The closing picture of praise joined with a two-edged sword is hard to read. It describes judgment God had already written for Israel's setting, and many Christians read it as confidence that God's justice will win, not as permission to take revenge ourselves.
     - Theme: Joyful Worship — Dancing, the timbrel and the harp are all welcomed as ways to honor God's name, showing that a new song in the assembly can involve the whole body.
     - Theme: God's Delight — The whole celebration rests on the LORD's own pleasure in his people and on the honor he gives the meek by bringing them salvation.
     - Theme: Divine Judgment — The faithful are pictured binding hostile kings in chains and carrying out the judgment God has written.
@@ -281,7 +281,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Takeaway: Loving money creates an appetite that money itself cannot fill, and more possessions often bring more worry rather than more rest.
     - Takeaway: People arrive in the world with nothing and leave with nothing, so a lifetime of grasping for more is like chasing wind, which questions what wealth ultimately gives.
     - Takeaway: Being able to enjoy what we have, including our work, is a gift from God that keeps life from being consumed by anxious reflection.
-    - Theme: Reverence — Verse 2 warns against rushing to speak before God, since he is in heaven and we are on earth, so our words should be few.
+    - Theme: Reverence — Going to worship should mean listening quietly and keeping our words few, because God is in heaven and we are small people on earth.
     - Theme: Love of Money — Verse 10 observes that anyone who loves silver will never be satisfied by silver or by more income.
     - Theme: Gift of Enjoyment — Verse 19 calls the ability to enjoy one's wealth, food and work a gift from God rather than something we simply earn.
   - **Ecclesiastes 7**
@@ -293,9 +293,9 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Takeaway: Both prosperity and hardship come within God's purposes; good days are for joy, and hard days are for careful reflection.
     - Takeaway: No one on earth does good without ever sinning, which should make us slow to judge and quick to remember our own faults.
     - Takeaway: The problem with humanity is not how God made us but the many crooked paths we have chosen for ourselves.
-    - Theme: Sober Reflection — Verse 2 says visiting a house of mourning is better than going to a party, because death comes to everyone and the living should take that to heart.
+    - Theme: Facing Mortality — A funeral visit teaches more than a party does, because seeing where every life ends pushes the living to think seriously and gives sadness a way to improve the heart.
     - Theme: Universal Sin — Verse 20 observes that there is no righteous person on earth who does good and never sins.
-    - Theme: Upright Creation — Verse 29 sums up the Preacher's one firm finding: God made people upright, but they have gone looking for many schemes of their own.
+    - Theme: Human Choices — After all his searching, the Preacher says God made people straightforward, but they went off chasing one scheme after another of their own devising.
   - **Ecclesiastes 8**
     - Main idea: The Preacher praises wisdom that brightens a face, and gives practical counsel to obey a king's command wisely, since the king holds power and the wise know proper time and judgment.
     - Main idea: He reflects that no one knows the future or controls the day of death, and observes that delayed justice emboldens people to keep doing evil.
@@ -308,7 +308,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Fear of God — Verse 12 says that even if a sinner does evil a hundred times and lives long, it will go well for those who fear God.
     - Theme: Mystery — Verse 17 states that no one can find out all of God's work under the sun, even a wise man who claims to know it.
   - **Ecclesiastes 10**
-    - Main idea: The chapter opens with the image of dead flies spoiling perfume to show how a bit of folly can ruin a reputation, and notes that a fool's behavior shows his lack of sense to everyone.
+    - Main idea: The chapter opens with dead flies spoiling perfume to show how a little folly can ruin a good reputation, and a fool's behavior shows everyone his lack of sense.
     - Main idea: He observes upside-down situations under rulers, where fools are honored and princes walk while servants ride, and notes the risks built into everyday tasks that wisdom helps manage.
     - Main idea: Contrasting gracious words with a fool's ruinous chatter, he describes good and bad leadership, warns against laziness, and advises caution even in private speech about the powerful.
     - Takeaway: A reputation built over years can be damaged by a small act of foolishness, so consistency in little things matters.
@@ -326,13 +326,13 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Takeaway: Uncertainty about the future is a reason to be generous and to spread our efforts widely, not to hold back.
     - Takeaway: Endless waiting for ideal conditions can become a way of never acting at all; faithful work often happens amid unclear circumstances.
     - Takeaway: God's ways are as hidden from us as the growth of a child in the womb, which calls for humility and trust.
-    - Takeaway: The Preacher invites the young to enjoy their strength and dreams while remembering that God will weigh it all. Joy and responsibility belong together.
+    - Takeaway: Youth is a good time to enjoy life, but the Preacher warns that God will hold every choice to account, so young people are urged to let go of worry and avoid whatever would harm them later.
     - Theme: Generosity — Verse 2 urges sharing a portion with seven or even eight people, since no one knows what disaster may come.
     - Theme: Faithful Effort — Verse 4 warns that someone who keeps watching the wind and clouds will never sow or reap.
     - Theme: Accountability — Verse 9 invites the young to rejoice in their youth while knowing God will bring them to judgment for it all.
   - **Ecclesiastes 12**
     - Main idea: The Preacher calls the young to remember their Creator early, before the hard years of old age arrive, which he describes through a series of fading and breaking images.
-    - Main idea: The Preacher pictures death as a cord snapping, a bowl smashed and a pulley collapsing, the body returning to dust and the spirit to God, and he repeats that everything under the sun is meaningless.
+    - Main idea: The Preacher pictures death as the body returning to dust and the spirit to God, and he repeats that everything under the sun is meaningless.
     - Main idea: The wise Preacher compares good sayings to prods, warns that endless study wears people out, and closes by urging reverence and obedience, since God will judge every deed, even hidden ones.
     - Takeaway: Turning toward God is not something to postpone until later in life; youth is a fitting time to remember who made us.
     - Takeaway: Life on earth is short and fragile, and the honest images of aging here invite us to live with purpose while we have strength.
@@ -340,13 +340,13 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Takeaway: Nothing we do is hidden from God, including secret things, which gives every ordinary choice real weight.
     - Theme: Aging — Verse 3 portrays old age as a household winding down, with trembling guards, bent strong men, few grinders and dim windows, picturing a body wearing out.
     - Theme: Remembering God — Verse 1 urges people to remember their Creator in their youth, before the troubled years come.
-    - Theme: Final Accountability — Verse 13 sums up the whole book: revere God and keep his commands, because that is what every person was made for.
+    - Theme: Duty to God — The book ends by saying that the whole point is to honor God and follow his commands, since he will judge every deed, even the hidden ones.
 
 - [ ] EZK 5:10, 9, 16, 22, 23: graphic siege/judgment/sexual allegory handled with restraint; female imagery = city.
   - **Ezekiel 9**
-    - Main idea: In the vision six men armed for slaughter enter the temple with a man clothed in linen who carries a scribe's inkhorn at his side, while God's glory rises from the cherub to the threshold.
+    - Main idea: In the vision, six armed men enter the temple with a man in linen carrying a scribe's inkhorn, while God's glory rises from the cherub to the threshold.
     - Main idea: The man in linen is sent to mark those who grieve over the city's evil, and the armed men follow him to strike without pity, beginning at the temple.
-    - Main idea: Left alone among the dead, Ezekiel falls down and asks whether God will destroy everyone left in Israel, and God answers that the land's guilt and bloodshed are enormous.
+    - Main idea: Ezekiel pleads for the survivors, but God answers that the guilt of the land is huge, since people are saying the LORD does not see, and the man in linen reports his task done.
     - Takeaway: God noticed those who were grieved by the evil around them and marked them for protection, showing that he sees the faithful even when they are few.
     - Takeaway: The killing starts at the sanctuary and with the elders in front of it, a sign that people closest to holy things answer for the most.
     - Takeaway: Ezekiel cried out for the people even while he saw their guilt. We can be honest about wrongdoing and still pray earnestly for the people involved.
@@ -358,8 +358,8 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
   - **Ezekiel 16**
     - Main idea: In an extended allegory, God describes Jerusalem as an abandoned newborn he rescued, told to live, raised, and later took into covenant like a bride, clothing and adorning her richly.
     - Main idea: Jerusalem trusted in her beauty and spent God's gifts on idol shrines and on lovers from Egypt, Assyria and Chaldea, even sacrificing her children, like a wife who keeps betraying her husband.
-    - Main idea: God announces exposure and judgment by the very nations she courted, declares her worse than Samaria and Sodom, yet promises to remember his covenant and establish an everlasting one.
-    - Takeaway: Jerusalem's story begins with God's undeserved rescue of a helpless, unwanted child; his commitment came first, before she had anything to offer him.
+    - Main idea: Using harsh images of exposure and violence, the allegory announces judgment on Jerusalem through the very nations she courted, yet God ends by promising to remember his covenant and make an everlasting one.
+    - Takeaway: This allegory's images are hard to read, but it begins with God rescuing an unwanted newborn left to die. His commitment came first, before Jerusalem had anything to offer him.
     - Takeaway: The gifts God gave became the very materials of betrayal, showing how blessings can be turned into idols when we trust them instead of the Giver.
     - Takeaway: Forgetting where we came from and what God did for us is described as a root of unfaithfulness; remembering his past kindness guards the heart.
     - Takeaway: Sodom's sin is described here to include pride, comfortable excess and neglect of the poor, a reminder that ignoring the needy is serious in God's sight.
@@ -370,33 +370,34 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
   - **Ezekiel 22**
     - Main idea: Ezekiel indicts Jerusalem as a city of bloodshed whose leaders and people commit violence, dishonor parents, oppress foreigners, orphans and widows, and practice sexual and financial abuses.
     - Main idea: God compares Israel to worthless dross left in a furnace and says he will gather them into Jerusalem and melt them in the heat of his anger.
-    - Main idea: The land is called uncleansed, and prophets, priests, princes and ordinary people all exploit and deceive; God looked for someone to repair the hedge and stand in the gap, found no one, and pours out his anger.
+    - Main idea: Prophets, priests, princes and ordinary people all exploit others, and when God looks for someone to stand in the gap for the land, he finds no one.
     - Takeaway: Oppressing the stranger, the fatherless and the widow is listed right alongside idolatry; how a society treats people without protection reveals how it regards God.
     - Takeaway: The list of wrongs ends with forgetting God, suggesting that cruelty and greed grow where people lose sight of him.
     - Takeaway: Corruption had spread through every level of society, from leaders to ordinary people, showing how injustice becomes widespread when no group resists it.
     - Takeaway: Priests who stop distinguishing between holy and common things leave people confused about God; faithful teaching includes helping people see what honors him.
-    - Takeaway: God looked for one person to stand in the gap and found none, highlighting the importance of people willing to intercede and stand for what is right.
+    - Takeaway: God looked for one person to stand in the gap and found none. We can choose to be people who pray for our communities and stand up for what is right.
     - Theme: Social Injustice — Jerusalem's people treated their parents with contempt, exploited outsiders living among them, and preyed on children without fathers and on widows.
     - Theme: Refining Fire — God says Israel has become dross to him, like brass, tin, iron and lead left in the furnace.
     - Theme: Intercession — God searched the land for even one person who would act as its protective barrier and plead before him so it would not be destroyed, but found nobody.
   - **Ezekiel 23**
-    - Main idea: In a story of two sisters, Samaria and Jerusalem, both belong to God yet chase foreign lovers; Samaria's passion for Assyria ends with Assyria turning on her and killing her.
-    - Main idea: Aholibah sees what happened to her sister yet grows even more unfaithful, chasing Assyria, Babylon and Egypt, so God will turn those same lovers against her and make her drink her sister's cup.
-    - Main idea: God summarizes both sisters' crimes, idolatry, child sacrifice and defiling his sanctuary and Sabbaths on the same day, and announces judgment so that such unfaithfulness will end.
-    - Takeaway: Jerusalem watched Samaria fall for the same sins and still went further; seeing someone else's consequences does not automatically make us wiser.
+    - Main idea: In an allegory of two sisters, Aholah (Samaria) and Aholibah (Jerusalem), both belong to God yet chase foreign lovers, and Assyria, whom Samaria pursued, finally turns on her and kills her.
+    - Main idea: Aholibah sees her sister's end yet grows even more unfaithful with Assyria, Babylon and Egypt, so God will turn those same lovers against her and make her drink her sister's cup.
+    - Main idea: God sums up both sisters' crimes, including idolatry, child sacrifice and defiling his sanctuary on the very day of those killings, and announces judgment to end their unfaithfulness.
+    - Takeaway: Jerusalem watched Samaria fall for the same sins and still went further. Seeing someone else's consequences does not make us wiser unless we honestly apply the lesson to ourselves.
     - Takeaway: The sisters were drawn by appearances, impressive uniforms, horses and painted images, a picture of how glamour and power can pull hearts away from God.
     - Takeaway: The nations they courted became the instruments of their downfall, showing that what we trust in place of God can turn against us.
     - Takeaway: Coming to worship on the same day as committing great evil was itself an offense; God is not honored by religious activity that ignores how we live.
+    - Takeaway: The punishment imagery in this allegory is harsh and painful to read, and it is fair to say so. It portrays two cities' betrayal of God, not how anyone should treat a woman.
     - Theme: Unfaithfulness — Aholibah, standing for Jerusalem, watched what happened to her sister Aholah, Samaria, yet went even further in chasing after foreign lovers.
-    - Theme: Misplaced Trust
+    - Theme: Misplaced Trust — Samaria eagerly pursued the Assyrians, yet God handed her over to those very Assyrians, who took her children and killed her.
     - Theme: Accountability — Verse 35 gives the reason for the sentence: because Jerusalem has forgotten God and shoved him behind her back, she must carry the weight of her own unfaithful conduct.
 
 - [ ] EZK 20:25-26 difficult. EZK 21:27 messianic reading unsettled; vv10, 13 obscure. EZK 24 nothing added about his wife.
   - **Ezekiel 13**
     - Main idea: Ezekiel condemns Israel's false prophets, who invent visions from their own minds and claim the LORD sent them, yet never went up into the gaps or repaired the protective hedge for the people.
     - Main idea: Prophets who announce peace when there is none are like workers smearing weak, unmixed plaster on a flimsy wall; God will send rain, hail and wind to flatten it and lay bare its foundation.
-    - Main idea: God also condemns women who prophesy from their own hearts, sewing pillows for the arms and making head coverings to hunt people's souls for handfuls of barley and bread, and he vows to free his people.
-    - Takeaway: Using God's name to back up our own ideas is a serious wrong; claiming divine authority for personal opinions misleads people who trust us.
+    - Main idea: God also condemns women who invent prophecies and use sewn arm bands and head coverings to trap people for handfuls of barley and bread, and he vows to set his people free.
+    - Takeaway: Using God's name to back up our own ideas is a serious wrong that misleads people who trust us. It is wise to be careful before claiming that God told us something.
     - Takeaway: Comforting messages that ignore real danger are not kindness; smearing weak mortar over a flimsy wall only hides its faults until the storm brings the whole thing down.
     - Takeaway: False teaching discouraged good people and encouraged the wicked to keep going, showing that lies about God distort both comfort and warning.
     - Takeaway: Leaders who should have repaired the broken wall instead looked out for themselves, like foxes among ruins; real spiritual leadership stands in the gap for others.
@@ -408,9 +409,9 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
 
 - [ ] LUK 6:38, 18:29-30 not prosperity promises. LUK 7:47 love as response (debated).
   - **Luke 18**
-    - Main idea: Jesus tells two stories about prayer, a widow who keeps pleading until an unjust judge acts, and a proud Pharisee contrasted with a tax collector who simply asks God for mercy and goes home right with God.
+    - Main idea: Jesus tells two stories about prayer: a widow who keeps pleading with an unjust judge, and a humble tax collector who asks God for mercy and goes home right with God.
     - Main idea: Jesus welcomes little children, then tells a rich ruler to sell everything and follow him, and when the man leaves sad, says that what is impossible for people is possible for God.
-    - Main idea: Jesus again tells the twelve he will be handed over, killed, and raised, though they do not grasp it, and near Jericho he restores the sight of a blind beggar who keeps calling to him.
+    - Main idea: Jesus again tells the twelve he will be killed and raised, though they miss it, and near Jericho he restores sight to a blind beggar who keeps calling.
     - Takeaway: If even a crooked judge eventually responds to persistence, people can keep bringing their needs to a God who actually cares about justice, instead of giving up.
     - Takeaway: Comparing ourselves to others can make us feel righteous, but God responds to the person who simply admits they need mercy.
     - Takeaway: The kingdom belongs to those who receive it like children, with trust and dependence rather than achievement.
@@ -431,18 +432,19 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Takeaway: Rumors had distorted Paul's teaching, and a false assumption about Trophimus nearly got him killed. Unchecked rumors can do serious harm.
     - Takeaway: Families with wives and children knelt on a beach to pray with Paul. Ordinary believers played a real part in supporting his mission.
     - Theme: Surrender — When friends beg him not to go to Jerusalem, Paul says he is ready to be bound and even die for Jesus, and they finally say the Lord's will be done.
-    - Theme: Prophecy — Agabus ties his own hands and feet with Paul's girdle to act out the Holy Ghost's warning that Paul will be bound in Jerusalem, echoing what the disciples at Tyre had said through the Spirit.
+    - Theme: Prophecy — Agabus ties his own hands and feet with Paul's belt to act out the Holy Ghost's warning that Paul will be bound in Jerusalem.
     - Theme: Mob Violence — Seeing Paul in the temple, Jews from Asia stirred up the crowd and seized him, shouting that he taught against the people, the law and the temple.
 
 - [ ] HOS 7, 9 adultery metaphor; 9:14 and child imagery need care; 10:8 (Luke 23:30, Rev 6:16); 11:1 (Matt 2:15, Israel first); 11:12 uncertain; 12 Jacob warning/model debated; 13:14 (1 Cor 15:55) debated; 13:16 atrocities.
   - **Hosea 9**
     - Main idea: Israel is told not to celebrate like other nations, because unfaithfulness to God will bring failed harvests and exile to Egypt and Assyria, ending their festivals.
-    - Main idea: Israel's days of reckoning have come, and the people react against the prophet who warns them, since their corruption already reached the depth shown at Gibeah long ago.
+    - Main idea: The time of reckoning has come, yet Israel calls the prophet a fool, having become as corrupt as in the notorious days of Gibeah.
     - Main idea: God recalls finding Israel like grapes in the desert, but their idolatry from Baal-peor to Gilgal will bring barrenness and wandering among nations.
-    - Takeaway: Celebration that ignores unfaithfulness is hollow; joy in God's gifts cannot be separated from loyalty to the Giver.
+    - Takeaway: Celebration that ignores unfaithfulness is hollow. Enjoying God's gifts cannot be separated from staying loyal to the one who gives them.
     - Takeaway: A people who reject God's messengers may call them foolish or mad, but that reaction often reveals the depth of their own guilt.
     - Takeaway: God's memory of Israel's beginnings is tender and delighted, which makes their betrayal more painful rather than less.
-    - Takeaway: The gravest loss in this chapter is not crops or children but God's departure; being left by God is the deepest sorrow.
+    - Takeaway: The words about barren wombs and lost children are painful to read. They show how devastating Israel's judgment would be, and God says the worst part is his departing from them.
+    - Takeaway: Israel dismissed the prophet as a fool rather than face what he said. When someone warns us, it is worth asking honestly whether they are right before we dismiss them.
     - Theme: Judgment — The days of punishment and repayment have arrived, and Israel will recognize it, even as they call the prophet a fool.
     - Theme: Lost Joy — Israel should not rejoice like other peoples, because they loved payment on every threshing floor while abandoning their God.
     - Theme: Fallen Devotion — The LORD recalls finding Israel as delightful as desert grapes and early figs, yet at Baal-peor the people gave themselves to a shameful idol.
@@ -451,69 +453,72 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Main idea: Without a trustworthy king or honest covenants, Samaria will mourn as its calf idol is carried to Assyria and its king disappears like foam on water.
     - Main idea: Recalling sin since Gibeah, God urges Israel to sow righteousness and seek him, but because they trusted their own strength, war will devastate them.
     - Takeaway: Prosperity can feed idolatry instead of gratitude; Israel's richer harvests only led to more altars and finer images.
-    - Takeaway: A divided heart cannot stand for long; loyalty split between God and other gods eventually shows itself to be false.
+    - Takeaway: A divided heart cannot stand for long. Loyalty split between God and other things we rely on eventually shows itself to be no loyalty at all.
     - Takeaway: Even in a chapter of judgment, God calls for change: prepare hard ground, plant what is right, and seek him while there is time.
     - Takeaway: Trusting your own way and your military strength is the root of the harvest of wickedness Hosea describes.
     - Takeaway: The object Israel worshiped becomes a gift handed to a foreign king, showing how idols fail exactly when they are needed.
-    - Theme: Repentance — The prophet calls Israel to cultivate righteousness like a farmer breaking up neglected soil, because now is the time to seek the LORD until he sends righteousness down like rain.
-    - Theme: Divided Heart
+    - Theme: Repentance — Hosea urges Israel to plant what is right and break up its hard, unplowed ground, because it is time to seek the LORD.
+    - Theme: Divided Heart — Because Israel's heart is split between the LORD and its idols, the people will be found guilty and their altars torn down.
     - Theme: Self-Reliance — Because Israel trusted its own way and its many warriors, it has plowed evil and eaten the fruit of lies.
   - **Hosea 11**
     - Main idea: The Lord remembers loving Israel as a child, calling him out of Egypt, teaching him to walk and feeding him, yet the more he called, the more Israel ran to idols.
     - Main idea: Because Israel refused to return, Assyria will rule over them and war will strike their cities, for the people are bent on turning away.
-    - Main idea: Even so, the LORD cannot bring himself to destroy Ephraim as he did Admah and Zeboim, for he is God and not man, and he will call the scattered back to their houses.
+    - Main idea: Even so, the LORD cannot bear to destroy Ephraim completely, because he is God and not a man, and he promises to bring his scattered people home.
     - Takeaway: God's love is pictured as a parent's patient care, holding a toddler's arms and bending down to feed, even when the child never notices who is healing him.
-    - Takeaway: Rejected love is real grief; the chapter shows God's own heart in turmoil over his people rather than cold detachment.
+    - Takeaway: Rejected love brings real grief. This chapter shows God's own heart in turmoil over his people, not cold detachment.
     - Takeaway: Because God is not human, his mercy is not limited by human patterns of revenge; his holiness becomes the reason he restrains his anger.
     - Takeaway: Judgment is not God's last word to Israel; he plans to call scattered people back from Egypt and Assyria and settle them in their homes again.
+    - Takeaway: Matthew's Gospel later applies the words about God calling his son out of Egypt to the child Jesus, so Christians see Israel's story taken up and fulfilled in him.
     - Theme: Fatherly Love — God recalls Israel's earliest days as a child he loved, whom he brought out of Egypt, taught to walk and cared for with gentle ties of kindness.
     - Theme: Compassion — The Lord asks how he could give up Ephraim or treat him like Admah and Zeboim, as his heart turns within him.
     - Theme: Restoration — After the LORD's lion-like roar, his scattered children come hurrying back from Egypt and Assyria like frightened birds, and he settles them again in their own homes.
   - **Hosea 12**
     - Main idea: Ephraim chases empty wind through lies and foreign alliances, and the Lord also brings charges against Judah according to its deeds.
-    - Main idea: Recalling their ancestor Jacob, who struggled with God, wept and sought his favor at Bethel, the Lord calls the people to return, practice mercy and justice, and wait on him.
+    - Main idea: Recalling how their ancestor Jacob wrestled, wept and sought God at Bethel, the LORD calls Israel to return, practice kindness and justice, and wait on him.
     - Main idea: Ephraim cheats with dishonest scales and boasts that wealth proves innocence, though God brought them from Egypt, spoke through prophets, and will repay their bitter provocation.
     - Takeaway: Returning to God includes how we treat others: steady kindness and fairness belong alongside patient trust in him.
-    - Takeaway: Wealth is not proof of innocence; Ephraim assumed success meant no one could find sin in him.
+    - Takeaway: Wealth is not proof of innocence. Ephraim assumed his success meant no one could find any sin in him, while he cheated with rigged scales.
     - Takeaway: Israel's own history shows a God who seeks people through weeping, wrestling and prayer, inviting their descendants to seek him the same way.
     - Takeaway: God has spoken patiently and in many ways through his prophets, so ignoring his word is not a matter of lacking information.
-    - Theme: Persistent Prayer — Jacob grasped his brother's heel, wrestled with the angel, wept and begged at Bethel, and from that history Israel is told to turn to God and wait on him.
+    - Theme: Return — After recalling how Jacob wept and begged for God's blessing, Hosea tells the people to come back to God, show kindness and fairness, and keep waiting on him.
     - Theme: Dishonest Gain — Ephraim is pictured as a trader with rigged scales who loves to exploit others and claims his riches show no guilt.
     - Theme: Prophetic Word — The Lord says he spoke through prophets, increased visions, and used comparisons to reach his people.
   - **Hosea 13**
     - Main idea: Once honored in Israel, Ephraim died spiritually through Baal worship and keeps making silver idols, so the nation will vanish like morning mist and smoke.
     - Main idea: The Lord who cared for Israel in the desert reminds them he is the only Savior, but because they grew proud and forgot him, he will come against them like a wild animal.
-    - Main idea: Israel destroyed itself and its kings cannot save it; though God speaks of ransoming from death, Samaria will face devastating judgment for rebellion.
-    - Takeaway: Being fully fed and comfortable can lead to pride and forgetting God; satisfaction without gratitude is a spiritual danger.
+    - Main idea: Israel has ruined itself and its kings cannot save it, and though God speaks of rescuing from death, Samaria faces terrible judgment for its rebellion.
+    - Takeaway: Being well fed and comfortable led Israel to pride and forgetting God. Times of plenty are a good moment to stop and deliberately thank him.
     - Takeaway: There is no rescuer apart from the Lord; human kings and leaders Israel demanded could not save them when it counted.
     - Takeaway: People can bring ruin on themselves, yet help is still found in God, the very One they have rejected.
     - Takeaway: Even in a chapter of harsh judgment, God speaks of power over death and the grave, a hope the New Testament later celebrates in Christ's victory.
+    - Takeaway: The closing picture of infants and pregnant women killed in war is horrifying. This chapter names honestly how brutal the coming invasion would be, and the wider Bible treats such cruelty as a horror, never something to admire.
     - Theme: Only Savior — The Lord, Israel's God since Egypt, says they must know no god but him, because there is no other Savior.
     - Theme: Pride — When Israel had pasture and was full, their hearts swelled with pride and they forgot the Lord.
     - Theme: Victory over Death — God speaks of ransoming his people from the grave and confronts death and the grave as their destroyer.
 
 - [ ] NAM 1 vengeance on Nineveh's cruelty; 1:15 ~ Isa 52:7; 2:7 Huzzab uncertain; 3:5-6 city imagery not for individuals.
   - **Nahum 2**
-    - Main idea: An attacker advances on Nineveh and the city is mockingly told to man its defenses, while the prophet notes that the LORD had brought low the glory of Jacob and Israel through plunderers.
+    - Main idea: An attacker advances on Nineveh, the capital of Assyria, and the city is mockingly told to brace its defenses, while the prophet recalls how plunderers had stripped Jacob bare.
     - Main idea: Red-shielded soldiers and flashing chariots storm the city, the river gates open, the palace collapses, and Nineveh's people flee while its treasure is looted.
     - Main idea: Nineveh, once a lion's den filled with prey taken from others, hears the Lord of hosts declare that he is against her and will end her plundering.
     - Takeaway: A nation that grows rich by tearing apart others, like a lion filling its den, will eventually face God's opposition.
     - Takeaway: Human defenses offer little protection when God has decided to judge; the city is told to prepare, but its preparations fail.
     - Takeaway: Nahum admits that the LORD had let plunderers strip Israel's pride, yet the same chapter shows the plunderer facing God's judgment; being used to discipline others does not excuse a nation's cruelty.
-    - Takeaway: Wealth gathered without limit can be carried away in a day; the endless treasure of Nineveh becomes plunder for others.
+    - Takeaway: Wealth piled up without limit can be carried off in a single day, as Nineveh's endless treasure became someone else's loot. Possessions make a fragile place to put our security.
     - Theme: God's Opposition — The Lord of hosts declares himself against Nineveh, promising to burn its chariots and silence its messengers.
-    - Theme: Divine Discipline — Verse 2 ties Nineveh's coming fall to the LORD's dealings with Jacob and Israel, a people already plundered and left like a vine whose branches had been ruined.
+    - Theme: Divine Discipline — Nineveh's fall is set beside the LORD's dealings with Jacob and Israel, a people emptied by plunderers like a vine with its branches ruined.
     - Theme: Oppression — The lion tore enough prey for his cubs and lionesses and stuffed his dens with what he had killed.
   - **Nahum 3**
     - Main idea: Nahum pronounces woe on Nineveh as a violent city full of lies and plunder, describing its streets filled with charging horses and countless dead.
-    - Main idea: Nineveh is pictured as a seductive sorceress who enslaved nations, and God will expose her shame so that no one mourns her fall, just as the great city of No fell.
+    - Main idea: Nineveh is pictured as a seductive sorceress who enslaved nations, and God will expose her so no one mourns her, just as the great Egyptian city of No had fallen.
     - Main idea: Nineveh's fortresses will fall like ripe figs, its merchants and officials will vanish like locusts, and every nation that suffered its cruelty will clap at its end.
     - Takeaway: Violence and deceit build up a debt that eventually comes due; Nineveh's bloodshed is the reason given for its ruin.
     - Takeaway: No power is too large to fall; Nineveh is reminded that another strong city with mighty allies was still taken captive.
     - Takeaway: Leaders who are asleep while their people scatter bring disaster; Assyria's shepherds slumber and no one gathers the flock.
     - Takeaway: The book closes with the world celebrating Nineveh's fall, a sobering picture of how cruelty isolates a nation from all sympathy.
-    - Theme: Violence — Nineveh is labeled a city of blood, crowded with lies and plunder, where whips crack, chariots rumble and the dead lie in heaps.
-    - Theme: Pride's Fall — Nineveh is asked whether it is greater than No, a city ringed by water with vast allies, which still went into captivity.
+    - Takeaway: This chapter's images are brutal, including slaughtered children and a city shamed like an exposed woman. They are hard to read, and they show both how ugly war is and how seriously God takes the cruelty Nineveh inflicted on others.
+    - Theme: Violence — Nineveh is called a city of bloodshed, full of lies and loot, where charging horses and chariots leave the dead piled beyond counting.
+    - Theme: Pride's Fall — Nineveh is asked whether it is greater than No, an Egyptian city protected by rivers and powerful allies that was still taken into captivity.
     - Theme: Judgment — Assyria's wound cannot be healed, and everyone who hears the news claps, because all had suffered its constant cruelty.
 
 - [ ] 1CO 11 head coverings/headship/angels unsettled. 1CO 12-14 cessation, tongues, women's silence (14:34-35) unsettled; 13:10 "perfect" open.
@@ -547,14 +552,14 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
   - **Psalms 137**
     - Main idea: Exiled Israelites sit weeping by Babylon's rivers, hanging up their harps when their captors mockingly demand cheerful songs about Zion.
     - Main idea: The psalmist swears never to forget Jerusalem, wishing his hand and tongue would fail if he ever stopped treasuring it above every joy.
-    - Main idea: In bitter grief he asks God to remember Edom's cheering at Jerusalem's fall and calls down shocking retribution on Babylon for what it did.
+    - Main idea: The psalm ends with a bitter prayer asking God to remember Edom's cheering for Jerusalem's fall and to repay Babylon in kind, a harsh cry that shows how raw the exiles' pain was.
     - Takeaway: Scripture makes room for grief so deep that singing feels impossible; faith here sounds like tears, not forced cheerfulness.
     - Takeaway: Being mocked in the middle of loss adds a second wound, and the psalm honestly records how cruel that demand felt.
     - Takeaway: Loyal memory is a form of faithfulness; the exiles refuse to let a foreign land erase their love for the place of God's worship.
-    - Takeaway: The closing curse is painful to read; it shows raw rage handed to God in prayer and asks him to judge, rather than offering a model for how to treat enemies.
-    - Theme: Weeping — By the rivers of Babylon the exiles sat weeping over Zion and hung their harps on the willows.
+    - Takeaway: The closing curse, which wishes harm even on Babylon's children, is painful to read. It is raw rage handed to God in prayer, not a model; the wider Bible calls us to leave vengeance to God and protect the vulnerable.
+    - Theme: Weeping — Verse 1 pictures the exiles sitting beside the rivers of Babylon, weeping as they remember Zion.
     - Theme: Exile — The captors' taunting demand for a Zion song exposes the exiles' dilemma: songs that belong to the LORD's worship feel impossible to offer on foreign soil.
-    - Theme: Cry for Justice — The psalmist asks the LORD to remember how the Edomites urged that Jerusalem be torn down to its foundations.
+    - Theme: Cry for Justice — Verse 7 asks the LORD to remember how the Edomites cheered for Jerusalem to be torn down to its foundations.
 
 - [ ] LEV 18, 20 sexual laws (incl. 18:22, 20:13) and penalties stated factually as covenant law; Christian application not settled.
   - **Leviticus 20**
@@ -565,7 +570,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Takeaway: The severity of these penalties shows how seriously Israel's covenant treated sins that damaged families, children and worship of the LORD.
     - Takeaway: Holiness is both God's work and Israel's responsibility: he makes them holy, and they are to keep his statutes.
     - Takeaway: Israel was separated from other peoples to belong to God, a privilege that came with a call to live differently.
-    - Takeaway: The harsh penalties in this chapter are hard to read, and they show how seriously God takes sin. For Christians, that seriousness points ahead to the mercy they see fully shown in Jesus' death on the cross.
+    - Takeaway: These death penalties are hard to read. They were given to Israel as a nation under God's covenant, not as a license for anyone to punish others on their own, and for Christians guilt this serious is met by God's mercy in Jesus.
     - Theme: Belonging — The LORD, who is holy, has set Israel apart from other peoples so that they would be his own.
     - Theme: Protecting Children — Anyone who gives one of their children to Molech is to be stoned by the people of the land.
     - Theme: Sanctification — Israel must keep and do the LORD's statutes, for he is the one who makes them holy.

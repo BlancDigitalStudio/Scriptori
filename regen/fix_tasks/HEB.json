@@ -1,1 +1,74 @@
-{}
+{
+ "2": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-4"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Quoting a psalm about humanity's place in creation, the writer admits that everything is not yet under human rule, yet points to Jesus, honored after suffering death for everyone.",
+    "Jesus fully shared human flesh and suffering so he could break the devil's hold through death, free people from fear of dying, and serve as a merciful high priest who helps the tempted."
+   ],
+   "keyTakeaways": [
+    "Hebrews asks readers to hold on tightly to the message they have heard so it does not slip away from them, since treating a salvation this great carelessly is a serious matter.",
+    "We do not yet see the world fully set right, but we can see Jesus, and his victory gives hope while the rest of the story is still unfolding.",
+    "Jesus calls the people he saves his brothers and sisters and is not embarrassed by them, which speaks to anyone who feels unworthy of belonging to God's family.",
+    "Fear of death can quietly control a whole life, and Hebrews presents Christ's own death as the act that breaks that grip and sets people free.",
+    "Because Jesus himself suffered under temptation, he understands struggling people from the inside and is able to help them rather than simply judge them."
+   ],
+   "themes": [
+    {
+     "title": "Careful Attention",
+     "summary": "If a message delivered through angels was firm and every disobedience was punished, the writer asks how anyone could escape after ignoring such a great salvation."
+    },
+    {
+     "title": "Incarnation",
+     "summary": "Because the children share flesh and blood, Jesus took on the same human nature, the family of Abraham rather than angels, so that he could be a faithful priest."
+    },
+    {
+     "title": "Merciful Priesthood",
+     "summary": "Having suffered through temptation himself, Jesus is able to come to the aid of those who are being tempted now."
+    }
+   ]
+  }
+ },
+ "9": {
+  "replace": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "refs": "1-10"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Christ entered the true heavenly sanctuary with his own blood rather than animal blood, securing eternal redemption and cleansing consciences so people can serve the living God.",
+    "Because earthly sanctuaries were only copies, Christ went into heaven itself to stand before God for us, offering himself once rather than repeatedly, and he will appear again to bring salvation."
+   ],
+   "keyTakeaways": [
+    "Outward rituals could clean the body but could not reach the conscience; Hebrews insists that only Christ's self-offering deals with guilt on the inside.",
+    "Being freed from guilt is not the end goal; Christ cleanses the conscience so people can actively serve the living God instead of dead routines.",
+    "The repeated, detailed rules of the tabernacle highlight how serious sin is and how costly forgiveness was, helping us see the weight of the cross.",
+    "Christ now appears before God on our behalf, so believers are represented in God's presence by someone who knows them and gave himself for them.",
+    "Every person faces death once and then judgment, yet Christ's one-time sacrifice and promised return give those who wait for him a hope that is not fearful."
+   ],
+   "themes": [
+    {
+     "title": "Redemption",
+     "summary": "Christ entered the holy place once with his own blood, not that of goats and calves, obtaining a redemption that lasts forever."
+    },
+    {
+     "title": "Cleansed Conscience",
+     "summary": "Old sacrifices could never clear the worshipper's conscience, but Christ offered himself without fault, freeing people from empty works so they can serve the living God."
+    },
+    {
+     "title": "Christ's Return",
+     "summary": "Having been offered once to carry many people's sins, Christ will come again, not to deal with sin, but to save those awaiting him."
+    }
+   ]
+  }
+ }
+}

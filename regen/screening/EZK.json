@@ -4,17 +4,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "In the fifth year of King Jehoiachin's captivity, Ezekiel the priest is living among the exiles beside the river Chebar in the land of the Chaldeans when the sky opens and the LORD's hand comes on him.",
+    "text": "In the fifth year of King Jehoiachin's captivity, Ezekiel is living among the exiles by the river Chebar when the sky opens and the LORD's hand comes on him.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the land of the chaldeans"
+      "among the exiles by the"
      ],
      "OriginalGuide": [
       "and the lords hand"
      ]
     },
-    "maxSeqSimToOriginal": 0.44,
+    "maxSeqSimToOriginal": 0.39,
     "kjvQuote": [
      "the fifth year of king jehoiachins captivity"
     ]
@@ -279,22 +279,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "In the vision six men armed for slaughter enter the temple with a man clothed in linen who carries a scribe's inkhorn at his side, while God's glory rises from the cherub to the threshold.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a man clothed in linen who"
-     ],
-     "EverydayScripture": [
-      "man clothed in linen who"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.21,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "Ezekiel pleads for the survivors, but God answers that the guilt of the land is huge, since people are saying the LORD does not see, and the man in linen reports his task done.",
     "risk": "needs_review",
@@ -318,6 +302,20 @@
  },
  "10": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Ezekiel sees a sapphire throne above the cherubim, the man in linen takes burning coals from between them, and the LORD's glory moves to the threshold of the temple.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to the threshold of the temple",
+      "the cherubim the man"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 2,
@@ -344,14 +342,14 @@
    {
     "field": "mainIdeas",
     "index": 2,
-    "text": "After the promise, the cherubim lift their wings, God's glory rises from Jerusalem to the mountain east of the city, and Ezekiel is carried in the vision back to the exiles in Chaldea to report it.",
+    "text": "After the promise, God's glory rises from Jerusalem to the mountain east of the city, and Ezekiel is carried in the vision back to the exiles to report it.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "the city and ezekiel"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.56,
     "kjvQuote": []
    },
    {
@@ -499,23 +497,6 @@
  "18": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "God says a wicked person who turns away from sin will live, while a righteous person who turns to evil will not, and he urges Israel to repent because he takes no pleasure in anyone's death.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "takes no pleasure in"
-     ],
-     "OriginalGuide": [
-      "takes no pleasure in anyones death",
-      "a wicked person who"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.41,
-    "kjvQuote": []
-   },
-   {
     "field": "keyTakeaways",
     "index": 1,
     "text": "The righteous man's description joins worship with feeding the hungry, clothing the poor and lending fairly, showing that faithfulness to God reaches everyday treatment of others.",
@@ -559,8 +540,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the whole house of israel",
-      "house of israel will serve"
+      "house of israel will serve",
+      "the whole house of israel"
      ]
     },
     "maxSeqSimToOriginal": 0.21,
@@ -608,8 +589,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "israel has become dross to",
-      "tin iron and lead left"
+      "tin iron and lead left",
+      "israel has become dross to"
      ]
     },
     "maxSeqSimToOriginal": 0.24,
@@ -654,8 +635,8 @@
       "the siege of jerusalem"
      ],
      "EverydayScripture": [
-      "god gives ezekiel a parable",
-      "the siege of jerusalem god"
+      "the siege of jerusalem god",
+      "god gives ezekiel a parable"
      ],
      "OriginalGuide": [
       "the siege of jerusalem"
@@ -754,17 +735,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "The ruler of Tyre, made proud by his wisdom and trading wealth, claims to be a god, so the LORD announces that foreign armies will bring him down to a violent death as a mere man.",
+    "text": "The proud ruler of Tyre claims to be a god, so the LORD announces that foreign armies will bring him down to a violent death as a mere man.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "the ruler of tyre"
-     ],
      "OriginalGuide": [
       "claims to be a god"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
    },
    {
@@ -1047,14 +1025,14 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "Fourteen years after Jerusalem's fall, Ezekiel is taken in visions to a high mountain in Israel, where a man shining like bronze with a measuring rod tells him to observe everything and report it to Israel.",
+    "text": "Fourteen years after Jerusalem's fall, Ezekiel is taken in visions to a high mountain in Israel, where a man shining like bronze tells him to observe everything and report it.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "fourteen years after jerusalems fall"
      ]
     },
-    "maxSeqSimToOriginal": 0.26,
+    "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
    },
    {

@@ -108,6 +108,20 @@
     "kjvQuote": []
    },
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "John says love brought to maturity gives believers boldness on judgment day and drives out fear of punishment, and claiming to love God while hating a fellow believer is a lie.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "drives out fear of punishment and",
+      "god while hating a"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "Because many false prophets have gone out, John warns believers not to accept every spirit but to examine whether it confesses Jesus Christ as having come in the flesh.",

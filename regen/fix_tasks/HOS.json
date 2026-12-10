@@ -1,1 +1,37 @@
-{}
+{
+ "1": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "10-11"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "God tells the prophet Hosea to marry Gomer, a woman associated with unfaithfulness, as a living picture of how Israel has abandoned the Lord.",
+    "Hosea's first two children are named Jezreel, warning of judgment on King Jehu's family, and Lo-ruhamah, meaning Israel will receive no more mercy.",
+    "After a third child is named Lo-ammi to declare the people disowned, the chapter turns to a hopeful future in which Judah and Israel are reunited under one leader."
+   ],
+   "keyTakeaways": [
+    "Hosea's own family life became the message, showing that God's grief over unfaithfulness is personal and relational, not merely a matter of broken rules.",
+    "The children's names are painful, yet they make clear that turning away from God carries real consequences for a whole people.",
+    "Judah's coming rescue is said to be the LORD's own work, with no bow, sword or cavalry involved, a reminder that real security rests on God and not military strength."
+   ],
+   "themes": [
+    {
+     "title": "Unfaithfulness",
+     "summary": "God tells Hosea to take a wife and raise children with a woman marked by unfaithfulness, since the whole land has abandoned the LORD."
+    },
+    {
+     "title": "Broken Covenant",
+     "summary": "God names the third child Lo-ammi, declaring that Israel is not his people and he will not be their God."
+    },
+    {
+     "title": "Restoration",
+     "summary": "God promises Israel will grow as countless as sand on the beach, and the place where they heard they were disowned will become where they learn they belong to the living God."
+    }
+   ]
+  }
+ }
+}
