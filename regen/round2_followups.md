@@ -23,3 +23,4 @@
 - LAM 5 (approved): new takeaway on rape of women (v11) — sensitive, check. JER 3, 18, 33 Christ links. JER 29:11 framed as promise to exiles.
 - DAN 6:24, HOS 2, 9, 13:16, JOL 3:8, AMO 7:17: new takeaways name hard content. NT links: HOS 1:10, 11:1, AMO 9:11-12, JON 2-3.
 - EZK 9, 16, 23 hard-imagery takeaways; EZK 38-39 neutral note on readings; EZK 34, 36, 43, 47 NT links.
+- PSA 143 Paul echo + cross link; PSA 149 sword passage tone; MAT 19 v9 exception not mentioned.
