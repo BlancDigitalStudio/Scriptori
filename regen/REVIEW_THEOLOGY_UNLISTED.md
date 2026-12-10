@@ -76,7 +76,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Main idea: Pretending to be a devoted Baal worshiper, Jehu gathers all of Baal's prophets and priests into Baal's temple, has them killed, and turns the shrine into a latrine.
     - Main idea: Although the LORD promises Jehu's line four generations on the throne, Jehu keeps Jeroboam's golden calves, and Hazael of Syria begins taking Israel's territory.
     - Takeaway: Jehu bragged about his zeal for the LORD yet never followed God's law with his whole heart. It is worth asking whether our own zeal serves God or mostly serves ourselves.
-    - Takeaway: Removing one obvious idol is not the same as full devotion. Jehu destroyed Baal worship but kept the calf shrines that served his political interests.
+    - Takeaway: Removing one obvious idol is not the same as full devotion. Jehu wiped out Baal worship but kept the golden calves at Bethel and Dan that Jeroboam had set up.
     - Takeaway: God's word about judgment does not fall to the ground. What the LORD announced through Elijah concerning Ahab's house came to pass.
     - Takeaway: Partial obedience has consequences for a nation. In the same days that Jehu clung to Jeroboam's sins, the LORD began to reduce Israel's land.
     - Theme: Half-heartedness — Jehu eliminates Baal worship, yet he never wholeheartedly follows the LORD's law and keeps the golden calf worship at Bethel and Dan that Jeroboam started.
@@ -167,7 +167,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Takeaway: Real change of heart is something God himself promises to do. People are not left to transform themselves alone.
     - Takeaway: God did not make his will a puzzle for experts or adventurers to solve. What he asks is already known and within reach, which removes the excuse that obedience is impossible to figure out.
     - Takeaway: Choosing God is choosing life itself. Moses presents loving and clinging to the Lord as the source of life, not merely a set of rules.
-    - Takeaway: God promised to gather even scattered, guilty people when they turned back to him. For Christians, that welcome for those who repent points ahead to the mercy fully shown in Jesus' death on the cross.
+    - Takeaway: God promised to have compassion on scattered, guilty Israel when they turned back to him with all their heart. Christians hear in this the same welcome God offers through Jesus to anyone who repents.
     - Theme: Restoration — Even if Israel is driven to the farthest edge of the heavens, the Lord their God will gather them and bring them back from there.
     - Theme: Heart Renewal — The LORD pledges to deal with the hardness in the hearts of Israel and their descendants himself, making wholehearted love for him possible and leading them to life.
     - Theme: Choice — With heaven and earth called as witnesses, Moses lays out two roads, one toward life and blessing and one toward death and curse, and presses Israel toward life for their children's sake.
@@ -478,7 +478,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Main idea: Ephraim cheats with dishonest scales and boasts that wealth proves innocence, though God brought them from Egypt, spoke through prophets, and will repay their bitter provocation.
     - Takeaway: Returning to God includes how we treat others: steady kindness and fairness belong alongside patient trust in him.
     - Takeaway: Wealth is not proof of innocence. Ephraim assumed his success meant no one could find any sin in him, while he cheated with rigged scales.
-    - Takeaway: Israel's own history shows a God who seeks people through weeping, wrestling and prayer, inviting their descendants to seek him the same way.
+    - Takeaway: Hosea recalls how Jacob wrestled with the angel, wept and begged for blessing, and then met God at Bethel. His descendants are called to turn back to God with that same earnestness.
     - Takeaway: God has spoken patiently and in many ways through his prophets, so ignoring his word is not a matter of lacking information.
     - Theme: Return — After recalling how Jacob wept and begged for God's blessing, Hosea tells the people to come back to God, show kindness and fairness, and keep waiting on him.
     - Theme: Dishonest Gain — Ephraim is pictured as a trader with rigged scales who loves to exploit others and claims his riches show no guilt.

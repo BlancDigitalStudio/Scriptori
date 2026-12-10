@@ -215,6 +215,22 @@
    },
    {
     "field": "keyTakeaways",
+    "index": 1,
+    "text": "Removing one obvious idol is not the same as full devotion. Jehu wiped out Baal worship but kept the golden calves at Bethel and Dan that Jeroboam had set up.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the golden calves at bethel and dan"
+     ],
+     "OriginalGuide": [
+      "the golden calves at bethel and dan"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.41,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
     "index": 3,
     "text": "Partial obedience has consequences for a nation. In the same days that Jehu clung to Jeroboam's sins, the LORD began to reduce Israel's land.",
     "risk": "needs_review",
@@ -506,8 +522,8 @@
       "finds the book of the law"
      ],
      "OriginalGuide": [
-      "hilkiah finds the book of the law",
-      "the book of the law in the"
+      "the book of the law in the",
+      "hilkiah finds the book of the law"
      ]
     },
     "maxSeqSimToOriginal": 0.44,

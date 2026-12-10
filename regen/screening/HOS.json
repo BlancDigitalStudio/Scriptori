@@ -73,19 +73,6 @@
   "flags": [
    {
     "field": "mainIdeas",
-    "index": 0,
-    "text": "The LORD tells Hosea to go and love his unfaithful wife again, as a picture of God's love for Israel even while it worships idols.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "love his unfaithful wife again"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
     "index": 2,
     "text": "Israel too will spend a long stretch without king, prince, sacrifice or sacred objects, and afterward will turn back to seek the LORD and David their king, approaching him in reverence.",
     "risk": "elevated",
@@ -95,6 +82,19 @@
      ]
     },
     "maxSeqSimToOriginal": 0.54,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "God tells Hosea to love an unfaithful woman who has a lover, mirroring how the LORD loves Israel even though it chases other gods.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "god tells hosea to love"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.49,
     "kjvQuote": []
    }
   ],

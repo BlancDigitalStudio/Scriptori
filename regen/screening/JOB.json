@@ -120,6 +120,17 @@
     },
     "maxSeqSimToOriginal": 0.47,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Job says that if his grief and trouble could be weighed on a scale, they would be heavier than the sand of the sea, so heavy that his words are swallowed up.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.25,
+    "kjvQuote": [
+     "would be heavier than the sand of the sea"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],

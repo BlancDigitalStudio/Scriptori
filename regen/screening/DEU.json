@@ -198,6 +198,20 @@
     "kjvQuote": []
    },
    {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Israel deserved destruction, yet Moses lay face down before the LORD for forty days pleading for them, and the LORD listened. Christians see in this a picture of Jesus, who pleads for guilty people, and it invites anyone to come back to God in repentance.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "before the lord for forty days",
+      "and the lord listened"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.18,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "Moses begged God not to destroy the people he had redeemed from Egypt, asking him to remember Abraham, Isaac and Jacob.",
@@ -601,8 +615,8 @@
       "and the lord has declared"
      ],
      "OriginalGuide": [
-      "his treasured holy people",
-      "the lord has declared"
+      "the lord has declared",
+      "his treasured holy people"
      ]
     },
     "maxSeqSimToOriginal": 0.48,

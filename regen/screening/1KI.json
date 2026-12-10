@@ -314,6 +314,19 @@
     },
     "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "At the evening sacrifice Elijah prays that the people will know the LORD is God and that he has turned their hearts back, and fire falls.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the lord is god and that"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],

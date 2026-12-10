@@ -294,6 +294,23 @@
     "kjvQuote": []
    },
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Jesus finds the man after he is thrown out, reveals that he is the Son of God the man is asked to believe in, receives his worship, and tells the Pharisees their claim to see leaves their guilt in place.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "is the son of god"
+     ],
+     "EverydayScripture": [
+      "that he is the son of god the",
+      "jesus finds the man"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.32,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "Verse 25 shows the healed man admitting what he does not know, yet holding firmly to the one fact he does: he was blind and now sees.",

@@ -39,13 +39,19 @@ fields outside the authorized ones changed; `regen/validation_report.json`, `reg
 - Every revised item was re-screened against the NIV PDF, the Everyday Scripture pages and the original study guide.
 - 386 items were regenerated in two fix rounds.
 - Your 97 "keep" decisions are recorded.
-- **197 items in 180 chapters** still overlap after the capped rounds and need your keep/rewrite decision:
+- **205 items in 186 chapters** still overlap after the capped rounds and need your keep/rewrite decision:
   `regen/REVIEW_COPYRIGHT_ROUND2.md` and `regen/review_copyright_ROUND2.csv`. Same method as before.
 
-## Accuracy note (honest scope)
-In round 1, every chapter was checked by an independent KJV reviewer. In round 2, edits were made by agents that read
-the KJV chapter before writing, and the OT Christ links got an independent check. The rest of the round-2 wording was
-not re-reviewed by a separate reviewer; this is recorded in each chapter's accuracy record.
+## Independent accuracy re-review (done before your review)
+- All 1,079 chapters whose wording changed in round 2 were re-checked against the KJV by separate reviewer agents
+  that had not written the content. They checked accuracy, whether main ideas and theme explanations are clear,
+  self-contained sentences, whether Christ links overclaim, and whether "today" applications promise more than the
+  chapter does.
+- They found 78 issues (about 7% of chapters). All 78 were corrected and 0 were rejected; examples: John 9 "Son of
+  Man" → "Son of God", Hosea 3 no longer assumes the woman is Hosea's wife, Ezekiel 25 "each oracle" → "most".
+- Owner-requested points (e.g. Genesis 9's note, the Leviticus 25 link to Leviticus 19:34) were kept, and only their
+  wording was tightened.
+- Every chapter's accuracy record is now tied to its final content; 0 issues remain open.
 
 ## Points worth your glance
 `regen/round2_followups.md` lists interpretive choices the revisers flagged. Examples:
@@ -55,7 +61,7 @@ not re-reviewed by a separate reviewer; this is recorded in each chapter's accur
 - The Genesis 9 inline "*Note:".
 
 ## To ship
-1. Review `regen/review_copyright_ROUND2.csv` (197 items) and `regen/REVIEW_THEOLOGY_UNLISTED.md` (45 chapters).
+1. Review `regen/review_copyright_ROUND2.csv` (205 items) and `regen/REVIEW_THEOLOGY_UNLISTED.md` (45 chapters).
 2. Run `python3 scripts/build_guides.py`; all 66 books and 1,189 chapters are included.
 3. Build the app and spot-check, then merge.
 4. Legal: this reduces copyright risk but is not legal clearance. UK Crown rights for the KJV still apply.

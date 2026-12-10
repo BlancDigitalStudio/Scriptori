@@ -499,8 +499,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "house of israel will serve",
-      "the whole house of israel"
+      "the whole house of israel",
+      "house of israel will serve"
      ]
     },
     "maxSeqSimToOriginal": 0.21,
@@ -614,6 +614,22 @@
  },
  "25": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "The Philistines face judgment for their old hatred and vengeful attacks, and most of these short messages end by saying the nations will know that he is the LORD.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the nations will know that"
+     ],
+     "EverydayScripture": [
+      "know that he is the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 1,

@@ -207,8 +207,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "to enter gods kingdom",
-      "through a needles eye"
+      "through a needles eye",
+      "to enter gods kingdom"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -350,11 +350,11 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "At the moment Jesus died, the curtain in the temple split in two from top to bottom, a striking sign that the death of Jesus carried deep meaning.",
-    "risk": "needs_review",
+    "text": "At the moment Jesus died, the veil of the temple was torn in two from top to bottom, which Christians read as a sign that his death opened the way to God.",
+    "risk": "elevated",
     "matches": {
      "NIV": [
-      "in two from top to bottom"
+      "of the temple was torn in two from top to bottom"
      ]
     },
     "maxSeqSimToOriginal": 0.22,

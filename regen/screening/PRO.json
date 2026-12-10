@@ -463,8 +463,8 @@
       "sprout wings and fly off"
      ],
      "OriginalGuide": [
-      "sprout wings and fly",
-      "exhausting oneself for wealth"
+      "exhausting oneself for wealth",
+      "sprout wings and fly"
      ]
     },
     "maxSeqSimToOriginal": 0.29,
@@ -595,6 +595,19 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.58,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 18 warns that people fall apart where there is no vision, while the person who keeps the law is truly happy.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "who keeps the law is"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.16,
     "kjvQuote": []
    }
   ],

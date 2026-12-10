@@ -17,20 +17,9 @@
   "round2IndependentReview": "done"
  },
  "3": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 1,
-    "problem": "'cheated on him' assumes the woman is Hosea's wife; v1 only says a woman loved of her friend, yet an adulteress [added from corrector report]"
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "problem": "'buys her back' assumes a prior marriage; v2 says he bought her to himself [added from corrector report]"
-   }
-  ],
-  "contentHash": "6c40bc5fee35",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ed81c2a663bc",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -48,6 +37,20 @@
     "action": "rewrite",
     "note": "v1 does not name Gomer or call her Hosea's wife; removed that identification",
     "at": "2026-12-10T13:36:56.878735+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "v1 only says a woman loved by a companion yet an adulteress; dropped 'cheated on him'; kept owner's colloquial rewrite request",
+    "at": "2026-12-10T13:38:39.476402+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "v2 says he bought her to himself; removed 'buys her back'",
+    "at": "2026-12-10T13:38:39.476402+00:00"
    }
   ],
   "round2IndependentReview": "done"

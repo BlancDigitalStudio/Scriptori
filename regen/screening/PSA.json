@@ -223,6 +223,19 @@
     "kjvQuote": []
    },
    {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "God's love for what is right is part of his very character, and the psalm ends by saying his face is turned toward the upright. People who stay honest while the wicked seem to win are not out of his sight.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the psalm ends by saying"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.18,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "The LORD himself is righteous and loves what is right, so he looks kindly on the upright while his soul despises anyone who delights in violence.",
@@ -1549,14 +1562,11 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "He asks that the people who want him hurt and mock him be turned back in disgrace, since only then will the danger he faces end.",
+    "text": "He asks that the people who want to hurt him and who jeer at him be turned back in shame and confusion.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "be turned back in disgrace"
-     ],
-     "OriginalGuide": [
-      "mock him be turned back"
+      "be turned back in shame"
      ]
     },
     "maxSeqSimToOriginal": 0.56,
@@ -1808,8 +1818,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "the people call on god",
-      "as the shepherd of israel"
+      "as the shepherd of israel",
+      "the people call on god"
      ]
     },
     "maxSeqSimToOriginal": 0.48,
