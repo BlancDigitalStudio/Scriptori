@@ -42,3 +42,5 @@ chapters, update reports.
 - Then: accuracy re-review of changed chapters (acc_todo.py lists them; ACCURACY_INSTRUCTIONS.md round 3),
   accfix for issues, build_new_file.py --write, finalize.py --merge, audit.py, and a FINAL_REPORT_ROUND3.md.
 - Open owner question: Jonah 4 takeaway ends with a crisis-line pointer — keep or remove?
+- Round 3 COMPLETE (2026-12-11): merged and validated; report regen/FINAL_REPORT_ROUND3.md; owner review files
+  regen/review_copyright_ROUND3.csv and regen/CONTROVERSY_CHANGES.md (flagged: NUM 31, NAM 3).

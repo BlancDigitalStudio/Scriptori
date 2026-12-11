@@ -553,8 +553,7 @@
  },
  "57": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "c69f6e059eaa",
+  "contentHash": "087b975a93d9",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -565,8 +564,16 @@
     "action": "rewrite",
     "note": "v17-18: God heals despite seeing stubborn ways; removed added condition",
     "at": "2026-12-11T05:41:21.977151+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "Orchestrator fix: removed 'fertility rites', which the chapter does not name; describes v5 as written.",
+    "at": "2026-12-11T15:09:47.827211+00:00"
    }
-  ]
+  ],
+  "issues": []
  },
  "58": {
   "status": "ok",

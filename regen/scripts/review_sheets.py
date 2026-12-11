@@ -6,7 +6,7 @@ R = pathlib.Path(__file__).resolve().parents[1]
 import sys
 args = sys.argv[1:]; SUF = ""
 if "--suffix" in args: i = args.index("--suffix"); SUF = "_" + args[i + 1]; del args[i:i + 2]
-ONLY = set(args); SUF = SUF or (("_" + "_".join(sorted(ONLY))) if ONLY else "")
+import os; CH = set(filter(None, os.environ.get("CHAPTERS", "").split(","))); ONLY = set(args); SUF = SUF or (("_" + "_".join(sorted(ONLY))) if ONLY else "")
 dec = json.load(open(R / "review_decisions.json"))
 names = {b["osis"]: b["book"] for b in json.load(open(R / "progress.json"))["books"]}
 def h(s): return hashlib.sha1(s.encode()).hexdigest()[:10]
@@ -30,6 +30,7 @@ for p in sorted(R.glob("screening/*.json")):
         for f in scr[c]["flags"]:
             d = dec.get(f"{b}.{c}", {}).get(f"{f['field']}:{f['index']}:{h(f['text'])}")
             if not d or d["decision"] != "human_review": continue
+            if CH and f"{b}.{c}" not in CH: continue
             text, refs = item(gen[c], f["field"], f["index"])
             m = "; ".join(f"\"{x}\" ({SRC.get(s, s)})" for s, v in f["matches"].items() for x in v[:3]) or "overall sentence shape resembles the old study guide"
             rows.append({"chapter": f"{b}.{c}", "book": names[b], "field": f["field"].split(".")[0], "index": f["index"],
