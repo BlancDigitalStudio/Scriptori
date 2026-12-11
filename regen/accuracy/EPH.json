@@ -1,11 +1,10 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "bbadf5adc6a7",
+  "contentHash": "3149e16103d6",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "2": {
   "status": "ok",
@@ -48,13 +47,18 @@
   "round2IndependentReview": "done"
  },
  "5": {
-  "status": "ok",
-  "issues": [],
-  "contentHash": "28557a98c7d9",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "States 'Headship here is modeled on self-sacrifice, not command' as the passage's meaning before it reports that Christians disagree on the husband's role. Many who read v23-24 as lasting male leadership would not accept 'not command', and the chapter itself says the wife is to be subject 'in every thing' (v24). The disputed point (what headship means) is stated as settled and then the disagreement is described as only about application today."
+   }
+  ],
+  "contentHash": "bac1d8bf794a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -67,7 +71,7 @@
  },
  "6": {
   "status": "ok",
-  "contentHash": "4c29eac227cc",
+  "contentHash": "dceef1863eb3",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -79,7 +83,6 @@
     "note": "removed unsupported historical claim",
     "at": "2026-12-07T12:14:07.062484+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  }
 }
