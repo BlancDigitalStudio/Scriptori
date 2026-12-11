@@ -7993,5 +7993,91 @@
   "itemsChanged": 1,
   "flag": "",
   "note": ""
+ },
+ "JON.1": {
+  "at": "2026-12-11T00:25:18.811921+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "JON.2": {
+  "at": "2026-12-11T00:25:18.811921+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": "KJV 'hell' in v2 is the grave/realm of the dead; theme already renders it as the grave."
+ },
+ "JON.3": {
+  "at": "2026-12-11T00:25:18.811921+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "JON.4": {
+  "at": "2026-12-11T00:25:18.811921+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "mercy for enemies",
+   "despair and death wish"
+  ],
+  "itemsChanged": 2,
+  "flag": "",
+  "note": ""
+ },
+ "MAL.1": {
+  "at": "2026-12-11T00:25:18.859488+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "election",
+   "ethnic hostility",
+   "disability and purity"
+  ],
+  "itemsChanged": 2,
+  "flag": "",
+  "note": ""
+ },
+ "MAL.2": {
+  "at": "2026-12-11T00:25:18.859488+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "divorce",
+   "marriage",
+   "interfaith marriage"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "MAL.3": {
+  "at": "2026-12-11T00:25:18.859488+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "justice for foreigners",
+   "tithing"
+  ],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "MAL.4": {
+  "at": "2026-12-11T00:25:18.859488+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
  }
 }
