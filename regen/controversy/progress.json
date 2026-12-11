@@ -2326,11 +2326,15 @@
   "note": ""
  },
  "MAT.21": {
-  "at": "2026-12-10T19:47:06.870384+00:00",
+  "at": "2026-12-11T00:27:53.274304+00:00",
   "candidate": false,
-  "kjvRead": false,
-  "topics": [],
-  "itemsChanged": 0,
+  "kjvRead": true,
+  "topics": [
+   "religious_exclusivity",
+   "ethnic_discrimination",
+   "divine_judgment"
+  ],
+  "itemsChanged": 1,
   "flag": "",
   "note": ""
  },
@@ -6575,11 +6579,14 @@
   "note": ""
  },
  "PRO.21": {
-  "at": "2026-12-11T00:24:06.033654+00:00",
+  "at": "2026-12-11T00:27:53.317773+00:00",
   "candidate": false,
-  "kjvRead": false,
-  "topics": [],
-  "itemsChanged": 0,
+  "kjvRead": true,
+  "topics": [
+   "womens_roles",
+   "marriage"
+  ],
+  "itemsChanged": 1,
   "flag": "",
   "note": ""
  },
@@ -6836,11 +6843,13 @@
   "note": ""
  },
  "PRO.25": {
-  "at": "2026-12-11T00:24:12.465114+00:00",
+  "at": "2026-12-11T00:27:53.362096+00:00",
   "candidate": false,
-  "kjvRead": false,
-  "topics": [],
-  "itemsChanged": 0,
+  "kjvRead": true,
+  "topics": [
+   "womens_roles"
+  ],
+  "itemsChanged": 1,
   "flag": "",
   "note": ""
  },
@@ -6854,13 +6863,14 @@
   "note": ""
  },
  "PRO.27": {
-  "at": "2026-12-11T00:24:12.465114+00:00",
+  "at": "2026-12-11T00:27:53.409469+00:00",
   "candidate": true,
   "kjvRead": true,
   "topics": [
-   "wealth_poverty"
+   "womens_roles",
+   "marriage"
   ],
-  "itemsChanged": 0,
+  "itemsChanged": 1,
   "flag": "",
   "note": ""
  },
@@ -6876,11 +6886,14 @@
   "note": ""
  },
  "PRO.29": {
-  "at": "2026-12-11T00:24:12.465114+00:00",
+  "at": "2026-12-11T00:27:53.452805+00:00",
   "candidate": false,
-  "kjvRead": false,
-  "topics": [],
-  "itemsChanged": 0,
+  "kjvRead": true,
+  "topics": [
+   "child_discipline",
+   "slavery"
+  ],
+  "itemsChanged": 3,
   "flag": "",
   "note": ""
  },
@@ -9824,6 +9837,929 @@
    "war"
   ],
   "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "LUK.1": {
+  "at": "2026-12-11T00:27:16.538915+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "LUK.2": {
+  "at": "2026-12-11T00:27:16.538915+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "LUK.3": {
+  "at": "2026-12-11T00:27:16.538915+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "LUK.4": {
+  "at": "2026-12-11T00:27:16.538915+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "LUK.5": {
+  "at": "2026-12-11T00:27:16.538915+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "disability_purity"
+  ],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": "Leper touched and restored; leaving all to follow is voluntary and framed positively. No change."
+ },
+ "LUK.6": {
+  "at": "2026-12-11T00:27:16.538915+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "LUK.7": {
+  "at": "2026-12-11T00:27:16.538915+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "slavery"
+  ],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": "Centurion's valued servant healed; no endorsement of slavery implied. Existing takeaways adequate."
+ },
+ "LUK.8": {
+  "at": "2026-12-11T00:27:16.538915+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "JOL.1": {
+  "at": "2026-12-11T00:27:19.287766+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "JOL.2": {
+  "at": "2026-12-11T00:27:19.287766+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "JOL.3": {
+  "at": "2026-12-11T00:27:19.287766+00:00",
+  "candidate": false,
+  "kjvRead": true,
+  "topics": [
+   "slavery_trafficking",
+   "collective_punishment",
+   "judgment_of_nations"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "OBA.1": {
+  "at": "2026-12-11T00:27:19.348045+00:00",
+  "candidate": false,
+  "kjvRead": true,
+  "topics": [
+   "judgment_of_nations",
+   "ethnic_hostility"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "LUK.9": {
+  "at": "2026-12-11T00:27:26.875195+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "family_discipleship_cost"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": "Hard sayings about burial and farewell (v59-62) were unaddressed; reworked the self-denial takeaway."
+ },
+ "LUK.10": {
+  "at": "2026-12-11T00:27:26.875195+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "judgment_eternal",
+   "ethnic_foreigners"
+  ],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": "Woes on Galilean towns are a warning about accountability; disciples only shake off dust, no retaliation. Samaritan takeaway already counters ethnic prejudice. No change."
+ },
+ "LUK.11": {
+  "at": "2026-12-11T00:27:26.875195+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "forgiveness_after_harm",
+   "judgment_eternal"
+  ],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": "Forgiveness in the model prayer and woes on Pharisees adequately handled; no change."
+ },
+ "LUK.12": {
+  "at": "2026-12-11T00:27:26.875195+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "slavery",
+   "judgment_eternal",
+   "wealth_poverty",
+   "family_discipleship_cost"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": "Violent master-slave imagery in v45-48 was not addressed; reworked takeaway 4 keeping its point about responsibility."
+ },
+ "1PE.1": {
+  "at": "2026-12-11T00:27:26.967648+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "1PE.2": {
+  "at": "2026-12-11T00:27:26.967648+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "slavery",
+   "obedience_to_government",
+   "suffering_injustice"
+  ],
+  "itemsChanged": 2,
+  "flag": "",
+  "note": ""
+ },
+ "1PE.3": {
+  "at": "2026-12-11T00:27:26.967648+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "women",
+   "marriage_submission"
+  ],
+  "itemsChanged": 2,
+  "flag": "",
+  "note": ""
+ },
+ "1PE.4": {
+  "at": "2026-12-11T00:27:26.967648+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "1PE.5": {
+  "at": "2026-12-11T00:27:26.967648+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.24": {
+  "at": "2026-12-11T00:27:35.639714+00:00",
+  "candidate": false,
+  "kjvRead": true,
+  "topics": [
+   "death of a prophet's wife",
+   "suffering and calling",
+   "grief"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.25": {
+  "at": "2026-12-11T00:27:35.639714+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.26": {
+  "at": "2026-12-11T00:27:35.639714+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.27": {
+  "at": "2026-12-11T00:27:35.639714+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.28": {
+  "at": "2026-12-11T00:27:35.639714+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.29": {
+  "at": "2026-12-11T00:27:35.639714+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.30": {
+  "at": "2026-12-11T00:27:35.639714+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.31": {
+  "at": "2026-12-11T00:27:35.639714+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "judgment of nations",
+   "Sheol and the afterlife"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.32": {
+  "at": "2026-12-11T00:27:35.639714+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "judgment of nations",
+   "Sheol and the afterlife",
+   "uncircumcised as disgrace"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "JER.22": {
+  "at": "2026-12-11T00:27:36.817950+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "wealth and poverty",
+   "treatment of foreigners",
+   "justice"
+  ],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "JER.23": {
+  "at": "2026-12-11T00:27:36.817950+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "abuse by leaders",
+   "sexual misconduct of leaders",
+   "false prophecy"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "JER.24": {
+  "at": "2026-12-11T00:27:36.817950+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "JER.25": {
+  "at": "2026-12-11T00:27:36.817950+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "war and destruction",
+   "divine judgment on nations"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "JER.26": {
+  "at": "2026-12-11T00:27:36.817950+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "JER.27": {
+  "at": "2026-12-11T00:27:36.817950+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "submission to foreign rule",
+   "false prophecy"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "JER.28": {
+  "at": "2026-12-11T00:27:36.817950+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "JER.29": {
+  "at": "2026-12-11T00:27:36.817950+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "exile",
+   "false prophets' sexual misconduct"
+  ],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "2PE.1": {
+  "at": "2026-12-11T00:27:45.226230+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": "sexual_violence hint is a false positive (lust in v4)"
+ },
+ "2PE.2": {
+  "at": "2026-12-11T00:27:45.226230+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "judgment",
+   "church_authority",
+   "apostasy"
+  ],
+  "itemsChanged": 2,
+  "flag": "",
+  "note": ""
+ },
+ "2PE.3": {
+  "at": "2026-12-11T00:27:45.226230+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "LUK.13": {
+  "at": "2026-12-11T00:27:46.161111+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "judgment_eternal"
+  ],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": "Takeaways already reject blaming victims of tragedy and handle the shut-door warning soberly. No change."
+ },
+ "LUK.14": {
+  "at": "2026-12-11T00:27:46.161111+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "family_discipleship_cost",
+   "wealth_poverty",
+   "religious_coercion"
+  ],
+  "itemsChanged": 2,
+  "flag": "",
+  "note": "Owner-approved chapter; per owner direction, explained 'hate' family with Matthew 10:37 while keeping the counting-the-cost point. Added note on misuse of 'compel them to come in'."
+ },
+ "LUK.15": {
+  "at": "2026-12-11T00:27:46.161111+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "LUK.16": {
+  "at": "2026-12-11T00:27:46.161111+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "divorce",
+   "judgment_eternal",
+   "wealth_poverty"
+  ],
+  "itemsChanged": 3,
+  "flag": "",
+  "note": "Owner-approved chapter. Divorce saying (v18) was unaddressed; merged stewardship and two-masters takeaways (both also kept in themes) to make room, and added nuance on the afterlife imagery."
+ },
+ "LUK.17": {
+  "at": "2026-12-11T00:27:46.161111+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "forgiveness_after_harm",
+   "slavery",
+   "ethnic_foreigners"
+  ],
+  "itemsChanged": 2,
+  "flag": "",
+  "note": "Forgiveness takeaway could be used to pressure victims; added safeguards. Slave-and-master illustration given context."
+ },
+ "1CO.1": {
+  "at": "2026-12-11T00:27:50.639570+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "1CO.2": {
+  "at": "2026-12-11T00:27:50.639570+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": "Screening hint (sexual violence) not applicable; crucifixion reference only."
+ },
+ "1CO.3": {
+  "at": "2026-12-11T00:27:50.639570+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "1CO.4": {
+  "at": "2026-12-11T00:27:50.639570+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "1CO.5": {
+  "at": "2026-12-11T00:27:50.639570+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "church discipline",
+   "sexual ethics"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "1CO.6": {
+  "at": "2026-12-11T00:27:50.639570+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "lawsuits and abuse",
+   "sexual ethics"
+  ],
+  "itemsChanged": 2,
+  "flag": "",
+  "note": ""
+ },
+ "1CO.7": {
+  "at": "2026-12-11T00:27:50.639570+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "marriage",
+   "divorce",
+   "sexual consent",
+   "slavery"
+  ],
+  "itemsChanged": 3,
+  "flag": "",
+  "note": ""
+ },
+ "JER.30": {
+  "at": "2026-12-11T00:27:52.303788+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "JER.31": {
+  "at": "2026-12-11T00:27:52.303788+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "JER.32": {
+  "at": "2026-12-11T00:27:52.303788+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "JER.33": {
+  "at": "2026-12-11T00:27:52.303788+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "JER.34": {
+  "at": "2026-12-11T00:27:52.303788+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "slavery",
+   "debt servitude",
+   "broken covenant"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.33": {
+  "at": "2026-12-11T00:27:53.092096+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.34": {
+  "at": "2026-12-11T00:27:53.092096+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.35": {
+  "at": "2026-12-11T00:27:53.092096+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.36": {
+  "at": "2026-12-11T00:27:53.092096+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.37": {
+  "at": "2026-12-11T00:27:53.092096+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.38": {
+  "at": "2026-12-11T00:27:53.092096+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.39": {
+  "at": "2026-12-11T00:27:53.092096+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.40": {
+  "at": "2026-12-11T00:27:53.092096+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.41": {
+  "at": "2026-12-11T00:27:53.139247+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.42": {
+  "at": "2026-12-11T00:27:53.139247+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.43": {
+  "at": "2026-12-11T00:27:53.139247+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "idolatry pictured as sexual unfaithfulness"
+  ],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.44": {
+  "at": "2026-12-11T00:27:53.139247+00:00",
+  "candidate": false,
+  "kjvRead": true,
+  "topics": [
+   "treatment of foreigners",
+   "priestly purity and marriage rules"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.45": {
+  "at": "2026-12-11T00:27:53.139247+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.46": {
+  "at": "2026-12-11T00:27:53.139247+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.47": {
+  "at": "2026-12-11T00:27:53.139247+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EZK.48": {
+  "at": "2026-12-11T00:27:53.139247+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "AMO.1": {
+  "at": "2026-12-11T00:27:54.288527+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "AMO.2": {
+  "at": "2026-12-11T00:27:54.288527+00:00",
+  "candidate": false,
+  "kjvRead": true,
+  "topics": [
+   "wealth_poverty",
+   "sexual_exploitation"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "AMO.3": {
+  "at": "2026-12-11T00:27:54.288527+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "divine_sovereignty_and_evil",
+   "judgment"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "AMO.4": {
+  "at": "2026-12-11T00:27:54.288527+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "wealth_poverty",
+   "women",
+   "suffering_and_sin"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "AMO.5": {
+  "at": "2026-12-11T00:27:54.288527+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": "virgin of Israel is a lament image for the nation; justice themes already well covered"
+ },
+ "AMO.6": {
+  "at": "2026-12-11T00:27:54.288527+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "AMO.7": {
+  "at": "2026-12-11T00:27:54.288527+00:00",
+  "candidate": false,
+  "kjvRead": true,
+  "topics": [
+   "collective_punishment",
+   "women_in_war"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "AMO.8": {
+  "at": "2026-12-11T00:27:54.288527+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "AMO.9": {
+  "at": "2026-12-11T00:27:54.288527+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "divine_judgment",
+   "warfare_destruction"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "MIC.1": {
+  "at": "2026-12-11T00:28:00.332584+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "MIC.2": {
+  "at": "2026-12-11T00:28:00.332584+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "MIC.3": {
+  "at": "2026-12-11T00:28:00.332584+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "MIC.4": {
+  "at": "2026-12-11T00:28:00.332584+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "MIC.5": {
+  "at": "2026-12-11T00:28:00.332584+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "MIC.6": {
+  "at": "2026-12-11T00:28:00.332584+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "MIC.7": {
+  "at": "2026-12-11T00:28:00.332584+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
   "flag": "",
   "note": ""
  }
