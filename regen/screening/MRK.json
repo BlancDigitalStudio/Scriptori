@@ -92,17 +92,14 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Jesus tells his disciples that to those outside, everything is given in parables, so that they look without grasping and listen without understanding, in case they should turn back and be forgiven (verses 11-12). That can sound as though he is trying to shut people out. In fact he is drawing on the task God gave Isaiah (Isaiah 6:9-10), where the prophet's message laid bare hearts that had already hardened against God. Mark also reports that Jesus pitched his parables to what people could take in, and that he explained everything privately to those who stayed behind with questions (verses 33-34), and that hidden things exist in order to be brought into the open (verse 22). The dividing line between insiders and outsiders depended on who drew near to ask, not on a sealed roster. Christians disagree on how much this reflects God's choosing and how much human resistance, but the practical summons is clear: pay close attention, act on what you hear, and you will be given more understanding (verses 24-25).",
+    "text": "Verses 11-12 can be jarring. Jesus tells the Twelve and others close to him that outsiders get everything in parables, so that people can look and still not grasp, listen and still not catch the meaning, and so never turn back and receive forgiveness. It sounds as if he wants to keep people out. The wording, though, comes from Isaiah 6:9-10, where God sent the prophet to a nation already set against him, and the message exposed that resistance. Mark also notes that Jesus fitted his stories to what listeners could receive, and privately unpacked everything for those who stayed to ask (verses 33-34). He insists that whatever is concealed is meant to come to light (verse 22). Who counted as an insider turned on who came closer with questions, not on a closed list. Christians weigh God's choosing and human hardness differently in this passage, yet the instruction is plain: listen carefully, put it into practice, and more understanding will follow (verses 24-25).",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "tells his disciples that"
-     ],
-     "OriginalGuide": [
-      "will be given more understanding"
+     "NIV": [
+      "whatever is concealed is meant to"
      ]
     },
-    "maxSeqSimToOriginal": 0.1,
+    "maxSeqSimToOriginal": 0.06,
     "kjvQuote": []
    }
   ],
@@ -152,21 +149,7 @@
   ]
  },
  "7": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Jesus' first answer to the Greek woman from Syrophoenicia disturbs many readers: he says the children must eat first and their food should not be thrown to dogs, and 'dogs' was a slur some Jews used for Gentiles. Mark does not tell us his tone, and it would be dishonest to make the words sound soft. Interpreters differ on whether he was testing her, repeating a common prejudice so as to overturn it, or describing the sequence of his mission, since he says Israel is to be fed 'first' (verse 27), not exclusively. She takes hold of that very word and argues that even the dogs get the crumbs, and Jesus commends her answer and frees her daughter. Mark sets this story immediately after Jesus teaches that uncleanness springs from the heart, not from outward labels, and later Jesus declares the temple meant to be a place of prayer for every nation (Mark 11:17). The episode closes with a foreign woman praised, so it offers no excuse for regarding any people as inferior.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "to be a place of prayer"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.05,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Persistent Faith"
   ],
@@ -241,8 +224,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "to enter gods kingdom",
-      "through a needles eye"
+      "through a needles eye",
+      "to enter gods kingdom"
      ]
     },
     "maxSeqSimToOriginal": 0.51,

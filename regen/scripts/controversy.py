@@ -67,7 +67,8 @@ if cmd in ("scan", "show"):
 pay = json.load(sys.stdin); errs = []
 for _c, _op in pay.get("chapters", {}).items():
     for _s in _op.get("set", []) + _op.get("addTakeaway", []):
-        if "refs" in _s and not isinstance(_s["refs"], str): errs.append(f"{_c}: refs must be a string of verse numbers in this chapter, e.g. \"4-6, 9\""); now = datetime.datetime.now(datetime.timezone.utc).isoformat(); H = []
+        if "refs" in _s and not isinstance(_s["refs"], str): errs.append(f"{_c}: refs must be a string of verse numbers in this chapter, e.g. \"4-6, 9\"")
+now = datetime.datetime.now(datetime.timezone.utc).isoformat(); H = []
 a, z = map(int, pay["audited"].split("-")); chs = pay.get("chapters", {})
 for c in range(a, z + 1):
     k = f"{b}.{c}"

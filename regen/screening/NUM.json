@@ -148,19 +148,6 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Because the LORD lived in the middle of the camp, anyone with skin disease, a bodily discharge, or contact with a corpse had to stay outside it for a time. This was a matter of ritual status, frequently beyond a person's control, and it said nothing about their moral character.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "bodily discharge or contact with"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.12,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -335,8 +322,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "descendants of anak there",
-      "the descendants of anak"
+      "the descendants of anak",
+      "descendants of anak there"
      ],
      "OriginalGuide": [
       "felt as small as grasshoppers",
@@ -824,8 +811,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "day of the seventh month",
-      "on the tenth day of"
+      "on the tenth day of",
+      "day of the seventh month"
      ],
      "OriginalGuide": [
       "day of the seventh month"

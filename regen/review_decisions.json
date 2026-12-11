@@ -55,6 +55,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:3:a1d167f931": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "into an object of worship"
+    ]
+   }
   }
  },
  "JDG.9": {
@@ -4179,6 +4189,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:3:a2686986d9": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "from those too strong for them"
+    ]
+   }
   }
  },
  "PSA.36": {
@@ -5332,6 +5352,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:3:4cd53a493a": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "a father instructing his son"
+    ]
+   }
   }
  },
  "PRO.22": {
@@ -7020,6 +7050,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:1:6c7482dff0": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "whatever is concealed is meant to"
+    ]
+   }
   }
  },
  "MRK.8": {
@@ -7139,6 +7179,26 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "keyTakeaways:2:3acd76eb46": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "their feet in the blood of the wicked",
+     "the teeth of the wicked",
+     "is a god who judges",
+     "like a stillborn child"
+    ],
+    "EverydayScripture": [
+     "is a god who judges on earth",
+     "psalm is a cry"
+    ],
+    "OriginalGuide": [
+     "there truly is a god who judges"
+    ]
+   }
   }
  },
  "PSA.93": {
@@ -7667,6 +7727,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:0:124a5a4632": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "sinning or something worse may happen"
+    ]
+   }
   }
  },
  "JHN.7": {
@@ -9867,6 +9937,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:4:77686c9b38": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "EPH.2": {
@@ -13015,6 +13090,36 @@
    "matches": {
     "NIV": [
      "from beyond the rivers of"
+    ]
+   }
+  }
+ },
+ "1KI.20": {
+  "keyTakeaways:3:f7dd338a7a": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "is killed by a lion"
+    ],
+    "OriginalGuide": [
+     "freed a man god had"
+    ]
+   }
+  }
+ },
+ "PHM.1": {
+  "keyTakeaways:2:84675ef3eb": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "as a dear brother"
+    ],
+    "OriginalGuide": [
+     "as he would welcome paul"
     ]
    }
   }

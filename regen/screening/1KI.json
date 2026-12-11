@@ -260,23 +260,6 @@
     },
     "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Murder follows murder and coup follows coup in these verses, showing how fast a country falls apart once its leaders scramble for power. Zimri kills Elah and then exterminates Baasha's entire family, down to relatives and friends, and the writer notes that this matched what the prophet Jehu had announced (v12). That note does not turn Zimri into a hero. Within a week he is cornered, sets the palace on fire around himself, and the text blames his own sins for his end (v18-19). Scripture can report that a foretold judgment arrived through violent people without endorsing what they did; Hosea 1:4 later charges Jehu's dynasty in the same way for its bloodshed at Jezreel. Nobody today may treat a feeling that God has condemned someone as a license to hurt them.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the palace on fire around",
-      "in the same way"
-     ],
-     "EverydayScripture": [
-      "in the same way"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.08,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -411,14 +394,17 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "After his victory, Ahab greeted the beaten Syrian king as a brother and let him go home with a commercial agreement. A prophet then declared that Ahab would forfeit his own life, because God had devoted Ben-hadad to destruction. It can seem odd that sparing someone is treated as wrongdoing, and odder still that the man who would not strike the prophet is killed by a lion. The chapter offers no further explanation for that death, and we should not supply one. It does make clear that Ahab's choice was not compassion but a political deal with a ruler who had recently laid claim to Israel's wives and children and would come back to attack again. As Saul did when he kept Agag alive (1 Samuel 15:9), Ahab ranked his own gain above God's instruction. The enduring warning is aimed at leaders who sell out justice for convenience; it gives no one today an instruction to wipe out their enemies.",
+    "text": "Once Aphek fell, Ben-hadad's officials came to Ahab dressed in sackcloth to beg for their master's life, and Ahab hailed him as a brother, seated him in the royal chariot and released him in exchange for returned cities and trading rights in Damascus. A prophet then announced that because the king had freed a man God had marked for destruction, Ahab would pay with his own life and his nation with theirs. Two things trouble readers: letting an enemy live is counted as disobedience, and a man who declined to strike the prophet is killed by a lion. Scripture gives no further reason for the lion, and it is wiser to leave that gap open than to fill it with guesses. What the chapter does show is that Ahab was not acting from mercy. He struck a profitable bargain with a king who had only recently demanded Israel's silver, gold, wives and children, and who would come back to fight again. Saul had made a similar trade by sparing Agag and the best livestock (1 Samuel 15:9). The warning lands on rulers who swap justice for advantage; it hands nobody today a mandate to destroy their opponents.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
       "is killed by a lion"
+     ],
+     "OriginalGuide": [
+      "freed a man god had"
      ]
     },
-    "maxSeqSimToOriginal": 0.11,
+    "maxSeqSimToOriginal": 0.12,
     "kjvQuote": []
    }
   ],
