@@ -7699,11 +7699,13 @@
   "note": ""
  },
  "ISA.9": {
-  "at": "2026-12-11T00:24:54.510686+00:00",
+  "at": "2026-12-11T00:25:10.763784+00:00",
   "candidate": false,
-  "kjvRead": false,
-  "topics": [],
-  "itemsChanged": 0,
+  "kjvRead": true,
+  "topics": [
+   "collective_judgment"
+  ],
+  "itemsChanged": 1,
   "flag": "",
   "note": ""
  },
@@ -7903,6 +7905,92 @@
   "kjvRead": false,
   "topics": [],
   "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EST.6": {
+  "at": "2026-12-11T00:25:05.859496+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EST.7": {
+  "at": "2026-12-11T00:25:05.859496+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "execution",
+   "slavery reference"
+  ],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": "Slavery appears only in Esther's rhetorical comparison (v4); Haman's execution is already framed as the story's reversal. No change needed."
+ },
+ "EST.8": {
+  "at": "2026-12-11T00:25:05.859496+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "EST.9": {
+  "at": "2026-12-11T00:25:05.859496+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "violence and self-defense",
+   "ethnic hatred",
+   "Purim"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "EST.10": {
+  "at": "2026-12-11T00:25:05.859496+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "2KI.7": {
+  "at": "2026-12-11T00:25:12.510390+00:00",
+  "candidate": false,
+  "kjvRead": false,
+  "topics": [],
+  "itemsChanged": 0,
+  "flag": "",
+  "note": ""
+ },
+ "2KI.8": {
+  "at": "2026-12-11T00:25:12.510390+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "war atrocities",
+   "prophecy and human responsibility"
+  ],
+  "itemsChanged": 1,
+  "flag": "",
+  "note": ""
+ },
+ "2KI.9": {
+  "at": "2026-12-11T00:25:12.510390+00:00",
+  "candidate": true,
+  "kjvRead": true,
+  "topics": [
+   "political violence and judgment",
+   "women and gendered slurs",
+   "foreigners"
+  ],
+  "itemsChanged": 1,
   "flag": "",
   "note": ""
  }
