@@ -1,0 +1,614 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "e2098f64501b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "replaced 'hovered' (modern-translation wording)",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "9d68300be83e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "3": {
+  "status": "ok",
+  "contentHash": "edb02b9417d8",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "b06cc95cc755",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed modern-translation 'crouching' and 'mastered' wording",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "removed unsupported 'lures'; v8 says only that Cain talked with Abel and rose against him in the field",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed predator imagery and 'overcome' wording; avoided taking a side on the debated second half of v7",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "70041cd37aaa",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "1ab678177dd9",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "no longer states as settled whether the 120 years is a lifespan or time until the flood",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "replaced 'finds favor' (modern-translation phrase) with grace per v8",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ]
+ },
+ "7": {
+  "status": "ok",
+  "contentHash": "58b0cd2072b9",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "717536ce2852",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "a957f4878fda",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "owner-requested point kept; foreshadowing now framed as a reading, not fact; note wording smoothed",
+    "at": "2026-12-10T13:34:54.630780+00:00"
+   }
+  ]
+ },
+ "10": {
+  "status": "ok",
+  "contentHash": "d6e1af06586e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "replaced 'coastland peoples'",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "v11: Asshur, not Nimrod, builds Nineveh",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed unsupported 'empire-building/ambition' judgment and forward claim",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "dropped 'Ambition' (not stated) and the 'Asshur's people' error",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "11": {
+  "status": "ok",
+  "contentHash": "3a1ae5018e52",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "removed invented claim that the tower was 'so small'",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "12": {
+  "status": "ok",
+  "contentHash": "d12d37a8ae95",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "removed 'half-truth' (half-sister detail only appears in ch. 20)",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ]
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "9149bf9872cc",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "removed unsupported 'after a failure' restoration framing",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "limited to Abram; removed implied general promise to the reader",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "14": {
+  "status": "ok",
+  "contentHash": "664a7ff2ae15"
+ },
+ "15": {
+  "status": "ok",
+  "contentHash": "a3eec3fcf4dc",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "replaced 'smoking pot and torch' with KJV-faithful furnace and lamp",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "replaced 'flaming torch' with KJV-accurate 'burning lamp'; dropped interpretive 'binds himself'",
+    "at": "2026-12-08T18:20:17.126990+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "16": {
+  "status": "ok",
+  "contentHash": "0def662c11c9",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "17": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "55443c66c1ea",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "vv12, 13, 23, 27: bought foreign men mentioned four times, not twice; removed the count",
+    "at": "2026-12-11T05:38:35.624591+00:00"
+   }
+  ]
+ },
+ "18": {
+  "status": "ok",
+  "contentHash": "5e023e8f2da1",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "19": {
+  "status": "ok",
+  "contentHash": "e695c47b8ac3",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "replaced 'burning sulfur'",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ]
+ },
+ "20": {
+  "status": "ok",
+  "contentHash": "91ebc6e856ae",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "21": {
+  "status": "ok",
+  "contentHash": "0cbc96616404",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "22": {
+  "status": "ok",
+  "contentHash": "bfdd9a9027c2",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "removed unsupported claim about other gods and child sacrifice",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ]
+ },
+ "23": {
+  "status": "ok",
+  "contentHash": "d0f8f94700bd",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "24": {
+  "status": "ok",
+  "contentHash": "1f6031606ba9",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "25": {
+  "status": "ok",
+  "contentHash": "c2eb1897bdfd",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "26": {
+  "status": "ok",
+  "contentHash": "ef9ca39f1d05",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "27": {
+  "status": "ok",
+  "contentHash": "7aa2b9aaac6e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "28": {
+  "status": "ok",
+  "contentHash": "50a24b63786d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "29": {
+  "status": "ok",
+  "contentHash": "918c890b01f6",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "30": {
+  "status": "ok",
+  "contentHash": "6fdd9d587e11",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "31": {
+  "status": "ok",
+  "contentHash": "a9672990dd67",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "32": {
+  "status": "ok",
+  "contentHash": "3d13443a3ce3"
+ },
+ "33": {
+  "status": "ok",
+  "contentHash": "8a573db277ba",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "34": {
+  "status": "ok",
+  "contentHash": "07ed1390159f",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "35": {
+  "status": "ok",
+  "contentHash": "aa3a1dd70ab7",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "36": {
+  "status": "ok",
+  "contentHash": "b44a0ac8d010",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "removed unstated conclusion about the ch. 33 reconciliation",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "37": {
+  "status": "ok",
+  "contentHash": "adf56fea674e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "38": {
+  "status": "ok",
+  "contentHash": "3c33e3f58261",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "replaced 'seal, cord' with signet and bracelets per vv18, 25",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "replaced 'seal, cord'",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ]
+ },
+ "39": {
+  "status": "ok",
+  "contentHash": "1cdc5858120d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "40": {
+  "status": "ok",
+  "contentHash": "ef86da5b00b3",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "intro",
+    "index": 0,
+    "action": "reject",
+    "note": "'cupbearer' is the ordinary modern English for KJV 'butler' (v21: he gave the cup into Pharaoh's hand); ACCFIX guidance lists butler -> cupbearer as acceptable",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "41": {
+  "status": "ok",
+  "contentHash": "823e97884730",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "reject",
+    "note": "'cupbearer' is ordinary modern English for 'chief butler' (vv9-13); acceptable per guidance",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "42": {
+  "status": "ok",
+  "contentHash": "1b70f3d06008",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "reject",
+    "note": "'silver' is the ordinary modern equivalent of KJV 'money' (vv25-35); acceptable per guidance (money/silver)",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "43": {
+  "status": "ok",
+  "contentHash": "58797bb33064",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "reject",
+    "note": "'double silver' for 'double money' (vv12, 15) is ordinary modern English; acceptable per guidance",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "44": {
+  "status": "ok",
+  "contentHash": "72b93506c5dd",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "reject",
+    "note": "'silver' for 'money' (v1) is ordinary modern English per guidance; the cup itself is called silver in v2",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "reject",
+    "note": "'donkeys' is the ordinary modern word for 'asses' (v13); acceptable per guidance",
+    "at": "2026-12-08T18:17:58.416321+00:00"
+   }
+  ]
+ },
+ "45": {
+  "status": "ok",
+  "contentHash": "4f0aa2a1d026",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "46": {
+  "status": "ok",
+  "contentHash": "91289adc86f3",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "47": {
+  "status": "ok",
+  "contentHash": "802026a634ce",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "48": {
+  "status": "ok",
+  "contentHash": "6c931b99c16c",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "49": {
+  "status": "ok",
+  "contentHash": "cb38ae55f747",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "50": {
+  "status": "ok",
+  "contentHash": "2c2d1de0ff6e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "1": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Transience"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Verse 11 says God makes everything beautiful in its own time and has set the world in people's hearts, yet no one can figure out his work from start to finish.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "everything beautiful in its"
+     ],
+     "OriginalGuide": [
+      "everything beautiful in its"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Seasons"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "4": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Oppression",
+   "Companionship",
+   "Contentment"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "5": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Promises made to God are serious, and delaying them shows foolishness; it is better to make no vow than to make one and break it.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "vow than to make"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Being able to enjoy what we have, including our work, is a gift from God that keeps life from being consumed by anxious reflection.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "a gift from god that"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Verse 19 calls the ability to enjoy one's wealth, food and work a gift from God rather than something we simply earn.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the ability to enjoy"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.5,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Reverence"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "6": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Closing the chapter, the Preacher asks what advantage anyone really has, since people work only to eat, cannot argue with a stronger power, and cannot know what is best or what comes later.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "know what is best or what"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Human Limits"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "7": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "8": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "No one, however wise, can figure out all of God's work, so humility and gratitude are fitting responses to the mystery of life.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "no one however wise can"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Delayed Justice",
+   "Mystery"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "9": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "10": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "11": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "12": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Aging"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

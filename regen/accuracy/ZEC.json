@@ -1,0 +1,150 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "db700f262ab3",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "4aad83424da1"
+ },
+ "3": {
+  "status": "ok",
+  "contentHash": "ed1d961f1a8d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "411b48b25ab6",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "5": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "d14fe8cea9f3",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed stated purpose ('so his land can be clean') not given in vv8-11; noted meaning is open",
+    "at": "2026-12-10T13:36:56.976231+00:00"
+   }
+  ]
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "1173d98ba6c4",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
+   "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "7": {
+  "status": "ok",
+  "contentHash": "02e32eb46db9",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "follows KJV v2 'house of God'; Bethel not stated",
+    "at": "2026-12-07T06:52:11.038046+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "7beb50b8f5d0"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "4c7c0916ca79",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "10": {
+  "status": "ok",
+  "contentHash": "16dd39f8320e"
+ },
+ "11": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ac1a239a6970",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
+   "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v16 'I will raise up a shepherd': God acts, 'allow' removed",
+    "at": "2026-12-11T05:42:01.122354+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "Orchestrator fix: attribute the judgment to God as vv6 and 16 do; removed the unsupported 'rulers they preferred'.",
+    "at": "2026-12-11T05:42:21.037120+00:00"
+   }
+  ]
+ },
+ "12": {
+  "status": "ok",
+  "contentHash": "213255ce657b"
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "c6d82d45bbb9",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "14": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "bd31bfec7559",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "now notes the vision's disputed reading and that God gathers the nations (v2)",
+    "at": "2026-12-11T05:42:01.122354+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "now addresses the drought and plague on nations that do not come (vv17-19) and the debated v21",
+    "at": "2026-12-11T05:42:01.122354+00:00"
+   }
+  ]
+ }
+}

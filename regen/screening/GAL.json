@@ -1,0 +1,134 @@
+{
+ "1": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Paul explains that even Jewish believers had to trust Christ to be made right with God, and says the life he now lives is lived by trusting the Son of God, who loved him.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the son of god who loved"
+     ],
+     "EverydayScripture": [
+      "the son of god who loved"
+     ],
+     "OriginalGuide": [
+      "is lived by trusting the son of god who loved",
+      "the son of god who loved him",
+      "made right with god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Paul says the divisions of Jew and Greek, slave and free, male and female no longer separate believers, because in Christ Jesus they form a single people.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "4": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Adoption",
+   "Freedom"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "5": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Freedom in Christ is not permission for self-indulgence but a call to serve one another in love, since loving one's neighbor sums up the whole law.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "serve one another in love"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Qualities like patience, kindness and self-control are described as fruit, which suggests they grow gradually from the Spirit's life within rather than being manufactured by willpower.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "patience kindness and self control"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Spiritual Fruit"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "6": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Doing good can be exhausting, but Paul encourages believers not to give up, assuring them that a harvest will come at the right time.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "paul encourages believers not to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.23,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

@@ -1,0 +1,363 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "356b469c312c",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
+   "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "14dd41831142",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "3": {
+  "status": "ok",
+  "contentHash": "88e523465c39",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "970a0d10b552",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "5": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e93836dbb509",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed unsupported claim about forbidding private punishment; grounded in v14, 28",
+    "at": "2026-12-11T05:38:35.723095+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "removed invented purpose (replacing private punishment); added what the curse did to a guilty woman (v21-22, 27); refs checked",
+    "at": "2026-12-11T05:38:35.723095+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v14 applies the rite whether she is defiled or not; title and summary no longer presume guilt",
+    "at": "2026-12-11T05:38:35.723095+00:00"
+   }
+  ]
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "8d984baf9e4b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "7": {
+  "status": "ok",
+  "contentHash": "cdccbfc76f3b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "2365c6878fc6",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "b33f65b461ca",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "10": {
+  "status": "ok",
+  "contentHash": "c6e981278174",
+  "auditNotes": [
+   "Removed false-positive issue(s) about intentionally null theme summaries.",
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "11": {
+  "status": "ok",
+  "contentHash": "95c09ea11231",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "12": {
+  "status": "ok",
+  "contentHash": "c81cf6ba96b6",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "923e6e06ef94",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "14": {
+  "status": "ok",
+  "contentHash": "3822f490387b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "15": {
+  "status": "ok",
+  "contentHash": "baa65618375b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
+   "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "removed claimed intent ('meant to be'); now reports vv32-36 and names the difficulty",
+    "at": "2026-12-10T13:35:22.669755+00:00"
+   }
+  ]
+ },
+ "16": {
+  "status": "ok",
+  "contentHash": "1a678170256a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "typology relabelled as a Christian reading rather than stated fact",
+    "at": "2026-12-10T13:35:22.669755+00:00"
+   }
+  ]
+ },
+ "17": {
+  "status": "ok",
+  "contentHash": "eb8bd625a912",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "18": {
+  "status": "ok",
+  "contentHash": "8d1f75c6cab8",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "19": {
+  "status": "ok",
+  "contentHash": "0e8c00e389b2",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "20": {
+  "status": "ok",
+  "contentHash": "4f7021c68556",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "21": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "34c17fd94fc3",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "cut the unsupported 'story of fear began to turn' opening; rest unchanged, refs checked",
+    "at": "2026-12-11T05:38:35.723095+00:00"
+   }
+  ]
+ },
+ "22": {
+  "status": "ok",
+  "contentHash": "ba8d59dbe08d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "23": {
+  "status": "ok",
+  "contentHash": "0057cfb61f2b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "24": {
+  "status": "ok",
+  "contentHash": "ebd521ba8e8a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "25": {
+  "status": "ok",
+  "contentHash": "e73edeb5fd14",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
+   "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "26": {
+  "status": "ok",
+  "contentHash": "d709deed06ab",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "27": {
+  "status": "ok",
+  "contentHash": "12cfc16f135e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "28": {
+  "status": "ok",
+  "contentHash": "ccf2439f1123",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "29": {
+  "status": "ok",
+  "contentHash": "793a9940db21",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "30": {
+  "status": "ok",
+  "contentHash": "953a76becf17",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "31": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "cb5f69733317",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
+   "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "now states v17-18 precisely: only women who had known a man to be killed, girls kept alive",
+    "at": "2026-12-11T05:38:35.723095+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed the unsupported claim that Deut 21:10-14 governed and limited abuse of these captives; kept framing (God commands war v1-2, captive order from Moses v15-18); refs checked",
+    "at": "2026-12-11T05:38:35.723095+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "v50 states the purpose as atonement, not thanksgiving",
+    "at": "2026-12-11T05:38:35.723095+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v50 gives atonement as the purpose; v54 memorial",
+    "at": "2026-12-11T05:38:35.723095+00:00"
+   }
+  ]
+ },
+ "32": {
+  "status": "ok",
+  "contentHash": "ea236e26c120",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "33": {
+  "status": "ok",
+  "contentHash": "d6cde86b88de",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "34": {
+  "status": "ok",
+  "contentHash": "c0850bed8625",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "35": {
+  "status": "ok",
+  "contentHash": "5e80ee950bae",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "36": {
+  "status": "ok",
+  "contentHash": "d6e53bfa5017"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "09432a3fc935",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "218fedd40805",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
+   "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "3": {
+  "status": "ok",
+  "contentHash": "12c83c78719a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "4": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "17c789827693",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "removed backstory not in the chapter",
+    "at": "2026-12-07T12:14:07.123349+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed 'formerly enslaved', which the Bible never states; now describes what Philemon 1:16 actually asks (checked)",
+    "at": "2026-12-11T05:42:57.641526+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "made distinct from takeaway 0 by dropping the repeated Onesimus point and focusing on Mark's restoration (v10-11); Acts 15:37-39 checked",
+    "at": "2026-12-11T05:42:57.641526+00:00"
+   }
+  ]
+ }
+}

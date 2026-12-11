@@ -1,0 +1,81 @@
+{
+ "1": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "After failing to row to shore, the sailors reluctantly throw Jonah overboard as he asked, the sea calms, and a great fish swallows him.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "and a great fish swallows"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.38,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Deliverance"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Second Chances"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "4": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "God points out that Jonah cared about a plant he never worked for, and asks whether he should not care about Nineveh's many people and animals, leaving the question open.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "asks whether he should not"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "God asks Jonah a question: should He not spare Nineveh? That great city holds more than 120,000 people who \"cannot discern between their right hand and their left hand,\" and also much cattle.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": [
+     "cannot discern between their right hand and their left hand and also much cattle"
+    ]
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

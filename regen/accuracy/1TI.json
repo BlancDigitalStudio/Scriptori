@@ -1,0 +1,134 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "168175597fcc",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "2": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "be71b0629205",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "stays with v4 wording; avoids settling election debate",
+    "at": "2026-12-07T12:14:30.116016+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed sweeping inference beyond the text",
+    "at": "2026-12-07T12:14:30.116016+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "owner-approved chapter: kept the owner's points (false teaching, creation appeal, honest disagreement, Rom 16, Acts 18:26, 21:9); 2 Tim 3:6 now described accurately (male false teachers influencing women) and the reconstruction is flagged as one view; refs checked",
+    "at": "2026-12-11T05:43:53.290615+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "made distinct from takeaway 0 (prayer for rulers) by focusing on God's desire in v3-4",
+    "at": "2026-12-11T05:43:53.290615+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "Orchestrator fix: match KJV v8 'without wrath and doubting'.",
+    "at": "2026-12-11T05:44:57.714169+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "Orchestrator fix: match KJV v8 'wrath and doubting'.",
+    "at": "2026-12-11T05:44:57.714169+00:00"
+   }
+  ]
+ },
+ "3": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e14bfbd74ac2",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "kept KJV 'bishop'; describes qualifications without settling church order",
+    "at": "2026-12-07T12:14:30.116016+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "kept KJV terms; removed 'steady in habits'",
+    "at": "2026-12-07T12:14:30.116016+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "owner-approved chapter: only changed 'Paul himself was single' to what 1 Cor 7:7-8 supports (unmarried at the time of writing); refs checked",
+    "at": "2026-12-11T05:43:53.290615+00:00"
+   }
+  ]
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "5bf9b9ae87fc",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed added 'Scripture'; follows v13",
+    "at": "2026-12-07T12:14:30.116016+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "5": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a46bbf82d2f0",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "owner-approved chapter: v20 now reported as written ('them that sin', in the elder context) without adding 'keep sinning'; the Romans 13:4 point is marked as application rather than the chapter's teaching; refs checked",
+    "at": "2026-12-11T05:43:53.290615+00:00"
+   }
+  ]
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "388923607981",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ }
+}

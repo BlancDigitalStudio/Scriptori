@@ -1,0 +1,75 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "f6c5ddb7d3f8",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "d76406a0162d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "Owner asked to cover slavery; kept that point but removed historical claims not in the chapter (vv18-20) and tied the application to v17",
+    "at": "2026-12-10T13:36:56.775907+00:00"
+   }
+  ]
+ },
+ "3": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "771942ff7533",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "removed general claim that accusations collapse on their own",
+    "at": "2026-12-07T06:49:33.641543+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed unsupported historical claim about wives adopting husbands' religion; stays with vv1-7",
+    "at": "2026-12-11T05:40:28.875087+00:00"
+   }
+  ]
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "7b6d2921f146",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "d10b7839e06b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "framed v10 as Peter's prayer and confident expectation, not a blanket promise",
+    "at": "2026-12-07T06:49:33.641543+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ }
+}

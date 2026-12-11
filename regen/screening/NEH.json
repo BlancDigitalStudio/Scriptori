@@ -1,0 +1,346 @@
+{
+ "1": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Confession"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Courage"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Eliashib the high priest and his fellow priests rebuild the Sheep Gate, hang its doors, and set it apart as holy to God.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the high priest and his fellow priests"
+     ],
+     "OriginalGuide": [
+      "eliashib the high priest and his fellow priests",
+      "priests rebuild the sheep gate"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.44,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "4": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "5": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Nehemiah explains that for twelve years as governor he refused the governor's food allowance, fed many at his own table, and worked on the wall out of fear of God.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "refused the governors food allowance"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.35,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "6": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Shemaiah, hired by Tobiah and Sanballat, urges Nehemiah to hide in the temple from assassins, but Nehemiah sees through the false prophecy and refuses to flee.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "to hide in the temple"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Nehemiah replies that he is doing a great work and cannot come down, since the work would stop if he left.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "doing a great work and"
+     ],
+     "OriginalGuide": [
+      "doing a great work and",
+      "the work would stop"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "Nehemiah realizes God had not sent Shemaiah; Tobiah and Sanballat had paid him to frighten Nehemiah into sinning and ruining his name.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "tobiah and sanballat had paid him",
+      "god had not sent shemaiah"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.57,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Discernment"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "7": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "8": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "On the first day of the seventh month the people gather at the Water Gate and ask Ezra to read Moses' law, and they listen from morning until noon and worship.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "on the first day of the seventh month"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.26,
+    "kjvQuote": [
+     "the first day of the seventh month"
+    ]
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Levites help the people understand the reading, and when the crowd weeps, Nehemiah and Ezra tell them the day is holy and they should celebrate and share food with those who have none.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "levites help the people understand"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.22,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Reading Scripture is not enough on its own; the Levites explained the meaning so people could truly understand what they heard.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "levites explained the meaning so"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Understanding"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "9": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "On the twenty-fourth day of the month, the Israelites gather fasting in sackcloth, read God's law and confess their sins, and the Levites call them to stand and praise God.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the twenty fourth day of the",
+      "day of the month the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "10": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "The people promise to bring tithes and offerings to the temple storerooms and vow not to neglect the house of their God.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "neglect the house of"
+     ],
+     "OriginalGuide": [
+      "to neglect the house of"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "11": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Judah's leaders settle in Jerusalem, the rest of the people cast lots so that one in ten will move into the holy city, and volunteers are publicly thanked.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the rest of the people cast lots"
+     ],
+     "OriginalGuide": [
+      "leaders settle in jerusalem"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.39,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 1,
+    "text": "The people bless every man who freely offers himself to live in Jerusalem.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to live in jerusalem"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "12": {
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Before the dedication begins, the priests and Levites purify themselves and then carry out the same purification for the people, the gates and the wall.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the people the gates and the wall"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.28,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "With great sacrifices, men, women and children rejoice because God gave them great joy, and Jerusalem's celebration is heard from far away.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.47,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "13": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Nehemiah confronts Jewish men who married women from Ashdod, Ammon and Moab, whose children cannot speak the Jews' language, and recalls how Solomon was led into sin.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "married women from ashdod ammon and moab",
+      "was led into sin"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.15,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

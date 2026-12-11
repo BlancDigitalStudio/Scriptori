@@ -1,0 +1,114 @@
+{
+ "1": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Paul and Timothy thank God for the Colossians' faith, love and hope, which they learned from Epaphras, and pray that they would grow in knowledge, endurance and gratitude.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "for the colossians faith"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Paul presents Christ as the visible likeness of the unseen God, Creator of everything and head of the church, whose death brings peace and reconciles former enemies to God.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "of the unseen god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "text": "Since believers have been raised with Christ, Paul tells them to fix their minds on heavenly things and to put to death sexual immorality, greed, anger and lying.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "have been raised with christ"
+     ],
+     "EverydayScripture": [
+      "to put to death"
+     ],
+     "OriginalGuide": [
+      "have been raised with christ"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Paul's household instructions open with verse 17: every word and act of a believer is to be done under the name of Jesus. Within that frame, wives are told to yield to their husbands in the manner that suits those who belong to the Lord, which ranks that yielding beneath loyalty to Christ rather than making a husband's will the final word. Husbands receive a command to love their wives and not to grow harsh or resentful toward them. Children are to obey their parents, and fathers must not provoke their children until they lose heart. Christians hold different views on whether the instruction to wives describes a lasting role or an ancient household pattern the gospel had begun to reshape, and the disagreement turns on how one weighs creation, culture and the wider New Testament. No reading, however, lets these verses justify controlling or harming a spouse or child, and yielding never obliges anyone to stay where they are in danger. The test for every member of the home is whether their conduct honors the Lord.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "to love their wives and not"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "4": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Paul tells masters to give those who serve them what is just and fair, because they too answer to a Master in heaven. In a world where owners had almost unlimited power, this treats enslaved people as owed justice, not favors, though Paul still does not abolish the system here. The same letter names Onesimus, very likely the man Paul sent back to Philemon asking that he be received no longer merely as a servant but as a beloved brother (Philemon 1:16), as a faithful brother who is \"one of you\". For believers who hold any power over others today, justice and fairness are not optional, as James 5:4 warns about withholding workers' wages.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "answer to a master in heaven"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.14,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Prayer"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

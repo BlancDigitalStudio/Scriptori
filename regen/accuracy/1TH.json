@@ -1,0 +1,65 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "6d932bf247db",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "fd49b5ece0a3",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "now names the hard words of v15-16 (hostile to all, wrath to the uttermost) and presents the Acts 17:5 link as inference; refs checked",
+    "at": "2026-12-11T05:43:08.186191+00:00"
+   }
+  ]
+ },
+ "3": {
+  "status": "ok",
+  "contentHash": "9c4acf281579",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "4": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "aabe30b409cd",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "v4 'vessel' and v6 'in any matter' are now presented as debated rather than settled",
+    "at": "2026-12-11T05:43:08.186191+00:00"
+   }
+  ]
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "b02dd1c55b87",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed modern wording; no settled threefold anthropology",
+    "at": "2026-12-07T12:14:30.087814+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ }
+}

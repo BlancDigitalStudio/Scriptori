@@ -1,0 +1,567 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "0b796e003530",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "2556fbfe07f5",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed shepherding detail not in ch. 2 (v17 only waters the flock)",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "3": {
+  "status": "ok",
+  "contentHash": "141b9694bf34",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "dropped philosophical gloss; states only what vv13-15 give",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "4": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "7430d6e6d4fb",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "Exod 2:23 and 4:19: the king who gave the 1:22 order had died; now attributed to Egypt's rulers generally",
+    "at": "2026-12-11T05:38:35.654888+00:00"
+   }
+  ]
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "c24b77d71007",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "622e4cb0eb09",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "7": {
+  "status": "ok",
+  "contentHash": "2b6199c9a9a8",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "9dbf9b1e4157",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "corrected: Moses gave Pharaoh the choice (vv9-10)",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   },
+   {
+    "field": "intro",
+    "index": 0,
+    "action": "rewrite",
+    "note": "lice per KJV vv16-18",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "28d80ada7538",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "10": {
+  "status": "ok",
+  "contentHash": "cb6f09a5f45f",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "11": {
+  "status": "ok",
+  "contentHash": "f6c8fd173da2",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "12": {
+  "status": "ok",
+  "contentHash": "2f35795a3cee",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "87a17b0928a0",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "14": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f0c3fe5f63db",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "ch14 never says Israel was unarmed (cf. 13:18 'harnessed'); now says only that Israel did no fighting (v14)",
+    "at": "2026-12-11T05:38:35.654888+00:00"
+   }
+  ]
+ },
+ "15": {
+  "status": "ok",
+  "contentHash": "ad177bf79fdb",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "16": {
+  "status": "ok",
+  "contentHash": "f6c713a0e590",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "17": {
+  "status": "ok",
+  "contentHash": "11077c28ac7c",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "removed name meaning not given in KJV v15",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ]
+ },
+ "18": {
+  "status": "ok",
+  "contentHash": "41bc345cd004",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "follows v21 hating covetousness",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "covetousness rendered as greed",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "19": {
+  "status": "ok",
+  "contentHash": "163fc2c4dc3c",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "20": {
+  "status": "ok",
+  "contentHash": "8159f5e840db",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "21": {
+  "status": "ok",
+  "contentHash": "b978d67fa495",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "removed contested claim about purpose and application of the rule",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ]
+ },
+ "22": {
+  "status": "ok",
+  "contentHash": "4810d8f790d7",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "23": {
+  "status": "ok",
+  "contentHash": "fbda09375011",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "reject",
+    "note": "v8: a gift that blinds the wise and twists the words of the righteous in a court setting is what ordinary English calls a bribe; plain modern wording, not a translation borrowing",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ]
+ },
+ "24": {
+  "status": "ok",
+  "contentHash": "2ff377ef0456",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "25": {
+  "status": "ok",
+  "contentHash": "21dc6f64b721",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "replaced bread of the presence with KJV shewbread (vv23-30); lamp stand of vv31-37",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "26": {
+  "status": "ok",
+  "contentHash": "d426e85e9331",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "reject",
+    "note": "acacia is the ordinary modern name for the shittim tree of v15; plain modern English, meaning unchanged",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "reject",
+    "note": "clasps is the ordinary modern word for the archaic taches of v6; meaning unchanged",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "reject",
+    "note": "lampstand is the ordinary modern equivalent of candlestick (v35), an oil-lamp stand; meaning unchanged",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "27": {
+  "status": "ok",
+  "contentHash": "113577502124",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "reject",
+    "note": "acacia (shittim) and bronze (brass) are ordinary modern equivalents for vv1-2; meaning unchanged",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "28": {
+  "status": "ok",
+  "contentHash": "93955cde3223",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "breastplate per KJV v15",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "reject",
+    "note": "turban is the ordinary modern equivalent of mitre (vv37-39), a linen head wrap; meaning unchanged",
+    "at": "2026-12-08T18:19:15.378938+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "breastpiece -> breastplate (KJV v29)",
+    "at": "2026-12-08T18:20:17.152710+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "29": {
+  "status": "ok",
+  "contentHash": "23ceb53cfac0",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "30": {
+  "status": "ok",
+  "contentHash": "a73d64257c79",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "reject",
+    "note": "bronze basin is the ordinary modern equivalent of laver of brass (v18); meaning unchanged",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "31": {
+  "status": "ok",
+  "contentHash": "9e5fd17ba3da",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "KJV spellings Bezaleel and Aholiab (vv2, 6); intro and theme title Spiritual Gifts not open issues, not changed",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "retitled to avoid importing the NT category; v3 speaks of wisdom and workmanship",
+    "at": "2026-12-08T18:20:17.152710+00:00"
+   }
+  ]
+ },
+ "32": {
+  "status": "ok",
+  "contentHash": "bd92e6f8046e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "33": {
+  "status": "ok",
+  "contentHash": "7b716d4c1b6d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "34": {
+  "status": "ok",
+  "contentHash": "2325711a66fd",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "per vv33-35 he speaks unveiled, then veils",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ]
+ },
+ "35": {
+  "status": "ok",
+  "contentHash": "81bf63eef8d9",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed surplus detail that belongs to ch. 36",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "36": {
+  "status": "ok",
+  "contentHash": "dd68d3a0b7ea",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "removed unsupported claim about temptation to keep the surplus",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "37": {
+  "status": "ok",
+  "contentHash": "2edb8579fce2",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "reject",
+    "note": "acacia is the ordinary modern name for shittim wood (v1) and chest is a plain word for the ark; meaning unchanged",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "38": {
+  "status": "ok",
+  "contentHash": "b0039523d07b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "v8 women assembling, not serving; intro/themes/kT4 not open issues",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "39": {
+  "status": "ok",
+  "contentHash": "ccaeaf3c58fd",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v43: Moses blessed them, the people",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "KJV coats, mitre, bonnets (vv27-28)",
+    "at": "2026-12-08T18:19:11.091737+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "breastpiece -> breastplate (KJV vv8-21)",
+    "at": "2026-12-08T18:20:17.152710+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "headbands -> caps (KJV bonnets, v28)",
+    "at": "2026-12-08T18:20:17.152710+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "40": {
+  "status": "ok",
+  "contentHash": "a762efb6894a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ }
+}

@@ -1,0 +1,334 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "2e1a6cded3ba",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "2": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "9965db31241c",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "Deut 2 gives only Sihon's refusal and God's hardening/delivering (v26-33); the Gen 15:16 judgment link is now marked as an outside connection; refs checked",
+    "at": "2026-12-11T05:38:54.036773+00:00"
+   }
+  ]
+ },
+ "3": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5666df92b2c6",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "Deut 3:1-6 gives no judgment rationale; judgment framing now marked as drawn from other passages; Luke 9:54-55 checked",
+    "at": "2026-12-11T05:38:54.036773+00:00"
+   }
+  ]
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "5434d5485265",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "199943eba65a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "90fece89463a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
+   "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "7": {
+  "status": "ok",
+  "contentHash": "ecbb09c6b4ab",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "162d8a76fa3d"
+ },
+ "9": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "62edc405217a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "link now labelled as a Christian reading, not a claim about the text",
+    "at": "2026-12-10T13:35:22.705877+00:00"
+   }
+  ]
+ },
+ "10": {
+  "status": "ok",
+  "contentHash": "99d365a1c76c",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "11": {
+  "status": "ok",
+  "contentHash": "86bf07c65607",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "12": {
+  "status": "ok",
+  "contentHash": "44f7a17264bd",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "6caa5cdb6a31",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "now states the penalty of vv8-10 plainly",
+    "at": "2026-12-10T13:35:22.705877+00:00"
+   }
+  ]
+ },
+ "14": {
+  "status": "ok",
+  "contentHash": "5872a8005409",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "15": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "749e95f56d41",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "removed conjectures that debt was 'usually' the cause (v12 gives none) and that the foreigner was 'probably a traveling trader' (v3); Philemon 1:16 checked",
+    "at": "2026-12-11T05:38:54.036773+00:00"
+   }
+  ]
+ },
+ "16": {
+  "status": "ok",
+  "contentHash": "397fb4c40d13"
+ },
+ "17": {
+  "status": "ok",
+  "contentHash": "3b41be1b578f"
+ },
+ "18": {
+  "status": "ok",
+  "contentHash": "29b091168004",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "19": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "06ebaa7308ca",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed unsupported claim about stopping the powerful from escaping; replaced with v19-20 content; Matthew 5:38-39 checked",
+    "at": "2026-12-11T05:38:54.036773+00:00"
+   }
+  ]
+ },
+ "20": {
+  "status": "ok",
+  "contentHash": "10228f39a761",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "21": {
+  "status": "ok",
+  "contentHash": "b7e2fb06e7d3",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "22": {
+  "status": "ok",
+  "contentHash": "451f04ae5df8",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "23": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a708380737ce",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "no longer settles the debated question of whether v17-18 mean cult prostitution or prostitution generally",
+    "at": "2026-12-11T05:38:54.036773+00:00"
+   }
+  ]
+ },
+ "24": {
+  "status": "ok",
+  "contentHash": "b64caea3dc37"
+ },
+ "25": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "faf2154e0d8e",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed false 'only mutilation penalty' claim (cf. Deut 19:21 hand for hand); also reworded a James 2:13 paraphrase that matched modern-translation wording; ref checked",
+    "at": "2026-12-11T05:38:54.036773+00:00"
+   }
+  ]
+ },
+ "26": {
+  "status": "ok",
+  "contentHash": "9ca61a316c47"
+ },
+ "27": {
+  "status": "ok",
+  "contentHash": "d7e2f0d633bc"
+ },
+ "28": {
+  "status": "ok",
+  "contentHash": "cb0951586f45"
+ },
+ "29": {
+  "status": "ok",
+  "contentHash": "8953f785d87d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "30": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "250d28e52916",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "removed cross typology claim; now a labelled Christian echo of the repentance-and-mercy theme in vv1-3",
+    "at": "2026-12-10T13:35:22.705877+00:00"
+   }
+  ]
+ },
+ "31": {
+  "status": "ok",
+  "contentHash": "3862a4aef74b"
+ },
+ "32": {
+  "status": "ok",
+  "contentHash": "b74fc71259d0",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "33": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "82182e5e2808",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "Simeon is not named, so no longer says 'each tribe'",
+    "at": "2026-12-10T13:35:22.705877+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "dropped 'each tribe' (Simeon absent, Zebulun and Issachar share v18-19)",
+    "at": "2026-12-10T13:35:22.705877+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "dropped 'a different blessing over each tribe'",
+    "at": "2026-12-10T13:35:22.705877+00:00"
+   }
+  ]
+ },
+ "34": {
+  "status": "ok",
+  "contentHash": "753bcdc1d00b"
+ }
+}
