@@ -56,15 +56,9 @@
   "round2IndependentReview": "done"
  },
  "5": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "Says other dishonest believers in the New Testament 'were not struck down', but 1 Corinthians 11:30 says many in Corinth were weak, sick or had died ('sleep') over their abuse of the Lord's Supper, so the contrast is overstated. It also says 'Peter announces what happens' to both; for Ananias (v3-5) Peter only confronts him and he falls dead while Peter is speaking. Only Sapphira (v9) is told in advance."
-   }
-  ],
-  "contentHash": "757d0bb08d88",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "590c53431115",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -82,6 +76,13 @@
     "action": "rewrite",
     "note": "presented as Gamaliel's argument rather than a general principle endorsed by the text",
     "at": "2026-12-07T12:11:51.204606+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "v3-5: Peter only confronts Ananias, v9 is the advance word to Sapphira; softened the contrast in light of 1 Cor 11:30 (checked)",
+    "at": "2026-12-11T05:42:18.701629+00:00"
    }
   ]
  },
@@ -103,17 +104,20 @@
   "round2IndependentReview": "done"
  },
  "7": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "problem": "Says Saul 'first appears guarding coats'. Acts 7:58 only says the witnesses laid their clothes at the feet of a young man named Saul; it does not say he guarded them. Saul's approval of the killing is stated later (8:1), not here."
-   }
-  ],
+  "status": "ok",
+  "issues": [],
   "contentHash": "d6e00809031a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "reject",
+    "note": "v58: the witnesses laid their clothes at Saul's feet; saying he was looking after the coats is a plain reading of that, and the takeaway claims nothing about his approval (8:1)",
+    "at": "2026-12-11T05:42:18.701629+00:00"
+   }
   ]
  },
  "8": {

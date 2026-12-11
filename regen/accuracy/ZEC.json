@@ -90,7 +90,7 @@
  "11": {
   "status": "ok",
   "issues": [],
-  "contentHash": "5991c6cc30f4",
+  "contentHash": "ac1a239a6970",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -102,6 +102,13 @@
     "action": "rewrite",
     "note": "v16 'I will raise up a shepherd': God acts, 'allow' removed",
     "at": "2026-12-11T05:42:01.122354+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "Orchestrator fix: attribute the judgment to God as vv6 and 16 do; removed the unsupported 'rulers they preferred'.",
+    "at": "2026-12-11T05:42:21.037120+00:00"
    }
   ]
  },
