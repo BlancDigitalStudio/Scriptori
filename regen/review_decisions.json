@@ -6202,6 +6202,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "keyTakeaways:4:a544edf67b": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "the names of the baals from her lips"
+    ]
+   }
   }
  },
  "HOS.5": {
@@ -8882,6 +8892,16 @@
     "OriginalGuide": [
      "the soul because jesus has",
      "gone ahead into gods presence"
+    ]
+   }
+  },
+  "keyTakeaways:1:3c211d28f3": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "be brought back to repentance"
     ]
    }
   }

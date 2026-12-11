@@ -430,8 +430,8 @@
     "matches": {
      "NIV": [
       "the shoots with pruning knives",
-      "harvest when the blossom",
-      "becomes a ripening grape"
+      "becomes a ripening grape",
+      "harvest when the blossom"
      ],
      "OriginalGuide": [
       "before harvest when the blossom"
@@ -1162,8 +1162,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "with their faces to the ground",
       "be drunk on their own blood",
+      "with their faces to the ground",
       "oppressors eat their own flesh"
      ],
      "OriginalGuide": [
@@ -1396,22 +1396,6 @@
  },
  "57": {
   "flags": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "God, who lives in a high and holy place yet stays close to the humble, promises not to stay angry forever; though he has seen his people's stubborn ways, he will heal, lead and comfort them, while the wicked find no peace.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "in a high and holy place"
-     ],
-     "OriginalGuide": [
-      "lives in a high and holy place yet"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   },
    {
     "field": "themes.summary",
     "index": 0,
