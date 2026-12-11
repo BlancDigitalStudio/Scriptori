@@ -37,3 +37,20 @@ checks above, flag an item if:
 - a "today" application promises something Scripture doesn't, or excuses/softens what the chapter actually describes;
 - shortening dropped something so that the item now misrepresents the chapter.
 Note: the intro, reflectionQuestion and feelingOptions of books other than Genesis–Leviticus are not part of this review.
+
+## Round 3 independent re-review (controversial and hard passages)
+Some takeaways and theme summaries in your chapters were rewritten to explain hard passages: slavery, women, violence,
+judgment, disputed doctrines and so on. They are longer, up to 200 words. The standard they had to meet is in
+regen/CONTROVERSY_INSTRUCTIONS.md: read it first. Review the whole chapter as usual, and look hardest at these longer
+items. Use `python3 regen/scripts/controversy.py ref "Book c:v"` to check EVERY cross-reference they cite. Flag an item
+if:
+- a cross-referenced verse does not say what the item claims it says, or is used out of context;
+- it misstates what the chapter says or who says it, sanitizes what happens, or invents a reason Scripture doesn't give;
+- it adds a historical or cultural claim stated as fact that general knowledge can't support (well-known background
+  stated modestly is fine);
+- it presents one side of a genuinely disputed question (women's roles, predestination, hell, divorce, sexuality, war,
+  end times and so on) as THE Christian view, or misdescribes the views;
+- it could reasonably be used to excuse abuse, coercion, racism or exploitation, or tells someone to stay in danger;
+- it dismisses an apostolic teaching as "just cultural" without reasons, or claims every ancient form must be copied;
+- it is confusing, generic or padded enough that a newcomer couldn't follow it in under a minute.
+Don't flag an item just for being long, or for raising a hard question honestly without resolving it.
