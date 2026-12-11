@@ -1,1 +1,2 @@
 - MAT 21 (v43 'kingdom taken from you'): not a screening candidate; check for anti-Jewish misreading in the follow-up sweep.
+- PRO 21, 25, 27, 29: 'contentious wife' sayings (21:9, 21:19, 25:24, 27:15) and rod/servant sayings (29:15, 29:19, 29:21) — scanned only; check in follow-up sweep.
