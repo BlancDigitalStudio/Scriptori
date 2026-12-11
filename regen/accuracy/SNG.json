@@ -8,12 +8,21 @@
  },
  "2": {
   "status": "ok",
-  "contentHash": "ac9daa2b4433",
+  "issues": [],
+  "contentHash": "460268ef05db",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v15 speaker unidentified in text; no longer attributed to the man",
+    "at": "2026-12-11T15:14:37.948214+00:00"
+   }
+  ]
  },
  "3": {
   "status": "ok",

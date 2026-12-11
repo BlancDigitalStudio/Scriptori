@@ -12,19 +12,6 @@
   "flags": [
    {
     "field": "themes.summary",
-    "index": 0,
-    "text": "The bride warns the young women of Jerusalem not to stir up love before it is ready, swearing by the gazelles and deer of the field.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "of jerusalem not to stir up love before"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
     "index": 2,
     "text": "In verse 16 the woman says that she and her beloved belong completely to each other.",
     "risk": "needs_review",

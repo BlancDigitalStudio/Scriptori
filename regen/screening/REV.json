@@ -461,15 +461,13 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The archangel Michael and his angels battle the dragon and his forces, and the ancient serpent, called the Devil and Satan, who has deceived people everywhere, is thrown out of heaven.",
+    "text": "The archangel Michael and his angels battle the dragon and his forces, and the old serpent, called the Devil and Satan, who has deceived people everywhere, is thrown out of heaven.",
     "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "ancient serpent called the devil"
-     ]
-    },
+    "matches": {},
     "maxSeqSimToOriginal": 0.34,
-    "kjvQuote": []
+    "kjvQuote": [
+     "old serpent called the devil and satan"
+    ]
    },
    {
     "field": "themes.summary",

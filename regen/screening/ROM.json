@@ -326,22 +326,6 @@
  "13": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 2,
-    "text": "Paul closes with an urgent reminder that the night is nearly over, so believers should leave behind drunkenness, immorality and quarreling and live as people who belong to Jesus.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the night is nearly over"
-     ],
-     "OriginalGuide": [
-      "the night is nearly over"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.25,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "Love never harms a neighbor, which is why love completes everything the law requires.",
@@ -367,17 +351,14 @@
    {
     "field": "mainIdeas",
     "index": 1,
-    "text": "Paul reminds the Romans that believers belong to the Lord in life and death, that Christ is Lord of all, and that each person will answer to God rather than to other believers.",
+    "text": "Paul reminds the Romans that believers live to honor the Lord and die as his own, that Christ is Lord of all, and that each person will answer to God rather than to other believers.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "belong to the lord"
-     ],
      "EverydayScripture": [
       "paul reminds the romans that"
      ]
     },
-    "maxSeqSimToOriginal": 0.36,
+    "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
    },
    {
@@ -413,8 +394,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "eating and drinking but",
-      "by the holy spirit"
+      "by the holy spirit",
+      "eating and drinking but"
      ],
      "EverydayScripture": [
       "by the holy spirit"

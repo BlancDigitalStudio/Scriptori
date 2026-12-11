@@ -295,18 +295,17 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "Donkeys, camels, mules and oxen carried bread, raisin cakes, wine, oil and livestock to Hebron in great supply, because Israel was full of joy.",
+    "text": "Donkeys, camels, mules and oxen carried bread, fig cakes, raisins, wine, oil and livestock to Hebron in great supply, because Israel was full of joy.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "donkeys camels mules and oxen",
-      "raisin cakes wine oil"
+      "donkeys camels mules and oxen"
      ],
      "OriginalGuide": [
       "donkeys camels mules and oxen"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.28,
     "kjvQuote": []
    }
   ],
@@ -373,8 +372,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "sound of marching in the",
-      "to strike the philistine army"
+      "to strike the philistine army",
+      "sound of marching in the"
      ]
     },
     "maxSeqSimToOriginal": 0.18,

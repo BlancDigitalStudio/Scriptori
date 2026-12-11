@@ -23,25 +23,7 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Jonah says God brought his life up from the pit, and then the LORD commands the fish to release him onto the beach.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "life up from the pit"
-     ],
-     "OriginalGuide": [
-      "god brought his life up from the pit",
-      "commands the fish to release him onto"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.43,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Deliverance"
   ],
@@ -80,19 +62,13 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "God asks Jonah whether he should not spare Nineveh, a great city of people who cannot tell right from left, and many animals too.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "people who cannot tell"
-     ],
-     "OriginalGuide": [
-      "people who cannot tell right from left and many animals",
-      "whether he should not"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.69,
-    "kjvQuote": []
+    "text": "God asks Jonah a question: should He not spare Nineveh? That great city holds more than 120,000 people who \"cannot discern between their right hand and their left hand,\" and also much cattle.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": [
+     "cannot discern between their right hand and their left hand and also much cattle"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],

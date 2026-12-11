@@ -186,11 +186,20 @@
  },
  "18": {
   "status": "ok",
-  "contentHash": "eae305715dd0",
+  "issues": [],
+  "contentHash": "b7d41d2e7a83",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done"
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v15 says something 'none of his' dwells in his tent and brimstone is scattered; 'strangers' not stated",
+    "at": "2026-12-11T15:14:37.919508+00:00"
+   }
+  ]
  },
  "19": {
   "status": "ok",
@@ -246,11 +255,10 @@
  },
  "26": {
   "status": "ok",
-  "contentHash": "907c983a2225",
+  "contentHash": "c85070e8497e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "27": {
   "status": "ok",
@@ -282,7 +290,7 @@
  },
  "31": {
   "status": "ok",
-  "contentHash": "4400f0bdea05",
+  "contentHash": "7c658429a832",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -364,7 +372,7 @@
  },
  "38": {
   "status": "ok",
-  "contentHash": "2f3b540aaac7",
+  "contentHash": "b0e61511c185",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -376,8 +384,7 @@
     "note": "vv39-40: hunting prey FOR the lions, not hunting lions",
     "at": "2026-12-07T06:51:16.426388+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "39": {
   "status": "ok",

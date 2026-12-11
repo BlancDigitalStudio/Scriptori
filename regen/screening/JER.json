@@ -89,20 +89,13 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "God says his people made two mistakes: they left him, the spring of living water, and dug cracked cisterns that cannot hold water.",
+    "text": "God says his people committed two evils: they forsook him, the fountain of living waters, and dug broken cisterns that can hold no water.",
     "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the spring of living water and",
-      "cisterns that cannot hold water"
-     ],
-     "OriginalGuide": [
-      "cisterns that cannot hold water",
-      "the spring of living water"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.58,
-    "kjvQuote": []
+    "matches": {},
+    "maxSeqSimToOriginal": 0.43,
+    "kjvQuote": [
+     "broken cisterns that can hold no water"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -1038,8 +1031,8 @@
       "ask jeremiah to pray for"
      ],
      "OriginalGuide": [
-      "ask jeremiah to pray",
-      "to obey whatever god"
+      "to obey whatever god",
+      "ask jeremiah to pray"
      ]
     },
     "maxSeqSimToOriginal": 0.4,

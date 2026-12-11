@@ -422,6 +422,19 @@
  "18": {
   "flags": [
    {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "Bildad says the wicked person's tent will be taken over by what does not belong to him and scattered with burning sulfur, his family line and memory will vanish, and this is the fate of anyone who does not know God.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "who does not know god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.39,
+    "kjvQuote": []
+   },
+   {
     "field": "keyTakeaways",
     "index": 3,
     "text": "Bildad assumes visible ruin always reveals someone who does not know God. Judging a person's relationship with God by their circumstances is unreliable.",
@@ -444,19 +457,6 @@
     "kjvQuote": [
      "into a net by his own feet"
     ]
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "Bildad claims that terrors frighten the wicked person on every side until his confidence is torn from his home.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "terrors frighten the wicked person"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -656,19 +656,6 @@
     },
     "maxSeqSimToOriginal": 0.21,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 0,
-    "text": "Job says God stretches the north over empty space and hangs the earth on nothing, and binds up water in clouds that do not burst.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "over empty space and hangs the earth on nothing"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.59,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -808,15 +795,15 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Job says he made a pact with his own eyes not to stare at a young woman, and he calls curses on himself if his heart ever wandered or he betrayed a neighbor.",
-    "risk": "elevated",
+    "text": "Job says he made a covenant with his own eyes not to lustfully stare at a young woman, and he calls curses on himself if his heart ever wandered or he betrayed a neighbor.",
+    "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "job says he made a pact with his own eyes not to",
+      "job says he made a",
       "at a young woman"
      ]
     },
-    "maxSeqSimToOriginal": 0.62,
+    "maxSeqSimToOriginal": 0.57,
     "kjvQuote": []
    }
   ],
@@ -952,15 +939,15 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The LORD asks who provides food for the raven when its hungry young cry out to God and wander looking for something to eat.",
+    "text": "The LORD asks who provides food for the raven when his hungry young ones cry out to God and wander about for lack of food.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "who provides food for the raven when its",
-      "young cry out to god and wander"
+      "cry out to god and wander about for lack of food",
+      "who provides food for the raven when"
      ]
     },
-    "maxSeqSimToOriginal": 0.2,
+    "maxSeqSimToOriginal": 0.23,
     "kjvQuote": []
    }
   ],

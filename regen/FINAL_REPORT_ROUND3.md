@@ -43,9 +43,10 @@ Review every theme and key takeaway in all 1,189 chapters for controversial, mor
 1. **Two passages flagged for scholarly or pastoral review** (see the top of `regen/CONTROVERSY_CHANGES.md`):
    - **Numbers 31:** the killing of the Midianite boys and women. The takeaway notes that God commands the war (vv1-2) but the order about the captives comes from Moses (vv15-18), and that the text is silent on what became of the girls.
    - **Nahum 3:** God speaking sexual-shaming imagery against Nineveh pictured as a woman (vv5-6).
-2. **Copyright:** 25 items in 25 chapters whose rewritten wording still overlaps a restricted source: `regen/review_copyright_ROUND3.csv` (keep or rewrite, same as before; `REVIEW_COPYRIGHT_ROUND3.md` is the readable version).
+2. **Copyright:** 43 items in 42 chapters still overlap a restricted source after the capped rewrite rounds: `regen/review_copyright_ROUND3.csv` (keep or rewrite, same as before; `REVIEW_COPYRIGHT_ROUND3.md` is the readable version). This includes items from this review, a few of your round-2 "rewrite" items whose new wording (some using the KJV phrasing you suggested) was flagged again, and 2 round-2 items whose text changed before your decision could apply (Matthew 19 theme 1, Numbers 15 takeaway 4).
 3. **Optional:** `regen/CONTROVERSY_CHANGES.md` lists every changed item as it now reads.
-4. **Still pending from earlier rounds:** your decisions in `regen/review_copyright_ROUND2.csv` and your FIX notes in `regen/REVIEW_THEOLOGY_UNLISTED.md` have not been pushed to the branch. If you filled them in, push them and they will be applied.
+4. **Round-2 copyright decisions (applied):** your 182 keeps were recorded (180 applied; 2 items had changed since the sheet and are back on the round-3 sheet), and your 23 rewrites were made following your comments, then re-screened and independently checked against the KJV (5 small accuracy fixes followed). For Jonah 2, your suggested wording came from Everyday Scripture, so the idea was written fresh around the KJV's "Salvation is of the LORD".
+5. **Still pending:** your FIX notes in `regen/REVIEW_THEOLOGY_UNLISTED.md` have not been pushed to the branch. If you filled them in, push them and they will be applied.
 
 ## Limits
 - The audit of non-candidate chapters relied on reviewers scanning their themes and takeaways; the KJV text was read for candidates and for any chapter edited, not for every chapter.

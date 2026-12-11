@@ -1896,6 +1896,19 @@
      "donkeys camels mules and oxen"
     ]
    }
+  },
+  "themes.summary:2:d7d4ba1e74": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "donkeys camels mules and oxen"
+    ],
+    "OriginalGuide": [
+     "donkeys camels mules and oxen"
+    ]
+   }
   }
  },
  "1CH.14": {
@@ -2892,6 +2905,16 @@
      "terrors frighten the wicked person"
     ]
    }
+  },
+  "mainIdeas:2:dbeb80a969": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "who does not know god"
+    ]
+   }
   }
  },
  "JOB.19": {
@@ -3223,6 +3246,11 @@
      "the spring of living water"
     ]
    }
+  },
+  "themes.summary:0:d8678218bf": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "JER.3": {
@@ -3858,6 +3886,11 @@
      "a light to the nations"
     ]
    }
+  },
+  "themes.summary:1:3db242cd73": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "ISA.43": {
@@ -6349,6 +6382,17 @@
      "at a young woman"
     ]
    }
+  },
+  "themes.summary:0:0ae0ab559c": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "job says he made a",
+     "at a young woman"
+    ]
+   }
   }
  },
  "JOL.1": {
@@ -6404,6 +6448,11 @@
      "whether he should not"
     ]
    }
+  },
+  "themes.summary:0:473d55199e": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "MAL.1": {
@@ -6881,6 +6930,20 @@
    "matches": {
     "OriginalGuide": [
      "the one who guards israel never dozes"
+    ]
+   }
+  },
+  "themes.summary:2:426ab5cd67": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "he will not let your foot slip",
+     "who watches over israel"
+    ],
+    "OriginalGuide": [
+     "off or falls asleep"
     ]
    }
   }
@@ -7839,6 +7902,16 @@
    "matches": {
     "OriginalGuide": [
      "and will be smashed to pieces"
+    ]
+   }
+  },
+  "themes.summary:0:938104d63d": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "it will be broken in pieces"
     ]
    }
   }
@@ -8895,6 +8968,17 @@
      "the believers in ephesus"
     ]
    }
+  },
+  "keyTakeaways:2:cc63d2ea14": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "from the scriptures that jesus was the christ",
+     "when apollos wanted to"
+    ]
+   }
   }
  },
  "ACT.19": {
@@ -9928,6 +10012,19 @@
      "like the sun and his clothes"
     ]
    }
+  },
+  "themes.summary:0:7fa7201ebc": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "like the sun and his clothes"
+    ],
+    "OriginalGuide": [
+     "like the sun and his clothes"
+    ]
+   }
   }
  },
  "1CO.1": {
@@ -10712,6 +10809,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "themes.summary:0:8199391cde": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "ROM.1": {
@@ -10891,6 +10993,16 @@
     "NIV": [
      "belong to the lord"
     ],
+    "EverydayScripture": [
+     "paul reminds the romans that"
+    ]
+   }
+  },
+  "mainIdeas:1:e7ed22447b": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
     "EverydayScripture": [
      "paul reminds the romans that"
     ]
@@ -11836,6 +11948,16 @@
     "NIV": [
      "partnership in the gospel"
     ],
+    "OriginalGuide": [
+     "and prays that their love will grow"
+    ]
+   }
+  },
+  "mainIdeas:0:506d6a4bf0": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
     "OriginalGuide": [
      "and prays that their love will grow"
     ]
@@ -12967,6 +13089,17 @@
     "NIV": [
      "who provides food for the raven when its",
      "young cry out to god and wander"
+    ]
+   }
+  },
+  "themes.summary:2:78b843b0d9": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "cry out to god and wander about for lack of food",
+     "who provides food for the raven when"
     ]
    }
   }

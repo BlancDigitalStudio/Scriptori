@@ -223,14 +223,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "The calf worshipped in Samaria was only something a workman made, so it is not God and will be smashed to pieces.",
-    "risk": "elevated",
+    "text": "The calf worshipped in Samaria was only something a workman made, so it is not God, and it will be broken in pieces.",
+    "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "and will be smashed to pieces"
+     "NIV": [
+      "it will be broken in pieces"
      ]
     },
-    "maxSeqSimToOriginal": 0.65,
+    "maxSeqSimToOriginal": 0.55,
     "kjvQuote": []
    }
   ],

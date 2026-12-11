@@ -376,22 +376,6 @@
     },
     "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Rehoboam does evil because he never set his heart on seeking the LORD, after leaving God's law once his kingdom felt secure.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "set his heart on seeking the lord"
-     ],
-     "OriginalGuide": [
-      "on seeking the lord"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.38,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -421,8 +405,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "judah to seek the lord",
-      "the lord and keep his"
+      "the lord and keep his",
+      "judah to seek the lord"
      ]
     },
     "maxSeqSimToOriginal": 0.31,
@@ -877,8 +861,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "to atone for all israel",
-      "their blood on the altar"
+      "their blood on the altar",
+      "to atone for all israel"
      ]
     },
     "maxSeqSimToOriginal": 0.26,

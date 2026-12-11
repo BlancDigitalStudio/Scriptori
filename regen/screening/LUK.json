@@ -2,19 +2,6 @@
  "1": {
   "flags": [
    {
-    "field": "mainIdeas",
-    "index": 0,
-    "text": "Luke explains that he carefully traced events back to eyewitnesses to write an orderly account for Theophilus, then introduces Zechariah and Elizabeth, a righteous, older, childless couple in Herod's day.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "to write an orderly account for"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.16,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Zechariah praises God for remembering the sworn promise to Abraham by rescuing his people so they can serve him without fear.",
@@ -152,8 +139,8 @@
       "jesus heals a man"
      ],
      "OriginalGuide": [
-      "him his sins are forgiven",
       "a man covered with leprosy",
+      "him his sins are forgiven",
       "heals a paralyzed man"
      ]
     },

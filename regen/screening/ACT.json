@@ -290,8 +290,8 @@
       "lame from birth and"
      ],
      "EverydayScripture": [
-      "to worship paul and barnabas",
-      "lystra paul heals a man"
+      "lystra paul heals a man",
+      "to worship paul and barnabas"
      ],
      "OriginalGuide": [
       "to the living creator"
@@ -460,19 +460,15 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "When Apollos wanted to go to Achaia, the believers in Ephesus encouraged him and wrote ahead so he would be welcomed. There he strengthened the believers and showed from Scripture that Jesus is the Christ.",
+    "text": "When Apollos wanted to cross over to Achaia, the brethren sent a letter urging the disciples there to receive him. Once he arrived he greatly helped those who had believed and proved publicly from the Scriptures that Jesus was the Christ.",
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "when apollos wanted to go to achaia the",
-      "that jesus is the christ",
-      "encouraged him and wrote"
-     ],
-     "EverydayScripture": [
-      "the believers in ephesus"
+      "from the scriptures that jesus was the christ",
+      "when apollos wanted to"
      ]
     },
-    "maxSeqSimToOriginal": 0.12,
+    "maxSeqSimToOriginal": 0.1,
     "kjvQuote": []
    }
   ],

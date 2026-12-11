@@ -87,11 +87,10 @@
  "13": {
   "status": "ok",
   "issues": [],
-  "contentHash": "f01a0d09991f",
+  "contentHash": "5ee1f368b4c2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done",
   "resolutions": [
    {
     "field": "themes",
@@ -99,6 +98,20 @@
     "action": "rewrite",
     "note": "cause restored: Saul's disobedience (vv13-14) leads to the LORD choosing another",
     "at": "2026-12-10T13:36:35.015527+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v14 says only 'a man after his own heart'; removed unsupported appearance claim",
+    "at": "2026-12-11T15:14:37.890561+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "separated fear (vv6-7) from the cause of being unarmed, the Philistine ban on smiths (vv19-22)",
+    "at": "2026-12-11T15:14:37.890561+00:00"
    }
   ]
  },

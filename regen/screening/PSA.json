@@ -26,8 +26,8 @@
       "the wind blows away"
      ],
      "OriginalGuide": [
-      "the path of the wicked",
-      "the lord watches over the"
+      "the lord watches over the",
+      "the path of the wicked"
      ]
     },
     "maxSeqSimToOriginal": 0.42,
@@ -230,8 +230,8 @@
       "like a bird to"
      ],
      "OriginalGuide": [
-      "like a bird to the",
-      "foundations seem to be crumbling"
+      "foundations seem to be crumbling",
+      "like a bird to the"
      ]
     },
     "maxSeqSimToOriginal": 0.28,
@@ -1343,8 +1343,8 @@
     "matches": {
      "NIV": [
       "their feet in the blood of the wicked",
-      "the teeth of the wicked",
       "is a god who judges",
+      "the teeth of the wicked",
       "like a stillborn child"
      ],
      "EverydayScripture": [
@@ -2421,8 +2421,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "shout for joy and",
-      "music to the lord"
+      "music to the lord",
+      "shout for joy and"
      ],
      "OriginalGuide": [
       "to shout for joy"
@@ -3066,14 +3066,18 @@
    {
     "field": "themes.summary",
     "index": 2,
-    "text": "The one who guards Israel never dozes or sleeps, so he will not let a traveler's foot slip.",
+    "text": "The one who watches over Israel never nods off or falls asleep, so he will not let your foot slip as you go.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "he will not let your foot slip",
+      "who watches over israel"
+     ],
      "OriginalGuide": [
-      "the one who guards israel never dozes"
+      "off or falls asleep"
      ]
     },
-    "maxSeqSimToOriginal": 0.55,
+    "maxSeqSimToOriginal": 0.53,
     "kjvQuote": []
    }
   ],
@@ -3405,8 +3409,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "will be put to shame",
-      "be put to shame and"
+      "be put to shame and",
+      "will be put to shame"
      ]
     },
     "maxSeqSimToOriginal": 0.29,

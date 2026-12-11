@@ -125,8 +125,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "before the ark of the lord",
-      "the ark of the lord and"
+      "the ark of the lord and",
+      "before the ark of the lord"
      ],
      "OriginalGuide": [
       "before the ark of the lord"
@@ -274,21 +274,7 @@
   ]
  },
  "13": {
-  "flags": [
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "Samuel tells Saul his rule will not last because he did not keep the LORD's command, so the LORD has sought out a man after his own heart instead.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "the lord has sought out a man after his own heart"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.32,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Impatience"
   ],
@@ -307,8 +293,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "jonathan and his armor bearer",
-      "his armor bearer climb up"
+      "his armor bearer climb up",
+      "jonathan and his armor bearer"
      ],
      "OriginalGuide": [
       "jonathan and his armor bearer"

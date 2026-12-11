@@ -75,8 +75,8 @@
     "matches": {
      "NIV": [
       "of the lord of all the earth",
-      "that the living god is",
-      "the ark of the lord"
+      "the ark of the lord",
+      "that the living god is"
      ],
      "OriginalGuide": [
       "that the living god is"
@@ -267,25 +267,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.48,
-    "kjvQuote": []
-   },
-   {
-    "field": "themes.summary",
-    "index": 2,
-    "text": "After Ai, Joshua builds an altar of uncut stones on Mount Ebal exactly as Moses had ordered, and Israel brings burnt and peace offerings to the LORD.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "an altar of uncut stones on"
-     ],
-     "EverydayScripture": [
-      "joshua builds an altar"
-     ],
-     "OriginalGuide": [
-      "joshua builds an altar"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.37,
     "kjvQuote": []
    }
   ],
@@ -631,8 +612,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "devoted to the lord",
-      "east of the jordan"
+      "east of the jordan",
+      "devoted to the lord"
      ],
      "EverydayScripture": [
       "reuben gad and half of manasseh",
