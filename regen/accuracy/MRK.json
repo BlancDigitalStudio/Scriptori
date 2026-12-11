@@ -16,20 +16,32 @@
   "round2IndependentReview": "done"
  },
  "3": {
-  "status": "ok",
-  "contentHash": "150e84ecbf2e",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Says the scribes 'deliberately' called the Spirit's work Satan's. Mark 3:30 only says they said he had an unclean spirit; intent to slander knowingly is an inference stated as fact."
+   }
+  ],
+  "contentHash": "7545baa5e21f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "4": {
-  "status": "ok",
-  "contentHash": "72e6086ddf1e",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "States as settled that who counted as an insider 'turned on who came closer with questions, not on a closed list'. Mark 4:11 says the mystery 'is given' to the disciples and not to outsiders; the takeaway shifts the action from God's giving to the listener's effort while noting Christians weigh this differently. The claim should be presented as one reading."
+   }
+  ],
+  "contentHash": "648c2c374597",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "5": {
   "status": "ok",
@@ -49,20 +61,32 @@
   "round2IndependentReview": "done"
  },
  "6": {
-  "status": "ok",
-  "contentHash": "1c7e4051aa7c",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Redefines the cause: Mark 6:5-6 says Jesus could do no mighty work there and marvelled at their unbelief, but the takeaway says what blocked them was 'a refusal to give him honor, not the shaky trust of people who were sick'. That distinction and the claim that the townspeople assumed they had him figured out are not in the text."
+   }
+  ],
+  "contentHash": "905b93e76b2f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "7": {
-  "status": "ok",
-  "contentHash": "d7b8e087ab46",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "States that Mark 'deliberately places' this story right after the teaching on defilement. Mark's intention is speculation stated as fact, though the ordering itself is real."
+   }
+  ],
+  "contentHash": "29c3a8788f6f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "8": {
   "status": "ok",
@@ -74,7 +98,7 @@
  },
  "9": {
   "status": "ok",
-  "contentHash": "59dbc5c1b953",
+  "contentHash": "f0add73940f0",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -86,16 +110,26 @@
     "note": "v33 Jesus asks; removed claim that he already knew",
     "at": "2026-12-07T12:13:23.961997+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "10": {
-  "status": "ok",
-  "contentHash": "351fc72807cd",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Says Moses' rule 'brought some order and limits to a practice already happening among a people who had drifted from God's design'. Mark 10:5 gives only hardness of heart as the reason; the claims about limiting and about a drifting people are added."
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "States as fact that Moses' divorce rule 'limited a practice already happening'. Jesus says only that it was written because of hard hearts (v.5); the limiting purpose is not in Mark 10."
+   }
+  ],
+  "contentHash": "6a1b9dae75bf",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "11": {
   "status": "ok",
@@ -116,32 +150,28 @@
  },
  "12": {
   "status": "ok",
-  "contentHash": "87843f50ae83",
+  "contentHash": "15e8fab88b02",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "13": {
   "status": "ok",
-  "contentHash": "e54ba47297b2",
+  "contentHash": "bc649be9e2aa",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "14": {
   "status": "ok",
-  "contentHash": "adf7478be48a",
+  "contentHash": "2a8569332e48",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "15": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "5658991cdbd2",
+  "contentHash": "36c6cc5ad89a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -167,16 +197,26 @@
     "note": "Mark gives no explanation; meaning now labelled as a Christian reading that fits the title",
     "at": "2026-12-10T13:38:02.351541+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "16": {
-  "status": "ok",
-  "contentHash": "85a3cba803d0",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Says the women found 'God had already dealt with' the stone. Mark 16:4 says only that the stone was rolled away, not by whom; attributing it is an inference stated as fact."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Restates verse 16 as 'the one who refuses to believe will be condemned', dropping the clause 'believeth and is baptized shall be saved' and changing 'believeth not' to 'refuses'; the baptism clause is a disputed point left unmentioned. It also states one view (protection granted during the early mission) of verses 17-18 as what the verses describe."
+   }
+  ],
+  "contentHash": "613992d957f9",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  }
 }

@@ -70,12 +70,18 @@
   "round2IndependentReview": "done"
  },
  "9": {
-  "status": "ok",
-  "contentHash": "2909eaf72d15",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Says Jesus' rebuke shows his mission is 'to save lives, not to punish people who reject him'. Verse 56 says he did not come to destroy lives; Luke records judgment on rejecting towns elsewhere (10:10-15), so the sweeping claim overstates the verse."
+   }
+  ],
+  "contentHash": "dcc4cd329034",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "10": {
   "status": "ok",
@@ -111,8 +117,15 @@
   "round2IndependentReview": "done"
  },
  "12": {
-  "status": "ok",
-  "contentHash": "ad382c157e3a",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Verse 5 says to fear the one who has power to cast into hell, but the takeaway says only that God 'holds ultimate authority', softening what is actually said."
+   }
+  ],
+  "contentHash": "6dadc3ea9d20",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -124,8 +137,7 @@
     "note": "v25 'add to his stature one cubit'",
     "at": "2026-12-07T12:12:52.385197+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "13": {
   "status": "ok",
@@ -167,7 +179,7 @@
  },
  "14": {
   "status": "ok",
-  "contentHash": "59fcbd51e52a",
+  "contentHash": "553d05116b4e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -179,8 +191,7 @@
     "note": "v2 'dropsy'",
     "at": "2026-12-07T12:14:25.110344+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "15": {
   "status": "ok",
@@ -191,28 +202,45 @@
   "round2IndependentReview": "done"
  },
  "16": {
-  "status": "ok",
-  "contentHash": "a2e0135d2947"
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "States 'the point of the manager story is foresight' as settled. This parable is notoriously difficult: the master commends the dishonest manager's shrewdness (v8) and Christians read it several ways. The takeaway does not name the difficulty or the disagreement."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Says verse 18 'confronts leaders who made themselves look righteous in public (verse 15)'. Luke gives no link between verses 15 and 18; this connection is an inference stated as fact."
+   }
+  ],
+  "contentHash": "30bb4136ee68"
  },
  "17": {
   "status": "ok",
-  "contentHash": "da69f023806d",
+  "contentHash": "134e3a8687d2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "18": {
-  "status": "ok",
-  "contentHash": "649bf163c4f4",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "States flatly that Jesus' command to this ruler 'is not laid down as a rule for everyone'. Elsewhere Luke has similar sweeping words (12:33 'Sell that ye have, and give alms'; 14:33 'forsaketh not all that he hath'), so this is a disputed reading stated as settled."
+   }
+  ],
+  "contentHash": "344cb1c0dfce",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "19": {
   "status": "ok",
-  "contentHash": "f9fbf47664a7",
+  "contentHash": "df54a92a9168",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -231,12 +259,18 @@
     "note": "removed 'angered' and the added application; v45-46",
     "at": "2026-12-07T12:14:25.110344+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "20": {
-  "status": "ok",
-  "contentHash": "846fd2bf7207",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Says the leaders' refusal shows 'fear of losing face'. Luke 20:5-6 gives the reason: if they said it was from men, 'all the people will stone us'. Fear of violence is softened to embarrassment."
+   }
+  ],
+  "contentHash": "3734197544bd",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -248,8 +282,7 @@
     "note": "removed 'bears God's image' claim not in v24-25",
     "at": "2026-12-07T12:14:25.110344+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "21": {
   "status": "ok",
