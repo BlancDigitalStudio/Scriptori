@@ -26,3 +26,10 @@ connection, turn it into a plain today-application. Reject only if the link is a
 Owner directives take precedence: if a complaint targets content the owner explicitly requested (see
 `python3 regen/scripts/revise.py show <OSIS> <ch>` → OWNER FIX lines, e.g. LEV 25's link to Lev 19:34, GEN 9's note),
 keep the owner's requested point and only fix genuine inaccuracies in its wording; say so in your note.
+
+Round-3 guidance (controversial and hard passages): many items under review are long takeaways written to the standard
+in regen/CONTROVERSY_INSTRUCTIONS.md. Read that file. When rewriting one, keep its structure: context, the honest
+tension, interpretation, a checked cross-reference, and the application. Fix only the inaccuracy or the one-sided claim.
+Keep it at 200 words or fewer and use `python3 regen/scripts/controversy.py ref` to check any reference you keep or add.
+For a disputed question, describe the views fairly instead of deleting the point. A near-duplicate takeaway should be
+rewritten to make a distinct point grounded in the chapter, not removed.

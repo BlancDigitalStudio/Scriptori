@@ -32,8 +32,15 @@
   "round2IndependentReview": "done"
  },
  "3": {
-  "status": "ok",
-  "contentHash": "48a8301bbc13",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "States as fact that 'Paul himself was single'. The text (1 Cor 7:7-8) only has Paul wishing all were as he is and commending staying unmarried; whether he was never married or widowed is not stated."
+   }
+  ],
+  "contentHash": "adb8bc87d054",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -52,8 +59,7 @@
     "note": "kept KJV terms; removed 'steady in habits'",
     "at": "2026-12-07T12:14:30.116016+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "4": {
   "status": "ok",
@@ -73,19 +79,24 @@
   "round2IndependentReview": "done"
  },
  "5": {
-  "status": "ok",
-  "contentHash": "dd8727bc1ed0",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Says leaders who keep sinning 'must be rebuked publicly' as if v20 is limited to leaders and persistent sin; v20 says 'them that sin rebuke before all' generally, in the elder context of vv19-21. Also adds a civil-authorities claim (Romans 13:4) not in the chapter, stated as the settled response to abuse."
+   }
+  ],
+  "contentHash": "26aa0818ee8a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "6": {
   "status": "ok",
-  "contentHash": "05bb154cd4bc",
+  "contentHash": "388923607981",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  }
 }

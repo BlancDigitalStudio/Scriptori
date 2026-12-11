@@ -136,12 +136,18 @@
   "round2IndependentReview": "done"
  },
  "15": {
-  "status": "ok",
-  "contentHash": "57508c13af3c",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Says a Hebrew man or woman was 'usually pushed by debt' into service. Deuteronomy 15:12 only says 'if thy brother... be sold unto thee'; it gives no cause. 'Usually debt' is an added historical claim (and the 'probably a traveling trader' for the foreigner in v3 is also conjecture); the text does not state either."
+   }
+  ],
+  "contentHash": "ac7a1b6bc81f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "16": {
   "status": "ok",
@@ -149,7 +155,7 @@
  },
  "17": {
   "status": "ok",
-  "contentHash": "d856b7fb02e6"
+  "contentHash": "3b41be1b578f"
  },
  "18": {
   "status": "ok",
@@ -160,52 +166,68 @@
   "round2IndependentReview": "done"
  },
  "19": {
-  "status": "ok",
-  "contentHash": "bc4b7c134900",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Claims the eye-for-eye principle 'stopped the powerful from escaping consequences'. Nothing in Deuteronomy 19:16-21 says this; it is an unsupported historical claim. The text only says the false witness receives what he planned for the accused (v19) and that the judges are not to pity (v21)."
+   }
+  ],
+  "contentHash": "5da4424237ed",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "20": {
   "status": "ok",
-  "contentHash": "5a4be9fef0de",
+  "contentHash": "10228f39a761",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "21": {
   "status": "ok",
-  "contentHash": "9b982937e352",
+  "contentHash": "b7e2fb06e7d3",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "22": {
   "status": "ok",
-  "contentHash": "7aae334a5acd",
+  "contentHash": "451f04ae5df8",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "23": {
-  "status": "ok",
-  "contentHash": "0f6d8d591a99",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "States as settled that v17-18 'forbid cult prostitution'. The KJV text says no 'whore' or 'sodomite' among Israel's sons and daughters and bars the 'hire of a whore' and 'price of a dog' from the temple; whether this means temple/cult prostitution or prostitution generally is debated, so it should not be stated as fact."
+   }
+  ],
+  "contentHash": "9ce56f7671bd",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "24": {
   "status": "ok",
-  "contentHash": "09fd45488e85"
+  "contentHash": "b64caea3dc37"
  },
  "25": {
-  "status": "ok",
-  "contentHash": "31e4b4da0c16"
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Says the hand-cutting penalty in v12 'is the only mutilation penalty in Israel's law'. That is not supported and is contradicted by the Torah's own talion formulas (Leviticus 24:19-20 'breach for breach, eye for eye, tooth for tooth'; Deuteronomy 19:21 'hand for hand, foot for foot'), which prescribe bodily injury as a penalty. This is an unsupported absolute claim stated as fact."
+   }
+  ],
+  "contentHash": "03c4f6e39b0c"
  },
  "26": {
   "status": "ok",
@@ -217,7 +239,7 @@
  },
  "28": {
   "status": "ok",
-  "contentHash": "e56d57da4372"
+  "contentHash": "cb0951586f45"
  },
  "29": {
   "status": "ok",

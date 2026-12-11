@@ -66,12 +66,23 @@
   ]
  },
  "6": {
-  "status": "ok",
-  "contentHash": "708d529ab409",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Says Judah 'had already refused years of warning (chapters 1-5)' and that the message merely 'confirms a refusal they had chosen'. The chapter gives no timeline of years of warning, and verse 10 has God command that the people's heart be made fat and eyes shut lest they turn and be healed; presenting it only as confirming their own choice softens who acts in the text."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Near-duplicate of takeaway 1: both make the point that Isaiah was cleansed/forgiven before being sent (verses 6-8)."
+   }
+  ],
+  "contentHash": "13c54b35e17c",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "7": {
   "status": "ok",
@@ -108,11 +119,10 @@
  },
  "9": {
   "status": "ok",
-  "contentHash": "6c08d2b9f3eb",
+  "contentHash": "df2fe3292c90",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "10": {
   "status": "ok",
@@ -124,11 +134,10 @@
  },
  "11": {
   "status": "ok",
-  "contentHash": "dc5292a6fe50",
+  "contentHash": "0c698674cfaf",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "12": {
   "status": "ok",
@@ -139,20 +148,25 @@
   "round2IndependentReview": "done"
  },
  "13": {
-  "status": "ok",
-  "contentHash": "6eb8033b8604",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Near-duplicate of takeaway 2 (and partly takeaway 0): all three say God opposes pride/arrogance on the basis of verse 11, with the last only adding a generic application."
+   }
+  ],
+  "contentHash": "1d518ba2f0c9",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "14": {
   "status": "ok",
-  "contentHash": "cf2c5e2a11f0",
+  "contentHash": "1f3f6c57be54",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "15": {
   "status": "ok",
@@ -220,12 +234,18 @@
   "round2IndependentReview": "done"
  },
  "23": {
-  "status": "ok",
-  "contentHash": "c140589ce6d1",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Near-duplicate of takeaway 3: both rest on verse 18 and say Tyre's earnings end up serving God and feeding/clothing others instead of being hoarded."
+   }
+  ],
+  "contentHash": "26006c3e528a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "24": {
   "status": "ok",
@@ -271,19 +291,17 @@
  },
  "28": {
   "status": "ok",
-  "contentHash": "7799b38a2f0a",
+  "contentHash": "f3cb17b37949",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "29": {
   "status": "ok",
-  "contentHash": "f3fb29d5c497",
+  "contentHash": "a1e94d850332",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "30": {
   "status": "ok",
@@ -315,7 +333,7 @@
  },
  "34": {
   "status": "ok",
-  "contentHash": "c229c10150ad",
+  "contentHash": "9b65b8916e1a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -327,8 +345,7 @@
     "note": "removed unsupported historical claim; v8 'controversy of Zion'",
     "at": "2026-12-07T06:52:11.007680+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "35": {
   "status": "ok",
@@ -344,11 +361,10 @@
  },
  "37": {
   "status": "ok",
-  "contentHash": "cef8c7670d6b",
+  "contentHash": "10ff1e6ab806",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "38": {
   "status": "ok",
@@ -382,11 +398,10 @@
  },
  "41": {
   "status": "ok",
-  "contentHash": "2c1bd4b0ca07",
+  "contentHash": "b962a04e4395",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "42": {
   "status": "ok",
@@ -409,13 +424,19 @@
   "round2IndependentReview": "done"
  },
  "45": {
-  "status": "ok",
-  "contentHash": "18f282bd2b64",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Says 'Israel confesses that God often hides himself'. In verses 14-15 the speakers are the Egyptians, Ethiopians and Sabeans who come over to Israel and say 'Surely God is in thee... thou art a God that hidest thyself'; it is the nations, not Israel, who speak."
+   }
+  ],
+  "contentHash": "5590729f90f2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "46": {
   "status": "ok",
@@ -430,12 +451,31 @@
   "contentHash": "7773191c8bbc"
  },
  "49": {
-  "status": "ok",
-  "contentHash": "af3b755b9eb7"
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "Says God 'cannot forget her any more than a mother forgets her baby'. Verse 15 says the opposite of the comparison: a mother may forget, 'yet will I not forget thee'; God's care exceeds, not equals, a mother's."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Describes oppressors 'feeding on their own bodies' and 'tyranny consuming itself', softening who acts. Verse 26 has the LORD himself say 'I will feed them that oppress thee with their own flesh', and verse 23's kings licking dust is also God's doing."
+   }
+  ],
+  "contentHash": "4fa5f560612c"
  },
  "50": {
-  "status": "ok",
-  "contentHash": "234dcdbf3a21",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Tells readers that confidence in God's vindication gives courage to 'endure unjust shame without running away or retaliating'. This describes the servant's voluntary endurance, but as application it could be read as telling someone to stay put under abuse; it needs a note that it does not mean remaining in danger."
+   }
+  ],
+  "contentHash": "f75d51144c24",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -447,8 +487,7 @@
     "note": "v11 'lie down in sorrow'; replaced 'torment'",
     "at": "2026-12-07T06:52:11.007680+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "51": {
   "status": "ok",
@@ -459,12 +498,18 @@
   "contentHash": "41dd91bb1af5"
  },
  "53": {
-  "status": "ok",
-  "contentHash": "c805d5061100",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "States that the servant is 'raised to see his offspring'. Verse 10 says only that he shall see his seed and prolong his days after being made an offering; resurrection is a later Christian reading and not stated in the chapter."
+   }
+  ],
+  "contentHash": "8a76fcfd7086",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "54": {
   "status": "ok",
