@@ -1,1 +1,73 @@
-{}
+{
+ "5": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "1-5, 11"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul is shocked that the Corinthian church tolerates, and even feels proud about, a man living with his stepmother, something outsiders would not accept, and he insists the church must act.",
+    "Using the image of yeast spreading through dough and Christ as the Passover lamb, Paul urges them to clear out the old corruption and live with sincerity and truth.",
+    "Paul clarifies that his earlier instruction about not associating with immoral people applies to those who claim to be believers, not to outsiders, whom God will judge."
+   ],
+   "keyTakeaways": [
+    "A community can become so proud of its openness that it stops grieving over real harm happening in its midst.",
+    "Small tolerated wrongs rarely stay small; like yeast, they work their way through a whole community.",
+    "Believers are not told to withdraw from the world or to police outsiders, but to take seriously how those inside the church live."
+   ],
+   "themes": [
+    {
+     "title": "Spreading Sin",
+     "summary": "Paul reminds the proud Corinthians that just a bit of yeast works through the entire batch of dough."
+    },
+    {
+     "title": "Christ Our Passover",
+     "summary": "Believers should remove the old yeast and become fresh dough, because Christ, the Passover lamb, has been sacrificed."
+    },
+    {
+     "title": "Church Discipline",
+     "summary": "Paul tells the church to remove the unrepentant wrongdoer from among them, since believers are to hold their own members accountable while God judges those outside."
+    }
+   ]
+  }
+ },
+ "7": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "17-24"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Answering questions from the Corinthians, Paul affirms marriage as protection against immorality, teaches husbands and wives to care for each other, and calls singleness a gift too.",
+    "Paul gives guidance for married couples, including those married to unbelievers, and tells believers generally to serve God faithfully in whatever situation they were in when called.",
+    "Paul offers his own opinion that staying single may spare people worry and help them focus on the Lord in hard times, though marrying is no sin."
+   ],
+   "keyTakeaways": [
+    "In marriage, Paul describes mutual belonging: the husband has a claim on the wife and, strikingly for his world, the wife has exactly the same claim on the husband (v4). Both are called to care for the other, and any pause in intimacy is to be by mutual agreement (v5). This mutuality can never be turned into a right to demand sex or pressure a spouse; coercion violates the self-giving care Paul is describing.",
+    "Paul openly prefers staying single because it frees a person to attend to the Lord without distraction, yet he calls each person's situation a gift from God and insists that marrying is no sin.",
+    "Paul carefully separates Jesus' teaching from his own counsel. He passes on the Lord's command that married couples should not separate (v10-11; compare Mark 10:9), then gives his own guidance for a believer married to an unbeliever: stay if the spouse is willing, but if the unbelieving spouse leaves, the believer is not bound (v15). People who have suffered in marriage can find these verses heavy. Paul's concern is faithfulness, not trapping anyone, and even verse 11 assumes some separations will happen. He does not address abuse directly, and Christians disagree on whether grounds for divorce are limited to sexual unfaithfulness (Matthew 19:9) and desertion, or whether violence that destroys the marriage counts too. What the passage does not do is require anyone to stay in danger: God has called his people to peace (v15), and seeking safety is not a failure of faith.",
+    "Holding life's goods and griefs loosely makes sense because the present shape of this world will not last."
+   ],
+   "themes": [
+    {
+     "title": "Marriage",
+     "summary": "Husbands and wives should not withhold themselves from one another except by mutual agreement for a season of prayer."
+    },
+    {
+     "title": "Contentment",
+     "summary": "Each believer should go on living the life the Lord assigned and called them to, as Paul instructs every church."
+    },
+    {
+     "title": "Undivided Devotion",
+     "summary": "Paul's advice about staying single is meant to help, not trap, so believers can serve the Lord without distraction."
+    }
+   ]
+  }
+ }
+}

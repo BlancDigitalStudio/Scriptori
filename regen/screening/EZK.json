@@ -493,6 +493,19 @@
  "20": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "God describes his laws as a path to life (verse 11) and the Sabbath as a sign of belonging to him. That makes verses 25-26 jarring: after generations of rebellion, God says he gave the people statutes that were not good and let them defile themselves through their own offerings, when they made their firstborn pass through the fire. In context this most likely means God handed a stubborn people over to the corrupt customs they insisted on, including child sacrifice, which he elsewhere says he never commanded and never even considered (Jeremiah 7:31). Romans 1:24 describes a similar giving over. The verses are compressed and interpreters explain them in different ways, but they cannot mean God approved of killing children. Their warning is that persistently refusing God can leave people trapped in the very practices that destroy them.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "statutes that were not good and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "On his holy mountain in Israel, God says the whole house of Israel will serve him and he will accept their offerings.",
@@ -518,7 +531,24 @@
   ]
  },
  "21": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Verses 3-4 say God's sword will cut off both the righteous and the wicked, which seems to clash with chapter 18's insistence that each person answers for their own sin. The two chapters address different things: chapter 18 speaks of each person's standing before God, while this chapter describes a national catastrophe, the Babylonian invasion, which swept through the land without sorting people by their guilt. Scripture is honest that innocent people suffer in such disasters, and Jesus warns in Luke 13:4-5 against assuming that victims of a tragedy were worse sinners than others. Readers can grieve with those caught up in war without concluding that they deserved it.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "both the righteous and the wicked"
+     ],
+     "OriginalGuide": [
+      "cut off both the righteous and the wicked"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.14,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -539,6 +569,20 @@
      ]
     },
     "maxSeqSimToOriginal": 0.42,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Oppressing the stranger, the fatherless and the widow is listed right alongside idolatry, and so is sexual abuse inside families, including men forcing themselves on a sister and on a woman during her period (verses 10-11). God names these as crimes that defile a whole city, not private family matters to be hushed up. How a society treats people without protection reveals how it regards God, and today that means believing and protecting those who report abuse.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "a woman during her period",
+      "the fatherless and the widow"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
     "kjvQuote": []
    },
    {
@@ -594,14 +638,27 @@
       "the siege of jerusalem"
      ],
      "EverydayScripture": [
-      "the siege of jerusalem god",
-      "god gives ezekiel a parable"
+      "god gives ezekiel a parable",
+      "the siege of jerusalem god"
      ],
      "OriginalGuide": [
       "the siege of jerusalem"
      ]
     },
     "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "God tells Ezekiel he will take away the desire of his eyes with a stroke, and that evening his wife dies; he is then forbidden the normal public rites of mourning. This is one of the hardest moments in the prophets. The text says the LORD took her, but it never says she was being punished, and it offers no explanation beyond the sign itself: the people would soon lose the temple and their children and be too stunned to mourn properly (verses 21-24). The chapter does not hide that Ezekiel's calling cost him dearly, and calling her the desire of his eyes shows his love was real. Scripture elsewhere gives grief its full place, as when Jesus wept at a friend's tomb (John 11:35), so this command was a one-time prophetic sign, not a rule that believers should hide their sorrow.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "god tells ezekiel he will take away the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
    }
   ],
@@ -795,6 +852,24 @@
  },
  "32": {
   "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "The chapter is a funeral song over empires, picturing Egypt going down to join Assyria, Elam, Edom and others in the world of the dead. Hell in the KJV here renders Sheol, the grave or realm of the dead, and lying among the uncircumcised and the slain was an image of disgrace, like being denied an honorable burial. It is a judgment on violent empires that spread terror in the land of the living (verses 23-27), not a verdict on any ethnic group's worth; Jeremiah 9:25-26 shows God judging Judah alongside the uncircumcised nations. The poem does not describe life after death in detail, and Christians who draw on the New Testament hold differing views on the nature of final judgment. What it makes plain is that power built on terror ends in shame, which invites honesty about death and judgment rather than admiration for worldly glory.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "spread terror in the land of the living"
+     ],
+     "OriginalGuide": [
+      "that spread terror in the land of the living"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.12,
+    "kjvQuote": [
+     "terror in the land of the living"
+    ]
+   },
    {
     "field": "themes.summary",
     "index": 2,

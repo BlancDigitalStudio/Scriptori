@@ -1,1 +1,38 @@
-{}
+{
+ "2": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "11-13"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul urges Timothy to draw strength from Christ's grace, pass on what he learned to trustworthy people who can teach others, and accept hardship like a soldier, athlete and farmer.",
+    "Paul points to the risen Jesus, noting that though he is chained God's word is not, and cites a trustworthy saying about dying, enduring and Christ's faithfulness.",
+    "Paul tells Timothy to remind the church to avoid pointless word battles, to handle the truth carefully, to keep away from harmful talk, and to correct opponents with gentleness."
+   ],
+   "keyTakeaways": [
+    "Faith is handed on through chains of trusted people; each generation of believers carries a responsibility to invest in others who can in turn teach those who come after them.",
+    "Following Jesus involves endurance and focus, like a soldier, athlete or farmer who accepts hard work for a worthwhile result.",
+    "Circumstances can restrict a messenger but cannot imprison God's message.",
+    "Winning arguments is not the goal; patient, gentle teaching gives room for God to change hearts and free people from the devil's trap."
+   ],
+   "themes": [
+    {
+     "title": "Endurance",
+     "summary": "Paul calls Timothy to accept hardship and suffering as a dedicated soldier serving Christ Jesus."
+    },
+    {
+     "title": "Truth",
+     "summary": "A worker who wants God's approval handles the message of truth carefully and steers clear of worldly chatter, which spreads and leads people further into ungodliness."
+    },
+    {
+     "title": "Gentleness",
+     "summary": "The Lord's servant should avoid quarrels, be kind to everyone, teach well and remain patient with people who oppose him."
+    }
+   ]
+  }
+ }
+}

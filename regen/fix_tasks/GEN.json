@@ -1,1 +1,38 @@
-{}
+{
+ "21": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "9-14"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Exactly as promised, Sarah gives birth to Isaac when Abraham is a hundred, Abraham circumcises him on the eighth day, and Sarah says God has brought her laughter.",
+    "At Isaac's weaning feast Sarah demands that Hagar and Ishmael be sent away, and when they nearly die of thirst in the desert, God hears the boy and shows Hagar a well.",
+    "Abimelech asks Abraham for a sworn treaty, Abraham raises a dispute about a seized well, and they make a covenant at Beersheba, where Abraham calls on the everlasting God."
+   ],
+   "keyTakeaways": [
+    "Isaac's birth at the exact time God named shows that God's promises, however delayed, are fulfilled on his schedule.",
+    "Sarah's laughter changes from disbelief to joy, showing how God's faithfulness can transform the way we respond to his promises.",
+    "God heard the cry of a boy left under a bush and gave water to a despairing mother, showing his care for those cast out from the main story.",
+    "Abraham settled a conflict over a well by open conversation and a formal agreement, a practical example of resolving disputes honestly."
+   ],
+   "themes": [
+    {
+     "title": "Fulfillment",
+     "summary": "The LORD visits Sarah and does for her exactly what he had said he would do."
+    },
+    {
+     "title": "Provision",
+     "summary": "God opens Hagar's eyes to see a well, and she fills her water skin and gives her son a drink."
+    },
+    {
+     "title": "Joy",
+     "summary": "Sarah says God has made her laugh, and everyone who hears her news will laugh along with her."
+    }
+   ]
+  }
+ }
+}

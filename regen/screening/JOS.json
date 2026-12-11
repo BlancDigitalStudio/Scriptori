@@ -200,6 +200,20 @@
     },
     "maxSeqSimToOriginal": 0.19,
     "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "It is hard to read that men and women, young and old, were killed at Jericho, and the chapter does not hide it. The city was 'devoted' to the LORD, an ancient practice of handing a conquered place wholly over to God so that no one profited from it. Deuteronomy 20:16-18 ties this command to the Canaanites' religious practices, and Deuteronomy 9:4-5 insists Israel was not more righteous than they were; Genesis 15:16 pictures God waiting generations before judging. Scripture gives no reason why children shared that fate, and it is honest to say so. Christians differ on whether phrases like 'all that breathed' are literal or the sweeping victory language of ancient war reports, since Canaanites still live in the land in later chapters. Either way, this is a one-time command about one land, not a pattern for treating enemies, and Rahab's rescue shows the dividing line was trust in God, not ethnicity. When James and John wanted fire on a village, Jesus rebuked them (Luke 9:54-55). No one may use this chapter to justify violence against any people today.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "men and women young and old",
+      "devoted to the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.06,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -298,6 +312,19 @@
  },
  "9": {
   "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "The Gibeonites lied out of fear, and the outcome was mixed. Their lives were spared, but Joshua declared them cursed and made them permanent woodcutters and water carriers for the community and the altar. That is a form of forced servitude, and readers are right to find it uncomfortable. The chapter records it as Israel's response to being deceived, not as a command from God or an ideal. Yet the oath protecting them held for centuries: when Saul later killed Gibeonites, Scripture treats it as bloodguilt that brought famine on Israel (2 Samuel 21:1-2), and men of Gibeon later rebuild Jerusalem's wall alongside Israelites (Nehemiah 3:7). The lasting lesson is that promises made to outsiders and less powerful people must be kept, and their lives protected rather than exploited.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "woodcutters and water carriers for the community and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.07,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 0,
@@ -631,8 +658,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "east of the jordan",
-      "devoted to the lord"
+      "devoted to the lord",
+      "east of the jordan"
      ],
      "EverydayScripture": [
       "reuben gad and half of manasseh",

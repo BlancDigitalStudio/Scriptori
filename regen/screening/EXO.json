@@ -40,6 +40,19 @@
  "4": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Before Moses even reaches Egypt, God says he will harden Pharaoh's heart, and he warns that if Pharaoh will not release Israel, God's firstborn son, Pharaoh's own firstborn will die. Both lines trouble readers: was Pharaoh really free, and why should children suffer for a king's choices? Exodus says both that God hardened Pharaoh and that Pharaoh hardened himself (Exodus 8:15, Exodus 9:12) without explaining how these fit. Christians differ here: some stress God's sovereign choice, as Paul does in Romans 9:17-18, while others read the hardening as God confirming a path Pharaoh kept choosing. The warning answers a king who had ordered Hebrew baby boys thrown into the Nile (Exodus 1:22), yet the coming loss of Egyptian children is still grievous. It is honest to hold this as a hard question rather than explain it away.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "will harden pharaohs heart and he"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "When Moses keeps refusing, God grows angry but still supplies his brother Aaron, who is already on the way and will speak to the people for him.",
@@ -123,7 +136,21 @@
   ]
  },
  "9": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Here, for the first time, Exodus says plainly that the LORD hardened Pharaoh's heart (v12), and God tells Pharaoh he raised him up to display his power through all the earth (v16), words Paul later quotes in Romans 9:17. Yet the same chapter says that when the hail stopped, Pharaoh sinned further and hardened his own heart (v34). Some Christians read this as God's sovereign choice; others as God confirming a resolve Pharaoh had already shown through the earlier plagues. The text holds both without resolving them, and readers can admit that this is hard. It also records a warning before the hail that saved everyone who listened (v19-20). Scripture elsewhere says God takes no pleasure in the death of the wicked (Ezekiel 33:11), so this chapter reads best as a warning against hardening ourselves, not as proof that God is eager to destroy.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the lord hardened pharaohs heart"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -234,7 +261,24 @@
   ]
  },
  "17": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "After the battle, God has Moses record that he will wipe out the memory of Amalek, and Moses declares that the LORD will be at war with Amalek from generation to generation (v14, 16). A vow of war against a whole people across generations is troubling, and Deuteronomy 25:17-19 later turns it into a command to Israel, carried out with grim results in 1 Samuel 15. The reason Scripture gives is specific: Amalek attacked a fleeing people from behind, striking the exhausted and weak stragglers (Deuteronomy 25:18). The text treats this as judgment on one ancient nation's cruelty, not a verdict on any people's worth, and it does not explain why later generations were included. People have used the name Amalek to justify massacres; Christians have no warrant to cast any group today as an enemy to be erased, and Jesus tells his followers to love and pray for enemies (Matthew 5:44). Moses' altar still gives the credit for the victory to the LORD.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the lord will be at war",
+      "out the memory of amalek"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": [
+     "war with amalek from generation to generation"
+    ]
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -299,7 +343,24 @@
   ]
  },
  "20": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "The warning that God visits the sins of parents on children to the third and fourth generation (v5) sounds unjust to many readers. It is spoken to a people bound to God in covenant, where his jealousy is the protective, exclusive love of a spouse rather than petty envy. The verse names those who hate him, and it sets a few generations of consequences against mercy shown to thousands (v6), so mercy far outweighs judgment. Many interpreters read it as describing how idolatry in a household shapes the children who grow up in it, rather than God declaring children guilty for what their parents did; Ezekiel 18:20 insists that each person answers for their own sin. If you come from a family marked by harm, this verse is not a sentence on you. It is a call to take seriously how our choices affect those after us, and a reminder that patterns can be broken.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to the third and fourth generation"
+     ],
+     "EverydayScripture": [
+      "children to the third and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -308,6 +369,19 @@
  },
  "21": {
   "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "These laws regulate a slavery that already existed, largely Hebrews bound to service by debt, and they are hard to read. A freed servant had to leave behind a wife the master had given him and their children (v4); a father could sell his daughter (v7); and a master whose beaten slave survived a day or two went unpunished because the slave was his money (v21). The law also set limits unusual in its world: release after six years, freedom for a lost eye or tooth (v26-27), punishment for killing a slave (v20), and guaranteed food, clothing and marital rights for the sold daughter (v10-11). Still, it treats servants as property and never explains why. Christians do not reproduce this, because Scripture grounds every person's worth in the same Maker (Job 31:13-15) and calls a slave a beloved brother (Philemon 1:16). Today that means refusing to profit from forced or exploited labor.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "food clothing and marital rights"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   },
    {
     "field": "intro",
     "index": 0,
@@ -329,7 +403,21 @@
   ]
  },
  "22": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Verses 16-20 are among the hardest here. A man who seduced an unengaged young woman had to pay the bride-price and marry her unless her father refused (v16-17). This protected her future in a world where she could be left unmarriageable and poor, yet the case is settled between men and her own wishes are not mentioned. Sorcery, sex with animals and sacrifice to other gods carried death (v18-20), because Israel's civil law treated betrayal of the covenant as a threat to the whole nation. The line about not letting a witch live was later used to justify witch hunts that killed many innocent people, mostly women. It was a sentence for Israel's own courts, never a license for accusations or mobs. In the New Testament, people who had practiced magic responded by repenting and burning their books (Acts 19:18-19), not by being executed. The lasting principles are protecting the vulnerable and renouncing occult power, never hunting people down.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "pay the bride price and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -532,7 +620,24 @@
   ]
  },
  "34": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "God's forgiveness does not erase his justice: he forgives wrongdoing yet will not call the guilty innocent (v7). The same verse says he visits the sins of parents on children to the third and fourth generation, which can sound like inherited guilt. Spoken right after the golden calf, it warns that a people's unfaithfulness leaves effects their children will have to live with, while God's mercy reaches thousands. Scripture elsewhere is clear that children are not put to death for their parents' sins (Deuteronomy 24:16). For Christians, Jesus' death on the cross is where that mercy and justice are seen together most fully, and where patterns passed down in families can be broken.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to the third and fourth generation"
+     ],
+     "EverydayScripture": [
+      "children to the third and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

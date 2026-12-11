@@ -115,15 +115,6 @@
  "4": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "A person with a messy past can become a powerful witness; the woman's simple invitation to come and see brought her whole town to meet Jesus.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.45,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "Verse 50 shows the official taking Jesus at his word that his son would live and setting off home before seeing any proof.",
@@ -152,10 +143,16 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Jesus noticed a man who had been waiting for decades with no one to help him, a sign that he sees the people everyone else steps past.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.47,
+    "text": "Jesus noticed a man who had waited thirty-eight years with no one to help him into the pool, a sign that he sees the people everyone else steps past. When Jesus later tells him to sin no more lest something worse happen (v14), the text does not say the illness was caused by sin, and in John 9:3 Jesus rejects that assumption about a blind man. The warning points to something worse than any illness, not to a rule that sickness is punishment.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "who had waited thirty eight years with no one to help him",
+      "man who had waited thirty eight years with no one to help",
+      "a man who had waited thirty eight years with no one to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    },
    {
@@ -437,7 +434,27 @@
   ]
  },
  "12": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "John says many could not believe, quoting Isaiah's words that God blinded their eyes and hardened their heart (v39-40, from Isaiah 6:10). Readers rightly ask whether God keeps people from faith. John places this after people had already seen many signs and refused (v37), and in the same chapter Jesus says he will draw all people to himself (v32) and came not to judge the world but to save it (v47). Christians differ on how God's hardening relates to human choice, and the text does not fully explain it. John then notes that many leaders believed but kept quiet to protect their standing (v42-43), so the warning turns toward us: refusing the light we have been given dulls our sight, and loving human approval can silence real faith.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "to judge the world but to save it"
+     ],
+     "EverydayScripture": [
+      "to judge the world but to save"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.07,
+    "kjvQuote": [
+     "came not to judge the world but to save",
+     "blinded their eyes and hardened their heart"
+    ]
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Devotion"
   ],
@@ -500,6 +517,31 @@
     },
     "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "When Thomas asked for directions, Jesus answered that he himself is the way, the truth and the life, and that no one comes to the Father except through him (v6). Many hear this as arrogant or as dismissing people of other faiths. In context Jesus is comforting frightened friends the night before his death: the way to the Father is not a technique or a religious system but a person, and seeing him is seeing what the Father is like (v9). Most Christians hold that salvation comes only through Christ, as Acts 4:12 also says, but they differ on what this means for people who never clearly heard of him, a question Romans 2:14-16 bears on. The claim calls for humility rather than contempt: Christians commend Jesus as God's gift, not their own achievement, and are told to explain their hope with meekness (1 Peter 3:15).",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "no one comes to the father except through",
+      "the truth and the life"
+     ],
+     "EverydayScripture": [
+      "is the way the truth and the life and that no one",
+      "no one comes to the father except through",
+      "to the father except through him"
+     ],
+     "OriginalGuide": [
+      "he himself is the way the truth and the life",
+      "the way to the father"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.13,
+    "kjvQuote": [
+     "the way the truth and the life"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],

@@ -55,7 +55,24 @@
   ]
  },
  "4": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Jael's killing of Sisera is shocking: she welcomes him in, gives him milk and a blanket, then drives a tent peg through his head while he sleeps. Her household had been at peace with Sisera's king (verse 17), so it also breaks the ancient expectations of hospitality. The narrator never explains her motives, though Deborah had said Sisera would fall to a woman (verse 9), and Deborah's song later praises her (Judges 5:24). Sisera was the general who had crushed Israel for twenty years. Readers can see God working through an unexpected outsider while still feeling the moral jolt of deception and killing; the story describes an act of war, not a model for treating guests or enemies.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "tent peg through his"
+     ],
+     "EverydayScripture": [
+      "a tent peg through his"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.06,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -152,7 +169,24 @@
   ]
  },
  "8": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Gideon's later years show a leader God had used turning harsh and self-serving. He tore the flesh of Succoth's elders with thorns and killed the men of Penuel, fellow Israelites who had refused his tired troops bread; he turned captured gold into an ephod that became a snare to his own household; and he took many wives plus a concubine, whose son Abimelech would bring ruin on the family. The narrator records all this without approval and lets the next chapter show the cost. Deuteronomy 17:17 had warned Israel's rulers not to multiply wives or gold. Past usefulness to God never excuses cruelty, revenge, or treating women as signs of status.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "and killed the men of"
+     ],
+     "OriginalGuide": [
+      "gold into an ephod that"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.13,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -266,7 +300,22 @@
   ]
  },
  "15": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Samson's bride was handed to another man by her father without her say, and when Samson burned the Philistines' fields in revenge, the Philistines burned her and her father alive. She never speaks; she suffers for quarrels between men. Samson then answers with a slaughter and later explains himself simply: as they did to me, so I did to them. The narrator records this cycle of payback without praising it. Even when the Spirit of the LORD empowers Samson against Israel's oppressors, that does not make his personal grudges righteous; God can use a deliverer without approving his motives. Scripture later tells believers not to take revenge but to leave judgment with God (Romans 12:19). The chapter is a sober picture of how retaliation spreads until the weakest people pay the highest price, and a reason to break such cycles rather than feed them.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "burned her and her father",
+      "the spirit of the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.1,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Dependence"
   ],
@@ -354,6 +403,22 @@
  "19": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "This chapter does not soften the violence done to this woman, and it should not be read quickly. She was a concubine, a secondary wife with fewer rights, and she is never named or allowed to speak. Her host offered her and his own daughter to the mob, her husband pushed her out, and men of Gibeah raped and abused her all night. The narrator records these acts to expose them, not to approve them; the chapter is framed by the reminder that Israel had no king, and the prophet Hosea later uses 'the days of Gibeah' as shorthand for deep corruption (Hosea 9:9). Israel's own law treated a woman forced by a man as innocent, with no guilt in her (Deuteronomy 22:25-26). Scripture names evil plainly so we see how deep sin runs, grieve it, and refuse to treat anyone as disposable. Today that means believing and protecting people who are harmed, never blaming them, and never treating anyone's safety as the price of protecting someone else.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "israel had no king and"
+     ],
+     "OriginalGuide": [
+      "raped and abused her all night"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.13,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "The old man welcomes the travelers, promises to meet all their needs, and urges them not to spend the night in the open square.",
@@ -401,7 +466,21 @@
   ]
  },
  "21": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "To fix a problem caused by their own oath, Israel's leaders massacred the town of Jabesh-gilead, including women and children, kept four hundred young women alive to hand to Benjamin, and then told the Benjamites to seize dancing girls at Shiloh. No woman's consent is asked, and no word from God approves any of it; these are human schemes, and the book's last line judges the whole era as everyone doing what was right in their own eyes. The chapter is troubling precisely because it shows God's people committing mass killing and abduction while still holding religious assemblies. Israel's law itself made kidnapping a person a capital crime (Exodus 21:16). Readers should see this as an account of what happens when people stop listening to God, not a pattern for treating women as a solution to men's problems. It calls Christians to defend the vulnerable and to speak up for those who have no voice (Proverbs 31:8-9).",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "what was right in their own eyes"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.1,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Rash Oaths"
   ],

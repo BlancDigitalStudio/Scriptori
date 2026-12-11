@@ -79,8 +79,8 @@
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "a female goat or lamb",
-      "in each case the priest"
+      "in each case the priest",
+      "a female goat or lamb"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -102,8 +102,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "bring two doves or",
-      "cannot afford a lamb"
+      "cannot afford a lamb",
+      "bring two doves or"
      ],
      "EverydayScripture": [
       "who cannot afford a lamb"
@@ -388,6 +388,20 @@
  },
  "25": {
   "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "This chapter lets Israel buy slaves from surrounding nations and from foreigners living in the land, keep them for life and pass them on to their children (v44-46), while a fellow Israelite who falls into debt must be treated as a hired worker and go free at the Jubilee (v39-43). The protection is plainly unequal, and the text does not soften that. Its stated reason covers only Israel: God freed them from Egypt, so they are his servants and must not be sold as slaves (v42, 55). It never explains why that reasoning stops at Israel's borders, and readers should not invent an explanation. The same law tells Israel to love the foreigner as yourself (Leviticus 19:34), and the New Testament condemns those who kidnap people to sell them (1 Timothy 1:10) and makes slave and free one in Christ (Galatians 3:28). Christians do not reproduce this practice, because God's care for the oppressed reaches every person made in his image. Power over others should never become permission to exploit them; it calls for compassion and respect for each person's worth.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "must not be sold as slaves",
+      "be treated as a hired worker"
+     ]
+    },
+    "maxSeqSimToOriginal": 0,
+    "kjvQuote": []
+   },
    {
     "field": "intro",
     "index": 0,

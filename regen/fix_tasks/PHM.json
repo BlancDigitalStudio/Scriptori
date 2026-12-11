@@ -1,1 +1,38 @@
-{}
+{
+ "1": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "15-17, 21"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Writing from prison with Timothy, Paul greets Philemon and the church meeting in his home, thanking God for Philemon's love and faith that have refreshed fellow believers.",
+    "Instead of giving orders, Paul appeals out of love for Onesimus, who had left Philemon's household, became a believer through Paul, and is now truly useful.",
+    "Paul asks Philemon to welcome Onesimus as he would Paul himself, offers to pay any debt, expresses confidence he will do even more, and sends greetings."
+   ],
+   "keyTakeaways": [
+    "Paul had the standing to give orders but chose to appeal, because goodness that is pressed out of someone is worth less than goodness freely given. Healthy influence invites and respects the other person's choice.",
+    "The gospel can change a person's story; Onesimus, once considered useless, became valuable to Paul and to Philemon.",
+    "Paul's offer to cover Onesimus's debt pictures what reconciliation sometimes requires: someone willing to absorb the cost.",
+    "A generous believer can refresh the hearts of others, and that kind of love brings joy and encouragement to everyone around."
+   ],
+   "themes": [
+    {
+     "title": "Reconciliation",
+     "summary": "Paul urges Philemon to take Onesimus back no longer merely as a servant but as a dearly loved brother."
+    },
+    {
+     "title": "Free Choice",
+     "summary": "Though Paul could have commanded in Christ's name, he chooses a loving appeal and refuses to act without Philemon's consent, so that any kindness is willing rather than forced."
+    },
+    {
+     "title": "Substitution",
+     "summary": "Paul tells Philemon to charge any wrong or debt owed by Onesimus to Paul's own account, promising to repay it himself."
+    }
+   ]
+  }
+ }
+}

@@ -135,3 +135,13 @@ Would a skeptic see reasoning rather than cherry-picking? Can a newcomer follow 
 
 ## When you finish
 Reply with at most 10 lines: the range audited, the number of chapters and items changed, the topics, and any flags.
+
+## Similarity fix pass (only when you are given a list of flagged items)
+Automated screening found that each listed item shares a run of wording with a restricted source: a modern Bible
+translation, a commentary or the old study guide. You are not shown the matching text. For each item:
+- Run `controversy.py show` for the chapter, read the KJV chapter, and `ref` any cross-reference you keep.
+- Rewrite the WHOLE item in fresh sentences. Keep its substance, reasoning, structure, cross-references and owner points,
+  but change the wording of every sentence, not just a few words.
+- Describe verses in your own plain words instead of reciting them. Avoid the familiar phrasings of modern translations
+  that you may remember (for example their renderings of famous verses). Avoid long KJV quotations too.
+- Save with `"audited": "<ch>-<ch>"` and `kjvRead: true`, using the same field and index. Don't touch other items.

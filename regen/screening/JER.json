@@ -40,13 +40,13 @@
       "as a prophet to the nations"
      ],
      "EverydayScripture": [
-      "a prophet to the nations",
-      "god tells jeremiah that he"
+      "god tells jeremiah that he",
+      "a prophet to the nations"
      ],
      "OriginalGuide": [
       "god tells jeremiah that he knew",
-      "and set him apart before birth",
-      "as a prophet to the nations"
+      "as a prophet to the nations",
+      "and set him apart before birth"
      ]
     },
     "maxSeqSimToOriginal": 0.64,
@@ -353,7 +353,21 @@
   ]
  },
  "13": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "God asks whether an Ethiopian (a man from Cush, south of Egypt) can change his skin or a leopard its spots, and compares this to people long trained in doing wrong trying to do good. Both examples are about what cannot be changed by willpower; the verse does not say dark skin is bad, and Scripture never treats skin color as a mark of sin. The verse has sometimes been twisted to support racist ideas, which misreads it entirely. Later in this same book an Ethiopian, Ebed-melech, risks his position to rescue Jeremiah (Jeremiah 38:7-13), and in Acts 8:27-38 an Ethiopian official is welcomed and baptized. The real warning concerns habit: wrongdoing repeated long enough becomes very hard to undo on our own. That is a reason to take sin seriously early, and to look to God, who promises his people a new heart in Jeremiah 24:7 and 31:33, rather than to self-improvement alone.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "change his skin or a leopard its spots"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.15,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Pride"
   ],
@@ -491,7 +505,21 @@
   ]
  },
  "18": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "The potter scene shows God's freedom over his people, but the explanation that follows is conditional: if a nation he has warned turns from its evil, he will hold back the disaster, and if a nation he planned to bless turns to evil, he will withdraw the good (verses 7-10). God's warnings here are not fixed fate; they are calls to respond, and Judah is urged to change its ways (verse 11). Paul later uses the potter and clay in Romans 9:20-21 to defend God's freedom in showing mercy. Christians disagree about how God's choosing and human response fit together, partly because passages like these stress both. This chapter at least makes clear that Judah's response really mattered.",
+    "risk": "elevated",
+    "matches": {
+     "OriginalGuide": [
+      "from its evil he will hold back the disaster"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.24,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -639,14 +667,18 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Leadership is a trust from God, and those who neglect or scatter the people in their care answer to him for it.",
-    "risk": "needs_review",
+    "text": "God pronounces woe on Judah's shepherds, its rulers and leaders, for scattering and neglecting the people in their care, and he promises to gather the flock himself and give them shepherds under whom they will no longer be afraid (verses 1-4). He then names prophets and priests who commit adultery, live by lies, and strengthen the hands of evildoers so that no one turns from wrong (verses 11, 14). The chapter does not treat a leader's misconduct as a private matter or as something to cover up for the sake of the institution; it is a betrayal of the vulnerable that God himself will judge. Jesus uses the same shepherd picture in John 10:11-13, contrasting the good shepherd who lays down his life with the hired hand who abandons the sheep. People harmed by leaders can see here that God sides with the scattered flock, and churches today are right to hold leaders accountable rather than shield them.",
+    "risk": "elevated",
     "matches": {
+     "NIV": [
+      "strengthen the hands of evildoers so that no one turns from",
+      "they will no longer be afraid"
+     ],
      "OriginalGuide": [
       "the people in their care"
      ]
     },
-    "maxSeqSimToOriginal": 0.38,
+    "maxSeqSimToOriginal": 0.09,
     "kjvQuote": []
    }
   ],
@@ -693,7 +725,21 @@
   ]
  },
  "25": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "The cup of God's anger that Jeremiah carries to nation after nation (verses 15-29) ends in a picture of the slain lying across the earth, unburied and unmourned (verse 33). Readers are right to find this disturbing, and the chapter does not soften it. It is prophetic poetry about the wars Babylon would bring across the ancient world, and it ties judgment to conduct: God says he will repay nations according to the work of their hands (verse 14) and will plead his case with all humanity (verse 31). It also begins with Jerusalem itself (verses 18, 29), so no one can treat it as a judgment meant only for outsiders, and it gives no one permission to wage war in God's name. The same cup image returns when Jesus in Gethsemane asks his Father to let this cup pass from him (Matthew 26:39), and Christians see his willingness to drink it as central to how God deals with sin. The fitting response here is sober self-examination and lament, not satisfaction at anyone's ruin.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the work of their hands"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.06,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -797,12 +843,12 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "israel and judah back",
-      "back to the land"
+      "back to the land",
+      "israel and judah back"
      ],
      "EverydayScripture": [
-      "god tells jeremiah to",
-      "back to the land"
+      "back to the land",
+      "god tells jeremiah to"
      ],
      "OriginalGuide": [
       "god tells jeremiah to write"
@@ -1007,8 +1053,8 @@
       "ask jeremiah to pray for"
      ],
      "OriginalGuide": [
-      "to obey whatever god",
-      "ask jeremiah to pray"
+      "ask jeremiah to pray",
+      "to obey whatever god"
      ]
     },
     "maxSeqSimToOriginal": 0.4,

@@ -560,7 +560,7 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Following the Lamb wherever he goes is presented as the defining mark of his people, emphasizing ongoing loyalty rather than a one-time decision.",
+    "text": "Following the Lamb wherever he goes is presented as the defining mark of his people. The description of the 144,000 as men not defiled with women, because they are virgins, can sound as if women or sex were unclean. The image draws on soldiers keeping apart from sexual relations before a holy mission (1 Samuel 21:4-5) and on the Bible's frequent use of sexual unfaithfulness as a picture of idolatry, which this same chapter applies to Babylon in verse 8. Many interpreters therefore read it as a symbol of undivided loyalty for the whole redeemed people, women included, rather than a verdict on women or on marriage, which Scripture calls honorable (Hebrews 13:4). The lasting point is wholehearted faithfulness to Christ.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -570,7 +570,7 @@
       "the lamb wherever he goes"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.11,
     "kjvQuote": []
    },
    {
@@ -687,6 +687,23 @@
      ]
     },
     "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "In verse 16 the beast's allies turn on the woman Babylon, strip her, eat her flesh and burn her. The image is deliberately shocking and can be painful to read, especially for anyone who has suffered violence. The chapter itself says the woman stands for a great city that ruled over the kings of the earth (v18), most likely Rome in John's day, though interpreters differ. The prophets used similar language for powerful cities whose trade and idolatry were pictured as prostitution (Nahum 3:4-5). The point is that empires built on exploitation and rebellion against God end up devouring themselves. The picture concerns a power system, not how any woman should be treated, and it can never be used to excuse humiliating or harming women.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "eat her flesh and burn her",
+      "over the kings of the earth"
+     ],
+     "OriginalGuide": [
+      "the kings of the earth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.09,
     "kjvQuote": []
    },
    {
@@ -981,8 +998,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "gods servants see his face",
-      "and the tree of life"
+      "and the tree of life",
+      "gods servants see his face"
      ]
     },
     "maxSeqSimToOriginal": 0.44,

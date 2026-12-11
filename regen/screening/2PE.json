@@ -13,6 +13,22 @@
  "2": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Knowing the truth carries responsibility. Peter's sharpest words, that it would have been better never to have known the way of righteousness, are aimed at teachers who heard the gospel and then turned it into a cover for exploiting others. Christians differ over whether a genuine believer can finally fall away or whether such people were never truly changed, part of a long debate about perseverance. Either way, this is not a verdict on someone who doubts, keeps struggling with a sin, or fears they have gone too far. Peter himself denied Jesus and was restored (John 21:15-17), and he writes that the Lord is patient, not wanting anyone to perish (2 Peter 3:9).",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to have known the way of righteousness",
+      "not wanting anyone to perish"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.07,
+    "kjvQuote": [
+     "to have known the way of righteousness"
+    ]
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "The accounts of Noah and righteous Lot support Peter's conclusion that the Lord is fully able to pull the godly out of temptation while holding the unjust for judgment.",

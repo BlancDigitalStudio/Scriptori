@@ -1,1 +1,74 @@
-{}
+{
+ "10": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "refs": "26-31, 39"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Animal sacrifices repeated every year could never remove sin, and quoting Psalm 40, the writer shows that Christ came to do God's will and made believers holy by one offering of his body.",
+    "Because Jesus opened a new and living way into God's presence, believers are urged to draw near, hold firmly to their hope, spur one another to love, and keep meeting together.",
+    "After a sober warning about deliberate sin, the writer reminds readers how joyfully they once endured suffering and urges them to keep their confidence and not draw back."
+   ],
+   "keyTakeaways": [
+    "Christ's single offering is described as complete; believers do not need to keep paying for their sins, because he sat down after finishing the work.",
+    "Faith in Christ invites people to come close to God with confidence, not to stand at a nervous distance hoping they have done enough.",
+    "Gathering with other believers is presented as a way to encourage one another, not a mere habit, which matters all the more as the day of the Lord draws near.",
+    "Remembering how God sustained us through past hardships can strengthen us to keep going, since endurance is needed to receive what God promised."
+   ],
+   "themes": [
+    {
+     "title": "Finished Work",
+     "summary": "After offering a single sacrifice for sins that lasts forever, Christ sat down at God's right hand."
+    },
+    {
+     "title": "Christian Community",
+     "summary": "Believers should think about how to stir each other toward love and good deeds, not giving up on meeting together."
+    },
+    {
+     "title": "Patient Confidence",
+     "summary": "Readers who once endured a hard struggle and lost their belongings with joy are told to keep their confidence, since patience is needed before the promise arrives."
+    }
+   ]
+  }
+ },
+ "12": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "5-11"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Surrounded by so many examples of faith, believers are told to drop every weight and clinging sin and run their race patiently, looking to Jesus, who endured the cross.",
+    "Hardship is explained as a father's training that shares his holiness and brings peaceful fruit, followed by calls to pursue peace, avoid bitterness, and not trade away what is precious as Esau did.",
+    "The writer contrasts the terrifying scene at Mount Sinai with the joyful gathering at the heavenly Jerusalem around Jesus, and warns readers not to turn away from the God who speaks."
+   ],
+   "keyTakeaways": [
+    "The Christian life is pictured as a long-distance race, which means patience and steady endurance matter more than short bursts of enthusiasm.",
+    "When we grow weary, considering how Jesus endured hostility for a joy beyond the cross can renew strength to keep going.",
+    "Bitterness is pictured as a root that can spread and poison many, so unresolved resentment is a community concern, not just a private one.",
+    "God's grace does not make him casual; the chapter ends by calling for reverent worship because he is a consuming fire."
+   ],
+   "themes": [
+    {
+     "title": "Endurance",
+     "summary": "With so many witnesses around them, believers should shed every burden and clinging sin and run their race with patience."
+    },
+    {
+     "title": "Fatherly Discipline",
+     "summary": "Earthly fathers corrected children for a short time as they saw fit, but God disciplines for our good; it is painful at first but later brings a harvest of righteousness."
+    },
+    {
+     "title": "Reverent Worship",
+     "summary": "Since believers are receiving a kingdom that cannot be shaken, they are called to serve God acceptably with reverence, while created things that can be shaken are removed."
+    }
+   ]
+  }
+ }
+}

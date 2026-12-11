@@ -20,8 +20,8 @@
       "elisha asks for a double"
      ],
      "OriginalGuide": [
-      "taken up in a whirlwind",
-      "the jordan with elijahs cloak"
+      "the jordan with elijahs cloak",
+      "taken up in a whirlwind"
      ]
     },
     "maxSeqSimToOriginal": 0.35,
@@ -190,7 +190,24 @@
   ]
  },
  "9": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "The bloodshed in this chapter is hard to read. A prophet anoints Jehu and commissions him to strike Ahab's house as God's judgment for murdering the LORD's prophets and Naboth's family, killings Jezebel had led (1 Kings 18:4). The text presents this as judgment on a royal house that shed innocent blood, not as a model for personal revenge, so we can leave justice in God's hands (Romans 12:19). Yet Jehu was not given a blank check: about a century later God said he would avenge the blood of Jezreel on Jehu's own house (Hosea 1:4), which many read as a verdict on how far Jehu's violence went. The \"whoredoms\" Jehu names most likely refer to Jezebel's idol worship, which the prophets often described as unfaithfulness. She is condemned for murder and idolatry, not for being a foreigner or for painting her eyes, and her name should never be used as a weapon to shame women.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "yet jehu was not"
+     ],
+     "OriginalGuide": [
+      "anoints jehu and commissions him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.09,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -211,6 +228,23 @@
      ]
     },
     "maxSeqSimToOriginal": 0.37,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Jehu's purge is one of the bloodiest episodes in Kings: seventy of Ahab's sons beheaded by their own guardians, forty-two relatives of Judah's king killed at a pit, and Baal's worshippers lured into a fake festival and cut down. The LORD commends Jehu for carrying out the judgment announced against Ahab's house (v30), yet the same passage says he did not follow God's law with his whole heart, and Hosea later announced that God would avenge the blood of Jezreel on Jehu's own house (Hosea 1:4). Many readers conclude that Jehu carried out a sentence God had pronounced while going beyond it in cruelty, deceit and self-interest; the text does not draw every line for us. His boast, \"see my zeal for the LORD,\" stands as a warning. Religious language does not make violence holy, and Jesus said his kingdom does not advance by his servants fighting (John 18:36).",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "see my zeal for the lord",
+      "avenge the blood of"
+     ],
+     "OriginalGuide": [
+      "follow gods law with"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.13,
     "kjvQuote": []
    },
    {
@@ -461,6 +495,24 @@
  "19": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Mocking God is never a small thing. Sennacherib, whose armies had laid waste nation after nation, thought he was insulting one more small kingdom's god, but the LORD treated his boasting as an attack on himself. The answer came that night, when the angel of the LORD struck 185,000 in the Assyrian camp. Readers may rightly feel the weight of that number, since many were ordinary soldiers serving an empire's ambitions. The text presents it as God rescuing a besieged city and judging a brutal empire, not as a pattern for believers to seek their enemies' deaths; God says elsewhere that he takes no pleasure in the death of the wicked (Ezekiel 33:11).",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the angel of the lord",
+      "in the assyrian camp"
+     ],
+     "OriginalGuide": [
+      "the angel of the lord struck",
+      "in the assyrian camp"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.22,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "The night after the LORD promises to defend Jerusalem, his angel strikes 185,000 in the Assyrian camp, and Sennacherib returns to Nineveh.",
@@ -499,7 +551,22 @@
   ]
  },
  "21": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "God's announcement that he would wipe Jerusalem like a dish is severe, and it would fall on people not yet born when Manasseh reigned. The text names Manasseh as the turning point: he burned his own son, filled Jerusalem with innocent blood, and led the people into worse evil than the nations before them. But it also says the people followed him and had been provoking God since the exodus, so the judgment falls on a community that shared the guilt, not on individuals for one ancestor's sin; the prophets insisted that each person answers for their own wrongdoing (Ezekiel 18:20). Chronicles adds that Manasseh himself later humbled himself and was heard (2 Chronicles 33:12-13), a reminder that judgment announced on a nation did not shut the door on anyone who turned back.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "filled jerusalem with innocent blood and",
+      "shut the door on"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.09,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -522,8 +589,8 @@
       "finds the book of the law"
      ],
      "OriginalGuide": [
-      "the book of the law in the",
-      "hilkiah finds the book of the law"
+      "hilkiah finds the book of the law",
+      "the book of the law in the"
      ]
     },
     "maxSeqSimToOriginal": 0.44,
@@ -584,6 +651,19 @@
     "risk": "needs_review",
     "matches": {},
     "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Josiah's reform was thorough and, in places, violent. He burned idols, defiled altars with human bones, wrecked the site where children were burned to Molech, and in the former northern kingdom killed the priests of the high places on their own altars. Readers may wince at that. The text reports it as Josiah enforcing the covenant book's severe laws against leading Israel to other gods (Deuteronomy 13:6-9), in a kingdom where worship and government were bound together. It is not a pattern for Christians, whom Jesus told to put away the sword (Matthew 26:52). The \"sodomites\" of verse 7 are generally understood as people serving at the pagan shrine as cult prostitutes, not as a description of sexual orientation, and the verse should not be used as a label against anyone. The lasting point is that real change means removing what competes with God, not only adding good things.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the priests of the high places"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
     "kjvQuote": []
    },
    {

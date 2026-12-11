@@ -27,6 +27,19 @@
  "2": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "The resurrection sits at the center of Peter's message, which he presents as God's verdict on Jesus that overturns the judgment of those who crucified him. Peter holds two claims together without resolving them: Jesus was handed over by God's settled plan and foreknowledge, and those who killed him acted wickedly and are responsible (v23). Christians differ on how God's plan and human choices fit together, and the text does not explain it. Peter is a Jew speaking to a Jerusalem crowd weeks after the crucifixion, and he calls them to repent and promises forgiveness to them and their children (v38-39). His words offer no ground for the later habit of blaming the Jewish people as a whole for Jesus' death.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "calls them to repent and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.14,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "Asked by the troubled crowd what to do, Peter tells each person to turn from sin and be baptized in Jesus' name for forgiveness.",
@@ -140,6 +153,22 @@
      ]
     },
     "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Stephen accuses his hearers of resisting the Holy Spirit just as their ancestors rejected Moses and persecuted the prophets (v39-43, 51-53). His words are fierce, but they come from a Jew speaking to his own people in the tradition of Israel's prophets, who criticized the nation from within; Israel's own prayer in Nehemiah 9:26 confesses that the people killed the prophets God sent. Later Christians turned speeches like this into contempt for Jews in general, which misreads them. Stephen's warning targets something any religious community can do: cling to holy places and traditions while missing what God is actually doing among them. The council answered him with a mob stoning rather than a fair verdict (v57-58), showing how religious zeal can turn violent when it feels threatened. Outward devotion does not guarantee an open heart, for Christians any more than for anyone else.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the holy spirit just as"
+     ],
+     "OriginalGuide": [
+      "accuses his hearers of resisting the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
     "kjvQuote": []
    }
   ],

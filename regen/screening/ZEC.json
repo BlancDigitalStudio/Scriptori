@@ -378,7 +378,21 @@
   ]
  },
  "11": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "The prophet acts out God's role as shepherd of a flock already being sold and slaughtered by its owners (v4-5). He cares first for the poor of the flock (v7), but when the people loathe him he gives them up with stark words: let the dying die and let the rest devour one another (v9). That is hard to read. It describes judgment as God handing a people over to the leaders and violence they chose, not as indifference to suffering, and it is not a pattern for anyone to abandon the vulnerable. What follows proves the point: rejecting a good shepherd leads to a worthless one who ignores the lost, the young and the wounded (v16). Communities should weigh carefully whose leadership they welcome and whom it leaves behind.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "let the dying die and"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.11,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -411,8 +425,8 @@
      ],
      "OriginalGuide": [
       "god pours out a spirit of grace and",
-      "people look on the one they pierced",
-      "look on the one they pierced and"
+      "look on the one they pierced and",
+      "people look on the one they pierced"
      ]
     },
     "maxSeqSimToOriginal": 0.44,

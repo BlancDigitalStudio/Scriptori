@@ -171,6 +171,21 @@
     },
     "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Verse 17 says the wicked, and all the nations that forget God, will be turned into hell. The Hebrew word is Sheol, the grave or realm of the dead, so the line first means that God brings arrogant oppressors down to death; it does not lay out the details of eternal punishment, and Christians differ on how such verses relate to later teaching about final judgment. The line can still sound like a threat over whole peoples. Its setting, though, is oppression: the very next verse sets it against the poor and needy these nations crushed, and to 'forget God' here means living as if no one will hold the powerful to account. God makes himself known by judging fairly (v16), and he takes no pleasure in anyone's death but wants the wicked to turn and live (Ezekiel 18:23). The psalm gives no one grounds to write off another nation; it calls every reader to remember God and stand with those being trampled.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "all the nations that forget god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
+    "kjvQuote": [
+     "and all the nations that forget god"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -215,8 +230,8 @@
       "like a bird to"
      ],
      "OriginalGuide": [
-      "like a bird to the",
-      "foundations seem to be crumbling"
+      "foundations seem to be crumbling",
+      "like a bird to the"
      ]
     },
     "maxSeqSimToOriginal": 0.28,
@@ -813,7 +828,24 @@
   ]
  },
  "35": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "In verses 4-8 and 26 the psalmist asks God to chase, shame and trip up his enemies and to let them fall into the very pit they dug. Prayers like this can be unsettling, especially beside Jesus' call to love enemies. Context matters: this is someone falsely accused and hunted without cause (v7, v11, v19), who had fasted and mourned for these same people when they were sick (v13-14). He does not plot revenge; he asks God, the fair judge, to defend the weak against those too strong for them (v10). Paul likewise tells believers not to avenge themselves but to leave room for God's justice (Romans 12:19). Such prayers give wronged people words for real anger without acting on it. They never justify cruelty, and they stand alongside the call to do good even to those who hate us (Luke 6:27-28).",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "those too strong for them"
+     ],
+     "EverydayScripture": [
+      "the psalmist asks god to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.07,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -1307,6 +1339,31 @@
  "58": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Verses 6-10 are among the fiercest words in the Psalms: the psalmist asks God to break the teeth of the wicked, wishes them to vanish like a stillborn child, and pictures the righteous washing their feet in their blood. These images can shock, and the stillbirth picture may hurt anyone who has lost a pregnancy. The target, though, is specific: rulers and judges who weigh out violence instead of justice (v1-2). These prayers express a longing that evil will not have the last word, and they hand judgment to God rather than taking it into one's own hands, so that people see there truly is a God who judges the earth (v11). They are the cry of victims of corrupt power, not a model for speaking about personal enemies; Jesus, when abused, entrusted himself to the one who judges justly (1 Peter 2:23). Readers can pray against abusive power and long for justice while refusing to delight in anyone's downfall (Proverbs 24:17).",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "is a god who judges the earth",
+      "break the teeth of the wicked",
+      "like a stillborn child"
+     ],
+     "EverydayScripture": [
+      "god who judges the earth",
+      "the psalmist asks god to",
+      "is a god who judges",
+      "words in the psalms"
+     ],
+     "OriginalGuide": [
+      "there truly is a god who judges the earth",
+      "asks god to break the teeth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.14,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "Seeing wrongdoers answer for their crimes leads onlookers to say that the righteous do receive a reward and that a God exists who judges on earth.",
@@ -1548,6 +1605,21 @@
     },
     "maxSeqSimToOriginal": 0.3,
     "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Verses 22-28 ask God to turn his enemies' table into a trap, darken their eyes, empty their homes and blot them out of the book of the living. These are among the harshest prayers in Scripture, and readers are right to be troubled by them. The speaker has been mocked, falsely accused and given vinegar for his thirst, and he is especially angry that his attackers taunt people God has already wounded (v26). He hands these harsh prayers to God rather than carrying them out himself; Scripture lets anger be spoken honestly while leaving judgment in God's hands. The gospels recall this psalm at Jesus' cross (John 19:29), yet Jesus prayed there for the forgiveness of those crucifying him (Luke 23:34). That gives Christians a pattern: tell God the full truth about how deeply we have been hurt, leave the outcome with him, and keep praying that enemies come to repentance rather than ruin.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "given vinegar for his thirst"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.09,
+    "kjvQuote": [
+     "out of the book of the living"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
@@ -1739,6 +1811,22 @@
     "kjvQuote": []
    },
    {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Psalm 78 is a teaching poem that retells Israel's story without hiding its hardest scenes: God's anger striking down Israelites in the desert (verses 31 and 34), the deaths of Egypt's firstborn (verse 51), and his own people given over to the sword, with young men, priests and families lost (verses 62-64). It is right to feel the weight of this. The psalm presents these events as judgment on long, repeated unbelief and idol worship, but it does not explain every death or say that each person who suffered was singled out for personal guilt. Its stronger emphasis is that God held back his anger again and again and forgave, remembering that people are as fragile as a passing breeze (verses 38-39), which matches his own description of himself in Exodus 34:6-7. The purpose is to warn the next generation, not to hand anyone a formula for reading disasters. Jesus rejected the idea that victims of tragedy were worse sinners than others (Luke 13:1-5), so this psalm should lead us to honest self-examination, not to judging people who suffer.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "given over to the sword"
+     ],
+     "OriginalGuide": [
+      "back his anger again and again"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.09,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "Though the people kept lying and rebelling, God held back his anger again and again, forgiving them because he remembered they were only fragile flesh.",
@@ -1918,6 +2006,22 @@
      ]
     },
     "maxSeqSimToOriginal": 0.22,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Psalm 83 comes from a moment when a coalition of neighboring nations is described as plotting to wipe Israel out as a people (verse 4). The psalmist asks God to deal with them as he did with earlier invaders, to scatter them like stubble in the wind, and finally to let them be shamed and perish (verses 9-17). Those lines can sound like a prayer for slaughter, and they are hard to read. Yet the psalm hands the outcome to God rather than calling Israel to take revenge, and it states its goal twice: that the enemies might seek the LORD's name (verse 16) and that people everywhere would know he alone is Most High (verse 18). It is the honest cry of a threatened people, not a command for believers to destroy anyone. Paul teaches the same principle of leaving vengeance to God in Romans 12:19-21, and Jesus tells his followers to love and pray for enemies (Matthew 5:44). Christians can bring real fear and anger about violent threats to God while praying that opponents turn to him and refusing to harm anyone out of hatred.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "the psalmist asks god to"
+     ],
+     "OriginalGuide": [
+      "seek the lords name"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.1,
     "kjvQuote": []
    },
    {
@@ -3023,8 +3127,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "pray for jerusalems peace",
-      "companions and gods house"
+      "companions and gods house",
+      "pray for jerusalems peace"
      ]
     },
     "maxSeqSimToOriginal": 0.52,
@@ -3361,15 +3465,15 @@
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "watchmen wait for the morning",
-      "waits for the lord more"
+      "waits for the lord more",
+      "watchmen wait for the morning"
      ],
      "EverydayScripture": [
       "waits for the lord"
      ],
      "OriginalGuide": [
-      "watchmen wait for the morning",
-      "waits for the lord more"
+      "waits for the lord more",
+      "watchmen wait for the morning"
      ]
     },
     "maxSeqSimToOriginal": 0.79,
@@ -4004,6 +4108,19 @@
      ]
     },
     "maxSeqSimToOriginal": 0.46,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Verses 6-9 picture worshipers with praise in their mouths and a two-edged sword in their hands, punishing nations and binding their kings in chains. In Israel's setting this is tied to judgments God himself had announced ('the judgment written' in verse 9), not to freelance violence, yet the passage has been used in history to rally believers for holy war, and that danger is real. The text gives Christians no license to take up arms in God's name. Jesus told Peter to put away his sword (Matthew 26:52) and said his servants do not fight to defend his kingdom (John 18:36); Paul says believers' weapons are not physical (2 Corinthians 10:4) and calls God's word the sword of the Spirit (Ephesians 6:17). Christians differ on war and self-defense more broadly, but here the psalm is best read as confidence that God will finally judge oppressors, which frees his people to praise him and leave judgment in his hands.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "edged sword in their hands"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
     "kjvQuote": []
    }
   ],

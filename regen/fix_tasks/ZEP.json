@@ -1,1 +1,37 @@
-{}
+{
+ "2": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "8, 10"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Zephaniah urges his own shameful nation to gather and seek the LORD before his anger arrives, telling the humble who obey him that they may yet be sheltered.",
+    "Judgment is announced on the Philistine cities to the west and on Moab and Ammon to the east for mocking God's people, with their land given to Judah's remnant.",
+    "God's judgment also reaches Ethiopia and Assyria, where proud Nineveh, which said it had no rival, will become a wilderness for animals."
+   ],
+   "keyTakeaways": [
+    "Before judgment comes, God gives time to turn; the call to seek him is urgent while there is still opportunity.",
+    "Humility and doing what is right are the posture God invites, though even then shelter is offered as a hope, not a guarantee to demand.",
+    "Self-sufficiency is a deep form of pride; a city that says 'only I exist' sets itself up for a humbling fall."
+   ],
+   "themes": [
+    {
+     "title": "Humility",
+     "summary": "The humble of the land are told to seek the Lord, righteousness and meekness, so they may be hidden in his day of anger."
+    },
+    {
+     "title": "Pride",
+     "summary": "Moab and Ammon receive judgment for their arrogance, because they insulted and boasted against the Lord's people."
+    },
+    {
+     "title": "Worship of God",
+     "summary": "The Lord will weaken all the earth's gods, and people everywhere, even distant coastlands, will bow to him in their own places."
+    }
+   ]
+  }
+ }
+}

@@ -52,6 +52,19 @@
  "3": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Jesus' warning that blasphemy against the Holy Spirit will never be forgiven (v29) frightens many sensitive readers. Mark gives the setting: scribes from Jerusalem watched Jesus free people from evil and deliberately called the Spirit's work Satan's, because they said he had an unclean spirit (v30). Just before the warning, Jesus declares that all other sins and blasphemies can be forgiven, a sweeping promise. Christians differ on exactly what this sin involves, but it is widely understood as a settled, knowing rejection of God's work, not a passing thought, a doubt, or a sin someone regrets. Many pastors note that fearing you have committed it is itself a sign your heart has not hardened. Hebrews 3:15 urges hearers not to harden their hearts today, and 1 John 1:9 promises cleansing to anyone who confesses, so the right response to this fear is to turn to God now.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "against the holy spirit will never be forgiven"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "Jesus looked around at the synagogue crowd with anger and sorrow because they cared more about catching him breaking the Sabbath than about a man with a withered hand.",
@@ -79,10 +92,15 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "How carefully we listen matters. Those who take in what they hear and act on it are given more understanding over time.",
+    "text": "Jesus says that for outsiders everything comes in parables, so that they see without perceiving, lest they turn and be forgiven (v11-12). It sounds as if he wants to keep people out. He is echoing God's commission to Isaiah (Isaiah 6:9-10), where the message exposed hearts already set against God. Mark also says Jesus taught in parables as people were able to hear, and explained everything to those who stayed and asked (v33-34), and that what is hidden is meant to come to light (v22). The line between insiders and outsiders was drawn by who came close to ask, not by a closed list. Christians differ on how far this reflects God's choosing and how far human refusal, but the practical call is plain: listen carefully and act on what you hear, and more understanding will be given (v24-25).",
     "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.46,
+    "matches": {
+     "NIV": [
+      "is hidden is meant to",
+      "turn and be forgiven"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.1,
     "kjvQuote": []
    }
   ],
@@ -120,6 +138,19 @@
     },
     "maxSeqSimToOriginal": 0.4,
     "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Familiarity can blind us. The people of Nazareth thought they knew Jesus too well to take him seriously, and Mark says he did no mighty work there except heal a few sick people. Their unbelief was a refusal to honor him, not the struggling faith of people who were ill, and even there he laid hands on the sick who came. So this passage should never be used to tell someone that an illness or disability continues because they did not believe enough; in John 9:3 Jesus rejects blaming a blind man or his parents for his condition.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "heal a few sick people"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.09,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -132,7 +163,21 @@
   ]
  },
  "7": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Jesus' first reply to the Greek mother troubles many readers: it is not right, he says, to throw the children's bread to the dogs, and 'dogs' was an insult some Jews used for Gentiles. Mark does not explain his tone, and we should not pretend the words are gentle. Readers differ on whether Jesus was testing her, voicing a common attitude in order to overturn it, or stating the order of his mission, since he says Israel is to be fed 'first' (v27), not only. She seizes that word and argues there is enough for outsiders too, and Jesus honors her reply and heals her daughter. Mark places this right after Jesus teaches that defilement comes from the heart, not from outward categories, and later Jesus calls the temple a house of prayer for all nations (Mark 11:17). The story ends with a foreign woman honored, so it gives no cover for treating any people as lesser.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "a house of prayer for all nations"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.07,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Persistent Faith"
   ],
@@ -207,8 +252,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "through a needles eye",
-      "to enter gods kingdom"
+      "to enter gods kingdom",
+      "through a needles eye"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -234,21 +279,7 @@
   ]
  },
  "12": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "God measures generosity by the heart and the cost, not the size of the gift; the widow's two small coins were worth more than large donations.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the widows two small coins"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -371,7 +402,21 @@
   ]
  },
  "16": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Verses 9-20 are missing from the oldest surviving manuscripts of Mark, and many scholars think they were added later, summarizing appearances recorded elsewhere; Christians differ on how much weight to give them. They include the stark line that whoever does not believe will be condemned (v16), which matches John 3:18: it is an urgent call to trust Christ, while the final judgment of each person belongs to God, not to us. The promise that believers would take up snakes and drink poison unharmed describes protection God gave in the early mission, as when Paul survived a viper's bite (Acts 28:3-5), not a test to stage. Jesus himself refused to throw himself into danger to prove God's care (Matthew 4:7), so no one should risk their life to prove their faith.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "whoever does not believe will be condemned"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Resurrection"
   ],

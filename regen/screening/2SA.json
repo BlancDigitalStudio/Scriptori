@@ -47,7 +47,21 @@
   ]
  },
  "3": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Michal is passed between men like a bargaining chip. Saul had given her to another man while David was a fugitive (1 Samuel 25:44), and now David demands her back as a condition of Abner's deal, probably to strengthen his claim to Saul's throne. The narrator lets us see Phaltiel weeping behind her, but never tells us what Michal wanted, and that silence is part of the story's honesty. The chapter records these power moves rather than approving them, and the list of David's many wives in verses 2-5 quietly sets up the family trouble to come; the law had warned kings not to multiply wives (Deuteronomy 17:17). Marriage in Scripture is meant to be a one-flesh union (Genesis 2:24), not a political transaction. Today we can notice whose voices go unheard in decisions and refuse to treat people as tools for gaining power.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "given her to another man"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.07,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Revenge"
   ],
@@ -453,6 +467,20 @@
     "kjvQuote": []
    },
    {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Seven of Saul's descendants are handed over and executed for Saul's attempt to wipe out the Gibeonites, and the chapter does not hide a mother's anguish. This is deeply troubling. The LORD names Saul's bloodguilt as the cause of the famine, but it is David and the Gibeonites who settle on executing Saul's sons; the text never says God commanded that remedy. Notably, the land is healed only after David, moved by Rizpah's vigil, gives Saul's family an honorable burial (v14). Israel's own law forbade putting children to death for their fathers' sins (Deuteronomy 24:16), so this episode is not a pattern to follow. Scripture does not fully explain it, and it is honest to leave it as a hard question while learning from Rizpah to stand beside those who grieve injustice.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "descendants are handed over and",
+      "sauls family an honorable burial"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.09,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "Rizpah spreads sackcloth on a rock and guards her sons' bodies from birds and wild animals from harvest time until the rain falls.",
@@ -460,8 +488,8 @@
     "matches": {
      "OriginalGuide": [
       "rizpah spreads sackcloth on a rock and",
-      "until the rain falls",
-      "birds and wild animals"
+      "birds and wild animals",
+      "until the rain falls"
      ]
     },
     "maxSeqSimToOriginal": 0.57,
@@ -530,14 +558,18 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "Seeing the angel strike the people, David owns the guilt and asks that the penalty fall on him and his family, showing a leader who takes responsibility rather than deflecting it to those he governs.",
+    "text": "This chapter raises two hard questions. First, verse 1 says the LORD, angry with Israel, moved David to take the census, while the parallel account in 1 Chronicles 21:1 says Satan provoked him. Many readers take this to mean God allowed a test he did not author, since God tempts no one to do evil (James 1:13), but the text does not explain how the two accounts fit. Second, seventy thousand people die because of the king's sin. David himself protests that the people are like sheep who have done nothing and asks that the punishment fall on him and his family instead. Verse 1 hints that Israel had its own guilt, but it is never named. Scripture leaves the tension standing rather than offering a tidy answer, and David's prayer shows what leaders should do: own their guilt instead of letting it fall on the people they serve.",
     "risk": "needs_review",
     "matches": {
+     "EverydayScripture": [
+      "in 1 chronicles 21"
+     ],
      "OriginalGuide": [
-      "fall on him and his family"
+      "fall on him and his family instead",
+      "punishment fall on him and his family"
      ]
     },
-    "maxSeqSimToOriginal": 0.42,
+    "maxSeqSimToOriginal": 0.14,
     "kjvQuote": []
    },
    {

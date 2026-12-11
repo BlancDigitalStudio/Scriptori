@@ -1,1 +1,72 @@
-{}
+{
+ "1": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "6-9"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Paul, Silas and Timothy greet the church in Thessalonica, thank God for their growing faith and love, and tell how they boast to other churches about the believers' endurance under persecution.",
+    "When Jesus is revealed from heaven, Paul says, God will bring relief to his troubled people and lasting judgment on those who reject him and his good news.",
+    "Paul closes the chapter by praying that God would make them fit for their calling, power their faith-filled work, and display the honor of Jesus through their lives."
+   ],
+   "keyTakeaways": [
+    "Spiritual growth can happen in the middle of hardship; the Thessalonians' faith and love were increasing while they were being pressured for following Jesus.",
+    "Suffering for Christ is not a sign that God has lost track of you; Paul treats it as part of a story God will set right.",
+    "Praying for others can aim higher than easier circumstances; Paul asks that God would complete their good desires and make Jesus look great through them."
+   ],
+   "themes": [
+    {
+     "title": "Endurance",
+     "summary": "Paul brags to other churches about how the Thessalonians keep trusting God and holding steady through ongoing persecution and trouble."
+    },
+    {
+     "title": "Divine Justice",
+     "summary": "Paul says it is only right for God to repay trouble to the persecutors and give rest to the troubled believers."
+    },
+    {
+     "title": "Glory",
+     "summary": "Paul prays that Jesus' name be honored through the Thessalonians' lives, and that when he comes he will be marveled at among those who believed the apostles' message."
+    }
+   ]
+  }
+ },
+ "2": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "10-12"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Some Thessalonians were shaken by claims that the day of Christ had already come, so Paul says a rebellion and the revealing of the lawless man, who claims to be God, must come first.",
+    "Paul says the Lord Jesus will destroy this deceiver at his coming, while those who refused to love the truth are handed over to the lies they preferred.",
+    "In contrast, Paul thanks God for choosing and calling the Thessalonians, urges them to hold onto what they were taught, and prays for their comfort."
+   ],
+   "keyTakeaways": [
+    "Rumors and alarming predictions can unsettle believers quickly; testing claims against what the apostles actually taught helps keep a steady mind.",
+    "Evil may look powerful and even perform impressive signs, yet it operates on borrowed time and Jesus will end it effortlessly.",
+    "Hope rests on God's initiative: he loved, chose and called these believers, and gives lasting encouragement that strengthens both what they say and do."
+   ],
+   "themes": [
+    {
+     "title": "Discernment",
+     "summary": "Paul warns the church not to let anyone mislead them, since a falling away and the appearing of the man of sin must come before that day."
+    },
+    {
+     "title": "Love of Truth",
+     "summary": "Those who perish are deceived because they would not welcome and cherish the truth that could have saved them."
+    },
+    {
+     "title": "Standing Firm",
+     "summary": "Paul tells the believers to stay steady and keep holding the teachings they received, whether spoken in person or written in his letter."
+    }
+   ]
+  }
+ }
+}

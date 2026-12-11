@@ -133,8 +133,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "anyone who wrongs another",
-      "loss plus a fifth"
+      "loss plus a fifth",
+      "anyone who wrongs another"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -152,7 +152,7 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Unclean people were sent outside the camp so they would not defile the place where the LORD lived among Israel.",
+    "text": "Unclean people were sent outside the camp so they would not defile the place where the LORD lived among Israel. This uncleanness was a ritual status, often unavoidable, not a judgment on a person's moral worth.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -162,7 +162,7 @@
       "sent outside the camp"
      ]
     },
-    "maxSeqSimToOriginal": 0.49,
+    "maxSeqSimToOriginal": 0.34,
     "kjvQuote": []
    }
   ],
@@ -338,8 +338,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the descendants of anak",
-      "descendants of anak there"
+      "descendants of anak there",
+      "the descendants of anak"
      ],
      "OriginalGuide": [
       "felt as small as grasshoppers",
@@ -419,19 +419,6 @@
     "kjvQuote": []
    },
    {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "The man caught gathering sticks on the Sabbath was held until the LORD gave a ruling, and then the community stoned him. This hard scene is uncomfortable to read, and it shows how seriously Israel was to treat the Sabbath as part of its covenant with God.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "israel was to treat the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.39,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "Israelites sew tassels with a blue cord on their clothing so that seeing them will remind them to follow the LORD's commands instead of chasing what their eyes and hearts crave.",
@@ -499,7 +486,7 @@
    {
     "field": "themes.summary",
     "index": 1,
-    "text": "The ground split open under the rebels and swallowed them along with their tents and belongings.",
+    "text": "The ground split open under the rebels and swallowed them along with their households, tents and belongings, a judgment the text records without explaining every part of it.",
     "risk": "needs_review",
     "matches": {
      "NIV": [

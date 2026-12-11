@@ -329,6 +329,24 @@
     "kjvQuote": []
    },
    {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Verses 26-31 warn that for anyone who goes on sinning deliberately after knowing the truth, no other sacrifice remains, only a fearful expectation of judgment. The writer has a specific and serious case in mind: someone who has trampled on the Son of God, treated the blood of the covenant as worthless and insulted the Spirit of grace (verse 29). In other words, it is a deliberate turning away from Christ himself, which is why no other sacrifice is left. It is not about believers who stumble into sin and grieve over it; 1 John 1:9 promises forgiveness to those who confess. The fearful prospect of falling into the hands of the living God is meant seriously, and Christians differ over whether a true believer could ever reach that point, but the chapter closes with confidence that its readers are not among those who draw back (verse 39).",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "into the hands of the living god",
+      "only a fearful expectation of judgment",
+      "the blood of the covenant",
+      "insulted the spirit of grace"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.05,
+    "kjvQuote": [
+     "into the hands of the living god"
+    ]
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "Believers should think about how to stir each other toward love and good deeds, not giving up on meeting together.",
@@ -376,6 +394,19 @@
  "12": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Hebrews quotes Proverbs 3:11-12 to say that the Lord disciplines those he loves, as a father corrects his children, and the image can be painful for anyone whose father was harsh or abusive. The writer actually contrasts God with human fathers, who corrected their children as seemed best to them, while God's discipline is always for our good, so that we share his holiness (verse 10). The first readers were enduring hostility for their faith (verses 3-4), and the writer invites them to see that hardship as training rather than proof that God had rejected them. This does not mean every suffering is punishment for a particular sin; Jesus rejected that idea in John 9:2-3. Nor does it make abuse by other people God's discipline, or excuse anyone harming a child or spouse in God's name. It means that God can bring growth out of struggle, and that pain need not be read as abandonment.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the lord disciplines those he loves"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.06,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "Since believers are receiving a kingdom that cannot be shaken, they are called to serve God acceptably with reverence, while created things that can be shaken are removed.",
@@ -410,8 +441,8 @@
     "risk": "elevated",
     "matches": {
      "OriginalGuide": [
-      "readers are told to remember",
-      "follow jesus outside the camp"
+      "follow jesus outside the camp",
+      "readers are told to remember"
      ]
     },
     "maxSeqSimToOriginal": 0.65,

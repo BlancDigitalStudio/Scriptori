@@ -152,8 +152,8 @@
       "jesus heals a man"
      ],
      "OriginalGuide": [
-      "a man covered with leprosy",
       "him his sins are forgiven",
+      "a man covered with leprosy",
       "heals a paralyzed man"
      ]
     },
@@ -401,19 +401,6 @@
     },
     "maxSeqSimToOriginal": 0.35,
     "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "Jesus did not hide the cost of following him; he wanted people to think it through honestly rather than start enthusiastically and quit halfway.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "the cost of following him"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.28,
-    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -437,7 +424,21 @@
   ]
  },
  "16": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "In the middle of teaching about money, Jesus says briefly that a man who divorces his wife and marries another commits adultery, as does a man who marries the divorced woman (v18). In his setting a husband could send his wife away for slight reasons, often leaving her without support, so the saying protects wives from being discarded and confronts leaders who justified themselves before others (v15). It can still wound divorced readers, especially those who were abandoned or abused. Luke records the saying without exceptions, while Matthew 19:9 includes one for sexual immorality and Paul releases a believer deserted by an unbelieving spouse (1 Corinthians 7:15); Christians therefore differ on when remarriage is allowed. What is clear is that Jesus upholds marriage as a lifelong commitment and opposes treating a spouse as disposable. He does not ask anyone to stay in danger, and divorced people are not second-class members of his community.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "who divorces his wife and marries another"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.07,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Stewardship",
    "Divided Loyalty"
@@ -598,6 +599,19 @@
     ]
    },
    {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Even the most impressive human structures are temporary. Jesus foretells that the temple will be torn down and Jerusalem surrounded by armies, with terrible suffering for pregnant women and nursing mothers, death by the sword and exile (v6, 20-24); Roman armies destroyed the city in AD 70. He calls these days of punishment that fulfill the prophets' warnings, yet his first concern is that people flee and survive, and he grieves the coming catastrophe rather than welcoming it (Luke 19:41-44). These words were later twisted to blame the Jewish people as a whole for centuries, but the text gives no such license; Jesus and his first followers were Jews themselves. Christians should read it as a sober warning and a call to compassion for all who suffer war, remembering that only Jesus' words outlast heaven and earth (v33).",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "for pregnant women and nursing mothers"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.06,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "Jesus tells his followers that by standing firm with patience they will gain their lives.",
@@ -629,14 +643,17 @@
    {
     "field": "keyTakeaways",
     "index": 4,
-    "text": "Even while being arrested, Jesus stopped the violence and healed the ear of a servant who came to seize him.",
+    "text": "Shortly before his arrest, Jesus tells the disciples that anyone without a sword should sell a cloak and buy one, and when they show him two swords he says it is enough (v36-38). Christians differ on what he meant: many read it as a vivid warning that hostile times were coming as he was counted among criminals, while others see a limited allowance for self-defense. The scene that follows sets clear limits either way: when a disciple strikes with a sword, Jesus stops the violence and heals the ear of a servant who came to seize him (v49-51). Whatever one concludes about self-defense, this passage cannot be used to advance Jesus' cause by force.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "even while being arrested jesus"
+     "NIV": [
+      "cloak and buy one"
+     ],
+     "EverydayScripture": [
+      "jesus tells the disciples that"
      ]
     },
-    "maxSeqSimToOriginal": 0.48,
+    "maxSeqSimToOriginal": 0.1,
     "kjvQuote": []
    }
   ],

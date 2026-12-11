@@ -1,1 +1,42 @@
-{}
+{
+ "3": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "11, 22-25"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "refs": "17-21"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "Since believers have been raised with Christ, Paul tells them to fix their minds on heavenly things and to put to death sexual immorality, greed, anger and lying.",
+    "As God's beloved people, believers are to clothe themselves with compassion, humility, patience and forgiveness, letting love, Christ's peace and his word shape their life together.",
+    "Paul gives first-century household instructions to wives and husbands, children and fathers, and slaves, urging everyone to act as people who serve the Lord."
+   ],
+   "keyTakeaways": [
+    "A believer's true life is securely held with Christ in God, which means identity does not ultimately rest on circumstances, achievements or other people's opinions.",
+    "Greed is placed alongside idolatry, a reminder that what we crave most can quietly take God's place in our hearts.",
+    "Love is pictured as the garment that holds all the other virtues together, and Christ's forgiveness sets the standard for how believers forgive."
+   ],
+   "themes": [
+    {
+     "title": "Heavenly Focus",
+     "summary": "Because believers share in Christ's resurrection, their desires and attention belong on the realm where he reigns beside God, rather than on earthly concerns."
+    },
+    {
+     "title": "New Identity",
+     "summary": "Having taken off the old self like worn clothing, believers have put on a new self that keeps being renewed to resemble its Creator."
+    },
+    {
+     "title": "Serving the Lord",
+     "summary": "Paul tells enslaved believers, and by extension all believers, to work wholeheartedly as people who ultimately serve the Lord Christ, who rewards faithfulness and repays wrongdoing without favoritism."
+    }
+   ]
+  }
+ }
+}

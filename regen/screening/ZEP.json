@@ -57,7 +57,21 @@
   ]
  },
  "2": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Zephaniah announces ruin for Judah's neighbors on every side: Philistine cities emptied, Moab and Ammon made like Sodom and Gomorrah for mocking God's people, Ethiopians falling by the sword, and Assyria's capital left to wild animals. These are judgments on nations for pride and cruelty in a specific era, not a ranking of peoples or a warrant for hostility toward their descendants. In the middle of the list, people from every coastland are pictured worshipping the LORD (v11), and the next chapter has worshippers from beyond the rivers of Ethiopia bringing him offerings (Zephaniah 3:9-10). God's aim is that the nations come to him, which leaves no room for ethnic contempt.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "from beyond the rivers of"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.12,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Humility"
   ],

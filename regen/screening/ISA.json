@@ -21,7 +21,21 @@
   ]
  },
  "3": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "When a society rejects God, one consequence can be the collapse of wise leadership: the judges, soldiers and counselors are removed, and nobody is willing to take charge of the ruins. Verse 12's lament that children oppress the people and women rule over them belongs to this picture of a world turned upside down, as Isaiah's male-led society would have seen it, with its usual leaders gone. The verse describes a crisis; it is not a ruling on whether women may lead, a question Christians discuss from other passages, and Scripture elsewhere records Deborah judging Israel (Judges 4:4). Isaiah's real target is leaders who mislead people and destroy the paths they should walk.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "people and women rule over them"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.16,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -157,7 +171,24 @@
   ]
  },
  "9": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "When leaders and teachers deceive, the people who follow them are harmed too. Verse 17 goes further and is painful to read: the Lord will take no pity even on the young men, orphans and widows, because, it says, every one has become godless and an evildoer. That jars, since God is called the father of the fatherless (Psalms 68:5) and Isaiah himself demands justice for widows (Isaiah 1:17). The verse presents corruption reaching every level of society, so that even the groups God normally shields share in a national judgment. It does not say God stops caring for the vulnerable, and it does not fully resolve the tension. It is a sober warning about how far corrupt leadership drags down the weakest, and a call to grieve and protect them, never to treat their suffering as deserved.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the lord will take no"
+     ],
+     "OriginalGuide": [
+      "the lord will take no"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.15,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -416,8 +447,8 @@
     "matches": {
      "NIV": [
       "the shoots with pruning knives",
-      "becomes a ripening grape",
-      "harvest when the blossom"
+      "harvest when the blossom",
+      "becomes a ripening grape"
      ],
      "OriginalGuide": [
       "before harvest when the blossom"
@@ -603,6 +634,24 @@
     },
     "maxSeqSimToOriginal": 0.48,
     "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "Verse 10 says the LORD himself poured a deep sleep on Jerusalem and closed the eyes of its prophets, so that his word became like a sealed book to educated and uneducated alike. That raises hard questions about whether God blinds people. In context it follows worship that had shrunk to lip service (verse 13), so the dullness is a judgment confirming a turning away already under way, much like Isaiah's commission in Isaiah 6:9-10. Christians differ on how God's action and human choice fit together here, but the chapter does not leave the blindness final: the deaf will hear the words of the book, and those who erred will come to understanding (verses 18, 24). Paul echoes verse 10 in Romans 11:8 while still holding out hope for Israel (Romans 11:26).",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "the deaf will hear the words of the"
+     ],
+     "OriginalGuide": [
+      "the deaf will hear the words of the"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.15,
+    "kjvQuote": [
+     "hear the words of the book and"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [
@@ -754,7 +803,21 @@
   ]
  },
  "37": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Verse 36 reports, without explanation of how, that 185,000 men in the Assyrian camp died in one night. Readers can rightly feel the weight of that number. The text presents it as God defending a besieged city that had no other defense against an empire that, as Hezekiah's own prayer admits, had already laid waste whole nations (Isaiah 37:18). It is God's act, not a pattern for believers to copy; Scripture elsewhere tells God's people to leave vengeance to him (Romans 12:19). Sennacherib himself later died in the temple of his own god, quietly answering his boast that no god could deliver from him. Proud power does not have the last word, but the cost of war is never something to celebrate lightly.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "men in the assyrian camp"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.09,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Prayer",
    "Deliverance"
@@ -852,6 +915,22 @@
      ]
     },
     "maxSeqSimToOriginal": 0.45,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Israel's standing rests on God's choice and his friendship with Abraham, not on its own merit; God says plainly that he chose Israel and has not thrown it away. That choice was never meant as ethnic superiority. Abraham was called so that all families of the earth would be blessed (Genesis 12:3), and the next chapter makes God's servant a light to the nations (Isaiah 42:6). Being chosen here means being called to serve and trust, which leaves no room for looking down on anyone else.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "a light to the nations"
+     ],
+     "EverydayScripture": [
+      "a light to the nations"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.19,
     "kjvQuote": []
    },
    {
@@ -997,6 +1076,26 @@
  "45": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Verse 14 pictures Egyptians, Ethiopians and Sabeans coming over in chains and bowing, a poetic scene of nations once proud now confessing that God is with Israel. It describes a reversal of power in the language of the day, not a command for one people to bind or rule another, and it says nothing about anyone's worth by ancestry or color. The same chapter then opens salvation to all the ends of the earth (v22), and Paul applies the bowing knee of verse 23 to the Lord Jesus (Philippians 2:10-11; Romans 14:11). The goal is shared worship of the one true God, not one nation's domination.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "all the ends of the earth"
+     ],
+     "EverydayScripture": [
+      "all the ends of the earth",
+      "the one true god"
+     ],
+     "OriginalGuide": [
+      "to all the ends of the earth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.13,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "Everyone at the ends of the earth is invited to turn toward God for rescue, and he vows that every knee will bow and every tongue pledge loyalty to him alone.",
@@ -1087,6 +1186,26 @@
  },
  "49": {
   "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "What looks impossible, like rescuing captives from a powerful captor, is no obstacle for God; those who wait for him are not left embarrassed. The closing images are harsh: kings bowing to lick dust (v23) and oppressors devouring their own flesh and drunk on their own blood (v26). These are pictures of tyrants collapsing into self-destruction and the humiliated being lifted up, spoken to exiles who had been crushed. They promise that God will deal with oppressors, not that his people may humiliate others; the same chapter sends the servant as light to the nations (v6). Read rightly, it is a word of hope for anyone held captive by a stronger power.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "drunk on their own blood",
+      "light to the nations"
+     ],
+     "EverydayScripture": [
+      "light to the nations"
+     ],
+     "OriginalGuide": [
+      "light to the nations"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 1,
