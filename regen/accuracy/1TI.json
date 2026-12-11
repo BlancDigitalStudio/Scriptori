@@ -10,7 +10,7 @@
  "2": {
   "status": "ok",
   "issues": [],
-  "contentHash": "e20f7c32e413",
+  "contentHash": "be71b0629205",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -42,6 +42,20 @@
     "action": "rewrite",
     "note": "made distinct from takeaway 0 (prayer for rulers) by focusing on God's desire in v3-4",
     "at": "2026-12-11T05:43:53.290615+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "Orchestrator fix: match KJV v8 'without wrath and doubting'.",
+    "at": "2026-12-11T05:44:57.714169+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "Orchestrator fix: match KJV v8 'wrath and doubting'.",
+    "at": "2026-12-11T05:44:57.714169+00:00"
    }
   ]
  },
