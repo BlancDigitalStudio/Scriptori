@@ -9,7 +9,7 @@
  },
  "2": {
   "status": "ok",
-  "contentHash": "877a238f7faa",
+  "contentHash": "b930d8a6b8ea",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -28,8 +28,7 @@
     "note": "v37 'pricked in their heart', v40 'untoward generation'; removed borrowed wording",
     "at": "2026-12-07T12:11:51.204606+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "3": {
   "status": "ok",
@@ -57,8 +56,15 @@
   "round2IndependentReview": "done"
  },
  "5": {
-  "status": "ok",
-  "contentHash": "9a617efe0908",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Says other dishonest believers in the New Testament 'were not struck down', but 1 Corinthians 11:30 says many in Corinth were weak, sick or had died ('sleep') over their abuse of the Lord's Supper, so the contrast is overstated. It also says 'Peter announces what happens' to both; for Ananias (v3-5) Peter only confronts him and he falls dead while Peter is speaking. Only Sapphira (v9) is told in advance."
+   }
+  ],
+  "contentHash": "757d0bb08d88",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -77,8 +83,7 @@
     "note": "presented as Gamaliel's argument rather than a general principle endorsed by the text",
     "at": "2026-12-07T12:11:51.204606+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "6": {
   "status": "ok",
@@ -98,12 +103,18 @@
   "round2IndependentReview": "done"
  },
  "7": {
-  "status": "ok",
-  "contentHash": "1072a093a0c6",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Says Saul 'first appears guarding coats'. Acts 7:58 only says the witnesses laid their clothes at the feet of a young man named Saul; it does not say he guarded them. Saul's approval of the killing is stated later (8:1), not here."
+   }
+  ],
+  "contentHash": "d6e00809031a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "8": {
   "status": "ok",
