@@ -8,12 +8,23 @@
   "round2IndependentReview": "done"
  },
  "2": {
-  "status": "ok",
-  "contentHash": "d6905e2a1f02",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Adds claims the text does not give: that the group in Smyrna was 'apparently stirring up danger' and belonged to 'a movement that had itself begun among Jews'. v9 says only that they blaspheme and claim to be Jews but are the synagogue of Satan."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Describes 'a bed of affliction'; the KJV says Christ will cast her 'into a bed' and her partners into great tribulation, and 'affliction' is added. Also the cited 'bed' judgment is placed on her while great tribulation falls on those who commit adultery with her."
+   }
+  ],
+  "contentHash": "d0e5d757da5c",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "3": {
   "status": "ok",
@@ -33,11 +44,10 @@
  },
  "6": {
   "status": "ok",
-  "contentHash": "b83e83d6321f",
+  "contentHash": "069b33f4d579",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "7": {
   "status": "ok",
@@ -146,12 +156,18 @@
   ]
  },
  "14": {
-  "status": "ok",
-  "contentHash": "10335d47c2a1",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "States as fact that the beast warnings are 'addressed to believers under pressure to worship the empire'. That is an interpretive (preterist/historical) setting not stated in the chapter; v9 warns anyone who worships the beast."
+   }
+  ],
+  "contentHash": "4fc005957087",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "15": {
   "status": "ok",
@@ -171,7 +187,7 @@
  },
  "17": {
   "status": "ok",
-  "contentHash": "57dee30d8fc2",
+  "contentHash": "723dc96faa7b",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -183,8 +199,7 @@
     "note": "removed interpretive identification of the beast",
     "at": "2026-12-07T12:14:03.089883+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "18": {
   "status": "ok",
@@ -195,16 +210,39 @@
   "round2IndependentReview": "done"
  },
  "19": {
-  "status": "ok",
-  "contentHash": "8327489de91b",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Says the battle 'ends swiftly'; the text only reports the beast and false prophet taken and the rest slain (vv19-21) and gives no pace. Also asserts the sword is 'his word of judgment' as plain fact."
+   }
+  ],
+  "contentHash": "99c36ab92846",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "20": {
-  "status": "ok",
-  "contentHash": "0b1d2cf310e5",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Says Satan is 'finally destroyed'; v10 says he is cast into the lake of fire and 'tormented day and night for ever and ever', so 'destroyed' softens the text and sits awkwardly with the later takeaway's destruction-vs-torment dispute."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Concludes 'this scene does not teach that people earn their place' although vv12-13 say the dead are judged 'according to their works'; reconciling works and book of life is stated as settled rather than as an interpretation."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Says the millennium views differ 'from how literally the book's numbers are read' and that every view takes it as comfort; the disagreement is mainly over timing and the nature of the reign and first resurrection, so the explanation is oversimplified."
+   }
+  ],
+  "contentHash": "fad81d1a0b88",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -216,12 +254,28 @@
     "note": "KJV 'death and hell'",
     "at": "2026-12-07T12:14:03.089883+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "21": {
-  "status": "ok",
-  "contentHash": "267c73c8d23d",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "States 'the fearful are those who abandon Christ under pressure' as fact; the text only lists the fearful with unbelieving, murderers, etc. It is a plausible reading, not given by the text."
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "Says 'the unrepentant wicked' will face the second death; v8 lists categories (fearful, unbelieving, murderers, liars...) without the word unrepentant, so a qualifier is added."
+   },
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "Calls it a 'renewed' heaven and earth, but v1 says the first heaven and earth 'were passed away' and there is no more sea; renewal vs replacement is debated and the text wording is 'new'."
+   }
+  ],
+  "contentHash": "b56f36927bf2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -240,8 +294,7 @@
     "note": "removed contrast with an unnamed view",
     "at": "2026-12-07T12:14:03.089883+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "22": {
   "status": "ok",

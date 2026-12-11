@@ -9,12 +9,10 @@
  },
  "2": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "743fb6a67297",
+  "contentHash": "d76406a0162d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -26,8 +24,15 @@
   ]
  },
  "3": {
-  "status": "ok",
-  "contentHash": "ddee20342e52",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "States as fact that a wife was expected to adopt her husband's religion so a Christian wife 'was already quietly defying him in the thing that mattered most'. Plausible background, but an unsupported, overstated historical claim; the text only says the husbands 'obey not the word' and may be won by conduct."
+   }
+  ],
+  "contentHash": "06c0e0738319",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -39,8 +44,7 @@
     "note": "removed general claim that accusations collapse on their own",
     "at": "2026-12-07T06:49:33.641543+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "4": {
   "status": "ok",
