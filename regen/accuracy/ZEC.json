@@ -88,18 +88,21 @@
   "contentHash": "16dd39f8320e"
  },
  "11": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 2,
-    "problem": "Says God 'will allow a shepherd who neglects the lost...'; verse 16 says 'I will raise up a shepherd in the land', so God is the one who acts, and 'allow' softens it. keyTakeaways[2] likewise says turning away the good shepherd 'brings in' a useless one and that God gave people over to rulers 'they preferred', but v6 has God himself say he will deliver them into their neighbours' and king's hands."
-   }
-  ],
-  "contentHash": "ddec1c18e9d5",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5991c6cc30f4",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v16 'I will raise up a shepherd': God acts, 'allow' removed",
+    "at": "2026-12-11T05:42:01.122354+00:00"
+   }
   ]
  },
  "12": {
@@ -114,22 +117,27 @@
   ]
  },
  "14": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "bd31bfec7559",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "The chapter's events (nations besieging Jerusalem, the Mount of Olives splitting, the yearly feast) are described as plainly coming future events with no note that Christians differ on whether this is to be read literally, symbolically or as already fulfilled; this is a disputed end-times passage stated as settled."
+    "action": "rewrite",
+    "note": "now notes the vision's disputed reading and that God gathers the nations (v2)",
+    "at": "2026-12-11T05:42:01.122354+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Says the survivors worshiping shows God's purpose 'to draw the nations to himself and not only to defeat them', but omits that verses 17-19 attach drought and plague to nations that do not go up; no item addresses that coercive element, and verse 21 ('no more the Canaanite in the house of the LORD') is also unexplained, so the picture is more one-sidedly hopeful than the chapter."
+    "action": "rewrite",
+    "note": "now addresses the drought and plague on nations that do not come (vv17-19) and the debated v21",
+    "at": "2026-12-11T05:42:01.122354+00:00"
    }
-  ],
-  "contentHash": "e22a22b1cc1d",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  }
 }
