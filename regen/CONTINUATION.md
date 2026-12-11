@@ -32,3 +32,13 @@ Follow-ups to handle after the pass: regen/round2_followups.md (e.g. remove LUK 
 After the pass: rescreen all books, fix/escalate flags, sync accuracy hashes for revised chapters, independent check of
 OT Christ-link takeaways, build_new_file.py --write + finalize.py --merge, regenerate review sheet for unlisted Part A
 chapters, update reports.
+
+## Controversial-passages review (round 3) — state
+- Audit: DONE for all 1,189 chapters (regen/controversy/progress.json; 503 items changed in 409 chapters; flags NUM 31, NAM 3).
+- Similarity fix round 1: tasks in regen/controversy/fix_round1.json (4 groups). Group 0 done; groups 1-3 were
+  interrupted by the usage limit (partly saved). To resume: re-run screen.py on all books, then
+  make_fix_tasks.py --later, rebuild the remaining list, and rerun fix agents (CONTROVERSY_INSTRUCTIONS.md,
+  "Similarity fix pass"). After a second round use make_fix_tasks.py --final to escalate leftovers to human review.
+- Then: accuracy re-review of changed chapters (acc_todo.py lists them; ACCURACY_INSTRUCTIONS.md round 3),
+  accfix for issues, build_new_file.py --write, finalize.py --merge, audit.py, and a FINAL_REPORT_ROUND3.md.
+- Open owner question: Jonah 4 takeaway ends with a crisis-line pointer — keep or remove?
