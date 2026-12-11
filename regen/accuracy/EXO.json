@@ -416,11 +416,10 @@
  },
  "32": {
   "status": "ok",
-  "contentHash": "dea18b64f9a3",
+  "contentHash": "bd92e6f8046e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "33": {
   "status": "ok",
@@ -432,7 +431,7 @@
  },
  "34": {
   "status": "ok",
-  "contentHash": "68a8c9ca4bdc",
+  "contentHash": "2325711a66fd",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -444,8 +443,7 @@
     "note": "per vv33-35 he speaks unveiled, then veils",
     "at": "2026-12-08T18:19:11.091737+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "35": {
   "status": "ok",
