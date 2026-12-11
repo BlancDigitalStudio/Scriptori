@@ -70,17 +70,20 @@
   "round2IndependentReview": "done"
  },
  "9": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "8079e60da4c7",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Says Jesus' rebuke shows his mission is 'to save lives, not to punish people who reject him'. Verse 56 says he did not come to destroy lives; Luke records judgment on rejecting towns elsewhere (10:10-15), so the sweeping claim overstates the verse."
+    "action": "rewrite",
+    "note": "v56 says he came not to destroy lives but to save them; removed the sweeping claim about never punishing those who reject him (cf. 10:10-15)",
+    "at": "2026-12-11T05:41:50.928778+00:00"
    }
-  ],
-  "contentHash": "dcc4cd329034",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "10": {
@@ -117,15 +120,9 @@
   "round2IndependentReview": "done"
  },
  "12": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "problem": "Verse 5 says to fear the one who has power to cast into hell, but the takeaway says only that God 'holds ultimate authority', softening what is actually said."
-   }
-  ],
-  "contentHash": "6dadc3ea9d20",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ff806cf85c11",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -136,6 +133,13 @@
     "action": "rewrite",
     "note": "v25 'add to his stature one cubit'",
     "at": "2026-12-07T12:12:52.385197+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "v5: restored the warning about the one with power to cast into hell",
+    "at": "2026-12-11T05:41:50.928778+00:00"
    }
   ]
  },
@@ -202,20 +206,25 @@
   "round2IndependentReview": "done"
  },
  "16": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "dda4b346298c",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "States 'the point of the manager story is foresight' as settled. This parable is notoriously difficult: the master commends the dishonest manager's shrewdness (v8) and Christians read it several ways. The takeaway does not name the difficulty or the disagreement."
+    "action": "rewrite",
+    "note": "owner-approved chapter: kept the foresight point but named the difficulty of v8 and that readings differ",
+    "at": "2026-12-11T05:41:50.928778+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Says verse 18 'confronts leaders who made themselves look righteous in public (verse 15)'. Luke gives no link between verses 15 and 18; this connection is an inference stated as fact."
+    "action": "rewrite",
+    "note": "removed the stated v15-v18 connection; now only notes Luke's placement without claiming a link; refs checked",
+    "at": "2026-12-11T05:41:50.928778+00:00"
    }
-  ],
-  "contentHash": "30bb4136ee68"
+  ]
  },
  "17": {
   "status": "ok",
@@ -225,17 +234,20 @@
   ]
  },
  "18": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b3d8f4b1da2f",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "States flatly that Jesus' command to this ruler 'is not laid down as a rule for everyone'. Elsewhere Luke has similar sweeping words (12:33 'Sell that ye have, and give alms'; 14:33 'forsaketh not all that he hath'), so this is a disputed reading stated as settled."
+    "action": "rewrite",
+    "note": "described the disagreement instead of stating the individual reading as settled; refs 12:33, 14:33 checked",
+    "at": "2026-12-11T05:41:50.928778+00:00"
    }
-  ],
-  "contentHash": "344cb1c0dfce",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "19": {
@@ -262,15 +274,9 @@
   ]
  },
  "20": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "problem": "Says the leaders' refusal shows 'fear of losing face'. Luke 20:5-6 gives the reason: if they said it was from men, 'all the people will stone us'. Fear of violence is softened to embarrassment."
-   }
-  ],
-  "contentHash": "3734197544bd",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "3937b8005212",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -281,6 +287,13 @@
     "action": "rewrite",
     "note": "removed 'bears God's image' claim not in v24-25",
     "at": "2026-12-07T12:14:25.110344+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "v5-6: their stated fear was being stoned by the people, not merely losing face",
+    "at": "2026-12-11T05:41:50.928778+00:00"
    }
   ]
  },
@@ -292,15 +305,9 @@
   ]
  },
  "22": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "Says powerful people 'demand' to be called benefactors; v25 only says Gentile kings exercise lordship and are called benefactors. 'Demand' adds a motive the text does not give."
-   }
-  ],
-  "contentHash": "7fef44a6e43f",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "93b0acc0cc79",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -311,21 +318,31 @@
     "action": "rewrite",
     "note": "follows vv19-20 wording without taking a side on the meaning of the supper",
     "at": "2026-12-07T12:14:25.110344+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "v25 says kings are called benefactors, not that they demand it",
+    "at": "2026-12-11T05:41:50.928778+00:00"
    }
   ]
  },
  "23": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "363ba04de0de",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Refers to a 'stirred-up crowd'; Luke 23 does not say the leaders stirred up the crowd (v5 is the accusation that Jesus stirs up the people, v13 Pilate summons them). It also leaves out the Roman soldiers who mock and crucify him (v36) while naming Herod's soldiers, so the spread of responsibility is slightly off."
+    "action": "rewrite",
+    "note": "removed 'stirred-up' (not stated); added the soldiers at the cross (v36); Acts 3:17-19 checked",
+    "at": "2026-12-11T05:41:50.928778+00:00"
    }
-  ],
-  "contentHash": "146bfa5c193d",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "24": {

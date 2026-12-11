@@ -8,29 +8,26 @@
   ]
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "4cc72df4121a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Reads verse 16 as 'God wants to be known as a husband, not a master... a relationship of love rather than fear'. Verse 16 only says she will call him Ishi and no more Baali, and verse 17 gives the reason as removing the names of the Baals from her mouth; 'Baali' can itself mean 'my husband' as well as 'my lord'. The husband-versus-master contrast and the love-versus-fear point are the writer's interpretation stated as what the text reveals."
+    "action": "rewrite",
+    "note": "vv16-17: Baali can mean 'my husband' too; the stated reason is removing the Baals' names; husband-vs-master and love-vs-fear interpretation removed",
+    "at": "2026-12-11T05:41:44.230095+00:00"
    }
-  ],
-  "contentHash": "48dca2a3490f",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "States that Jesus 'names sexual unfaithfulness as a ground on which a marriage may end (Matthew 19:9)' without noting that Christians disagree about what that exception allows (divorce only, or also remarriage, and for whom). This disputed question is presented as settled and is only loosely tied to Hosea 3."
-   }
-  ],
-  "contentHash": "030aa44c0db9",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a7fdb48c2fa7",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -62,6 +59,13 @@
     "action": "rewrite",
     "note": "v2 says he bought her to himself; removed 'buys her back'",
     "at": "2026-12-10T13:38:39.476402+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "Matthew 19:9 now presented with the real disagreement over what the exception permits",
+    "at": "2026-12-11T05:41:44.230095+00:00"
    }
   ]
  },
@@ -121,17 +125,20 @@
   "round2IndependentReview": "done"
  },
  "7": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5ce968c696af",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Says Ephraim mixed himself among the peoples 'by running after foreign alliances and their gods (verses 8-11)'. Verses 8-11 mention mixing with the peoples and calling to Egypt and Assyria, but say nothing about adopting foreign gods; that is added."
+    "action": "rewrite",
+    "note": "vv8-11 mention Egypt and Assyria, not foreign gods; 'their gods' removed; owner-approved substance kept",
+    "at": "2026-12-11T05:41:44.230095+00:00"
    }
-  ],
-  "contentHash": "a2cd974ea54b",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "8": {
@@ -143,22 +150,27 @@
   "round2IndependentReview": "done"
  },
  "9": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "0637dfd19671",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Claims 'Israel had looked to Baal for its children and harvests (compare Hosea 2:5)'. Hosea 2:5 names bread, water, wool, flax, oil and drink as what the lovers supposedly gave, not children; the fertility-of-children claim is unsupported by the cited verse and chapter."
+    "action": "rewrite",
+    "note": "Hos 2:5 names bread, water, wool, flax, oil and drink, not children; claim corrected; vv12, 16 God says he himself will bereave and slay, now stated plainly",
+    "at": "2026-12-11T05:41:44.230095+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Near-duplicate of keyTakeaways[1] (same verses 7-8, same point that Israel called the prophet a fool and rejected the warning)."
+    "action": "rewrite",
+    "note": "near-duplicate of kt[1] replaced with a distinct point from v9",
+    "at": "2026-12-11T05:41:44.230095+00:00"
    }
-  ],
-  "contentHash": "ae8e88ede82d",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "10": {
