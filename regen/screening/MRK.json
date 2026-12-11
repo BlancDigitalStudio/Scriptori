@@ -54,14 +54,14 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "Jesus' warning that blasphemy against the Holy Spirit will never be forgiven (v29) frightens many sensitive readers. Mark gives the setting: scribes from Jerusalem watched Jesus free people from evil and deliberately called the Spirit's work Satan's, because they said he had an unclean spirit (v30). Just before the warning, Jesus declares that all other sins and blasphemies can be forgiven, a sweeping promise. Christians differ on exactly what this sin involves, but it is widely understood as a settled, knowing rejection of God's work, not a passing thought, a doubt, or a sin someone regrets. Many pastors note that fearing you have committed it is itself a sign your heart has not hardened. Hebrews 3:15 urges hearers not to harden their hearts today, and 1 John 1:9 promises cleansing to anyone who confesses, so the right response to this fear is to turn to God now.",
+    "text": "Jesus' warning that blasphemy against the Holy Spirit will never be forgiven (v29) frightens many sensitive readers. Mark gives the setting: scribes from Jerusalem watched Jesus free people from evil and credited it to the prince of devils, and Mark explains that the warning came because they said he had an unclean spirit (v22, 30). Just before the warning, Jesus declares that all other sins and blasphemies can be forgiven, a sweeping promise. Christians differ on exactly what this sin involves, but it is widely understood as a settled rejection of God's work, not a passing thought, a doubt, or a sin someone regrets. Many pastors note that fearing you have committed it is itself a sign your heart has not hardened. Hebrews 3:15 urges hearers not to harden their hearts today, and 1 John 1:9 promises cleansing to anyone who confesses, so the right response to this fear is to turn to God now.",
     "risk": "elevated",
     "matches": {
      "NIV": [
       "against the holy spirit will never be forgiven"
      ]
     },
-    "maxSeqSimToOriginal": 0.08,
+    "maxSeqSimToOriginal": 0.06,
     "kjvQuote": []
    },
    {
@@ -92,14 +92,14 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Verses 11-12 can be jarring. Jesus tells the Twelve and others close to him that outsiders get everything in parables, so that people can look and still not grasp, listen and still not catch the meaning, and so never turn back and receive forgiveness. It sounds as if he wants to keep people out. The wording, though, comes from Isaiah 6:9-10, where God sent the prophet to a nation already set against him, and the message exposed that resistance. Mark also notes that Jesus fitted his stories to what listeners could receive, and privately unpacked everything for those who stayed to ask (verses 33-34). He insists that whatever is concealed is meant to come to light (verse 22). Who counted as an insider turned on who came closer with questions, not on a closed list. Christians weigh God's choosing and human hardness differently in this passage, yet the instruction is plain: listen carefully, put it into practice, and more understanding will follow (verses 24-25).",
+    "text": "Verses 11-12 can be jarring. Jesus tells the Twelve and others close to him that the mystery of the kingdom has been given to them, while outsiders get everything in parables, so that people can look and still not grasp, listen and still not catch the meaning, and so never turn back and receive forgiveness. It sounds as if he wants to keep people out. The wording comes from Isaiah 6:9-10, where God sent the prophet to a nation already set against him, and the message exposed that resistance. Mark also notes that Jesus fitted his stories to what listeners could receive, and privately explained everything to his disciples (verses 33-34), and he insists that whatever is concealed is meant to come to light (verse 22). Some readers stress God's sovereign giving here; others note that the insiders in verse 10 were those who stayed to ask and stress human openness. Either way the instruction is plain: listen carefully, and more will be given (verses 24-25).",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "whatever is concealed is meant to"
      ]
     },
-    "maxSeqSimToOriginal": 0.06,
+    "maxSeqSimToOriginal": 0.05,
     "kjvQuote": []
    }
   ],
@@ -136,6 +136,21 @@
      ]
     },
     "maxSeqSimToOriginal": 0.4,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Knowing someone's background can keep people from seeing who he really is. Nazareth's residents knew Jesus as the carpenter, Mary's son, whose brothers and sisters lived among them, and they took offense at him. Mark says Jesus could do no mighty work there except lay his hands on a few sick people and heal them, and that he marveled at their unbelief. Mark does not explain how their unbelief limited what happened, and even there the sick who came to him were healed. This passage must never be turned into a claim that someone's illness or disability persists because their faith fell short; in John 9:3 Jesus refuses to blame either a man born blind or his parents for his blindness.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "there except lay his hands on a few sick people and heal",
+      "except lay his hands on a few sick people and heal them",
+      "and they took offense at him"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.09,
     "kjvQuote": []
    }
   ],
@@ -374,7 +389,22 @@
   ]
  },
  "16": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "The oldest surviving manuscripts of Mark do not contain verses 9-20, and many scholars judge them a later addition that sums up resurrection appearances told in other Gospels; Christians weigh their authority differently. Verse 16 says that whoever believes and is baptized will be saved, while whoever does not believe will be condemned, in line with John 3:18. Because the second half names only unbelief, many read baptism as the expected public response of faith, while others give baptism a more direct part in salvation. The verse works as an urgent invitation to trust Christ, and the final verdict on any person rests with God, not with us. Readers also differ on whether the signs in verses 17-18 belonged mainly to the first mission or continue today. Paul shook off a viper unharmed (Acts 28:3-5), but that was not a test he set up. Jesus himself refused to put God to the test by leaping into danger (Matthew 4:7), so nobody should gamble with their life to prove their faith.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "whoever believes and is baptized will be saved",
+      "whoever does not believe will be condemned"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Resurrection"
   ],

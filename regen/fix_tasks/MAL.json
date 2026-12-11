@@ -1,1 +1,37 @@
-{}
+{
+ "2": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "refs": "11, 13-16"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "God warns the priests that if they will not honor his name, he will curse their blessings and disgrace them, because they have abandoned the covenant he made with Levi.",
+    "The faithful priest of the past spoke true instruction, lived in peace and integrity, and turned many from sin, since a priest is meant to be the LORD's messenger who keeps knowledge.",
+    "Judah is charged with betraying one another, marrying worshipers of foreign gods, and breaking faith with the wives of their youth, then wearying God by claiming he approves of evildoers."
+   ],
+   "keyTakeaways": [
+    "Spiritual leaders carry special responsibility, because when their teaching is crooked or partial, many others stumble along with them.",
+    "Shared creation by one God and one Father gives people a reason to deal faithfully with each other rather than treacherously.",
+    "Cynically claiming that God does not care about justice is itself an offense that wears on him, even when said as a complaint rather than a rebellion."
+   ],
+   "themes": [
+    {
+     "title": "Faithful Teaching",
+     "summary": "A priest's lips are meant to guard knowledge, so that people can look to him for instruction as the LORD's messenger."
+    },
+    {
+     "title": "Covenant Faithfulness",
+     "summary": "Malachi asks why people who share one Father and one Creator deal treacherously with each other and profane their ancestors' covenant."
+    },
+    {
+     "title": "Marriage",
+     "summary": "The LORD has been a witness between a man and the wife of his youth, his partner by covenant, whom he has betrayed."
+    }
+   ]
+  }
+ }
+}

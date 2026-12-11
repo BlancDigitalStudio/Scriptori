@@ -71,8 +71,8 @@
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
-      "on him like a dove",
-      "all the way back to"
+      "all the way back to",
+      "on him like a dove"
      ],
      "OriginalGuide": [
       "the spirit comes down on"
@@ -205,6 +205,19 @@
  "9": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "When a Samaritan village turned Jesus away, James and John offered to call down fire on it, but Jesus rebuked them and went on to another village. He had not come to destroy lives but to save them, so his followers have no business seeking revenge on those who reject them.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "to call down fire on"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.22,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "Out of the cloud on the mountain, a voice names Jesus as God's beloved Son and commands the disciples to listen to him.",
@@ -312,6 +325,19 @@
  },
  "12": {
   "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Jesus tells his friends not to fear those who can only kill the body, but to fear the one who has power to cast into hell. Yet that same God remembers every sparrow and has counted the hairs on our heads, so honoring him frees us from fear of people.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "can only kill the body"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.12,
+    "kjvQuote": []
+   },
    {
     "field": "keyTakeaways",
     "index": 1,

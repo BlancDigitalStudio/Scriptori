@@ -133,8 +133,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "anyone who wrongs another",
-      "loss plus a fifth"
+      "loss plus a fifth",
+      "anyone who wrongs another"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -148,10 +148,35 @@
     "matches": {},
     "maxSeqSimToOriginal": 0.45,
     "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "The jealousy ritual raises hard questions. Any husband who became jealous could bring his wife to the priest, whether she had been unfaithful or not (verse 14). She drank bitter water under an oath that, if she was guilty, her belly would swell, her thigh waste away and she would become a curse among her people (verses 21-22, 27). There was no matching rite for a wife who suspected her husband, and verse 31 clears him of guilt either way. The law regulated a marriage system in which men held more power. It set the case before the LORD (verses 16, 18) and declared an innocent wife free (verse 28), but the text does not explain why the procedure ran only one way, and we should not invent a reason. Later Scripture holds both partners to the same faithfulness: Malachi 2:14 condemns husbands who betray the wife of their covenant, and Jesus in Matthew 5:28 holds men accountable even for lust in the heart. Suspicion is never a reason to control, test or harm a spouse today.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "her thigh waste away and she",
+      "his wife to the priest",
+      "case before the lord"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.12,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "When jealousy came over a husband with no witness, whether or not his wife had been unfaithful, the priest set her before the LORD to take an oath.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [
-   "Restitution"
+   "Restitution",
+   "Marital Suspicion"
   ],
   "sources": [
    "NIV PDF (book text)",
@@ -322,8 +347,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the descendants of anak",
-      "descendants of anak there"
+      "descendants of anak there",
+      "the descendants of anak"
      ],
      "OriginalGuide": [
       "felt as small as grasshoppers",

@@ -42,6 +42,22 @@
  "2": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "The grace that brings salvation has appeared to all people, and the same grace trains believers to turn from ungodly desires and live sensibly, fairly and devoutly now. Grace shapes how we live, not only how we are forgiven.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "that brings salvation has appeared to all"
+     ],
+     "OriginalGuide": [
+      "grace trains believers to turn from"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "Christ gave himself to redeem his people from all iniquity and to purify for himself a peculiar people zealous of good works.",

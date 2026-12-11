@@ -8,20 +8,9 @@
   "round2IndependentReview": "done"
  },
  "2": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "problem": "Offers 2 Timothy 3:6 as context for restricting women teaching, but that verse describes (male) false teachers who creep into households and take advantage of vulnerable women; it does not say women were the teachers. Presenting it as 'context' implies a reconstruction (women spreading error at Ephesus) that neither passage states."
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "Near-duplicate of takeaway 0: both say believers should pray for everyone including rulers (v1-2), so the 'even to rulers' ending just repeats the first takeaway; only the link to God's desire that all be saved (v4) is new."
-   }
-  ],
-  "contentHash": "957450e94659",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e20f7c32e413",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -39,19 +28,27 @@
     "action": "rewrite",
     "note": "removed sweeping inference beyond the text",
     "at": "2026-12-07T12:14:30.116016+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "owner-approved chapter: kept the owner's points (false teaching, creation appeal, honest disagreement, Rom 16, Acts 18:26, 21:9); 2 Tim 3:6 now described accurately (male false teachers influencing women) and the reconstruction is flagged as one view; refs checked",
+    "at": "2026-12-11T05:43:53.290615+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "made distinct from takeaway 0 (prayer for rulers) by focusing on God's desire in v3-4",
+    "at": "2026-12-11T05:43:53.290615+00:00"
    }
   ]
  },
  "3": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "problem": "States as fact that 'Paul himself was single'. The text (1 Cor 7:7-8) only has Paul wishing all were as he is and commending staying unmarried; whether he was never married or widowed is not stated."
-   }
-  ],
-  "contentHash": "adb8bc87d054",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e14bfbd74ac2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -69,6 +66,13 @@
     "action": "rewrite",
     "note": "kept KJV terms; removed 'steady in habits'",
     "at": "2026-12-07T12:14:30.116016+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "owner-approved chapter: only changed 'Paul himself was single' to what 1 Cor 7:7-8 supports (unmarried at the time of writing); refs checked",
+    "at": "2026-12-11T05:43:53.290615+00:00"
    }
   ]
  },
@@ -90,17 +94,20 @@
   "round2IndependentReview": "done"
  },
  "5": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a46bbf82d2f0",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Says leaders who keep sinning 'must be rebuked publicly' as if v20 is limited to leaders and persistent sin; v20 says 'them that sin rebuke before all' generally, in the elder context of vv19-21. Also adds a civil-authorities claim (Romans 13:4) not in the chapter, stated as the settled response to abuse."
+    "action": "rewrite",
+    "note": "owner-approved chapter: v20 now reported as written ('them that sin', in the elder context) without adding 'keep sinning'; the Romans 13:4 point is marked as application rather than the chapter's teaching; refs checked",
+    "at": "2026-12-11T05:43:53.290615+00:00"
    }
-  ],
-  "contentHash": "26aa0818ee8a",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "6": {

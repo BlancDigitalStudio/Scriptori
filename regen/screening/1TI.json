@@ -50,6 +50,22 @@
    },
    {
     "field": "keyTakeaways",
+    "index": 1,
+    "text": "Paul says God wants all people to be saved and to come to know the truth (v4). If that is God's heart, no person or group is outside the reach of our prayers or of his concern.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to be saved and to come to"
+     ],
+     "EverydayScripture": [
+      "god wants all people to"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.23,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
     "index": 2,
     "text": "Paul rests his message on a simple confession: there is one God and one go-between for God and people, Christ Jesus, who gave himself as a ransom for all.",
     "risk": "elevated",

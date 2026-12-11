@@ -430,8 +430,8 @@
     "matches": {
      "NIV": [
       "the shoots with pruning knives",
-      "becomes a ripening grape",
-      "harvest when the blossom"
+      "harvest when the blossom",
+      "becomes a ripening grape"
      ],
      "OriginalGuide": [
       "before harvest when the blossom"
@@ -979,8 +979,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "a light to the nations",
-      "the people and a light"
+      "the people and a light",
+      "a light to the nations"
      ],
      "EverydayScripture": [
       "a light to the nations"
@@ -1156,6 +1156,24 @@
  "49": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Snatching prisoners back from a strong captor seems hopeless, yet verses 24-25 insist that nothing of the kind is beyond God: he himself will fight whoever fights his people. The final pictures are brutal, and the LORD speaks them in the first person. Kings and queens bow with their faces to the ground before Zion (verse 23), and in verse 26 God says he will make Zion's oppressors eat their own flesh and be drunk on their own blood, so that everyone will know he is Israel's Savior. This is God announcing his own judgment on tyrants who had crushed his exiled people, and the text does not tone it down; readers may still find the imagery shocking. It is a promise that God will confront oppressors, not permission for his people to degrade anyone; this same chapter sends the servant as a light to the Gentiles (verse 6). For anyone trapped under a stronger power, it says the last word belongs to God.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "with their faces to the ground",
+      "be drunk on their own blood",
+      "oppressors eat their own flesh"
+     ],
+     "OriginalGuide": [
+      "god says he will"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.1,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "A mother might forget the child she nurses, but God insists he will never forget Zion.",
@@ -1270,6 +1288,17 @@
  "53": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Peace with God here comes through substitution: one innocent person bears punishment for the guilty, and the New Testament reads the passage as describing Jesus' death. Verse 10, saying it pleased the LORD to bruise him, troubles many readers, as if God delighted in cruelty. The text does say the LORD himself did this. The chapter's own answer is that the servant pours out his life willingly (v12) and that God's pleasure is in what the suffering achieves: many made righteous, and the servant, after being made an offering, seeing his offspring and living long (v10-11). Christians read those lines as pointing to the resurrection, though the chapter does not spell out how. Jesus said no one took his life from him; he laid it down himself (John 10:18). Christians describe the atonement with different emphases, such as substitution, victory over evil and healing, but agree that this was God himself acting in love, never a model for any person to harm another.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.08,
+    "kjvQuote": [
+     "it pleased the lord to bruise him"
+    ]
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "Because the servant poured out his life and was counted among lawbreakers, he carries the sin of many and pleads for those who rebelled.",
@@ -1367,6 +1396,22 @@
  },
  "57": {
   "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "text": "God, who lives in a high and holy place yet stays close to the humble, promises not to stay angry forever; though he has seen his people's stubborn ways, he will heal, lead and comfort them, while the wicked find no peace.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "in a high and holy place"
+     ],
+     "OriginalGuide": [
+      "lives in a high and holy place yet"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.32,
+    "kjvQuote": []
+   },
    {
     "field": "themes.summary",
     "index": 0,

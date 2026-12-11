@@ -154,6 +154,20 @@
  "6": {
   "flags": [
    {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Verses 4-6 say it is impossible to bring back to repentance those who have tasted God's gifts and then fall away, and anxious readers often fear this describes them. Christians who take Scripture seriously read it in different ways: some believe genuine believers can finally abandon Christ, others think it describes people who shared in the church's life without truly belonging to him, and others see it as a real warning God uses to keep his people from falling. The views differ largely over how to hold these verses together with promises such as Philippians 1:6 and John 10:28. Many readers across these views note that the passage's own language, crucifying the Son of God afresh and putting him to open shame, points to something more than ordinary doubt or repeated failure. The writer also immediately adds that he is confident of better things for his readers (verse 9). Many pastors observe that a person troubled about having fallen away is showing real concern for God.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "crucifying the son of god",
+      "confident of better things"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 2,
     "text": "Believers who have run to God for safety can hold his promise as a steady anchor for the soul, because Jesus has already gone ahead into God's presence as priest.",

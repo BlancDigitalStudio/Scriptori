@@ -41,7 +41,21 @@
   ]
  },
  "2": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Christ gives people time to repent before judgment, revealing both patience and the seriousness of refusing to turn back. The threats in this letter are hard to read: the false prophetess called Jezebel is to be cast onto a bed, those who commit adultery with her into great distress unless they repent, and her children struck with death. In this highly symbolic book, her children most likely means those who took up her teaching rather than literal youngsters, though the text does not say so directly. The warning targets a leader who drew others into idolatry and sexual sin and refused the time she was given to change. It is Christ, not the church, who carries out this judgment; the church's task is to stop tolerating harmful teaching, and even here the call to repent remains open (v21-22).",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "those who commit adultery with her"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -769,6 +783,19 @@
     "kjvQuote": []
    },
    {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "The armies gather, but John records no fighting: the beast and false prophet are seized, and the rest fall by the sword that comes from the rider's mouth. The scene is gruesome, with birds summoned to feed on the fallen, and it has at times been read as a license for religious violence. Yet the only weapon named is that sword from Christ's mouth, which many read as his word of judgment, since he is called the Word of God (v13), and the armies with him simply follow. His robe is already dipped in blood before the battle; some readers link this to his own sacrifice, others to the winepress of judgment in Isaiah 63:3. Either way, this is God's judgment of evil, not a call for believers to fight in his name. Jesus told Peter to put away his sword (Matthew 26:52), and his followers do not advance his kingdom by force.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the beast and false prophet are"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.08,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 0,
     "text": "A vast crowd, sounding like rushing waters and thunder, shouts hallelujah because the Lord God Almighty reigns.",
@@ -845,15 +872,31 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "in the book of life",
-      "into the lake of fire"
+      "into the lake of fire",
+      "in the book of life"
      ],
      "OriginalGuide": [
-      "the book of life is",
-      "into the lake of fire"
+      "into the lake of fire",
+      "the book of life is"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "text": "Satan's power is shown as restricted and temporary; he can be bound and released only as God allows, and in the end he is thrown into the lake of fire with no further say over anyone.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "thrown into the lake of fire"
+     ],
+     "OriginalGuide": [
+      "thrown into the lake of fire"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
     "kjvQuote": []
    }
   ],
@@ -871,28 +914,24 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "John sees a renewed heaven and earth, with the holy city descending like a bride, and a voice announces that God will live among his people and end all grief, death and pain.",
-    "risk": "needs_review",
-    "matches": {},
-    "maxSeqSimToOriginal": 0.46,
-    "kjvQuote": []
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "text": "The one on the throne declares that he is renewing everything, offers the water of life freely to the thirsty, and warns that the unrepentant wicked will face the second death.",
+    "text": "John sees a new heaven and a new earth, the first ones having passed away, and the holy city descending like a bride, while a voice announces that God will live among his people and end all grief, death and pain.",
     "risk": "needs_review",
     "matches": {
+     "NIV": [
+      "a new heaven and a new earth"
+     ],
      "EverydayScripture": [
-      "on the throne declares"
+      "john sees a new heaven and"
      ],
      "OriginalGuide": [
-      "freely to the thirsty",
-      "face the second death"
+      "john sees a new heaven and",
+      "and the holy city descending"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
-    "kjvQuote": []
+    "kjvQuote": [
+     "a new heaven and a new earth"
+    ]
    },
    {
     "field": "mainIdeas",
@@ -982,8 +1021,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "gods servants see his face",
-      "and the tree of life"
+      "and the tree of life",
+      "gods servants see his face"
      ]
     },
     "maxSeqSimToOriginal": 0.44,

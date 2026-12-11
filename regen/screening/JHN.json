@@ -116,6 +116,21 @@
   "flags": [
    {
     "field": "themes.summary",
+    "index": 1,
+    "text": "Jesus told the Samaritan woman that worship tied to Jerusalem or her mountain was giving way, since the Father seeks people who worship him in spirit and in truth.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "in spirit and in truth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.36,
+    "kjvQuote": [
+     "worship him in spirit and in truth"
+    ]
+   },
+   {
+    "field": "themes.summary",
     "index": 2,
     "text": "Verse 50 shows the official taking Jesus at his word that his son would live and setting off home before seeing any proof.",
     "risk": "needs_review",
@@ -731,8 +746,8 @@
       "jesus appears to the"
      ],
      "OriginalGuide": [
-      "jesus appears to the",
-      "disciples behind locked doors"
+      "disciples behind locked doors",
+      "jesus appears to the"
      ]
     },
     "maxSeqSimToOriginal": 0.46,

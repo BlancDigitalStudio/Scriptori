@@ -75,17 +75,20 @@
   "round2IndependentReview": "done"
  },
  "6": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "8dd6fed45fbc",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "themes",
     "index": 2,
-    "problem": "Summary says flatly that believers 'should not be yoked with unbelievers' without scope. The chapter's concern is idolatry and compromising partnerships (v14-16), and 1 Corinthians 5:10 and 7:12-13 show it does not mean cutting off unbelieving friends, family or a spouse; read alone, the theme could be used to isolate people or push them out of relationships."
+    "action": "rewrite",
+    "note": "scoped the summary to idolatry and compromising partnerships per v14-16, with 1 Cor 5:10 and 7:12-13 in view (checked); added the limit against isolating people",
+    "at": "2026-12-11T05:42:45.375635+00:00"
    }
-  ],
-  "contentHash": "a2e461ebf34c",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "7": {

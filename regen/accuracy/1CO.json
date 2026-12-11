@@ -28,44 +28,44 @@
   "contentHash": "616b37b7eacd"
  },
  "5": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 2,
-    "problem": "Summary says Paul tells the church to remove the 'unrepentant' wrongdoer. 1 Corinthians 5 never says the man was unrepentant (v13 says to put away 'that wicked person'); the word adds a condition the chapter does not state."
-   }
-  ],
-  "contentHash": "a5d498403c1d",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "8ee5f1b2233e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v13 says 'that wicked person'; the chapter never calls him unrepentant",
+    "at": "2026-12-11T05:42:33.773326+00:00"
+   }
   ]
  },
  "6": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "aca96864903f",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "themes",
     "index": 1,
-    "problem": "Says 'Paul agrees that all things may be permitted', while the main idea for vv12-20 says Paul 'counters the slogan that anything is permitted'. The two items contradict each other, and the 'agrees' wording hides that many read 'all things are lawful' (v12) as a Corinthian slogan Paul qualifies."
+    "action": "rewrite",
+    "note": "owner-approved chapter: kept the point but no longer says Paul 'agrees', matching mainIdeas[2] and the reading of v12 as a claim he qualifies",
+    "at": "2026-12-11T05:42:33.773326+00:00"
    }
-  ],
-  "contentHash": "25939efaa18f",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "7": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 1,
-    "problem": "Summary says 'each believer should go on living the life the Lord assigned and called them to' with no limit, which could be read as telling people to stay in any situation, including exploitation or danger. The chapter itself says a slave should take freedom if offered (v21) and that people bought by Christ should not become slaves of men (v23); the qualifier lives only in the takeaway, not in this theme."
-   }
-  ],
-  "contentHash": "de3863260bf4",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "71f521683d00",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -76,6 +76,13 @@
     "action": "rewrite",
     "note": "vv8, 38, 40 show Paul's preference; v7 gift, v28 not sin",
     "at": "2026-12-07T12:15:38.318602+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "added the chapter's own limit (v21, 23) so the theme cannot be read as a call to stay under exploitation",
+    "at": "2026-12-11T05:42:33.773326+00:00"
    }
   ]
  },
@@ -150,18 +157,21 @@
   "round2IndependentReview": "done"
  },
  "14": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "problem": "States flatly that because women pray and prophesy aloud in 11:5, 'Paul cannot mean total silence'. This is a common argument but still one side's inference (some hold that 14:34-35 and 11:5 refer to different settings), and v34's statement that women are 'commanded to be under obedience, as also saith the law' is not described. A disputed point is stated as settled in the opening step."
-   }
-  ],
-  "contentHash": "3c6fa3b3c0a6",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1b063959dd5e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "the 11:5 argument is now presented as one view; added v34's appeal to obedience and the law; refs checked",
+    "at": "2026-12-11T05:42:33.773326+00:00"
+   }
   ]
  },
  "15": {

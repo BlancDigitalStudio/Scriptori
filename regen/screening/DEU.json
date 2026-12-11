@@ -422,8 +422,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "foreigners orphans and widows",
-      "daughters servants levites foreigners"
+      "daughters servants levites foreigners",
+      "foreigners orphans and widows"
      ]
     },
     "maxSeqSimToOriginal": 0.49,
@@ -497,14 +497,14 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "A witness proven to have lied in court was to receive the very penalty he had tried to bring on the accused, and verse 21 sums up the principle: life for life, eye for eye, tooth for tooth. That sounds brutal, but in a courtroom it kept punishment in proportion to the harm, stopped the powerful from escaping consequences, and treated perjury as a real attack on another person. Jesus later quotes this saying and tells his followers not to use it for personal revenge but to refuse to retaliate (Matthew 5:38-39). His words govern our private response to insult; they do not cancel the need for courts to hold wrongdoers accountable, and they never require anyone to stay in harm's way. The lasting principles are proportionate justice and the seriousness of lying to destroy someone.",
+    "text": "A witness proven to have lied in court was to receive the very penalty he had tried to bring on the accused (verse 19), and verse 21 sums up the principle: life for life, eye for eye, tooth for tooth. That sounds brutal, but in a courtroom it tied punishment to the harm intended, warned others off the same crime (verse 20), and treated perjury as a real attack on another person. Jesus later quotes this saying and tells his followers not to use it for personal revenge but to refuse to retaliate (Matthew 5:38-39). His words govern our private response to insult; they do not cancel the need for courts to hold wrongdoers accountable, and they never require anyone to stay in harm's way. The lasting principles are proportionate justice and the seriousness of lying to destroy someone.",
     "risk": "elevated",
     "matches": {
      "NIV": [
       "life for life eye for eye tooth for tooth"
      ]
     },
-    "maxSeqSimToOriginal": 0.18,
+    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": [
      "for life eye for eye tooth for tooth"
     ]

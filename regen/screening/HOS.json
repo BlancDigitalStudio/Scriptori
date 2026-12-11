@@ -49,6 +49,19 @@
     "kjvQuote": []
    },
    {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "In that day Israel will call God Ishi, 'my husband', and no longer Baali, a word that could also mean husband or lord but shared its name with the god she had chased. Verse 17 gives the reason: God will remove the names of the Baals from her mouth. Renewal reaches even the words people use in worship.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "will remove the names of the baals from her"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.11,
+    "kjvQuote": []
+   },
+   {
     "field": "themes.summary",
     "index": 1,
     "text": "God plans to draw Israel into the wilderness, speak kindly to her, and turn the valley of Achor into a doorway of hope.",
@@ -231,7 +244,21 @@
   ]
  },
  "9": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Hosea says Israel has sunk as low as in the days of Gibeah (verse 9), recalling the infamous crime and civil war of Judges 19-21. A people can slide back into evils its own history once condemned, and God does not forget them.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "as in the days of gibeah"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.11,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

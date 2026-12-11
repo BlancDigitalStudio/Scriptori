@@ -44,9 +44,9 @@
       "a prophet to the nations"
      ],
      "OriginalGuide": [
-      "and set him apart before birth",
       "god tells jeremiah that he knew",
-      "as a prophet to the nations"
+      "as a prophet to the nations",
+      "and set him apart before birth"
      ]
     },
     "maxSeqSimToOriginal": 0.64,
@@ -160,8 +160,8 @@
       "the people of judah and"
      ],
      "EverydayScripture": [
-      "the people of judah and",
-      "tells the people of judah"
+      "tells the people of judah",
+      "the people of judah and"
      ]
     },
     "maxSeqSimToOriginal": 0.2,
@@ -981,7 +981,24 @@
   ]
  },
  "39": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "When the rest of the city's people were taken into exile, Nebuzar-adan left the poorest, who owned nothing, in Judah and gave them vineyards and fields (verses 9-10). The chapter gives no reason for this; it simply records that those with least were the ones left to work the land. Readers who remember Jeremiah's concern for the poor and needy (Jeremiah 22:16) may notice the contrast, though the text does not draw that link itself.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "gave them vineyards and fields",
+      "the poor and needy"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.15,
+    "kjvQuote": [
+     "judah and gave them vineyards and fields"
+    ]
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -1021,8 +1038,8 @@
       "ask jeremiah to pray for"
      ],
      "OriginalGuide": [
-      "ask jeremiah to pray",
-      "to obey whatever god"
+      "to obey whatever god",
+      "ask jeremiah to pray"
      ]
     },
     "maxSeqSimToOriginal": 0.4,

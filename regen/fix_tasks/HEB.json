@@ -1,1 +1,38 @@
-{}
+{
+ "6": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "4-9"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The writer wants readers to stop re-learning the basics about Christ, such as repentance, resurrection and final judgment, and to grow up in faith as God allows.",
+    "A severe warning describes people who have experienced God's gifts and then fall away, compared to land that drinks in rain yet produces only thorns.",
+    "The writer voices confidence in the readers' love and service, then grounds their hope in God's oath-sealed promise to Abraham and in Jesus, who has already entered God's presence on their behalf."
+   ],
+   "keyTakeaways": [
+    "Basic truths matter, but faith is meant to grow beyond the starting line; staying at the beginning forever is not the goal of the Christian life.",
+    "God notices acts of love done for his people and does not forget them, an encouragement for anyone whose quiet service seems to go unseen.",
+    "Inheriting God's promises takes both faith and patience, as Abraham's long wait shows, so delay is not proof that God has failed.",
+    "Hope in Christ is pictured as an anchor that holds firm, rooted not in our feelings but in God's own promise and oath, which cannot lie."
+   ],
+   "themes": [
+    {
+     "title": "Perseverance",
+     "summary": "Readers are urged to keep the same eagerness right to the end and to follow those who receive God's promises through faith and patience."
+    },
+    {
+     "title": "God's Promise",
+     "summary": "Having no one greater to swear by, God swore by himself when he promised Abraham blessing and many descendants."
+    },
+    {
+     "title": "Hope",
+     "summary": "Believers who have run to God for safety can hold his promise as a steady anchor for the soul, because Jesus has already gone ahead into God's presence as priest."
+    }
+   ]
+  }
+ }
+}
