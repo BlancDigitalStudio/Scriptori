@@ -8,31 +8,37 @@
   "round2IndependentReview": "done"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "9965db31241c",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Says the destruction in v34 is 'presented as God's judgment on the Amorites' whose wrongdoing Genesis 15:16 foretold. Deuteronomy 2 gives no such reason; it says only that the LORD delivered Sihon after Sihon refused passage (v30-33). The Amorite-judgment link is an outside inference stated as the text's own framing."
+    "action": "rewrite",
+    "note": "Deut 2 gives only Sihon's refusal and God's hardening/delivering (v26-33); the Gen 15:16 judgment link is now marked as an outside connection; refs checked",
+    "at": "2026-12-11T05:38:54.036773+00:00"
    }
-  ],
-  "contentHash": "06b5a40eacde",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "5666df92b2c6",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Says the chapter 'presents it as God's judgment on these particular kingdoms'. Deuteronomy 3 gives no reason of judgment for the destruction of Og's cities; it says only that the LORD delivered Og and Moses recounts the result (v2-6). The framing is not in the text and should be marked as inference."
+    "action": "rewrite",
+    "note": "Deut 3:1-6 gives no judgment rationale; judgment framing now marked as drawn from other passages; Luke 9:54-55 checked",
+    "at": "2026-12-11T05:38:54.036773+00:00"
    }
-  ],
-  "contentHash": "09c0e376f8f3",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "4": {
@@ -136,17 +142,20 @@
   "round2IndependentReview": "done"
  },
  "15": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "749e95f56d41",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Says a Hebrew man or woman was 'usually pushed by debt' into service. Deuteronomy 15:12 only says 'if thy brother... be sold unto thee'; it gives no cause. 'Usually debt' is an added historical claim (and the 'probably a traveling trader' for the foreigner in v3 is also conjecture); the text does not state either."
+    "action": "rewrite",
+    "note": "removed conjectures that debt was 'usually' the cause (v12 gives none) and that the foreigner was 'probably a traveling trader' (v3); Philemon 1:16 checked",
+    "at": "2026-12-11T05:38:54.036773+00:00"
    }
-  ],
-  "contentHash": "ac7a1b6bc81f",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "16": {
@@ -166,17 +175,20 @@
   "round2IndependentReview": "done"
  },
  "19": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "06ebaa7308ca",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Claims the eye-for-eye principle 'stopped the powerful from escaping consequences'. Nothing in Deuteronomy 19:16-21 says this; it is an unsupported historical claim. The text only says the false witness receives what he planned for the accused (v19) and that the judges are not to pity (v21)."
+    "action": "rewrite",
+    "note": "removed unsupported claim about stopping the powerful from escaping; replaced with v19-20 content; Matthew 5:38-39 checked",
+    "at": "2026-12-11T05:38:54.036773+00:00"
    }
-  ],
-  "contentHash": "5da4424237ed",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "20": {
@@ -201,17 +213,20 @@
   ]
  },
  "23": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a708380737ce",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 2,
-    "problem": "States as settled that v17-18 'forbid cult prostitution'. The KJV text says no 'whore' or 'sodomite' among Israel's sons and daughters and bars the 'hire of a whore' and 'price of a dog' from the temple; whether this means temple/cult prostitution or prostitution generally is debated, so it should not be stated as fact."
+    "action": "rewrite",
+    "note": "no longer settles the debated question of whether v17-18 mean cult prostitution or prostitution generally",
+    "at": "2026-12-11T05:38:54.036773+00:00"
    }
-  ],
-  "contentHash": "9ce56f7671bd",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "24": {
@@ -219,15 +234,18 @@
   "contentHash": "b64caea3dc37"
  },
  "25": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "faf2154e0d8e",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Says the hand-cutting penalty in v12 'is the only mutilation penalty in Israel's law'. That is not supported and is contradicted by the Torah's own talion formulas (Leviticus 24:19-20 'breach for breach, eye for eye, tooth for tooth'; Deuteronomy 19:21 'hand for hand, foot for foot'), which prescribe bodily injury as a penalty. This is an unsupported absolute claim stated as fact."
+    "action": "rewrite",
+    "note": "removed false 'only mutilation penalty' claim (cf. Deut 19:21 hand for hand); also reworded a James 2:13 paraphrase that matched modern-translation wording; ref checked",
+    "at": "2026-12-11T05:38:54.036773+00:00"
    }
-  ],
-  "contentHash": "03c4f6e39b0c"
+  ]
  },
  "26": {
   "status": "ok",

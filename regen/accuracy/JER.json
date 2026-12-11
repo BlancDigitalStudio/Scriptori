@@ -204,11 +204,10 @@
  },
  "23": {
   "status": "ok",
-  "contentHash": "2bdc76db53db",
+  "contentHash": "46dde79e17d9",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "24": {
   "status": "ok",
@@ -219,12 +218,18 @@
   "round2IndependentReview": "done"
  },
  "25": {
-  "status": "ok",
-  "contentHash": "68cf61442525",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Near-duplicate of takeaway 4, which also makes the point that judgment begins with Jerusalem and the city called by God's name (verses 18, 29) so no nation or insider is exempt."
+   }
+  ],
+  "contentHash": "4a712e8c50cb",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "26": {
   "status": "ok",
@@ -232,11 +237,10 @@
  },
  "27": {
   "status": "ok",
-  "contentHash": "88182948bb39",
+  "contentHash": "18c84e3cbf74",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "28": {
   "status": "ok",
@@ -284,11 +288,10 @@
  },
  "34": {
   "status": "ok",
-  "contentHash": "db240ee012c2",
+  "contentHash": "e2430c145d40",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "35": {
   "status": "ok",
