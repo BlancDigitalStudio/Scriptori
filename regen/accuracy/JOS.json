@@ -150,7 +150,7 @@
  },
  "15": {
   "status": "ok",
-  "contentHash": "9e5e1d2579b8"
+  "contentHash": "5582342a8ab0"
  },
  "16": {
   "status": "ok",
@@ -210,12 +210,11 @@
  },
  "23": {
   "status": "ok",
-  "contentHash": "d0a2f6c10e17",
+  "contentHash": "0e1465189a9a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "24": {
   "status": "ok",

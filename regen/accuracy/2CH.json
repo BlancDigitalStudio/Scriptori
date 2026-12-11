@@ -170,11 +170,10 @@
  },
  "18": {
   "status": "ok",
-  "contentHash": "2d3cff2815da",
+  "contentHash": "8400cf73cda1",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "19": {
   "status": "ok",
@@ -186,19 +185,24 @@
  },
  "20": {
   "status": "ok",
-  "contentHash": "1a4acc76af9b",
+  "contentHash": "4efcbf2b4c75",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "21": {
-  "status": "ok",
-  "contentHash": "964858ed5070",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "Says Edom and Libnah revolt 'because Jehoram forsook the LORD'; KJV 21:10 gives that reason only for Libnah (Edom's revolt, v8, has no stated cause). Minor."
+   }
+  ],
+  "contentHash": "2ea156eb2ccb",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "22": {
   "status": "ok",
@@ -218,27 +222,24 @@
  },
  "24": {
   "status": "ok",
-  "contentHash": "1b5130ae60e5",
+  "contentHash": "dd6621c3b0e2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "25": {
   "status": "ok",
-  "contentHash": "75096dee2832",
+  "contentHash": "19492398d03f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "26": {
   "status": "ok",
-  "contentHash": "b2861a29c8db",
+  "contentHash": "4b4eaa1a2672",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "27": {
   "status": "ok",
@@ -250,11 +251,10 @@
  },
  "28": {
   "status": "ok",
-  "contentHash": "c44364a0e425",
+  "contentHash": "f52c5b8b9156",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "29": {
   "status": "ok",
@@ -290,11 +290,10 @@
  },
  "33": {
   "status": "ok",
-  "contentHash": "50c5cae8072b",
+  "contentHash": "0abcb258e9a4",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "34": {
   "status": "ok",
@@ -314,10 +313,9 @@
  },
  "36": {
   "status": "ok",
-  "contentHash": "42de16012d0a",
+  "contentHash": "58bee04751d4",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  }
 }

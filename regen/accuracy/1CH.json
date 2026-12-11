@@ -9,7 +9,7 @@
  },
  "2": {
   "status": "ok",
-  "contentHash": "7c7242d97441",
+  "contentHash": "7ab33ab9edbe",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -21,8 +21,7 @@
     "note": "Judah is the first tribe treated in detail, not the first listed",
     "at": "2026-12-07T06:49:33.585587+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "3": {
   "status": "ok",
@@ -50,12 +49,10 @@
  },
  "4": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "ecc9336d32af",
+  "contentHash": "75aa633af2e7",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done",
   "resolutions": [
    {
     "field": "themes",
@@ -183,11 +180,10 @@
  },
  "13": {
   "status": "ok",
-  "contentHash": "ec037b28d763",
+  "contentHash": "0344b611bc5d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "14": {
   "status": "ok",

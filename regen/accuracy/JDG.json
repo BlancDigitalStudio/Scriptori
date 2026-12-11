@@ -1,11 +1,10 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "365ed24d361a",
+  "contentHash": "d79d08bee724",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "2": {
   "status": "ok",
@@ -26,7 +25,7 @@
  },
  "3": {
   "status": "ok",
-  "contentHash": "2beb58bed15d",
+  "contentHash": "baab7272c7f9",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -38,16 +37,14 @@
     "note": "removed 'farmer' and modern 'cattle prod'",
     "at": "2026-12-07T12:14:30.221914+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "4": {
   "status": "ok",
-  "contentHash": "32a11db5c5e6",
+  "contentHash": "5583faeb0b17",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "5": {
   "status": "ok",
@@ -84,11 +81,10 @@
  },
  "8": {
   "status": "ok",
-  "contentHash": "de862c444cea",
+  "contentHash": "c6f41c80d67e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "9": {
   "status": "ok",
@@ -108,11 +104,10 @@
  },
  "11": {
   "status": "ok",
-  "contentHash": "dd74eb216141",
+  "contentHash": "225fd523331b",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "12": {
   "status": "ok",
@@ -140,21 +135,26 @@
   "round2IndependentReview": "done"
  },
  "15": {
-  "status": "ok",
-  "contentHash": "22b354b2465b",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Minor: says the Philistines burned the woman and her father 'alive'; Judges 15:6 says only that they burnt her and her father with fire, without saying whether they were alive. The word adds a detail the text does not give."
+   }
+  ],
+  "contentHash": "fe98f58e2e55",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "16": {
   "status": "ok",
-  "contentHash": "e50502734dea",
+  "contentHash": "dad814f11892",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "17": {
   "status": "ok",
@@ -166,34 +166,30 @@
  },
  "18": {
   "status": "ok",
-  "contentHash": "734abc18cf31",
+  "contentHash": "98c17e1e149b",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "19": {
   "status": "ok",
-  "contentHash": "104f32264832",
+  "contentHash": "043105f06172",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "20": {
   "status": "ok",
-  "contentHash": "f41b7b5bc47f",
+  "contentHash": "7c2c70589239",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "21": {
   "status": "ok",
-  "contentHash": "e751f8a7c407",
+  "contentHash": "32558e6be9da",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  }
 }
