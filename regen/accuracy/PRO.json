@@ -226,11 +226,11 @@
   "issues": [
    {
     "field": "keyTakeaways",
-    "index": 4,
-    "problem": "Duplicates keyTakeaways[3]: both cover verses 19 and 21 with almost the same wording and the same cross-references (Exodus 21:26-27, Ephesians 6:9), so the chapter has a redundant, padded takeaway. Remove or merge one. Also both say verse 19 'hints at/implies harsher treatment', which is an inference the text does not state."
+    "index": 3,
+    "problem": "Says v19 'hints at rougher methods' (harsher treatment of servants); v19 only says a servant will not be corrected by words alone and does not state or imply harsher methods. Remove the inference."
    }
   ],
-  "contentHash": "6a9a3e5c9f12",
+  "contentHash": "3fcd22e1c129",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -241,6 +241,13 @@
     "action": "rewrite",
     "note": "v18 says only 'no vision'; removed 'from God' and the 'Revelation' title",
     "at": "2026-12-10T13:36:56.928287+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "duplicate of keyTakeaways[3]; replaced with a distinct point from vv13, 26",
+    "at": "2026-12-11T05:38:35.988650+00:00"
    }
   ]
  },

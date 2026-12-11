@@ -23,17 +23,20 @@
   ]
  },
  "4": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "fd736c7e9822",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Minor: says the town blessed Ruth 'by name'; Ruth 4:11 blesses 'the woman that is come into thine house' and names Rachel and Leah, not Ruth. Also Ruth 3:9 asks for covering/protection as kinsman; calling it Ruth asking for this marriage is a plausible reading but stated as fact."
+    "action": "rewrite",
+    "note": "v11 blesses 'the woman that is come into thine house', not Ruth by name; Ruth 3:9 described as widely read as a marriage request, not stated as fact",
+    "at": "2026-12-11T05:38:35.761327+00:00"
    }
-  ],
-  "contentHash": "dbf2f62bcc45",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  }
 }

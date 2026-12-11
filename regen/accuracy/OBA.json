@@ -1,10 +1,16 @@
 {
  "1": {
-  "status": "ok",
-  "contentHash": "bcbe6dc6fc48",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "Says strangers 'carried off Jerusalem's wealth and cast lots for the city', but verse 11 says the strangers 'carried away captive his forces' (his army); looting of goods is in verse 13 and is attributed to Edom, not to the strangers."
+   }
+  ],
+  "contentHash": "0f666a5ba9ce",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  }
 }

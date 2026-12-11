@@ -9,27 +9,24 @@
  },
  "2": {
   "status": "ok",
-  "contentHash": "589be1eaadb5",
+  "contentHash": "8db38b210b44",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "3": {
   "status": "ok",
-  "contentHash": "9556deaf2ae1",
+  "contentHash": "b15bda66922b",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "4": {
   "status": "ok",
-  "contentHash": "8421464bbfa3",
+  "contentHash": "6c5713aa4e84",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "5": {
   "status": "ok",
@@ -48,12 +45,18 @@
   "round2IndependentReview": "done"
  },
  "7": {
-  "status": "ok",
-  "contentHash": "1ec5a6697086",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Reframes verse 17 as what 'conquest would do' to his household and says the wife and children 'are victims of that war, not people the text blames'. The verse is a direct divine sentence ('thus saith the LORD ... thy wife shall be an harlot ... thy sons and thy daughters shall fall by the sword'), spoken as judgment on Amaziah's household; the text neither blames nor exempts them. The item softens who acts and adds an inference about blame the text does not state."
+   }
+  ],
+  "contentHash": "67877363e689",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "8": {
   "status": "ok",
@@ -64,11 +67,17 @@
   "round2IndependentReview": "done"
  },
  "9": {
-  "status": "ok",
-  "contentHash": "68fc5d222d86",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Near-duplicate of keyTakeaways[0], which already makes the same point (God will not utterly destroy the house of Jacob, v8) and also covers v8-9 sifting."
+   }
+  ],
+  "contentHash": "a2c5a793d0eb",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  }
 }

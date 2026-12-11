@@ -214,17 +214,20 @@
   "round2IndependentReview": "done"
  },
  "23": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "dbd8a4caf059",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Says Josiah's violent reform 'is not a pattern for Christians, whom Jesus told to put away the sword (Matthew 26:52)'. Matthew 26:52 is Jesus' word to Peter in Gethsemane, not a general command; using it as THE Christian answer treats a disputed question (war, force, pacifism vs just war) as settled. Better to ground the point in Jesus refusing to advance his kingdom by force (John 18:36) or say plainly that Christians differ on force while agreeing that destroying people over worship is not a pattern."
+    "action": "rewrite",
+    "note": "replaced Matt 26:52 as a settled answer with John 18:36 and acknowledged Christian disagreement about force",
+    "at": "2026-12-11T05:38:35.862186+00:00"
    }
-  ],
-  "contentHash": "a14322191c6a",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "24": {

@@ -42,17 +42,20 @@
   "round2IndependentReview": "done"
  },
  "4": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "7430d6e6d4fb",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Says the threat to the firstborn is aimed at 'a ruler who had commanded that Hebrew newborn boys be drowned (Exodus 1:22)'. Exodus 2:23 says that king of Egypt died, and Exodus 4:19 says the men who sought Moses' life are dead, so the Pharaoh Moses will face is not shown to be the one who gave the Exodus 1:22 order. Attributing that decree to this Pharaoh is unsupported; say 'a Pharaoh/Egypt's king' or 'a nation whose rulers had'."
+    "action": "rewrite",
+    "note": "Exod 2:23 and 4:19: the king who gave the 1:22 order had died; now attributed to Egypt's rulers generally",
+    "at": "2026-12-11T05:38:35.654888+00:00"
    }
-  ],
-  "contentHash": "0ecdeb767384",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "5": {
@@ -139,17 +142,20 @@
   ]
  },
  "14": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f0c3fe5f63db",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Calls Israel an 'unarmed people'. Chapter 14 never says they were unarmed (Exodus 13:18 says they went up 'harnessed', which is read by some as armed or organized in ranks). Say only that Israel did no fighting (v14), not that they were unarmed."
+    "action": "rewrite",
+    "note": "ch14 never says Israel was unarmed (cf. 13:18 'harnessed'); now says only that Israel did no fighting (v14)",
+    "at": "2026-12-11T05:38:35.654888+00:00"
    }
-  ],
-  "contentHash": "3ec9ee93d502",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "15": {

@@ -65,15 +65,9 @@
   "round2IndependentReview": "done"
  },
  "8": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "problem": "Says the chapter 'plainly records' a permanent forced labor force; KJV 2 Chr 8:7-8 says only that Solomon made the remaining peoples 'pay tribute until this day' (forced labor is not stated here; 8:9 says Israelites were not made servants). Same overstatement in mainIdeas[1] ('forced laborers'). Rephrase to tribute/labor as the text says or tie to 2:17-18."
-   }
-  ],
-  "contentHash": "104f2cf542c2",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "379e987be672",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -84,6 +78,13 @@
     "action": "rewrite",
     "note": "v1: building came after the twenty years; v2 Huram's cities added",
     "at": "2026-12-10T13:36:47.384288+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "v8 says 'pay tribute'; forced labor now tied explicitly to v9 and 2:17-18 instead of 'plainly records'",
+    "at": "2026-12-11T05:38:35.897768+00:00"
    }
   ]
  },
@@ -130,15 +131,9 @@
   "round2IndependentReview": "done"
  },
  "15": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "problem": "Says 'young or old'; KJV 15:13 says 'small or great' (low or high rank, not clearly age). Minor misstatement of the wording."
-   }
-  ],
-  "contentHash": "9cebd2422138",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b9b5dda8ca36",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -149,6 +144,13 @@
     "action": "rewrite",
     "note": "v16 calls Maachah Asa's mother; 'grandmother' removed",
     "at": "2026-12-10T13:36:47.384288+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v13 'small or great' = low or high standing, not age",
+    "at": "2026-12-11T05:38:35.897768+00:00"
    }
   ]
  },
@@ -191,17 +193,20 @@
   ]
  },
  "21": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ed912a977ff1",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 1,
-    "problem": "Says Edom and Libnah revolt 'because Jehoram forsook the LORD'; KJV 21:10 gives that reason only for Libnah (Edom's revolt, v8, has no stated cause). Minor."
+    "action": "rewrite",
+    "note": "v10 gives forsaking the LORD as the reason for Libnah's revolt only; Edom's (v8) has no stated cause",
+    "at": "2026-12-11T05:38:35.897768+00:00"
    }
-  ],
-  "contentHash": "2ea156eb2ccb",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "22": {

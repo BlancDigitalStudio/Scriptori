@@ -212,18 +212,21 @@
   "round2IndependentReview": "done"
  },
  "30": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "problem": "Minor: cites Deuteronomy 23:15-16 (law against returning a slave who has escaped to you) as if it directly covered this man, but 1 Samuel 30:13 says his Amalekite master abandoned him when he fell sick; he did not escape. The verse is used by analogy and stated as direct, and the claim that David 'agreed' is an inference, not stated in the chapter."
-   }
-  ],
-  "contentHash": "c6bf923e3afd",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "08273d60f1bd",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v13: he was abandoned, not escaped; Deut 23:15-16 now used as an explicit analogy and David's agreement marked as an inference",
+    "at": "2026-12-11T05:38:35.790837+00:00"
+   }
   ]
  },
  "31": {

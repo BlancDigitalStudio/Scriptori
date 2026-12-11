@@ -135,17 +135,20 @@
   "round2IndependentReview": "done"
  },
  "15": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b6aa012690a5",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Minor: says the Philistines burned the woman and her father 'alive'; Judges 15:6 says only that they burnt her and her father with fire, without saying whether they were alive. The word adds a detail the text does not give."
+    "action": "rewrite",
+    "note": "v6 says only that they burned her and her father; removed 'alive'",
+    "at": "2026-12-11T05:38:35.728446+00:00"
    }
-  ],
-  "contentHash": "fe98f58e2e55",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "16": {

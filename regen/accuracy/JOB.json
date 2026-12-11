@@ -7,17 +7,20 @@
   ]
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "8b628250253c",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Says 'her children died too' / her own devastation; Job 1-2 never identifies Job's wife as the mother of the ten children (or says she grieved them). Unsupported claim; should say only that she, sharing the household's loss, urges him to curse God, which Job calls foolish (2:10)."
+    "action": "rewrite",
+    "note": "Job 1-2 never says she was the children's mother; removed that claim",
+    "at": "2026-12-11T05:38:35.958248+00:00"
    }
-  ],
-  "contentHash": "4d0a087ebd10",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {

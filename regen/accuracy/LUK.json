@@ -253,15 +253,21 @@
  },
  "21": {
   "status": "ok",
-  "contentHash": "374962bd396b",
+  "contentHash": "841a22124066",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "22": {
-  "status": "ok",
-  "contentHash": "1ee8bad6c8b4",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Says powerful people 'demand' to be called benefactors; v25 only says Gentile kings exercise lordship and are called benefactors. 'Demand' adds a motive the text does not give."
+   }
+  ],
+  "contentHash": "7fef44a6e43f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -273,16 +279,21 @@
     "note": "follows vv19-20 wording without taking a side on the meaning of the supper",
     "at": "2026-12-07T12:14:25.110344+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "23": {
-  "status": "ok",
-  "contentHash": "c8e8f7fc8910",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Refers to a 'stirred-up crowd'; Luke 23 does not say the leaders stirred up the crowd (v5 is the accusation that Jesus stirs up the people, v13 Pilate summons them). It also leaves out the Roman soldiers who mock and crucify him (v36) while naming Herod's soldiers, so the spread of responsibility is slightly off."
+   }
+  ],
+  "contentHash": "146bfa5c193d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "24": {
   "status": "ok",

@@ -256,17 +256,20 @@
   ]
  },
  "17": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "55443c66c1ea",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Minor: says the chapter mentions bought foreign-born men 'twice'; they appear in vv.12, 13, 23 and 27 (four verses). Wording should not state a count, or should say 'repeatedly'."
+    "action": "rewrite",
+    "note": "vv12, 13, 23, 27: bought foreign men mentioned four times, not twice; removed the count",
+    "at": "2026-12-11T05:38:35.624591+00:00"
    }
-  ],
-  "contentHash": "a964d7458d0d",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "18": {

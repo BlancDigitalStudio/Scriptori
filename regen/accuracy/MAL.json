@@ -4,8 +4,15 @@
   "contentHash": "588bf4991ee8"
  },
  "2": {
-  "status": "ok",
-  "contentHash": "0a57fe0be725"
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Verse 13 says the altar is covered with tears; it does not say whose. Many read them as the discarded wives' tears, not the men's. The takeaway states as fact that the men wept, that they were divorcing ('apparently'), and links divorce to the foreign marriages of verse 11 ('in some cases'). The text only places these charges side by side, so these links are inferences stated too firmly."
+   }
+  ],
+  "contentHash": "c659ce01e1b7"
  },
  "3": {
   "status": "ok",
