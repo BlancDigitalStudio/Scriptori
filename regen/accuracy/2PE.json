@@ -4,22 +4,27 @@
   "contentHash": "31c21eaa8028"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1aa56be64971",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Says Peter's warning signs include 'sexual exploitation of unstable people'. v14 says eyes full of adultery and beguiling unstable souls; 'sexual exploitation' of them is an inference stated as the text's content."
+    "action": "rewrite",
+    "note": "replaced 'sexual exploitation' with what vv14, 18 actually say; refs checked",
+    "at": "2026-12-11T05:40:36.945631+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Headlined 'God's patience should not be mistaken for indifference', but vv3-6 say judgment 'lingereth not' and 'slumbereth not'; patience is a 2 Peter 3 theme, so the takeaway does not match its cited verses."
+    "action": "rewrite",
+    "note": "matched to vv3-6 ('lingereth not', 'slumbereth not'); patience language removed",
+    "at": "2026-12-11T05:40:36.945631+00:00"
    }
-  ],
-  "contentHash": "36cabd07abdd",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {

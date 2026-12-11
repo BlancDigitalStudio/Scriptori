@@ -16,17 +16,20 @@
   "round2IndependentReview": "done"
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ac79139af405",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Says 'John is describing the settled direction of a life, not demanding flawless performance' as settled. That is one common reading of vv6-9; interpreters differ (habitual-sin grammar, new nature/seed, tension with 1:8), and the item does not say so."
+    "action": "rewrite",
+    "note": "settled reading replaced with a fair summary of the main interpretations; refs checked",
+    "at": "2026-12-11T05:40:36.974585+00:00"
    }
-  ],
-  "contentHash": "d632eea83580",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "4": {

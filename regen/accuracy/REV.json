@@ -8,22 +8,27 @@
   "round2IndependentReview": "done"
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "71a3c9a90d4e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Adds claims the text does not give: that the group in Smyrna was 'apparently stirring up danger' and belonged to 'a movement that had itself begun among Jews'. v9 says only that they blaspheme and claim to be Jews but are the synagogue of Satan."
+    "action": "rewrite",
+    "note": "removed the added claims about stirring up danger and the movement's origins; v9 only names their slander and claim; refs checked",
+    "at": "2026-12-11T05:41:00.324302+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Describes 'a bed of affliction'; the KJV says Christ will cast her 'into a bed' and her partners into great tribulation, and 'affliction' is added. Also the cited 'bed' judgment is placed on her while great tribulation falls on those who commit adultery with her."
+    "action": "rewrite",
+    "note": "v22: 'a bed' for her, great tribulation for her partners; 'affliction' removed and the threats correctly assigned",
+    "at": "2026-12-11T05:41:00.324302+00:00"
    }
-  ],
-  "contentHash": "d0e5d757da5c",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {
@@ -156,17 +161,20 @@
   ]
  },
  "14": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "dafb1bfacd47",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "States as fact that the beast warnings are 'addressed to believers under pressure to worship the empire'. That is an interpretive (preterist/historical) setting not stated in the chapter; v9 warns anyone who worships the beast."
+    "action": "rewrite",
+    "note": "warning now described as addressed to anyone (v9), with v12 drawing the lesson for the saints; no historical setting asserted; refs checked",
+    "at": "2026-12-11T05:41:00.324302+00:00"
    }
-  ],
-  "contentHash": "4fc005957087",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "15": {
@@ -210,39 +218,26 @@
   "round2IndependentReview": "done"
  },
  "19": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "d1a8ea7b69c8",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Says the battle 'ends swiftly'; the text only reports the beast and false prophet taken and the rest slain (vv19-21) and gives no pace. Also asserts the sword is 'his word of judgment' as plain fact."
+    "action": "rewrite",
+    "note": "removed 'swiftly' (no pace given); sword-as-word now labelled as a common reading tied to v13; refs checked",
+    "at": "2026-12-11T05:41:00.324302+00:00"
    }
-  ],
-  "contentHash": "99c36ab92846",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "20": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "problem": "Says Satan is 'finally destroyed'; v10 says he is cast into the lake of fire and 'tormented day and night for ever and ever', so 'destroyed' softens the text and sits awkwardly with the later takeaway's destruction-vs-torment dispute."
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "problem": "Concludes 'this scene does not teach that people earn their place' although vv12-13 say the dead are judged 'according to their works'; reconciling works and book of life is stated as settled rather than as an interpretation."
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "Says the millennium views differ 'from how literally the book's numbers are read' and that every view takes it as comfort; the disagreement is mainly over timing and the nature of the reign and first resurrection, so the explanation is oversimplified."
-   }
-  ],
-  "contentHash": "fad81d1a0b88",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f0ce4e6d80fd",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -253,29 +248,34 @@
     "action": "rewrite",
     "note": "KJV 'death and hell'",
     "at": "2026-12-07T12:14:03.089883+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "v10: cast into the lake of fire, not 'destroyed'",
+    "at": "2026-12-11T05:41:00.324302+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "explanation of the disagreement broadened to timing, first resurrection and nature of the reign",
+    "at": "2026-12-11T05:41:00.324302+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "judgment by works stated as the text says; reconciliation with the book of life described as interpretations; refs checked",
+    "at": "2026-12-11T05:41:00.324302+00:00"
    }
   ]
  },
  "21": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "problem": "States 'the fearful are those who abandon Christ under pressure' as fact; the text only lists the fearful with unbelieving, murderers, etc. It is a plausible reading, not given by the text."
-   },
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "problem": "Says 'the unrepentant wicked' will face the second death; v8 lists categories (fearful, unbelieving, murderers, liars...) without the word unrepentant, so a qualifier is added."
-   },
-   {
-    "field": "mainIdeas",
-    "index": 0,
-    "problem": "Calls it a 'renewed' heaven and earth, but v1 says the first heaven and earth 'were passed away' and there is no more sea; renewal vs replacement is debated and the text wording is 'new'."
-   }
-  ],
-  "contentHash": "b56f36927bf2",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ff52952ea19b",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -293,6 +293,27 @@
     "action": "rewrite",
     "note": "removed contrast with an unnamed view",
     "at": "2026-12-07T12:14:03.089883+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "reading of 'the fearful' now labelled as an interpretation based on v7; ref checked",
+    "at": "2026-12-11T05:41:00.324302+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "removed added qualifier; lists v8's categories",
+    "at": "2026-12-11T05:41:00.324302+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "action": "rewrite",
+    "note": "v1 says 'new', the first having passed away; renewal-vs-replacement not asserted",
+    "at": "2026-12-11T05:41:00.324302+00:00"
    }
   ]
  },

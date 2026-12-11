@@ -1,14 +1,8 @@
 {
  "1": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "Says leaders are stewards of 'God's household'; v7 says only 'steward of God' (household language is from other passages), so 'manage something that belongs to him' is a mild embellishment."
-   }
-  ],
-  "contentHash": "a10c059e6b8f",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b3fb069a330c",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -19,27 +13,39 @@
     "action": "rewrite",
     "note": "kept KJV 'bishop'; no settled office claim",
     "at": "2026-12-07T12:14:30.168987+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "dropped 'household' wording not in v7; kept the plain meaning of steward",
+    "at": "2026-12-11T05:40:16.523988+00:00"
    }
   ]
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "823c322c294d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
+   "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Says grace 'brings salvation to everyone'. v11 says the saving grace has appeared to all men, which is not the same as every person being saved; wording leans toward universalism on a disputed point."
+    "action": "rewrite",
+    "note": "v11: grace has appeared to all men; no claim that all are saved",
+    "at": "2026-12-11T05:40:16.523988+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Claims 'A new faith seen as overturning households could easily be attacked' as the historical reason; the text only gives the reasons 'that the word of God be not blasphemed' (v5, v10). Added historical claim is plausible but unsupported."
+    "action": "rewrite",
+    "note": "removed unsupported historical claim; kept only the reasons given in vv5, 8, 10; refs checked",
+    "at": "2026-12-11T05:40:16.523988+00:00"
    }
-  ],
-  "contentHash": "6f656356abf9",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
-   "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {

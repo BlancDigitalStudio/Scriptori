@@ -57,17 +57,20 @@
   "round2IndependentReview": "done"
  },
  "6": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "2e5d7ee60aaf",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "After laying out disputed readings fairly, it asserts as 'what the passage itself describes' a deliberate, continuing rejection and not a believer's struggle. That is one side of the disputed reading stated as settled; the text only says those enlightened who 'fall away' cannot be renewed."
+    "action": "rewrite",
+    "note": "the 'deliberate rejection, not struggle' reading is now attributed to readers rather than stated as settled; refs checked",
+    "at": "2026-12-11T05:40:28.824765+00:00"
    }
-  ],
-  "contentHash": "cae44dac4166",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "7": {
@@ -128,15 +131,9 @@
   ]
  },
  "11": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "problem": "Says those mocked, imprisoned and killed (vv35-38) died 'without fighting back'. The text says nothing about non-resistance (v37 says 'slain with the sword'; v35 says they refused deliverance). Unsupported claim used to argue the chapter does not model war."
-   }
-  ],
-  "contentHash": "ea03e46bd381",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "d355aa27f4e8",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -154,6 +151,13 @@
     "action": "rewrite",
     "note": "removed unsupported claims about flaws",
     "at": "2026-12-07T12:13:34.319599+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "removed unsupported 'without fighting back'; vv35-38 describe suffering and refusing deliverance",
+    "at": "2026-12-11T05:40:28.824765+00:00"
    }
   ]
  },

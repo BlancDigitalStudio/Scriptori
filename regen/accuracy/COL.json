@@ -18,15 +18,26 @@
  },
  "3": {
   "status": "ok",
-  "contentHash": "b59941724636",
+  "contentHash": "12c83c78719a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "4": {
-  "status": "ok",
-  "contentHash": "c2ebb969745b",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "Calls Onesimus 'the formerly enslaved man' of Philemon. Colossians 4:9 only calls him a faithful and beloved brother, and Philemon asks that he be received as more than a servant (v16); the Bible never says he was freed. 'Formerly enslaved' states as fact something the text leaves open (a runaway sent back to his owner)."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Near-duplicate of takeaway 0: both rest on Paul calling Onesimus 'a faithful and beloved brother' (v9). The Mark half is a separate point, but the Onesimus half repeats the same fact."
+   }
+  ],
+  "contentHash": "4d7728d27515",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -38,7 +49,6 @@
     "note": "removed backstory not in the chapter",
     "at": "2026-12-07T12:14:07.123349+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  }
 }
