@@ -16,17 +16,20 @@
   "round2IndependentReview": "done"
  },
  "3": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "7671d5c0e551",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Near-duplicate of takeaways 1 and 2: all three restate God's repeated call to return (verses 12, 14, 22) and promise to heal; the only addition is the Luke 15 parallel."
+    "action": "rewrite",
+    "note": "near-duplicate of kt1/kt2; now a distinct point on v4, 19, keeping the Luke 15 link",
+    "at": "2026-12-11T05:41:34.399408+00:00"
    }
-  ],
-  "contentHash": "696902959c8c",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "4": {
@@ -145,31 +148,37 @@
   ]
  },
  "18": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "dfbf6b2dc13a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Near-duplicate of takeaway 0, which already explains verses 9-10 (a nation promised blessing can lose it by doing evil)."
+    "action": "rewrite",
+    "note": "near-duplicate of kt0 on v9-10; now a distinct point on v18",
+    "at": "2026-12-11T05:41:34.399408+00:00"
    }
-  ],
-  "contentHash": "051f37ead68d",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "19": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "92145fa4bef7",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Near-duplicate of takeaway 0 (and theme 0): both rest on verse 5 and say God condemns child sacrifice and never commanded it."
+    "action": "rewrite",
+    "note": "near-duplicate of kt0 on v5; now a distinct point on v6-7, 11-12",
+    "at": "2026-12-11T05:41:34.399408+00:00"
    }
-  ],
-  "contentHash": "43a015d8558b",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "20": {
@@ -181,17 +190,20 @@
   "round2IndependentReview": "done"
  },
  "21": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "20874c2f73c9",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "States that 'Zedekiah wanted a miracle, not repentance'. Verse 2 only asks Jeremiah to enquire of the LORD in hope he will act according to his wondrous works; the text does not say Zedekiah refused repentance or treated God as a tool, so this is the writer's inference stated as fact."
+    "action": "rewrite",
+    "note": "v2 does not say Zedekiah refused repentance; reworded to what the text records",
+    "at": "2026-12-11T05:41:34.399408+00:00"
    }
-  ],
-  "contentHash": "d955530d1a38",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "22": {
@@ -218,17 +230,20 @@
   "round2IndependentReview": "done"
  },
  "25": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "89379b004132",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Near-duplicate of takeaway 4, which also makes the point that judgment begins with Jerusalem and the city called by God's name (verses 18, 29) so no nation or insider is exempt."
+    "action": "rewrite",
+    "note": "near-duplicate of kt4 on v18, 29; now a distinct point on v34-36",
+    "at": "2026-12-11T05:41:34.399408+00:00"
    }
-  ],
-  "contentHash": "4a712e8c50cb",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "26": {
@@ -318,17 +333,20 @@
   "round2IndependentReview": "done"
  },
  "39": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "803b0212e054",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Claims the poor left in Judah were 'overlooked in the city's prosperous years' and that this is 'a quiet reversal' fitting Jeremiah's concern for the poor. Verse 10 says only that Nebuzar-adan left the poor who had nothing and gave them vineyards and fields; nothing in the chapter says they had been overlooked earlier or that God intended a reversal, so this is speculation stated as fact."
+    "action": "rewrite",
+    "note": "v10 gives no reason; removed speculation about earlier neglect and an intended reversal",
+    "at": "2026-12-11T05:41:34.399408+00:00"
    }
-  ],
-  "contentHash": "01644ccb6f86",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "40": {
@@ -407,30 +425,36 @@
   "round2IndependentReview": "done"
  },
  "48": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "051fc3978ad5",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Near-duplicate of takeaway 4, which cites the same verses (31, 36, 47) to make the same point that God mourns over Moab and promises restoration."
+    "action": "rewrite",
+    "note": "near-duplicate of kt4 on v31, 36, 47; now a distinct point on v13",
+    "at": "2026-12-11T05:41:34.399408+00:00"
    }
-  ],
-  "contentHash": "eec85edfce4b"
+  ]
  },
  "49": {
   "status": "ok",
   "contentHash": "2d3772a89ec3"
  },
  "50": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "2f7a8d173f15",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Near-duplicate: the point that the oppressed are seen and God is a strong Redeemer pleading their case (verses 33-34) is already the closing sentence of takeaway 0."
+    "action": "rewrite",
+    "note": "near-duplicate of kt0 on v33-34; now a distinct point on v7",
+    "at": "2026-12-11T05:41:34.399408+00:00"
    }
-  ],
-  "contentHash": "d77dcf798246"
+  ]
  },
  "51": {
   "status": "ok",

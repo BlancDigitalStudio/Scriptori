@@ -8,20 +8,9 @@
   "round2IndependentReview": "done"
  },
  "2": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "problem": "Says the religious experts 'did not go to see him'. Matthew 2 only records that they answered Herod about Bethlehem; it is silent on whether they went."
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "Near-duplicate of takeaway 2: both say Herod's fear for his throne drove the violence. Takeaway 1 adds nothing the fuller takeaway 2 does not already say."
-   }
-  ],
-  "contentHash": "4fe4968f381a",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "2430e71805f1",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -32,6 +21,20 @@
     "action": "rewrite",
     "note": "v16 'all the children ... from two years old and under'",
     "at": "2026-12-07T12:13:07.331711+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "removed claim that the experts did not go; text is silent",
+    "at": "2026-12-11T05:41:37.207670+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "made distinct from takeaway 2 (Herod's fear/violence): now about his pious pretence",
+    "at": "2026-12-11T05:41:37.207670+00:00"
    }
   ]
  },
@@ -64,15 +67,18 @@
   "contentHash": "db8ebb8de236"
  },
  "5": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "851de2c45828",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Says the 'fool' warning was meant to shock listeners who thought they were safe because they had never killed. The text gives no such audience or purpose; this is speculation stated as fact."
+    "action": "rewrite",
+    "note": "removed unsupported claim about the audience's purpose/assumptions",
+    "at": "2026-12-11T05:41:37.207670+00:00"
    }
-  ],
-  "contentHash": "8f2e83036186"
+  ]
  },
  "6": {
   "status": "ok",
@@ -107,22 +113,27 @@
   ]
  },
  "8": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "2f72d45b8dd5",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Calls the centurion an officer 'in the occupying Roman army'. The chapter does not say whose forces he served (Capernaum lay in Herod Antipas's territory), so this is an unsupported historical claim stated as fact."
+    "action": "rewrite",
+    "note": "removed unsupported 'occupying Roman army'; v9-11 support a non-Israelite officer with soldiers under him",
+    "at": "2026-12-11T05:41:37.207670+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Gives the townspeople's motive as wanting to keep their routines and losses at a distance. Verses 33-34 only say they begged him to leave; Matthew gives no reason."
+    "action": "rewrite",
+    "note": "removed invented motive; vv33-34 give none",
+    "at": "2026-12-11T05:41:37.207670+00:00"
    }
-  ],
-  "contentHash": "f15439298d24",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "9": {
@@ -181,15 +192,9 @@
   ]
  },
  "13": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "Verse 11 says understanding the mysteries is given to the disciples and 'to them it is not given', and verses 13-15 tie the parables to the crowd's not seeing or understanding (Isaiah quoted). The takeaway recasts this as the listener's posture ('those who keep coming back are given more light'), softening who acts (God gives) and skipping the disputed relation between divine giving and human response."
-   }
-  ],
-  "contentHash": "8eeb34c65a89",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e0bcd115322d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -201,6 +206,13 @@
     "action": "rewrite",
     "note": "vv11-15 given to disciples, not to others; v33 'leaven'",
     "at": "2026-12-07T12:14:51.164580+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "restored that understanding is given (v11) and the Isaiah link (v13-15); disputed relation noted",
+    "at": "2026-12-11T05:41:37.207670+00:00"
    }
   ]
  },
@@ -268,17 +280,20 @@
   ]
  },
  "19": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "48a3abc5c333",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Says Moses' concession 'brought some order to a society already breaking marriages apart'. Jesus gives only hard hearts as the reason (v.8); the claim about bringing order and the state of society is unsupported."
+    "action": "rewrite",
+    "note": "OWNER directive kept (divorce as concession to hard hearts, regulating a practice where God's design was ignored); 'order' point now grounded in Deut 24:1-4 rather than attributed to Jesus' v8 reason",
+    "at": "2026-12-11T05:41:37.207670+00:00"
    }
-  ],
-  "contentHash": "3cc80dc35962",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "20": {
@@ -290,15 +305,9 @@
   "round2IndependentReview": "done"
  },
  "21": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "Describes 'Jesus' anger in the temple'. Matthew 21:12-13 records the action and the quotation but never mentions anger; it is an inference stated as fact."
-   }
-  ],
-  "contentHash": "0bfd62130f67",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "3a1b182c234d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -309,6 +318,13 @@
     "action": "rewrite",
     "note": "removed allegory; Jesus' own lesson in vv21-22",
     "at": "2026-12-07T12:14:51.164580+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "removed 'anger', not stated in vv12-13",
+    "at": "2026-12-11T05:41:37.207670+00:00"
    }
   ]
  },
@@ -340,15 +356,9 @@
   ]
  },
  "25": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "problem": "Cites Matthew 20:28 (ransom for many) as grounds for reading deeds as the fruit of grace; that verse says nothing about judgment by works, so the link is forced. 'Everyone agrees' the scene leaves no room for a faith that overlooks the needy is also a broad claim about all views."
-   }
-  ],
-  "contentHash": "379730aa9f45",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "80a2b055b9a2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -380,6 +390,13 @@
     "action": "rewrite",
     "note": "no longer settles who 'my brethren' (v40) are",
     "at": "2026-12-10T13:38:02.317078+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "replaced forced Matthew 20:28 link with Ephesians 2:8-10 and v34's inheritance language; removed 'everyone agrees'",
+    "at": "2026-12-11T05:41:37.207670+00:00"
    }
   ]
  },
@@ -391,15 +408,9 @@
   ]
  },
  "27": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 0,
-    "problem": "Title 'Innocent Suffering' does not match its explanation, which is only about Pilate washing his hands and declaring himself innocent; it never says anything about Jesus' innocent suffering."
-   }
-  ],
-  "contentHash": "7401264f1b93",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "9009a78ea036",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -417,6 +428,13 @@
     "action": "rewrite",
     "note": "theological reading now labelled as Christian belief (approved chapter, substance kept)",
     "at": "2026-12-10T13:38:02.317078+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "summary now explains the title (Jesus' innocence affirmed while he suffers); owner-approved chapter, substance kept",
+    "at": "2026-12-11T05:41:37.207670+00:00"
    }
   ]
  },
