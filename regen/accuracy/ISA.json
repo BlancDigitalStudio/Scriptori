@@ -528,12 +528,18 @@
   "contentHash": "86c2a4c773af"
  },
  "57": {
-  "status": "ok",
-  "contentHash": "7153f348ea67",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "Says God heals and comforts 'those who return'. Verses 17-18 say God saw the man's stubborn ways and still will heal and lead him; the text does not make healing conditional on returning first, so this adds a condition the passage does not state."
+   }
+  ],
+  "contentHash": "bb249e3b82d2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "58": {
   "status": "ok",
@@ -545,7 +551,7 @@
  },
  "59": {
   "status": "ok",
-  "contentHash": "1ea7a056db80"
+  "contentHash": "bc792a37b7ca"
  },
  "60": {
   "status": "ok",
@@ -570,27 +576,39 @@
  },
  "63": {
   "status": "ok",
-  "contentHash": "05175c994c6b"
+  "contentHash": "9674533ca10b"
  },
  "64": {
-  "status": "ok",
-  "contentHash": "5da529c9ef7b",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Near-duplicate of takeaways 2 and 3: all say the people confess honestly and then appeal to God's mercy as Father, with no new point."
+   }
+  ],
+  "contentHash": "0a0d1fa1dde2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "65": {
-  "status": "ok",
-  "contentHash": "54406836bbfc"
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Near-duplicate: the point that God spares the faithful like good juice in a cluster (v8) is already made at the end of takeaway 0."
+   }
+  ],
+  "contentHash": "947f092e9ff7"
  },
  "66": {
   "status": "ok",
-  "contentHash": "d29f61619f28",
+  "contentHash": "d3b1a3305006",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  }
 }
