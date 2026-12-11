@@ -686,6 +686,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:4:47224554c1": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "prayer offered in faith will"
+    ]
+   }
   }
  },
  "2PE.3": {
@@ -1510,6 +1520,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:4:63c90c4059": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "DEU.7": {
@@ -2289,6 +2304,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:4:b45e460601": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "he was raging at the priests"
+    ],
+    "EverydayScripture": [
+     "the rest of his life"
+    ]
+   }
   }
  },
  "2CH.29": {
@@ -3469,6 +3497,20 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "keyTakeaways:1:48e7e32491": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "her as a slave since"
+    ],
+    "OriginalGuide": [
+     "a woman taken captive in war",
+     "her as a slave since"
+    ]
+   }
   }
  },
  "DEU.34": {
@@ -5875,6 +5917,16 @@
    "matches": {
     "OriginalGuide": [
      "for someone to stand in the gap"
+    ]
+   }
+  },
+  "keyTakeaways:0:98f3ddbc1a": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "OriginalGuide": [
+     "mistreatment of foreigners orphans and widows"
     ]
    }
   }
@@ -11584,6 +11636,16 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:0:e9cb97f56a": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "food clothing and marital rights"
+    ]
+   }
   }
  },
  "EXO.24": {
@@ -12307,6 +12369,23 @@
      "in the assyrian camp and"
     ]
    }
+  },
+  "keyTakeaways:2:7b3513b649": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "night the angel of the lord",
+     "men in the assyrian camp"
+    ],
+    "OriginalGuide": [
+     "angel of the lord struck down 185 000 men in the assyrian",
+     "the angel of the lord struck down 185 000 men in the",
+     "night the angel of the lord struck down 185 000 men in",
+     "of the lord struck down 185 000 men in the assyrian camp"
+    ]
+   }
   }
  },
  "2CH.5": {
@@ -12917,6 +12996,25 @@
    "matches": {
     "NIV": [
      "the work of their hands"
+    ]
+   }
+  }
+ },
+ "MAT.25": {
+  "keyTakeaways:4:f587b902d1": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  }
+ },
+ "ZEP.2": {
+  "keyTakeaways:2:145e9433eb": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "from beyond the rivers of"
     ]
    }
   }

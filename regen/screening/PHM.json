@@ -4,20 +4,18 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "Paul sends Onesimus, who apparently left Philemon's household while enslaved to him, back with this letter, and readers rightly ask why Paul does not simply demand his freedom. The letter is carefully indirect, yet its pressure is unmistakable: Philemon is to receive Onesimus no longer as a servant but as a beloved brother, both \"in the flesh\" and in the Lord (verse 16), to welcome him as he would welcome Paul himself (verse 17), and to do even more than Paul asks (verse 21), which many readers take as a hint toward release. Scripture does not record how Philemon responded, and it is honest to admit that the letter leaves that open. Still, once a master must treat the person he held as a dearly loved brother in daily life, the basis for owning him is undermined. The letter shows the gospel reshaping how power is used, and it calls believers to treat people once ranked beneath them as family, never as property.",
-    "risk": "elevated",
+    "text": "Paul sends Onesimus, who seems to have left Philemon's household while enslaved to him, back with this letter, and readers fairly wonder why Paul does not just insist on his freedom. Paul writes tactfully rather than bluntly, but the force of his request is clear. Philemon is to take Onesimus back as more than a servant, as a dear brother, both as a fellow human being and as a fellow believer (verse 16); to receive him the way he would receive Paul (verse 17); and to go beyond what Paul has asked (verse 21), which many readers understand as a nudge toward setting him free. The Bible does not tell us what Philemon decided, and we should admit that the letter leaves the question unanswered. Even so, a master required to treat the man he had owned as a cherished brother in everyday life has lost any footing for owning him. The letter shows the gospel changing how power is exercised, and it calls believers to treat those once placed beneath them as family, never as possessions.",
+    "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "both in the flesh and in the lord"
+     "NIV": [
+      "as a dear brother"
      ],
      "OriginalGuide": [
-      "as he would welcome paul"
+      "a dear brother both as a fellow"
      ]
     },
-    "maxSeqSimToOriginal": 0.13,
-    "kjvQuote": [
-     "both in the flesh and in the lord"
-    ]
+    "maxSeqSimToOriginal": 0.17,
+    "kjvQuote": []
    }
   ],
   "themeTitlesSameAsOriginal": [

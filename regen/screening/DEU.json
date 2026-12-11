@@ -88,14 +88,14 @@
    {
     "field": "keyTakeaways",
     "index": 4,
-    "text": "Verse 9 says God visits the fathers' wrongdoing on their children to the third and fourth generation of those who hate him, which can sound like punishing children for what their parents did. The words describe how far a family's idolatry reaches, in a world where several generations often lived under one roof, and they are limited to those who hate God. They also stand beside a far larger promise of mercy to thousands who love him. The text does not spell out exactly how consequences pass down, and it is fine to admit that. Yet Deuteronomy 24:16 forbids courts to execute children for their parents' sins, and Ezekiel 18:20 insists a son will not carry his father's guilt. The point is not inherited blame but that our choices shape those who come after us, while each person remains free to turn to God for themselves.",
-    "risk": "elevated",
+    "text": "In verse 9 God says he brings the guilt of parents upon their children down to the third and fourth generation of people who hate him, and that can sound like children being punished for their parents' sins. The wording pictures how far the damage of a household's idol worship spreads, at a time when grandparents, parents and children often shared one home, and it applies to those who reject God. Right next to it sits a much wider promise of steady mercy to thousands of generations who love him. The verse does not explain precisely how consequences travel through a family, and we can admit that. Still, Deuteronomy 24:16 bars courts from putting children to death for what their parents did, and Ezekiel 18:20 states that a son does not bear his father's guilt. So the lesson is not inherited blame. Our choices affect the people who follow us, yet every person can still turn to God on their own account.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "to the third and fourth generation of those who hate"
+      "to the third and fourth generation of"
      ]
     },
-    "maxSeqSimToOriginal": 0.06,
+    "maxSeqSimToOriginal": 0.04,
     "kjvQuote": []
    },
    {
@@ -549,19 +549,18 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Verses 10-14 allow an Israelite soldier to take a captive woman as his wife. Whatever the form, she had no real power to refuse, and readers rightly see coercion here that clashes with consent and dignity. The law does not hold this up as God's ideal; it regulates a common practice of ancient war by adding limits. She must be given a full month in his house to mourn her father and mother, and if he no longer wants her he must let her go wherever she chooses and may never sell her or treat her as property, because, in the law's own word, he has humbled her. The text itself admits she has been wronged. The New Testament calls husbands to honor their wives as fellow heirs of God's grace (1 Peter 3:7), a picture of marriage far from a prize of war. No one may use this passage to excuse taking any person, sexually or otherwise, against their will.",
+    "text": "Verses 10-14 let an Israelite soldier marry a woman taken captive in war. Whatever ceremony was involved, she could not truly say no, and readers are right to see force here that conflicts with consent and human dignity. The law does not present this as what God wants; it takes a widespread custom of ancient warfare and restricts it. She was to have a whole month in the man's home to grieve for her parents, and if he later rejected her he had to release her to go where she wanted, and he could never sell her or use her as a slave, since, as the law itself puts it, he had humbled her. In other words, the text admits that she has been wronged. The New Testament tells husbands to give their wives honor as people who share equally in God's gift of life (1 Peter 3:7), which is very far from treating a wife as spoils of battle. This passage can never be used to justify taking anyone, sexually or in any other way, without their consent.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "sell her or treat her as",
-      "let her go wherever she"
+      "her as a slave since"
      ],
      "OriginalGuide": [
-      "sell her or treat her as",
-      "let her go wherever she"
+      "a woman taken captive in war",
+      "her as a slave since"
      ]
     },
-    "maxSeqSimToOriginal": 0.15,
+    "maxSeqSimToOriginal": 0.11,
     "kjvQuote": []
    },
    {
@@ -618,21 +617,7 @@
   ]
  },
  "24": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Verses 1-4 regulate divorce in a society where men held far greater legal and social power in marriage; here only the husband writes the certificate. Rather than presenting divorce as God's ideal, the law addresses something already happening among the Israelites. It requires a written document, which gave the woman proof that she was free to remarry, and it forbids the first husband from taking her back after another marriage, perhaps to stop wives being passed back and forth. What the 'uncleanness' in verse 1 means was debated even in Jesus' day. Jesus explains that Moses permitted divorce because of hardness of heart and points back to God's original intention for marriage (Matthew 19:8). A practice regulated in ancient Israel is not necessarily God's ideal. Marriage should reflect faithfulness, mutual care and dignity rather than treating another person as disposable. Christians differ over which grounds allow divorce, but abuse is never something a spouse must simply endure.",
-    "risk": "needs_review",
-    "matches": {
-     "OriginalGuide": [
-      "being passed back and forth"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.12,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -675,8 +660,8 @@
       "and the lord has declared"
      ],
      "OriginalGuide": [
-      "the lord has declared",
-      "his treasured holy people"
+      "his treasured holy people",
+      "the lord has declared"
      ]
     },
     "maxSeqSimToOriginal": 0.48,
@@ -808,25 +793,7 @@
   ]
  },
  "32": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "The song pictures God's judgment in fierce images: anger burning to the lowest depths, arrows drunk with blood, a sword that devours flesh. These lines can frighten readers or seem to celebrate violence. They are poetry, sung to warn Israel, and the 'lowest hell' of verse 22 renders the Hebrew word Sheol, the realm of the dead, so most readers take it as judgment reaching the deepest places rather than a full description of hell; Christians discuss how such Old Testament language relates to final judgment. The song insists that vengeance belongs to God, not to people, and it also says he will have compassion on his servants when their strength is gone (verse 36) and that the one who wounds also heals (verse 39). Paul quotes this song to forbid personal revenge and to urge feeding a hungry enemy instead (Romans 12:19-20). The lasting call is to leave settling scores to a just God while doing good even to those who wrong us.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "have compassion on his servants when",
-      "their strength is gone"
-     ],
-     "OriginalGuide": [
-      "their strength is gone"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.14,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

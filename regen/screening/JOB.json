@@ -16,18 +16,17 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "Job asks whether people should accept trouble from God as well as good. This is a statement of trust, not a rule that sufferers must stay quiet or call their pain good. God himself admits Job was struck without cause (Job 2:3), and in the very next chapter Job curses the day he was born, yet God later says Job spoke rightly (Job 42:7). Faith can keep hold of God in hardship without pretending the hardship is not hard.",
+    "text": "Job answers his wife by asking whether people who welcome blessings from God should refuse hardship from him. He is voicing trust, not laying down a rule that suffering people must keep quiet or describe their pain as good. God himself acknowledges that Job was afflicted for no reason (Job 2:3). In the following chapter Job curses the day of his birth (Job 3:1), and still God later declares that Job spoke about him correctly (Job 42:7). Faith can cling to God through hardship without pretending the hardship is anything less than hard.",
     "risk": "needs_review",
     "matches": {
-     "EverydayScripture": [
-      "job curses the day he was born"
+     "NIV": [
+      "the day of his birth"
      ],
-     "OriginalGuide": [
-      "people should accept trouble",
-      "as well as good"
+     "EverydayScripture": [
+      "job curses the day"
      ]
     },
-    "maxSeqSimToOriginal": 0.2,
+    "maxSeqSimToOriginal": 0.13,
     "kjvQuote": []
    },
    {
@@ -131,8 +130,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "friends to streams that",
-      "streams that dry up"
+      "streams that dry up",
+      "friends to streams that"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -823,19 +822,6 @@
  "31": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Job owned servants, and the chapter does not question that arrangement. Ancient household servants had little power, and that should not be romanticized. Yet Job says his servants could bring complaints against him, and he took their cases seriously because he would one day answer to God himself. His reason goes deeper than kindness: the same God formed both master and servant in the womb. The text does not abolish servitude, but Job's argument cuts against treating any person as lesser or as property, a thread Paul later draws out when he reminds masters that they and their servants share one Master in heaven who plays no favorites (Ephesians 6:9). Anyone with power over workers or dependents today can apply the same test: hear their grievances, and treat them as equals before God.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "the same god formed both master and servant in the womb"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 0,
     "text": "Job says he made a pact with his own eyes not to stare at a young woman, and he calls curses on himself if his heart ever wandered or he betrayed a neighbor.",
@@ -1138,14 +1124,14 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "Family and old friends finally come to eat with Job and comfort him over all the trouble the LORD had brought on him. Even at the end, the book does not pretend his losses were small or explain them away. The restoration can also be misread. Job receives twice his former flocks and ten more children, but new children do not replace the ten who died, and the text never says they do. Nor does it promise that every faithful sufferer will be repaid with wealth in this life; that was the friends' tidy formula, which God rejected (Job 42:7). Job's latter years are a gift, not proof that suffering always ends in prosperity. Those who walk with someone through loss can do what Job's community finally did: show up, share a meal, grieve with them and offer practical help.",
-    "risk": "elevated",
+    "text": "At last Job's relatives and longtime acquaintances come to share a meal in his house and console him for all the trouble the LORD had allowed to fall on him. Even here the book does not shrink his losses or explain them away. The happy ending can also be misunderstood. Job ends up with double his former herds and ten more children, but new sons and daughters do not take the place of the ten who died, and the text never suggests they do. Nor does it guarantee that every faithful person who suffers will be paid back with wealth in this life; that neat equation belonged to the friends, and God rejected their reasoning (Job 42:7). Job's later years are a gift, not evidence that pain always gives way to prosperity. People who accompany someone through loss can follow the example of Job's community at the end: come over, eat together, grieve alongside them, and give practical help.",
+    "risk": "needs_review",
     "matches": {
      "NIV": [
-      "him over all the trouble the lord had brought"
+      "all the trouble the lord had"
      ]
     },
-    "maxSeqSimToOriginal": 0.1,
+    "maxSeqSimToOriginal": 0.09,
     "kjvQuote": []
    },
    {

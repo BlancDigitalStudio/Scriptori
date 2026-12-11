@@ -178,41 +178,5 @@
     }
    ]
   }
- },
- "30": {
-  "replace": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "refs": "21-23, 10"
-   }
-  ],
-  "keep": {
-   "mainIdeas": [
-    "Agur, an otherwise unknown sage, humbly admits the limits of his wisdom, asks who controls the wind and waters, and affirms that every word of God is pure and protects those who trust him.",
-    "Agur prays for honesty and for neither poverty nor riches, so that he will not forget God in plenty or dishonor him through stealing in need.",
-    "The rest of the chapter uses numbered lists from everyday life and nature, such as tiny but wise creatures, never-satisfied things and arrogant generations, to teach humility and restraint."
-   ],
-   "keyTakeaways": [
-    "Admitting how little we understand about God is a fitting starting point for wisdom rather than a sign of weakness.",
-    "Both too much and too little can test faith, so asking God for enough, rather than for abundance, is a wise and humble prayer.",
-    "People can be sure they are clean while still being stained by wrongdoing, a warning against self-satisfied religion.",
-    "Size and strength are not the measure of wisdom; ants, conies, locusts and spiders thrive through foresight, shelter, cooperation and persistence despite being small or weak."
-   ],
-   "themes": [
-    {
-     "title": "God's Word",
-     "summary": "Verse 5 calls every word of God pure and describes him as a shield for those who trust him."
-    },
-    {
-     "title": "Contentment",
-     "summary": "In verse 8 Agur asks God for neither poverty nor riches, just the food he actually needs."
-    },
-    {
-     "title": "Humility",
-     "summary": "Verse 32 advises putting a hand over one's mouth after foolishly exalting oneself or plotting evil."
-    }
-   ]
-  }
  }
 }

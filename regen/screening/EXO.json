@@ -40,19 +40,6 @@
  "4": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "Before Moses even reaches Egypt, God says he will harden Pharaoh's heart, and he warns that if Pharaoh will not release Israel, God's firstborn son, Pharaoh's own firstborn will die. Both lines trouble readers: was Pharaoh really free, and why should children suffer for a king's choices? Exodus says both that God hardened Pharaoh and that Pharaoh hardened himself (Exodus 8:15, Exodus 9:12) without explaining how these fit. Christians differ here: some stress God's sovereign choice, as Paul does in Romans 9:17-18, while others read the hardening as God confirming a path Pharaoh kept choosing. The warning answers a king who had ordered Hebrew baby boys thrown into the Nile (Exodus 1:22), yet the coming loss of Egyptian children is still grievous. It is honest to hold this as a hard question rather than explain it away.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "will harden pharaohs heart and he"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 1,
     "text": "When Moses keeps refusing, God grows angry but still supplies his brother Aaron, who is already on the way and will speak to the people for him.",
@@ -136,21 +123,7 @@
   ]
  },
  "9": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "text": "Here, for the first time, Exodus says plainly that the LORD hardened Pharaoh's heart (v12), and God tells Pharaoh he raised him up to display his power through all the earth (v16), words Paul later quotes in Romans 9:17. Yet the same chapter says that when the hail stopped, Pharaoh sinned further and hardened his own heart (v34). Some Christians read this as God's sovereign choice; others as God confirming a resolve Pharaoh had already shown through the earlier plagues. The text holds both without resolving them, and readers can admit that this is hard. It also records a warning before the hail that saved everyone who listened (v19-20). Scripture elsewhere says God takes no pleasure in the death of the wicked (Ezekiel 33:11), so this chapter reads best as a warning against hardening ourselves, not as proof that God is eager to destroy.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the lord hardened pharaohs heart"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -261,24 +234,7 @@
   ]
  },
  "17": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "After the battle, God has Moses record that he will wipe out the memory of Amalek, and Moses declares that the LORD will be at war with Amalek from generation to generation (v14, 16). A vow of war against a whole people across generations is troubling, and Deuteronomy 25:17-19 later turns it into a command to Israel, carried out with grim results in 1 Samuel 15. The reason Scripture gives is specific: Amalek attacked a fleeing people from behind, striking the exhausted and weak stragglers (Deuteronomy 25:18). The text treats this as judgment on one ancient nation's cruelty, not a verdict on any people's worth, and it does not explain why later generations were included. People have used the name Amalek to justify massacres; Christians have no warrant to cast any group today as an enemy to be erased, and Jesus tells his followers to love and pray for enemies (Matthew 5:44). Moses' altar still gives the credit for the victory to the LORD.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "the lord will be at war",
-      "out the memory of amalek"
-     ]
-    },
-    "maxSeqSimToOriginal": 0,
-    "kjvQuote": [
-     "war with amalek from generation to generation"
-    ]
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -372,7 +328,7 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "These laws regulate a slavery that already existed, largely Hebrews bound to service by debt, and they are hard to read. A freed servant had to leave behind a wife the master had given him and their children (v4); a father could sell his daughter (v7); and a master whose beaten slave survived a day or two went unpunished because the slave was his money (v21). The law also set limits unusual in its world: release after six years, freedom for a lost eye or tooth (v26-27), punishment for killing a slave (v20), and guaranteed food, clothing and marital rights for the sold daughter (v10-11). Still, it treats servants as property and never explains why. Christians do not reproduce this, because Scripture grounds every person's worth in the same Maker (Job 31:13-15) and calls a slave a beloved brother (Philemon 1:16). Today that means refusing to profit from forced or exploited labor.",
+    "text": "These rulings manage a form of slavery that was already present, mostly Hebrews serving off debts, and parts of them are painful to read. A servant who went free had to leave behind a wife his master had supplied, along with their children (v4). A father was allowed to sell his daughter (v7). A master whose beaten slave lived a day or two escaped punishment, on the reasoning that the slave was his property (v21). At the same time the law placed limits that were rare in that world: freedom after six years of service, release for a destroyed eye or knocked-out tooth (v26-27), a penalty for killing a slave (v20), and guaranteed food, clothing and marital rights for the daughter who was sold (v10-11). Even so, it still counts servants as property and gives no reason for that. Christians do not repeat this system, because Scripture roots every person's worth in one shared Creator (Job 31:13-15) and calls a former slave a dear brother (Philemon 1:16). In practice, that means refusing to gain from forced or exploited work.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
@@ -407,11 +363,12 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Verses 16-20 are among the hardest here. A man who seduced an unengaged young woman had to pay the bride-price and marry her unless her father refused (v16-17). This protected her future in a world where she could be left unmarriageable and poor, yet the case is settled between men and her own wishes are not mentioned. Sorcery, sex with animals and sacrifice to other gods carried death (v18-20), because Israel's civil law treated betrayal of the covenant as a threat to the whole nation. The line about not letting a witch live was later used to justify witch hunts that killed many innocent people, mostly women. It was a sentence for Israel's own courts, never a license for accusations or mobs. In the New Testament, people who had practiced magic responded by repenting and burning their books (Acts 19:18-19), not by being executed. The lasting principles are protecting the vulnerable and renouncing occult power, never hunting people down.",
+    "text": "Verses 16-20 are some of the most difficult in this chapter. If a man persuaded an unengaged young woman to sleep with him, he had to pay the bride-price and take her as his wife, unless her father said no (v16-17). In a world where she might otherwise be seen as unmarriageable and left poor, this gave her some security, yet the matter is handled between men and nothing is said about what she wanted. Sorcery, sex with animals, and sacrificing to other gods all carried a death sentence (v18-20), because Israel's national law treated covenant betrayal as a danger to the whole people. The command against letting a sorceress live was later cited to defend witch trials that killed many innocent people, most of them women. It was a ruling for Israel's own judges, never permission for accusations or mob violence. In Acts, people who had practiced magic showed their repentance by publicly burning their books (Acts 19:18-19); no one executed them. What lasts is the duty to protect vulnerable people and to turn away from occult power, never to hunt people down.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "pay the bride price and"
+      "pay the bride price and",
+      "to turn away from"
      ]
     },
     "maxSeqSimToOriginal": 0,
@@ -441,8 +398,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "and they ate and drank",
-      "saw the god of israel"
+      "saw the god of israel",
+      "and they ate and drank"
      ]
     },
     "maxSeqSimToOriginal": 0,

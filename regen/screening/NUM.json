@@ -133,8 +133,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "loss plus a fifth",
-      "anyone who wrongs another"
+      "anyone who wrongs another",
+      "loss plus a fifth"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -152,17 +152,14 @@
    {
     "field": "themes.summary",
     "index": 0,
-    "text": "Unclean people were sent outside the camp so they would not defile the place where the LORD lived among Israel. This uncleanness was a ritual status, often unavoidable, not a judgment on a person's moral worth.",
+    "text": "Because the LORD lived in the middle of the camp, anyone with skin disease, a bodily discharge, or contact with a corpse had to stay outside it for a time. This was a matter of ritual status, frequently beyond a person's control, and it said nothing about their moral character.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "outside the camp so they"
-     ],
      "EverydayScripture": [
-      "sent outside the camp"
+      "bodily discharge or contact with"
      ]
     },
-    "maxSeqSimToOriginal": 0.34,
+    "maxSeqSimToOriginal": 0.12,
     "kjvQuote": []
    }
   ],
@@ -482,19 +479,6 @@
     "kjvQuote": [
      "stood between the dead and the living"
     ]
-   },
-   {
-    "field": "themes.summary",
-    "index": 1,
-    "text": "The ground split open under the rebels and swallowed them along with their households, tents and belongings, a judgment the text records without explaining every part of it.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "and swallowed them along with"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
-    "kjvQuote": []
    },
    {
     "field": "themes.summary",
@@ -840,8 +824,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "on the tenth day of",
-      "day of the seventh month"
+      "day of the seventh month",
+      "on the tenth day of"
      ],
      "OriginalGuide": [
       "day of the seventh month"

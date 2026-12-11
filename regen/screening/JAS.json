@@ -58,21 +58,7 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "James says a person is justified by works and not by faith only, which can seem to clash with Paul's teaching that people are justified by faith apart from the deeds of the law (Romans 3:28). They are fighting different problems. Paul rejects the idea of earning God's acceptance by law-keeping; James rejects a bare agreement with facts that changes nothing, pointing out that even demons believe in one God and tremble. Both appeal to Abraham's trust (Romans 4:3), and James adds Rahab, an outsider whose faith showed when she risked her life to protect the messengers. Christian traditions still differ over exactly how faith, works and justification fit together, but they agree with Paul's own phrase about faith that works through love (Galatians 5:6): real trust in God shows up in how we treat people in need.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "a person is justified by"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.06,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [
    "Impartiality",
    "Mercy"
@@ -141,14 +127,14 @@
    {
     "field": "keyTakeaways",
     "index": 4,
-    "text": "Prayer belongs in every season, whether suffering, gladness or sickness. James tells the sick to call the church's elders to pray and anoint them with oil, and says the prayer of faith will raise them up. This should never be turned against someone who stays ill, as if they or their friends lacked faith. Paul left his coworker Trophimus sick (2 Timothy 4:20) and asked three times for his own affliction to be removed, receiving grace instead (2 Corinthians 12:7-9). Oil was also an ordinary remedy in that world, so prayer and medical care belong together. Christians differ over whether James promises recovery in this life in every case or points ultimately to resurrection. Either way, the sick are meant to be surrounded, not left alone, and Elijah shows that ordinary people's prayers matter.",
+    "text": "Prayer fits every circumstance: hardship, joy and illness alike. James instructs a sick believer to send for the church's elders, who are to pray and anoint the person with oil, and he says that prayer offered in faith will restore the sick. These verses must never be used against someone who remains unwell, as though the sufferer or the people praying had too little faith. Paul had to leave his companion Trophimus behind because he was ill (2 Timothy 4:20), and Paul himself pleaded three times for his own affliction to be taken away and was given grace to bear it instead (2 Corinthians 12:7-9). Oil was also a common medical treatment in that era, which suggests prayer and medicine work together. Christians disagree about whether James is promising healing in this life in every case or looking finally to the resurrection. In either case, sick people are meant to be surrounded by the church rather than left on their own, and the example of Elijah shows that the prayers of ordinary people count.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "prayer belongs in every season"
+     "NIV": [
+      "prayer offered in faith will"
      ]
     },
-    "maxSeqSimToOriginal": 0.17,
+    "maxSeqSimToOriginal": 0.07,
     "kjvQuote": []
    }
   ],

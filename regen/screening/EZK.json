@@ -512,8 +512,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the whole house of israel",
-      "house of israel will serve"
+      "house of israel will serve",
+      "the whole house of israel"
      ]
     },
     "maxSeqSimToOriginal": 0.21,
@@ -574,15 +574,14 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Oppressing the stranger, the fatherless and the widow is listed right alongside idolatry, and so is sexual abuse inside families, including men forcing themselves on a sister and on a woman during her period (verses 10-11). God names these as crimes that defile a whole city, not private family matters to be hushed up. How a society treats people without protection reveals how it regards God, and today that means believing and protecting those who report abuse.",
+    "text": "The chapter places mistreatment of foreigners, orphans and widows on the same list as idol worship (verse 7). It also names sexual abuse within families, men violating a half-sister and a woman set apart during her monthly impurity (verses 10-11). God counts these as crimes that pollute the whole city, not household secrets to be kept quiet. The way a community handles people who have no one to defend them shows what it really thinks of God, and for us that means taking reports of abuse seriously and keeping the people who make them safe.",
     "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "a woman during her period",
-      "the fatherless and the widow"
+     "OriginalGuide": [
+      "mistreatment of foreigners orphans and widows"
      ]
     },
-    "maxSeqSimToOriginal": 0.08,
+    "maxSeqSimToOriginal": 0.14,
     "kjvQuote": []
    },
    {
@@ -646,19 +645,6 @@
      ]
     },
     "maxSeqSimToOriginal": 0.33,
-    "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "God tells Ezekiel he will take away the desire of his eyes with a stroke, and that evening his wife dies; he is then forbidden the normal public rites of mourning. This is one of the hardest moments in the prophets. The text says the LORD took her, but it never says she was being punished, and it offers no explanation beyond the sign itself: the people would soon lose the temple and their children and be too stunned to mourn properly (verses 21-24). The chapter does not hide that Ezekiel's calling cost him dearly, and calling her the desire of his eyes shows his love was real. Scripture elsewhere gives grief its full place, as when Jesus wept at a friend's tomb (John 11:35), so this command was a one-time prophetic sign, not a rule that believers should hide their sorrow.",
-    "risk": "elevated",
-    "matches": {
-     "OriginalGuide": [
-      "god tells ezekiel he will take away the"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
    }
   ],

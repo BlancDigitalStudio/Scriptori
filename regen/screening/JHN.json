@@ -143,16 +143,15 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Jesus noticed a man who had waited thirty-eight years with no one to help him into the pool, a sign that he sees the people everyone else steps past. When Jesus later tells him to sin no more lest something worse happen (v14), the text does not say the illness was caused by sin, and in John 9:3 Jesus rejects that assumption about a blind man. The warning points to something worse than any illness, not to a rule that sickness is punishment.",
-    "risk": "elevated",
+    "text": "The man at the pool had been ill for thirty-eight years and had nobody to lower him into the water when it stirred, yet Jesus singled him out, showing that he pays attention to those a crowd hurries past. Later, finding him at the temple, Jesus warns him to stop sinning so that nothing worse befalls him (v14). The chapter never says his condition came from sin, and in John 9:3 Jesus flatly denies that a man's blindness was caused by his own or his parents' wrongdoing. The warning concerns a danger greater than physical illness; it does not establish that being sick is a penalty.",
+    "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "who had waited thirty eight years with no one to help him",
-      "man who had waited thirty eight years with no one to help",
-      "a man who had waited thirty eight years with no one to"
+     "EverydayScripture": [
+      "to lower him into the water",
+      "for thirty eight years and"
      ]
     },
-    "maxSeqSimToOriginal": 0.29,
+    "maxSeqSimToOriginal": 0.12,
     "kjvQuote": []
    },
    {
@@ -517,31 +516,6 @@
     },
     "maxSeqSimToOriginal": 0.33,
     "kjvQuote": []
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "When Thomas asked for directions, Jesus answered that he himself is the way, the truth and the life, and that no one comes to the Father except through him (v6). Many hear this as arrogant or as dismissing people of other faiths. In context Jesus is comforting frightened friends the night before his death: the way to the Father is not a technique or a religious system but a person, and seeing him is seeing what the Father is like (v9). Most Christians hold that salvation comes only through Christ, as Acts 4:12 also says, but they differ on what this means for people who never clearly heard of him, a question Romans 2:14-16 bears on. The claim calls for humility rather than contempt: Christians commend Jesus as God's gift, not their own achievement, and are told to explain their hope with meekness (1 Peter 3:15).",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "no one comes to the father except through",
-      "the truth and the life"
-     ],
-     "EverydayScripture": [
-      "is the way the truth and the life and that no one",
-      "no one comes to the father except through",
-      "to the father except through him"
-     ],
-     "OriginalGuide": [
-      "he himself is the way the truth and the life",
-      "the way to the father"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.13,
-    "kjvQuote": [
-     "the way the truth and the life"
-    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
