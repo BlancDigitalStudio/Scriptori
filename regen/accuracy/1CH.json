@@ -203,7 +203,7 @@
  },
  "16": {
   "status": "ok",
-  "contentHash": "ea53c402368d",
+  "contentHash": "0e9520c9acd4",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -215,8 +215,7 @@
     "note": "v3 KJV: bread, flesh and a flagon of wine",
     "at": "2026-12-07T06:49:33.585587+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "17": {
   "status": "ok",
@@ -244,8 +243,7 @@
  },
  "20": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "040402526d02",
+  "contentHash": "f9a027f18bd6",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -264,17 +262,15 @@
     "note": "removed broad claim about God's purposes not made in v7",
     "at": "2026-12-10T13:36:47.357351+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "21": {
   "status": "ok",
-  "contentHash": "3f08345f95f3",
+  "contentHash": "294a5db04009",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "22": {
   "status": "ok",
