@@ -26,11 +26,10 @@
  },
  "3": {
   "status": "ok",
-  "contentHash": "a06491874871",
+  "contentHash": "edb02b9417d8",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "4": {
   "status": "ok",
@@ -73,7 +72,7 @@
  },
  "6": {
   "status": "ok",
-  "contentHash": "31108570e66e",
+  "contentHash": "1ab678177dd9",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -92,8 +91,7 @@
     "note": "replaced 'finds favor' (modern-translation phrase) with grace per v8",
     "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "7": {
   "status": "ok",
@@ -113,12 +111,10 @@
  },
  "9": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "acb61a41d59a",
+  "contentHash": "a957f4878fda",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -186,7 +182,7 @@
  },
  "12": {
   "status": "ok",
-  "contentHash": "ecb21bbcff2c",
+  "contentHash": "d12d37a8ae95",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -198,8 +194,7 @@
     "note": "removed 'half-truth' (half-sister detail only appears in ch. 20)",
     "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "13": {
   "status": "ok",
@@ -255,19 +250,24 @@
  },
  "16": {
   "status": "ok",
-  "contentHash": "b57ce543fa90",
+  "contentHash": "0def662c11c9",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "17": {
-  "status": "ok",
-  "contentHash": "a998b847a47c",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Minor: says the chapter mentions bought foreign-born men 'twice'; they appear in vv.12, 13, 23 and 27 (four verses). Wording should not state a count, or should say 'repeatedly'."
+   }
+  ],
+  "contentHash": "a964d7458d0d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "18": {
   "status": "ok",
@@ -279,7 +279,7 @@
  },
  "19": {
   "status": "ok",
-  "contentHash": "8501d1889f0c",
+  "contentHash": "e695c47b8ac3",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -291,28 +291,25 @@
     "note": "replaced 'burning sulfur'",
     "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "20": {
   "status": "ok",
-  "contentHash": "2da78456a89d",
+  "contentHash": "91ebc6e856ae",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "21": {
   "status": "ok",
-  "contentHash": "9d6b2c21e62f",
+  "contentHash": "0cbc96616404",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "22": {
   "status": "ok",
-  "contentHash": "e5c81f54c6eb",
+  "contentHash": "bfdd9a9027c2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -324,8 +321,7 @@
     "note": "removed unsupported claim about other gods and child sacrifice",
     "at": "2026-12-08T18:17:58.416321+00:00"
    }
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "23": {
   "status": "ok",

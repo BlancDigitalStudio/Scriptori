@@ -19,11 +19,10 @@
  },
  "2": {
   "status": "ok",
-  "contentHash": "126ed99c6e37",
+  "contentHash": "eeeef0a58a09",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "3": {
   "status": "ok",
@@ -66,13 +65,18 @@
   "round2IndependentReview": "done"
  },
  "8": {
-  "status": "ok",
-  "issues": [],
-  "contentHash": "2011864db7a5",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Says the chapter 'plainly records' a permanent forced labor force; KJV 2 Chr 8:7-8 says only that Solomon made the remaining peoples 'pay tribute until this day' (forced labor is not stated here; 8:9 says Israelites were not made servants). Same overstatement in mainIdeas[1] ('forced laborers'). Rephrase to tribute/labor as the text says or tie to 2:17-18."
+   }
+  ],
+  "contentHash": "104f2cf542c2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -89,19 +93,17 @@
  },
  "10": {
   "status": "ok",
-  "contentHash": "0ac159a6f31c",
+  "contentHash": "c9cccdae3af2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "11": {
   "status": "ok",
-  "contentHash": "50ba27431fb5",
+  "contentHash": "5c76b9b78031",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
-  ],
-  "round2IndependentReview": "done"
+  ]
  },
  "12": {
   "status": "ok",
@@ -128,13 +130,18 @@
   "round2IndependentReview": "done"
  },
  "15": {
-  "status": "ok",
-  "issues": [],
-  "contentHash": "1d5d5080f4b7",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Says 'young or old'; KJV 15:13 says 'small or great' (low or high rank, not clearly age). Minor misstatement of the wording."
+   }
+  ],
+  "contentHash": "9cebd2422138",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "round2IndependentReview": "done",
   "resolutions": [
    {
     "field": "mainIdeas",
