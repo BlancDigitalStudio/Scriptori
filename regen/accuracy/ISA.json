@@ -153,8 +153,7 @@
  },
  "13": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "68a927edbe95",
+  "contentHash": "afa1ea0f04f2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -170,7 +169,7 @@
  },
  "14": {
   "status": "ok",
-  "contentHash": "1f3f6c57be54",
+  "contentHash": "c015026fa3f6",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -301,14 +300,14 @@
  },
  "28": {
   "status": "ok",
-  "contentHash": "f3cb17b37949",
+  "contentHash": "08be3d1232b7",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "29": {
   "status": "ok",
-  "contentHash": "a1e94d850332",
+  "contentHash": "57be0464733a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -343,7 +342,7 @@
  },
  "34": {
   "status": "ok",
-  "contentHash": "9b65b8916e1a",
+  "contentHash": "4e2854240819",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -371,7 +370,7 @@
  },
  "37": {
   "status": "ok",
-  "contentHash": "10ff1e6ab806",
+  "contentHash": "fddcc2f98bed",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -408,7 +407,7 @@
  },
  "41": {
   "status": "ok",
-  "contentHash": "b962a04e4395",
+  "contentHash": "bab2d76c7f26",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -433,9 +432,20 @@
   "round2IndependentReview": "done"
  },
  "45": {
-  "status": "ok",
-  "issues": [],
-  "contentHash": "463a16f59c69",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "The item is about verse 7 (God forms light and darkness, makes peace and creates evil) but its verse reference is 9-11, which does not include verse 7; the reference should include 7 (and 21)."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "The item's main imagery (nations coming over to Israel in chains, verse 14) comes from verse 14, but the reference is only 22-23; verse 14 should be cited."
+   }
+  ],
+  "contentHash": "cbd6c86a2581",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -464,8 +474,7 @@
  },
  "49": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "e51e14931851",
+  "contentHash": "fbe0ebd6c702",
   "resolutions": [
    {
     "field": "mainIdeas",
@@ -485,8 +494,7 @@
  },
  "50": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "81320ff33667",
+  "contentHash": "34fc8e656fdb",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -517,8 +525,7 @@
  },
  "53": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "b79300721105",
+  "contentHash": "cb664542fe8a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -550,7 +557,7 @@
  },
  "57": {
   "status": "ok",
-  "contentHash": "087b975a93d9",
+  "contentHash": "f052b994aaa1",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -569,8 +576,7 @@
     "note": "Orchestrator fix: removed 'fertility rites', which the chapter does not name; describes v5 as written.",
     "at": "2026-12-11T15:09:47.827211+00:00"
    }
-  ],
-  "issues": []
+  ]
  },
  "58": {
   "status": "ok",
@@ -582,7 +588,7 @@
  },
  "59": {
   "status": "ok",
-  "contentHash": "bc792a37b7ca"
+  "contentHash": "052a7efeaa4c"
  },
  "60": {
   "status": "ok",
@@ -607,12 +613,11 @@
  },
  "63": {
   "status": "ok",
-  "contentHash": "9674533ca10b"
+  "contentHash": "1106147d92a4"
  },
  "64": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "f69e1631d229",
+  "contentHash": "401901522aa1",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -628,8 +633,7 @@
  },
  "65": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "5c63972f9ade",
+  "contentHash": "f3344c36cde0",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -642,7 +646,7 @@
  },
  "66": {
   "status": "ok",
-  "contentHash": "d3b1a3305006",
+  "contentHash": "7c08da2ee51a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."

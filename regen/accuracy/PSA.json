@@ -10,7 +10,7 @@
  },
  "2": {
   "status": "ok",
-  "contentHash": "46b5bdfcb002",
+  "contentHash": "927f60281265",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -33,7 +33,7 @@
  },
  "5": {
   "status": "ok",
-  "contentHash": "cc17fc3eed3a",
+  "contentHash": "a05c27333b94",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -66,7 +66,7 @@
  },
  "9": {
   "status": "ok",
-  "contentHash": "82caaa32ddd6",
+  "contentHash": "503aa66ed938",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -131,7 +131,7 @@
  },
  "16": {
   "status": "ok",
-  "contentHash": "cf89d6827d8f",
+  "contentHash": "57bb44d4373d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -146,7 +146,7 @@
  },
  "18": {
   "status": "ok",
-  "contentHash": "8dfafddc49b5",
+  "contentHash": "5d784278119c",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -173,7 +173,7 @@
  },
  "22": {
   "status": "ok",
-  "contentHash": "3165125f91c9",
+  "contentHash": "f58d635a0d62",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -278,7 +278,7 @@
  },
  "35": {
   "status": "ok",
-  "contentHash": "c0faf585a643",
+  "contentHash": "6da5b28ab716",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -292,8 +292,15 @@
   "round2IndependentReview": "done"
  },
  "37": {
-  "status": "ok",
-  "contentHash": "139d5ab96b35",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Condensing left a dangling reference: 'So the verse can never be used to suggest that poor people must be unrighteous' names no verse (it evidently means v25, 'I have not seen the righteous forsaken, nor his seed begging bread', which the item never quotes or cites). A newcomer cannot tell what 'the verse' is, and the cited range (21, 25-26, 35-38) does not make clear that v25 is the claim being qualified. Should name the verse (e.g. v25) and state that it is the psalmist's observation, not a guarantee."
+   }
+  ],
+  "contentHash": "05062f9e10e0",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]

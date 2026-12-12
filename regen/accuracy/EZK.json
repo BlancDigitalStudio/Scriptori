@@ -45,7 +45,7 @@
  },
  "5": {
   "status": "ok",
-  "contentHash": "a7fbee92efd3",
+  "contentHash": "fdf851d602d9",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -77,7 +77,7 @@
  },
  "9": {
   "status": "ok",
-  "contentHash": "fee4a07f474b",
+  "contentHash": "537e0d08b86b",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -188,7 +188,7 @@
  },
  "14": {
   "status": "ok",
-  "contentHash": "9e5aacf9eaba",
+  "contentHash": "3a007e69bb2e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -219,8 +219,7 @@
  },
  "16": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "c975b05264c7",
+  "contentHash": "0f362008ba73",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -251,7 +250,7 @@
  },
  "18": {
   "status": "ok",
-  "contentHash": "778764791557",
+  "contentHash": "d5d8ff1a6994",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -274,9 +273,15 @@
   "round2IndependentReview": "done"
  },
  "20": {
-  "status": "ok",
-  "issues": [],
-  "contentHash": "d5b89c00d953",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Final sentence 'Their warning is that...' has no clear antecedent (the verses/God?), and states one reading of the debated verses 25-26 (people left trapped in destructive practices) as the settled meaning; reword to say this is one way to read the verses and fix the broken referent."
+   }
+  ],
+  "contentHash": "ed37d68b9aec",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -292,7 +297,7 @@
  },
  "21": {
   "status": "ok",
-  "contentHash": "1731b350af0b",
+  "contentHash": "d51166aa8f2e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -308,8 +313,7 @@
  },
  "22": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "696cdabcd2f7",
+  "contentHash": "237f4c300c56",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -353,8 +357,7 @@
  },
  "23": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "0588981502fa",
+  "contentHash": "5e732d977083",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -384,8 +387,7 @@
  },
  "24": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "5658845a03ab",
+  "contentHash": "eaed5a9e53e7",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
