@@ -9,8 +9,7 @@
  },
  "2": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "9965db31241c",
+  "contentHash": "3fa2eedd779b",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -26,8 +25,7 @@
  },
  "3": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "5666df92b2c6",
+  "contentHash": "2db025544d02",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -50,8 +48,15 @@
   "round2IndependentReview": "done"
  },
  "5": {
-  "status": "ok",
-  "contentHash": "199943eba65a",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Says God promises mercy 'to thousands of generations'; Deuteronomy 5:10 (KJV) says mercy 'unto thousands of them that love me', not generations (the 'thousand generations' wording is Deuteronomy 7:9). Minor misstatement of the verse."
+   }
+  ],
+  "contentHash": "453d03524172",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -67,7 +72,7 @@
  },
  "7": {
   "status": "ok",
-  "contentHash": "ecbb09c6b4ab",
+  "contentHash": "6f7f8979d63e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -112,14 +117,14 @@
  },
  "12": {
   "status": "ok",
-  "contentHash": "44f7a17264bd",
+  "contentHash": "cf81820752ce",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "13": {
   "status": "ok",
-  "contentHash": "6caa5cdb6a31",
+  "contentHash": "39a2c5ad9800",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -143,8 +148,7 @@
  },
  "15": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "749e95f56d41",
+  "contentHash": "7243b021d5bc",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -164,7 +168,7 @@
  },
  "17": {
   "status": "ok",
-  "contentHash": "3b41be1b578f"
+  "contentHash": "863aaca81313"
  },
  "18": {
   "status": "ok",
@@ -176,8 +180,7 @@
  },
  "19": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "06ebaa7308ca",
+  "contentHash": "db35a4726620",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -193,29 +196,28 @@
  },
  "20": {
   "status": "ok",
-  "contentHash": "10228f39a761",
+  "contentHash": "3c3a0c952650",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "21": {
   "status": "ok",
-  "contentHash": "b7e2fb06e7d3",
+  "contentHash": "71e1888ff587",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "22": {
   "status": "ok",
-  "contentHash": "451f04ae5df8",
+  "contentHash": "91312153798a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "23": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "a708380737ce",
+  "contentHash": "b202e9c93030",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -231,7 +233,7 @@
  },
  "24": {
   "status": "ok",
-  "contentHash": "b64caea3dc37"
+  "contentHash": "c38bdc693bca"
  },
  "25": {
   "status": "issues",
