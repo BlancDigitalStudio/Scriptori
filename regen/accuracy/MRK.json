@@ -161,29 +161,36 @@
   "round2IndependentReview": "done"
  },
  "12": {
-  "status": "ok",
-  "contentHash": "15e8fab88b02",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "Says 'A scribe hears that loving the one Lord ... outweighs burnt offerings', but in Mark 12:32-33 the scribe himself says this, and Jesus answers (v29-31) with the two commandments; Jesus then tells him he is not far from the kingdom. The speaker is reversed."
+   }
+  ],
+  "contentHash": "0f337af89506",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "13": {
   "status": "ok",
-  "contentHash": "bc649be9e2aa",
+  "contentHash": "1709de499c41",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "14": {
   "status": "ok",
-  "contentHash": "2a8569332e48",
+  "contentHash": "b26a797a2600",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "15": {
   "status": "ok",
-  "contentHash": "36c6cc5ad89a",
+  "contentHash": "7c054862b4f2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -213,8 +220,7 @@
  },
  "16": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "87d1f4804b4f",
+  "contentHash": "0a6b83e00c89",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
