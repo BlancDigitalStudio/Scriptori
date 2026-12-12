@@ -54,3 +54,19 @@ if:
 - it dismisses an apostolic teaching as "just cultural" without reasons, or claims every ancient form must be copied;
 - it is confusing, generic or padded enough that a newcomer couldn't follow it in under a minute.
 Don't flag an item just for being long, or for raising a hard question honestly without resolving it.
+
+## Round 4 review (owner's concise revisions)
+The owner condensed the takeaways on controversial and hard passages. They are now shorter, and most end with a concrete
+step for living today. The owner wrote some of them individually; others were condensed automatically, and the owner
+asked that every one be checked before publication. The concise style and the ending application are intended, so
+do not flag an item for being brief or for having an application. Flag an item if:
+- condensing it introduced an error: a misstated fact, speaker or verse, a wrong cross-reference, or a claim the chapter
+  doesn't support;
+- it no longer reads as clear, complete English (a broken sentence, a missing word, an awkward or confusing phrase,
+  wording that no longer fits after cutting);
+- the application doesn't follow from the chapter, promises what Scripture doesn't, or is a generic line that could be
+  attached to any chapter;
+- it states one side of a disputed question as THE Christian view;
+- a safety limit that the topic needs has been lost. For example: submission or forgiveness must never mean staying in
+  danger, and a passage must not be usable to excuse abuse, racism or exploitation.
+Check every "Book c:v" reference with `python3 regen/scripts/controversy.py ref`.

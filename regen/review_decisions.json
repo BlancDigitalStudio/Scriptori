@@ -1870,8 +1870,8 @@
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
   },
   "themes.summary:2:4c3dab03d5": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
@@ -1881,11 +1881,12 @@
     "OriginalGuide": [
      "neighbors from as far as issachar zebulun and naphtali"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   },
   "themes.summary:2:7d7385b16b": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
@@ -1895,11 +1896,12 @@
     "OriginalGuide": [
      "donkeys camels mules and oxen"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   },
   "themes.summary:2:d7d4ba1e74": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
@@ -1908,7 +1910,8 @@
     "OriginalGuide": [
      "donkeys camels mules and oxen"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   }
  },
  "1CH.14": {
@@ -2907,14 +2910,15 @@
    }
   },
   "mainIdeas:2:dbeb80a969": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "OriginalGuide": [
      "who does not know god"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   }
  },
  "JOB.19": {
@@ -6373,26 +6377,28 @@
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   },
   "themes.summary:0:b225a4914c": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "OriginalGuide": [
      "job says he made a pact with his own eyes not to",
      "at a young woman"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   },
   "themes.summary:0:0ae0ab559c": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "OriginalGuide": [
      "job says he made a",
      "at a young woman"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   }
  },
  "JOL.1": {
@@ -6924,18 +6930,19 @@
    }
   },
   "themes.summary:2:8af71dc322": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "OriginalGuide": [
      "the one who guards israel never dozes"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   },
   "themes.summary:2:426ab5cd67": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
@@ -6945,7 +6952,8 @@
     "OriginalGuide": [
      "off or falls asleep"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   }
  },
  "ZEC.3": {
@@ -7896,24 +7904,26 @@
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
   },
   "themes.summary:0:cc1284fbd4": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "OriginalGuide": [
      "and will be smashed to pieces"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   },
   "themes.summary:0:938104d63d": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
      "it will be broken in pieces"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   }
  },
  "HOS.11": {
@@ -8939,8 +8949,8 @@
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   },
   "keyTakeaways:2:cc07d30101": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
@@ -8952,11 +8962,12 @@
     "EverydayScripture": [
      "the believers in ephesus"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   },
   "keyTakeaways:2:7a2608f2a4": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
@@ -8967,18 +8978,20 @@
     "EverydayScripture": [
      "the believers in ephesus"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   },
   "keyTakeaways:2:cc63d2ea14": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
      "from the scriptures that jesus was the christ",
      "when apollos wanted to"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   }
  },
  "ACT.19": {
@@ -9639,8 +9652,8 @@
    "at": "2026-12-11T15:11:32.063934+00:00"
   },
   "mainIdeas:0:4f27274e2b": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
@@ -9653,7 +9666,8 @@
      "john sees a new heaven and",
      "and the holy city descending"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   }
  },
  "REV.22": {
@@ -10001,8 +10015,8 @@
    }
   },
   "themes.summary:0:9113c034d0": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
@@ -10011,11 +10025,12 @@
     "OriginalGuide": [
      "like the sun and his clothes"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   },
   "themes.summary:0:7fa7201ebc": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
@@ -10024,7 +10039,8 @@
     "OriginalGuide": [
      "like the sun and his clothes"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   }
  },
  "1CO.1": {
@@ -10986,8 +11002,8 @@
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
   },
   "mainIdeas:1:e7898a8dc8": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
@@ -10996,17 +11012,19 @@
     "EverydayScripture": [
      "paul reminds the romans that"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   },
   "mainIdeas:1:e7ed22447b": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "EverydayScripture": [
      "paul reminds the romans that"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   }
  },
  "ROM.15": {
@@ -11074,8 +11092,8 @@
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   },
   "keyTakeaways:1:9961c5b58b": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
@@ -11084,7 +11102,8 @@
     "EverydayScripture": [
      "god wants all people to"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   }
  },
  "1TI.3": {
@@ -11277,8 +11296,8 @@
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   },
   "keyTakeaways:3:11d9ac3ba0": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
@@ -11287,7 +11306,8 @@
     "OriginalGuide": [
      "grace trains believers to turn from"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   }
  },
  "TIT.3": {
@@ -11941,8 +11961,8 @@
    }
   },
   "mainIdeas:0:c2cd523637": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
@@ -11951,17 +11971,19 @@
     "OriginalGuide": [
      "and prays that their love will grow"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   },
   "mainIdeas:0:506d6a4bf0": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "OriginalGuide": [
      "and prays that their love will grow"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   }
  },
  "2CO.11": {
@@ -13082,26 +13104,28 @@
  },
  "JOB.38": {
   "themes.summary:2:1459739c0d": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
      "who provides food for the raven when its",
      "young cry out to god and wander"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   },
   "themes.summary:2:78b843b0d9": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "NIV": [
      "cry out to god and wander about for lack of food",
      "who provides food for the raven when"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   }
  },
  "PSA.55": {
@@ -13270,14 +13294,15 @@
  },
  "MAT.19": {
   "themes.summary:0:c1f60502df": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "OriginalGuide": [
      "apart what god has joined"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   },
   "keyTakeaways:0:71e3b9f096": {
    "decision": "human_review",
@@ -13290,14 +13315,15 @@
    }
   },
   "themes.summary:0:8d047d3ef6": {
-   "decision": "human_review",
-   "by": "escalation rule",
+   "decision": "owner_keep",
+   "by": "owner (round-3 copyright review)",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
    "matches": {
     "OriginalGuide": [
      "apart what god has joined"
     ]
-   }
+   },
+   "at": "2026-12-12T05:25:43.660282+00:00"
   },
   "keyTakeaways:0:f2ef18f56a": {
    "decision": "human_review",
