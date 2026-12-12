@@ -2,7 +2,7 @@
 
 Same method as Part A: read the content under each chapter; add `- FIX: ...` under anything that needs changing.
 
-- [ ] 3JN: v2 is a customary wish, not a prosperity promise.
+- [x] 3JN: v2 is a customary wish, not a prosperity promise.
   - **3 John 1**
     - Main idea: The elder writes warmly to his friend Gaius, wishing him good health and rejoicing over reports that Gaius is faithfully living by the truth.
     - Main idea: He commends Gaius for hosting traveling believers, even strangers, who went out for Christ's name, and says supporting such workers makes us partners in the truth.
@@ -14,7 +14,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Selfish Ambition — Diotrephes loves to be first in the church, refuses the elder's authority, spreads malicious talk and throws out those who welcome fellow believers.
     - Theme: Imitating Good — John urges Gaius to follow what is good rather than what is evil, and points to Demetrius, whom everyone speaks well of, as a person worth imitating.
 
-- [ ] JOS 6, 8, 10: destruction of cities is a hard text; presented as a specific judgment, not a model.
+- [x] JOS 6, 8, 10: destruction of cities is a hard text; presented as a specific judgment, not a model.
   - **Joshua 8**
     - Main idea: The LORD reassures Joshua and tells him to attack Ai again, this time setting an ambush behind the city and allowing Israel to keep the spoil and livestock.
     - Main idea: Israel fakes a retreat to lure Ai's army out of the city, while the hidden troops seize it and set it on fire, and Ai's king is captured and hanged.
@@ -40,7 +40,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Divine Warrior — The narrator marks this day as one of a kind, when the LORD responded to a human request, explaining that the LORD Himself was fighting on Israel's side.
     - Theme: Courage — Joshua tells his commanders not to fear or lose heart, because the LORD will do the same to every enemy they face.
 
-- [ ] 2SA 3, 5: curse on Joab's house and David's multiple wives described, not approved; 5:6-8 obscure.
+- [x] 2SA 3, 5: curse on Joab's house and David's multiple wives described, not approved; 5:6-8 obscure.
   - **2 Samuel 5**
     - Main idea: All Israel's tribes come to David at Hebron, recall that the LORD called him to shepherd and lead them, and anoint him king over the whole nation at age thirty.
     - Main idea: David captures the Jebusite fortress of Zion and makes Jerusalem his city, and King Hiram of Tyre sends workers to build David a palace.
@@ -54,7 +54,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: God's Presence — David keeps growing in strength and greatness because the LORD God of hosts is with him.
     - Theme: Dependence on God — David is told to circle behind the Philistines and move when he hears marching in the mulberry treetops, because the LORD is going ahead of him.
 
-- [ ] 2SA 16, 19: Ziba vs Mephibosheth unresolved; Shimei curse "of the LORD" is David's reading.
+- [x] 2SA 16, 19: Ziba vs Mephibosheth unresolved; Shimei curse "of the LORD" is David's reading.
   - **2 Samuel 19**
     - Main idea: David's open grief turns the victory into shame for his troops, until Joab bluntly warns him that he will lose his army unless he goes out and encourages them.
     - Main idea: As the tribes argue about bringing David back, he wins over Judah, and on his return he spares the repentant Shimei and hears Mephibosheth's side of the story.
@@ -68,9 +68,9 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Forgiveness — When Shimei admits his sin and begs not to be held guilty, David swears to him that he will not be put to death.
     - Theme: Contentment — At eighty, Barzillai says he can no longer enjoy food, drink or singing and does not want to burden the king in Jerusalem.
 
-- [ ] 1SA 15: Amalekite destruction incl. children (v3) ethically difficult; God "repenting" (v11, 35) vs v29.
+- [x] 1SA 15: Amalekite destruction incl. children (v3) ethically difficult; God "repenting" (v11, 35) vs v29.
 
-- [ ] 2KI 9-10: Jehu's violence/deceit not a model; 10:30 praise vs 10:29, 31.
+- [x] 2KI 9-10: Jehu's violence/deceit not a model; 10:30 praise vs 10:29, 31.
   - **2 Kings 10**
     - Main idea: Jehu pressures Samaria's leaders into killing Ahab's seventy sons, then wipes out the rest of Ahab's family, officials and priests, and forty-two relatives of Judah's King Ahaziah.
     - Main idea: Pretending to be a devoted Baal worshiper, Jehu gathers all of Baal's prophets and priests into Baal's temple, has them killed, and turns the shrine into a latrine.
@@ -83,7 +83,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Judgment on Idolatry — Jehu's men tear down Baal's image and temple and turn the building into a latrine, wiping out Baal worship from Israel.
     - Theme: Fulfilled Prophecy — Jehu tells the people that nothing the LORD said through Elijah about Ahab's family will fail to happen.
 
-- [ ] 2KI 16:3, 21:6: "pass through the fire" generally child sacrifice.
+- [x] 2KI 16:3, 21:6: "pass through the fire" generally child sacrifice.
   - **2 Kings 21**
     - Main idea: Manasseh reigns fifty-five years in Judah, rebuilding pagan shrines, putting idol altars in the LORD's temple, sacrificing his son, and practicing sorcery.
     - Main idea: Through the prophets the LORD announces that because Manasseh led Judah into worse evil than the Amorites, Jerusalem will face the same judgment as Samaria.
@@ -97,7 +97,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Divine Judgment — The LORD says he will wipe Jerusalem like a dish, turning it upside down, measuring it with the line used on Samaria.
     - Theme: Bloodshed — Manasseh's sins were not only religious; he put so many innocent people to death that the killing spread through the city from one side to the other.
 
-- [ ] DEU 2, 3, 7, 20: destruction of Sihon/Og/Canaanite populations ethically hard; described, not commended.
+- [x] DEU 2, 3, 7, 20: destruction of Sihon/Og/Canaanite populations ethically hard; described, not commended.
   - **Deuteronomy 3**
     - Main idea: Og king of Bashan, the last of the giant people with an enormous iron bed, comes out to fight, but God gives Israel his sixty walled cities.
     - Main idea: Moses divides the conquered land east of the Jordan among Reuben, Gad and half of Manasseh, on condition their soldiers cross over and fight for their brothers.
@@ -122,6 +122,9 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Gracious Choice — Israel's small numbers show that the Lord's choice of them sprang from his own love and his oath to their fathers, not from anything impressive about them.
     - Theme: Covenant Faithfulness — Moses describes the Lord as utterly reliable, a God whose covenant loyalty toward people who love and obey him stretches across a thousand generations.
     - Theme: Idolatry — Israel must burn the carved idols and not covet their silver or gold, since taking it would trap them in something God detests.
+
+    - FIX: Remove "and it is fine to say so" in the takeaway.
+
   - **Deuteronomy 20**
     - Main idea: Before battle a priest reminds Israel not to fear larger armies because God goes with them, and officers send home men with new houses, vineyards, fiancees, or fearful hearts.
     - Main idea: Israel must offer peace to distant cities before attacking, but the cities of the Canaanite nations are to be destroyed so their practices will not corrupt Israel.
@@ -135,7 +138,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Compassion — A man who has planted a vineyard but not yet eaten its fruit should go home rather than die in battle and let another enjoy it.
     - Theme: Restraint in War — Even during a siege, Israel could not take an axe to fruit-bearing trees, since those trees fed people; only trees without food could be used for siege works.
 
-- [ ] DEU 7, 11, 28, 30: blessings/rain/restoration are covenant terms for Israel, not personal prosperity guarantees.
+- [x] DEU 7, 11, 28, 30: blessings/rain/restoration are covenant terms for Israel, not personal prosperity guarantees.
   - **Deuteronomy 11**
     - Main idea: Moses tells the adults who personally witnessed the plagues, the Red Sea and the judgment on Dathan and Abiram that they must love God and keep his commands.
     - Main idea: Unlike Egypt's irrigated fields, the promised land depends on rain from heaven, so Israel's harvests will rise or fall with their faithfulness to God.
@@ -172,7 +175,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Heart Renewal — The LORD pledges to deal with the hardness in the hearts of Israel and their descendants himself, making wholehearted love for him possible and leading them to life.
     - Theme: Choice — With heaven and earth called as witnesses, Moses lays out two roads, one toward life and blessing and one toward death and curse, and presses Israel toward life for their children's sake.
 
-- [ ] 1CH 22, 28: prosperity/"not fail thee" promises applied to Solomon, not retargeted.
+- [x] 1CH 22, 28: prosperity/"not fail thee" promises applied to Solomon, not retargeted.
   - **1 Chronicles 28**
     - Main idea: David gathered Israel's leaders and explained that God had forbidden him to build the temple because he was a warrior, but had chosen Solomon to build it and sit on the throne.
     - Main idea: David urged Israel to keep God's commands and charged Solomon to know God and serve him wholeheartedly, since the LORD searches every heart.
@@ -186,7 +189,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Divine Election — David explained that the LORD chose Judah, then his father's family, then David himself, and finally Solomon out of all David's many sons.
     - Theme: Encouragement — David urges Solomon to press on boldly with the temple, assuring him that the LORD will stay beside him until every part of the work is finished.
 
-- [ ] PSA 129, 137 (7-9), 139 (19-22), 140 (9-11), 149 (6-9): imprecations/judgment presented as honest lament or historical setting, not license for revenge/violence.
+- [x] PSA 129, 137 (7-9), 139 (19-22), 140 (9-11), 149 (6-9): imprecations/judgment presented as honest lament or historical setting, not license for revenge/violence.
   - **Psalms 137**
     - Main idea: Exiled Israelites sit weeping by Babylon's rivers, hanging up their harps when their captors mockingly demand cheerful songs about Zion.
     - Main idea: The psalmist swears never to forget Jerusalem, wishing his hand and tongue would fail if he ever stopped treasuring it above every joy.
@@ -233,7 +236,9 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: God's Delight — The whole celebration rests on the LORD's own pleasure in his people and on the honor he gives the meek by bringing them salvation.
     - Theme: Divine Judgment — The faithful are pictured binding hostile kings in chains and carrying out the judgment God has written.
 
-- [ ] JER 48:47, 49:6, 39 no end-times applications. JER 51 battle axe identity debated; vengeance left to God.
+    - FIX: Rewrite takeaway "The closing picture of praise..."
+
+- [x] JER 48:47, 49:6, 39 no end-times applications. JER 51 battle axe identity debated; vengeance left to God.
   - **Jeremiah 49**
     - Main idea: God condemns Ammon for seizing Israel's territory of Gad and trusting in its wealth, announcing that Rabbah will be ruined, though Ammon will later be restored.
     - Main idea: Edom, proud of its wisdom and its high rocky strongholds, will be stripped bare and left desolate like Sodom, though God offers to care for its orphans and widows.
@@ -257,7 +262,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Consequences — At Riblah the Babylonian king has Zedekiah's sons executed in front of him, then blinds him and shackles him for the journey to Babylon.
     - Theme: Trust Honored — God assures Ebed-melech that he will escape the sword and come out alive, giving his reliance on the LORD as the reason.
 
-- [ ] ISA 53: Christ link as NT's reading (Acts 8, 1 Pet 2, Matt 8:17, Luke 22:37, John 12:38); Jewish reading = Israel noted; v5 not a physical-healing promise.
+- [x] ISA 53: Christ link as NT's reading (Acts 8, 1 Pet 2, Matt 8:17, Luke 22:37, John 12:38); Jewish reading = Israel noted; v5 not a physical-healing promise.
   - **Isaiah 1**
     - Main idea: Isaiah opens with the LORD bringing a case against Judah, his own children, who have turned away from him and are now battered and devastated like a wounded body and a ruined land.
     - Main idea: The LORD rejects Judah's busy round of sacrifices, festivals and prayers because their hands are stained with violence, and calls them instead to stop doing evil and defend the oppressed, orphans and widows.
@@ -271,7 +276,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Forgiveness — Verse 18 pictures sins dyed scarlet and crimson being made clean and pale as snow and wool when people come and reason with the LORD.
     - Theme: Refining Judgment — Verse 25 describes God turning his hand against Jerusalem to smelt away its dross and remove its worthless tin, so the city can be made pure.
 
-- [ ] ECC: Preacher's identity debated; "vanity" = breath; despairing statements part of the search; death passages not used for afterlife doctrine; 5:6 angel/messenger; 7:16-17 debated; 7:26-28 not verdict on women; 8:2-5 practical; 10:19 observation; 11:1 readings vary; 12:2-6 interpretive.
+- [x] ECC: Preacher's identity debated; "vanity" = breath; despairing statements part of the search; death passages not used for afterlife doctrine; 5:6 angel/messenger; 7:16-17 debated; 7:26-28 not verdict on women; 8:2-5 practical; 10:19 observation; 11:1 readings vary; 12:2-6 interpretive.
   - **Ecclesiastes 5**
     - Main idea: The Preacher urges careful, humble worship, telling readers to listen more than they talk in God's house and to keep any vow they make to him.
     - Main idea: He notes that oppression and corruption in government should not surprise anyone, since officials watch over one another, while even a king depends on the produce of the field.
@@ -284,6 +289,9 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Reverence — Going to worship should mean listening quietly and keeping our words few, because God is in heaven and we are small people on earth.
     - Theme: Love of Money — Verse 10 observes that anyone who loves silver will never be satisfied by silver or by more income.
     - Theme: Gift of Enjoyment — Verse 19 calls the ability to enjoy one's wealth, food and work a gift from God rather than something we simply earn.
+
+    - FIX: "Approaching Gods call for reverence" takeaway is confusing - write it more colloquially.
+
   - **Ecclesiastes 7**
     - Main idea: The Preacher offers a series of 'better than' sayings, arguing that mourning, sorrow and wise rebuke can shape the heart more deeply than parties and empty laughter.
     - Main idea: He values wisdom as protection and life, urges accepting both good and hard days from God, and wrestles with seeing righteous people die young while wicked people live long.
@@ -342,7 +350,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Remembering God — Verse 1 urges people to remember their Creator in their youth, before the troubled years come.
     - Theme: Duty to God — The book ends by saying that the whole point is to honor God and follow his commands, since he will judge every deed, even the hidden ones.
 
-- [ ] EZK 5:10, 9, 16, 22, 23: graphic siege/judgment/sexual allegory handled with restraint; female imagery = city.
+- [x] EZK 5:10, 9, 16, 22, 23: graphic siege/judgment/sexual allegory handled with restraint; female imagery = city.
   - **Ezekiel 9**
     - Main idea: In the vision, six armed men enter the temple with a man in linen carrying a scribe's inkhorn, while God's glory rises from the cherub to the threshold.
     - Main idea: The man in linen is sent to mark those who grieve over the city's evil, and the armed men follow him to strike without pity, beginning at the temple.
@@ -392,7 +400,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Misplaced Trust — Samaria eagerly pursued the Assyrians, yet God handed her over to those very Assyrians, who took her children and killed her.
     - Theme: Accountability — Verse 35 gives the reason for the sentence: because Jerusalem has forgotten God and shoved him behind her back, she must carry the weight of her own unfaithful conduct.
 
-- [ ] EZK 20:25-26 difficult. EZK 21:27 messianic reading unsettled; vv10, 13 obscure. EZK 24 nothing added about his wife.
+- [x] EZK 20:25-26 difficult. EZK 21:27 messianic reading unsettled; vv10, 13 obscure. EZK 24 nothing added about his wife.
   - **Ezekiel 13**
     - Main idea: Ezekiel condemns Israel's false prophets, who invent visions from their own minds and claim the LORD sent them, yet never went up into the gaps or repaired the protective hedge for the people.
     - Main idea: Prophets who announce peace when there is none are like workers smearing weak, unmixed plaster on a flimsy wall; God will send rain, hail and wind to flatten it and lay bare its foundation.
@@ -405,9 +413,9 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: False Peace — The prophets lead the people astray by announcing peace when there is none, like workers coating a shaky wall with mortar that cannot hold it together.
     - Theme: God's Rescue — God declares he will rip away the head coverings the false prophetesses used to hunt souls and will free his people from their grip for good.
 
-- [ ] MAT 26 bread/cup meaning not settled. MAT 27:25 deliberately unused (antisemitic misuse); 52-53, 46 not speculated.
+- [x] MAT 26 bread/cup meaning not settled. MAT 27:25 deliberately unused (antisemitic misuse); 52-53, 46 not speculated.
 
-- [ ] LUK 6:38, 18:29-30 not prosperity promises. LUK 7:47 love as response (debated).
+- [x] LUK 6:38, 18:29-30 not prosperity promises. LUK 7:47 love as response (debated).
   - **Luke 18**
     - Main idea: Jesus tells two stories about prayer: a widow who keeps pleading with an unjust judge, and a humble tax collector who asks God for mercy and goes home right with God.
     - Main idea: Jesus welcomes little children, then tells a rich ruler to sell everything and follow him, and when the man leaves sad, says that what is impossible for people is possible for God.
@@ -421,7 +429,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Humility — The tax collector stands at a distance, beats his chest and asks God for mercy as a sinner, and he goes home made right with God.
     - Theme: Wealth — Jesus says a camel could pass through a needle's eye more easily than a rich person could enter God's kingdom.
 
-- [ ] ACT 11, 21:9 prophecy debates open. ACT 12 prayer doesn't guarantee rescue. ACT 13:48 predestination open; Gentile turn not rejection of Jews (also 28).
+- [x] ACT 11, 21:9 prophecy debates open. ACT 12 prayer doesn't guarantee rescue. ACT 13:48 predestination open; Gentile turn not rejection of Jews (also 28).
   - **Acts 21**
     - Main idea: Traveling toward Jerusalem, Paul is repeatedly warned through believers and the prophet Agabus that chains await him, but he says he is ready even to die for Jesus.
     - Main idea: In Jerusalem, James and the elders rejoice at Paul's report but ask him to join a purification rite to show Jewish believers that he respects the law.
@@ -435,7 +443,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Prophecy — Agabus ties his own hands and feet with Paul's belt to act out the Holy Ghost's warning that Paul will be bound in Jerusalem.
     - Theme: Mob Violence — Seeing Paul in the temple, Jews from Asia stirred up the crowd and seized him, shouting that he taught against the people, the law and the temple.
 
-- [ ] HOS 7, 9 adultery metaphor; 9:14 and child imagery need care; 10:8 (Luke 23:30, Rev 6:16); 11:1 (Matt 2:15, Israel first); 11:12 uncertain; 12 Jacob warning/model debated; 13:14 (1 Cor 15:55) debated; 13:16 atrocities.
+- [x] HOS 7, 9 adultery metaphor; 9:14 and child imagery need care; 10:8 (Luke 23:30, Rev 6:16); 11:1 (Matt 2:15, Israel first); 11:12 uncertain; 12 Jacob warning/model debated; 13:14 (1 Cor 15:55) debated; 13:16 atrocities.
   - **Hosea 9**
     - Main idea: Israel is told not to celebrate like other nations, because unfaithfulness to God will bring failed harvests and exile to Egypt and Assyria, ending their festivals.
     - Main idea: The time of reckoning has come, yet Israel calls the prophet a fool, having become as corrupt as in the notorious days of Gibeah.
@@ -496,7 +504,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Pride — When Israel had pasture and was full, their hearts swelled with pride and they forgot the Lord.
     - Theme: Victory over Death — God speaks of ransoming his people from the grave and confronts death and the grave as their destroyer.
 
-- [ ] NAM 1 vengeance on Nineveh's cruelty; 1:15 ~ Isa 52:7; 2:7 Huzzab uncertain; 3:5-6 city imagery not for individuals.
+- [x] NAM 1 vengeance on Nineveh's cruelty; 1:15 ~ Isa 52:7; 2:7 Huzzab uncertain; 3:5-6 city imagery not for individuals.
   - **Nahum 2**
     - Main idea: An attacker advances on Nineveh, the capital of Assyria, and the city is mockingly told to brace its defenses, while the prophet recalls how plunderers had stripped Jacob bare.
     - Main idea: Red-shielded soldiers and flashing chariots storm the city, the river gates open, the palace collapses, and Nineveh's people flee while its treasure is looted.
@@ -521,7 +529,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Pride's Fall — Nineveh is asked whether it is greater than No, an Egyptian city protected by rivers and powerful allies that was still taken into captivity.
     - Theme: Judgment — Assyria's wound cannot be healed, and everyone who hears the news claps, because all had suffered its constant cruelty.
 
-- [ ] 1CO 11 head coverings/headship/angels unsettled. 1CO 12-14 cessation, tongues, women's silence (14:34-35) unsettled; 13:10 "perfect" open.
+- [x] 1CO 11 head coverings/headship/angels unsettled. 1CO 12-14 cessation, tongues, women's silence (14:34-35) unsettled; 13:10 "perfect" open.
   - **1 Corinthians 13**
     - Main idea: Paul argues that even astonishing spiritual abilities, vast knowledge, mountain-moving faith and extreme sacrifice add up to nothing for a person who lacks love.
     - Main idea: Paul describes what love looks like in practice: it is patient and kind, refuses jealousy and pride, seeks others' good, keeps no grudges, delights in truth and endures.
@@ -534,7 +542,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Love in Action — Love is willing to wait and is generous in kindness; it does not envy, brag or swell with pride.
     - Theme: Future Knowledge — For now believers have only a hazy, indirect picture of God, but one day they will see him in person and know him as fully as he knows them.
 
-- [ ] 1TI 5 widows list first-century; v23 personal advice. 1TI 6, TIT 2:9-10, PHM: slavery described, not endorsed; 1TI 6 not prosperity teaching.
+- [x] 1TI 5 widows list first-century; v23 personal advice. 1TI 6, TIT 2:9-10, PHM: slavery described, not endorsed; 1TI 6 not prosperity teaching.
   - **Philemon 1**
     - Main idea: Writing from prison with Timothy, Paul greets Philemon and the church meeting in his home, thanking God for Philemon's love and faith that have refreshed fellow believers.
     - Main idea: Instead of giving orders, Paul appeals out of love for Onesimus, who had left Philemon's household, became a believer through Paul, and is now truly useful.
@@ -548,7 +556,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Free Choice — Though Paul could have commanded in Christ's name, he chooses a loving appeal and refuses to act without Philemon's consent, so that any kindness is willing rather than forced.
     - Theme: Substitution — Paul tells Philemon to charge any wrong or debt owed by Onesimus to Paul's own account, promising to repay it himself.
 
-- [ ] PSA 49:15 "grave's grip" — afterlife vs early death debated. PSA 58:10-11, 137 violence described plainly, not modelled.
+- [x] PSA 49:15 "grave's grip" — afterlife vs early death debated. PSA 58:10-11, 137 violence described plainly, not modelled.
   - **Psalms 137**
     - Main idea: Exiled Israelites sit weeping by Babylon's rivers, hanging up their harps when their captors mockingly demand cheerful songs about Zion.
     - Main idea: The psalmist swears never to forget Jerusalem, wishing his hand and tongue would fail if he ever stopped treasuring it above every joy.
@@ -561,7 +569,7 @@ Same method as Part A: read the content under each chapter; add `- FIX: ...` und
     - Theme: Exile — The captors' taunting demand for a Zion song exposes the exiles' dilemma: songs that belong to the LORD's worship feel impossible to offer on foreign soil.
     - Theme: Cry for Justice — Verse 7 asks the LORD to remember how the Edomites cheered for Jerusalem to be torn down to its foundations.
 
-- [ ] LEV 18, 20 sexual laws (incl. 18:22, 20:13) and penalties stated factually as covenant law; Christian application not settled.
+- [x] LEV 18, 20 sexual laws (incl. 18:22, 20:13) and penalties stated factually as covenant law; Christian application not settled.
   - **Leviticus 20**
     - Main idea: Anyone who gives a child to the false god Molech must be stoned, and the LORD will oppose both a community that looks away and anyone who seeks out spirit-consulters.
     - Main idea: Severe penalties, often death or being cut off, are set for cursing parents, adultery, various forbidden sexual relationships and relations with animals.
