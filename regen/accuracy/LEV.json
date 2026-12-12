@@ -166,8 +166,15 @@
   "round2IndependentReview": "done"
  },
  "10": {
-  "status": "ok",
-  "contentHash": "180266b97677",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "'His priestly obligations do not mean that grief is wrong' is unclear and slightly misleading: in vv.6-7 the priests are expressly told not to uncover heads, rend clothes or leave the tabernacle, while the congregation mourns. The item should say that plainly before applying it to grief."
+   }
+  ],
+  "contentHash": "6911ab8344f9",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -201,7 +208,7 @@
  },
  "12": {
   "status": "ok",
-  "contentHash": "a96ca58d3bfd",
+  "contentHash": "0af3bb900bfb",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -259,7 +266,7 @@
  },
  "15": {
   "status": "ok",
-  "contentHash": "b0e30217e98a",
+  "contentHash": "2735c669ab48",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -322,21 +329,21 @@
  },
  "18": {
   "status": "ok",
-  "contentHash": "8e82f4aecb45",
+  "contentHash": "4479cb54cd25",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "19": {
   "status": "ok",
-  "contentHash": "3723f02f23da",
+  "contentHash": "a4d9c12d8e14",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "20": {
   "status": "ok",
-  "contentHash": "f604a0ad8602",
+  "contentHash": "1e1105f175fe",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -352,7 +359,7 @@
  },
  "21": {
   "status": "ok",
-  "contentHash": "25e8f91e557c",
+  "contentHash": "7b62c8e8983b",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -384,7 +391,7 @@
  },
  "24": {
   "status": "ok",
-  "contentHash": "63713cac0291",
+  "contentHash": "789d6cce4714",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -400,7 +407,7 @@
  },
  "25": {
   "status": "ok",
-  "contentHash": "25200fedad01",
+  "contentHash": "9ef138cc2472",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -423,14 +430,21 @@
  },
  "26": {
   "status": "ok",
-  "contentHash": "4a5a8d16b373",
+  "contentHash": "dfff7a47ed46",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "27": {
-  "status": "ok",
-  "contentHash": "ef9b0c390c33",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Says the no-exchange rule 'kept people from quietly scaling back a gift'; Leviticus 27:10 gives no reason, so this motive is invented."
+   }
+  ],
+  "contentHash": "9b56ac21692e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],

@@ -18,7 +18,7 @@
  },
  "3": {
   "status": "ok",
-  "contentHash": "9d25c6c3e0f5",
+  "contentHash": "0164f872f8da",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -34,15 +34,22 @@
   "round2IndependentReview": "done"
  },
  "5": {
-  "status": "ok",
-  "contentHash": "2742e10fec39",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 0,
+    "problem": "Says all Israel anointed David king 'at age thirty'. 5:4-5 says David was thirty when he began to reign (over Judah, in Hebron); this anointing over all Israel came after 7.5 years, so he was about 37."
+   }
+  ],
+  "contentHash": "733feca563b6",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "6": {
   "status": "ok",
-  "contentHash": "5bd4d4dc0ef6",
+  "contentHash": "4aa44f75a693",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -57,7 +64,7 @@
  },
  "8": {
   "status": "ok",
-  "contentHash": "b9ccb1587840",
+  "contentHash": "4bbb1f66ff7a",
   "auditNotes": [
    "Removed false-positive issue(s) about intentionally null theme summaries.",
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -78,15 +85,22 @@
  },
  "11": {
   "status": "ok",
-  "contentHash": "680989644552",
+  "contentHash": "c2101c7413f5",
   "auditNotes": [
    "Removed false-positive issue(s) about intentionally null theme summaries.",
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "12": {
-  "status": "ok",
-  "contentHash": "ac18d9aa9400",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "Says the LORD 'names' the child Jedidiah through Nathan. In 12:24-25 David calls him Solomon and 'he' (David, or ambiguously Nathan) gives the name Jedidiah, 'because of the LORD'; the LORD does not do the naming."
+   }
+  ],
+  "contentHash": "6455e89f1501",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -126,7 +140,7 @@
  },
  "16": {
   "status": "ok",
-  "contentHash": "c93fddb429df",
+  "contentHash": "157c5fb9215e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -175,14 +189,14 @@
  },
  "21": {
   "status": "ok",
-  "contentHash": "395f13f0d3b9",
+  "contentHash": "b4191bb1f9cd",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "22": {
   "status": "ok",
-  "contentHash": "34fc99685caf",
+  "contentHash": "7297c0a69e42",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -199,7 +213,7 @@
  },
  "24": {
   "status": "ok",
-  "contentHash": "6131373fd50e",
+  "contentHash": "db1a701d8abd",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]

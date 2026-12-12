@@ -1,7 +1,7 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "d79d08bee724",
+  "contentHash": "3904b1ef3880",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -25,7 +25,7 @@
  },
  "3": {
   "status": "ok",
-  "contentHash": "baab7272c7f9",
+  "contentHash": "ea321eb3e42c",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -41,7 +41,7 @@
  },
  "4": {
   "status": "ok",
-  "contentHash": "5583faeb0b17",
+  "contentHash": "a9de863fce63",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -80,8 +80,15 @@
   "round2IndependentReview": "done"
  },
  "8": {
-  "status": "ok",
-  "contentHash": "c6f41c80d67e",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "The closing warning against 'using women as status symbols' is not supported by the chapter: verse 30 only says Gideon had many wives, and says nothing of why or that they were status symbols. Also 'flog' is stronger than KJV v16 ('taught the men of Succoth' with thorns and briers, after v7's 'tear your flesh'). Trim to what the text states."
+   }
+  ],
+  "contentHash": "f0218104701e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -104,7 +111,7 @@
  },
  "11": {
   "status": "ok",
-  "contentHash": "225fd523331b",
+  "contentHash": "80a483fe5692",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -136,8 +143,7 @@
  },
  "15": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "b6aa012690a5",
+  "contentHash": "3f0ad375fde8",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -153,7 +159,7 @@
  },
  "16": {
   "status": "ok",
-  "contentHash": "dad814f11892",
+  "contentHash": "15ed3ef2fced",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -169,28 +175,40 @@
  },
  "18": {
   "status": "ok",
-  "contentHash": "98c17e1e149b",
+  "contentHash": "e9e9e9c1536d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "19": {
-  "status": "ok",
-  "contentHash": "043105f06172",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "The last sentence is broken English: 'Today, believing and protecting those harmed, never blaming them, and never sacrificing one person's safety to shield another.' has no main verb or subject and reads as a fragment left over from condensing."
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "problem": "'Everyone who saw the pieces of the woman's body said nothing this evil had happened since Israel left Egypt' reads as if they stayed silent; verse 30 says they said that no such deed had been done or seen since the exodus. Reword so it is clear they spoke that judgment."
+   }
+  ],
+  "contentHash": "ea2d20f91a5c",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "20": {
   "status": "ok",
-  "contentHash": "7c2c70589239",
+  "contentHash": "360b4e47d818",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "21": {
   "status": "ok",
-  "contentHash": "32558e6be9da",
+  "contentHash": "490a08d1eea1",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]

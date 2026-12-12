@@ -34,8 +34,7 @@
  },
  "5": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "e93836dbb509",
+  "contentHash": "fe9de0462d8d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -113,8 +112,20 @@
   "round2IndependentReview": "done"
  },
  "12": {
-  "status": "ok",
-  "contentHash": "c81cf6ba96b6",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "Says Moses' humility 'helps explain why he made no reply to his siblings'; Numbers 12 never says Moses stayed silent or did not defend himself (v3 only says he was meek; v4 the LORD speaks suddenly). Same unsupported claim in keyTakeaways[1] ('Moses did not defend himself')."
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "'Moses did not defend himself' is not stated in the chapter; the text gives no record of any reply by Moses before God intervened."
+   }
+  ],
+  "contentHash": "daad80512457",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -129,14 +140,14 @@
  },
  "14": {
   "status": "ok",
-  "contentHash": "3822f490387b",
+  "contentHash": "be6f73634d97",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "15": {
   "status": "ok",
-  "contentHash": "baa65618375b",
+  "contentHash": "18f7810206cd",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -152,8 +163,15 @@
   ]
  },
  "16": {
-  "status": "ok",
-  "contentHash": "1a678170256a",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "problem": "Says the ground swallowed 'Korah's household', but Numbers 16:32 says 'all the men that appertained unto Korah' and Numbers 26:11 (cited in keyTakeaways[4]) says Korah's children did not die; the item contradicts the takeaway and should say Korah's followers/men, not his household."
+   }
+  ],
+  "contentHash": "3801e1ba5d64",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -201,8 +219,7 @@
  },
  "21": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "34c17fd94fc3",
+  "contentHash": "1953323b2ac3",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -242,7 +259,7 @@
  },
  "25": {
   "status": "ok",
-  "contentHash": "e73edeb5fd14",
+  "contentHash": "f1e65cb416e2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -282,15 +299,14 @@
  },
  "30": {
   "status": "ok",
-  "contentHash": "953a76becf17",
+  "contentHash": "18fcfb41a7e5",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "31": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "cb5f69733317",
+  "contentHash": "b14805d74d07",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -336,7 +352,7 @@
  },
  "33": {
   "status": "ok",
-  "contentHash": "d6cde86b88de",
+  "contentHash": "a89a8d33698e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -351,7 +367,7 @@
  },
  "35": {
   "status": "ok",
-  "contentHash": "5e80ee950bae",
+  "contentHash": "493f3e2ae282",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]

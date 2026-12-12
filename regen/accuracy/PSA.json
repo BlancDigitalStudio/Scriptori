@@ -300,7 +300,7 @@
  },
  "38": {
   "status": "ok",
-  "contentHash": "1214b737f3f2",
+  "contentHash": "3037b99b2d98",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -368,14 +368,14 @@
  },
  "44": {
   "status": "ok",
-  "contentHash": "e8cc4acebf54",
+  "contentHash": "cb8ad7004e15",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "45": {
   "status": "ok",
-  "contentHash": "6de13e159950",
+  "contentHash": "5a54c91b70b2",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -407,7 +407,7 @@
  },
  "51": {
   "status": "ok",
-  "contentHash": "b724e945f746",
+  "contentHash": "6fdded2631fb",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -437,8 +437,15 @@
   "round2IndependentReview": "done"
  },
  "55": {
-  "status": "ok",
-  "contentHash": "e089ba3cecca",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Minor wording: 'God, who keeps them upheld' is awkward and unclear (them = loads or people?). Verse 22 says he will sustain the one who casts his burden on him; rephrase."
+   }
+  ],
+  "contentHash": "708b5c73a04f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -461,7 +468,7 @@
  },
  "58": {
   "status": "ok",
-  "contentHash": "be39f470e886"
+  "contentHash": "d2e571c4835e"
  },
  "59": {
   "status": "ok",
@@ -489,7 +496,7 @@
  },
  "60": {
   "status": "ok",
-  "contentHash": "5eba6d8a8ba8",
+  "contentHash": "ca642ab896cc",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -553,14 +560,14 @@
  },
  "68": {
   "status": "ok",
-  "contentHash": "afc8a062153d",
+  "contentHash": "30ee38b83981",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "69": {
   "status": "ok",
-  "contentHash": "a422d329ca9a",
+  "contentHash": "35b152d0fd0f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -650,7 +657,7 @@
  },
  "78": {
   "status": "ok",
-  "contentHash": "79a159c14eb3",
+  "contentHash": "dae4a15edaf8",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -689,7 +696,7 @@
  },
  "83": {
   "status": "ok",
-  "contentHash": "99b710f5ae00",
+  "contentHash": "c4268ad9efcd",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -728,7 +735,7 @@
  },
  "88": {
   "status": "ok",
-  "contentHash": "efb63b61c33c",
+  "contentHash": "1ac4349ed858",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -792,7 +799,7 @@
  },
  "95": {
   "status": "ok",
-  "contentHash": "87d36a02b851",
+  "contentHash": "c9c1da1b55bc",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -921,7 +928,7 @@
  },
  "109": {
   "status": "ok",
-  "contentHash": "587f14d296cf",
+  "contentHash": "8864edeccd1d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -976,7 +983,7 @@
  },
  "116": {
   "status": "ok",
-  "contentHash": "251a65ecb276",
+  "contentHash": "3f0ad017463c",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -1147,7 +1154,7 @@
  },
  "137": {
   "status": "ok",
-  "contentHash": "dd80d19bc782",
+  "contentHash": "c592b5077f18",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -1163,7 +1170,7 @@
  },
  "139": {
   "status": "ok",
-  "contentHash": "5e52f806a8dd",
+  "contentHash": "f5f413a30c4d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -1255,7 +1262,7 @@
  },
  "149": {
   "status": "ok",
-  "contentHash": "687494b83468",
+  "contentHash": "38bf5e2b347f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
