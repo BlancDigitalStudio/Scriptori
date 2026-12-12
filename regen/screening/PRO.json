@@ -435,14 +435,14 @@
    {
     "field": "keyTakeaways",
     "index": 3,
-    "text": "Verses 9 and 19 both claim a man is better off camping on a rooftop ledge or out in the open desert than sharing a roomy home with a wife who is always fighting and furious. Proverbs is framed as a father instructing his son, which is why a wife is the figure chosen, and it is fair to feel the imbalance when only women are portrayed like this. The deeper observation is that relentless hostility can turn the finest house into somewhere no one can bear to live. Elsewhere Proverbs lays the same blame on a man who keeps feeding quarrels (Proverbs 26:21), and it celebrates a wife in whom her husband rests his confidence (Proverbs 31:10-11). Verse 23 adds the counterweight: watching your own tongue keeps you out of much trouble. These sayings record unhappiness; they do not entitle anyone to demean a partner or wave away real grievances as mere complaining. Begin by examining what tension you carry through your own front door.",
+    "text": "Verses 9 and 19 both claim a man is better off camping on a rooftop ledge or out in the open desert than sharing a roomy home with a wife who is always fighting and furious. Proverbs is framed as a father instructing his son, which is why a wife is the figure chosen, and it is fair to feel the imbalance when only women are portrayed like this. Verse 23 adds the counterweight: watching your own tongue keeps you out of much trouble. Begin by examining what tension you carry through your own front door.",
     "risk": "needs_review",
     "matches": {
      "EverydayScripture": [
       "a father instructing his son"
      ]
     },
-    "maxSeqSimToOriginal": 0.06,
+    "maxSeqSimToOriginal": 0.11,
     "kjvQuote": []
    }
   ],
@@ -456,7 +456,21 @@
   ]
  },
  "22": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Rich and poor share the same Creator, so wealth cannot make anyone more valuable before God. Let that truth shape your everyday interactions: treat a service worker, wealthy colleague, and person struggling financially with the same courtesy and attention.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "rich and poor share the same"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.3,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -476,8 +490,8 @@
       "sprout wings and fly off"
      ],
      "OriginalGuide": [
-      "sprout wings and fly",
-      "exhausting oneself for wealth"
+      "exhausting oneself for wealth",
+      "sprout wings and fly"
      ]
     },
     "maxSeqSimToOriginal": 0.29,
@@ -503,7 +517,21 @@
   ]
  },
  "25": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "A person without self-control is compared to a city without walls. Impulsive words and actions leave relationships vulnerable. When anger rises, pause before sending a message or reacting, and return to the conversation when you can respond thoughtfully.",
+    "risk": "needs_review",
+    "matches": {
+     "EverydayScripture": [
+      "a person without self control"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Self-Control"
   ],

@@ -172,7 +172,21 @@
   ]
  },
  "9": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "A poor man's wisdom saves a city but is later forgotten. The story exposes how social status can determine whose insight is heard. In meetings, family conversations, or church decisions, deliberately listen to people whose voices carry less influence and give credit where it belongs.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "saves a city but is"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.29,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

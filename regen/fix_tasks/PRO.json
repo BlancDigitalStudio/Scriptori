@@ -1,1 +1,74 @@
-{}
+{
+ "22": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "refs": "2, 7, 16"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The chapter opens by valuing a good name above riches and reminding readers that the LORD made both rich and poor, then commends humility, foresight and training children well.",
+    "Further sayings describe the power debt gives lenders, praise generosity, and warn about scoffers, laziness, seductive speech and gaining wealth by oppressing the poor.",
+    "Beginning in verse 17 a new collection invites careful listening so that trust is placed in the LORD, warning against robbing the poor, befriending hot-tempered people and careless debt pledges."
+   ],
+   "keyTakeaways": [
+    "A reputation for good character is worth more than any amount of money, and it is something we build in everyday choices.",
+    "Shaping children in the right way while they are young tends to have lasting effects, though proverbs describe patterns rather than promise outcomes.",
+    "The people we spend time with shape us, so close friendship with someone ruled by anger can pull us into the same habits.",
+    "Taking advantage of poor and weak people is serious, because the LORD himself is described as taking up their case."
+   ],
+   "themes": [
+    {
+     "title": "Good Reputation",
+     "summary": "Having a respected name and people's goodwill is worth more than piles of silver and gold, so character should come before the pursuit of money."
+    },
+    {
+     "title": "Raising Children",
+     "summary": "Verse 6 encourages training a child in the right way, observing that what is learned early often stays with a person into old age. Verse 15 names the rod as the means of driving out a child's folly; its goal is a wiser child, and it gives no parent license to injure or terrify."
+    },
+    {
+     "title": "Defending the Poor",
+     "summary": "Verses 22-23 forbid robbing the poor or crushing the afflicted in court, because the LORD will plead their cause."
+    }
+   ]
+  }
+ },
+ "25": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "refs": "28, 18, 23-24"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "A new collection of Solomon's proverbs, copied by King Hezekiah's men, opens with sayings about God's hidden glory, kings who search matters out, and humility before rulers.",
+    "Many sayings use vivid comparisons to describe good and bad speech and conduct among neighbors: well-timed words, wise rebukes, false witnesses, unreliable friends and overstaying a welcome.",
+    "The chapter closes by urging kindness toward a hungry enemy, comparing a righteous person who gives way before the wicked to a muddied spring, and praising people who govern their own spirit."
+   ],
+   "keyTakeaways": [
+    "It is wiser to let others invite us higher than to push ourselves into places of honor and then be asked to step down.",
+    "Disagreements are best handled directly with the person involved rather than by spreading private matters to others.",
+    "Saying the right thing at the right time is beautiful and valuable, while cheerful songs sung to a grieving person can make things worse.",
+    "Meeting an enemy's basic needs with food and drink is the surprising response this chapter commends, leaving both the outcome and the reward in the LORD's hands."
+   ],
+   "themes": [
+    {
+     "title": "Timely Words",
+     "summary": "Verse 11 compares a word spoken at just the right moment to a beautiful piece of gold set in silver."
+    },
+    {
+     "title": "Love for Enemies",
+     "summary": "Verses 21-22 tell readers to give bread and water to a hungry, thirsty enemy, with the LORD rewarding it."
+    },
+    {
+     "title": "Self-Control",
+     "summary": "Verse 28 likens someone who cannot rule his own spirit to a city broken down and without walls."
+    }
+   ]
+  }
+ }
+}

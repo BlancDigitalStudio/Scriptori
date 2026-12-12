@@ -20,8 +20,8 @@
       "elisha asks for a double"
      ],
      "OriginalGuide": [
-      "the jordan with elijahs cloak",
-      "taken up in a whirlwind"
+      "taken up in a whirlwind",
+      "the jordan with elijahs cloak"
      ]
     },
     "maxSeqSimToOriginal": 0.35,
@@ -461,26 +461,6 @@
  "19": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 2,
-    "text": "Insulting God is a serious matter. Sennacherib's armies had ravaged country after country, and he assumed he was simply sneering at the god of one more minor kingdom, but the LORD took those taunts as aimed at himself. That same night the angel of the LORD struck down 185,000 men in the Assyrian camp. It is right to feel the weight of such a figure, since many of the dead were ordinary soldiers serving an empire's appetite for conquest. The narrative presents the event as God saving a city under siege and judging a cruel empire, not as a model for believers to wish death on their enemies. Elsewhere God declares that the death of the wicked gives him no pleasure and that he wants them to turn and live (Ezekiel 33:11).",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "night the angel of the lord",
-      "men in the assyrian camp"
-     ],
-     "OriginalGuide": [
-      "the angel of the lord struck down 185 000 men in the",
-      "of the lord struck down 185 000 men in the assyrian camp",
-      "angel of the lord struck down 185 000 men in the assyrian",
-      "night the angel of the lord struck down 185 000 men in"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.22,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "The night after the LORD promises to defend Jerusalem, his angel strikes 185,000 in the Assyrian camp, and Sennacherib returns to Nineveh.",
@@ -542,8 +522,8 @@
       "finds the book of the law"
      ],
      "OriginalGuide": [
-      "the book of the law in the",
-      "hilkiah finds the book of the law"
+      "hilkiah finds the book of the law",
+      "the book of the law in the"
      ]
     },
     "maxSeqSimToOriginal": 0.44,
@@ -609,14 +589,14 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "Josiah's reform was thorough and, in places, violent. He burned idols, defiled altars with human bones, wrecked the site where children were burned to Molech, and in the former northern kingdom killed the priests of the high places on their own altars. Readers may wince at that. The text reports it as Josiah enforcing the covenant book's severe laws against leading Israel to other gods (Deuteronomy 13:6-9), in a kingdom where worship and government were bound together. Christians differ over when, if ever, force may be used, but they broadly agree this is not a pattern for them: Jesus said his kingdom is not of this world, which is why his servants did not fight for him (John 18:36). The \"sodomites\" of verse 7 are generally understood as people serving at the pagan shrine as cult prostitutes, not as a description of sexual orientation, and the verse should not be used as a label against anyone. The lasting point is that real change means removing what competes with God, not only adding good things.",
+    "text": "Josiah's reform was thorough and, in places, violent. He burned idols, defiled altars with human bones, wrecked the site where children were burned to Molech, and in the former northern kingdom killed the priests of the high places on their own altars. Readers may wince at that. Christians differ over when, if ever, force may be used, but they broadly agree this is not a pattern for them: Jesus said his kingdom is not of this world, which is why his servants did not fight for him (John 18:36). Real change means removing what competes with God, not only adding good things.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "the priests of the high places"
      ]
     },
-    "maxSeqSimToOriginal": 0.07,
+    "maxSeqSimToOriginal": 0.1,
     "kjvQuote": []
    },
    {

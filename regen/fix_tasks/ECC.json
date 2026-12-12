@@ -1,1 +1,38 @@
-{}
+{
+ "9": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "refs": "15-18"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The Preacher concludes that the righteous and wise are in God's hand, yet from outward events no one can tell who is favored, since the same fate of death comes to everyone.",
+    "Because life still holds hope, he urges people to eat with joy, dress well, love their spouse and work wholeheartedly before they reach the grave.",
+    "He notes that success does not always go to the fastest or strongest, and tells of a poor wise man who saved a city by his wisdom but was soon forgotten."
+   ],
+   "keyTakeaways": [
+    "The Preacher contrasts the opportunities of life with the silence of death, speaking from the perspective of earthly existence. This observation is not a complete Christian doctrine of the afterlife. Make use of the time you have: express love, repair a strained relationship, and do meaningful work rather than waiting for ideal circumstances.",
+    "Everyday joys like food, clothing and married love are presented as good parts of life God has given, meant to be received gladly.",
+    "Whatever work is in front of us is worth doing with full effort, since our time to act is limited.",
+    "Talent and strength do not guarantee results; timing and unforeseen events affect everyone, which calls for humility about success."
+   ],
+   "themes": [
+    {
+     "title": "Hope",
+     "summary": "As long as someone is alive there is still hope, since the living at least know they will die while the dead are forgotten and no longer earn anything."
+    },
+    {
+     "title": "Wholehearted Work",
+     "summary": "Verse 10 urges doing whatever your hand finds with all your strength, because there is no work in the grave."
+    },
+    {
+     "title": "Unpredictability",
+     "summary": "Verse 11 observes that the fastest runner or strongest soldier does not always win, because timing and chance affect everyone."
+    }
+   ]
+  }
+ }
+}

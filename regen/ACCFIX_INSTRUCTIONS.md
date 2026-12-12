@@ -33,3 +33,7 @@ tension, interpretation, a checked cross-reference, and the application. Fix onl
 Keep it at 200 words or fewer and use `python3 regen/scripts/controversy.py ref` to check any reference you keep or add.
 For a disputed question, describe the views fairly instead of deleting the point. A near-duplicate takeaway should be
 rewritten to make a distinct point grounded in the chapter, not removed.
+
+Round-4 guidance: many takeaways are now the OWNER'S OWN concise revisions, which are short and end with a practical
+step. When fixing one, make the smallest change that fixes the problem and keep the owner's wording, length, style and
+closing application wherever they are not the problem. Stay within about 160 words.

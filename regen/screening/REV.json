@@ -41,21 +41,7 @@
   ]
  },
  "2": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "Christ gives people time to repent before judgment, revealing both patience and the seriousness of refusing to turn back. The threats in this letter are hard to read: the false prophetess called Jezebel is to be cast onto a bed, those who commit adultery with her into great distress unless they repent, and her children struck with death. In this highly symbolic book, her children most likely means those who took up her teaching rather than literal youngsters, though the text does not say so directly. The warning targets a leader who drew others into idolatry and sexual sin and refused the time she was given to change. It is Christ, not the church, who carries out this judgment; the church's task is to stop tolerating harmful teaching, and even here the call to repent remains open (v21-22).",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "those who commit adultery with her"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.08,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -688,18 +674,18 @@
    {
     "field": "keyTakeaways",
     "index": 2,
-    "text": "In verse 16 the beast's allies turn on the woman Babylon, strip her, eat her flesh and burn her. The image is deliberately shocking and can be painful to read, especially for anyone who has suffered violence. The chapter itself says the woman stands for a great city that ruled over the kings of the earth (v18), most likely Rome in John's day, though interpreters differ. The prophets used similar language for powerful cities whose trade and idolatry were pictured as prostitution (Nahum 3:4-5). The point is that empires built on exploitation and rebellion against God end up devouring themselves. The picture concerns a power system, not how any woman should be treated, and it can never be used to excuse humiliating or harming women.",
+    "text": "In verse 16 the beast's allies turn on the woman Babylon, strip her, eat her flesh and burn her. The image is deliberately shocking and can be painful to read, especially for anyone who has suffered violence. The chapter itself says the woman stands for a great city that ruled over the kings of the earth (v18), most likely Rome in John's day, though interpreters differ. Empires built on exploitation and rebellion against God end up devouring themselves. The picture concerns a power system, not how any woman should be treated, and it can never be used to excuse humiliating or harming women.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "over the kings of the earth",
-      "eat her flesh and burn her"
+      "eat her flesh and burn her",
+      "over the kings of the earth"
      ],
      "OriginalGuide": [
       "the kings of the earth"
      ]
     },
-    "maxSeqSimToOriginal": 0.09,
+    "maxSeqSimToOriginal": 0.11,
     "kjvQuote": []
    },
    {
@@ -737,8 +723,8 @@
       "piled up to heaven"
      ],
      "OriginalGuide": [
-      "her sins or her plagues",
-      "people to come out of"
+      "people to come out of",
+      "her sins or her plagues"
      ]
     },
     "maxSeqSimToOriginal": 0.51,
@@ -783,14 +769,14 @@
    {
     "field": "keyTakeaways",
     "index": 4,
-    "text": "The armies gather, but John records no fighting: the beast and false prophet are seized, and the rest fall by the sword that comes from the rider's mouth. The scene is gruesome, with birds summoned to feed on the fallen, and it has at times been read as a license for religious violence. Yet the only weapon named is that sword from Christ's mouth, which many read as his word of judgment, since he is called the Word of God (v13), and the armies with him simply follow. His robe is already dipped in blood before the battle; some readers link this to his own sacrifice, others to the winepress of judgment in Isaiah 63:3. Either way, this is God's judgment of evil, not a call for believers to fight in his name. Jesus told Peter to put away his sword (Matthew 26:52), and his followers do not advance his kingdom by force.",
+    "text": "The armies gather, but John records no fighting: the beast and false prophet are seized, and the rest fall by the sword that comes from the rider's mouth. The scene is gruesome, with birds summoned to feed on the fallen, and it has at times been read as a license for religious violence. His robe is already dipped in blood before the battle; some readers link this to his own sacrifice, others to the winepress of judgment in Isaiah 63:3. Either way, this is God's judgment of evil, not a call for believers to fight in his name. Jesus told Peter to put away his sword (Matthew 26:52), and his followers do not advance his kingdom by force.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "the beast and false prophet are"
      ]
     },
-    "maxSeqSimToOriginal": 0.08,
+    "maxSeqSimToOriginal": 0.1,
     "kjvQuote": []
    },
    {
@@ -870,8 +856,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "into the lake of fire",
-      "in the book of life"
+      "in the book of life",
+      "into the lake of fire"
      ],
      "OriginalGuide": [
       "into the lake of fire",

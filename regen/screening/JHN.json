@@ -156,19 +156,6 @@
  "5": {
   "flags": [
    {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "For thirty-eight years this man had lain near the pool, and he tells Jesus he has no one to help him into the water at the right moment (verses 5-7). Out of a courtyard full of sick people, Jesus stops for him, a sign that he notices those whom others step around. Afterward Jesus meets him in the temple and tells him to quit sinning, or something worse may happen (verse 14). Some readers conclude from this that the illness was a punishment. John never says so, and a few chapters later Jesus explicitly rejects the idea that a man's blindness came from his own or his parents' sin (John 9:3). The worse outcome seems to point beyond bodily sickness to the danger of a life turned away from God. Illness is not a verdict on someone's character, and the passage gives no grounds for treating sick or disabled people as guilty.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "sinning or something worse may happen"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.09,
-    "kjvQuote": []
-   },
-   {
     "field": "themes.summary",
     "index": 2,
     "text": "In verse 24 Jesus says that whoever hears his word and believes the Sender possesses everlasting life and has moved from death into life.",
@@ -273,6 +260,19 @@
      ]
     },
     "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "The accusers bring only the woman despite the law naming both parties in adultery. Jesus challenges their hypocrisy, refuses condemnation, and calls her away from sin. The account, absent from the earliest manuscripts of John, has long been received by many Christians. Do not shame people selectively; address wrongdoing with humility, consistency, and room for repentance.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "account absent from the earliest manuscripts"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
     "kjvQuote": []
    }
   ],
@@ -451,19 +451,11 @@
    {
     "field": "keyTakeaways",
     "index": 4,
-    "text": "John says many could not believe, quoting Isaiah's words that God blinded their eyes and hardened their heart (v39-40, from Isaiah 6:10). Readers rightly ask whether God keeps people from faith. John places this after people had already seen many signs and refused (v37), and in the same chapter Jesus says he will draw all people to himself (v32) and came not to judge the world but to save it (v47). Christians differ on how God's hardening relates to human choice, and the text does not fully explain it. John then notes that many leaders believed but kept quiet to protect their standing (v42-43), so the warning turns toward us: refusing the light we have been given dulls our sight, and loving human approval can silence real faith.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "to judge the world but to save it"
-     ],
-     "EverydayScripture": [
-      "to judge the world but to save"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.07,
+    "text": "John says many could not believe, quoting Isaiah's words that God blinded their eyes and hardened their heart (v39-40, from Isaiah 6:10). Readers rightly ask whether God keeps people from faith. Christians differ on how God's hardening relates to human choice, and the text does not fully explain it. John then notes that many leaders believed but kept quiet to protect their standing (v42-43), so the warning turns toward us: refusing the light we have been given dulls our sight, and loving human approval can silence real faith.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.09,
     "kjvQuote": [
-     "came not to judge the world but to save",
      "blinded their eyes and hardened their heart"
     ]
    }

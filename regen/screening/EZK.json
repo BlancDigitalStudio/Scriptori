@@ -495,14 +495,14 @@
    {
     "field": "keyTakeaways",
     "index": 1,
-    "text": "God describes his laws as a path to life (verse 11) and the Sabbath as a sign of belonging to him. That makes verses 25-26 jarring: after generations of rebellion, God says that he himself gave the people statutes that were not good and that he defiled them through their own offerings, when they made their firstborn pass through the fire, so that they would be made desolate and know he is the LORD. The text does not soften who acts. Interpreters explain these compressed verses in different ways; many take them to mean that God, in judgment, handed a stubborn people over to the corrupt customs they kept choosing, including child sacrifice, which he elsewhere says he never commanded and never even considered (Jeremiah 7:31). Romans 1:24 describes a similar giving over. Whatever the precise sense, the verses cannot mean God approved of killing children. Their warning is that persistently refusing God can bring a judgment in which people are left trapped in the very practices that destroy them.",
+    "text": "God describes his laws as a path to life (verse 11) and the Sabbath as a sign of belonging to him. That makes verses 25-26 jarring: after generations of rebellion, God says that he himself gave the people statutes that were not good and that he defiled them through their own offerings, when they made their firstborn pass through the fire, so that they would be made desolate and know he is the LORD. The text does not soften who acts. Their warning is that persistently refusing God can bring a judgment in which people are left trapped in the practices that destroy them.",
     "risk": "needs_review",
     "matches": {
      "NIV": [
       "statutes that were not good and"
      ]
     },
-    "maxSeqSimToOriginal": 0.1,
+    "maxSeqSimToOriginal": 0.15,
     "kjvQuote": []
    },
    {
@@ -512,8 +512,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "the whole house of israel",
-      "house of israel will serve"
+      "house of israel will serve",
+      "the whole house of israel"
      ]
     },
     "maxSeqSimToOriginal": 0.21,
@@ -531,24 +531,7 @@
   ]
  },
  "21": {
-  "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "text": "Verses 3-4 say God's sword will cut off both the righteous and the wicked, which seems to clash with chapter 18's insistence that each person answers for their own sin. The two chapters address different things: chapter 18 speaks of each person's standing before God, while this chapter describes a national catastrophe, the Babylonian invasion, which swept through the land without sorting people by their guilt. Scripture is honest that innocent people suffer in such disasters, and Jesus warns in Luke 13:4-5 against assuming that victims of a tragedy were worse sinners than others. Readers can grieve with those caught up in war without concluding that they deserved it.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "both the righteous and the wicked"
-     ],
-     "OriginalGuide": [
-      "cut off both the righteous and the wicked"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.14,
-    "kjvQuote": []
-   }
-  ],
+  "flags": [],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",
@@ -574,14 +557,14 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "The chapter's list of charges against Jerusalem (verses 3-12) sets mistreatment of foreigners, orphans and widows (verse 7) right beside idol worship (verses 3-4). It also names sexual abuse within families, men violating a half-sister and a woman set apart during her monthly impurity (verses 10-11). God counts these as crimes that pollute the whole city, not household secrets to be kept quiet. How a community treats people who have no one to defend them shows what it really thinks of God, and for us that means taking reports of abuse seriously and keeping the people who make them safe.",
+    "text": "Jerusalem's violence includes mistreatment of foreigners, orphans, and widows. Scripture places these injustices alongside other serious offenses against God. Look for ways to support people with less protection in your community, and challenge unfair treatment rather than treating it as someone else's concern.",
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
       "mistreatment of foreigners orphans and widows"
      ]
     },
-    "maxSeqSimToOriginal": 0.13,
+    "maxSeqSimToOriginal": 0.27,
     "kjvQuote": []
    },
    {
@@ -637,8 +620,8 @@
       "the siege of jerusalem"
      ],
      "EverydayScripture": [
-      "god gives ezekiel a parable",
-      "the siege of jerusalem god"
+      "the siege of jerusalem god",
+      "god gives ezekiel a parable"
      ],
      "OriginalGuide": [
       "the siege of jerusalem"
@@ -826,7 +809,21 @@
   ]
  },
  "31": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "The mighty tree's fall warns other rulers against exalting themselves. Its imagery of death and the realm of the dead exposes the limits of earthly greatness. Do not build your identity solely on status or achievements; practice humility and treat people with respect while you have influence.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "the realm of the dead"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.22,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [
    "Mortality"
   ],
@@ -838,24 +835,6 @@
  },
  "32": {
   "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "text": "The chapter is a funeral song over empires, picturing Egypt going down to join Assyria, Elam, Edom and others in the world of the dead. Hell in the KJV here renders Sheol, the grave or realm of the dead, and lying among the uncircumcised and the slain was an image of disgrace, like being denied an honorable burial. It is a judgment on violent empires that spread terror in the land of the living (verses 23-27), not a verdict on any ethnic group's worth; Jeremiah 9:25-26 shows God judging Judah alongside the uncircumcised nations. The poem does not describe life after death in detail, and Christians who draw on the New Testament hold differing views on the nature of final judgment. What it makes plain is that power built on terror ends in shame, which invites honesty about death and judgment rather than admiration for worldly glory.",
-    "risk": "elevated",
-    "matches": {
-     "NIV": [
-      "spread terror in the land of the living"
-     ],
-     "OriginalGuide": [
-      "that spread terror in the land of the living"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.12,
-    "kjvQuote": [
-     "terror in the land of the living"
-    ]
-   },
    {
     "field": "themes.summary",
     "index": 2,

@@ -1,1 +1,38 @@
-{}
+{
+ "22": {
+  "replace": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "refs": "1-2"
+   }
+  ],
+  "keep": {
+   "mainIdeas": [
+    "The psalmist cries out that God has forsaken him and does not answer day or night, even though God is holy and rescued Israel's ancestors when they trusted him.",
+    "Mocked as less than human and surrounded by enemies pictured as bulls, lions and dogs, the psalmist describes his body failing, his hands and feet pierced and his clothes gambled away.",
+    "After begging God to come near, the psalmist bursts into praise, announcing that God heard the afflicted and that all nations and future generations will worship him."
+   ],
+   "keyTakeaways": [
+    "Remembering God's past faithfulness, to our ancestors and to us from birth, can anchor us when present experience feels empty.",
+    "The gospels show Jesus praying this psalm on the cross, which suggests that he entered fully into human suffering and abandonment.",
+    "God does not look away from the suffering of the afflicted; the psalm insists he heard the cry even when it seemed he was silent.",
+    "One person's deliverance becomes a story told to the nations and to people not yet born, so personal rescue opens out into worldwide worship."
+   ],
+   "themes": [
+    {
+     "title": "Abandonment",
+     "summary": "Verse 1 shows the psalmist still calling God 'my God' while asking why he feels deserted and why rescue seems so far from his cries."
+    },
+    {
+     "title": "Humiliation",
+     "summary": "Verse 18 shows the psalmist's enemies dividing his clothes and gambling for them as if he were already gone, a scene John's Gospel sees at Jesus' cross."
+    },
+    {
+     "title": "Global Worship",
+     "summary": "Verse 27 widens the psalm's horizon, expecting the ends of the earth to remember the LORD and every family among the nations to bow before him."
+    }
+   ]
+  }
+ }
+}

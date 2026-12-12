@@ -186,8 +186,8 @@
     "risk": "needs_review",
     "matches": {
      "OriginalGuide": [
-      "god warns of a",
-      "famine not of food"
+      "famine not of food",
+      "god warns of a"
      ]
     },
     "maxSeqSimToOriginal": 0.47,
@@ -231,21 +231,6 @@
  },
  "9": {
   "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "The vision opens with God standing by the altar at the corrupt sanctuary and declaring that no one will escape, whether into the depths, the heights or even captivity (v1-4). It is aimed at a kingdom that felt secure while it crushed the poor, and at sinners who insisted disaster would never reach them (v10). The same picture of God's reach that terrifies the defiant also comforts the faithful elsewhere (Psalm 139:7-10). The chapter does not end in total destruction: God will not utterly destroy the house of Jacob (v8). Nothing is outside his sight, which is a warning to the proud and a hope for the oppressed.",
-    "risk": "needs_review",
-    "matches": {
-     "NIV": [
-      "destroy the house of jacob"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.08,
-    "kjvQuote": [
-     "will not utterly destroy the house of jacob"
-    ]
-   },
    {
     "field": "keyTakeaways",
     "index": 1,

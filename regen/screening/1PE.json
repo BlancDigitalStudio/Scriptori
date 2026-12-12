@@ -52,18 +52,27 @@
    {
     "field": "keyTakeaways",
     "index": 0,
-    "text": "Peter asks wives, including those married to men who do not obey the word, to accept their husbands' lead and to win them by their conduct rather than by argument, valuing a gentle, quiet spirit over braided hair and gold. Simply holding a faith her husband rejected already set such a wife apart in her own home; Peter's aim is her witness, not her silencing. He also tells these women not to give way to fear (verse 6), and he calls husbands to honor their wives as fellow heirs of the grace of life (verse 7). Christians differ over whether this submission is a lasting pattern for marriage or the form faithfulness took in that household setting, and Paul frames submission among believers as mutual (Ephesians 5:21). Whatever view one holds, this passage cannot excuse control or abuse. A wife in danger is not called to stay in danger, and seeking safety and help is not a failure of faith.",
-    "risk": "elevated",
+    "text": "Peter advises Christian wives, including those married to unbelievers, to let their conduct testify to their faith within ancient household structures. Christians debate the lasting implications for marital leadership, but Peter also calls husbands to honor wives as fellow heirs of grace (verse 7). Live your faith through respectful care, never through coercion; if your spouse harms you, seek safety rather than treating suffering as a requirement of discipleship.",
+    "risk": "needs_review",
     "matches": {
-     "NIV": [
-      "give way to fear"
-     ],
      "OriginalGuide": [
-      "husbands to honor their wives as fellow heirs of",
-      "as fellow heirs of the"
+      "wives as fellow heirs of"
      ]
     },
-    "maxSeqSimToOriginal": 0.13,
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "text": "Peter calls wives the weaker vessel in a setting where women often had less social power, though the exact meaning is debated. His instruction is directed to husbands: honor their wives as fellow heirs of grace, or their prayers may be hindered. Use any advantage you have to support your spouse, listen to their concerns, and never treat greater strength or resources as permission to dominate.",
+    "risk": "needs_review",
+    "matches": {
+     "OriginalGuide": [
+      "honor their wives as fellow heirs of"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.22,
     "kjvQuote": []
    }
   ],
