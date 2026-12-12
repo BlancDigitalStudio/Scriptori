@@ -112,22 +112,27 @@
   "round2IndependentReview": "done"
  },
  "12": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "19e54ef4220e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "themes",
     "index": 0,
-    "problem": "Says Moses' humility 'helps explain why he made no reply to his siblings'; Numbers 12 never says Moses stayed silent or did not defend himself (v3 only says he was meek; v4 the LORD speaks suddenly). Same unsupported claim in keyTakeaways[1] ('Moses did not defend himself')."
+    "action": "rewrite",
+    "note": "removed unsupported claim that Moses made no reply; v3-4 only note his meekness and God's sudden intervention",
+    "at": "2026-12-12T05:29:36.602050+00:00"
    },
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "'Moses did not defend himself' is not stated in the chapter; the text gives no record of any reply by Moses before God intervened."
+    "action": "rewrite",
+    "note": "says only that no reply is recorded, rather than claiming Moses stayed silent",
+    "at": "2026-12-12T05:29:36.602050+00:00"
    }
-  ],
-  "contentHash": "daad80512457",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "13": {
@@ -163,15 +168,9 @@
   ]
  },
  "16": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "problem": "Says the ground swallowed 'Korah's household', but Numbers 16:32 says 'all the men that appertained unto Korah' and Numbers 26:11 (cited in keyTakeaways[4]) says Korah's children did not die; the item contradicts the takeaway and should say Korah's followers/men, not his household."
-   }
-  ],
-  "contentHash": "3801e1ba5d64",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b415734208b8",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -182,6 +181,13 @@
     "action": "rewrite",
     "note": "typology relabelled as a Christian reading rather than stated fact",
     "at": "2026-12-10T13:35:22.669755+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "v27, 32: Dathan and Abiram's families and Korah's men; Num 26:11 says Korah's sons did not die",
+    "at": "2026-12-12T05:29:36.602050+00:00"
    }
   ]
  },

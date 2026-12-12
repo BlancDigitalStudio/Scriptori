@@ -147,8 +147,7 @@
  },
  "18": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "dfbf6b2dc13a",
+  "contentHash": "bbd3796b5350",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -164,8 +163,7 @@
  },
  "19": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "92145fa4bef7",
+  "contentHash": "daef10cb2801",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -189,8 +187,7 @@
  },
  "21": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "20874c2f73c9",
+  "contentHash": "513934e93915",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -214,7 +211,7 @@
  },
  "23": {
   "status": "ok",
-  "contentHash": "46dde79e17d9",
+  "contentHash": "0d3c0eb55234",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -228,9 +225,15 @@
   "round2IndependentReview": "done"
  },
  "25": {
-  "status": "ok",
-  "issues": [],
-  "contentHash": "89379b004132",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 0,
+    "problem": "'From Josiah's thirteenth year until the twenty-third year' is ambiguous and reads as Josiah's 23rd year; verse 3 says from Josiah's thirteenth year 'unto this day, that is the three and twentieth year' of speaking (i.e. 23 years, ending in Jehoiakim's fourth year, verse 1)."
+   }
+  ],
+  "contentHash": "1731c255ffae",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -250,7 +253,7 @@
  },
  "27": {
   "status": "ok",
-  "contentHash": "18c84e3cbf74",
+  "contentHash": "eb7028810f82",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -301,7 +304,7 @@
  },
  "34": {
   "status": "ok",
-  "contentHash": "e2430c145d40",
+  "contentHash": "095077978a54",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -332,8 +335,7 @@
  },
  "39": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "803b0212e054",
+  "contentHash": "2fbfa658c8ed",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -424,8 +426,7 @@
  },
  "48": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "051fc3978ad5",
+  "contentHash": "f9ff2130215c",
   "resolutions": [
    {
     "field": "keyTakeaways",

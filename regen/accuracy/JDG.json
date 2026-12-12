@@ -80,17 +80,20 @@
   "round2IndependentReview": "done"
  },
  "8": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e9d6f4310048",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "The closing warning against 'using women as status symbols' is not supported by the chapter: verse 30 only says Gideon had many wives, and says nothing of why or that they were status symbols. Also 'flog' is stronger than KJV v16 ('taught the men of Succoth' with thorns and briers, after v7's 'tear your flesh'). Trim to what the text states."
+    "action": "rewrite",
+    "note": "replaced 'flog' with the v7/v16 thorns-and-briers wording and dropped the unsupported 'status symbols' claim; v30 only says he had many wives",
+    "at": "2026-12-12T05:29:57.881216+00:00"
    }
-  ],
-  "contentHash": "f0218104701e",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "9": {
@@ -181,22 +184,27 @@
   ]
  },
  "19": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "05f525c0278c",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "The last sentence is broken English: 'Today, believing and protecting those harmed, never blaming them, and never sacrificing one person's safety to shield another.' has no main verb or subject and reads as a fragment left over from condensing."
+    "action": "rewrite",
+    "note": "completed the fragmentary final sentence; content unchanged",
+    "at": "2026-12-12T05:29:57.881216+00:00"
    },
    {
     "field": "themes",
     "index": 2,
-    "problem": "'Everyone who saw the pieces of the woman's body said nothing this evil had happened since Israel left Egypt' reads as if they stayed silent; verse 30 says they said that no such deed had been done or seen since the exodus. Reword so it is clear they spoke that judgment."
+    "action": "rewrite",
+    "note": "v30: they spoke that judgment; reworded so it cannot read as silence",
+    "at": "2026-12-12T05:29:57.881216+00:00"
    }
-  ],
-  "contentHash": "ea2d20f91a5c",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "20": {

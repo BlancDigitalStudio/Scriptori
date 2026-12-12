@@ -18,7 +18,7 @@
  },
  "2": {
   "status": "ok",
-  "contentHash": "dc89a8e2ac71",
+  "contentHash": "7303ca45130f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -33,8 +33,7 @@
  },
  "4": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "7c0794a9ab25",
+  "contentHash": "c3e53c4201c8",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -56,8 +55,15 @@
   ]
  },
  "5": {
-  "status": "ok",
-  "contentHash": "07cf976e8748",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "problem": "'John never says so' has no clear antecedent (says what?), and the closing claim that the passage 'gives no grounds' for linking illness with guilt overlooks John 5:14, where Jesus tells the healed man 'sin no more, lest a worse thing come unto thee'. The text should acknowledge v14 rather than imply no link is suggested."
+   }
+  ],
+  "contentHash": "a93a100c42b4",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -73,8 +79,7 @@
  },
  "6": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "40e598a85426",
+  "contentHash": "c2b5e1cabe5f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -98,8 +103,15 @@
   "round2IndependentReview": "done"
  },
  "8": {
-  "status": "ok",
-  "contentHash": "056e7bd1040f",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "'this verse was later used to brand the Jewish people...' - no verse has been quoted or named (the 'children of the devil' language is v44), so the sentence is confusing after condensing; name v44 explicitly."
+   }
+  ],
+  "contentHash": "bb71e0cfeb2b",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -132,7 +144,7 @@
  },
  "10": {
   "status": "ok",
-  "contentHash": "381db4fb188c",
+  "contentHash": "38e2337967b9",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -163,7 +175,7 @@
  },
  "12": {
   "status": "ok",
-  "contentHash": "0f27c3b717c5",
+  "contentHash": "9ea4df9e811d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -178,7 +190,7 @@
  },
  "14": {
   "status": "ok",
-  "contentHash": "c3e63da9b890",
+  "contentHash": "0fff2d9f163b",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -208,7 +220,7 @@
  },
  "15": {
   "status": "ok",
-  "contentHash": "31ea083165e6",
+  "contentHash": "08e2cd8cc2e4",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],

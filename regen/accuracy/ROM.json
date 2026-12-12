@@ -1,7 +1,7 @@
 {
  "1": {
   "status": "ok",
-  "contentHash": "791f2160eddd",
+  "contentHash": "a7628cbafd70",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -59,14 +59,14 @@
  },
  "8": {
   "status": "ok",
-  "contentHash": "b8d0154fbccd",
+  "contentHash": "4872f8c65eeb",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "9": {
   "status": "ok",
-  "contentHash": "d67bccc9f86f",
+  "contentHash": "63dab4221bc9",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -80,8 +80,15 @@
   "round2IndependentReview": "done"
  },
  "11": {
-  "status": "ok",
-  "contentHash": "3e5de97f0500",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "After condensing, the item has a stub sentence 'Consider his points.' that introduces nothing, and the final 'Followers of Jesus should therefore stand against antisemitism...' does not follow from the preceding sentence about disagreement over v26; the logic is broken. Reconnect the conclusion to Paul's warning against Gentile arrogance (v18-21) and remove the stub."
+   }
+  ],
+  "contentHash": "9b13c017be8a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -96,7 +103,7 @@
  },
  "13": {
   "status": "ok",
-  "contentHash": "f43b52e58677",
+  "contentHash": "e9094934e4d8",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]

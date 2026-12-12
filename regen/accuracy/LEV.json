@@ -166,15 +166,9 @@
   "round2IndependentReview": "done"
  },
  "10": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "'His priestly obligations do not mean that grief is wrong' is unclear and slightly misleading: in vv.6-7 the priests are expressly told not to uncover heads, rend clothes or leave the tabernacle, while the congregation mourns. The item should say that plainly before applying it to grief."
-   }
-  ],
-  "contentHash": "6911ab8344f9",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "31de987377be",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -186,6 +180,13 @@
     "action": "rewrite",
     "note": "removed generalization beyond v20",
     "at": "2026-12-08T18:18:27.289745+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "states the v6-7 instruction plainly before the application; owner's closing kept",
+    "at": "2026-12-12T05:29:36.577282+00:00"
    }
   ]
  },
@@ -436,15 +437,9 @@
   ]
  },
  "27": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "problem": "Says the no-exchange rule 'kept people from quietly scaling back a gift'; Leviticus 27:10 gives no reason, so this motive is invented."
-   }
-  ],
-  "contentHash": "9b56ac21692e",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f97ba51268d5",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -469,6 +464,13 @@
     "action": "rewrite",
     "note": "removed v33 (tithe) from refs",
     "at": "2026-12-08T18:20:17.179081+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "removed invented motive; states only what v10 says",
+    "at": "2026-12-12T05:29:36.577282+00:00"
    }
   ]
  }

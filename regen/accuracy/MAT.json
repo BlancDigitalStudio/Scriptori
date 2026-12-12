@@ -9,8 +9,7 @@
  },
  "2": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "2430e71805f1",
+  "contentHash": "3cbbf1a78822",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -68,8 +67,7 @@
  },
  "5": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "851de2c45828",
+  "contentHash": "079b5ff6029d",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -82,7 +80,7 @@
  },
  "6": {
   "status": "ok",
-  "contentHash": "028058e5a52e",
+  "contentHash": "6df5f2e6629f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -98,7 +96,7 @@
  },
  "7": {
   "status": "ok",
-  "contentHash": "03d3130c26e4",
+  "contentHash": "1ccb9215b821",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -113,9 +111,15 @@
   ]
  },
  "8": {
-  "status": "ok",
-  "issues": [],
-  "contentHash": "2f72d45b8dd5",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Says 'The warning targets anyone who assumes that birth or religious belonging guarantees a place...' but no warning has been introduced earlier in the item (verses 11-12, 'children of the kingdom shall be cast out into outer darkness', are never mentioned), so 'the warning' and 'the same warning' dangle after condensing. Add the verse 11-12 statement first."
+   }
+  ],
+  "contentHash": "2aed579bfbba",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -155,7 +159,7 @@
  },
  "10": {
   "status": "ok",
-  "contentHash": "edce2cf623f3",
+  "contentHash": "5f8b77bca48e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -170,7 +174,7 @@
  },
  "12": {
   "status": "ok",
-  "contentHash": "3bc68130ffc7",
+  "contentHash": "78bdf93e107d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -193,8 +197,7 @@
  },
  "13": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "e0bcd115322d",
+  "contentHash": "8db2f31b3825",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -226,7 +229,7 @@
  },
  "15": {
   "status": "ok",
-  "contentHash": "af9015db23a4",
+  "contentHash": "24fa148f57fb",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
@@ -273,15 +276,14 @@
  },
  "18": {
   "status": "ok",
-  "contentHash": "af60aef547c8",
+  "contentHash": "d8c9463d9f8c",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "19": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "48a3abc5c333",
+  "contentHash": "b294c5831a5f",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -305,8 +307,7 @@
  },
  "21": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "3a1b182c234d",
+  "contentHash": "a8fdc370c6c5",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -329,7 +330,7 @@
  },
  "22": {
   "status": "ok",
-  "contentHash": "04c5e84fbcfa",
+  "contentHash": "cc0f34966718",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -342,22 +343,28 @@
  },
  "23": {
   "status": "ok",
-  "contentHash": "1d9198a8aeba",
+  "contentHash": "d62d158d515c",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "24": {
   "status": "ok",
-  "contentHash": "992ac7be305b",
+  "contentHash": "4494b1a1bbc8",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "25": {
-  "status": "ok",
-  "issues": [],
-  "contentHash": "80a2b055b9a2",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "After condensing, 'Jesus does not tone this down, and Christians disagree about what that punishment consists of' has no antecedent: nothing earlier in the item mentions the punishment (the sentence about the left-hand group and the everlasting fire/punishment of verses 41, 46 was cut). 'this' and 'that punishment' dangle; restate what Jesus says to the goats first."
+   }
+  ],
+  "contentHash": "faacdca84978",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
