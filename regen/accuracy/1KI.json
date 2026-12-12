@@ -157,15 +157,18 @@
   "round2IndependentReview": "done"
  },
  "16": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "d9185dd25797",
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Says the throne 'changes hands by the sword three times in quick succession' in this chapter. Only one king (Elah) is killed by the sword here (Zimri's coup); Zimri dies by burning his palace (v18) and Omri is made king by the army and defeats Tibni (vv16-22). It also omits that v12 says the destruction of Baasha's house was 'according to the word of the LORD', then implies God's judgment ties to Zimri's act without that, and the Hosea 1:4 comparison is a stretch for 1 Kings 16."
+    "action": "rewrite",
+    "note": "corrected: only Elah dies by the sword; Zimri burns himself (v18) and Omri is made king by the army and defeats Tibni (v16-22); added v12; replaced the Hosea 1:4 comparison with v7 of this chapter, which makes the same point",
+    "at": "2026-12-12T05:30:18.592035+00:00"
    }
-  ],
-  "contentHash": "5cf612e01d7a"
+  ]
  },
  "17": {
   "status": "ok",

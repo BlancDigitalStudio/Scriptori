@@ -29,8 +29,7 @@
  },
  "5": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "8ee5f1b2233e",
+  "contentHash": "5e46d0b8e271",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -47,8 +46,7 @@
  },
  "6": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "aca96864903f",
+  "contentHash": "7da54c137fa7",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -63,9 +61,15 @@
   ]
  },
  "7": {
-  "status": "ok",
-  "issues": [],
-  "contentHash": "71f521683d00",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "themes",
+    "index": 1,
+    "problem": "States as settled that 'a slave who can gain freedom should take it', but 1 Cor 7:21 ('if thou mayest be made free, use it rather') is disputed (use freedom vs. remain as you are), as the chapter's own keyTakeaways[3] says; the theme presents one reading as fact."
+   }
+  ],
+  "contentHash": "d3bee40d4354",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -133,7 +137,7 @@
  },
  "11": {
   "status": "ok",
-  "contentHash": "e161a5bd3054",
+  "contentHash": "a34a94b77238",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -157,8 +161,7 @@
  },
  "14": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "1b063959dd5e",
+  "contentHash": "b459329d2b83",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."

@@ -432,20 +432,9 @@
   "round2IndependentReview": "done"
  },
  "45": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "The item is about verse 7 (God forms light and darkness, makes peace and creates evil) but its verse reference is 9-11, which does not include verse 7; the reference should include 7 (and 21)."
-   },
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "problem": "The item's main imagery (nations coming over to Israel in chains, verse 14) comes from verse 14, but the reference is only 22-23; verse 14 should be cited."
-   }
-  ],
-  "contentHash": "cbd6c86a2581",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "2aa94ad0dbfa",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
    "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -457,6 +446,20 @@
     "action": "rewrite",
     "note": "v14-15: the confession comes from the nations (or the prophet), not Israel",
     "at": "2026-12-11T05:41:21.977151+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "refs fixed to include v7 and v21; text unchanged",
+    "at": "2026-12-12T05:30:11.601876+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "refs fixed to include v14; text unchanged",
+    "at": "2026-12-12T05:30:11.601876+00:00"
    }
   ]
  },

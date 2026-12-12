@@ -210,18 +210,21 @@
   "round2IndependentReview": "done"
  },
  "28": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "extra_note": "theme/others ok",
+  "contentHash": "2b7abc816dac",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "Garbled sentence: 'The law forbade consulting the dead (Deuteronomy 18:10-12), and that the séance gave Saul no way out, only confirmation of the judgment already spoken.' has no coherent grammar (a dropped verb after 'and that'). The first views are also unclear: the sentence beginning 'The text calls the figure Samuel...' reads as a statement of fact, then 'others think...' follows, so the reader cannot tell what the first position is (a real Samuel appearing). Rewrite so the views are clearly separated and the sentence is complete."
+    "action": "rewrite",
+    "note": "separated the views clearly (real Samuel vs deceiving spirit vs staging) and repaired the broken 'and that' sentence; owner's closing kept",
+    "at": "2026-12-12T05:30:08.400890+00:00"
    }
-  ],
-  "extra_note": "theme/others ok",
-  "contentHash": "1e0e4b593fb2",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "29": {

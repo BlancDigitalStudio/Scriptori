@@ -18,17 +18,20 @@
   ]
  },
  "2": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "cb996e76e457",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Says the cited laws tell Israel to love the stranger 'remembering their own forced labor in Egypt'; Deuteronomy 10:19 and Exodus 22:21 say 'ye were strangers in the land of Egypt', not forced labor. Minor misstatement of the cross-references (should say they were strangers/foreigners in Egypt)."
+    "action": "rewrite",
+    "note": "Deut 10:19 and Exod 22:21 say Israel were strangers in Egypt; corrected the description",
+    "at": "2026-12-12T05:30:14.757239+00:00"
    }
-  ],
-  "contentHash": "80aa0e28a5b1",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "3": {
@@ -72,15 +75,9 @@
   "round2IndependentReview": "done"
  },
  "8": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "mainIdeas",
-    "index": 1,
-    "problem": "Says Solomon makes the leftover non-Israelite peoples 'forced laborers'; 2 Chronicles 8:8 says he made them 'pay tribute' (KJV), and the keyTakeaway for the same verses says tribute. Main idea should match the text (tribute) or be explicitly reconciled."
-   }
-  ],
-  "contentHash": "36b6bd50a761",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "6aba6b85a8c4",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -98,6 +95,13 @@
     "action": "rewrite",
     "note": "v8 says 'pay tribute'; forced labor now tied explicitly to v9 and 2:17-18 instead of 'plainly records'",
     "at": "2026-12-11T05:38:35.897768+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "v8 says tribute; v9 and 1 Kings 9:21 ('tribute of bondservice') show it was labor; now states tribute paid in labor, matching the takeaway",
+    "at": "2026-12-12T05:30:14.757239+00:00"
    }
   ]
  },
@@ -113,17 +117,20 @@
   ]
  },
  "11": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "d7a256b12961",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Claims Rehoboam 'arranged many marriages for his own sons'. KJV 11:23 says 'And he desired many wives' (Rehoboam himself); the chapter does not say he arranged marriages for his sons. Misstates the verse."
+    "action": "rewrite",
+    "note": "v23 says only 'he desired many wives' without making clear for whom; wording now follows the KJV",
+    "at": "2026-12-12T05:30:14.757239+00:00"
    }
-  ],
-  "contentHash": "67419eb4c39d",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "12": {
@@ -243,17 +250,20 @@
   "round2IndependentReview": "done"
  },
  "24": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e34203f14300",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 3,
-    "problem": "Condensing broke the sentence 'Though their prayers differ, both men leave the outcome with God': after mentioning Zechariah and Jesus' reference to 'Zacharias' (Luke 11:51), 'both men' and 'their prayers' have no clear referent (Jesus' verse is a saying, not a prayer, and Zacharias is likely the same man). Confusing and arguably a misstatement; should be reworded or removed."
+    "action": "rewrite",
+    "note": "fixed broken sentence: only Zechariah prays (v22); he leaves the outcome with God",
+    "at": "2026-12-12T05:30:14.757239+00:00"
    }
-  ],
-  "contentHash": "1fd34f797d16",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "25": {
@@ -264,17 +274,20 @@
   ]
  },
  "26": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "16f5b691d99d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 0,
-    "problem": "Says Zechariah 'guided' Uzziah and builds a 'seek spiritual mentors' lesson on it. 2 Chronicles 26:5 only says Uzziah sought God 'in the days of Zechariah, who had understanding in the visions of God'; it never says Zechariah mentored or guided him. The same unsupported claim appears in mainIdeas[0] ('guided him') and themes[0] ('guides him')."
+    "action": "rewrite",
+    "note": "v5 says Uzziah sought God in Zechariah's days, not that Zechariah guided him; mainIdeas[0] and themes[0] corrected the same way",
+    "at": "2026-12-12T05:30:14.757239+00:00"
    }
-  ],
-  "contentHash": "921ff436a569",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "27": {
@@ -286,17 +299,20 @@
   "round2IndependentReview": "done"
  },
  "28": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "7b583245ac44",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 1,
-    "problem": "Broken text after condensing: 'planning to keep them as slaves. The chapter does not say.' is a dangling, meaningless sentence (a missing question/clause). It reads as if the chapter does not say they planned slavery, though verse 10 says they purposed to keep Judah as bondmen and bondwomen. Needs rewording."
+    "action": "rewrite",
+    "note": "removed dangling sentence; v10 says they purposed to keep Judah as bondmen and bondwomen, v11 calls the captives their brethren",
+    "at": "2026-12-12T05:30:14.757239+00:00"
    }
-  ],
-  "contentHash": "79eb1622993c",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "29": {

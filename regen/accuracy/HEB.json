@@ -58,7 +58,7 @@
  },
  "6": {
   "status": "ok",
-  "contentHash": "5a2a91e33aef",
+  "contentHash": "13c8697087d6",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -115,7 +115,7 @@
  },
  "10": {
   "status": "ok",
-  "contentHash": "99dd8ed83346",
+  "contentHash": "c236782a9eb6",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -131,8 +131,7 @@
  },
  "11": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "d355aa27f4e8",
+  "contentHash": "040c3dc6bd3a",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -161,8 +160,15 @@
   ]
  },
  "12": {
-  "status": "ok",
-  "contentHash": "33635442c35f",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "Says 'Two limits matter' but gives only one (not every trouble is payback; John 9:2-3), then moves to 'What the passage offers is hope'. A limit was lost in condensing. A needed safety limit is also missing: the passage must not be read as justifying harsh or abusive discipline by parents or leaders, or as saying people should accept abuse as God's training."
+   }
+  ],
+  "contentHash": "86ef46006759",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -178,7 +184,7 @@
  },
  "13": {
   "status": "ok",
-  "contentHash": "79b5dc1a557a",
+  "contentHash": "6868e49b6b0c",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],

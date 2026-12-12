@@ -292,17 +292,20 @@
   "round2IndependentReview": "done"
  },
  "37": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "ac12ef6ea3ab",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Condensing left a dangling reference: 'So the verse can never be used to suggest that poor people must be unrighteous' names no verse (it evidently means v25, 'I have not seen the righteous forsaken, nor his seed begging bread', which the item never quotes or cites). A newcomer cannot tell what 'the verse' is, and the cited range (21, 25-26, 35-38) does not make clear that v25 is the claim being qualified. Should name the verse (e.g. v25) and state that it is the psalmist's observation, not a guarantee."
+    "action": "rewrite",
+    "note": "named v25 and marked it as the psalmist's observation, not a guarantee",
+    "at": "2026-12-12T05:30:14.805899+00:00"
    }
-  ],
-  "contentHash": "05062f9e10e0",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "38": {
@@ -444,17 +447,20 @@
   "round2IndependentReview": "done"
  },
  "55": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "61de9d17fff9",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Minor wording: 'God, who keeps them upheld' is awkward and unclear (them = loads or people?). Verse 22 says he will sustain the one who casts his burden on him; rephrase."
+    "action": "rewrite",
+    "note": "clarified per v22: God sustains the person who casts the burden on him",
+    "at": "2026-12-12T05:30:14.805899+00:00"
    }
-  ],
-  "contentHash": "708b5c73a04f",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "56": {

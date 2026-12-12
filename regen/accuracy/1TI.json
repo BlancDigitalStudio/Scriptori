@@ -9,8 +9,7 @@
  },
  "2": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "be71b0629205",
+  "contentHash": "2ad0e72a247d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -60,9 +59,15 @@
   ]
  },
  "3": {
-  "status": "ok",
-  "issues": [],
-  "contentHash": "e14bfbd74ac2",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "problem": "Last sentence is broken: 'The lists center on character, ... which every believer can pursue, and that no one's worth depends on holding an office.' The trailing 'and that ...' clause has no verb or governing phrase."
+   }
+  ],
+  "contentHash": "b3d81acdea20",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -109,8 +114,7 @@
  },
  "5": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "a46bbf82d2f0",
+  "contentHash": "574a58dcb522",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -126,7 +130,7 @@
  },
  "6": {
   "status": "ok",
-  "contentHash": "388923607981",
+  "contentHash": "b13fdf38b677",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]

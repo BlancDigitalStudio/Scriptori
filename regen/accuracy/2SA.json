@@ -34,17 +34,20 @@
   "round2IndependentReview": "done"
  },
  "5": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "353c41fab039",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "mainIdeas",
     "index": 0,
-    "problem": "Says all Israel anointed David king 'at age thirty'. 5:4-5 says David was thirty when he began to reign (over Judah, in Hebron); this anointing over all Israel came after 7.5 years, so he was about 37."
+    "action": "rewrite",
+    "note": "v4-5: thirty was his age when he began to reign over Judah; the anointing over all Israel came seven and a half years later",
+    "at": "2026-12-12T05:30:08.425235+00:00"
    }
-  ],
-  "contentHash": "733feca563b6",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "6": {
@@ -92,15 +95,9 @@
   ]
  },
  "12": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "mainIdeas",
-    "index": 2,
-    "problem": "Says the LORD 'names' the child Jedidiah through Nathan. In 12:24-25 David calls him Solomon and 'he' (David, or ambiguously Nathan) gives the name Jedidiah, 'because of the LORD'; the LORD does not do the naming."
-   }
-  ],
-  "contentHash": "6455e89f1501",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "808665cec12b",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -111,6 +108,13 @@
     "action": "rewrite",
     "note": "cross link relabelled as a Christian reading rather than a claim about the text",
     "at": "2026-12-10T13:36:35.045800+00:00"
+   },
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v25 says the name Jedidiah was given through Nathan 'because of the LORD'; no longer says the LORD himself names him",
+    "at": "2026-12-12T05:30:08.425235+00:00"
    }
   ]
  },

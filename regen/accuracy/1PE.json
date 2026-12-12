@@ -8,8 +8,15 @@
   "round2IndependentReview": "done"
  },
  "2": {
-  "status": "ok",
-  "contentHash": "d76406a0162d",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "mainIdeas",
+    "index": 2,
+    "problem": "'respect human authorities, including household servants who face harsh masters' is confusing: servants (v18) are not authorities. Peter first tells all believers to submit to governing authorities (v13-17), then separately addresses household servants (v18-20)."
+   }
+  ],
+  "contentHash": "b0806e54f241",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -25,8 +32,7 @@
  },
  "3": {
   "status": "ok",
-  "issues": [],
-  "contentHash": "771942ff7533",
+  "contentHash": "edbbc60efaed",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],

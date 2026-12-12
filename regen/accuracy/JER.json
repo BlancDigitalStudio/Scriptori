@@ -225,15 +225,9 @@
   "round2IndependentReview": "done"
  },
  "25": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 0,
-    "problem": "'From Josiah's thirteenth year until the twenty-third year' is ambiguous and reads as Josiah's 23rd year; verse 3 says from Josiah's thirteenth year 'unto this day, that is the three and twentieth year' of speaking (i.e. 23 years, ending in Jehoiakim's fourth year, verse 1)."
-   }
-  ],
-  "contentHash": "1731c255ffae",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "38fbb08eec66",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -244,6 +238,13 @@
     "action": "rewrite",
     "note": "near-duplicate of kt4 on v18, 29; now a distinct point on v34-36",
     "at": "2026-12-11T05:41:34.399408+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "v1, v3: 23 years of preaching ending in Jehoiakim's 4th year, not Josiah's 23rd",
+    "at": "2026-12-12T05:30:11.626978+00:00"
    }
   ]
  },
