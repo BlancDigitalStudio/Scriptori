@@ -147,7 +147,7 @@
   ]
  },
  "14": {
-  "status": "ok",
+  "status": "issues",
   "contentHash": "ccd11bac51d5",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -159,6 +159,13 @@
     "action": "rewrite",
     "note": "ch14 never says Israel was unarmed (cf. 13:18 'harnessed'); now says only that Israel did no fighting (v14)",
     "at": "2026-12-11T05:38:35.654888+00:00"
+   }
+  ],
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "problem": "Last sentence reads awkwardly after condensing ('not that people may destroy their enemies'); smooth the wording without changing the point."
    }
   ]
  },
@@ -258,7 +265,7 @@
  },
  "23": {
   "status": "ok",
-  "contentHash": "fbda09375011",
+  "contentHash": "50bc23aaa576",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -402,8 +409,8 @@
   "round2IndependentReview": "done"
  },
  "31": {
-  "status": "ok",
-  "contentHash": "9e5fd17ba3da",
+  "status": "issues",
+  "contentHash": "ac232ad61dfe",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -422,11 +429,25 @@
     "note": "retitled to avoid importing the NT category; v3 speaks of wisdom and workmanship",
     "at": "2026-12-08T18:20:17.152710+00:00"
    }
+  ],
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "problem": "Final line is awkward after condensing; smooth the wording without changing the point."
+   }
   ]
  },
  "32": {
-  "status": "ok",
-  "contentHash": "bd92e6f8046e",
+  "status": "issues",
+  "issues": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "problem": "The line that Moses offering himself 'points ahead to Jesus giving himself to bring forgiveness' is a forced/debated typology. In the chapter Moses' offer ('blot me out of thy book', v32) is refused (v33) and he only hopes to 'make an atonement' (v30); no New Testament passage ties this offer to Christ's work. It should be dropped or recast as a modest comparison."
+   }
+  ],
+  "contentHash": "04f095d0b168",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
