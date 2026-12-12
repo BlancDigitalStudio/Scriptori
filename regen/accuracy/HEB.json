@@ -160,15 +160,9 @@
   ]
  },
  "12": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "problem": "Says 'Two limits matter' but gives only one (not every trouble is payback; John 9:2-3), then moves to 'What the passage offers is hope'. A limit was lost in condensing. A needed safety limit is also missing: the passage must not be read as justifying harsh or abusive discipline by parents or leaders, or as saying people should accept abuse as God's training."
-   }
-  ],
-  "contentHash": "86ef46006759",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "1186e547053d",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -179,6 +173,13 @@
     "action": "rewrite",
     "note": "follows KJV 'lay aside every weight'",
     "at": "2026-12-07T12:13:34.319599+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "restored the missing second limit: discipline imagery never justifies abuse",
+    "at": "2026-12-12T05:31:27.544595+00:00"
    }
   ]
  },

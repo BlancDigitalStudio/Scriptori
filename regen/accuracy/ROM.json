@@ -80,17 +80,20 @@
   "round2IndependentReview": "done"
  },
  "11": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "0b69bda4d062",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 2,
-    "problem": "After condensing, the item has a stub sentence 'Consider his points.' that introduces nothing, and the final 'Followers of Jesus should therefore stand against antisemitism...' does not follow from the preceding sentence about disagreement over v26; the logic is broken. Reconnect the conclusion to Paul's warning against Gentile arrogance (v18-21) and remove the stub."
+    "action": "rewrite",
+    "note": "removed stub sentence; tied conclusion to v18-21 warning",
+    "at": "2026-12-12T05:31:12.883032+00:00"
    }
-  ],
-  "contentHash": "9b13c017be8a",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "12": {

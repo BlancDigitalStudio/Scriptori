@@ -61,15 +61,9 @@
   ]
  },
  "7": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "themes",
-    "index": 1,
-    "problem": "States as settled that 'a slave who can gain freedom should take it', but 1 Cor 7:21 ('if thou mayest be made free, use it rather') is disputed (use freedom vs. remain as you are), as the chapter's own keyTakeaways[3] says; the theme presents one reading as fact."
-   }
-  ],
-  "contentHash": "d3bee40d4354",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "a3c4d35983cf",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -87,6 +81,13 @@
     "action": "rewrite",
     "note": "added the chapter's own limit (v21, 23) so the theme cannot be read as a call to stay under exploitation",
     "at": "2026-12-11T05:42:33.773326+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "v21 described as debated, matching keyTakeaways[3]",
+    "at": "2026-12-12T05:31:15.716645+00:00"
    }
   ]
  },

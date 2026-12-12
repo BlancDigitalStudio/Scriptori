@@ -59,15 +59,9 @@
   ]
  },
  "3": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "problem": "Last sentence is broken: 'The lists center on character, ... which every believer can pursue, and that no one's worth depends on holding an office.' The trailing 'and that ...' clause has no verb or governing phrase."
-   }
-  ],
-  "contentHash": "b3d81acdea20",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "4a4ab6df8300",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -92,6 +86,13 @@
     "action": "rewrite",
     "note": "owner-approved chapter: only changed 'Paul himself was single' to what 1 Cor 7:7-8 supports (unmarried at the time of writing); refs checked",
     "at": "2026-12-11T05:43:53.290615+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "fixed broken final clause only",
+    "at": "2026-12-12T05:31:12.934350+00:00"
    }
   ]
  },

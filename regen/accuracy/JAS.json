@@ -31,15 +31,9 @@
   "round2IndependentReview": "done"
  },
  "5": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "problem": "States that James says prayer offered in faith 'will restore the sick' and gives no caution that illness or lack of recovery does not mean lack of faith, and that prayer does not replace medical care. The healing promise is a disputed passage and needs that limit; the 'either way' ending is also generic."
-   }
-  ],
-  "contentHash": "34e7296d942d",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "d7eb43227776",
   "auditNotes": [
    "Removed false-positive issue(s) about intentionally null theme summaries.",
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
@@ -51,6 +45,13 @@
     "action": "rewrite",
     "note": "medicinal reading of the oil now presented as one interpretation beside another; refs checked",
     "at": "2026-12-11T05:40:28.850688+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "added safety limits (illness not lack of faith; prayer not a substitute for medical care); replaced generic ending",
+    "at": "2026-12-12T05:31:27.568154+00:00"
    }
   ]
  }
