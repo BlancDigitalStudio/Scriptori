@@ -1,15 +1,18 @@
 {
  "1": {
-  "status": "issues",
-  "contentHash": "484370257965",
+  "status": "ok",
+  "contentHash": "8e22b254c44e",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
-  "issues": [
+  "issues": [],
+  "resolutions": [
    {
     "field": "keyTakeaways",
     "index": 4,
-    "problem": "Says the new names honored Babylon's gods; chapter 1 does not state the meaning of the names. Remove or label as outside the text."
+    "action": "rewrite",
+    "note": "v7 records the renaming but does not explain the names' meaning; removed the claim that they honored Babylon's gods",
+    "at": "2026-12-12T05:30:57.596766+00:00"
    }
   ]
  },

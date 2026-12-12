@@ -273,15 +273,9 @@
   "round2IndependentReview": "done"
  },
  "20": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 1,
-    "problem": "Final sentence 'Their warning is that...' has no clear antecedent (the verses/God?), and states one reading of the debated verses 25-26 (people left trapped in destructive practices) as the settled meaning; reword to say this is one way to read the verses and fix the broken referent."
-   }
-  ],
-  "contentHash": "ed37d68b9aec",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "b18805b06950",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -292,6 +286,13 @@
     "action": "rewrite",
     "note": "vv25-26: God is the speaker and actor ('I gave', 'I polluted'); stated plainly first, interpretive reading kept as one view; owner-approved substance kept",
     "at": "2026-12-11T05:41:23.387690+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "fixed unclear referent; presented the two main readings of vv25-26 fairly instead of one as settled; refs checked (Rom 1:24, Exod 13:12)",
+    "at": "2026-12-12T05:30:57.573082+00:00"
    }
   ]
  },
@@ -609,15 +610,9 @@
   ]
  },
  "44": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "problem": "Closing line asserts 'the welcome to outsiders who seek him stands' with no reference; chapter 44:9 bars every uncircumcised stranger, even 'of any stranger that is among the children of Israel', and says nothing of welcome. Cite a supporting text (e.g. Isaiah 56:6-7) or drop the claim; as written the line could also be used to exclude people from worship."
-   }
-  ],
-  "contentHash": "7c76f4f3ff44",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "f676293da7f8",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -628,6 +623,13 @@
     "action": "rewrite",
     "note": "removed general promise; now states only what the vision says about the Zadokites",
     "at": "2026-12-11T05:41:23.387690+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "v9 says nothing of welcome; added checked support (Isa 56:6-7) and made clear the rule concerns sanctuary access and service, so it cannot be used to exclude sincere worshippers",
+    "at": "2026-12-12T05:30:57.573082+00:00"
    }
   ]
  },
