@@ -161,17 +161,20 @@
   "round2IndependentReview": "done"
  },
  "12": {
-  "status": "issues",
-  "issues": [
+  "status": "ok",
+  "issues": [],
+  "contentHash": "05a144d7f26e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
    {
     "field": "themes",
     "index": 1,
-    "problem": "Says 'A scribe hears that loving the one Lord ... outweighs burnt offerings', but in Mark 12:32-33 the scribe himself says this, and Jesus answers (v29-31) with the two commandments; Jesus then tells him he is not far from the kingdom. The speaker is reversed."
+    "action": "rewrite",
+    "note": "speaker corrected: Jesus gives the two commands (v29-31), the scribe adds that they outweigh offerings (v32-33), Jesus says he is near the kingdom (v34)",
+    "at": "2026-12-12T05:31:41.142633+00:00"
    }
-  ],
-  "contentHash": "0f337af89506",
-  "auditNotes": [
-   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ]
  },
  "13": {

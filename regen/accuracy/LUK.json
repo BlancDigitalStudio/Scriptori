@@ -203,15 +203,9 @@
   "round2IndependentReview": "done"
  },
  "16": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 3,
-    "problem": "Confusing sentence: it says Abraham's words 'describe a reversal rather than list the rich man's crimes' and then jumps to 'a heart unmoved by Moses and the prophets, which had long commanded...' with the antecedent of 'which' unclear; the link to v29-31 (his brothers) is not stated."
-   }
-  ],
-  "contentHash": "3ed3c6eaf303",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "976c87029a6c",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -226,6 +220,13 @@
     "action": "rewrite",
     "note": "removed the stated v15-v18 connection; now only notes Luke's placement without claiming a link; refs checked",
     "at": "2026-12-11T05:41:50.928778+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "clarified the link: Abraham's reply about the brothers having Moses and the prophets (v29-31); Deuteronomy 15:7-11 checked; owner-approved substance kept",
+    "at": "2026-12-12T05:31:37.964487+00:00"
    }
   ]
  },
@@ -306,15 +307,9 @@
   ]
  },
  "22": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 4,
-    "problem": "'Either reading has to reckon with...' refers to two readings that were never stated (only 'Readers have long debated his intent'), so the sentence is broken after condensing; state the literal and figurative readings or reword."
-   }
-  ],
-  "contentHash": "94f298ee96a7",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "3a8a5bbebc53",
   "auditNotes": [
    "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
   ],
@@ -332,6 +327,13 @@
     "action": "rewrite",
     "note": "v25 says kings are called benefactors, not that they demand it",
     "at": "2026-12-11T05:41:50.928778+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "stated the two readings so 'Either reading' has an antecedent",
+    "at": "2026-12-12T05:31:37.964487+00:00"
    }
   ]
  },

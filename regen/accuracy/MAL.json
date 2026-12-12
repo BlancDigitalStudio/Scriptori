@@ -4,15 +4,9 @@
   "contentHash": "e53cdfb60fa4"
  },
  "2": {
-  "status": "issues",
-  "issues": [
-   {
-    "field": "keyTakeaways",
-    "index": 2,
-    "problem": "On divorce (2:14-16) the takeaway has no safety limit: it should say that God's hatred of 'putting away' (v16, which also condemns covering violence) never requires anyone to stay with an abuser or in danger."
-   }
-  ],
-  "contentHash": "25cdd75ef618",
+  "status": "ok",
+  "issues": [],
+  "contentHash": "e88bd38ef1b6",
   "resolutions": [
    {
     "field": "keyTakeaways",
@@ -20,6 +14,13 @@
     "action": "rewrite",
     "note": "v13 does not say whose tears; divorce and the v11 marriages are set side by side, not explicitly linked. Hedged both.",
     "at": "2026-12-11T05:41:14.499415+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "restored safety limit: v16 also condemns covering oneself with violence; never requires staying with an abuser. Matthew 19:8 checked; rest of wording kept",
+    "at": "2026-12-12T05:31:37.892973+00:00"
    }
   ]
  },
