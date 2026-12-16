@@ -40,13 +40,13 @@
       "as a prophet to the nations"
      ],
      "EverydayScripture": [
-      "god tells jeremiah that he",
-      "a prophet to the nations"
+      "a prophet to the nations",
+      "god tells jeremiah that he"
      ],
      "OriginalGuide": [
-      "as a prophet to the nations",
       "and set him apart before birth",
-      "god tells jeremiah that he knew"
+      "god tells jeremiah that he knew",
+      "as a prophet to the nations"
      ]
     },
     "maxSeqSimToOriginal": 0.64,
@@ -686,7 +686,21 @@
   ]
  },
  "25": {
-  "flags": [],
+  "flags": [
+   {
+    "field": "themes.summary",
+    "index": 0,
+    "text": "Across twenty-three years, from the thirteenth year of Josiah until Jehoiakim's fourth, Jeremiah kept bringing the LORD's message, and other prophets were sent time after time as well, yet Judah refused to pay attention.",
+    "risk": "elevated",
+    "matches": {
+     "NIV": [
+      "twenty three years from the thirteenth year of josiah"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.2,
+    "kjvQuote": []
+   }
+  ],
   "themeTitlesSameAsOriginal": [],
   "sources": [
    "NIV PDF (book text)",

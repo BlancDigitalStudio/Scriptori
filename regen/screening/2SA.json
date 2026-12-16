@@ -73,14 +73,17 @@
    {
     "field": "mainIdeas",
     "index": 0,
-    "text": "All Israel's tribes come to David at Hebron, recall that the LORD called him to shepherd and lead them, and anoint him king over the whole nation at age thirty.",
+    "text": "Every tribe of Israel travels to Hebron to claim David as their own flesh and blood and reminds him of the LORD's word that he would shepherd and rule the nation. The elders make a covenant with him and anoint him king over all Israel. He was thirty when his reign began, governed Judah from Hebron for seven and a half years, and then ruled the united kingdom from Jerusalem for thirty-three more.",
     "risk": "needs_review",
     "matches": {
-     "OriginalGuide": [
-      "called him to shepherd and"
+     "NIV": [
+      "own flesh and blood"
+     ],
+     "EverydayScripture": [
+      "own flesh and blood and"
      ]
     },
-    "maxSeqSimToOriginal": 0.3,
+    "maxSeqSimToOriginal": 0.17,
     "kjvQuote": []
    },
    {
@@ -460,8 +463,8 @@
     "matches": {
      "OriginalGuide": [
       "rizpah spreads sackcloth on a rock and",
-      "birds and wild animals",
-      "until the rain falls"
+      "until the rain falls",
+      "birds and wild animals"
      ]
     },
     "maxSeqSimToOriginal": 0.57,

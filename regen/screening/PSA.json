@@ -26,8 +26,8 @@
       "the wind blows away"
      ],
      "OriginalGuide": [
-      "the path of the wicked",
-      "the lord watches over the"
+      "the lord watches over the",
+      "the path of the wicked"
      ]
     },
     "maxSeqSimToOriginal": 0.42,
@@ -230,8 +230,8 @@
       "like a bird to"
      ],
      "OriginalGuide": [
-      "foundations seem to be crumbling",
-      "like a bird to the"
+      "like a bird to the",
+      "foundations seem to be crumbling"
      ]
     },
     "maxSeqSimToOriginal": 0.28,
@@ -548,20 +548,6 @@
  },
  "22": {
   "flags": [
-   {
-    "field": "keyTakeaways",
-    "index": 0,
-    "text": "The psalmist cries out to God while feeling abandoned, and Jesus later uses the same lament on the cross (Matthew 27:46). Honest sorrow is not faithlessness. When prayer feels unanswered, tell God what you actually feel and reach out to someone trustworthy rather than carrying pain alone.",
-    "risk": "needs_review",
-    "matches": {
-     "EverydayScripture": [
-      "the psalmist cries out to god",
-      "on the cross matthew 27"
-     ]
-    },
-    "maxSeqSimToOriginal": 0.15,
-    "kjvQuote": []
-   },
    {
     "field": "keyTakeaways",
     "index": 3,
@@ -2400,8 +2386,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "music to the lord",
-      "shout for joy and"
+      "shout for joy and",
+      "music to the lord"
      ],
      "OriginalGuide": [
       "to shout for joy"
@@ -3414,15 +3400,15 @@
     "risk": "elevated",
     "matches": {
      "NIV": [
-      "watchmen wait for the morning",
-      "waits for the lord more"
+      "waits for the lord more",
+      "watchmen wait for the morning"
      ],
      "EverydayScripture": [
       "waits for the lord"
      ],
      "OriginalGuide": [
-      "watchmen wait for the morning",
-      "waits for the lord more"
+      "waits for the lord more",
+      "watchmen wait for the morning"
      ]
     },
     "maxSeqSimToOriginal": 0.79,

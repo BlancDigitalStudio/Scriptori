@@ -76,6 +76,19 @@
      "into an object of worship"
     ]
    }
+  },
+  "keyTakeaways:3:c3074ab2b8": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "with desert thorns and briers"
+    ],
+    "OriginalGuide": [
+     "into an object of worship"
+    ]
+   }
   }
  },
  "JDG.9": {
@@ -335,6 +348,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "mainIdeas:0:753c2a10c5": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "own flesh and blood"
+    ],
+    "EverydayScripture": [
+     "own flesh and blood and"
+    ]
+   }
   }
  },
  "2SA.9": {
@@ -735,6 +761,16 @@
    }
   },
   "keyTakeaways:4:74a6d81e0d": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "prayer offered in faith will"
+    ]
+   }
+  },
+  "keyTakeaways:4:ddd17d088c": {
    "decision": "human_review",
    "by": "escalation rule",
    "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
@@ -1604,6 +1640,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "keyTakeaways:4:99c845e353": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "DEU.7": {
@@ -2183,6 +2224,20 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "keyTakeaways:1:1d42ff376f": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "the lord had spoken",
+     "seven days the army"
+    ],
+    "OriginalGuide": [
+     "wipes out baashas whole family"
+    ]
+   }
   }
  },
  "2CH.1": {
@@ -2436,6 +2491,11 @@
      "the rest of his life"
     ]
    }
+  },
+  "themes.summary:0:40020baeae": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "2CH.29": {
@@ -6173,6 +6233,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "keyTakeaways:1:ba8e5fea25": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "EZK.22": {
@@ -8214,6 +8279,16 @@
     ]
    },
    "at": "2026-12-11T15:11:32.063934+00:00"
+  },
+  "keyTakeaways:1:3e94043d98": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "in a woman caught in adultery"
+    ]
+   }
   }
  },
  "JHN.9": {
@@ -11108,6 +11183,19 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Only short (4-5 word) overlap of ordinary narrative/factual phrasing; sequence similarity < 0.5; judged low risk."
+  },
+  "keyTakeaways:2:d6b0e4534f": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged after 3 independent regenerations; escalated for human copyright review.",
+   "matches": {
+    "EverydayScripture": [
+     "of the jewish people"
+    ],
+    "OriginalGuide": [
+     "they stand only by faith and"
+    ]
+   }
   }
  },
  "ROM.12": {
@@ -13801,6 +13889,11 @@
    "decision": "cleared",
    "by": "triage rule",
    "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
+  },
+  "keyTakeaways:1:3ed4ac4de3": {
+   "decision": "cleared",
+   "by": "triage rule",
+   "note": "Later-round triage (item already regenerated at least once): overlap consists of KJV/scriptural wording or short common phrasing, no distinctive non-KJV run >= 5 words, similarity < 0.55; low risk."
   }
  },
  "EZK.21": {
@@ -13844,6 +13937,16 @@
    "matches": {
     "NIV": [
      "the work of their hands"
+    ]
+   }
+  },
+  "themes.summary:0:9b882778fe": {
+   "decision": "human_review",
+   "by": "escalation rule",
+   "note": "Still flagged when the regeneration rounds were closed (final pass); escalated for human copyright review.",
+   "matches": {
+    "NIV": [
+     "twenty three years from the thirteenth year of josiah"
     ]
    }
   }

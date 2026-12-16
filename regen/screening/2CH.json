@@ -405,8 +405,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "judah to seek the lord",
-      "the lord and keep his"
+      "the lord and keep his",
+      "judah to seek the lord"
      ]
     },
     "maxSeqSimToOriginal": 0.31,
@@ -751,6 +751,21 @@
    },
    {
     "field": "themes.summary",
+    "index": 0,
+    "text": "Uzziah seeks God in the days of Zechariah, who understood God's visions, and for as long as he seeks the LORD he prospers.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "the days of zechariah who"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.34,
+    "kjvQuote": [
+     "god in the days of zechariah who"
+    ]
+   },
+   {
+    "field": "themes.summary",
     "index": 2,
     "text": "The priests tell Uzziah that burning incense belongs only to Aaron's consecrated descendants and order him out of the sanctuary.",
     "risk": "needs_review",
@@ -858,8 +873,8 @@
     "risk": "needs_review",
     "matches": {
      "NIV": [
-      "their blood on the altar",
-      "to atone for all israel"
+      "to atone for all israel",
+      "their blood on the altar"
      ]
     },
     "maxSeqSimToOriginal": 0.26,
