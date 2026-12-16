@@ -61,6 +61,24 @@
     },
     "maxSeqSimToOriginal": 0.21,
     "kjvQuote": []
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "text": "Though innocent, Christ suffered once for the sins of the guilty, so that he might bring us to God. Since he now sits at God's right hand over every power, suffering believers follow a Lord who has already prevailed.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "at gods right hand"
+     ],
+     "EverydayScripture": [
+      "that he might bring us to god"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.14,
+    "kjvQuote": [
+     "that he might bring us to god"
+    ]
    }
   ],
   "themeTitlesSameAsOriginal": [],
