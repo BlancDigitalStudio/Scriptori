@@ -1,0 +1,47 @@
+{
+ "1": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [
+   "Divine Justice"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "text": "Paul says the Lord Jesus will destroy this deceiver at his coming, while those who refused to love the truth are handed over to the lies they preferred.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "refused to love the truth"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.18,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Discernment"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [],
+  "themeTitlesSameAsOriginal": [],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

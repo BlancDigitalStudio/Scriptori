@@ -1,0 +1,99 @@
+{
+ "1": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Knowing sound teaching well equips a person both to encourage others and to answer those who push back against the truth.",
+    "risk": "needs_review",
+    "matches": {},
+    "maxSeqSimToOriginal": 0.49,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Leadership",
+   "Integrity"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "2": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "text": "The grace that brings salvation has appeared to all people, and the same grace trains believers to turn from ungodly desires and live sensibly, fairly and devoutly now. Grace shapes how we live, not only how we are forgiven.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "that brings salvation has appeared to all"
+     ],
+     "OriginalGuide": [
+      "grace trains believers to turn from"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.33,
+    "kjvQuote": []
+   },
+   {
+    "field": "themes.summary",
+    "index": 2,
+    "text": "Christ gave himself to redeem his people from all iniquity and to purify for himself a peculiar people zealous of good works.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "and to purify for himself a"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.21,
+    "kjvQuote": [
+     "himself a peculiar people zealous of good works"
+    ]
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Grace"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ },
+ "3": {
+  "flags": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "text": "Grace and good works are not rivals; those saved by grace are meant to devote themselves to doing good.",
+    "risk": "needs_review",
+    "matches": {
+     "NIV": [
+      "to devote themselves to doing"
+     ],
+     "EverydayScripture": [
+      "to devote themselves to"
+     ],
+     "OriginalGuide": [
+      "themselves to doing good"
+     ]
+    },
+    "maxSeqSimToOriginal": 0.48,
+    "kjvQuote": []
+   }
+  ],
+  "themeTitlesSameAsOriginal": [
+   "Mercy",
+   "Good Works"
+  ],
+  "sources": [
+   "NIV PDF (book text)",
+   "Everyday Scripture page",
+   "Original study guide"
+  ]
+ }
+}

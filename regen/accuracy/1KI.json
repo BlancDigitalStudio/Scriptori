@@ -1,0 +1,231 @@
+{
+ "1": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "975ff2a2e315",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "danger now attributed to Adonijah's move; v20 shows the successor had not been announced",
+    "at": "2026-12-10T13:36:35.072106+00:00"
+   }
+  ]
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "c0e0e65e1df7"
+ },
+ "3": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "21efdeb85f77",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "removed unsupported claim that others would have ignored the women",
+    "at": "2026-12-10T13:36:35.072106+00:00"
+   }
+  ]
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "a1750ae92c9b",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "653e2b2c005d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "d452cf6411af"
+ },
+ "7": {
+  "status": "ok",
+  "contentHash": "242208bd4e7e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "removed unsupported generosity-versus-minimal-giving claim",
+    "at": "2026-12-07T06:49:33.614220+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "theme moved from unsupported generosity to dedication of David's gifts in v51",
+    "at": "2026-12-07T06:49:33.614220+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "fe3d2a1ceb0f"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "bc03eebf4b67",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "10": {
+  "status": "ok",
+  "contentHash": "a5468f88e4f7"
+ },
+ "11": {
+  "status": "ok",
+  "contentHash": "0b94fb4167f0",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "KJV v7 'the hill that is before Jerusalem'; direction removed",
+    "at": "2026-12-10T13:36:35.072106+00:00"
+   }
+  ]
+ },
+ "12": {
+  "status": "ok",
+  "contentHash": "9cc206849285",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "d1e7edd6ec44",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "14": {
+  "status": "ok",
+  "contentHash": "19253b050176"
+ },
+ "15": {
+  "status": "ok",
+  "contentHash": "18fd3e36200a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "mainIdeas",
+    "index": 1,
+    "action": "rewrite",
+    "note": "vv10, 13 call Maachah his mother; grandmother not stated in the chapter",
+    "at": "2026-12-07T06:49:33.614220+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "removed grandmother relationship",
+    "at": "2026-12-07T06:49:33.614220+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "16": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "d9185dd25797",
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "corrected: only Elah dies by the sword; Zimri burns himself (v18) and Omri is made king by the army and defeats Tibni (v16-22); added v12; replaced the Hosea 1:4 comparison with v7 of this chapter, which makes the same point",
+    "at": "2026-12-12T05:30:18.592035+00:00"
+   }
+  ]
+ },
+ "17": {
+  "status": "ok",
+  "contentHash": "3bb227c9db6a",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "18": {
+  "status": "ok",
+  "contentHash": "58aedc741090",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "vv42-44 do not say he prayed; summary now limited to the recorded prayer (approved chapter, substance kept)",
+    "at": "2026-12-10T13:36:35.072106+00:00"
+   }
+  ]
+ },
+ "19": {
+  "status": "ok",
+  "contentHash": "0a501ec31296"
+ },
+ "20": {
+  "status": "ok",
+  "contentHash": "f2d8fa0b5e17",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "21": {
+  "status": "ok",
+  "contentHash": "b707a44ca0f3",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "chapter does not say what Ahab knew; Jezebel used his name and seal (v8) and God charges him with killing (v19)",
+    "at": "2026-12-11T05:38:35.827687+00:00"
+   }
+  ]
+ },
+ "22": {
+  "status": "ok",
+  "contentHash": "7f236705a147",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ }
+}

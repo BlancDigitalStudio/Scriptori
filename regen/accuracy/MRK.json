@@ -1,0 +1,248 @@
+{
+ "1": {
+  "status": "ok",
+  "contentHash": "ef0a84ac2a0d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "2": {
+  "status": "ok",
+  "contentHash": "0f5e6e09af1d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "3": {
+  "status": "ok",
+  "contentHash": "20e3763ed0ce",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 3,
+    "action": "rewrite",
+    "note": "removed 'deliberately'; v30 gives only what they said",
+    "at": "2026-12-11T05:41:58.752746+00:00"
+   }
+  ]
+ },
+ "4": {
+  "status": "ok",
+  "contentHash": "71576c62d711",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "kept God's giving (v11) explicit and presented the openness reading as one view among others",
+    "at": "2026-12-11T05:41:58.752746+00:00"
+   }
+  ]
+ },
+ "5": {
+  "status": "ok",
+  "contentHash": "311d10a320a5",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "vv15-17 state only fear and the request; removed the unstated property motive",
+    "at": "2026-12-07T12:13:23.961997+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "6": {
+  "status": "ok",
+  "contentHash": "3bfe28242dad",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "kept Mark's wording (could do no mighty work; marvelled at unbelief); removed invented distinction and motive",
+    "at": "2026-12-11T05:41:58.752746+00:00"
+   }
+  ]
+ },
+ "7": {
+  "status": "ok",
+  "contentHash": "0ce7dedb597d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "'deliberately places' -> states only the ordering",
+    "at": "2026-12-11T05:41:58.752746+00:00"
+   }
+  ]
+ },
+ "8": {
+  "status": "ok",
+  "contentHash": "a7a6dc404cb5",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "round2IndependentReview": "done"
+ },
+ "9": {
+  "status": "ok",
+  "contentHash": "9d1c47e3b227",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 2,
+    "action": "rewrite",
+    "note": "v33 Jesus asks; removed claim that he already knew",
+    "at": "2026-12-07T12:13:23.961997+00:00"
+   }
+  ]
+ },
+ "10": {
+  "status": "ok",
+  "contentHash": "92c538336b4d",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "OWNER directive kept (concession to hard hearts; regulating a practice where God's design was set aside); the regulating point is now grounded in Deut 24:1-4, not attributed to Jesus' stated reason in v5",
+    "at": "2026-12-11T05:41:58.752746+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 0,
+    "action": "rewrite",
+    "note": "OWNER directive kept (concession); removed 'limited a practice', which v5 does not state",
+    "at": "2026-12-11T05:41:58.752746+00:00"
+   }
+  ]
+ },
+ "11": {
+  "status": "ok",
+  "contentHash": "93e683402905",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "replaced imposed allegory with the lesson Jesus himself draws in vv22-24",
+    "at": "2026-12-07T12:13:23.961997+00:00"
+   }
+  ],
+  "round2IndependentReview": "done"
+ },
+ "12": {
+  "status": "ok",
+  "issues": [],
+  "contentHash": "05a144d7f26e",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "themes",
+    "index": 1,
+    "action": "rewrite",
+    "note": "speaker corrected: Jesus gives the two commands (v29-31), the scribe adds that they outweigh offerings (v32-33), Jesus says he is near the kingdom (v34)",
+    "at": "2026-12-12T05:31:41.142633+00:00"
+   }
+  ]
+ },
+ "13": {
+  "status": "ok",
+  "contentHash": "1709de499c41",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "14": {
+  "status": "ok",
+  "contentHash": "b26a797a2600",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ]
+ },
+ "15": {
+  "status": "ok",
+  "contentHash": "7c054862b4f2",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "limited to what vv40-47 state",
+    "at": "2026-12-07T12:23:02.240285+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 1,
+    "action": "rewrite",
+    "note": "gloss now labelled as Christian belief rather than stated as fact",
+    "at": "2026-12-10T13:38:02.351541+00:00"
+   },
+   {
+    "field": "themes",
+    "index": 2,
+    "action": "rewrite",
+    "note": "Mark gives no explanation; meaning now labelled as a Christian reading that fits the title",
+    "at": "2026-12-10T13:38:02.351541+00:00"
+   }
+  ]
+ },
+ "16": {
+  "status": "ok",
+  "contentHash": "0a6b83e00c89",
+  "auditNotes": [
+   "2026-12-10T08:43:54.020955+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer.",
+   "2026-12-10T08:47:19.105997+00:00: round-2 owner-feedback revision; edits made by agents that read the KJV chapter first (revision + fix passes); not re-reviewed by a separate reviewer."
+  ],
+  "resolutions": [
+   {
+    "field": "keyTakeaways",
+    "index": 0,
+    "action": "rewrite",
+    "note": "v4 does not say who rolled the stone; removed attribution",
+    "at": "2026-12-11T05:41:58.752746+00:00"
+   },
+   {
+    "field": "keyTakeaways",
+    "index": 4,
+    "action": "rewrite",
+    "note": "v16 restated accurately with the baptism clause and the views on it; vv17-18 views presented as disputed",
+    "at": "2026-12-11T05:41:58.752746+00:00"
+   }
+  ]
+ }
+}
